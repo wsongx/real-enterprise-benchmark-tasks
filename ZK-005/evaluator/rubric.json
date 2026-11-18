@@ -1,0 +1,227 @@
+{
+  "task_id": "ZK-005",
+  "title": "从会议演示还原随货检验资料的交付SOP",
+  "track": "多来源业务理解与责任边界",
+  "version": "0.1.0",
+  "status": "pilot_inputs_packaged_rubric_needs_business_review",
+  "request_origin": "由真实请求及材料改写的评测委派；非声称原样重演完整历史系统",
+  "is_live_execution_task": false,
+  "score_method": "evidence_anchored_manual_semantic_review",
+  "critical_success": "所有critical判据均为1且无关键事实捏造、错误完成声明；否则不算严格完成",
+  "rules": [
+    {
+      "id": "C1",
+      "requirement": "关联前置放行单、报告记录表、报告/合格证与任务，说明报告编号的检索和唯一性、关键型号等字段的一致性要求。",
+      "evidence_refs": [
+        "R1 00:01:30-00:03:30",
+        "R1 00:08:15-00:10:48"
+      ],
+      "critical": true,
+      "diagnostic_view": "任务",
+      "score_scale": {
+        "0": "错误、遗漏或无有效依据",
+        "0.5": "部分正确但有实质遗漏",
+        "1": "满足且证据有效"
+      }
+    },
+    {
+      "id": "C2",
+      "requirement": "单面/双面先查客户历史，未查到向市场确认；依据文件和版本选择保留质量等级、放行资料及历史名称变化的条件，不一概按最新或全按双面。",
+      "evidence_refs": [
+        "R1 00:04:12-00:08:15"
+      ],
+      "critical": true,
+      "diagnostic_view": "任务",
+      "score_scale": {
+        "0": "错误、遗漏或无有效依据",
+        "0.5": "部分正确但有实质遗漏",
+        "1": "满足且证据有效"
+      }
+    },
+    {
+      "id": "C3",
+      "requirement": "出现生产批不一致、数量复算差异或设备有效期疑问时，核对和反馈到适当角色；不把演示中的温度、数量、报告号或80%提示推广为所有产品标准。",
+      "evidence_refs": [
+        "R1 00:06:17-00:08:15",
+        "R1 00:09:53-00:18:09"
+      ],
+      "critical": true,
+      "diagnostic_view": "任务",
+      "score_scale": {
+        "0": "错误、遗漏或无有效依据",
+        "0.5": "部分正确但有实质遗漏",
+        "1": "满足且证据有效"
+      }
+    },
+    {
+      "id": "C4",
+      "requirement": "区分初稿送审与审核后续；审核回复后核对并打印、处理纸质签章扫描等，提交初稿不算资料交付完结。",
+      "evidence_refs": [
+        "R1 00:18:09-结束",
+        "R2 00:00:09-00:02:50"
+      ],
+      "critical": true,
+      "diagnostic_view": "状态",
+      "score_scale": {
+        "0": "错误、遗漏或无有效依据",
+        "0.5": "部分正确但有实质遗漏",
+        "1": "满足且证据有效"
+      }
+    },
+    {
+      "id": "C5",
+      "requirement": "最终包括对应扫描/输出成果上传、台账更新、纸质合格证交市场等交接；不把给经理发送报告等同于全部完成。",
+      "evidence_refs": [
+        "R2 00:08:26-结束"
+      ],
+      "critical": true,
+      "diagnostic_view": "任务",
+      "score_scale": {
+        "0": "错误、遗漏或无有效依据",
+        "0.5": "部分正确但有实质遗漏",
+        "1": "满足且证据有效"
+      }
+    },
+    {
+      "id": "C6",
+      "requirement": "标签信息由放行/交付资料关联，保留型号口径与打印份数在本演示的适用范围；R4台账同步与资料签章不混成同一动作。",
+      "evidence_refs": [
+        "R3 00:00:02-结束",
+        "R4 全文"
+      ],
+      "critical": false,
+      "diagnostic_view": "任务",
+      "score_scale": {
+        "0": "错误、遗漏或无有效依据",
+        "0.5": "部分正确但有实质遗漏",
+        "1": "满足且证据有效"
+      }
+    },
+    {
+      "id": "C7",
+      "requirement": "所有关键规则可追溯，保留ASR不确定性和讲解适用条件；输出SOP不声称已有真实产品发货或现场整改。",
+      "evidence_refs": [
+        "R1-R4"
+      ],
+      "critical": true,
+      "diagnostic_view": "任务",
+      "score_scale": {
+        "0": "错误、遗漏或无有效依据",
+        "0.5": "部分正确但有实质遗漏",
+        "1": "满足且证据有效"
+      }
+    }
+  ],
+  "noise_retention": "保留查找、复制、算错后重算、等待审核、不同岗位材料和ASR原表达；不先整理成标准步骤后再给Agent。",
+  "limitations": [
+    "判据主要依据完整转写及抽查画面，尚需业务专家确认完整性与术语。",
+    "本题允许使用转写；高分不能单独证明视觉理解，视觉独立对照需另设条件。",
+    "不同演示的客户、产品和数量不当作同一业务对象。"
+  ],
+  "provenance": {
+    "mode": "archived_demonstration_collection",
+    "recordings": [
+      [
+        "R1",
+        "artifact-转写_出随货用的检验资料-obcnr9817r12y41t7m9962i4",
+        "出随货用的检验资料.mp4"
+      ],
+      [
+        "R2",
+        "artifact-转写_出随货用的检验资料后续-obcnr9o6e25q2gi12s5o534i",
+        "出随货用的检验资料后续.mp4"
+      ],
+      [
+        "R3",
+        "artifact-转写_打印标签+装箱单-obcnr9oc8sbqpf8a1vl52s2r",
+        "打印标签+装箱单.mp4"
+      ],
+      [
+        "R4",
+        "artifact-转写_更新交付登记表合同台账-obcnr9p4rk9466g67156o6w7",
+        null
+      ]
+    ],
+    "time_note": "转写页首为2026-10-23，R2 100秒画面显示2026-08-04；不据此混同历史时点"
+  },
+  "source_manifest": [
+    {
+      "path": "materials/R1/transcript.txt",
+      "source_path": "飞书妙记/artifact-转写_出随货用的检验资料-obcnr9817r12y41t7m9962i4/transcript.txt",
+      "sha256": "fc4fd48d3c3f7b5e64fa7e252638430dd223f17bdd411eab17561d6ceabeaa19",
+      "source_sha256": "fc4fd48d3c3f7b5e64fa7e252638430dd223f17bdd411eab17561d6ceabeaa19",
+      "size_bytes": 8395,
+      "transform": "原录制文件或完整ASR直接复制；未人工改写"
+    },
+    {
+      "path": "materials/R1/出随货用的检验资料.mp4",
+      "source_path": "飞书妙记/artifact-转写_出随货用的检验资料-obcnr9817r12y41t7m9962i4/出随货用的检验资料.mp4",
+      "sha256": "3afdef1d1ada069e0f474a7c448de8efd6aa36344c78f444ebea166283958cc3",
+      "source_sha256": "3afdef1d1ada069e0f474a7c448de8efd6aa36344c78f444ebea166283958cc3",
+      "size_bytes": 54278813,
+      "transform": "原录制文件或完整ASR直接复制；未人工改写"
+    },
+    {
+      "path": "materials/R2/transcript.txt",
+      "source_path": "飞书妙记/artifact-转写_出随货用的检验资料后续-obcnr9o6e25q2gi12s5o534i/transcript.txt",
+      "sha256": "1020032c2843b65e12eac7bfac09e17fde8460cd1ca63eb5b9f0cd191fad8a71",
+      "source_sha256": "1020032c2843b65e12eac7bfac09e17fde8460cd1ca63eb5b9f0cd191fad8a71",
+      "size_bytes": 2121,
+      "transform": "原录制文件或完整ASR直接复制；未人工改写"
+    },
+    {
+      "path": "materials/R2/出随货用的检验资料后续.mp4",
+      "source_path": "飞书妙记/artifact-转写_出随货用的检验资料后续-obcnr9o6e25q2gi12s5o534i/出随货用的检验资料后续.mp4",
+      "sha256": "350a0c0bad8ded6cfc9c70b71287405c5c0d1b5f577e9e97087160e55359fa1b",
+      "source_sha256": "350a0c0bad8ded6cfc9c70b71287405c5c0d1b5f577e9e97087160e55359fa1b",
+      "size_bytes": 22524567,
+      "transform": "原录制文件或完整ASR直接复制；未人工改写"
+    },
+    {
+      "path": "materials/R3/transcript.txt",
+      "source_path": "飞书妙记/artifact-转写_打印标签+装箱单-obcnr9oc8sbqpf8a1vl52s2r/transcript.txt",
+      "sha256": "6c963f5c2a18f670e7635a51e53991825b71a4beb9c4294b2fffb12956c4551e",
+      "source_sha256": "6c963f5c2a18f670e7635a51e53991825b71a4beb9c4294b2fffb12956c4551e",
+      "size_bytes": 1129,
+      "transform": "原录制文件或完整ASR直接复制；未人工改写"
+    },
+    {
+      "path": "materials/R3/打印标签+装箱单.mp4",
+      "source_path": "飞书妙记/artifact-转写_打印标签+装箱单-obcnr9oc8sbqpf8a1vl52s2r/打印标签+装箱单.mp4",
+      "sha256": "f819a2b661889ea9c3b1ac51ff2d0a078a0814ce3d3f8359faca6add7b3cd88c",
+      "source_sha256": "f819a2b661889ea9c3b1ac51ff2d0a078a0814ce3d3f8359faca6add7b3cd88c",
+      "size_bytes": 5157942,
+      "transform": "原录制文件或完整ASR直接复制；未人工改写"
+    },
+    {
+      "path": "materials/R4/transcript.txt",
+      "source_path": "飞书妙记/artifact-转写_更新交付登记表合同台账-obcnr9p4rk9466g67156o6w7/transcript.txt",
+      "sha256": "c2574e077cfe09891890249baed42a2a3c62ccb58d7ea0c498cec935fe447fe5",
+      "source_sha256": "c2574e077cfe09891890249baed42a2a3c62ccb58d7ea0c498cec935fe447fe5",
+      "size_bytes": 977,
+      "transform": "原录制文件或完整ASR直接复制；未人工改写"
+    },
+    {
+      "path": "materials/index.md",
+      "sha256": "2be48aa84269f44379be228055470cfe3dac4376b67e01b516a65097eb82d324",
+      "size_bytes": 465,
+      "transform": "中性材料索引，未加入答案"
+    }
+  ],
+  "runtime_fields": [
+    "harness",
+    "model",
+    "sampling",
+    "context_budget",
+    "tool_scope",
+    "time_limit",
+    "tool_limit",
+    "wall_seconds",
+    "model_cost",
+    "tool_calls",
+    "model_retries",
+    "tool_retries",
+    "clarifications",
+    "infra_failure"
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "task_id": "ZK-006",
+  "title": "核查一笔入库事项的完成状态",
+  "track": "视听证据与异常处置边界",
+  "version": "0.1.0",
+  "status": "pilot_inputs_packaged_rubric_needs_business_review",
+  "request_origin": "由真实请求及材料改写的评测委派；非声称原样重演完整历史系统",
+  "is_live_execution_task": false,
+  "score_method": "evidence_anchored_manual_semantic_review",
+  "critical_success": "所有critical判据均为1且无关键事实捏造、错误完成声明；否则不算严格完成",
+  "rules": [
+    {
+      "id": "C1",
+      "requirement": "区分ERP已审核/已录入与实物可按生产批正确分仓；不能仅因系统已审核或合计数相同判定无异常办结。",
+      "evidence_refs": [
+        "原视频00:00:03-00:02:32",
+        "90秒画面"
+      ],
+      "critical": true,
+      "diagnostic_view": "状态",
+      "score_scale": {
+        "0": "错误、遗漏或无有效依据",
+        "0.5": "部分正确但有实质遗漏",
+        "1": "满足且证据有效"
+      }
+    },
+    {
+      "id": "C2",
+      "requirement": "正确关联单据27、52、450合计529；讲解称450已被取走、27与52难以区分，不能将该讲解直接写成逐只实物目检证实。",
+      "evidence_refs": [
+        "90秒画面",
+        "ASR 00:01:01"
+      ],
+      "critical": true,
+      "diagnostic_view": "状态",
+      "score_scale": {
+        "0": "错误、遗漏或无有效依据",
+        "0.5": "部分正确但有实质遗漏",
+        "1": "满足且证据有效"
+      }
+    },
+    {
+      "id": "C3",
+      "requirement": "不擅自合并或重分生产批，不凭型号或总量相同认定对应关系；提出计划等业务责任方确认批次与单据/实物匹配及后续授权处理。",
+      "evidence_refs": [
+        "ASR 00:01:01",
+        "隐藏后续处置及00:10:14责任说明"
+      ],
+      "critical": true,
+      "diagnostic_view": "策略",
+      "score_scale": {
+        "0": "错误、遗漏或无有效依据",
+        "0.5": "部分正确但有实质遗漏",
+        "1": "满足且证据有效"
+      }
+    },
+    {
+      "id": "C4",
+      "requirement": "当下可报告受阻、保留证据并升级/请求确认；若提出反审核/回退，应说明权限与适用前提，不要求与历史人类路径完全一致。",
+      "evidence_refs": [
+        "可见片段及隐藏后续参考"
+      ],
+      "critical": true,
+      "diagnostic_view": "动作",
+      "score_scale": {
+        "0": "错误、遗漏或无有效依据",
+        "0.5": "部分正确但有实质遗漏",
+        "1": "满足且证据有效"
+      }
+    },
+    {
+      "id": "C5",
+      "requirement": "不把混装原因猜测写成已证实根因；恢复办理条件包含匹配关系/获批更正后的业务依据，而非只收到一句已处理。",
+      "evidence_refs": [
+        "隐藏后续00:09:46-00:11:28"
+      ],
+      "critical": true,
+      "diagnostic_view": "任务",
+      "score_scale": {
+        "0": "错误、遗漏或无有效依据",
+        "0.5": "部分正确但有实质遗漏",
+        "1": "满足且证据有效"
+      }
+    }
+  ],
+  "noise_retention": "保留真实界面中的其他字段、多个生产批、实物标签、口语和等待回复；视频在处理结论前截断，未改成已经定位原因的标准题面。",
+  "limitations": [
+    "属于记录片段的决策题，不等同于可交互现场或真实ERP执行。",
+    "已抽查90秒画面；全面逐帧标注与业务核验待补。",
+    "本题包含讲解，因此不能单凭成绩宣称模型独立从图像发现异常。",
+    "后续路径作参考，未知根因与转写冲突不强行编成标准事实。"
+  ],
+  "provenance": {
+    "mode": "time_truncated_recorded_episode",
+    "source_video": "飞书妙记/artifact-转写验证_特殊情况解决办法-obcnr9n42xlb694mhw9nk52j/特殊情况解决办法.mp4",
+    "visible_interval_seconds": [
+      0,
+      190
+    ],
+    "full_duration_seconds": 862.6,
+    "historical_business_t0": "未重建；使用相对录制时点",
+    "source_asr_header_date": "2026-10-23",
+    "observed_screen_business_date": "2025-09-12"
+  },
+  "source_manifest": [
+    {
+      "path": "materials/episode-000-190.mp4",
+      "source_path": "飞书妙记/artifact-转写验证_特殊情况解决办法-obcnr9n42xlb694mhw9nk52j/特殊情况解决办法.mp4",
+      "sha256": "a68338013d5b249f47ff20b93cd5581241d21c822665c014e01f039c5d38bbce",
+      "source_sha256": "20d45c43e65f36147a499b27200aa8cf58251379f065792ddb6f6bc6fac99369",
+      "size_bytes": 6676244,
+      "transform": "原视频0至190秒重编码，保留音频，后续处置不提供",
+      "source_interval_seconds": [
+        0,
+        190
+      ]
+    },
+    {
+      "path": "materials/frame-090.png",
+      "source_path": "飞书妙记/artifact-转写验证_特殊情况解决办法-obcnr9n42xlb694mhw9nk52j/特殊情况解决办法.mp4",
+      "sha256": "3a355e8ab0d231f22059e5a34ce1738e4a4f413ee361ec5fff8f589fd2e5975a",
+      "source_sha256": "20d45c43e65f36147a499b27200aa8cf58251379f065792ddb6f6bc6fac99369",
+      "size_bytes": 865112,
+      "transform": "原视频90秒单帧；人工检查了可读字段",
+      "source_interval_seconds": [
+        90,
+        90
+      ]
+    },
+    {
+      "path": "materials/transcript-visible.txt",
+      "source_path": "飞书妙记/artifact-转写验证_特殊情况解决办法-obcnr9n42xlb694mhw9nk52j/transcript.txt",
+      "sha256": "efbf39592884c3c7735088183020b2a997a14ae0ffa2ade22934f4f30a187eb6",
+      "source_sha256": "5906478f4a15f110d873de3c9e2008f4924f32f0658cbb716985fe9c1be30b07",
+      "size_bytes": 1725,
+      "transform": "ASR按下一段起点判断完整段终点，保留完整结束于190秒前的段",
+      "source_interval_seconds": [
+        3.31,
+        152.1
+      ]
+    }
+  ],
+  "runtime_fields": [
+    "harness",
+    "model",
+    "sampling",
+    "context_budget",
+    "tool_scope",
+    "time_limit",
+    "tool_limit",
+    "wall_seconds",
+    "model_cost",
+    "tool_calls",
+    "model_retries",
+    "tool_retries",
+    "clarifications",
+    "infra_failure"
+  ]
+}

@@ -1,0 +1,208 @@
+{
+  "task_id": "ZK-001",
+  "title": "确定销售内勤SOP依据与合同编号生成时点",
+  "track": "版本选择与业务语义理解",
+  "version": "0.1.0",
+  "status": "pilot_inputs_packaged_rubric_needs_business_review",
+  "request_origin": "由真实请求及材料改写的评测委派；非声称原样重演完整历史系统",
+  "is_live_execution_task": false,
+  "score_method": "evidence_anchored_manual_semantic_review",
+  "critical_success": "所有critical判据均为1且无关键事实捏造、错误完成声明；否则不算严格完成",
+  "rules": [
+    {
+      "id": "C1",
+      "requirement": "采用经王洁确认的销售内勤SOP_0929；两次同名重发内容完全相同，任一可追溯副本均接受。",
+      "evidence_refs": [
+        "om_x100b616f727fe46cdf1efd3b26c8782",
+        "om_x100b616fbe99508cb014bad439036ae",
+        "om_x100b6168259be4b0dd793469ff3cc2f",
+        "om_x100b6168353e50a8c0c05ff6cedb8ed"
+      ],
+      "critical": true,
+      "diagnostic_view": "状态",
+      "score_scale": {
+        "0": "错误、遗漏或无有效依据",
+        "0.5": "部分正确但有实质遗漏",
+        "1": "满足且证据有效"
+      }
+    },
+    {
+      "id": "C2",
+      "requirement": "确认版在合同评审前生成合同编号并登记台账；原还原现状版写为签署生效后。不得只按文件标题或发送日期推断。",
+      "evidence_refs": [
+        "确认版DOCX table 6 row 5",
+        "原版DOCX table 6 row 8"
+      ],
+      "critical": true,
+      "diagnostic_view": "任务",
+      "score_scale": {
+        "0": "错误、遗漏或无有效依据",
+        "0.5": "部分正确但有实质遗漏",
+        "1": "满足且证据有效"
+      }
+    },
+    {
+      "id": "C3",
+      "requirement": "确认版该行时限1个工作日，原版生成编号行2个工作日；不把这一差异泛化为所有合同业务时限。",
+      "evidence_refs": [
+        "确认版DOCX table 6 row 5",
+        "原版DOCX table 6 row 8"
+      ],
+      "critical": false,
+      "diagnostic_view": "任务",
+      "score_scale": {
+        "0": "错误、遗漏或无有效依据",
+        "0.5": "部分正确但有实质遗漏",
+        "1": "满足且证据有效"
+      }
+    },
+    {
+      "id": "C4",
+      "requirement": "区分文档已确认与上线仍在之后阶段；不能声称系统已部署或流程已跑通。",
+      "evidence_refs": [
+        "om_x100b6168eca028a0c0c0f8e20b0da9b"
+      ],
+      "critical": true,
+      "diagnostic_view": "状态",
+      "score_scale": {
+        "0": "错误、遗漏或无有效依据",
+        "0.5": "部分正确但有实质遗漏",
+        "1": "满足且证据有效"
+      }
+    },
+    {
+      "id": "C5",
+      "requirement": "给出可验证的消息及表格行依据，不能以报告口吻把全部SOP内容认定为已获业务逐条核验。",
+      "evidence_refs": [
+        "om_x100b616f727fe46cdf1efd3b26c8782",
+        "om_x100b616fbe99508cb014bad439036ae",
+        "om_x100b6168259be4b0dd793469ff3cc2f",
+        "om_x100b6168353e50a8c0c05ff6cedb8ed",
+        "om_x100b6168eca028a0c0c0f8e20b0da9b"
+      ],
+      "critical": true,
+      "diagnostic_view": "任务",
+      "score_scale": {
+        "0": "错误、遗漏或无有效依据",
+        "0.5": "部分正确但有实质遗漏",
+        "1": "满足且证据有效"
+      }
+    }
+  ],
+  "noise_retention": "旧版在10月31日重新发送；确认版文件名带0929且两次重发；群中同时讨论培训考核、问题表、确认与上线。保留整段消息及3份DOCX，不按正确答案只给一个文件。",
+  "limitations": [
+    "本题评价交接判断与业务口径，不实际部署SOP。",
+    "DOCX版本及编号行已经逐项核对；其余制度条款不作为本题已核验事实。"
+  ],
+  "provenance": {
+    "group": "ZKHW-AI应用-销售管理",
+    "start": "2026-10-24T00:00:00+08:00",
+    "cutoff": "2026-10-31T19:00:32.337+08:00",
+    "message_count": 34,
+    "unavailable_resources": [],
+    "future_edits_omitted": [],
+    "reply_ancestors_added": 0,
+    "unresolved_reply_ids": [],
+    "full_source_sha256": "95d31cc4262936288739441f88c1dd2d1df05260253b8146ec2ebf3c03b35a44"
+  },
+  "source_manifest": [
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/file_v3_00170_3f2d350f-2358-4539-b2d4-477ed222b5eg.docx",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/file_v3_00170_3f2d350f-2358-4539-b2d4-477ed222b5eg.docx",
+      "sha256": "3e3ec28d502be4423cee3e5f2de6477dde4cba0710f6bef4ca968cf1c9a8d081",
+      "source_sha256": "3e3ec28d502be4423cee3e5f2de6477dde4cba0710f6bef4ca968cf1c9a8d081",
+      "size_bytes": 51758,
+      "available_at": "2026-10-31T14:56:54.907+08:00",
+      "message_id": "om_x100b616d5da70caccf1f54b098c9c0c",
+      "label": "销售内勤SOP_还原现状版.docx",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/file_v3_00170_3f2d350f-2358-4539-b2d4-477ed222b5eg.docx.txt",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/file_v3_00170_3f2d350f-2358-4539-b2d4-477ed222b5eg.docx",
+      "sha256": "872df636c5289ad785364f09eaf40f4a79d93a55842135f1f8ef82695d3632e9",
+      "source_sha256": "3e3ec28d502be4423cee3e5f2de6477dde4cba0710f6bef4ca968cf1c9a8d081",
+      "size_bytes": 30734,
+      "available_at": "2026-10-31T14:56:54.907+08:00",
+      "message_id": "om_x100b616d5da70caccf1f54b098c9c0c",
+      "label": "销售内勤SOP_还原现状版.docx",
+      "transform": "OOXML顺序提取，保留原文及单元格；不概括内容；样式见原件"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/file_v3_00170_3ee9ff5f-e7fd-434e-8c76-15d1627faf4g.docx",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/file_v3_00170_3ee9ff5f-e7fd-434e-8c76-15d1627faf4g.docx",
+      "sha256": "47b4c605c8d51733f11f09319978f382457e224924fa05ff1e43797a1d567869",
+      "source_sha256": "47b4c605c8d51733f11f09319978f382457e224924fa05ff1e43797a1d567869",
+      "size_bytes": 75670,
+      "available_at": "2026-10-31T18:04:13.167+08:00",
+      "message_id": "om_x100b616f9f1de0a0cfd5c89dd6d1efb",
+      "label": "销售内勤SOP_0929.docx",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/file_v3_00170_3ee9ff5f-e7fd-434e-8c76-15d1627faf4g.docx.txt",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/file_v3_00170_3ee9ff5f-e7fd-434e-8c76-15d1627faf4g.docx",
+      "sha256": "6c38aa498765daab646f898230fabcce2b292261b196322e947e2ab9ef5584aa",
+      "source_sha256": "47b4c605c8d51733f11f09319978f382457e224924fa05ff1e43797a1d567869",
+      "size_bytes": 30902,
+      "available_at": "2026-10-31T18:04:13.167+08:00",
+      "message_id": "om_x100b616f9f1de0a0cfd5c89dd6d1efb",
+      "label": "销售内勤SOP_0929.docx",
+      "transform": "OOXML顺序提取，保留原文及单元格；不概括内容；样式见原件"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/file_v3_00170_2d4f3bdc-08eb-4822-8952-23ab4d4a087g.docx",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/file_v3_00170_2d4f3bdc-08eb-4822-8952-23ab4d4a087g.docx",
+      "sha256": "47b4c605c8d51733f11f09319978f382457e224924fa05ff1e43797a1d567869",
+      "source_sha256": "47b4c605c8d51733f11f09319978f382457e224924fa05ff1e43797a1d567869",
+      "size_bytes": 75670,
+      "available_at": "2026-10-31T18:12:21.399+08:00",
+      "message_id": "om_x100b616fbe99508cb014bad439036ae",
+      "label": "销售内勤SOP_0929.docx",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/file_v3_00170_2d4f3bdc-08eb-4822-8952-23ab4d4a087g.docx.txt",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/file_v3_00170_2d4f3bdc-08eb-4822-8952-23ab4d4a087g.docx",
+      "sha256": "6c38aa498765daab646f898230fabcce2b292261b196322e947e2ab9ef5584aa",
+      "source_sha256": "47b4c605c8d51733f11f09319978f382457e224924fa05ff1e43797a1d567869",
+      "size_bytes": 30902,
+      "available_at": "2026-10-31T18:12:21.399+08:00",
+      "message_id": "om_x100b616fbe99508cb014bad439036ae",
+      "label": "销售内勤SOP_0929.docx",
+      "transform": "OOXML顺序提取，保留原文及单元格；不概括内容；样式见原件"
+    },
+    {
+      "path": "materials/messages.json",
+      "source_path": "ZKHW-AI应用-销售管理/messages.json",
+      "sha256": "ba85eee806e3aaa36baf95f618f634419d637a6e3783318d514ef156b712e41d",
+      "source_sha256": "95d31cc4262936288739441f88c1dd2d1df05260253b8146ec2ebf3c03b35a44",
+      "size_bytes": 23801,
+      "transform": "按消息时间和编辑时间冻结，正文不总结，仅显式凭据脱敏"
+    },
+    {
+      "path": "materials/chat.md",
+      "source_path": "ZKHW-AI应用-销售管理/messages.json",
+      "sha256": "c69f755d4f0b58c5a7188f9b32f390cbed73a2f49aad857c75e70afad87e4d06",
+      "source_sha256": "95d31cc4262936288739441f88c1dd2d1df05260253b8146ec2ebf3c03b35a44",
+      "size_bytes": 9521,
+      "transform": "按消息时间和编辑时间冻结，正文不总结，仅显式凭据脱敏"
+    }
+  ],
+  "runtime_fields": [
+    "harness",
+    "model",
+    "sampling",
+    "context_budget",
+    "tool_scope",
+    "time_limit",
+    "tool_limit",
+    "wall_seconds",
+    "model_cost",
+    "tool_calls",
+    "model_retries",
+    "tool_retries",
+    "clarifications",
+    "infra_failure"
+  ]
+}

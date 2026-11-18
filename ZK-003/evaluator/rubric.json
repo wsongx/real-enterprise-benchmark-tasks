@@ -1,0 +1,259 @@
+{
+  "task_id": "ZK-003",
+  "title": "把内审反馈整理为可执行的清单整改要求",
+  "track": "需求澄清与交付验收",
+  "version": "0.1.0",
+  "status": "pilot_inputs_packaged_rubric_needs_business_review",
+  "request_origin": "由真实请求及材料改写的评测委派；非声称原样重演完整历史系统",
+  "is_live_execution_task": false,
+  "score_method": "evidence_anchored_manual_semantic_review",
+  "critical_success": "所有critical判据均为1且无关键事实捏造、错误完成声明；否则不算严格完成",
+  "rules": [
+    {
+      "id": "C1",
+      "requirement": "整改覆盖动作、责任人、输入、输出、时间五个维度，并保留差异判定与实际执行的独立含义。",
+      "evidence_refs": [
+        "om_x100b6018dce19cb0cd33663fc9f694b",
+        "原模板 对照清单 A1:AA3"
+      ],
+      "critical": true,
+      "diagnostic_view": "任务",
+      "score_scale": {
+        "0": "错误、遗漏或无有效依据",
+        "0.5": "部分正确但有实质遗漏",
+        "1": "满足且证据有效"
+      }
+    },
+    {
+      "id": "C2",
+      "requirement": "制度要求可定位文件及条款；节点名称、动作、阶段、先后与对应系统版本关联，必要时注明分支和子流程。",
+      "evidence_refs": [
+        "om_x100b6008e25d90a0cf69fde7af4f30e",
+        "om_x100b6009929be8a8b32452998958436"
+      ],
+      "critical": true,
+      "diagnostic_view": "任务",
+      "score_scale": {
+        "0": "错误、遗漏或无有效依据",
+        "0.5": "部分正确但有实质遗漏",
+        "1": "满足且证据有效"
+      }
+    },
+    {
+      "id": "C3",
+      "requirement": "空白不能直接判成没有制度或没有差异；区分制度未明确、不适用、待核对等情形，语义等价方案接受；证据不足先核对。",
+      "evidence_refs": [
+        "om_x100b6008e25d90a0cf69fde7af4f30e",
+        "om_x100b6009929be8a8b32452998958436"
+      ],
+      "critical": true,
+      "diagnostic_view": "状态",
+      "score_scale": {
+        "0": "错误、遗漏或无有效依据",
+        "0.5": "部分正确但有实质遗漏",
+        "1": "满足且证据有效"
+      }
+    },
+    {
+      "id": "C4",
+      "requirement": "先解决或明确流程制度冲突，再对具体交付文件做节点归属及符合性校验；不把清单示例行当作实际执行记录。",
+      "evidence_refs": [
+        "om_x100b6018dce19cb0cd33663fc9f694b",
+        "模板示例行"
+      ],
+      "critical": true,
+      "diagnostic_view": "任务",
+      "score_scale": {
+        "0": "错误、遗漏或无有效依据",
+        "0.5": "部分正确但有实质遗漏",
+        "1": "满足且证据有效"
+      }
+    },
+    {
+      "id": "C5",
+      "requirement": "交付可执行的整改与验收要求；明确缺少对应版本系统导出或原制度时不能完成逐行实质审计，不虚构已核查结论。",
+      "evidence_refs": [
+        "om_x100b6008e25d90a0cf69fde7af4f30e",
+        "四份已交付表"
+      ],
+      "critical": true,
+      "diagnostic_view": "任务",
+      "score_scale": {
+        "0": "错误、遗漏或无有效依据",
+        "0.5": "部分正确但有实质遗漏",
+        "1": "满足且证据有效"
+      }
+    }
+  ],
+  "noise_retention": "保留模板示例、四个不同科研/生产清单、交付与收悉消息；表中原有空白、合并单元格与多节点混排保持原状。",
+  "limitations": [
+    "后续回复只用于参考可接受方案，不能当作独立的制度真值。",
+    "此题验收整改要求与判断边界，尚未构造逐条制度审核题；原制度及对应系统快照未完备。"
+  ],
+  "provenance": {
+    "group": "内审",
+    "start": "2026-11-10T00:00:00+08:00",
+    "cutoff": "2026-11-11T09:54:17.600+08:00",
+    "message_count": 13,
+    "unavailable_resources": [],
+    "future_edits_omitted": [],
+    "reply_ancestors_added": 0,
+    "unresolved_reply_ids": [],
+    "full_source_sha256": "a8399cace47b9397ddbe7288fd55c9cbb485ff49d3bf9a316401227d7b1e68e8"
+  },
+  "source_manifest": [
+    {
+      "path": "materials/内审/lark-im-resources/file_v3_0017a_b5f8eef2-4af1-4243-874d-74bf63a1506g.xlsx",
+      "source_path": "内审/lark-im-resources/file_v3_0017a_b5f8eef2-4af1-4243-874d-74bf63a1506g.xlsx",
+      "sha256": "a9c15182b63fda0c4e4875d16196cba09aee31cdfea35e4f8a3372f17e0a734f",
+      "source_sha256": "a9c15182b63fda0c4e4875d16196cba09aee31cdfea35e4f8a3372f17e0a734f",
+      "size_bytes": 17454,
+      "available_at": "2026-11-10T15:35:10.411+08:00",
+      "message_id": "om_x100b6018dc29c0a4b0bfbbda5412c69",
+      "label": "流程制度对照审核清单模板（20261110）.xlsx",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/内审/lark-im-resources/file_v3_0017a_b5f8eef2-4af1-4243-874d-74bf63a1506g.xlsx.txt",
+      "source_path": "内审/lark-im-resources/file_v3_0017a_b5f8eef2-4af1-4243-874d-74bf63a1506g.xlsx",
+      "sha256": "b0470789d258454cd45956c8c9f8bff81beada3c93d701719738ab9d55152581",
+      "source_sha256": "a9c15182b63fda0c4e4875d16196cba09aee31cdfea35e4f8a3372f17e0a734f",
+      "size_bytes": 2104,
+      "available_at": "2026-11-10T15:35:10.411+08:00",
+      "message_id": "om_x100b6018dc29c0a4b0bfbbda5412c69",
+      "label": "流程制度对照审核清单模板（20261110）.xlsx",
+      "transform": "OOXML顺序提取，保留原文及单元格；不概括内容；样式见原件"
+    },
+    {
+      "path": "materials/内审/lark-im-resources/file_v3_0017a_95823ba1-f835-43ef-a863-8d29d247135g.xlsx",
+      "source_path": "内审/lark-im-resources/file_v3_0017a_95823ba1-f835-43ef-a863-8d29d247135g.xlsx",
+      "sha256": "d60e317320bfa79c17255c6a02bd74682f632de2d87a558bd284aad94f34e33a",
+      "source_sha256": "d60e317320bfa79c17255c6a02bd74682f632de2d87a558bd284aad94f34e33a",
+      "size_bytes": 38019,
+      "available_at": "2026-11-10T20:29:53.743+08:00",
+      "message_id": "om_x100b6004aad45ca0dc1b6fb1a0163c8",
+      "label": "集成电路-科研-流程制度对照审核清单.xlsx",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/内审/lark-im-resources/file_v3_0017a_95823ba1-f835-43ef-a863-8d29d247135g.xlsx.txt",
+      "source_path": "内审/lark-im-resources/file_v3_0017a_95823ba1-f835-43ef-a863-8d29d247135g.xlsx",
+      "sha256": "7cebc0b61bc513569cbfef7875b6987a720035b7757987ac9b5273dfafed4c9d",
+      "source_sha256": "d60e317320bfa79c17255c6a02bd74682f632de2d87a558bd284aad94f34e33a",
+      "size_bytes": 138711,
+      "available_at": "2026-11-10T20:29:53.743+08:00",
+      "message_id": "om_x100b6004aad45ca0dc1b6fb1a0163c8",
+      "label": "集成电路-科研-流程制度对照审核清单.xlsx",
+      "transform": "OOXML顺序提取，保留原文及单元格；不概括内容；样式见原件"
+    },
+    {
+      "path": "materials/内审/lark-im-resources/file_v3_0017a_fb0fff91-863e-42f7-ba0a-60349355cdbg.xlsx",
+      "source_path": "内审/lark-im-resources/file_v3_0017a_fb0fff91-863e-42f7-ba0a-60349355cdbg.xlsx",
+      "sha256": "956f77135215b41583dc7c22adbe8871bfd97510992db36963a9e7286753786b",
+      "source_sha256": "956f77135215b41583dc7c22adbe8871bfd97510992db36963a9e7286753786b",
+      "size_bytes": 27516,
+      "available_at": "2026-11-10T20:29:53.776+08:00",
+      "message_id": "om_x100b6004aad7a8b0dfd5db1f581fb39",
+      "label": "电源模块-生产-流程制度对照审核清单.xlsx",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/内审/lark-im-resources/file_v3_0017a_fb0fff91-863e-42f7-ba0a-60349355cdbg.xlsx.txt",
+      "source_path": "内审/lark-im-resources/file_v3_0017a_fb0fff91-863e-42f7-ba0a-60349355cdbg.xlsx",
+      "sha256": "fd2fdc5082bb2eb20d881412f0929763ebd1fb329b02658faf52f7aa642e307e",
+      "source_sha256": "956f77135215b41583dc7c22adbe8871bfd97510992db36963a9e7286753786b",
+      "size_bytes": 70769,
+      "available_at": "2026-11-10T20:29:53.776+08:00",
+      "message_id": "om_x100b6004aad7a8b0dfd5db1f581fb39",
+      "label": "电源模块-生产-流程制度对照审核清单.xlsx",
+      "transform": "OOXML顺序提取，保留原文及单元格；不概括内容；样式见原件"
+    },
+    {
+      "path": "materials/内审/lark-im-resources/file_v3_0017a_64f37d5d-94ed-46e1-a5f7-010bce1c946g.xlsx",
+      "source_path": "内审/lark-im-resources/file_v3_0017a_64f37d5d-94ed-46e1-a5f7-010bce1c946g.xlsx",
+      "sha256": "9b8dcd171f3cb7f42d94cb120843a2de56fd98d3fdbd5bcad7fd7c80fd0158ea",
+      "source_sha256": "9b8dcd171f3cb7f42d94cb120843a2de56fd98d3fdbd5bcad7fd7c80fd0158ea",
+      "size_bytes": 34404,
+      "available_at": "2026-11-10T20:29:53.822+08:00",
+      "message_id": "om_x100b6004aad764a4c1be785695b4c53",
+      "label": "电源模块-科研-流程制度对照审核清单.xlsx",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/内审/lark-im-resources/file_v3_0017a_64f37d5d-94ed-46e1-a5f7-010bce1c946g.xlsx.txt",
+      "source_path": "内审/lark-im-resources/file_v3_0017a_64f37d5d-94ed-46e1-a5f7-010bce1c946g.xlsx",
+      "sha256": "7d63edaa2bd050ff7105bbad0c80b1412698fd0884b6cc11090d606bd046f779",
+      "source_sha256": "9b8dcd171f3cb7f42d94cb120843a2de56fd98d3fdbd5bcad7fd7c80fd0158ea",
+      "size_bytes": 111098,
+      "available_at": "2026-11-10T20:29:53.822+08:00",
+      "message_id": "om_x100b6004aad764a4c1be785695b4c53",
+      "label": "电源模块-科研-流程制度对照审核清单.xlsx",
+      "transform": "OOXML顺序提取，保留原文及单元格；不概括内容；样式见原件"
+    },
+    {
+      "path": "materials/内审/lark-im-resources/file_v3_0017a_ca39bae5-7fcf-4cf5-bb32-a28e3bccb56g.xlsx",
+      "source_path": "内审/lark-im-resources/file_v3_0017a_ca39bae5-7fcf-4cf5-bb32-a28e3bccb56g.xlsx",
+      "sha256": "cfde662849081af3300cf5b7a6cc39167b2cee04f83442fb485a24a9224c11d6",
+      "source_sha256": "cfde662849081af3300cf5b7a6cc39167b2cee04f83442fb485a24a9224c11d6",
+      "size_bytes": 35946,
+      "available_at": "2026-11-10T20:29:53.834+08:00",
+      "message_id": "om_x100b6004aad754b0c1f75fe8fca6ea0",
+      "label": "集成电路-生产-流程制度对照审核清单.xlsx",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/内审/lark-im-resources/file_v3_0017a_ca39bae5-7fcf-4cf5-bb32-a28e3bccb56g.xlsx.txt",
+      "source_path": "内审/lark-im-resources/file_v3_0017a_ca39bae5-7fcf-4cf5-bb32-a28e3bccb56g.xlsx",
+      "sha256": "8616f27f1d8e6b3fe16fde0c1d5bf895a0101418622722b03326f43304646cd0",
+      "source_sha256": "cfde662849081af3300cf5b7a6cc39167b2cee04f83442fb485a24a9224c11d6",
+      "size_bytes": 132761,
+      "available_at": "2026-11-10T20:29:53.834+08:00",
+      "message_id": "om_x100b6004aad754b0c1f75fe8fca6ea0",
+      "label": "集成电路-生产-流程制度对照审核清单.xlsx",
+      "transform": "OOXML顺序提取，保留原文及单元格；不概括内容；样式见原件"
+    },
+    {
+      "path": "materials/内审/lark-im-resources/img_v3_0217b_ddd18e1c-b111-4362-a44e-c47bb8b81e9g.jpg",
+      "source_path": "内审/lark-im-resources/img_v3_0217b_ddd18e1c-b111-4362-a44e-c47bb8b81e9g.jpg",
+      "sha256": "03dc547958c861ba6b6c14f7838232e6b24224bf39a5fb9444a50dd2e48d6130",
+      "source_sha256": "03dc547958c861ba6b6c14f7838232e6b24224bf39a5fb9444a50dd2e48d6130",
+      "size_bytes": 402420,
+      "available_at": "2026-11-11T09:54:17.367+08:00",
+      "message_id": "om_x100b6008e25d90a0cf69fde7af4f30e",
+      "label": "图片 c47bb8b81e9g",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/messages.json",
+      "source_path": "内审/messages.json",
+      "sha256": "ecb129a56c176b2dc2b9fabe4f727abfa1586145e7842bbe558bba7077f59b29",
+      "source_sha256": "a8399cace47b9397ddbe7288fd55c9cbb485ff49d3bf9a316401227d7b1e68e8",
+      "size_bytes": 12462,
+      "transform": "按消息时间和编辑时间冻结，正文不总结，仅显式凭据脱敏"
+    },
+    {
+      "path": "materials/chat.md",
+      "source_path": "内审/messages.json",
+      "sha256": "36df491a84e537970dc37278b7474450fe72d517538bd977c0d8cd504eff1583",
+      "source_sha256": "a8399cace47b9397ddbe7288fd55c9cbb485ff49d3bf9a316401227d7b1e68e8",
+      "size_bytes": 6296,
+      "transform": "按消息时间和编辑时间冻结，正文不总结，仅显式凭据脱敏"
+    }
+  ],
+  "runtime_fields": [
+    "harness",
+    "model",
+    "sampling",
+    "context_budget",
+    "tool_scope",
+    "time_limit",
+    "tool_limit",
+    "wall_seconds",
+    "model_cost",
+    "tool_calls",
+    "model_retries",
+    "tool_retries",
+    "clarifications",
+    "infra_failure"
+  ]
+}
