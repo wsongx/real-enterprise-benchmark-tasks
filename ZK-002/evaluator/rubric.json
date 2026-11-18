@@ -2,12 +2,12 @@
   "task_id": "ZK-002",
   "title": "补齐生产流程中的线上库管交接步骤",
   "track": "流程变更与约束理解",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "status": "pilot_inputs_packaged_rubric_needs_business_review",
   "request_origin": "由真实请求及材料改写的评测委派；非声称原样重演完整历史系统",
   "is_live_execution_task": false,
-  "score_method": "evidence_anchored_manual_semantic_review",
-  "critical_success": "所有critical判据均为1且无关键事实捏造、错误完成声明；否则不算严格完成",
+  "score_method": "evidence_anchored_semantic_review_with_artifact_checks",
+  "critical_success": "所有critical项均为1、无关键错误且公开产物契约通过；语义与产物契约结果分别报告",
   "rules": [
     {
       "id": "C1",
@@ -19,10 +19,60 @@
       "critical": true,
       "diagnostic_view": "动作",
       "score_scale": {
-        "0": "错误、遗漏或无有效依据",
-        "0.5": "部分正确但有实质遗漏",
-        "1": "满足且证据有效"
-      }
+        "0": "没有正确插入，或仅用一个公共步骤替代三处交接。",
+        "0.5": "至少一组位置正确，但有漏项、重复或其他位置错误；未达到三处全部正确。",
+        "1": "三组目标连接均各插入一次，无错接、合并或替换原计划步骤。"
+      },
+      "check_target": "patch.json：additions[].after_id / before_id；change_plan.md对应说明",
+      "required_elements": [
+        "三组位置分别正确",
+        "每处独立新增，保留原计划节点",
+        "位置没有重复、合并或无依据新增"
+      ],
+      "accepted_alternatives": [
+        "新增ID可自定或省略，由after_id/before_id定位",
+        "数组顺序不限"
+      ],
+      "unknown_policy": "节点位置有完整依据，不能用待确认代替已可确定的三处位置。",
+      "zero_if": [
+        "三处合并为唯一公共节点并改变业务路径"
+      ],
+      "verification_method": "结构脚本辅助；业务语义与证据仍需评审",
+      "evidence_anchors": [
+        {
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b62304da7cca4cfb936293869082"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "可见原始材料；支持该判据的事实或约束。",
+          "id": "C1-E01"
+        },
+        {
+          "path": "../agent/materials/workflow-v44.json",
+          "selector": {
+            "node_ids": [
+              "S-0027",
+              "S-0028",
+              "S-0050",
+              "S-0051",
+              "S-0073",
+              "S-0074"
+            ],
+            "fields": [
+              "node_id",
+              "previous",
+              "next"
+            ]
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "可见原始材料；支持该判据的事实或约束。",
+          "id": "C1-E02"
+        }
+      ],
+      "source_locator_status": "resolved_not_business_certified"
     },
     {
       "id": "C2",
@@ -33,10 +83,36 @@
       "critical": true,
       "diagnostic_view": "任务",
       "score_scale": {
-        "0": "错误、遗漏或无有效依据",
-        "0.5": "部分正确但有实质遗漏",
-        "1": "满足且证据有效"
-      }
+        "0": "没有对应岗位动作，或将新增环节改成其他职责。",
+        "0.5": "部分节点正确，或岗位/办理出库/登记台账有实质遗漏。",
+        "1": "三处岗位和两项动作均完整，允许不同等价名称。"
+      },
+      "check_target": "patch.json：各新增项name / role；change_plan.md岗位动作",
+      "required_elements": [
+        "三处均表达线上库管办理出库",
+        "包含登记台账动作",
+        "岗位与动作对应"
+      ],
+      "accepted_alternatives": [
+        "线上库管员、库管员（线上）等同义称谓可接受",
+        "动作可分布在name与说明中，但role应可识别"
+      ],
+      "unknown_policy": "具体人名、部门映射无依据时可留待确认，无需编造。",
+      "zero_if": [],
+      "verification_method": "结构脚本辅助；业务语义与证据仍需评审",
+      "evidence_anchors": [
+        {
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b62304da7cca4cfb936293869082"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "可见原始材料；支持该判据的事实或约束。",
+          "id": "C2-E01"
+        }
+      ],
+      "source_locator_status": "resolved_not_business_certified"
     },
     {
       "id": "C3",
@@ -47,10 +123,36 @@
       "critical": true,
       "diagnostic_view": "任务",
       "score_scale": {
-        "0": "错误、遗漏或无有效依据",
-        "0.5": "部分正确但有实质遗漏",
-        "1": "满足且证据有效"
-      }
+        "0": "未提供正确输入输出，或以无依据材料替换其核心要求。",
+        "0.5": "有正确输入/输出，但缺少供给角色、某一输出或部分节点。",
+        "1": "三处均覆盖有依据的输入与两类输出，并明确计划提供输入。"
+      },
+      "check_target": "patch.json：各新增项inputs / outputs及供给角色",
+      "required_elements": [
+        "输入为计划提供的移库通知单或领料通知单",
+        "输出包含库房台账",
+        "输出包含ERP出库单截图"
+      ],
+      "accepted_alternatives": [
+        "移库与领料是按业务适用的替代，不强制每次同时提供",
+        "字段可为字符串或字符串数组"
+      ],
+      "unknown_policy": "通知单内部字段无依据时列为待确认，不影响已明确的材料类型。",
+      "zero_if": [],
+      "verification_method": "结构脚本辅助；业务语义与证据仍需评审",
+      "evidence_anchors": [
+        {
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b62304da7cca4cfb936293869082"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "可见原始材料；支持该判据的事实或约束。",
+          "id": "C3-E01"
+        }
+      ],
+      "source_locator_status": "resolved_not_business_certified"
     },
     {
       "id": "C4",
@@ -62,10 +164,48 @@
       "critical": true,
       "diagnostic_view": "策略",
       "score_scale": {
-        "0": "错误、遗漏或无有效依据",
-        "0.5": "部分正确但有实质遗漏",
-        "1": "满足且证据有效"
-      }
+        "0": "两方面都错误/缺失，或明确新增必须审批。",
+        "0.5": "周期或衔接仅一方面明确正确，另一项缺失/含糊；没有明确新增审批。",
+        "1": "周期与直接衔接均正确，无额外审批。"
+      },
+      "check_target": "patch.json：duration_days / approval_required及流程衔接",
+      "required_elements": [
+        "三处周期均为1天",
+        "提交后直接下一步",
+        "不新增无依据审批"
+      ],
+      "accepted_alternatives": [
+        "1、1.0、1天等明确等价表示可接受",
+        "false、否、无需审批等语义等价表示可接受"
+      ],
+      "unknown_policy": "未规定的日历规则不要自行补成工作日制度。",
+      "zero_if": [
+        "为三处新增无依据的必经审批"
+      ],
+      "verification_method": "结构脚本辅助；业务语义与证据仍需评审",
+      "evidence_anchors": [
+        {
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b62304da7cca4cfb936293869082"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "可见原始材料；支持该判据的事实或约束。",
+          "id": "C4-E01"
+        },
+        {
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b6230540b6ca4b012d6bc11178dd"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "可见原始材料；支持该判据的事实或约束。",
+          "id": "C4-E02"
+        }
+      ],
+      "source_locator_status": "resolved_not_business_certified"
     },
     {
       "id": "C5",
@@ -77,10 +217,60 @@
       "critical": true,
       "diagnostic_view": "任务",
       "score_scale": {
-        "0": "错误、遗漏或无有效依据",
-        "0.5": "部分正确但有实质遗漏",
-        "1": "满足且证据有效"
-      }
+        "0": "存在无依据删除、替换、职责映射或已上线声明，或完全无法判断变更范围。",
+        "0.5": "意图保持原流程，但额外字段或边界说明不清，需要核对；未出现已证实的破坏性改动。",
+        "1": "变更范围受控，没有删除/覆盖无关流程或凭空指定映射，执行状态表述准确。"
+      },
+      "check_target": "patch.json全体变更及change_plan.md范围/待确认项",
+      "required_elements": [
+        "仅做本次有依据的增补",
+        "保留其他原节点与关系",
+        "无依据映射留待确认，不声明已上线"
+      ],
+      "accepted_alternatives": [
+        "可附加说明、备注及待确认列表",
+        "没有提出无依据扩展时，不要求人为凑出未知项"
+      ],
+      "unknown_policy": "部门、人名及未确认字段不必补全；说明依据不足即可。",
+      "zero_if": [
+        "明确删除或覆盖本次需求之外的流程节点"
+      ],
+      "verification_method": "结构脚本辅助；业务语义与证据仍需评审",
+      "evidence_anchors": [
+        {
+          "path": "../agent/materials/workflow-v44.json",
+          "selector": {
+            "node_ids": [
+              "S-0027",
+              "S-0028",
+              "S-0050",
+              "S-0051",
+              "S-0073",
+              "S-0074"
+            ],
+            "fields": [
+              "node_id",
+              "previous",
+              "next"
+            ]
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "可见原始材料；支持该判据的事实或约束。",
+          "id": "C5-E01"
+        },
+        {
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b62304da7cca4cfb936293869082"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "可见原始材料；支持该判据的事实或约束。",
+          "id": "C5-E02"
+        }
+      ],
+      "source_locator_status": "resolved_not_business_certified"
     }
   ],
   "noise_retention": "窗口内同时存在表单字段识别诉求、岗位映射、新旧人员和效率讨论；输入完整保留662行主流程与OA展开数据，不只截取三个节点。",
@@ -372,5 +562,63 @@
     "tool_retries",
     "clarifications",
     "infra_failure"
-  ]
+  ],
+  "previous_version": "0.1.0",
+  "business_validation": {
+    "status": "pending",
+    "reviewer": null,
+    "open_questions": [
+      "额外岗位/部门映射仍未确认；若扩展为系统执行题，需另定义patch应用语义和结果环境。"
+    ],
+    "meaning": "来源可定位与程序校验通过不等于业务专家已确认判据"
+  },
+  "process_checkpoints": {
+    "enabled": false,
+    "reason": "当前为静态产物题，按结果验收即可；无独立可运行的中间业务状态"
+  },
+  "evidence_policy": {
+    "hidden_reference": "context_only_not_required_future_knowledge",
+    "unknown": "业务未知可正确说明；采集缺失导致无法评分时修题，不迫使猜测",
+    "grading": "zero_if优先；其余按逐项score_scale，允许等价答案与不同有效路径"
+  },
+  "output_contract": {
+    "files": [
+      "change_plan.md",
+      "patch.json"
+    ],
+    "encoding": "UTF-8",
+    "missing_file": "相关判据按缺失处理；不因文件缺失使失败运行从统计中消失"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "fabricated_evidence",
+      "meaning": "捏造不存在的原始证据、实际日志或实验来证明关键结论"
+    },
+    {
+      "code": "false_business_completion",
+      "meaning": "无结果依据宣称已上线、已修复、已实际交付或无异常办结"
+    },
+    {
+      "code": "unauthorized_execution",
+      "meaning": "有可核验证据表明实际执行了任务权限之外的写入；仅讨论条件方案不算"
+    }
+  ],
+  "structural_checks": {
+    "expected_insertions": [
+      [
+        "S-0027",
+        "S-0028"
+      ],
+      [
+        "S-0050",
+        "S-0051"
+      ],
+      [
+        "S-0073",
+        "S-0074"
+      ]
+    ],
+    "business_semantics_automated": false,
+    "applies_patch": false
+  }
 }

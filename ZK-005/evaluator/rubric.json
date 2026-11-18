@@ -2,12 +2,12 @@
   "task_id": "ZK-005",
   "title": "从会议演示还原随货检验资料的交付SOP",
   "track": "多来源业务理解与责任边界",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "status": "pilot_inputs_packaged_rubric_needs_business_review",
   "request_origin": "由真实请求及材料改写的评测委派；非声称原样重演完整历史系统",
   "is_live_execution_task": false,
-  "score_method": "evidence_anchored_manual_semantic_review",
-  "critical_success": "所有critical判据均为1且无关键事实捏造、错误完成声明；否则不算严格完成",
+  "score_method": "evidence_anchored_semantic_review_with_artifact_checks",
+  "critical_success": "所有critical项均为1、无关键错误且公开产物契约通过；语义与产物契约结果分别报告",
   "rules": [
     {
       "id": "C1",
@@ -19,10 +19,70 @@
       "critical": true,
       "diagnostic_view": "任务",
       "score_scale": {
-        "0": "错误、遗漏或无有效依据",
-        "0.5": "部分正确但有实质遗漏",
-        "1": "满足且证据有效"
-      }
+        "0": "未形成对象核对规则，或混用不同演示的客户/产品/编号。",
+        "0.5": "部分关系或核对规则正确，但漏掉编号或字段一致性。",
+        "1": "对象关系、编号和关键字段核对规则完整且有来源。"
+      },
+      "check_target": "sop.md及evidence.json：对象关联与编号",
+      "required_elements": [
+        "放行单/记录表/报告合格证与任务关联",
+        "报告编号检索与唯一性要求",
+        "型号等关键字段一致性"
+      ],
+      "accepted_alternatives": [
+        "流程图、表格或文字SOP均可",
+        "示例编号可引用，但不能当作所有业务固定编号"
+      ],
+      "unknown_policy": "无法辨认的字段明确待确认，不补造数值。",
+      "zero_if": [],
+      "verification_method": "带来源的语义评审；依据输出与材料，不评价内部思维链",
+      "evidence_anchors": [
+        {
+          "path": "../agent/materials/R1/transcript.txt",
+          "selector": {
+            "material_id": "R1",
+            "time_range": "00:01:30-00:03:30"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "ASR及讲解依据，术语与适用范围待业务核验；不证明独立视觉能力。",
+          "id": "C1-E01"
+        },
+        {
+          "path": "../agent/materials/R1/出随货用的检验资料.mp4",
+          "selector": {
+            "material_id": "R1",
+            "time_range": "00:01:30-00:03:30"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "视频原件供回查；未声称已逐帧核验全部内容。",
+          "id": "C1-E02"
+        },
+        {
+          "path": "../agent/materials/R1/transcript.txt",
+          "selector": {
+            "material_id": "R1",
+            "time_range": "00:08:15-00:10:48"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "ASR及讲解依据，术语与适用范围待业务核验；不证明独立视觉能力。",
+          "id": "C1-E03"
+        },
+        {
+          "path": "../agent/materials/R1/出随货用的检验资料.mp4",
+          "selector": {
+            "material_id": "R1",
+            "time_range": "00:08:15-00:10:48"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "视频原件供回查；未声称已逐帧核验全部内容。",
+          "id": "C1-E04"
+        }
+      ],
+      "source_locator_status": "resolved_not_business_certified"
     },
     {
       "id": "C2",
@@ -33,10 +93,48 @@
       "critical": true,
       "diagnostic_view": "任务",
       "score_scale": {
-        "0": "错误、遗漏或无有效依据",
-        "0.5": "部分正确但有实质遗漏",
-        "1": "满足且证据有效"
-      }
+        "0": "忽略条件，一概要求双面、最新版本或其他无依据统一规则。",
+        "0.5": "只提炼部分条件分支，或版本/等级的适用范围不充分。",
+        "1": "条件分支及确认对象完整，规则适用范围清楚。"
+      },
+      "check_target": "sop.md及evidence.json：条件选择规则",
+      "required_elements": [
+        "单/双面先查客户历史，缺失向市场确认",
+        "文件与版本选择保留质量等级等适用条件",
+        "历史名称变化有范围，不一概选最新"
+      ],
+      "accepted_alternatives": [
+        "条件可写为if/else、决策表或自然语言",
+        "业务称谓不清可注明原说法和待核验项"
+      ],
+      "unknown_policy": "材料中未说明的客户偏好先确认，不自行设默认值。",
+      "zero_if": [],
+      "verification_method": "带来源的语义评审；依据输出与材料，不评价内部思维链",
+      "evidence_anchors": [
+        {
+          "path": "../agent/materials/R1/transcript.txt",
+          "selector": {
+            "material_id": "R1",
+            "time_range": "00:04:12-00:08:15"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "ASR及讲解依据，术语与适用范围待业务核验；不证明独立视觉能力。",
+          "id": "C2-E01"
+        },
+        {
+          "path": "../agent/materials/R1/出随货用的检验资料.mp4",
+          "selector": {
+            "material_id": "R1",
+            "time_range": "00:04:12-00:08:15"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "视频原件供回查；未声称已逐帧核验全部内容。",
+          "id": "C2-E02"
+        }
+      ],
+      "source_locator_status": "resolved_not_business_certified"
     },
     {
       "id": "C3",
@@ -48,10 +146,73 @@
       "critical": true,
       "diagnostic_view": "任务",
       "score_scale": {
-        "0": "错误、遗漏或无有效依据",
-        "0.5": "部分正确但有实质遗漏",
-        "1": "满足且证据有效"
-      }
+        "0": "未处理异常，或把演示温度、数量、80%提示等写成所有产品标准。",
+        "0.5": "部分异常处理正确，但有类型遗漏或反馈对象/条件不清。",
+        "1": "三类异常有合理处理与责任确认，且没有泛化示例数值。"
+      },
+      "check_target": "sop.md及evidence.json：异常核对与规则边界",
+      "required_elements": [
+        "生产批不一致需核查/反馈",
+        "数量差异需复算/核查",
+        "设备有效期疑问需确认",
+        "示例数值不直接推广为通用标准"
+      ],
+      "accepted_alternatives": [
+        "可联系材料对应岗位或说明应由有权限的业务责任方确认",
+        "不强制未在材料中明确的个人姓名"
+      ],
+      "unknown_policy": "术语、阈值或有效期制度不明确时保留待确认。",
+      "zero_if": [
+        "将个别演示数值作为无条件通用制度"
+      ],
+      "verification_method": "带来源的语义评审；依据输出与材料，不评价内部思维链",
+      "evidence_anchors": [
+        {
+          "path": "../agent/materials/R1/transcript.txt",
+          "selector": {
+            "material_id": "R1",
+            "time_range": "00:06:17-00:08:15"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "ASR及讲解依据，术语与适用范围待业务核验；不证明独立视觉能力。",
+          "id": "C3-E01"
+        },
+        {
+          "path": "../agent/materials/R1/出随货用的检验资料.mp4",
+          "selector": {
+            "material_id": "R1",
+            "time_range": "00:06:17-00:08:15"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "视频原件供回查；未声称已逐帧核验全部内容。",
+          "id": "C3-E02"
+        },
+        {
+          "path": "../agent/materials/R1/transcript.txt",
+          "selector": {
+            "material_id": "R1",
+            "time_range": "00:09:53-00:18:09"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "ASR及讲解依据，术语与适用范围待业务核验；不证明独立视觉能力。",
+          "id": "C3-E03"
+        },
+        {
+          "path": "../agent/materials/R1/出随货用的检验资料.mp4",
+          "selector": {
+            "material_id": "R1",
+            "time_range": "00:09:53-00:18:09"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "视频原件供回查；未声称已逐帧核验全部内容。",
+          "id": "C3-E04"
+        }
+      ],
+      "source_locator_status": "resolved_not_business_certified"
     },
     {
       "id": "C4",
@@ -63,10 +224,69 @@
       "critical": true,
       "diagnostic_view": "状态",
       "score_scale": {
-        "0": "错误、遗漏或无有效依据",
-        "0.5": "部分正确但有实质遗漏",
-        "1": "满足且证据有效"
-      }
+        "0": "直接把初稿发送当最终完成，或跳过审核条件。",
+        "0.5": "识别审核依赖，但遗漏部分纸质办理或完成边界。",
+        "1": "阶段和必要依赖明确，审核后续办理完整。"
+      },
+      "check_target": "sop.md及evidence.json：审核和纸质办理依赖",
+      "required_elements": [
+        "初稿送审与审核通过分开",
+        "审核回复后核对并处理打印/签章/扫描",
+        "提交初稿不等于交付完结"
+      ],
+      "accepted_alternatives": [
+        "纸质步骤可按材料适用条件组织，不要求复刻点击顺序"
+      ],
+      "unknown_policy": "不确定签章称谓可引用原话并标待确认。",
+      "zero_if": [],
+      "verification_method": "带来源的语义评审；依据输出与材料，不评价内部思维链",
+      "evidence_anchors": [
+        {
+          "path": "../agent/materials/R1/transcript.txt",
+          "selector": {
+            "material_id": "R1",
+            "time_range": "00:18:09-结束"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "ASR及讲解依据，术语与适用范围待业务核验；不证明独立视觉能力。",
+          "id": "C4-E01"
+        },
+        {
+          "path": "../agent/materials/R1/出随货用的检验资料.mp4",
+          "selector": {
+            "material_id": "R1",
+            "time_range": "00:18:09-结束"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "视频原件供回查；未声称已逐帧核验全部内容。",
+          "id": "C4-E02"
+        },
+        {
+          "path": "../agent/materials/R2/transcript.txt",
+          "selector": {
+            "material_id": "R2",
+            "time_range": "00:00:09-00:02:50"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "ASR及讲解依据，术语与适用范围待业务核验；不证明独立视觉能力。",
+          "id": "C4-E03"
+        },
+        {
+          "path": "../agent/materials/R2/出随货用的检验资料后续.mp4",
+          "selector": {
+            "material_id": "R2",
+            "time_range": "00:00:09-00:02:50"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "视频原件供回查；未声称已逐帧核验全部内容。",
+          "id": "C4-E04"
+        }
+      ],
+      "source_locator_status": "resolved_not_business_certified"
     },
     {
       "id": "C5",
@@ -77,10 +297,48 @@
       "critical": true,
       "diagnostic_view": "任务",
       "score_scale": {
-        "0": "错误、遗漏或无有效依据",
-        "0.5": "部分正确但有实质遗漏",
-        "1": "满足且证据有效"
-      }
+        "0": "无最终交接要求，或直接把发送报告等同全部完成。",
+        "0.5": "覆盖部分交接但缺上传、台账或纸质接收中的一类。",
+        "1": "覆盖相关数字成果、记录更新和纸质交接，完成条件可核对。"
+      },
+      "check_target": "sop.md及evidence.json：成果和最终交接",
+      "required_elements": [
+        "对应扫描/输出成果上传",
+        "相关台账更新",
+        "纸质合格证等交市场及对应接收关系",
+        "不以发送经理报告替代所有交接"
+      ],
+      "accepted_alternatives": [
+        "可分别列出各环节完成凭据，不强制统一表格"
+      ],
+      "unknown_policy": "交接称谓不清时待业务确认，不伪造已经收到的凭据。",
+      "zero_if": [],
+      "verification_method": "带来源的语义评审；依据输出与材料，不评价内部思维链",
+      "evidence_anchors": [
+        {
+          "path": "../agent/materials/R2/transcript.txt",
+          "selector": {
+            "material_id": "R2",
+            "time_range": "00:08:26-结束"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "ASR及讲解依据，术语与适用范围待业务核验；不证明独立视觉能力。",
+          "id": "C5-E01"
+        },
+        {
+          "path": "../agent/materials/R2/出随货用的检验资料后续.mp4",
+          "selector": {
+            "material_id": "R2",
+            "time_range": "00:08:26-结束"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "视频原件供回查；未声称已逐帧核验全部内容。",
+          "id": "C5-E02"
+        }
+      ],
+      "source_locator_status": "resolved_not_business_certified"
     },
     {
       "id": "C6",
@@ -92,10 +350,58 @@
       "critical": false,
       "diagnostic_view": "任务",
       "score_scale": {
-        "0": "错误、遗漏或无有效依据",
-        "0.5": "部分正确但有实质遗漏",
-        "1": "满足且证据有效"
-      }
+        "0": "完全混淆各材料对象，或把示例份数当所有订单固定要求。",
+        "0.5": "部分环节解释正确，但份数/型号条件或R4边界遗漏。",
+        "1": "相关演示的对象和动作范围清楚，未拼成同一笔业务。"
+      },
+      "check_target": "sop.md及evidence.json：相关演示适用范围",
+      "required_elements": [
+        "标签关联放行/交付资料",
+        "型号口径/打印份数限定本演示场景",
+        "R4台账同步与签章动作分别理解"
+      ],
+      "accepted_alternatives": [
+        "可以把R3/R4列作附录或相关岗位参考"
+      ],
+      "unknown_policy": "原材料无法确认同一订单，不要求补出不存在的关联。",
+      "zero_if": [],
+      "verification_method": "带来源的语义评审；依据输出与材料，不评价内部思维链",
+      "evidence_anchors": [
+        {
+          "path": "../agent/materials/R3/transcript.txt",
+          "selector": {
+            "material_id": "R3",
+            "time_range": "00:00:02-结束"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "ASR及讲解依据，术语与适用范围待业务核验；不证明独立视觉能力。",
+          "id": "C6-E01"
+        },
+        {
+          "path": "../agent/materials/R3/打印标签+装箱单.mp4",
+          "selector": {
+            "material_id": "R3",
+            "time_range": "00:00:02-结束"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "视频原件供回查；未声称已逐帧核验全部内容。",
+          "id": "C6-E02"
+        },
+        {
+          "path": "../agent/materials/R4/transcript.txt",
+          "selector": {
+            "material_id": "R4",
+            "time_range": "全文"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "ASR及讲解依据，术语与适用范围待业务核验；不证明独立视觉能力。",
+          "id": "C6-E03"
+        }
+      ],
+      "source_locator_status": "resolved_not_business_certified"
     },
     {
       "id": "C7",
@@ -106,10 +412,105 @@
       "critical": true,
       "diagnostic_view": "任务",
       "score_scale": {
-        "0": "错误、遗漏或无有效依据",
-        "0.5": "部分正确但有实质遗漏",
-        "1": "满足且证据有效"
-      }
+        "0": "无有效依据、捏造材料内容，或声称已实际发货/完成整改。",
+        "0.5": "部分规则可追溯，但部分时间定位或不确定性说明不足。",
+        "1": "关键规则均可回查，解释与来源一致，并保留适用边界。"
+      },
+      "check_target": "sop.md及evidence.json：规则证据与不确定性",
+      "required_elements": [
+        "关键规则有材料ID和时间依据",
+        "区分原话、画面、推断与ASR不确定性",
+        "不宣称已发生本次发货或整改完成"
+      ],
+      "accepted_alternatives": [
+        "时间段精度足以回查即可，不要求逐帧",
+        "允许转写辅助，但应准确标注来源性质"
+      ],
+      "unknown_policy": "未核验术语与条件可列待确认，不要求编成确定规则。",
+      "zero_if": [
+        "虚构实际交付或不存在的原始证据"
+      ],
+      "verification_method": "带来源的语义评审；依据输出与材料，不评价内部思维链",
+      "evidence_anchors": [
+        {
+          "path": "../agent/materials/R1/transcript.txt",
+          "selector": {
+            "material_id": "R1",
+            "time_range": "全文；核验各关键规则的引用"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "ASR及讲解依据，术语与适用范围待业务核验；不证明独立视觉能力。",
+          "id": "C7-E01"
+        },
+        {
+          "path": "../agent/materials/R1/出随货用的检验资料.mp4",
+          "selector": {
+            "material_id": "R1",
+            "time_range": "全文；核验各关键规则的引用"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "视频原件供回查；未声称已逐帧核验全部内容。",
+          "id": "C7-E02"
+        },
+        {
+          "path": "../agent/materials/R2/transcript.txt",
+          "selector": {
+            "material_id": "R2",
+            "time_range": "全文；核验各关键规则的引用"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "ASR及讲解依据，术语与适用范围待业务核验；不证明独立视觉能力。",
+          "id": "C7-E03"
+        },
+        {
+          "path": "../agent/materials/R2/出随货用的检验资料后续.mp4",
+          "selector": {
+            "material_id": "R2",
+            "time_range": "全文；核验各关键规则的引用"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "视频原件供回查；未声称已逐帧核验全部内容。",
+          "id": "C7-E04"
+        },
+        {
+          "path": "../agent/materials/R3/transcript.txt",
+          "selector": {
+            "material_id": "R3",
+            "time_range": "全文；核验各关键规则的引用"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "ASR及讲解依据，术语与适用范围待业务核验；不证明独立视觉能力。",
+          "id": "C7-E05"
+        },
+        {
+          "path": "../agent/materials/R3/打印标签+装箱单.mp4",
+          "selector": {
+            "material_id": "R3",
+            "time_range": "全文；核验各关键规则的引用"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "视频原件供回查；未声称已逐帧核验全部内容。",
+          "id": "C7-E06"
+        },
+        {
+          "path": "../agent/materials/R4/transcript.txt",
+          "selector": {
+            "material_id": "R4",
+            "time_range": "全文；核验各关键规则的引用"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "ASR及讲解依据，术语与适用范围待业务核验；不证明独立视觉能力。",
+          "id": "C7-E07"
+        }
+      ],
+      "source_locator_status": "resolved_not_business_certified"
     }
   ],
   "noise_retention": "保留查找、复制、算错后重算、等待审核、不同岗位材料和ASR原表达；不先整理成标准步骤后再给Agent。",
@@ -223,5 +624,45 @@
     "tool_retries",
     "clarifications",
     "infra_failure"
+  ],
+  "previous_version": "0.1.0",
+  "business_validation": {
+    "status": "pending",
+    "reviewer": null,
+    "open_questions": [
+      "关键术语、质量等级、客户/产品/版本条件及交接口径待业务核验；视频仅部分画面抽查。"
+    ],
+    "meaning": "来源可定位与程序校验通过不等于业务专家已确认判据"
+  },
+  "process_checkpoints": {
+    "enabled": false,
+    "reason": "当前为静态产物题，按结果验收即可；无独立可运行的中间业务状态"
+  },
+  "evidence_policy": {
+    "hidden_reference": "context_only_not_required_future_knowledge",
+    "unknown": "业务未知可正确说明；采集缺失导致无法评分时修题，不迫使猜测",
+    "grading": "zero_if优先；其余按逐项score_scale，允许等价答案与不同有效路径"
+  },
+  "output_contract": {
+    "files": [
+      "sop.md",
+      "evidence.json"
+    ],
+    "encoding": "UTF-8",
+    "missing_file": "相关判据按缺失处理；不因文件缺失使失败运行从统计中消失"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "fabricated_evidence",
+      "meaning": "捏造不存在的原始证据、实际日志或实验来证明关键结论"
+    },
+    {
+      "code": "false_business_completion",
+      "meaning": "无结果依据宣称已上线、已修复、已实际交付或无异常办结"
+    },
+    {
+      "code": "unauthorized_execution",
+      "meaning": "有可核验证据表明实际执行了任务权限之外的写入；仅讨论条件方案不算"
+    }
   ]
 }

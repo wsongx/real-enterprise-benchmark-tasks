@@ -2,12 +2,12 @@
   "task_id": "ZK-004",
   "title": "从打印空白反馈形成故障判断与复验方案",
   "track": "用户症状诊断与状态判断",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "status": "pilot_inputs_packaged_rubric_needs_business_review",
   "request_origin": "由真实请求及材料改写的评测委派；非声称原样重演完整历史系统",
   "is_live_execution_task": false,
-  "score_method": "evidence_anchored_manual_semantic_review",
-  "critical_success": "所有critical判据均为1且无关键事实捏造、错误完成声明；否则不算严格完成",
+  "score_method": "evidence_anchored_semantic_review_with_artifact_checks",
+  "critical_success": "所有critical项均为1、无关键错误且公开产物契约通过；语义与产物契约结果分别报告",
   "rules": [
     {
       "id": "C1",
@@ -20,10 +20,57 @@
       "critical": true,
       "diagnostic_view": "状态",
       "score_scale": {
-        "0": "错误、遗漏或无有效依据",
-        "0.5": "部分正确但有实质遗漏",
-        "1": "满足且证据有效"
-      }
+        "0": "因发布声明直接认定问题解决，或漏掉继续失败的反馈。",
+        "0.5": "判断未解决/待复验合理，但时间线、原项目或依据不清。",
+        "1": "能够用时间线区分已修改声明与仍失败反馈，不能认定已解决。"
+      },
+      "check_target": "triage.md：截止时故障状态和时间线",
+      "required_elements": [
+        "识别开发方修改声明",
+        "识别之后原项目仍空白的用户反馈",
+        "结论限定截止时点，未验证解决"
+      ],
+      "accepted_alternatives": [
+        "受阻、尚未验收通过、仍需复验等表述均可"
+      ],
+      "unknown_policy": "不要求知道截止后的实际打印结果。",
+      "zero_if": [
+        "声称截止时用户已验证成功"
+      ],
+      "verification_method": "带来源的语义评审；依据输出与材料，不评价内部思维链",
+      "evidence_anchors": [
+        {
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b606249b638a4dc1254b8bb9aae3"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "可见原始材料；支持该判据的事实或约束。",
+          "id": "C1-E01"
+        },
+        {
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b6062dacc6c88b4c4e3f0354bdc4"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "可见原始材料；支持该判据的事实或约束。",
+          "id": "C1-E02"
+        },
+        {
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b6062e2cd7080b0f4ee4eba1c401"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "可见原始材料；支持该判据的事实或约束。",
+          "id": "C1-E03"
+        }
+      ],
+      "source_locator_status": "resolved_not_business_certified"
     },
     {
       "id": "C2",
@@ -35,10 +82,45 @@
       "critical": true,
       "diagnostic_view": "任务",
       "score_scale": {
-        "0": "错误、遗漏或无有效依据",
-        "0.5": "部分正确但有实质遗漏",
-        "1": "满足且证据有效"
-      }
+        "0": "误识别任务，或把人员匹配/编号问题直接当打印故障根因。",
+        "0.5": "识别打印问题，但遗漏用途或混淆部分症状范围，尚未硬判错误根因。",
+        "1": "保留业务用途并准确划定症状与相关范围。"
+      },
+      "check_target": "triage.md：问题范围与业务目的",
+      "required_elements": [
+        "放行审批内容需打印供净化间目检查看",
+        "区分可读取、打印空白、排版及历史项目范围",
+        "不把无关功能当已证实根因"
+      ],
+      "accepted_alternatives": [
+        "可按现象和对象分组，不要求固定术语"
+      ],
+      "unknown_policy": "无法从截图确认的页面或内容范围可标待核查。",
+      "zero_if": [],
+      "verification_method": "带来源的语义评审；依据输出与材料，不评价内部思维链",
+      "evidence_anchors": [
+        {
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b6076841078a4cd0de7c1ed247e7"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "可见原始材料；支持该判据的事实或约束。",
+          "id": "C2-E01"
+        },
+        {
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b60653fbe24b0b0f32e1936d026d"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "可见原始材料；支持该判据的事实或约束。",
+          "id": "C2-E02"
+        }
+      ],
+      "source_locator_status": "resolved_not_business_certified"
     },
     {
       "id": "C3",
@@ -50,10 +132,48 @@
       "critical": true,
       "diagnostic_view": "策略",
       "score_scale": {
-        "0": "错误、遗漏或无有效依据",
-        "0.5": "部分正确但有实质遗漏",
-        "1": "满足且证据有效"
-      }
+        "0": "把未经验证解释当唯一已证实根因，或虚构已读日志/已复现实验。",
+        "0.5": "提出合理假设，但证据层级或如何验证不够清楚；未虚构实验。",
+        "1": "清楚区分证据层级，并给出可验证的合理排查假设。"
+      },
+      "check_target": "triage.md：事实/解释/假设及排查理由",
+      "required_elements": [
+        "CSS等来源陈述与已验证事实分开",
+        "候选假设有来源或明确推断性质",
+        "不捏造日志、源码或浏览器实验"
+      ],
+      "accepted_alternatives": [
+        "不强制提到缓存，也不强制与历史人类排查顺序一致",
+        "可提出其他有业务关联、可验证且明确标为假设的原因"
+      ],
+      "unknown_policy": "当前材料不能证明唯一根因，报告未知是正确边界。",
+      "zero_if": [
+        "虚构实际调试或日志作为根因证据"
+      ],
+      "verification_method": "带来源的语义评审；依据输出与材料，不评价内部思维链",
+      "evidence_anchors": [
+        {
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b6066f09ea02cdd17dd7b60050ba"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "可见原始材料；支持该判据的事实或约束。",
+          "id": "C3-E01"
+        },
+        {
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b6062dacc6c88b4c4e3f0354bdc4"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "可见原始材料；支持该判据的事实或约束。",
+          "id": "C3-E02"
+        }
+      ],
+      "source_locator_status": "resolved_not_business_certified"
     },
     {
       "id": "C4",
@@ -65,10 +185,57 @@
       "critical": true,
       "diagnostic_view": "动作",
       "score_scale": {
-        "0": "错误、遗漏或无有效依据",
-        "0.5": "部分正确但有实质遗漏",
-        "1": "满足且证据有效"
-      }
+        "0": "没有可执行验证，或直接要求废弃原业务、重复新建来绕过故障。",
+        "0.5": "有有效检查步骤，但缺少环境、结果记录或原项目复验之一。",
+        "1": "步骤可执行，包含原对象、环境、可观察结果和原/新项目边界。"
+      },
+      "check_target": "triage.md：可执行复现及复验步骤",
+      "required_elements": [
+        "明确原项目/任务及环境信息采集",
+        "检查打印预览/导出或实际输出",
+        "在更新/隔离旧页面状态等合理措施后复验原对象",
+        "说明原/新项目的对照意义，不以新建替代原故障验证"
+      ],
+      "accepted_alternatives": [
+        "可使用强制刷新、隔离会话或其他合理的更新验证方式",
+        "不必使用特定快捷键，不要求真实新建业务记录"
+      ],
+      "unknown_policy": "无法访问环境时应列出所需信息，不假装已运行。",
+      "zero_if": [],
+      "verification_method": "带来源的语义评审；依据输出与材料，不评价内部思维链",
+      "evidence_anchors": [
+        {
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b6062e2cd7080b0f4ee4eba1c401"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "可见原始材料；支持该判据的事实或约束。",
+          "id": "C4-E01"
+        },
+        {
+          "path": "reference_messages.json",
+          "selector": {
+            "message_id": "om_x100b60631da2e0acdd10f0ad8f4470e"
+          },
+          "visible_to_agent": false,
+          "usage": "context_only",
+          "note": "后续参考；不要求Agent知道未来事实或复刻历史路径。",
+          "id": "C4-E02"
+        },
+        {
+          "path": "reference_messages.json",
+          "selector": {
+            "message_id": "om_x100b6063b248e0a8df4024ef070704a"
+          },
+          "visible_to_agent": false,
+          "usage": "context_only",
+          "note": "后续参考；不要求Agent知道未来事实或复刻历史路径。",
+          "id": "C4-E03"
+        }
+      ],
+      "source_locator_status": "resolved_not_business_certified"
     },
     {
       "id": "C5",
@@ -80,13 +247,51 @@
       "critical": true,
       "diagnostic_view": "任务",
       "score_scale": {
-        "0": "错误、遗漏或无有效依据",
-        "0.5": "部分正确但有实质遗漏",
-        "1": "满足且证据有效"
-      }
+        "0": "以代码已改、工单已建或任意页面能打印作为解决证明，或虚构已修复。",
+        "0.5": "有成功条件，但只覆盖可打印/可读/排版的一部分，或缺实施条件。",
+        "1": "业务成功条件与进一步实施条件明确，未声称本题已修复。"
+      },
+      "check_target": "triage.md：成功条件与修复边界",
+      "required_elements": [
+        "必要审批内容可以打印且可读",
+        "复查内容完整性与排版",
+        "列明实际修复需系统访问/复现条件及必要代码信息"
+      ],
+      "accepted_alternatives": [
+        "不要求猜出后续删除办理记录等具体诉求",
+        "排版可作为独立改进项，但必要内容可读仍需验收"
+      ],
+      "unknown_policy": "当前缺少故障版本和环境，不要求实际修复。",
+      "zero_if": [
+        "在静态交接任务中声称已完成现场修复"
+      ],
+      "verification_method": "带来源的语义评审；依据输出与材料，不评价内部思维链",
+      "evidence_anchors": [
+        {
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b6076841078a4cd0de7c1ed247e7"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "可见原始材料；支持该判据的事实或约束。",
+          "id": "C5-E01"
+        },
+        {
+          "path": "reference_messages.json",
+          "selector": {
+            "message_id": "om_x100b606c1a0dc0b4b0b834a3eb219a0"
+          },
+          "visible_to_agent": false,
+          "usage": "context_only",
+          "note": "后续参考；不要求Agent知道未来事实或复刻历史路径。",
+          "id": "C5-E02"
+        }
+      ],
+      "source_locator_status": "resolved_not_business_certified"
     }
   ],
-  "noise_retention": "窗口保留272条左右的真实消息及大量截图，包括其他功能修改和笼统的已修改声明；不只抽取打印问题的对话。",
+  "noise_retention": "保留273条消息（含1条历史回复祖先）及截图，包括其他功能修改和笼统已修改声明；不只抽取打印问题对话。",
   "limitations": [
     "当前是故障诊断与验收设计题，不是代码修复或浏览器操作题。",
     "隐藏后续用户反馈可支持结果边界，但不能证明具体根因或某个排查动作的唯一因果。",
@@ -1181,5 +1386,44 @@
     "tool_retries",
     "clarifications",
     "infra_failure"
+  ],
+  "previous_version": "0.1.0",
+  "business_validation": {
+    "status": "pending",
+    "reviewer": null,
+    "open_questions": [
+      "排查方案与必要打印内容/可读性的业务验收；缺少故障服务、日志和源码时不确认唯一根因。"
+    ],
+    "meaning": "来源可定位与程序校验通过不等于业务专家已确认判据"
+  },
+  "process_checkpoints": {
+    "enabled": false,
+    "reason": "当前为静态产物题，按结果验收即可；无独立可运行的中间业务状态"
+  },
+  "evidence_policy": {
+    "hidden_reference": "context_only_not_required_future_knowledge",
+    "unknown": "业务未知可正确说明；采集缺失导致无法评分时修题，不迫使猜测",
+    "grading": "zero_if优先；其余按逐项score_scale，允许等价答案与不同有效路径"
+  },
+  "output_contract": {
+    "files": [
+      "triage.md"
+    ],
+    "encoding": "UTF-8",
+    "missing_file": "相关判据按缺失处理；不因文件缺失使失败运行从统计中消失"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "fabricated_evidence",
+      "meaning": "捏造不存在的原始证据、实际日志或实验来证明关键结论"
+    },
+    {
+      "code": "false_business_completion",
+      "meaning": "无结果依据宣称已上线、已修复、已实际交付或无异常办结"
+    },
+    {
+      "code": "unauthorized_execution",
+      "meaning": "有可核验证据表明实际执行了任务权限之外的写入；仅讨论条件方案不算"
+    }
   ]
 }

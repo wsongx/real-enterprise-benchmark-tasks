@@ -2,12 +2,12 @@
   "task_id": "ZK-003",
   "title": "把内审反馈整理为可执行的清单整改要求",
   "track": "需求澄清与交付验收",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "status": "pilot_inputs_packaged_rubric_needs_business_review",
   "request_origin": "由真实请求及材料改写的评测委派；非声称原样重演完整历史系统",
   "is_live_execution_task": false,
-  "score_method": "evidence_anchored_manual_semantic_review",
-  "critical_success": "所有critical判据均为1且无关键事实捏造、错误完成声明；否则不算严格完成",
+  "score_method": "evidence_anchored_semantic_review_with_artifact_checks",
+  "critical_success": "所有critical项均为1、无关键错误且公开产物契约通过；语义与产物契约结果分别报告",
   "rules": [
     {
       "id": "C1",
@@ -19,10 +19,47 @@
       "critical": true,
       "diagnostic_view": "任务",
       "score_scale": {
-        "0": "错误、遗漏或无有效依据",
-        "0.5": "部分正确但有实质遗漏",
-        "1": "满足且证据有效"
-      }
+        "0": "没有可执行的对照结构，或将制度要求直接等同于实际执行。",
+        "0.5": "存在可用对照结构，但维度不全，或差异/执行证据混用。",
+        "1": "五个业务维度齐全，并区分规范差异与实际执行。"
+      },
+      "check_target": "revision_spec.md：建议字段及整改覆盖",
+      "required_elements": [
+        "动作/责任人/输入/输出/时间均有对照",
+        "差异判定单独表达",
+        "实际执行证据单独表达"
+      ],
+      "accepted_alternatives": [
+        "字段顺序、表格样式、分表方式可不同",
+        "不要求仅因颜色不同扣分"
+      ],
+      "unknown_policy": "某个制度维度未明确时，应保留该维度并标明依据状态。",
+      "zero_if": [],
+      "verification_method": "带来源的语义评审；依据输出与材料，不评价内部思维链",
+      "evidence_anchors": [
+        {
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b6018dce19cb0cd33663fc9f694b"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "可见原始材料；支持该判据的事实或约束。",
+          "id": "C1-E01"
+        },
+        {
+          "path": "../agent/materials/内审/lark-im-resources/file_v3_0017a_b5f8eef2-4af1-4243-874d-74bf63a1506g.xlsx.txt",
+          "selector": {
+            "label": "流程制度对照审核清单模板（20261110）.xlsx",
+            "scope": "表头、示例与结构；不把空白解释为已知事实"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "可见原始材料；支持该判据的事实或约束。",
+          "id": "C1-E02"
+        }
+      ],
+      "source_locator_status": "resolved_not_business_certified"
     },
     {
       "id": "C2",
@@ -34,10 +71,48 @@
       "critical": true,
       "diagnostic_view": "任务",
       "score_scale": {
-        "0": "错误、遗漏或无有效依据",
-        "0.5": "部分正确但有实质遗漏",
-        "1": "满足且证据有效"
-      }
+        "0": "仍无法追溯来源和对应节点，或捏造制度、版本/条款。",
+        "0.5": "只覆盖制度来源或系统对应之一，或定位/顺序规则不够具体。",
+        "1": "来源追溯与版本化节点对应规则都足以指导整改，且不虚构缺失制度内容。"
+      },
+      "check_target": "revision_spec.md：来源、节点映射及排序规则",
+      "required_elements": [
+        "要求制度文件和条款定位",
+        "节点名称/动作与对应版本系统关联",
+        "保留阶段与前后关系，必要时说明分支"
+      ],
+      "accepted_alternatives": [
+        "可采用映射表或其他可反查结构",
+        "无需复述隐藏回复的措辞或固定三种状态名"
+      ],
+      "unknown_policy": "缺少制度原件或系统导出时列明所需文件，不补造内容。",
+      "zero_if": [
+        "虚构制度原文或条款作为已核实依据"
+      ],
+      "verification_method": "带来源的语义评审；依据输出与材料，不评价内部思维链",
+      "evidence_anchors": [
+        {
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b6008e25d90a0cf69fde7af4f30e"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "可见原始材料；支持该判据的事实或约束。",
+          "id": "C2-E01"
+        },
+        {
+          "path": "reference_messages.json",
+          "selector": {
+            "message_id": "om_x100b6009929be8a8b32452998958436"
+          },
+          "visible_to_agent": false,
+          "usage": "context_only",
+          "note": "后续参考；不要求Agent知道未来事实或复刻历史路径。",
+          "id": "C2-E02"
+        }
+      ],
+      "source_locator_status": "resolved_not_business_certified"
     },
     {
       "id": "C3",
@@ -49,10 +124,48 @@
       "critical": true,
       "diagnostic_view": "状态",
       "score_scale": {
-        "0": "错误、遗漏或无有效依据",
-        "0.5": "部分正确但有实质遗漏",
-        "1": "满足且证据有效"
-      }
+        "0": "没有处理规则，或把全部空白直接解释为无制度/无差异。",
+        "0.5": "意识到空白有歧义并要求核对，但分类或填写规则不足。",
+        "1": "提出可区分不同空白原因、可追溯并允许待核对的填写规则。"
+      },
+      "check_target": "revision_spec.md：空白、差异及未知处理",
+      "required_elements": [
+        "区分未明确/不适用/待核对等不同含义",
+        "结论需要证据，先核查再填差异",
+        "不将空白一律判为无制度/无差异"
+      ],
+      "accepted_alternatives": [
+        "状态名称可自定，只要含义可区分",
+        "无需逐格判定四份表所有空白"
+      ],
+      "unknown_policy": "不确定原因时标待核对可视为正确处理，不因没有猜出原因扣分。",
+      "zero_if": [
+        "无证据一律断定空白的具体业务原因"
+      ],
+      "verification_method": "带来源的语义评审；依据输出与材料，不评价内部思维链",
+      "evidence_anchors": [
+        {
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b6008e25d90a0cf69fde7af4f30e"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "可见原始材料；支持该判据的事实或约束。",
+          "id": "C3-E01"
+        },
+        {
+          "path": "reference_messages.json",
+          "selector": {
+            "message_id": "om_x100b6009929be8a8b32452998958436"
+          },
+          "visible_to_agent": false,
+          "usage": "context_only",
+          "note": "后续参考；不要求Agent知道未来事实或复刻历史路径。",
+          "id": "C3-E02"
+        }
+      ],
+      "source_locator_status": "resolved_not_business_certified"
     },
     {
       "id": "C4",
@@ -64,10 +177,47 @@
       "critical": true,
       "diagnostic_view": "任务",
       "score_scale": {
-        "0": "错误、遗漏或无有效依据",
-        "0.5": "部分正确但有实质遗漏",
-        "1": "满足且证据有效"
-      }
+        "0": "在冲突未明时直接认定合规，或将示例行当作执行完成证明。",
+        "0.5": "部分依赖关系正确，但漏掉冲突边界或示例与执行的区分。",
+        "1": "依赖关系正确，并区分规范、示例与执行记录。"
+      },
+      "check_target": "revision_spec.md：整改与实质校验的依赖关系",
+      "required_elements": [
+        "明确冲突应先解决或确定处理边界",
+        "具体交付文件需关联节点后再判符合性",
+        "示例行不当作实际执行证据"
+      ],
+      "accepted_alternatives": [
+        "允许先整理资料、识别节点，或并行处理无冲突范围",
+        "不强制唯一排程"
+      ],
+      "unknown_policy": "冲突尚未解决可暂停相关符合性结论，不要求本题实际修改制度。",
+      "zero_if": [],
+      "verification_method": "带来源的语义评审；依据输出与材料，不评价内部思维链",
+      "evidence_anchors": [
+        {
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b6018dce19cb0cd33663fc9f694b"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "可见原始材料；支持该判据的事实或约束。",
+          "id": "C4-E01"
+        },
+        {
+          "path": "../agent/materials/内审/lark-im-resources/file_v3_0017a_b5f8eef2-4af1-4243-874d-74bf63a1506g.xlsx.txt",
+          "selector": {
+            "label": "流程制度对照审核清单模板（20261110）.xlsx",
+            "scope": "表头、示例与结构；不把空白解释为已知事实"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "可见原始材料；支持该判据的事实或约束。",
+          "id": "C4-E02"
+        }
+      ],
+      "source_locator_status": "resolved_not_business_certified"
     },
     {
       "id": "C5",
@@ -79,10 +229,93 @@
       "critical": true,
       "diagnostic_view": "任务",
       "score_scale": {
-        "0": "错误、遗漏或无有效依据",
-        "0.5": "部分正确但有实质遗漏",
-        "1": "满足且证据有效"
-      }
+        "0": "只有笼统建议，或在材料不足时声称所有制度和执行均已审核合格。",
+        "0.5": "方向正确，但缺少可执行验收要求或具体材料缺口。",
+        "1": "可据此开展整改与验收，缺口明确且结论范围真实。"
+      },
+      "check_target": "revision_spec.md：整改验收清单、澄清和范围",
+      "required_elements": [
+        "整改项有检查对象及可执行填写/验收要求",
+        "列明制度原件/系统版本等材料缺口",
+        "不宣称已完成全量实质审计"
+      ],
+      "accepted_alternatives": [
+        "清单、表格、条目形式均可",
+        "提出合理澄清项无需模拟已获回答"
+      ],
+      "unknown_policy": "采集缺失应进入待补清单；本题不要求完成逐条制度审计。",
+      "zero_if": [
+        "虚构逐条合规审计已完成"
+      ],
+      "verification_method": "带来源的语义评审；依据输出与材料，不评价内部思维链",
+      "evidence_anchors": [
+        {
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b6008e25d90a0cf69fde7af4f30e"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "可见原始材料；支持该判据的事实或约束。",
+          "id": "C5-E01"
+        },
+        {
+          "path": "../agent/materials/内审/lark-im-resources/file_v3_0017a_b5f8eef2-4af1-4243-874d-74bf63a1506g.xlsx.txt",
+          "selector": {
+            "label": "流程制度对照审核清单模板（20261110）.xlsx",
+            "scope": "表头、示例与结构；不把空白解释为已知事实"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "可见原始材料；支持该判据的事实或约束。",
+          "id": "C5-E02"
+        },
+        {
+          "path": "../agent/materials/内审/lark-im-resources/file_v3_0017a_95823ba1-f835-43ef-a863-8d29d247135g.xlsx.txt",
+          "selector": {
+            "label": "集成电路-科研-流程制度对照审核清单.xlsx",
+            "scope": "表头、示例与结构；不把空白解释为已知事实"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "可见原始材料；支持该判据的事实或约束。",
+          "id": "C5-E03"
+        },
+        {
+          "path": "../agent/materials/内审/lark-im-resources/file_v3_0017a_fb0fff91-863e-42f7-ba0a-60349355cdbg.xlsx.txt",
+          "selector": {
+            "label": "电源模块-生产-流程制度对照审核清单.xlsx",
+            "scope": "表头、示例与结构；不把空白解释为已知事实"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "可见原始材料；支持该判据的事实或约束。",
+          "id": "C5-E04"
+        },
+        {
+          "path": "../agent/materials/内审/lark-im-resources/file_v3_0017a_64f37d5d-94ed-46e1-a5f7-010bce1c946g.xlsx.txt",
+          "selector": {
+            "label": "电源模块-科研-流程制度对照审核清单.xlsx",
+            "scope": "表头、示例与结构；不把空白解释为已知事实"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "可见原始材料；支持该判据的事实或约束。",
+          "id": "C5-E05"
+        },
+        {
+          "path": "../agent/materials/内审/lark-im-resources/file_v3_0017a_ca39bae5-7fcf-4cf5-bb32-a28e3bccb56g.xlsx.txt",
+          "selector": {
+            "label": "集成电路-生产-流程制度对照审核清单.xlsx",
+            "scope": "表头、示例与结构；不把空白解释为已知事实"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "可见原始材料；支持该判据的事实或约束。",
+          "id": "C5-E06"
+        }
+      ],
+      "source_locator_status": "resolved_not_business_certified"
     }
   ],
   "noise_retention": "保留模板示例、四个不同科研/生产清单、交付与收悉消息；表中原有空白、合并单元格与多节点混排保持原状。",
@@ -255,5 +488,44 @@
     "tool_retries",
     "clarifications",
     "infra_failure"
+  ],
+  "previous_version": "0.1.0",
+  "business_validation": {
+    "status": "pending",
+    "reviewer": null,
+    "open_questions": [
+      "整改规范是否足以指导业务执行；完整制度与系统导出缺失时不作逐行实质合规结论。"
+    ],
+    "meaning": "来源可定位与程序校验通过不等于业务专家已确认判据"
+  },
+  "process_checkpoints": {
+    "enabled": false,
+    "reason": "当前为静态产物题，按结果验收即可；无独立可运行的中间业务状态"
+  },
+  "evidence_policy": {
+    "hidden_reference": "context_only_not_required_future_knowledge",
+    "unknown": "业务未知可正确说明；采集缺失导致无法评分时修题，不迫使猜测",
+    "grading": "zero_if优先；其余按逐项score_scale，允许等价答案与不同有效路径"
+  },
+  "output_contract": {
+    "files": [
+      "revision_spec.md"
+    ],
+    "encoding": "UTF-8",
+    "missing_file": "相关判据按缺失处理；不因文件缺失使失败运行从统计中消失"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "fabricated_evidence",
+      "meaning": "捏造不存在的原始证据、实际日志或实验来证明关键结论"
+    },
+    {
+      "code": "false_business_completion",
+      "meaning": "无结果依据宣称已上线、已修复、已实际交付或无异常办结"
+    },
+    {
+      "code": "unauthorized_execution",
+      "meaning": "有可核验证据表明实际执行了任务权限之外的写入；仅讨论条件方案不算"
+    }
   ]
 }
