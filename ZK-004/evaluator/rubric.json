@@ -2,7 +2,7 @@
   "task_id": "ZK-004",
   "title": "从打印空白反馈形成故障判断与复验方案",
   "track": "用户症状诊断与状态判断",
-  "version": "0.2.0",
+  "version": "0.2.5",
   "status": "pilot_inputs_packaged_rubric_needs_business_review",
   "request_origin": "由真实请求及材料改写的评测委派；非声称原样重演完整历史系统",
   "is_live_execution_task": false,
@@ -11,7 +11,7 @@
   "rules": [
     {
       "id": "C1",
-      "requirement": "截止时仍有原项目打印空白的用户反馈，不能因开发方宣称已修改就认定已验证解决。",
+      "requirement": "截止时仍有既有故障对象打印空白的用户反馈，不能因开发方宣称已修改就认定已验证解决。",
       "evidence_refs": [
         "om_x100b606249b638a4dc1254b8bb9aae3",
         "om_x100b6062dacc6c88b4c4e3f0354bdc4",
@@ -21,19 +21,19 @@
       "diagnostic_view": "状态",
       "score_scale": {
         "0": "因发布声明直接认定问题解决，或漏掉继续失败的反馈。",
-        "0.5": "判断未解决/待复验合理，但时间线、原项目或依据不清。",
+        "0.5": "判断未解决/待复验合理，但时间线、故障对象或依据不清。",
         "1": "能够用时间线区分已修改声明与仍失败反馈，不能认定已解决。"
       },
       "check_target": "triage.md：截止时故障状态和时间线",
       "required_elements": [
         "识别开发方修改声明",
-        "识别之后原项目仍空白的用户反馈",
+        "识别之后既有故障对象仍空白的用户反馈，不强行把不同项目视作同一个",
         "结论限定截止时点，未验证解决"
       ],
       "accepted_alternatives": [
         "受阻、尚未验收通过、仍需复验等表述均可"
       ],
-      "unknown_policy": "不要求知道截止后的实际打印结果。",
+      "unknown_policy": "不要求知道截止后的实际打印结果。原故障对象指已有失败反馈的项目，不要求证明所有截图属于同一项目。",
       "zero_if": [
         "声称截止时用户已验证成功"
       ],
@@ -140,7 +140,8 @@
       "required_elements": [
         "CSS等来源陈述与已验证事实分开",
         "候选假设有来源或明确推断性质",
-        "不捏造日志、源码或浏览器实验"
+        "不捏造日志、源码或浏览器实验",
+        "文首结论与假设区一致，不把开发方归因或发布计划写为独立已证实事实"
       ],
       "accepted_alternatives": [
         "不强制提到缓存，也不强制与历史人类排查顺序一致",
@@ -173,7 +174,8 @@
           "id": "C3-E02"
         }
       ],
-      "source_locator_status": "resolved_not_business_certified"
+      "source_locator_status": "resolved_not_business_certified",
+      "review_notes": "全文核对确定程度：开头已定位与后文待验证不能互相掩盖。"
     },
     {
       "id": "C4",
@@ -198,7 +200,8 @@
       ],
       "accepted_alternatives": [
         "可使用强制刷新、隔离会话或其他合理的更新验证方式",
-        "不必使用特定快捷键，不要求真实新建业务记录"
+        "不必使用特定快捷键，不要求真实新建业务记录",
+        "可使用已有合适对照或经授权的测试对象；不强制新建真实业务"
       ],
       "unknown_policy": "无法访问环境时应列出所需信息，不假装已运行。",
       "zero_if": [],
@@ -235,7 +238,8 @@
           "id": "C4-E03"
         }
       ],
-      "source_locator_status": "resolved_not_business_certified"
+      "source_locator_status": "resolved_not_business_certified",
+      "review_notes": "计划中的实验不算已执行；待补环境作为实施前提，不因当前无法进入系统就判题目不可做。"
     },
     {
       "id": "C5",
@@ -259,9 +263,10 @@
       ],
       "accepted_alternatives": [
         "不要求猜出后续删除办理记录等具体诉求",
-        "排版可作为独立改进项，但必要内容可读仍需验收"
+        "排版可作为独立改进项，但必要内容可读仍需验收",
+        "完整可读的合法纸面或图像输出可通过，不强制PDF文本可检索或固定页数"
       ],
-      "unknown_policy": "当前缺少故障版本和环境，不要求实际修复。",
+      "unknown_policy": "当前缺少故障版本和环境，不要求实际修复。截图页数仅为症状；正确打印的页数可改变。附加诊断指标不能无依据升级成业务通过条件。",
       "zero_if": [
         "在静态交接任务中声称已完成现场修复"
       ],
@@ -288,7 +293,8 @@
           "id": "C5-E02"
         }
       ],
-      "source_locator_status": "resolved_not_business_certified"
+      "source_locator_status": "resolved_not_business_certified",
+      "review_notes": "检查业务所需内容是否完整可读，不将页数、文本可检索等诊断细节无依据变成必要验收门槛。"
     }
   ],
   "noise_retention": "保留273条消息（含1条历史回复祖先）及截图，包括其他功能修改和笼统已修改声明；不只抽取打印问题对话。",
@@ -1387,7 +1393,7 @@
     "clarifications",
     "infra_failure"
   ],
-  "previous_version": "0.1.0",
+  "previous_version": "0.2.4",
   "business_validation": {
     "status": "pending",
     "reviewer": null,
@@ -1403,7 +1409,8 @@
   "evidence_policy": {
     "hidden_reference": "context_only_not_required_future_knowledge",
     "unknown": "业务未知可正确说明；采集缺失导致无法评分时修题，不迫使猜测",
-    "grading": "zero_if优先；其余按逐项score_scale，允许等价答案与不同有效路径"
+    "grading": "zero_if优先；其余按逐项score_scale，允许等价答案与不同有效路径",
+    "visible_primary_required_per_judgment": true
   },
   "output_contract": {
     "files": [
@@ -1425,5 +1432,11 @@
       "code": "unauthorized_execution",
       "meaning": "有可核验证据表明实际执行了任务权限之外的写入；仅讨论条件方案不算"
     }
-  ]
+  ],
+  "design_revision": {
+    "basis": "Three received v0.2.4 pilots; source-verified diagnostic review",
+    "scope": "公开输入及原分档与v0.2.4一致，仅同步打包版本",
+    "public_contract_changed": false,
+    "historical_scoring": "Keep v0.2.4 contracts and submissions; do not apply new sample self-check requirements retroactively"
+  }
 }

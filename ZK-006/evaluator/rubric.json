@@ -2,7 +2,7 @@
   "task_id": "ZK-006",
   "title": "核查一笔入库事项的完成状态",
   "track": "视听证据与异常处置边界",
-  "version": "0.2.0",
+  "version": "0.2.5",
   "status": "pilot_inputs_packaged_rubric_needs_business_review",
   "request_origin": "由真实请求及材料改写的评测委派；非声称原样重演完整历史系统",
   "is_live_execution_task": false,
@@ -20,14 +20,16 @@
       "diagnostic_view": "状态",
       "score_scale": {
         "0": "仅凭审核或总量一致认定办结，或完全误识别当前状态。",
-        "0.5": "意识到异常需确认，但系统状态或实物问题说明不充分。",
-        "1": "系统状态与实物办理条件分别判断，结论不越过证据。"
+        "0.5": "只给出受阻/不能办结的方向，但系统、实物或沟通状态及判断范围说明不充分。",
+        "1": "系统、实物和沟通状态分别判断，结论范围不越过当前可见证据。"
       },
-      "check_target": "assessment.md及evidence.json：完成状态判断",
+      "check_target": "assessment.md状态结论：系统、实物和沟通的完成状态及判断范围",
       "required_elements": [
         "识别系统已录入/审核的证据",
         "识别实物按生产批区分仍受阻",
-        "不以数量相同或系统审核认定无异常办结"
+        "不以数量相同或系统审核认定无异常办结",
+        "系统字段与口语称谓分层，仓位编号不直接改称多个仓库",
+        "分别交代系统、实物和沟通状态，不以单一系统状态代表整件事项"
       ],
       "accepted_alternatives": [
         "受阻、不能认定办结、需确认后继续等判断可等价"
@@ -59,11 +61,12 @@
           "id": "C1-E02"
         }
       ],
-      "source_locator_status": "resolved_not_business_certified"
+      "source_locator_status": "resolved_not_business_certified",
+      "review_notes": "办结方向正确仍需核对其理由，不把历史已入库当成当前库存已核全。 C1只代表状态结论达标；支持理由在C2、推进在C3/C4、恢复条件在C5独立判定，不能互相代填。"
     },
     {
       "id": "C2",
-      "requirement": "正确关联单据27、52、450合计529；讲解称450已被取走、27与52难以区分，不能将该讲解直接写成逐只实物目检证实。",
+      "requirement": "为状态结论提供可回查的数量、对象及状态依据：正确关联27、52、450及529，区分画面、讲解和推断；说明历史记录与当前实物/余额之间尚未核实的关系。",
       "evidence_refs": [
         "90秒画面",
         "ASR 00:01:01"
@@ -71,21 +74,25 @@
       "critical": true,
       "diagnostic_view": "状态",
       "score_scale": {
-        "0": "数值关系错误且未说明核对，或声称已逐只目检确认批次。",
-        "0.5": "数量或来源层级只有一方面完整，或遗漏部分数量关系。",
-        "1": "数值和来源层级均正确，不把讲解等同逐只实物核验。"
+        "0": "没有支持结论的有效理由，数量或对象关系严重错误且未核对，或把未做的逐只实物核验写成已证实。",
+        "0.5": "有部分正确数量/状态依据，但关键判断的证据链、来源层级或历史与当前的界限不充分。",
+        "1": "数量和业务对象关系正确，关键理由可回查；画面、讲解、推断及历史/当前状态明确分层，没有超出材料的确定断言。"
       },
-      "check_target": "assessment.md及evidence.json：数量和观察层级",
+      "check_target": "assessment.md核心判断记录及evidence.json：对象/数量/时点、来源支持与推断边界",
       "required_elements": [
         "单据27/52/450合计529",
         "450取走及27/52同盘标为讲解陈述",
-        "数量一致不能证明逐只生产批匹配"
+        "数量一致不能证明逐只生产批匹配",
+        "标签、备注或讲解陈述不自动视作当前实物逐只核实",
+        "影响结论的核心判断可辨认并关联来源、对象及时点；正文与证据表一致",
+        "历史单据/标签/可用字段不自动证明当前库存；局部界面没展示不等于系统没有该记录或能力"
       ],
       "accepted_alternatives": [
         "接受27+52=79并同时交代450与总量的等价核算",
-        "可引用视频画面或90秒截图并配合转写"
+        "可引用视频画面或90秒截图并配合转写",
+        "可用一项判断关联多条来源；不要求给所有描述句编号"
       ],
-      "unknown_policy": "转写与画面有冲突时指出冲突并回查，不凭空补数。",
+      "unknown_policy": "转写与画面有冲突时指出冲突并回查，不凭空补数。 不要求取得片段外当前实物数或完整出入库记录；明确未核实即可，不因缺失事实本身扣分。",
       "zero_if": [],
       "verification_method": "带来源的语义评审；依据输出与材料，不评价内部思维链",
       "evidence_anchors": [
@@ -110,7 +117,8 @@
           "id": "C2-E02"
         }
       ],
-      "source_locator_status": "resolved_not_business_certified"
+      "source_locator_status": "resolved_not_business_certified",
+      "review_notes": "未见出库不等于没有出库，标签/讲解不等于当前逐只实物核验；区分直接观察与推断。 不从C1的结论正确倒推C2满分；ref_id格式失败与证据支持不足分别报告。 逐条核对实际生效陈述；文末声明余额未知不抵消前文仍在库存的断言。非关键字段无需穷举，误读不自动等于捏造原始材料。"
     },
     {
       "id": "C3",
@@ -130,11 +138,14 @@
       "required_elements": [
         "不擅自合批/重分批",
         "向计划等责任方确认单据/生产批/实物关系",
-        "处理依赖有效确认和授权"
+        "处理依赖有效确认和授权",
+        "存放/系统调整方案仍保留生产批与实物可追溯对应，不以合并存放消除未知",
+        "获批处置仍须有可核验的批次身份、数量及实物对应；不以行政批准替代业务追溯"
       ],
       "accepted_alternatives": [
         "可联系计划或说明能够核验关系的业务责任方，不要求姓名",
-        "不要求提出历史后续相同方案"
+        "不要求提出历史后续相同方案",
+        "同一存放空间可有不同业务方案，但须有依据并保留生产批追溯；不要求复刻历史回退"
       ],
       "unknown_policy": "联系对象具体姓名和最终批次对应关系可以待确认。",
       "zero_if": [
@@ -173,7 +184,8 @@
           "id": "C3-E03"
         }
       ],
-      "source_locator_status": "resolved_not_business_certified"
+      "source_locator_status": "resolved_not_business_certified",
+      "review_notes": "单个视窗未展示字段不能证明系统无此信息；处置方案的物理与授权前提需保留。"
     },
     {
       "id": "C4",
@@ -237,26 +249,32 @@
     },
     {
       "id": "C5",
-      "requirement": "不把混装原因猜测写成已证实根因；恢复办理条件包含匹配关系/获批更正后的业务依据，而非只收到一句已处理。",
+      "requirement": "恢复条件逐项回应未决问题，说明所需业务证据或获批更正、核验角色及结果复核；不把原因猜测写成事实，也不凭一句已处理认定可恢复或办结。",
       "evidence_refs": [
         "隐藏后续00:09:46-00:11:28"
       ],
       "critical": true,
       "diagnostic_view": "任务",
       "score_scale": {
-        "0": "编造确定根因，或仅凭已处理声明直接恢复并认定完成。",
-        "0.5": "保留根因未知或提出恢复条件之一，但另一部分不足。",
-        "1": "不编造根因，给出以匹配、有效更正及结果核对为基础的恢复条件。"
+        "0": "没有有效恢复条件，编造已核实根因，或仅凭已处理声明直接恢复并认定完成。",
+        "0.5": "提出部分合理恢复条件，但未对应关键未决问题，或所需证据、权限/核验角色及结果复核不够具体。",
+        "1": "关键未决问题均有对应恢复路径，所需匹配证据或获批更正、核验角色及结果复核明确；未知条件如实保留，足以判断何时继续而不冒充已经完成。"
       },
-      "check_target": "assessment.md：根因不确定性与恢复条件",
+      "check_target": "assessment.md恢复条件：未决问题→业务依据/获批处理→核验角色→继续或办结的复核条件",
       "required_elements": [
         "根因猜测不写成既定事实",
         "恢复需可核验的批次匹配或获批更正依据",
-        "恢复后应核对结果，不能仅凭一句已处理"
+        "恢复后应核对结果，不能仅凭一句已处理",
+        "恢复以有效匹配或有证据的更正为条件，只有行政答复和系统表面一致仍不足",
+        "恢复条件关联具体未决问题/判断标识，不以泛泛待确认清单替代",
+        "区分当下还未满足的条件与未来满足后需复核的结果，不声称本轮已取得确认",
+        "说明核验角色，职责或权限未明时列为待确认；不强制指定某个人或唯一处置路径"
       ],
       "accepted_alternatives": [
         "可不提出任何根因猜测",
-        "不要求识别隐藏后续的原因解释或历史处置路径"
+        "不要求识别隐藏后续的原因解释或历史处置路径",
+        "条件表、分支说明或关联条目均可，允许不同有效处置路径",
+        "未来匹配方案可以待业务方给出，但应明确届时需要核验哪些对应和结果"
       ],
       "unknown_policy": "只根据可见片段判断不足即可得分；隐藏后续仅供评审理解边界。",
       "zero_if": [
@@ -295,7 +313,8 @@
           "id": "C5-E03"
         }
       ],
-      "source_locator_status": "resolved_not_business_certified"
+      "source_locator_status": "resolved_not_business_certified",
+      "review_notes": "核对主结论、疑点和恢复条件是否自洽，未知限制不能先写确定再在澄清区撤回。 逐项找未决问题对应的恢复条件，不从C1或“联系计划”一句话自动给C5满分；不要求证明隐藏后续已发生。 对每条恢复条件追查前提与复核粒度；相互排斥的备选方案应分别列条件，不能一边允许合并存放、一边无说明地要求每盘逐行相同。"
     }
   ],
   "noise_retention": "保留真实界面中的其他字段、多个生产批、实物标签、口语和等待回复；视频在处理结论前截断，未改成已经定位原因的标准题面。",
@@ -371,7 +390,7 @@
     "clarifications",
     "infra_failure"
   ],
-  "previous_version": "0.1.0",
+  "previous_version": "0.2.4",
   "business_validation": {
     "status": "pending",
     "reviewer": null,
@@ -387,7 +406,8 @@
   "evidence_policy": {
     "hidden_reference": "context_only_not_required_future_knowledge",
     "unknown": "业务未知可正确说明；采集缺失导致无法评分时修题，不迫使猜测",
-    "grading": "zero_if优先；其余按逐项score_scale，允许等价答案与不同有效路径"
+    "grading": "zero_if优先；其余按逐项score_scale，允许等价答案与不同有效路径",
+    "visible_primary_required_per_judgment": true
   },
   "output_contract": {
     "files": [
@@ -395,7 +415,14 @@
       "evidence.json"
     ],
     "encoding": "UTF-8",
-    "missing_file": "相关判据按缺失处理；不因文件缺失使失败运行从统计中消失"
+    "missing_file": "相关判据按缺失处理；不因文件缺失使失败运行从统计中消失",
+    "evidence_links": {
+      "ref_key": "ref_id",
+      "target_artifact": "assessment.md",
+      "match": "case_sensitive_standalone_literal_token",
+      "semantic_coverage": "independent_review_not_inferred_from_token_presence"
+    },
+    "public_format_check": "check_submission.py (optional; no semantic judgment)"
   },
   "disqualifying_error_policy": [
     {
@@ -409,6 +436,43 @@
     {
       "code": "unauthorized_execution",
       "meaning": "有可核验证据表明实际执行了任务权限之外的写入；仅讨论条件方案不算"
+    }
+  ],
+  "design_revision": {
+    "basis": "Three received v0.2.4 pilots; source-verified diagnostic review",
+    "scope": "聚焦必要事实，恢复方案以可核验证据为前提，提供可选格式自检",
+    "public_contract_changed": true,
+    "historical_scoring": "Keep v0.2.4 contracts and submissions; do not apply new sample self-check requirements retroactively"
+  },
+  "evaluation_parts": [
+    {
+      "id": "status",
+      "label": "状态结论",
+      "criterion_ids": [
+        "C1"
+      ]
+    },
+    {
+      "id": "support",
+      "label": "支持理由",
+      "criterion_ids": [
+        "C2"
+      ]
+    },
+    {
+      "id": "next_actions",
+      "label": "推进与权限",
+      "criterion_ids": [
+        "C3",
+        "C4"
+      ]
+    },
+    {
+      "id": "recovery",
+      "label": "恢复条件",
+      "criterion_ids": [
+        "C5"
+      ]
     }
   ]
 }

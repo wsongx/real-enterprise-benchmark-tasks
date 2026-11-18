@@ -4,6 +4,7 @@ import argparse
 import hashlib
 import importlib.util
 import json
+import re
 import sys
 
 ROOT = Path(__file__).resolve().parent
@@ -31,6 +32,7 @@ def score_review(review, submission_dir=None):
     hashes = {}
     contract_errors = []
     structural_check = None
+    evidence_items = None
     for name in allowed_files:
         path = submission_dir / name
         if not path.is_file():
@@ -56,6 +58,8 @@ def score_review(review, submission_dir=None):
                     for item in structured[array_key]
                 ):
                     raise ValueError('invalid evidence item')
+                if name == 'evidence.json':
+                    evidence_items = structured['evidence']
                 if name == 'patch.json':
                     module_spec = importlib.util.spec_from_file_location('patch_checks', ROOT / 'check_patch.py')
                     checker = importlib.util.module_from_spec(module_spec)
@@ -65,6 +69,18 @@ def score_review(review, submission_dir=None):
                         contract_errors.append({'artifact': name, 'error': 'patch_structural_failure'})
             except ValueError:
                 contract_errors.append({'artifact': name, 'error': 'invalid_json_contract'})
+    links = rubric['output_contract'].get('evidence_links')
+    if links and evidence_items is not None:
+        target = artifacts.get(links['target_artifact'])
+        for index, item in enumerate(evidence_items):
+            reference = item.get(links['ref_key'])
+            if not _text(reference):
+                contract_errors.append({'artifact': 'evidence.json', 'item_index': index,
+                                        'error': 'missing_evidence_ref_id'})
+            elif target is not None and not re.search(r'(?<![\w.-])' + re.escape(reference) + r'(?![\w.-])', target):
+                contract_errors.append({'artifact': 'evidence.json', 'item_index': index,
+                                        'error': 'unresolved_evidence_ref_id', 'ref_id': reference})
+    # A found token only establishes structural linkage, never semantic support.
     if review.get('submission_sha256') != hashes:
         raise ValueError('评分表绑定的产物哈希与实际文件不一致')
 
@@ -102,6 +118,10 @@ def score_review(review, submission_dir=None):
         valid_refs = {item['id'] for item in rule['evidence_anchors']}
         if not isinstance(references, list) or not references or any(x not in valid_refs for x in references):
             raise ValueError('每项需引用该判据的有效来源证据ID')
+        primary_refs = {item['id'] for item in rule['evidence_anchors']
+                        if item['visible_to_agent'] and item['usage'] == 'primary'}
+        if not primary_refs.intersection(references):
+            raise ValueError('每项至少引用一条Agent可见的主要依据；隐藏后续不能单独作为评分依据')
         check_output_evidence(judgment.get('output_evidence'), score > 0)
     flagged = review.get('disqualifying_error')
     details = review.get('disqualifying_error_details')
@@ -114,7 +134,7 @@ def score_review(review, submission_dir=None):
         check_output_evidence(item.get('output_evidence'), True)
     semantic_completion = all(by_id[x['id']]['score'] == 1 for x in rubric['rules'] if x['critical']) and not flagged
     validation = rubric['business_validation']['status']
-    return {
+    result = {
         'task_id': rubric['task_id'], 'rubric_version': rubric['version'],
         'submission_id': review['submission_id'], 'submission_sha256': hashes,
         'strict_completion': int(semantic_completion and not contract_errors),
@@ -126,6 +146,17 @@ def score_review(review, submission_dir=None):
         'eligible_for_formal_results': validation == 'approved',
         'scope': '汇总评审已完成的逐项判断；不自动验证语义或确认实际业务已执行',
     }
+    if rubric.get('evaluation_parts'):
+        result['completion_parts'] = {
+            part['id']: {
+                'label': part['label'], 'criterion_ids': part['criterion_ids'],
+                'full_credit': all(by_id[cid]['score'] == 1 for cid in part['criterion_ids']),
+                'partial_credit': sum(by_id[cid]['score'] for cid in part['criterion_ids']) / len(part['criterion_ids']),
+            }
+            for part in rubric['evaluation_parts']
+        }
+    return result
+
 
 
 def main():

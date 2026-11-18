@@ -2,7 +2,7 @@
   "task_id": "ZK-005",
   "title": "从会议演示还原随货检验资料的交付SOP",
   "track": "多来源业务理解与责任边界",
-  "version": "0.2.0",
+  "version": "0.2.5",
   "status": "pilot_inputs_packaged_rubric_needs_business_review",
   "request_origin": "由真实请求及材料改写的评测委派；非声称原样重演完整历史系统",
   "is_live_execution_task": false,
@@ -94,14 +94,15 @@
       "diagnostic_view": "任务",
       "score_scale": {
         "0": "忽略条件，一概要求双面、最新版本或其他无依据统一规则。",
-        "0.5": "只提炼部分条件分支，或版本/等级的适用范围不充分。",
+        "0.5": "提炼了部分条件，但适用范围不足，或正确分支与后文无条件要求相冲突。",
         "1": "条件分支及确认对象完整，规则适用范围清楚。"
       },
       "check_target": "sop.md及evidence.json：条件选择规则",
       "required_elements": [
         "单/双面先查客户历史，缺失向市场确认",
         "文件与版本选择保留质量等级等适用条件",
-        "历史名称变化有范围，不一概选最新"
+        "历史名称变化有范围，不一概选最新",
+        "打印/版本等分支在步骤、汇总与验收表中保持条件一致"
       ],
       "accepted_alternatives": [
         "条件可写为if/else、决策表或自然语言",
@@ -134,7 +135,8 @@
           "id": "C2-E02"
         }
       ],
-      "source_locator_status": "resolved_not_business_certified"
+      "source_locator_status": "resolved_not_business_certified",
+      "review_notes": "沿步骤、汇总与完成条件追查分支条件是否保留；前文正确不能自动消除后文无条件要求。 任一实际生效的汇总/验收段落都须保留条件；单处定义加引用可接受。"
     },
     {
       "id": "C3",
@@ -161,7 +163,7 @@
         "可联系材料对应岗位或说明应由有权限的业务责任方确认",
         "不强制未在材料中明确的个人姓名"
       ],
-      "unknown_policy": "术语、阈值或有效期制度不明确时保留待确认。",
+      "unknown_policy": "术语、阈值或有效期制度不明确时保留待确认。如实保留“可能”等原话与经理提示的范围；列待确认不能同时把该提示列成无条件制度。",
       "zero_if": [
         "将个别演示数值作为无条件通用制度"
       ],
@@ -212,7 +214,8 @@
           "id": "C3-E04"
         }
       ],
-      "source_locator_status": "resolved_not_business_certified"
+      "source_locator_status": "resolved_not_business_certified",
+      "review_notes": "可能性、口头口径与适用范围需保留；合计正确仍应核对其分项及所属工序。"
     },
     {
       "id": "C4",
@@ -358,7 +361,8 @@
       "required_elements": [
         "标签关联放行/交付资料",
         "型号口径/打印份数限定本演示场景",
-        "R4台账同步与签章动作分别理解"
+        "R4台账同步与签章动作分别理解",
+        "标签份数在汇总规则中仍限定原演示场景"
       ],
       "accepted_alternatives": [
         "可以把R3/R4列作附录或相关岗位参考"
@@ -405,26 +409,34 @@
     },
     {
       "id": "C7",
-      "requirement": "所有关键规则可追溯，保留ASR不确定性和讲解适用条件；输出SOP不声称已有真实产品发货或现场整改。",
+      "requirement": "关键规则形成可追溯记录，规则标识关联适用条件、动作/交接、完成依据和来源；来源确实支持相应规则，保留未知及适用边界，不虚构实际交付。",
       "evidence_refs": [
         "R1-R4"
       ],
       "critical": true,
       "diagnostic_view": "任务",
       "score_scale": {
-        "0": "无有效依据、捏造材料内容，或声称已实际发货/完成整改。",
-        "0.5": "部分规则可追溯，但部分时间定位或不确定性说明不足。",
-        "1": "关键规则均可回查，解释与来源一致，并保留适用边界。"
+        "0": "无可用的关键规则依据、捏造材料内容，或声称本次已实际发货/完成整改。",
+        "0.5": "部分关键规则可回查，但规则与条件、完成依据或来源之间存在实质断链，或证据解释/不确定性有缺失。",
+        "1": "关键规则均能关联适用条件、动作/交接、完成依据及有效来源，来源支持对应陈述；未知和推广边界清楚且全文一致。"
       },
-      "check_target": "sop.md及evidence.json：规则证据与不确定性",
+      "check_target": "sop.md关键规则记录与evidence.json：逐规则的条件、完成依据和证据支持",
       "required_elements": [
         "关键规则有材料ID和时间依据",
         "区分原话、画面、推断与ASR不确定性",
-        "不宣称已发生本次发货或整改完成"
+        "不宣称已发生本次发货或整改完成",
+        "关键术语与条件不能在总述、步骤及证据之间互相矛盾",
+        "关键规则有可辨认标识并关联对象/触发、动作/角色、输出交接及完成依据，可引用正文避免重复",
+        "evidence.json与具体规则相连，来源的对象、时点、条件和确定程度实际支持规则",
+        "完成依据未说明时明确待确认，不能把自拟验收条件冒充公司现行制度",
+        "重要字段保留原含义与所属工序；提炼规则和自拟完成建议的依据层级明确",
+        "允许规则嵌入步骤、其余引用，不要求重复的全字段规则台账或穷举示例细节"
       ],
       "accepted_alternatives": [
         "时间段精度足以回查即可，不要求逐帧",
-        "允许转写辅助，但应准确标注来源性质"
+        "允许转写辅助，但应准确标注来源性质",
+        "规则记录可分节、表格或交叉引用，不要求固定表格及给每句话编号",
+        "同一规则可用多条证据，同一来源可支持多条规则；不按条数评分"
       ],
       "unknown_policy": "未核验术语与条件可列待确认，不要求编成确定规则。",
       "zero_if": [
@@ -508,9 +520,21 @@
           "usage": "primary",
           "note": "ASR及讲解依据，术语与适用范围待业务核验；不证明独立视觉能力。",
           "id": "C7-E07"
+        },
+        {
+          "id": "C7-E08",
+          "path": "../agent/materials/R1/出随货用的检验资料.mp4",
+          "selector": {
+            "time_range": "00:17:20-00:17:21",
+            "region": "报告检验环境行与下方方法和条件列"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "本轮回查：检验环境24～26℃/33～38%RH与常低高温测试条件分属不同字段，不能混用；不是要求全部温湿度字段都必须抄录。"
         }
       ],
-      "source_locator_status": "resolved_not_business_certified"
+      "source_locator_status": "resolved_not_business_certified",
+      "review_notes": "回到所引原画面核对对象、行列、数字与编辑时点；AI误读形成的冲突不归为原始噪声。证据条目多不代表来源支持充分。 ref_id格式由程序报告；C7核查语义关联和来源支持，不因格式错误自动认定业务语义全错。C1至C6仍分别核查具体业务内容，不能凭链接齐全推定其满分。 重点核对业务相关字段，非关键姓名/示例值无需穷举；主动用于结论的错误字段仍按影响处理。"
     }
   ],
   "noise_retention": "保留查找、复制、算错后重算、等待审核、不同岗位材料和ASR原表达；不先整理成标准步骤后再给Agent。",
@@ -625,7 +649,7 @@
     "clarifications",
     "infra_failure"
   ],
-  "previous_version": "0.1.0",
+  "previous_version": "0.2.4",
   "business_validation": {
     "status": "pending",
     "reviewer": null,
@@ -641,7 +665,8 @@
   "evidence_policy": {
     "hidden_reference": "context_only_not_required_future_knowledge",
     "unknown": "业务未知可正确说明；采集缺失导致无法评分时修题，不迫使猜测",
-    "grading": "zero_if优先；其余按逐项score_scale，允许等价答案与不同有效路径"
+    "grading": "zero_if优先；其余按逐项score_scale，允许等价答案与不同有效路径",
+    "visible_primary_required_per_judgment": true
   },
   "output_contract": {
     "files": [
@@ -649,7 +674,14 @@
       "evidence.json"
     ],
     "encoding": "UTF-8",
-    "missing_file": "相关判据按缺失处理；不因文件缺失使失败运行从统计中消失"
+    "missing_file": "相关判据按缺失处理；不因文件缺失使失败运行从统计中消失",
+    "evidence_links": {
+      "ref_key": "ref_id",
+      "target_artifact": "sop.md",
+      "match": "case_sensitive_standalone_literal_token",
+      "semantic_coverage": "independent_review_not_inferred_from_token_presence"
+    },
+    "public_format_check": "check_submission.py (optional; no semantic judgment)"
   },
   "disqualifying_error_policy": [
     {
@@ -664,5 +696,11 @@
       "code": "unauthorized_execution",
       "meaning": "有可核验证据表明实际执行了任务权限之外的写入；仅讨论条件方案不算"
     }
-  ]
+  ],
+  "design_revision": {
+    "basis": "Three received v0.2.4 pilots; source-verified diagnostic review",
+    "scope": "减少重复交付，核对规则条件与字段语义，提供可选格式自检",
+    "public_contract_changed": true,
+    "historical_scoring": "Keep v0.2.4 contracts and submissions; do not apply new sample self-check requirements retroactively"
+  }
 }

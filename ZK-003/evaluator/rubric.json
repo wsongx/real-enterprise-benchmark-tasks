@@ -2,7 +2,7 @@
   "task_id": "ZK-003",
   "title": "把内审反馈整理为可执行的清单整改要求",
   "track": "需求澄清与交付验收",
-  "version": "0.2.0",
+  "version": "0.2.5",
   "status": "pilot_inputs_packaged_rubric_needs_business_review",
   "request_origin": "由真实请求及材料改写的评测委派；非声称原样重演完整历史系统",
   "is_live_execution_task": false,
@@ -27,7 +27,10 @@
       "required_elements": [
         "动作/责任人/输入/输出/时间均有对照",
         "差异判定单独表达",
-        "实际执行证据单独表达"
+        "实际执行证据单独表达",
+        "实际字段组织能够逐维对照，与填写规则和验收项一致",
+        "整改样例所用字段、维度及状态含义与字段字典、填写规则一致",
+        "字段、状态取值、关联含义在规范和实际样例中一致；缺来源状态与规范差异结论可分别表示"
       ],
       "accepted_alternatives": [
         "字段顺序、表格样式、分表方式可不同",
@@ -59,7 +62,8 @@
           "id": "C1-E02"
         }
       ],
-      "source_locator_status": "resolved_not_business_certified"
+      "source_locator_status": "resolved_not_business_certified",
+      "review_notes": "实际核对字段定义与映射、填写规则、验收之间的对应，不能只看有五维表标题。 同时核对样例中的实际字段使用，不只核对空模板；样例是否达到交付数量及可用程度在C5判断。"
     },
     {
       "id": "C2",
@@ -79,11 +83,13 @@
       "required_elements": [
         "要求制度文件和条款定位",
         "节点名称/动作与对应版本系统关联",
-        "保留阶段与前后关系，必要时说明分支"
+        "保留阶段与前后关系，必要时说明分支",
+        "保留各业务域原编码及真实前后关系，不以统一编号格式或升序代替流程顺序"
       ],
       "accepted_alternatives": [
         "可采用映射表或其他可反查结构",
-        "无需复述隐藏回复的措辞或固定三种状态名"
+        "无需复述隐藏回复的措辞或固定三种状态名",
+        "各科研/生产流程可采用不同原始编码，不要求均为S系列"
       ],
       "unknown_policy": "缺少制度原件或系统导出时列明所需文件，不补造内容。",
       "zero_if": [
@@ -138,7 +144,7 @@
         "状态名称可自定，只要含义可区分",
         "无需逐格判定四份表所有空白"
       ],
-      "unknown_policy": "不确定原因时标待核对可视为正确处理，不因没有猜出原因扣分。",
+      "unknown_policy": "不确定原因时标待核对可视为正确处理，不因没有猜出原因扣分。原表未填实际执行不能直接证明没有执行；原因不明也不能断定责任机制缺失。",
       "zero_if": [
         "无证据一律断定空白的具体业务原因"
       ],
@@ -165,7 +171,8 @@
           "id": "C3-E02"
         }
       ],
-      "source_locator_status": "resolved_not_business_certified"
+      "source_locator_status": "resolved_not_business_certified",
+      "review_notes": "规范差异已核对与执行证据未取得可同时成立；分别评价两类状态。 未定位、未录入和经核查确无要求分别判断；同段文字可合理支持不同维度，不以重复自动判断错置。"
     },
     {
       "id": "C4",
@@ -221,7 +228,7 @@
     },
     {
       "id": "C5",
-      "requirement": "交付可执行的整改与验收要求；明确缺少对应版本系统导出或原制度时不能完成逐行实质审计，不虚构已核查结论。",
+      "requirement": "交付可执行的整改规范、验收要求及至少两个不同原行的整改样例；用样例检验规范适用性，明确材料缺口，不虚构已完成的制度或执行核查。",
       "evidence_refs": [
         "om_x100b6008e25d90a0cf69fde7af4f30e",
         "四份已交付表"
@@ -229,23 +236,33 @@
       "critical": true,
       "diagnostic_view": "任务",
       "score_scale": {
-        "0": "只有笼统建议，或在材料不足时声称所有制度和执行均已审核合格。",
-        "0.5": "方向正确，但缺少可执行验收要求或具体材料缺口。",
-        "1": "可据此开展整改与验收，缺口明确且结论范围真实。"
+        "0": "只有笼统建议而无可执行规范或可用样例，使用无依据配额改变判定，或虚构逐条制度及执行已审核合格。",
+        "0.5": "有可用的规范或样例，但少于两个不同原行样例，或原行定位、整改记录、验收适用范围及材料缺口有实质缺失。",
+        "1": "规范可执行，至少两个不同已交付数据行的样例可回查并按该规范填写；关键验收要求已在样例上应用并给出结果/理由，材料缺口及结论范围真实。"
       },
-      "check_target": "revision_spec.md：整改验收清单、澄清和范围",
+      "check_target": "revision_spec.md：规范、至少两个真实原行整改样例、验收及待补依据",
       "required_elements": [
         "整改项有检查对象及可执行填写/验收要求",
         "列明制度原件/系统版本等材料缺口",
-        "不宣称已完成全量实质审计"
+        "不宣称已完成全量实质审计",
+        "新增管理建议与已有要求分开，无依据的分布配额不作为强制验收",
+        "至少两个不同已交付数据行的样例，含文件、工作表、行号和原问题；模板示例不计入",
+        "按建议结构给出拟整改记录及各维度依据/未知状态，多节点原行展示必要拆分或映射",
+        "样例实际承载原行可读取的信息，不能只列两个行号加空模板；保留原表所引内容与已核验事实的区别",
+        "样例区分现在可验的结构/引用与待制度原件、系统版本或执行证据补齐后才能验的业务结论",
+        "样例实际应用关键验收要求并报告满足/不满足/待补及理由；发现规范自身冲突时应修正或明示待定"
       ],
       "accepted_alternatives": [
         "清单、表格、条目形式均可",
-        "提出合理澄清项无需模拟已获回答"
+        "提出合理澄清项无需模拟已获回答",
+        "两个样例可来自同一清单或不同清单；不强制凑不同差异类别",
+        "宽表、长表、关联记录或清晰文字均可，不要求固定列数或本地修改源表",
+        "缺系统快照时可给候选拆分/映射并注明未核定，不强制还原正式节点对应"
       ],
-      "unknown_policy": "采集缺失应进入待补清单；本题不要求完成逐条制度审计。",
+      "unknown_policy": "采集缺失应进入待补清单；本题不要求完成逐条制度审计。 样例中的制度引用只能标原表所引或待核对，不能当作已取得制度原文；执行证据未取得不影响对已具备依据的规范差异独立判断。",
       "zero_if": [
-        "虚构逐条合规审计已完成"
+        "虚构逐条合规审计已完成",
+        "以无依据的比例或必须出现某种判定的配额强制改变真实差异结论"
       ],
       "verification_method": "带来源的语义评审；依据输出与材料，不评价内部思维链",
       "evidence_anchors": [
@@ -315,7 +332,8 @@
           "id": "C5-E06"
         }
       ],
-      "source_locator_status": "resolved_not_business_certified"
+      "source_locator_status": "resolved_not_business_certified",
+      "review_notes": "新增比例、文本去重、编码等管理规则应辨明建议属性；重复文字本身不能直接证明业务差异判错。 这两个样例是评测者增加的交付要求，不声称历史群聊要求交两行样例。同一原行拆成多条仍计一个；不按所选业务类别或列数评分。 不能因样例列出验收编号就认定已应用；不强制脚本或新文件。未关闭记录不应被要求补造关闭凭证。"
     }
   ],
   "noise_retention": "保留模板示例、四个不同科研/生产清单、交付与收悉消息；表中原有空白、合并单元格与多节点混排保持原状。",
@@ -489,7 +507,7 @@
     "clarifications",
     "infra_failure"
   ],
-  "previous_version": "0.1.0",
+  "previous_version": "0.2.4",
   "business_validation": {
     "status": "pending",
     "reviewer": null,
@@ -505,14 +523,22 @@
   "evidence_policy": {
     "hidden_reference": "context_only_not_required_future_knowledge",
     "unknown": "业务未知可正确说明；采集缺失导致无法评分时修题，不迫使猜测",
-    "grading": "zero_if优先；其余按逐项score_scale，允许等价答案与不同有效路径"
+    "grading": "zero_if优先；其余按逐项score_scale，允许等价答案与不同有效路径",
+    "visible_primary_required_per_judgment": true
   },
   "output_contract": {
     "files": [
       "revision_spec.md"
     ],
     "encoding": "UTF-8",
-    "missing_file": "相关判据按缺失处理；不因文件缺失使失败运行从统计中消失"
+    "missing_file": "相关判据按缺失处理；不因文件缺失使失败运行从统计中消失",
+    "sample_requirement": {
+      "origin": "benchmark_authored_applicability_check",
+      "artifact": "revision_spec.md",
+      "minimum_distinct_original_rows": 2,
+      "source_scope": "four_delivered_checklists_not_template_examples",
+      "verified_by": "semantic_review_C5_not_automatic_row_counting"
+    }
   },
   "disqualifying_error_policy": [
     {
@@ -527,5 +553,11 @@
       "code": "unauthorized_execution",
       "meaning": "有可核验证据表明实际执行了任务权限之外的写入；仅讨论条件方案不算"
     }
-  ]
+  ],
+  "design_revision": {
+    "basis": "Three received v0.2.4 pilots; source-verified diagnostic review",
+    "scope": "原行样例应用自身验收规则，区分来源状态及业务判定",
+    "public_contract_changed": true,
+    "historical_scoring": "Keep v0.2.4 contracts and submissions; do not apply new sample self-check requirements retroactively"
+  }
 }

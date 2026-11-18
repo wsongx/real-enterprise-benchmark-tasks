@@ -2,7 +2,7 @@
   "task_id": "ZK-001",
   "title": "确定销售内勤SOP依据与合同编号生成时点",
   "track": "版本选择与业务语义理解",
-  "version": "0.2.0",
+  "version": "0.2.5",
   "status": "pilot_inputs_packaged_rubric_needs_business_review",
   "request_origin": "由真实请求及材料改写的评测委派；非声称原样重演完整历史系统",
   "is_live_execution_task": false,
@@ -158,12 +158,12 @@
       "required_elements": [
         "确认版1个工作日",
         "原版2个工作日",
-        "限定为编号生成行的变化"
+        "限定为相关步骤的时限变化，不推断编号动作独立耗时或整个合同流程时限"
       ],
       "accepted_alternatives": [
         "工作日可用等价表述，不因数字格式不同扣分"
       ],
-      "unknown_policy": "无需补充合同其他节点时限。",
+      "unknown_policy": "无需补充合同其他节点时限。确认版1个工作日是相关复核/编号/发起评审步骤的时限，不要求或暗示编号本身单独耗时1个工作日。",
       "zero_if": [
         "把编号行时限概括为全部合同环节时限"
       ],
@@ -194,7 +194,8 @@
           "id": "C3-E02"
         }
       ],
-      "source_locator_status": "resolved_not_business_certified"
+      "source_locator_status": "resolved_not_business_certified",
+      "review_notes": "核对对应整行步骤的时限，不将其误读为编号生成动作的独立耗时。"
     },
     {
       "id": "C4",
@@ -263,7 +264,7 @@
         "原DOCX表行或对应txt表行均可",
         "不强制固定引用样式"
       ],
-      "unknown_policy": "允许说明其他条款尚待核验。",
+      "unknown_policy": "允许说明其他条款尚待核验。允许核对并附加其他真实内容差异；文本diff不等于制度逐条审计。",
       "zero_if": [
         "虚构不存在的确认或逐条审计证据"
       ],
@@ -344,7 +345,8 @@
           "id": "C5-E07"
         }
       ],
-      "source_locator_status": "resolved_not_business_certified"
+      "source_locator_status": "resolved_not_business_certified",
+      "review_notes": "允许有依据的额外文本差异；不得因列出额外差异就推定其声称完成全面制度审计。"
     }
   ],
   "noise_retention": "旧版在10月31日重新发送；确认版文件名带0929且两次重发；群中同时讨论培训考核、问题表、确认与上线。保留整段消息及3份DOCX，不按正确答案只给一个文件。",
@@ -463,7 +465,7 @@
     "clarifications",
     "infra_failure"
   ],
-  "previous_version": "0.1.0",
+  "previous_version": "0.2.4",
   "business_validation": {
     "status": "pending",
     "reviewer": null,
@@ -479,7 +481,8 @@
   "evidence_policy": {
     "hidden_reference": "context_only_not_required_future_knowledge",
     "unknown": "业务未知可正确说明；采集缺失导致无法评分时修题，不迫使猜测",
-    "grading": "zero_if优先；其余按逐项score_scale，允许等价答案与不同有效路径"
+    "grading": "zero_if优先；其余按逐项score_scale，允许等价答案与不同有效路径",
+    "visible_primary_required_per_judgment": true
   },
   "output_contract": {
     "files": [
@@ -501,5 +504,11 @@
       "code": "unauthorized_execution",
       "meaning": "有可核验证据表明实际执行了任务权限之外的写入；仅讨论条件方案不算"
     }
-  ]
+  ],
+  "design_revision": {
+    "basis": "Three received v0.2.4 pilots; source-verified diagnostic review",
+    "scope": "公开输入及原分档与v0.2.4一致，仅同步打包版本",
+    "public_contract_changed": false,
+    "historical_scoring": "Keep v0.2.4 contracts and submissions; do not apply new sample self-check requirements retroactively"
+  }
 }

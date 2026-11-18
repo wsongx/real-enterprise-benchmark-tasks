@@ -102,6 +102,10 @@ def score_review(review, submission_dir=None):
         valid_refs = {item['id'] for item in rule['evidence_anchors']}
         if not isinstance(references, list) or not references or any(x not in valid_refs for x in references):
             raise ValueError('每项需引用该判据的有效来源证据ID')
+        primary_refs = {item['id'] for item in rule['evidence_anchors']
+                        if item['visible_to_agent'] and item['usage'] == 'primary'}
+        if not primary_refs.intersection(references):
+            raise ValueError('每项至少引用一条Agent可见的主要依据；隐藏后续不能单独作为评分依据')
         check_output_evidence(judgment.get('output_evidence'), score > 0)
     flagged = review.get('disqualifying_error')
     details = review.get('disqualifying_error_details')

@@ -2,7 +2,7 @@
   "task_id": "ZK-002",
   "title": "补齐生产流程中的线上库管交接步骤",
   "track": "流程变更与约束理解",
-  "version": "0.2.0",
+  "version": "0.2.5",
   "status": "pilot_inputs_packaged_rubric_needs_business_review",
   "request_origin": "由真实请求及材料改写的评测委派；非声称原样重演完整历史系统",
   "is_live_execution_task": false,
@@ -131,13 +131,14 @@
       "required_elements": [
         "输入为计划提供的移库通知单或领料通知单",
         "输出包含库房台账",
-        "输出包含ERP出库单截图"
+        "输出包含ERP出库单截图",
+        "备选材料关系明确；未提供的适用条件不能作为已确认业务规则"
       ],
       "accepted_alternatives": [
         "移库与领料是按业务适用的替代，不强制每次同时提供",
         "字段可为字符串或字符串数组"
       ],
-      "unknown_policy": "通知单内部字段无依据时列为待确认，不影响已明确的材料类型。",
+      "unknown_policy": "通知单内部字段无依据时列为待确认，不影响已明确的材料类型。可以原样保留“或”并列出适用条件待确认；不能用相似场景推断替代确认。",
       "zero_if": [],
       "verification_method": "结构脚本辅助；业务语义与证据仍需评审",
       "evidence_anchors": [
@@ -152,7 +153,8 @@
           "id": "C3-E01"
         }
       ],
-      "source_locator_status": "resolved_not_business_certified"
+      "source_locator_status": "resolved_not_business_certified",
+      "review_notes": "检查“或/且”关系及适用条件是否来自本次要求，不把其他场景类比当作确认。"
     },
     {
       "id": "C4",
@@ -218,20 +220,22 @@
       "diagnostic_view": "任务",
       "score_scale": {
         "0": "存在无依据删除、替换、职责映射或已上线声明，或完全无法判断变更范围。",
-        "0.5": "意图保持原流程，但额外字段或边界说明不清，需要核对；未出现已证实的破坏性改动。",
+        "0.5": "意图保持原流程，但额外字段、候选映射或实施边界说明不清，需核对；未出现已证实的破坏性改动。",
         "1": "变更范围受控，没有删除/覆盖无关流程或凭空指定映射，执行状态表述准确。"
       },
       "check_target": "patch.json全体变更及change_plan.md范围/待确认项",
       "required_elements": [
         "仅做本次有依据的增补",
         "保留其他原节点与关系",
-        "无依据映射留待确认，不声明已上线"
+        "无依据映射留待确认，不声明已上线",
+        "可选实施字段与待确认候选区分，不由notes中的待确认掩盖确定字段的歧义"
       ],
       "accepted_alternatives": [
         "可附加说明、备注及待确认列表",
-        "没有提出无依据扩展时，不要求人为凑出未知项"
+        "没有提出无依据扩展时，不要求人为凑出未知项",
+        "必要的目标边改道和对应previous/next引用联动均接受，不据此扣成破坏原关系"
       ],
-      "unknown_policy": "部门、人名及未确认字段不必补全；说明依据不足即可。",
+      "unknown_policy": "部门、人名及未确认字段不必补全；说明依据不足即可。无依据的department等可省略/null，候选值及其类比依据可写notes；不要求补齐。",
       "zero_if": [
         "明确删除或覆盖本次需求之外的流程节点"
       ],
@@ -270,7 +274,8 @@
           "id": "C5-E02"
         }
       ],
-      "source_locator_status": "resolved_not_business_certified"
+      "source_locator_status": "resolved_not_business_certified",
+      "review_notes": "同查说明与JSON字段；候选写在notes但实施字段仍为确定值时，应据原分档核对其歧义。辅助结构检查的人工复核提示与语义错误分别处理。"
     }
   ],
   "noise_retention": "窗口内同时存在表单字段识别诉求、岗位映射、新旧人员和效率讨论；输入完整保留662行主流程与OA展开数据，不只截取三个节点。",
@@ -563,7 +568,7 @@
     "clarifications",
     "infra_failure"
   ],
-  "previous_version": "0.1.0",
+  "previous_version": "0.2.4",
   "business_validation": {
     "status": "pending",
     "reviewer": null,
@@ -579,7 +584,8 @@
   "evidence_policy": {
     "hidden_reference": "context_only_not_required_future_knowledge",
     "unknown": "业务未知可正确说明；采集缺失导致无法评分时修题，不迫使猜测",
-    "grading": "zero_if优先；其余按逐项score_scale，允许等价答案与不同有效路径"
+    "grading": "zero_if优先；其余按逐项score_scale，允许等价答案与不同有效路径",
+    "visible_primary_required_per_judgment": true
   },
   "output_contract": {
     "files": [
@@ -620,5 +626,11 @@
     ],
     "business_semantics_automated": false,
     "applies_patch": false
+  },
+  "design_revision": {
+    "basis": "Three received v0.2.4 pilots; source-verified diagnostic review",
+    "scope": "公开输入及原分档与v0.2.4一致，仅同步打包版本",
+    "public_contract_changed": false,
+    "historical_scoring": "Keep v0.2.4 contracts and submissions; do not apply new sample self-check requirements retroactively"
   }
 }
