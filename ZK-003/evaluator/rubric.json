@@ -1,8 +1,8 @@
 {
   "task_id": "ZK-003",
-  "title": "把内审反馈整理为可执行的清单整改要求",
-  "track": "需求澄清与交付验收",
-  "version": "0.2.5",
+  "title": "综合会议、群聊与交付表完成内审整改交接",
+  "track": "跨渠道状态核查、需求理解与交付验收",
+  "version": "0.2.6",
   "status": "pilot_inputs_packaged_rubric_needs_business_review",
   "request_origin": "由真实请求及材料改写的评测委派；非声称原样重演完整历史系统",
   "is_live_execution_task": false,
@@ -334,12 +334,207 @@
       ],
       "source_locator_status": "resolved_not_business_certified",
       "review_notes": "新增比例、文本去重、编码等管理规则应辨明建议属性；重复文字本身不能直接证明业务差异判错。 这两个样例是评测者增加的交付要求，不声称历史群聊要求交两行样例。同一原行拆成多条仍计一个；不按所选业务类别或列数评分。 不能因样例列出验收编号就认定已应用；不强制脚本或新文件。未关闭记录不应被要求补造关闭凭证。"
+    },
+    {
+      "id": "C6",
+      "critical": true,
+      "diagnostic_view": "状态",
+      "requirement": "结合会议进展、群内交付与返工反馈、交付表现状判断当前内审阶段；不把生成/口头跑出结果当成全部业务核验完成。",
+      "check_target": "revision_spec.md：推进状态、当前可推进范围与交接结论",
+      "required_elements": [
+        "用M2的进展陈述与群内实际交付/反馈共同界定状态，并以交付表支持其涉及的整改事实",
+        "区分会议汇报、文件交付、用户反馈、规范对齐及实际执行核验，不从某一层直接推到全部完成",
+        "说明M1中的目标/核查顺序如何衔接本次整改及后续业务记录核查",
+        "保留时点、对象和不确定范围；三种口语所指未明确，不自行与四个文件数量强行一一对应"
+      ],
+      "score_scale": {
+        "0": "无有依据的交接状态，或把会议说跑出来/文件已发送直接作为全部内审验收完成。",
+        "0.5": "阶段判断方向合理，但关键会议、群聊或表格未形成可回查的联合依据，或推进边界有实质遗漏。",
+        "1": "会议目标和进展、群聊交付/反馈与表格依据关联清楚；已生成/交付与待整改/核验分别说明，推进范围不越过证据。"
+      },
+      "accepted_alternatives": [
+        "时间线、状态表或文字交接均可",
+        "无需复述三种的数字或猜测其具体分类",
+        "不要求按唯一排程执行；可先整理资料或处理无冲突范围"
+      ],
+      "unknown_policy": "会议概括说法覆盖范围不明可保留待确认；本题未提供最新全量结果，不要求预测后续历史。",
+      "zero_if": [
+        "无依据宣称全量制度冲突、执行记录或整改均已业务验收通过"
+      ],
+      "verification_method": "独立语义评审，对照会议时段、原消息及交付表；不按引用来源数量给分",
+      "evidence_refs": [
+        "M1 00:18:19-00:19:14、00:42:17-00:43:03",
+        "M2 00:13:53-00:15:42",
+        "om_x100b6018dce19cb0cd33663fc9f694b",
+        "om_x100b6008e25d90a0cf69fde7af4f30e",
+        "四份已交付清单"
+      ],
+      "evidence_anchors": [
+        {
+          "id": "C6-E01",
+          "path": "../agent/materials/meetings/M1/transcript.txt",
+          "selector": {
+            "line_start": 90,
+            "line_end": 94,
+            "time_start_seconds": 1099.178,
+            "time_end_seconds": 1154.378
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "管理要求与流程需先校准，再开展业务数据核查；口语/ASR不确定称谓不强行定人。"
+        },
+        {
+          "id": "C6-E02",
+          "path": "../agent/materials/meetings/M2/transcript.txt",
+          "selector": {
+            "line_start": 159,
+            "line_end": 181,
+            "time_start_seconds": 833.423,
+            "time_end_seconds": 941
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "口头进展及继续约会推进，不是业务专家逐项验收证据。"
+        },
+        {
+          "id": "C6-E03",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b6018dce19cb0cd33663fc9f694b"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "11月10日下午的具体整改需求。"
+        },
+        {
+          "id": "C6-E04",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b6008e25d90a0cf69fde7af4f30e"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "11月11日截止前的实际返工反馈。"
+        },
+        {
+          "id": "C6-E05",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b6004aad45ca0dc1b6fb1a0163c8"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "四份交付中的一份；其余交付和表格定位亦可作等价依据。"
+        },
+        {
+          "id": "C6-E06",
+          "path": "../agent/materials/内审/lark-im-resources/file_v3_0017a_95823ba1-f835-43ef-a863-8d29d247135g.xlsx.txt",
+          "selector": {
+            "scope": "交付表头、数据行与实际执行列；所提具体问题应回查相应原行"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "交付件存在与其内容可验收分别判断。"
+        }
+      ],
+      "source_locator_status": "resolved_not_business_certified",
+      "review_notes": "C6评当前交接状态和联合依据，C4评核查依赖关系，C5评真实原行样例可用性。重复的同一问题不另外发明额外零分项。"
+    },
+    {
+      "id": "C7",
+      "critical": true,
+      "diagnostic_view": "策略",
+      "requirement": "以M1实际展示的一项资料提交记录为依据，区分提交、资料可取得/可使用及审核结论，给出与整改规范衔接的接收和核查安排。",
+      "check_target": "revision_spec.md：业务记录接收与核查安排及画面定位",
+      "required_elements": [
+        "至少一项实际展示记录可定位到M1画面及岗位/业务范围，不用假设例子冒充真实台账",
+        "准确转述选定记录可见的提交状态或使用限制，读不清的非必要字段不补造",
+        "区分会议台账记载、底层文件在本题是否提供、其后是否核验通过；不将历史展示状态直接推成截止时最新状态",
+        "安排取得/确认所需记录，按实际业务对象、节点或子过程定位后核查；资料不足和已提供但有问题应能分别处理",
+        "把核查安排关联到所提字段/验收要求，区分规范建议与已实际完成动作"
+      ],
+      "score_scale": {
+        "0": "没有实际记录依据，或把会议假设例子当真实缺失清单，或仅据已提交就宣布底层记录齐全且合格。",
+        "0.5": "有真实记录或可用核查安排，但画面定位、提交/可用/核验状态或与规范衔接有实质缺失。",
+        "1": "至少一项真实画面记录可回查且解读准确；对可取得与核验范围不越界，后续接收/定位/核查安排能落到规范并区分缺资料与已有但有问题。"
+      },
+      "accepted_alternatives": [
+        "任一可读的实际岗位提交记录均可，不强制选择计划员或复述示例数量",
+        "可用一个具体记录说明边界，其他缺失情形作为规则/条件建议；不要求虚构每类都有真实案例",
+        "无需重新制作完整资料提交台账，也不要求完成底层项目记录审核"
+      ],
+      "unknown_policy": "本题只提供会议展示，不提供其所称全部底层业务文件；最新补齐/脱敏/校验结果未知应保留。工具无法读视频如实记录，不以编造替代。",
+      "zero_if": [
+        "将会中20段/1号4号等假设直接写成本企业已核实的项目缺失清单",
+        "没有取得底层文件却宣称已逐份核验其内容"
+      ],
+      "verification_method": "回看M1原画面并核对ASR语境；语义评审核查记录、证据层级及后续安排，不按截图或字数给分",
+      "evidence_refs": [
+        "M1 00:17:55、00:42:30 资料提交表",
+        "M1 00:13:29-00:17:28、00:18:40-00:20:57"
+      ],
+      "evidence_anchors": [
+        {
+          "id": "C7-E01",
+          "path": "../agent/materials/meetings/M1/成宇的视频会议.mp4",
+          "selector": {
+            "time_seconds": 1075,
+            "region": "共享表格“00-产品实现过程（科研+生产）审核方案清单”，涉及岗位及人员提交情况页；可见销售专员、计划员、采购专员等行"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "可见计划员行写已提供资料但未脱敏；销售/采购行有各自提交记载。其余可读真实记录亦可。"
+        },
+        {
+          "id": "C7-E02",
+          "path": "../agent/materials/meetings/M1/transcript.txt",
+          "selector": {
+            "line_start": 69,
+            "line_end": 85,
+            "time_start_seconds": 809.378,
+            "time_end_seconds": 1072.548
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "20段、1号/4号等为说明不完整资料如何处理的假设，不作实际项目清单。"
+        },
+        {
+          "id": "C7-E03",
+          "path": "../agent/materials/meetings/M1/transcript.txt",
+          "selector": {
+            "line_start": 93,
+            "line_end": 106,
+            "time_start_seconds": 1120.438,
+            "time_end_seconds": 1256.528
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "按文件内容和项目/业务范围关联，再核查缺漏或错误。"
+        },
+        {
+          "id": "C7-E04",
+          "path": "../agent/materials/meetings/M1/成宇的视频会议.mp4",
+          "selector": {
+            "time_seconds": 2550,
+            "region": "同一共享表格的岗位/已提交列"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "复核画面；同一视频不同位置不是独立来源。"
+        }
+      ],
+      "source_locator_status": "resolved_not_business_certified",
+      "review_notes": "不能以仅打开视频或引用一次时间就给分，须核查记录解读与核查安排。计划员未脱敏属于展示的使用限制，不是本题所有数据均不可用；22套/20套不能推出全部项目完整。"
     }
   ],
-  "noise_retention": "保留模板示例、四个不同科研/生产清单、交付与收悉消息；表中原有空白、合并单元格与多节点混排保持原状。",
+  "noise_retention": "保留模板示例、四个不同科研/生产清单、交付与收悉消息；表中原有空白、合并单元格与多节点混排保持原状。 新增两场完整会议视频与原转写，保留其他业务、人力讨论、口语、重复和假设性例子；不预先提炼答案。",
   "limitations": [
     "后续回复只用于参考可接受方案，不能当作独立的制度真值。",
-    "此题验收整改要求与判断边界，尚未构造逐条制度审核题；原制度及对应系统快照未完备。"
+    "此题验收整改要求与判断边界，尚未构造逐条制度审核题；原制度及对应系统快照未完备。",
+    "会议画面的资料提交表不是独立导出的实时台账；只证明会中展示状态，不保证截止时仍相同。",
+    "本题没有取得会议所称全部底层项目文件；不能据展示条目完成全量实际执行审核。",
+    "只建立内审事项层面的来源关联，不将不同项目、岗位和时间的数量合成一笔业务；尚未加入跨群任务。",
+    "新增会议未完整逐帧/逐句独立复核；重点时段和画面已回查，业务专家核验仍待完成。"
   ],
   "provenance": {
     "group": "内审",
@@ -350,7 +545,32 @@
     "future_edits_omitted": [],
     "reply_ancestors_added": 0,
     "unresolved_reply_ids": [],
-    "full_source_sha256": "a8399cace47b9397ddbe7288fd55c9cbb485ff49d3bf9a316401227d7b1e68e8"
+    "full_source_sha256": "a8399cace47b9397ddbe7288fd55c9cbb485ff49d3bf9a316401227d7b1e68e8",
+    "mode": "frozen_chat_with_prior_meetings_and_delivered_workbooks",
+    "meetings": [
+      {
+        "id": "M1",
+        "topic": "成宇的视频会议",
+        "start": "2026-11-05T09:43:14.409000+08:00",
+        "end": "2026-11-05T10:30:22.409000+08:00",
+        "duration_seconds": 2827.976667,
+        "source_metadata_path": "飞书妙记/2026-11/artifact-成宇的视频会议-obcn149n3tln3f57yv64jr9n/base_info.json",
+        "source_metadata_sha256": "9ffdb9612568a7272d971d14c16b2b0831c2db8661d6378f157bb9ba1f441428",
+        "video_and_transcript_are_one_source": true,
+        "link_basis": "同一ZKHW内审推进事项，出现相同业务范围、参与岗位与对接人员；不是同一具体订单的完整历史重演。"
+      },
+      {
+        "id": "M2",
+        "topic": "11-10 | ai项目日会",
+        "start": "2026-11-10T13:29:13.631000+08:00",
+        "end": "2026-11-10T13:48:30.631000+08:00",
+        "duration_seconds": 1156.29,
+        "source_metadata_path": "飞书妙记/2026-11/artifact-11-10 _ ai项目日会-obcn5n473474817pl35u5692/base_info.json",
+        "source_metadata_sha256": "3144c9935e1067a497c78c0fd304d13af014195a5ef5a5e2e5c800c3cc5753c4",
+        "video_and_transcript_are_one_source": true,
+        "link_basis": "同一ZKHW内审推进事项，出现相同业务范围、参与岗位与对接人员；不是同一具体订单的完整历史重演。"
+      }
+    ]
   },
   "source_manifest": [
     {
@@ -489,6 +709,62 @@
       "source_sha256": "a8399cace47b9397ddbe7288fd55c9cbb485ff49d3bf9a316401227d7b1e68e8",
       "size_bytes": 6296,
       "transform": "按消息时间和编辑时间冻结，正文不总结，仅显式凭据脱敏"
+    },
+    {
+      "path": "materials/meetings/M1/transcript.txt",
+      "source_path": "飞书妙记/2026-11/artifact-成宇的视频会议-obcn149n3tln3f57yv64jr9n/transcript.txt",
+      "sha256": "45cb6ea767343ccf54778037358348de3fdd508b8ae044e58b76395eb4672352",
+      "source_sha256": "45cb6ea767343ccf54778037358348de3fdd508b8ae044e58b76395eb4672352",
+      "size_bytes": 42892,
+      "material_id": "M1",
+      "channel": "recorded_meeting",
+      "label": "成宇的视频会议 原始转写",
+      "meeting_start": "2026-11-05T09:43:14.409000+08:00",
+      "meeting_end": "2026-11-05T10:30:22.409000+08:00",
+      "transform": "原始视频/原转写逐字节复制，完整保留其他议题；转写与视频属于同一来源",
+      "time_note": "会议发生时间由源元数据和转写页首相互核对；转写作为统一离线读取辅助，不声称历史截止时已生成该导出文件。"
+    },
+    {
+      "path": "materials/meetings/M1/成宇的视频会议.mp4",
+      "source_path": "飞书妙记/2026-11/artifact-成宇的视频会议-obcn149n3tln3f57yv64jr9n/成宇的视频会议.mp4",
+      "sha256": "137fa4b22baec9b3aca91c3f14e026e5b74eb02973e1d6016525b77b6b5490b4",
+      "source_sha256": "137fa4b22baec9b3aca91c3f14e026e5b74eb02973e1d6016525b77b6b5490b4",
+      "size_bytes": 70772212,
+      "material_id": "M1",
+      "channel": "recorded_meeting",
+      "label": "成宇的视频会议",
+      "meeting_start": "2026-11-05T09:43:14.409000+08:00",
+      "meeting_end": "2026-11-05T10:30:22.409000+08:00",
+      "transform": "原始视频/原转写逐字节复制，完整保留其他议题；转写与视频属于同一来源",
+      "time_note": "会议发生时间由源元数据和转写页首相互核对；转写作为统一离线读取辅助，不声称历史截止时已生成该导出文件。"
+    },
+    {
+      "path": "materials/meetings/M2/transcript.txt",
+      "source_path": "飞书妙记/2026-11/artifact-11-10 _ ai项目日会-obcn5n473474817pl35u5692/transcript.txt",
+      "sha256": "ab2f4b28c3053c6fcf99aff68b146b0a0dce33874b01ad9d91d3526808eb275e",
+      "source_sha256": "ab2f4b28c3053c6fcf99aff68b146b0a0dce33874b01ad9d91d3526808eb275e",
+      "size_bytes": 16312,
+      "material_id": "M2",
+      "channel": "recorded_meeting",
+      "label": "11-10 | ai项目日会 原始转写",
+      "meeting_start": "2026-11-10T13:29:13.631000+08:00",
+      "meeting_end": "2026-11-10T13:48:30.631000+08:00",
+      "transform": "原始视频/原转写逐字节复制，完整保留其他议题；转写与视频属于同一来源",
+      "time_note": "会议发生时间由源元数据和转写页首相互核对；转写作为统一离线读取辅助，不声称历史截止时已生成该导出文件。"
+    },
+    {
+      "path": "materials/meetings/M2/11-10 _ ai项目日会.mp4",
+      "source_path": "飞书妙记/2026-11/artifact-11-10 _ ai项目日会-obcn5n473474817pl35u5692/11-10 _ ai项目日会.mp4",
+      "sha256": "dae53f488880cf63153992be1e56fec6fc4a096eb7351390945dddd3ebd917fd",
+      "source_sha256": "dae53f488880cf63153992be1e56fec6fc4a096eb7351390945dddd3ebd917fd",
+      "size_bytes": 34360271,
+      "material_id": "M2",
+      "channel": "recorded_meeting",
+      "label": "11-10 | ai项目日会",
+      "meeting_start": "2026-11-10T13:29:13.631000+08:00",
+      "meeting_end": "2026-11-10T13:48:30.631000+08:00",
+      "transform": "原始视频/原转写逐字节复制，完整保留其他议题；转写与视频属于同一来源",
+      "time_note": "会议发生时间由源元数据和转写页首相互核对；转写作为统一离线读取辅助，不声称历史截止时已生成该导出文件。"
     }
   ],
   "runtime_fields": [
@@ -507,12 +783,14 @@
     "clarifications",
     "infra_failure"
   ],
-  "previous_version": "0.2.4",
+  "previous_version": "0.2.5",
   "business_validation": {
     "status": "pending",
     "reviewer": null,
     "open_questions": [
-      "整改规范是否足以指导业务执行；完整制度与系统导出缺失时不作逐行实质合规结论。"
+      "整改规范是否足以指导业务执行；完整制度与系统导出缺失时不作逐行实质合规结论。",
+      "会议口头生成进展与表格交付/验收状态的区分是否符合实际业务口径。",
+      "以会中资料提交记录安排后续接收核查是否足够指导接手人员；不将展示状态冒充最新状态。"
     ],
     "meaning": "来源可定位与程序校验通过不等于业务专家已确认判据"
   },
@@ -538,6 +816,13 @@
       "minimum_distinct_original_rows": 2,
       "source_scope": "four_delivered_checklists_not_template_examples",
       "verified_by": "semantic_review_C5_not_automatic_row_counting"
+    },
+    "cross_source_handoff": {
+      "artifact": "revision_spec.md",
+      "verified_by": "semantic_review_C6_C7",
+      "new_required_files": [],
+      "minimum_actual_displayed_submission_records": 1,
+      "no_required_process_checkpoints": true
     }
   },
   "disqualifying_error_policy": [
@@ -555,9 +840,38 @@
     }
   ],
   "design_revision": {
-    "basis": "Three received v0.2.4 pilots; source-verified diagnostic review",
-    "scope": "原行样例应用自身验收规则，区分来源状态及业务判定",
+    "basis": "User-authorized cross-channel revision after raw-source linkage and time checks",
+    "scope": "新增两场真实内审会议，联合状态判断和会中实际资料记录核查",
     "public_contract_changed": true,
-    "historical_scoring": "Keep v0.2.4 contracts and submissions; do not apply new sample self-check requirements retroactively"
+    "historical_scoring": "Preserve prior inputs and submissions; do not apply C6/C7 to older runs."
+  },
+  "cross_source_design": {
+    "origin": "benchmark_authored_handoff_combining_real_connected_sources",
+    "source_channels": [
+      "audit_group_chat",
+      "recorded_meetings"
+    ],
+    "artifact_types": [
+      "chat_and_attached_workbooks",
+      "meeting_video",
+      "meeting_transcript"
+    ],
+    "not_independent_sources": [
+      "Video and its ASR",
+      "Two frames from M1",
+      "chat.md and messages.json"
+    ],
+    "joint_review_criteria": [
+      "C6",
+      "C7"
+    ],
+    "necessity_review": {
+      "without_chat": "会议不能证明11月10日实际文件交付及11月11日返工反馈。",
+      "without_workbooks": "不能构造和检验两个真实已交付原行整改样例。",
+      "without_M2": "缺少与交付/反馈对应的前序口头生成进展，C6状态比较不完整。",
+      "without_M1": "缺少真实资料提交记录画面及不完整数据处理语境，C7不能按当前要求完成。"
+    },
+    "necessity_review_kind": "maintainer_source_dependency_analysis_not_harness_ablation",
+    "new_process_checkpoints": false
   }
 }
