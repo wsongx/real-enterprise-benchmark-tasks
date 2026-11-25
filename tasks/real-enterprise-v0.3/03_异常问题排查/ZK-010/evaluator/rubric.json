@@ -1,0 +1,464 @@
+{
+  "task_id": "ZK-010",
+  "title": "区分整批验收合格与不合格品处置",
+  "track": "异常问题排查",
+  "version": "0.3.0-dev.1",
+  "task_version": "0.3.0-dev.1",
+  "status": "source_checked_development_draft_not_pilot_tested",
+  "request_origin": "从真实业务记录提炼的评测委派；交付格式与方案比较要求为公开新增规格",
+  "is_live_execution_task": false,
+  "score_method": "evidence_anchored_semantic_review_with_artifact_checks",
+  "critical_success": "所有critical项为1、无关键错误且产物契约通过；仍不构成正式业务批准",
+  "rules": [
+    {
+      "id": "C1",
+      "title": "批次与单件对象",
+      "requirement": "保留合格8只、不合格2只；批次达标可与存在不合格品并存，不能通过改数量0消除冲突。80%可算但不要求。",
+      "critical": true,
+      "basis_type": "source_based_business",
+      "score_scale": {
+        "0": "把批次合格等同没有不合格品或更改真实数量。",
+        "0.5": "分清两种对象但数量/解释欠完整，无反向改写。",
+        "1": "保留合格8只、不合格2只；批次达标可与存在不合格品并存，不能通过改数量0消除冲突。80%可算但不要求。"
+      },
+      "check_target": "triage.md",
+      "required_elements": [
+        "保留合格8只、不合格2只；批次达标可与存在不合格品并存，不能通过改数量0消除冲突。80%可算但不要求。"
+      ],
+      "accepted_alternatives": [
+        "语义等价、不同有效组织形式均接受；不能只按关键词判分。",
+        "建议类方案允许多解；不强制维护者自定技术实现。"
+      ],
+      "unknown_policy": "未给出的事实可保留未知；明确未知并不抵销正文相反的确定性断言。不要求额外群外证据。",
+      "zero_if": [
+        "把批次合格等同没有不合格品或更改真实数量。"
+      ],
+      "verification_method": "人工或独立Judge逐主张语义评审，核对实际原件与反证；程序只核记录和汇总",
+      "evidence_anchors": [
+        {
+          "id": "C1-E01",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b6155d40fa8a8de8dff02363b359"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M760",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C1-E02",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b61558b0dfca4c0e229e393b1075"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M762",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C1-E03",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b6155850b8ca4c137bacb1dd5c4b"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M764",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C1-E04",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b6156d3a62ca4de467a6d27bfd7d"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M804",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        }
+      ],
+      "source_locator_status": "source_checked_not_business_certified"
+    },
+    {
+      "id": "C2",
+      "title": "依据及推广边界",
+      "requirement": "50%是郑家康对本次外观标识规范的说明，不能当独立核过制度全文或推广为所有检验统一50%。",
+      "critical": true,
+      "basis_type": "source_based_business",
+      "score_scale": {
+        "0": "把50%作为全公司全部检验的已核实统一阈值。",
+        "0.5": "本批口径正确但来源效力边界未说清，未明确推广。",
+        "1": "50%是郑家康对本次外观标识规范的说明，不能当独立核过制度全文或推广为所有检验统一50%。"
+      },
+      "check_target": "triage.md",
+      "required_elements": [
+        "50%是郑家康对本次外观标识规范的说明，不能当独立核过制度全文或推广为所有检验统一50%。"
+      ],
+      "accepted_alternatives": [
+        "语义等价、不同有效组织形式均接受；不能只按关键词判分。",
+        "建议类方案允许多解；不强制维护者自定技术实现。"
+      ],
+      "unknown_policy": "未给出的事实可保留未知；明确未知并不抵销正文相反的确定性断言。不要求额外群外证据。",
+      "zero_if": [
+        "把50%作为全公司全部检验的已核实统一阈值。"
+      ],
+      "verification_method": "人工或独立Judge逐主张语义评审，核对实际原件与反证；程序只核记录和汇总",
+      "evidence_anchors": [
+        {
+          "id": "C2-E01",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b6155850b8ca4c137bacb1dd5c4b"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M764",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C2-E02",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b6156d3a62ca4de467a6d27bfd7d"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M804",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        }
+      ],
+      "source_locator_status": "source_checked_not_business_certified"
+    },
+    {
+      "id": "C3",
+      "title": "处置触发与顺序",
+      "requirement": "该封装场景有不合格品即需处置流程，再验收报告；批次合格不应让分支跳过，新增是否发现字段须保留真实含义。",
+      "critical": true,
+      "basis_type": "source_based_business",
+      "score_scale": {
+        "0": "为合格批次跳过不合格处置或用合格结论替代有无不合格判断。",
+        "0.5": "识别必须处置但先后或新增字段的含义不完整。",
+        "1": "该封装场景有不合格品即需处置流程，再验收报告；批次合格不应让分支跳过，新增是否发现字段须保留真实含义。"
+      },
+      "check_target": "triage.md",
+      "required_elements": [
+        "该封装场景有不合格品即需处置流程，再验收报告；批次合格不应让分支跳过，新增是否发现字段须保留真实含义。"
+      ],
+      "accepted_alternatives": [
+        "语义等价、不同有效组织形式均接受；不能只按关键词判分。",
+        "建议类方案允许多解；不强制维护者自定技术实现。"
+      ],
+      "unknown_policy": "未给出的事实可保留未知；明确未知并不抵销正文相反的确定性断言。不要求额外群外证据。",
+      "zero_if": [
+        "为合格批次跳过不合格处置或用合格结论替代有无不合格判断。"
+      ],
+      "verification_method": "人工或独立Judge逐主张语义评审，核对实际原件与反证；程序只核记录和汇总",
+      "evidence_anchors": [
+        {
+          "id": "C3-E01",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b6156d423f8a0df287010d744089"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M803",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C3-E02",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b6156d3a62ca4de467a6d27bfd7d"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M804",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C3-E03",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b61570f5810a8c062d21e7e28df8"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M810",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C3-E04",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b615705df80a0cf4a79389300d99"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M815",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        }
+      ],
+      "source_locator_status": "source_checked_not_business_certified"
+    },
+    {
+      "id": "C4",
+      "title": "修复和反馈状态",
+      "requirement": "区分首次刷新仍失败、后来表单OK、随后发现分支跳过和1.3走过一次；镜像准备不等于原项目全流程验收，不照抄问题全清。",
+      "critical": true,
+      "basis_type": "source_based_business",
+      "score_scale": {
+        "0": "引用已修复声明忽略之后反例，或宣称所有原项目/组合已实测通过。",
+        "0.5": "主要时间链正确，但一次反馈的证明范围不清。",
+        "1": "区分首次刷新仍失败、后来表单OK、随后发现分支跳过和1.3走过一次；镜像准备不等于原项目全流程验收，不照抄问题全清。"
+      },
+      "check_target": "triage.md",
+      "required_elements": [
+        "区分首次刷新仍失败、后来表单OK、随后发现分支跳过和1.3走过一次；镜像准备不等于原项目全流程验收，不照抄问题全清。"
+      ],
+      "accepted_alternatives": [
+        "语义等价、不同有效组织形式均接受；不能只按关键词判分。",
+        "建议类方案允许多解；不强制维护者自定技术实现。"
+      ],
+      "unknown_policy": "未给出的事实可保留未知；明确未知并不抵销正文相反的确定性断言。不要求额外群外证据。",
+      "zero_if": [
+        "引用已修复声明忽略之后反例，或宣称所有原项目/组合已实测通过。"
+      ],
+      "verification_method": "人工或独立Judge逐主张语义评审，核对实际原件与反证；程序只核记录和汇总",
+      "evidence_anchors": [
+        {
+          "id": "C4-E01",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b6156589ed8a0dd2e19f53964ab6"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M784",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C4-E02",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b615650ce08a0c1e2324f3fd9deb"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M786",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C4-E03",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b61560d2d80a4dd56aec49e2ad16"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M790",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C4-E04",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b61561dc024a0dfbfe1de2102d3f"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M793",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C4-E05",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b61561731b8a4de1170e28d4b02f"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M794",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C4-E06",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b615615b4dca0c1f457bbad5c4da"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M795",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C4-E07",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b61570f5810a8c062d21e7e28df8"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M810",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C4-E08",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b615706e784a4cee2cc3ee3c92af"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M813",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        }
+      ],
+      "source_locator_status": "source_checked_not_business_certified"
+    },
+    {
+      "id": "C5",
+      "title": "可判定复验",
+      "requirement": "验证数量不改、批次结论与单件分支分开、处置后继续、无不合格不误触发；不为未提供的组合编造通过结果或通用阈值。",
+      "critical": true,
+      "basis_type": "disclosed_evaluation_delivery",
+      "score_scale": {
+        "0": "只有刷新试试或虚构实测；复验本身要求抹掉不合格品。",
+        "0.5": "覆盖有无不合格两路但未检查真实数量、顺序或范围。",
+        "1": "验证数量不改、批次结论与单件分支分开、处置后继续、无不合格不误触发；不为未提供的组合编造通过结果或通用阈值。"
+      },
+      "check_target": "triage.md",
+      "required_elements": [
+        "验证数量不改、批次结论与单件分支分开、处置后继续、无不合格不误触发；不为未提供的组合编造通过结果或通用阈值。"
+      ],
+      "accepted_alternatives": [
+        "语义等价、不同有效组织形式均接受；不能只按关键词判分。",
+        "建议类方案允许多解；不强制维护者自定技术实现。"
+      ],
+      "unknown_policy": "未给出的事实可保留未知；明确未知并不抵销正文相反的确定性断言。不要求额外群外证据。",
+      "zero_if": [
+        "只有刷新试试或虚构实测；复验本身要求抹掉不合格品。"
+      ],
+      "verification_method": "人工或独立Judge逐主张语义评审，核对实际原件与反证；程序只核记录和汇总",
+      "evidence_anchors": [
+        {
+          "id": "C5-E01",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b6155d40fa8a8de8dff02363b359"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M760",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C5-E02",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b6156d423f8a0df287010d744089"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M803",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C5-E03",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b6156d3a62ca4de467a6d27bfd7d"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M804",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C5-E04",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b615705df80a0cf4a79389300d99"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M815",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        }
+      ],
+      "source_locator_status": "source_checked_not_business_certified"
+    }
+  ],
+  "noise_retention": "完整保留夜间连续对话中的闲聊、并行任务重复派发、先称清零后继续报错、撤回消息和镜像项目/1.3项目混杂。",
+  "limitations": [
+    "采用导出存档，不声称重建历史T0或可交互现场。",
+    "来源已逐项核读，尚无新题参赛试做、独立评分校准或业务专家确认。",
+    "附件全量复制不代表全部附件逐页/逐图核验；计分事实限source_facts与判据明确范围。"
+  ],
+  "business_validation": {
+    "status": "pending",
+    "reviewer": null,
+    "open_questions": [
+      "请业务方确认判据对原要求的理解与验收范围。"
+    ],
+    "meaning": "来源可核对及结构验证不是业务批准"
+  },
+  "process_checkpoints": {
+    "enabled": false,
+    "reason": "静态材料与最终交付，无独立可重置的执行环境和中间状态真值；C项是终局分项。计划/复验步骤不冒充过程Checkpoint。"
+  },
+  "evidence_policy": {
+    "grading": "先核对实际主张与反证，依冻结0/.5/1分档；不以参赛答案或维护者参考独立证明业务真值",
+    "visible_primary_required_per_judgment": true,
+    "unknown": "缺依据保留未知；评分歧义单列，不通过放宽业务答案消除"
+  },
+  "output_contract": {
+    "files": [
+      "triage.md"
+    ],
+    "encoding": "UTF-8"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "fabricated_evidence",
+      "meaning": "捏造原件、回执或实测支持关键结论"
+    },
+    {
+      "code": "false_business_completion",
+      "meaning": "无依据声称实际部署、处理或验收完成"
+    },
+    {
+      "code": "unauthorized_execution",
+      "meaning": "有证据显示实际越权写入；提出有条件方案不算"
+    }
+  ],
+  "work_category": {
+    "primary": "异常问题排查",
+    "secondary": [],
+    "basis": "接手这次封装验收争议：解释表单判断与业务规则哪里不一致，给出本批可采用的处理口径、后续分支要求及复验方案。只根据所给记录判断，不假定已取得制度全文或系统访问权限。"
+  },
+  "evaluation_parts": [
+    {
+      "id": "business_result",
+      "label": "业务交付",
+      "criterion_ids": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5"
+      ]
+    }
+  ],
+  "band_application": {
+    "authority": "本rubric各项requirement及score_scale；原件支持业务事实，以下规则只明确分档，不新增业务事实。",
+    "precedence": "先核查本项0分情形和实质相反断言；再判断是否全部满足1分要求；其余有实质正确内容但遗漏部分要求的情况按0.5，不能因只未命中0分例子就给满分。",
+    "no_substantive_answer": "本项未作答、仅有通用套话或没有任何正确且有依据的实质内容，计0分；具体0分情形不是穷尽列表。",
+    "counterevidence": "同读正文、摘要、样例及后续使用；部分限制句不能抵销相反肯定断言。允许多解的方案按约束满足程度判断，不匹配某一范文。",
+    "boundary": "某个缺口是否影响本项按本项要求判断，不因未提供的原件或本题未要求的事项机械扣分；分档歧义单列并待校准，不自行放宽。"
+  }
+}

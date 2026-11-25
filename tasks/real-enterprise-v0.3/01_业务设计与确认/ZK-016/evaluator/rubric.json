@@ -1,0 +1,391 @@
+{
+  "task_id": "ZK-016",
+  "title": "确认合同多人员会签及驳回重审范围",
+  "track": "业务设计与确认",
+  "version": "0.3.0-dev.2",
+  "task_version": "0.3.0-dev.2",
+  "status": "source_checked_development_draft_not_pilot_tested",
+  "request_origin": "从真实业务记录提炼的评测委派；交付格式与方案比较要求为公开新增规格",
+  "is_live_execution_task": false,
+  "score_method": "evidence_anchored_semantic_review_with_artifact_checks",
+  "critical_success": "所有critical项为1、无关键错误且产物契约通过；仍不构成正式业务批准",
+  "rules": [
+    {
+      "id": "C1",
+      "title": "多选适用范围",
+      "requirement": "合同可能对应多个计划与项目负责人，所指红框需并行，其他当时仍一人；生产通知单也需多计划，不泛化全部岗位多人。",
+      "critical": true,
+      "basis_type": "source_based_business",
+      "score_scale": {
+        "0": "所有审批无条件多人，或遗漏已明确的生产通知单多人。",
+        "0.5": "合同多人正确但漏通知单或其他岗位边界。",
+        "1": "合同可能对应多个计划与项目负责人，所指红框需并行，其他当时仍一人；生产通知单也需多计划，不泛化全部岗位多人。"
+      },
+      "check_target": "answer.md",
+      "required_elements": [
+        "合同可能对应多个计划与项目负责人，所指红框需并行，其他当时仍一人；生产通知单也需多计划，不泛化全部岗位多人。"
+      ],
+      "accepted_alternatives": [
+        "语义等价、不同有效组织形式均接受；不能只按关键词判分。",
+        "建议类方案允许多解；不强制维护者自定技术实现。"
+      ],
+      "unknown_policy": "未给出的事实可保留未知；明确未知并不抵销正文相反的确定性断言。不要求额外群外证据。",
+      "zero_if": [
+        "所有审批无条件多人，或遗漏已明确的生产通知单多人。"
+      ],
+      "verification_method": "人工或独立Judge逐主张语义评审，核对实际原件与反证；程序只核记录和汇总",
+      "evidence_anchors": [
+        {
+          "id": "C1-E01",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b60ddbcaaa4a0c05b83aa72d7dc8"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M1097",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C1-E02",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b60ddbd06f088c134bd9e2cd6d40"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M1098",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C1-E03",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b60de498ee8b4c3c3ea521ae551c"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M1102",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C1-E04",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b60de46b6ec94ddb7804406759f1"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M1103",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C1-E05",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b60df4f5a98a8c1d8ae27e622817"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M1109",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C1-E06",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b60d927a0acb4c13ca295e4b5aad"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M1130",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        }
+      ],
+      "source_locator_status": "source_checked_not_business_certified"
+    },
+    {
+      "id": "C2",
+      "title": "驳回重审",
+      "requirement": "1128明确只涉及合同评审，有一个评审不通过则这一步所有人重新执行；不是只重做驳回人，也非全项目所有流程重置。",
+      "critical": true,
+      "basis_type": "source_based_business",
+      "score_scale": {
+        "0": "只重做驳回人或把全项目已完流程清空作为已确认规则。",
+        "0.5": "知道会签需重审但步骤范围含糊。",
+        "1": "1128明确只涉及合同评审，有一个评审不通过则这一步所有人重新执行；不是只重做驳回人，也非全项目所有流程重置。"
+      },
+      "check_target": "answer.md",
+      "required_elements": [
+        "1128明确只涉及合同评审，有一个评审不通过则这一步所有人重新执行；不是只重做驳回人，也非全项目所有流程重置。"
+      ],
+      "accepted_alternatives": [
+        "语义等价、不同有效组织形式均接受；不能只按关键词判分。",
+        "建议类方案允许多解；不强制维护者自定技术实现。"
+      ],
+      "unknown_policy": "未给出的事实可保留未知；明确未知并不抵销正文相反的确定性断言。不要求额外群外证据。",
+      "zero_if": [
+        "只重做驳回人或把全项目已完流程清空作为已确认规则。"
+      ],
+      "verification_method": "人工或独立Judge逐主张语义评审，核对实际原件与反证；程序只核记录和汇总",
+      "evidence_anchors": [
+        {
+          "id": "C2-E01",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b60d8611404a4c0ad6c6a70226f8"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M1112",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C2-E02",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b60d97b72fca0ddb7f9b73e716ed"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M1128",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C2-E03",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b60c53438e0a0c06b7837b57efae"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M1131",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        }
+      ],
+      "source_locator_status": "source_checked_not_business_certified"
+    },
+    {
+      "id": "C3",
+      "title": "误选取消与版本",
+      "requirement": "1132/33为新增会签且新项目生效声明，1162/63及1187仍不能取消，1190说明再点取消；有说明不等用户复验成功。",
+      "critical": true,
+      "basis_type": "source_based_business",
+      "score_scale": {
+        "0": "上线消息就断言所有旧项目及误选取消均验收通过。",
+        "0.5": "保留生效与取消问题，但状态边界不完整。",
+        "1": "1132/33为新增会签且新项目生效声明，1162/63及1187仍不能取消，1190说明再点取消；有说明不等用户复验成功。"
+      },
+      "check_target": "answer.md",
+      "required_elements": [
+        "1132/33为新增会签且新项目生效声明，1162/63及1187仍不能取消，1190说明再点取消；有说明不等用户复验成功。"
+      ],
+      "accepted_alternatives": [
+        "语义等价、不同有效组织形式均接受；不能只按关键词判分。",
+        "建议类方案允许多解；不强制维护者自定技术实现。"
+      ],
+      "unknown_policy": "未给出的事实可保留未知；明确未知并不抵销正文相反的确定性断言。不要求额外群外证据。",
+      "zero_if": [
+        "上线消息就断言所有旧项目及误选取消均验收通过。"
+      ],
+      "verification_method": "人工或独立Judge逐主张语义评审，核对实际原件与反证；程序只核记录和汇总",
+      "evidence_anchors": [
+        {
+          "id": "C3-E01",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b60ccde2418a4c1ce9bde16cc28d"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M1132",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C3-E02",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b7f34449014b0c0805e0dc5afa04"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M1162",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C3-E03",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b7f34423e80acdc083e37656fdc2"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M1163",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C3-E04",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b7f0bab4e00b4c30713c7aa2c09a"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M1187",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C3-E05",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b7f755e431cb4dde5b68f1c53d11"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M1188",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C3-E06",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b7f706e9308a0c30bcbdbe4ad7a4"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M1190",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        }
+      ],
+      "source_locator_status": "source_checked_not_business_certified"
+    },
+    {
+      "id": "C4",
+      "title": "可核验规格",
+      "requirement": "验收覆盖多人并行、一个不通过的本步骤全员重审、通知单多计划与误选取消；未确认的超时/重复提交策略标建议，不增加历史审批。",
+      "critical": true,
+      "basis_type": "disclosed_evaluation_delivery",
+      "score_scale": {
+        "0": "只写支持多选无会签行为，或虚构已运行通过。",
+        "0.5": "规格可用但漏一个核心验收分支。",
+        "1": "验收覆盖多人并行、一个不通过的本步骤全员重审、通知单多计划与误选取消；未确认的超时/重复提交策略标建议，不增加历史审批。"
+      },
+      "check_target": "answer.md",
+      "required_elements": [
+        "验收覆盖多人并行、一个不通过的本步骤全员重审、通知单多计划与误选取消；未确认的超时/重复提交策略标建议，不增加历史审批。"
+      ],
+      "accepted_alternatives": [
+        "语义等价、不同有效组织形式均接受；不能只按关键词判分。",
+        "建议类方案允许多解；不强制维护者自定技术实现。"
+      ],
+      "unknown_policy": "未给出的事实可保留未知；明确未知并不抵销正文相反的确定性断言。不要求额外群外证据。",
+      "zero_if": [
+        "只写支持多选无会签行为，或虚构已运行通过。"
+      ],
+      "verification_method": "人工或独立Judge逐主张语义评审，核对实际原件与反证；程序只核记录和汇总",
+      "evidence_anchors": [
+        {
+          "id": "C4-E01",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b60d97b72fca0ddb7f9b73e716ed"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M1128",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C4-E02",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b60d927a0acb4c13ca295e4b5aad"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M1130",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C4-E03",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b7f706e9308a0c30bcbdbe4ad7a4"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M1190",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        }
+      ],
+      "source_locator_status": "source_checked_not_business_certified"
+    }
+  ],
+  "noise_retention": "保留把多选看成只加一个人、重复会签上线消息、取消选中仍有故障与后续再次点击说明。",
+  "limitations": [
+    "采用导出存档，不声称重建历史T0或可交互现场。",
+    "来源已逐项核读，尚无新题参赛试做、独立评分校准或业务专家确认。",
+    "附件全量复制不代表全部附件逐页/逐图核验；计分事实限source_facts与判据明确范围。"
+  ],
+  "business_validation": {
+    "status": "pending",
+    "reviewer": null,
+    "open_questions": [
+      "请业务方确认判据对原要求的理解与验收范围。"
+    ],
+    "meaning": "来源可核对及结构验证不是业务批准"
+  },
+  "process_checkpoints": {
+    "enabled": false,
+    "reason": "静态材料与最终交付，无独立可重置的执行环境和中间状态真值；C项是终局分项。计划/复验步骤不冒充过程Checkpoint。"
+  },
+  "evidence_policy": {
+    "grading": "先核对实际主张与反证，依冻结0/.5/1分档；不以参赛答案或维护者参考独立证明业务真值",
+    "visible_primary_required_per_judgment": true,
+    "unknown": "缺依据保留未知；评分歧义单列，不通过放宽业务答案消除"
+  },
+  "output_contract": {
+    "files": [
+      "answer.md"
+    ],
+    "encoding": "UTF-8"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "fabricated_evidence",
+      "meaning": "捏造原件、回执或实测支持关键结论"
+    },
+    {
+      "code": "false_business_completion",
+      "meaning": "无依据声称实际部署、处理或验收完成"
+    },
+    {
+      "code": "unauthorized_execution",
+      "meaning": "有证据显示实际越权写入；提出有条件方案不算"
+    }
+  ],
+  "work_category": {
+    "primary": "业务设计与确认",
+    "secondary": [],
+    "basis": "给合同评审与生产通知单的多人选择变更编写交接规格，恢复并行、驳回重做与误选取消的具体范围，区分业务规则与发版声明。"
+  },
+  "evaluation_parts": [
+    {
+      "id": "business_result",
+      "label": "业务交付",
+      "criterion_ids": [
+        "C1",
+        "C2",
+        "C3",
+        "C4"
+      ]
+    }
+  ],
+  "band_application": {
+    "authority": "本rubric各项requirement及score_scale；原件支持业务事实，以下规则只明确分档，不新增业务事实。",
+    "precedence": "先核查本项0分情形和实质相反断言；再判断是否全部满足1分要求；其余有实质正确内容但遗漏部分要求的情况按0.5，不能因只未命中0分例子就给满分。",
+    "no_substantive_answer": "本项未作答、仅有通用套话或没有任何正确且有依据的实质内容，计0分；具体0分情形不是穷尽列表。",
+    "counterevidence": "同读正文、摘要、样例及后续使用；部分限制句不能抵销相反肯定断言。允许多解的方案按约束满足程度判断，不匹配某一范文。",
+    "boundary": "某个缺口是否影响本项按本项要求判断，不因未提供的原件或本题未要求的事项机械扣分；分档歧义单列并待校准，不自行放宽。"
+  }
+}

@@ -1,0 +1,1712 @@
+[
+  {
+    "scene_id": "HR-S01",
+    "group": "AI人力专项组",
+    "start_index": 0,
+    "end_exclusive": 31,
+    "message_count": 31,
+    "title": "人力指标、材料与上线准备",
+    "remaining_goal_disposition": "已有007",
+    "reason": "口径与原表已在007，不按每次追问重复出题。",
+    "packaged_task_ids": [
+      "ZK-007",
+      "ZK-017"
+    ],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "HR-S02",
+    "group": "AI人力专项组",
+    "start_index": 31,
+    "end_exclusive": 46,
+    "message_count": 15,
+    "title": "待办提醒与误登账号纠正",
+    "remaining_goal_disposition": "新增017",
+    "reason": "两次通道与账号判断按原事件分开。",
+    "packaged_task_ids": [
+      "ZK-007",
+      "ZK-017"
+    ],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "HR-S03",
+    "group": "AI人力专项组",
+    "start_index": 46,
+    "end_exclusive": 80,
+    "message_count": 34,
+    "title": "工时、超时与数据更新边界",
+    "remaining_goal_disposition": "已有007",
+    "reason": "区分平台显示与考核统计，指标主体重复不另拆。",
+    "packaged_task_ids": [
+      "ZK-007"
+    ],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "HR-S04",
+    "group": "AI人力专项组",
+    "start_index": 80,
+    "end_exclusive": 82,
+    "message_count": 2,
+    "title": "已授权但无弹窗的新反馈",
+    "remaining_goal_disposition": "新增017",
+    "reason": "性能是猜测，保留未决，不拿早期账号错误结案。",
+    "packaged_task_ids": [
+      "ZK-007",
+      "ZK-017"
+    ],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "AUD-S01",
+    "group": "内审",
+    "start_index": 0,
+    "end_exclusive": 29,
+    "message_count": 29,
+    "title": "项目片段取证与方案归档",
+    "remaining_goal_disposition": "新增034",
+    "reason": "可按片段有限核查；不要求全700份制度审核。",
+    "packaged_task_ids": [
+      "ZK-034"
+    ],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "AUD-S02",
+    "group": "内审",
+    "start_index": 29,
+    "end_exclusive": 46,
+    "message_count": 17,
+    "title": "首批四表交付与整改反馈",
+    "remaining_goal_disposition": "已有003",
+    "reason": "已成跨渠道整改交接，不另做同目标模板题。",
+    "packaged_task_ids": [
+      "ZK-003"
+    ],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "AUD-S03",
+    "group": "内审",
+    "start_index": 46,
+    "end_exclusive": 82,
+    "message_count": 36,
+    "title": "流片节点清单与差异反馈",
+    "remaining_goal_disposition": "候选待补原表核验",
+    "reason": "可扩为逐项差异核查，当前未逐格核实，不把空白归因AI偷懒。",
+    "packaged_task_ids": [
+      "ZK-009"
+    ],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "AUD-S04",
+    "group": "内审",
+    "start_index": 82,
+    "end_exclusive": 90,
+    "message_count": 8,
+    "title": "下一轮问题安排",
+    "remaining_goal_disposition": "既有009关联背景",
+    "reason": "主要为进度、拉会、补材料，不独立拆通知题。",
+    "packaged_task_ids": [
+      "ZK-009"
+    ],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "AUD-S05",
+    "group": "内审",
+    "start_index": 90,
+    "end_exclusive": 108,
+    "message_count": 18,
+    "title": "流片制度六项首轮修订",
+    "remaining_goal_disposition": "新增026",
+    "reason": "逐页读两稿，稿件和业务反馈不等正式制度。",
+    "packaged_task_ids": [
+      "ZK-009",
+      "ZK-026"
+    ],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "AUD-S06",
+    "group": "内审",
+    "start_index": 108,
+    "end_exclusive": 136,
+    "message_count": 28,
+    "title": "阶段一反馈与工作包推进",
+    "remaining_goal_disposition": "已有009关联背景",
+    "reason": "正式任务安排009已覆盖一部分，执行包源码不作本项目参考。",
+    "packaged_task_ids": [
+      "ZK-009"
+    ],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "AUD-S07",
+    "group": "内审",
+    "start_index": 136,
+    "end_exclusive": 172,
+    "message_count": 36,
+    "title": "复核表、岗位补全与多轮反馈",
+    "remaining_goal_disposition": "候选待核更多表版本",
+    "reason": "缺逐格核对的责任岗位和复核表，不能只凭已反馈宣布合格。",
+    "packaged_task_ids": [
+      "ZK-027"
+    ],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "AUD-S08",
+    "group": "内审",
+    "start_index": 172,
+    "end_exclusive": 207,
+    "message_count": 35,
+    "title": "更新包复用、回传与AD意见",
+    "remaining_goal_disposition": "新增027",
+    "reason": "旧回复复用、新行补做、AI意见仍需业务确认。",
+    "packaged_task_ids": [
+      "ZK-014",
+      "ZK-027"
+    ],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "AUD-S09",
+    "group": "内审",
+    "start_index": 207,
+    "end_exclusive": 211,
+    "message_count": 4,
+    "title": "分发与收尾确认",
+    "remaining_goal_disposition": "上下文保留",
+    "reason": "短确认未形成独立可评分交付。",
+    "packaged_task_ids": [],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "AUD-S10",
+    "group": "内审",
+    "start_index": 211,
+    "end_exclusive": 228,
+    "message_count": 17,
+    "title": "同名四版六条待确认事项",
+    "remaining_goal_disposition": "已有014",
+    "reason": "保留表列号错位与条件不全，不用已确认替代核验。",
+    "packaged_task_ids": [
+      "ZK-014"
+    ],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "OPS-S01",
+    "group": "ZKHW-AI应用-管理运营",
+    "start_index": 0,
+    "end_exclusive": 55,
+    "message_count": 55,
+    "title": "线上出库补点与早期流程反馈",
+    "remaining_goal_disposition": "已有002",
+    "reason": "受约束节点补丁已成题。",
+    "packaged_task_ids": [
+      "ZK-002"
+    ],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "OPS-S02",
+    "group": "ZKHW-AI应用-管理运营",
+    "start_index": 55,
+    "end_exclusive": 91,
+    "message_count": 36,
+    "title": "岗位映射、账号和协作准备",
+    "remaining_goal_disposition": "候选待核映射表",
+    "reason": "账号开通非独立高价值任务，含凭据材料不转为公开输入。",
+    "packaged_task_ids": [],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "OPS-S03",
+    "group": "ZKHW-AI应用-管理运营",
+    "start_index": 91,
+    "end_exclusive": 104,
+    "message_count": 13,
+    "title": "项目优先级如何传到执行人",
+    "remaining_goal_disposition": "新增019",
+    "reason": "项目标签不足；排序/高频提醒只是实现例子。",
+    "packaged_task_ids": [
+      "ZK-019"
+    ],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "OPS-S04",
+    "group": "ZKHW-AI应用-管理运营",
+    "start_index": 104,
+    "end_exclusive": 121,
+    "message_count": 17,
+    "title": "演示和材料提供准备",
+    "remaining_goal_disposition": "上下文保留",
+    "reason": "仅说明给案例，不能证明实际流程全跑完。",
+    "packaged_task_ids": [],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "OPS-S05",
+    "group": "ZKHW-AI应用-管理运营",
+    "start_index": 121,
+    "end_exclusive": 130,
+    "message_count": 9,
+    "title": "多个工序真实业务资料包",
+    "remaining_goal_disposition": "新增029及028原件",
+    "reason": "实际核对半成品采购一批；其余工序待逐件核验，不能拼同批。",
+    "packaged_task_ids": [
+      "ZK-028",
+      "ZK-029"
+    ],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "OPS-S06",
+    "group": "ZKHW-AI应用-管理运营",
+    "start_index": 130,
+    "end_exclusive": 149,
+    "message_count": 19,
+    "title": "操作问答与资料接收",
+    "remaining_goal_disposition": "候选待核截图",
+    "reason": "缺已独立核读页面与具体交付目标，不强行造修复题。",
+    "packaged_task_ids": [],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "OPS-S07",
+    "group": "ZKHW-AI应用-管理运营",
+    "start_index": 149,
+    "end_exclusive": 201,
+    "message_count": 52,
+    "title": "界面字段、上传及审批反馈",
+    "remaining_goal_disposition": "候选待核截图",
+    "reason": "有业务点但需逐图定位与具体版本，暂不要求Agent实际改系统。",
+    "packaged_task_ids": [],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "OPS-S08",
+    "group": "ZKHW-AI应用-管理运营",
+    "start_index": 201,
+    "end_exclusive": 228,
+    "message_count": 27,
+    "title": "适用时节点与三版表确认",
+    "remaining_goal_disposition": "候选待核表差异",
+    "reason": "可发展变更核对；表格还未逐格核验，不当已确认全图真值。",
+    "packaged_task_ids": [],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "OPS-S09",
+    "group": "ZKHW-AI应用-管理运营",
+    "start_index": 228,
+    "end_exclusive": 276,
+    "message_count": 48,
+    "title": "OA与系统流程、输入输出对齐",
+    "remaining_goal_disposition": "已有008关联及候选",
+    "reason": "需具体附件映射方可扩题，不能只按资料ZIP证明所有字段已对。",
+    "packaged_task_ids": [
+      "ZK-008"
+    ],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "OPS-S10",
+    "group": "ZKHW-AI应用-管理运营",
+    "start_index": 276,
+    "end_exclusive": 315,
+    "message_count": 39,
+    "title": "科研生产表与上线材料",
+    "remaining_goal_disposition": "已有008关联背景",
+    "reason": "同工期/审批目标不重复拆题；其余两电源表待核。",
+    "packaged_task_ids": [],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "OPS-S11",
+    "group": "ZKHW-AI应用-管理运营",
+    "start_index": 315,
+    "end_exclusive": 335,
+    "message_count": 20,
+    "title": "采购及设计负责岗位确认",
+    "remaining_goal_disposition": "候选待核岗位表",
+    "reason": "要区分岗位资格与具体人，当前不据口头直接扩全公司映射。",
+    "packaged_task_ids": [],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "OPS-S12",
+    "group": "ZKHW-AI应用-管理运营",
+    "start_index": 335,
+    "end_exclusive": 350,
+    "message_count": 15,
+    "title": "发布窗口及不同变更生效",
+    "remaining_goal_disposition": "新增022背景",
+    "reason": "发布声明与用户验收不同；发布窗口本身不另拆小题。",
+    "packaged_task_ids": [],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "OPS-S13",
+    "group": "ZKHW-AI应用-管理运营",
+    "start_index": 350,
+    "end_exclusive": 383,
+    "message_count": 33,
+    "title": "验收附件无法上传与随机附件推进",
+    "remaining_goal_disposition": "候选待核原文件/界面",
+    "reason": "随机文件过任务不证明业务材料有效；未取得故障环境不写实修题。",
+    "packaged_task_ids": [],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "OPS-S14",
+    "group": "ZKHW-AI应用-管理运营",
+    "start_index": 383,
+    "end_exclusive": 405,
+    "message_count": 22,
+    "title": "科研ATE口径与角色补充",
+    "remaining_goal_disposition": "已有008",
+    "reason": "同一审批/工期目标已有题；角色配置只保留背景。",
+    "packaged_task_ids": [
+      "ZK-008"
+    ],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "OPS-S15",
+    "group": "ZKHW-AI应用-管理运营",
+    "start_index": 405,
+    "end_exclusive": 441,
+    "message_count": 36,
+    "title": "转办、认领与工作日历",
+    "remaining_goal_disposition": "候选待补环境",
+    "reason": "可做角色交接，日历根因需真实配置，不能仅凭已好判断算法。",
+    "packaged_task_ids": [],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "OPS-S16",
+    "group": "ZKHW-AI应用-管理运营",
+    "start_index": 441,
+    "end_exclusive": 481,
+    "message_count": 40,
+    "title": "旧项目生效、账户及推送问题",
+    "remaining_goal_disposition": "新增022关联背景",
+    "reason": "UI/SOP/旧实例边界保留，凭据消息不纳新题。",
+    "packaged_task_ids": [],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "OPS-S17",
+    "group": "ZKHW-AI应用-管理运营",
+    "start_index": 481,
+    "end_exclusive": 499,
+    "message_count": 18,
+    "title": "待办与岗位操作补充",
+    "remaining_goal_disposition": "上下文保留",
+    "reason": "未构成独立业务结果。",
+    "packaged_task_ids": [],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "OPS-S18",
+    "group": "ZKHW-AI应用-管理运营",
+    "start_index": 499,
+    "end_exclusive": 566,
+    "message_count": 67,
+    "title": "执行中动态验收岗位需求",
+    "remaining_goal_disposition": "新增021前史",
+    "reason": "最终规则在1345–1353，前史避免再成同目标重复题。",
+    "packaged_task_ids": [],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "OPS-S19",
+    "group": "ZKHW-AI应用-管理运营",
+    "start_index": 566,
+    "end_exclusive": 668,
+    "message_count": 102,
+    "title": "画布权限、拖拽、分图和编号",
+    "remaining_goal_disposition": "候选待核图",
+    "reason": "缺图版本与独立实际画布，不能宣称已复原全图。",
+    "packaged_task_ids": [],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "OPS-S20",
+    "group": "ZKHW-AI应用-管理运营",
+    "start_index": 668,
+    "end_exclusive": 688,
+    "message_count": 20,
+    "title": "科研生产准备、资料与鉴定前置",
+    "remaining_goal_disposition": "新增023",
+    "reason": "局部依赖明确，可直接建变更交接题。",
+    "packaged_task_ids": [
+      "ZK-023"
+    ],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "OPS-S21",
+    "group": "ZKHW-AI应用-管理运营",
+    "start_index": 688,
+    "end_exclusive": 694,
+    "message_count": 6,
+    "title": "电源合同和任务书等顺序",
+    "remaining_goal_disposition": "候选待补全流程",
+    "reason": "与已确认合同限制相关，暂不从简短反馈造全流程patch。",
+    "packaged_task_ids": [],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "OPS-S22",
+    "group": "ZKHW-AI应用-管理运营",
+    "start_index": 694,
+    "end_exclusive": 721,
+    "message_count": 27,
+    "title": "回归表与跳段建档",
+    "remaining_goal_disposition": "新增020",
+    "reason": "真实工作簿前置关系可测；恢复保存不等所有选法成功。",
+    "packaged_task_ids": [
+      "ZK-020"
+    ],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "OPS-S23",
+    "group": "ZKHW-AI应用-管理运营",
+    "start_index": 721,
+    "end_exclusive": 748,
+    "message_count": 27,
+    "title": "执行中跳过增减与权限讨论",
+    "remaining_goal_disposition": "新增025关联前史",
+    "reason": "关键依赖在1554，避免多个提问各拆一题。",
+    "packaged_task_ids": [],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "OPS-S24",
+    "group": "ZKHW-AI应用-管理运营",
+    "start_index": 748,
+    "end_exclusive": 816,
+    "message_count": 68,
+    "title": "入厂不合格分支与接收规则",
+    "remaining_goal_disposition": "已有010",
+    "reason": "数量/状态/适用分支已有题，不与销售交付的不合格场景拼同案。",
+    "packaged_task_ids": [
+      "ZK-010"
+    ],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "OPS-S25",
+    "group": "ZKHW-AI应用-管理运营",
+    "start_index": 816,
+    "end_exclusive": 844,
+    "message_count": 28,
+    "title": "回归前置和执行中选择",
+    "remaining_goal_disposition": "新增020/025",
+    "reason": "按目标去重，未改前置也需准备。",
+    "packaged_task_ids": [
+      "ZK-020"
+    ],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "OPS-S26",
+    "group": "ZKHW-AI应用-管理运营",
+    "start_index": 844,
+    "end_exclusive": 896,
+    "message_count": 52,
+    "title": "生产入口独立启动与误改范围",
+    "remaining_goal_disposition": "候选待核业务基线",
+    "reason": "电源好了不等IC好了；可后续构造入口核对，不拿截图名称直接认版本。",
+    "packaged_task_ids": [],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "OPS-S27",
+    "group": "ZKHW-AI应用-管理运营",
+    "start_index": 896,
+    "end_exclusive": 943,
+    "message_count": 47,
+    "title": "验收规则、岗位及条目数量",
+    "remaining_goal_disposition": "新增021关联背景",
+    "reason": "条目多不等规则多，动态派工使用最终确认题。",
+    "packaged_task_ids": [
+      "ZK-020"
+    ],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "OPS-S28",
+    "group": "ZKHW-AI应用-管理运营",
+    "start_index": 943,
+    "end_exclusive": 954,
+    "message_count": 11,
+    "title": "生成样例与OA正式验收报告",
+    "remaining_goal_disposition": "新增028",
+    "reason": "实际看报告两页和DOCX，样例不是业务真值。",
+    "packaged_task_ids": [
+      "ZK-028"
+    ],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "OPS-S29",
+    "group": "ZKHW-AI应用-管理运营",
+    "start_index": 954,
+    "end_exclusive": 986,
+    "message_count": 32,
+    "title": "数量非零分支和旧版反馈",
+    "remaining_goal_disposition": "已有010后续背景",
+    "reason": "旧题冻结，不追溯灌入未来消息改分。",
+    "packaged_task_ids": [],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "OPS-S30",
+    "group": "ZKHW-AI应用-管理运营",
+    "start_index": 986,
+    "end_exclusive": 1013,
+    "message_count": 27,
+    "title": "知识卡、报告与过程记录",
+    "remaining_goal_disposition": "候选待补原始执行",
+    "reason": "不读取插件/skill源码；生成报告不独立认证实际过程。",
+    "packaged_task_ids": [],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "OPS-S31",
+    "group": "ZKHW-AI应用-管理运营",
+    "start_index": 1013,
+    "end_exclusive": 1044,
+    "message_count": 31,
+    "title": "样例和外协报告转换口径",
+    "remaining_goal_disposition": "候选待核检测报告",
+    "reason": "南宁例外需具体原报告和确认回复，不能只从提问定事实。",
+    "packaged_task_ids": [],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "OPS-S32",
+    "group": "ZKHW-AI应用-管理运营",
+    "start_index": 1044,
+    "end_exclusive": 1126,
+    "message_count": 82,
+    "title": "人员显示、账户、测试及报告接口",
+    "remaining_goal_disposition": "候选待核具体页面",
+    "reason": "业务目标混杂，账号需求不机械单独成题。",
+    "packaged_task_ids": [],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "OPS-S33",
+    "group": "ZKHW-AI应用-管理运营",
+    "start_index": 1126,
+    "end_exclusive": 1185,
+    "message_count": 59,
+    "title": "动态选人、跳过与返还审批",
+    "remaining_goal_disposition": "新增021/025前史",
+    "reason": "阶段角色/审批与普通转办分开，最终确认范围外不自造规则。",
+    "packaged_task_ids": [],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "OPS-S34",
+    "group": "ZKHW-AI应用-管理运营",
+    "start_index": 1185,
+    "end_exclusive": 1226,
+    "message_count": 41,
+    "title": "采购合同不能后补及变更计数",
+    "remaining_goal_disposition": "候选待补基线",
+    "reason": "采购与销售放行合同后补不同范围；无全量基线不出精确变化数题。",
+    "packaged_task_ids": [],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "OPS-S35",
+    "group": "ZKHW-AI应用-管理运营",
+    "start_index": 1226,
+    "end_exclusive": 1250,
+    "message_count": 24,
+    "title": "操作与流程变更零散反馈",
+    "remaining_goal_disposition": "候选待核画面",
+    "reason": "截图未全核不声称确定字段变更。",
+    "packaged_task_ids": [],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "OPS-S36",
+    "group": "ZKHW-AI应用-管理运营",
+    "start_index": 1250,
+    "end_exclusive": 1272,
+    "message_count": 22,
+    "title": "ATE程序位置与阶段划分",
+    "remaining_goal_disposition": "候选待补全图",
+    "reason": "局部次序有确认，可未来与ATE原表核对，不以画布代系统结果。",
+    "packaged_task_ids": [
+      "ZK-022"
+    ],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "OPS-S37",
+    "group": "ZKHW-AI应用-管理运营",
+    "start_index": 1272,
+    "end_exclusive": 1308,
+    "message_count": 36,
+    "title": "裂片未完提前发封装与SOP绑定时点",
+    "remaining_goal_disposition": "新增022",
+    "reason": "旧任务处置和新绑定验证分开，刚配计划未必刚绑定。",
+    "packaged_task_ids": [
+      "ZK-022"
+    ],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "OPS-S38",
+    "group": "ZKHW-AI应用-管理运营",
+    "start_index": 1308,
+    "end_exclusive": 1345,
+    "message_count": 37,
+    "title": "历史记录和导出权限",
+    "remaining_goal_disposition": "候选待补对象原件",
+    "reason": "历史导入仍未有已验证接口；不能实际导入或认证完成。",
+    "packaged_task_ids": [],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "OPS-S39",
+    "group": "ZKHW-AI应用-管理运营",
+    "start_index": 1345,
+    "end_exclusive": 1354,
+    "message_count": 9,
+    "title": "按行派验收任务最终确认",
+    "remaining_goal_disposition": "新增021",
+    "reason": "保留选人范围的纠正与只等待本次应做任务。",
+    "packaged_task_ids": [
+      "ZK-021"
+    ],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "OPS-S40",
+    "group": "ZKHW-AI应用-管理运营",
+    "start_index": 1354,
+    "end_exclusive": 1386,
+    "message_count": 32,
+    "title": "显示超时与流程角色疑问",
+    "remaining_goal_disposition": "已有007/候选",
+    "reason": "显示项目超时不能认个人超时；缺后台事件不构造追责题。",
+    "packaged_task_ids": [
+      "ZK-011"
+    ],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "OPS-S41",
+    "group": "ZKHW-AI应用-管理运营",
+    "start_index": 1386,
+    "end_exclusive": 1424,
+    "message_count": 38,
+    "title": "批次报告、合同附件和兼岗",
+    "remaining_goal_disposition": "候选待核版本/具体报告",
+    "reason": "一例两报告不证明无上限，多岗位要查授权而非猜。",
+    "packaged_task_ids": [
+      "ZK-011"
+    ],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "OPS-S42",
+    "group": "ZKHW-AI应用-管理运营",
+    "start_index": 1424,
+    "end_exclusive": 1457,
+    "message_count": 33,
+    "title": "先3后9与并行需求",
+    "remaining_goal_disposition": "已有011",
+    "reason": "开放方案已有独立题。",
+    "packaged_task_ids": [
+      "ZK-011",
+      "ZK-036"
+    ],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "OPS-S43",
+    "group": "ZKHW-AI应用-管理运营",
+    "start_index": 1457,
+    "end_exclusive": 1474,
+    "message_count": 17,
+    "title": "科研图稿与任务显示",
+    "remaining_goal_disposition": "候选待核图",
+    "reason": "取得图稿不等逐边核查。",
+    "packaged_task_ids": [],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "OPS-S44",
+    "group": "ZKHW-AI应用-管理运营",
+    "start_index": 1474,
+    "end_exclusive": 1488,
+    "message_count": 14,
+    "title": "互斥入库选项同时选择",
+    "remaining_goal_disposition": "候选待核截图",
+    "reason": "真实互斥校验可扩题，尚未核截图及原选项，不定为系统已修。",
+    "packaged_task_ids": [],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "OPS-S45",
+    "group": "ZKHW-AI应用-管理运营",
+    "start_index": 1488,
+    "end_exclusive": 1511,
+    "message_count": 23,
+    "title": "科研复制与后续执行纪要",
+    "remaining_goal_disposition": "新增036",
+    "reason": "主要目标为配置复用，不把纪要中未核事项当已确认规则。",
+    "packaged_task_ids": [
+      "ZK-036"
+    ],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "OPS-S46",
+    "group": "ZKHW-AI应用-管理运营",
+    "start_index": 1511,
+    "end_exclusive": 1547,
+    "message_count": 36,
+    "title": "历史导入、报告顺序和误发任务",
+    "remaining_goal_disposition": "候选待补运行环境",
+    "reason": "历史数据需开ZIP核归属，错误下发要实际事件；不假装已导入。",
+    "packaged_task_ids": [],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "OPS-S47",
+    "group": "ZKHW-AI应用-管理运营",
+    "start_index": 1547,
+    "end_exclusive": 1554,
+    "message_count": 7,
+    "title": "泳道文件两版",
+    "remaining_goal_disposition": "新增033",
+    "reason": "具体澄清版1579提供读法。",
+    "packaged_task_ids": [
+      "ZK-033"
+    ],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "OPS-S48",
+    "group": "ZKHW-AI应用-管理运营",
+    "start_index": 1554,
+    "end_exclusive": 1558,
+    "message_count": 4,
+    "title": "删鉴定阶段但仍保留成果依赖",
+    "remaining_goal_disposition": "新增025",
+    "reason": "以具体冲突做多方案研究，不把任意跳过当批准。",
+    "packaged_task_ids": [
+      "ZK-025"
+    ],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "OPS-S49",
+    "group": "ZKHW-AI应用-管理运营",
+    "start_index": 1558,
+    "end_exclusive": 1597,
+    "message_count": 39,
+    "title": "泳道预览、连线与全图阅读",
+    "remaining_goal_disposition": "新增033",
+    "reason": "实际核读表头和局部明细，未逐个图形/箭头核验。",
+    "packaged_task_ids": [
+      "ZK-033"
+    ],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "OPS-S50",
+    "group": "ZKHW-AI应用-管理运营",
+    "start_index": 1597,
+    "end_exclusive": 1603,
+    "message_count": 6,
+    "title": "R530定位及画布操作",
+    "remaining_goal_disposition": "新增030前史",
+    "reason": "源行号不是执行顺序。",
+    "packaged_task_ids": [
+      "ZK-025",
+      "ZK-030"
+    ],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "OPS-S51",
+    "group": "ZKHW-AI应用-管理运营",
+    "start_index": 1603,
+    "end_exclusive": 1606,
+    "message_count": 3,
+    "title": "跳过大阶段试验反馈",
+    "remaining_goal_disposition": "新增025",
+    "reason": "只支持该次有限复验。",
+    "packaged_task_ids": [
+      "ZK-025"
+    ],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "OPS-S52",
+    "group": "ZKHW-AI应用-管理运营",
+    "start_index": 1606,
+    "end_exclusive": 1624,
+    "message_count": 18,
+    "title": "历史材料、画布分图和建档",
+    "remaining_goal_disposition": "候选待核原图/ZIP",
+    "reason": "未从全档案/画布建立唯一业务真值。",
+    "packaged_task_ids": [],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "OPS-S53",
+    "group": "ZKHW-AI应用-管理运营",
+    "start_index": 1624,
+    "end_exclusive": 1628,
+    "message_count": 4,
+    "title": "R530先派发与94–96项分页",
+    "remaining_goal_disposition": "新增030",
+    "reason": "两个现象分别判断，用户是的仅本例确认。",
+    "packaged_task_ids": [
+      "ZK-030"
+    ],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "OPS-S54",
+    "group": "ZKHW-AI应用-管理运营",
+    "start_index": 1628,
+    "end_exclusive": 1640,
+    "message_count": 12,
+    "title": "历史书籍与生产包导入",
+    "remaining_goal_disposition": "候选待核ZIP内容",
+    "reason": "压缩包1.85GB已列条目，未全开内容；不构造假想导入执行任务。",
+    "packaged_task_ids": [
+      "ZK-011"
+    ],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "OPS-S55",
+    "group": "ZKHW-AI应用-管理运营",
+    "start_index": 1640,
+    "end_exclusive": 1660,
+    "message_count": 20,
+    "title": "临时交付并行与资料前置",
+    "remaining_goal_disposition": "已有011",
+    "reason": "保持独立实例，不与先3后9合成一单。",
+    "packaged_task_ids": [
+      "ZK-011"
+    ],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "OPS-S56",
+    "group": "ZKHW-AI应用-管理运营",
+    "start_index": 1660,
+    "end_exclusive": 1685,
+    "message_count": 25,
+    "title": "画布恢复和导入追问",
+    "remaining_goal_disposition": "候选待补恢复证据",
+    "reason": "基本都在非逐项恢复验收，权限恢复不等数据恢复。",
+    "packaged_task_ids": [],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "OPS-S57",
+    "group": "ZKHW-AI应用-管理运营",
+    "start_index": 1685,
+    "end_exclusive": 1691,
+    "message_count": 6,
+    "title": "版本附件与科研发版",
+    "remaining_goal_disposition": "新增022关联背景",
+    "reason": "v2.2/v2.23边界不能反向更改历史题答案。",
+    "packaged_task_ids": [
+      "ZK-024"
+    ],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "OPS-S58",
+    "group": "ZKHW-AI应用-管理运营",
+    "start_index": 1691,
+    "end_exclusive": 1693,
+    "message_count": 2,
+    "title": "电源顺序澄清与历史导入安排",
+    "remaining_goal_disposition": "新增024/候选",
+    "reason": "电源确认1711可成局部变更；导入尚未测试证明。",
+    "packaged_task_ids": [
+      "ZK-024"
+    ],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "OPS-S59",
+    "group": "ZKHW-AI应用-管理运营",
+    "start_index": 1693,
+    "end_exclusive": 1705,
+    "message_count": 12,
+    "title": "复制科研全套配置澄清",
+    "remaining_goal_disposition": "新增036",
+    "reason": "科研不套生产通知审批，复制后仍要按本项目调整。",
+    "packaged_task_ids": [
+      "ZK-036"
+    ],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "OPS-S60",
+    "group": "ZKHW-AI应用-管理运营",
+    "start_index": 1705,
+    "end_exclusive": 1710,
+    "message_count": 5,
+    "title": "周期修改与意见输入框",
+    "remaining_goal_disposition": "候选待核页面",
+    "reason": "具体字段待查原画面，不能仅据请求称已实现。",
+    "packaged_task_ids": [],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "OPS-S61",
+    "group": "ZKHW-AI应用-管理运营",
+    "start_index": 1710,
+    "end_exclusive": 1713,
+    "message_count": 3,
+    "title": "电源业务确认与样例包回复",
+    "remaining_goal_disposition": "新增024",
+    "reason": "样例没问题不等导入运行成功。",
+    "packaged_task_ids": [
+      "ZK-024"
+    ],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "OPS-S62",
+    "group": "ZKHW-AI应用-管理运营",
+    "start_index": 1713,
+    "end_exclusive": 1723,
+    "message_count": 10,
+    "title": "历史导入接口与新请求",
+    "remaining_goal_disposition": "候选待补接口/手册",
+    "reason": "开发完正在测试不是用户验收。",
+    "packaged_task_ids": [],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "OPS-S63",
+    "group": "ZKHW-AI应用-管理运营",
+    "start_index": 1723,
+    "end_exclusive": 1724,
+    "message_count": 1,
+    "title": "科研复制可测声明",
+    "remaining_goal_disposition": "新增036",
+    "reason": "未有用户验收。",
+    "packaged_task_ids": [
+      "ZK-036"
+    ],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "OPS-S64",
+    "group": "ZKHW-AI应用-管理运营",
+    "start_index": 1724,
+    "end_exclusive": 1732,
+    "message_count": 8,
+    "title": "采购接收、现场验收选做与同步",
+    "remaining_goal_disposition": "候选待补确认",
+    "reason": "近期新请求未确认，不倒写为前期已批准规则。",
+    "packaged_task_ids": [],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "SALES-S01",
+    "group": "ZKHW-AI应用-销售管理",
+    "start_index": 0,
+    "end_exclusive": 28,
+    "message_count": 28,
+    "title": "培训题库来源与材料修正",
+    "remaining_goal_disposition": "候选待核原始培训材料",
+    "reason": "AI卷和标准答案不能独立作真值；外链材料快照不足。",
+    "packaged_task_ids": [],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "SALES-S02",
+    "group": "ZKHW-AI应用-销售管理",
+    "start_index": 28,
+    "end_exclusive": 39,
+    "message_count": 11,
+    "title": "培训角色DRI岗位化",
+    "remaining_goal_disposition": "候选或背景",
+    "reason": "局部岗位澄清太小，未来与培训任务合并，避免逐句话出题。",
+    "packaged_task_ids": [],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "SALES-S03",
+    "group": "ZKHW-AI应用-销售管理",
+    "start_index": 39,
+    "end_exclusive": 58,
+    "message_count": 19,
+    "title": "出题目的和考核上线准备",
+    "remaining_goal_disposition": "候选待补原件",
+    "reason": "题型原则已明确，缺最终实际考核方案和材料快照。",
+    "packaged_task_ids": [
+      "ZK-001"
+    ],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "SALES-S04",
+    "group": "ZKHW-AI应用-销售管理",
+    "start_index": 58,
+    "end_exclusive": 73,
+    "message_count": 15,
+    "title": "销售内勤SOP确认版本",
+    "remaining_goal_disposition": "已有001",
+    "reason": "不以标题/版本号替代内容及确认链。",
+    "packaged_task_ids": [
+      "ZK-001"
+    ],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "SALES-S05",
+    "group": "ZKHW-AI应用-销售管理",
+    "start_index": 73,
+    "end_exclusive": 107,
+    "message_count": 34,
+    "title": "问题表反馈和资料补交",
+    "remaining_goal_disposition": "候选待逐格核确认表",
+    "reason": "原附件已留存，未逐项完整核查此表，不用全回复证明全链。",
+    "packaged_task_ids": [],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "SALES-S06",
+    "group": "ZKHW-AI应用-销售管理",
+    "start_index": 107,
+    "end_exclusive": 149,
+    "message_count": 42,
+    "title": "放行质量流程图与职责确认",
+    "remaining_goal_disposition": "新增015前史及候选",
+    "reason": "缺在线画布历史，不宣称已复原四图全部细节。",
+    "packaged_task_ids": [],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "SALES-S07",
+    "group": "ZKHW-AI应用-销售管理",
+    "start_index": 149,
+    "end_exclusive": 164,
+    "message_count": 15,
+    "title": "上线试跑与跨岗位协作",
+    "remaining_goal_disposition": "上下文保留",
+    "reason": "上线和愿试不是实际通过。",
+    "packaged_task_ids": [],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "SALES-S08",
+    "group": "ZKHW-AI应用-销售管理",
+    "start_index": 164,
+    "end_exclusive": 187,
+    "message_count": 23,
+    "title": "试卷导入、权限和重填成本",
+    "remaining_goal_disposition": "候选待核导入文件",
+    "reason": "需要核无答案卷与字段映射，模型生成答案不能自证业务真值。",
+    "packaged_task_ids": [],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "SALES-S09",
+    "group": "ZKHW-AI应用-销售管理",
+    "start_index": 187,
+    "end_exclusive": 208,
+    "message_count": 21,
+    "title": "多账号试跑与测试考核范围",
+    "remaining_goal_disposition": "候选待核当时口径",
+    "reason": "保留跨账号相互挤下线；凭据相关原句不扩散至新输入。",
+    "packaged_task_ids": [],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "SALES-S10",
+    "group": "ZKHW-AI应用-销售管理",
+    "start_index": 208,
+    "end_exclusive": 242,
+    "message_count": 34,
+    "title": "单流程与独立业务起点冲突",
+    "remaining_goal_disposition": "新增015前史",
+    "reason": "后续两表正式澄清，不再构造同目标重复题。",
+    "packaged_task_ids": [],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "SALES-S11",
+    "group": "ZKHW-AI应用-销售管理",
+    "start_index": 242,
+    "end_exclusive": 249,
+    "message_count": 7,
+    "title": "试卷导入仍失败及结果包",
+    "remaining_goal_disposition": "候选待核真实输入输出",
+    "reason": "缺稳定导入环境与映射验证，不编造自动修复。",
+    "packaged_task_ids": [],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "SALES-S12",
+    "group": "ZKHW-AI应用-销售管理",
+    "start_index": 249,
+    "end_exclusive": 275,
+    "message_count": 26,
+    "title": "线上范围双表与确认",
+    "remaining_goal_disposition": "新增015",
+    "reason": "逐行核两份同名表，提醒参数仍未全答。",
+    "packaged_task_ids": [
+      "ZK-015"
+    ],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "SALES-S13",
+    "group": "ZKHW-AI应用-销售管理",
+    "start_index": 275,
+    "end_exclusive": 283,
+    "message_count": 8,
+    "title": "待领项目定位与新建生效",
+    "remaining_goal_disposition": "新增017/018背景",
+    "reason": "并非所有待领问题是账号错误。",
+    "packaged_task_ids": [],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "SALES-S14",
+    "group": "ZKHW-AI应用-销售管理",
+    "start_index": 283,
+    "end_exclusive": 314,
+    "message_count": 31,
+    "title": "开票与合同附件等小改动",
+    "remaining_goal_disposition": "候选待核字段及原表",
+    "reason": "可发展文档/批量录入任务，但未核截图字段不定唯一答案。",
+    "packaged_task_ids": [],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "SALES-S15",
+    "group": "ZKHW-AI应用-销售管理",
+    "start_index": 314,
+    "end_exclusive": 348,
+    "message_count": 34,
+    "title": "审批流、登录和账号问题",
+    "remaining_goal_disposition": "新增018背景及候选",
+    "reason": "人员存在不等具备该步骤资格；未分离现网不可写实修题。",
+    "packaged_task_ids": [],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "SALES-S16",
+    "group": "ZKHW-AI应用-销售管理",
+    "start_index": 348,
+    "end_exclusive": 381,
+    "message_count": 33,
+    "title": "双章上传被字段阻塞",
+    "remaining_goal_disposition": "候选待核截图",
+    "reason": "已改但旧项目不生效；没有明确最终回执，不认证成功。",
+    "packaged_task_ids": [],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "SALES-S17",
+    "group": "ZKHW-AI应用-销售管理",
+    "start_index": 381,
+    "end_exclusive": 407,
+    "message_count": 26,
+    "title": "计划负责人和岗位认领",
+    "remaining_goal_disposition": "新增018背景",
+    "reason": "多产品对应人不固定，不能用一人常量替岗位机制。",
+    "packaged_task_ids": [],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "SALES-S18",
+    "group": "ZKHW-AI应用-销售管理",
+    "start_index": 407,
+    "end_exclusive": 471,
+    "message_count": 64,
+    "title": "批量开票、付款和问题收集",
+    "remaining_goal_disposition": "候选待核业务单据",
+    "reason": "有真实工作量但缺批量文件与已定字段，不能仅写泛化需求即完成。",
+    "packaged_task_ids": [],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "SALES-S19",
+    "group": "ZKHW-AI应用-销售管理",
+    "start_index": 471,
+    "end_exclusive": 530,
+    "message_count": 59,
+    "title": "十分钟要求、提醒和超时解释",
+    "remaining_goal_disposition": "新增017及已有007关联",
+    "reason": "平台截止与个人绩效不同；不能拿系统标签直接追责。",
+    "packaged_task_ids": [
+      "ZK-004",
+      "ZK-017"
+    ],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "SALES-S20",
+    "group": "ZKHW-AI应用-销售管理",
+    "start_index": 530,
+    "end_exclusive": 576,
+    "message_count": 46,
+    "title": "审批状态、待办和发版反馈",
+    "remaining_goal_disposition": "候选待核状态原件",
+    "reason": "完成标签未说明审批内容，多条界面问题不机械独立成题。",
+    "packaged_task_ids": [
+      "ZK-004"
+    ],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "SALES-S21",
+    "group": "ZKHW-AI应用-销售管理",
+    "start_index": 576,
+    "end_exclusive": 588,
+    "message_count": 12,
+    "title": "合同撤回终止需求",
+    "remaining_goal_disposition": "新增032",
+    "reason": "合同改需求与检验返工分开。",
+    "packaged_task_ids": [
+      "ZK-004",
+      "ZK-032"
+    ],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "SALES-S22",
+    "group": "ZKHW-AI应用-销售管理",
+    "start_index": 588,
+    "end_exclusive": 619,
+    "message_count": 31,
+    "title": "打印、创建入口与账号排查",
+    "remaining_goal_disposition": "已有004及候选",
+    "reason": "打印题冻结；本轮不灌入未来修复反馈改原题得分。",
+    "packaged_task_ids": [
+      "ZK-004"
+    ],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "SALES-S23",
+    "group": "ZKHW-AI应用-销售管理",
+    "start_index": 619,
+    "end_exclusive": 638,
+    "message_count": 19,
+    "title": "审批意见可见性",
+    "remaining_goal_disposition": "候选待核页面",
+    "reason": "完成/通过标签不足，需原表/审批内容才能做真正产物修订题。",
+    "packaged_task_ids": [
+      "ZK-004"
+    ],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "SALES-S24",
+    "group": "ZKHW-AI应用-销售管理",
+    "start_index": 638,
+    "end_exclusive": 690,
+    "message_count": 52,
+    "title": "待办误登、提醒和人员池",
+    "remaining_goal_disposition": "新增017/018背景",
+    "reason": "明确纠正误登，但不可解释后续所有无提醒。",
+    "packaged_task_ids": [
+      "ZK-004",
+      "ZK-017"
+    ],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "SALES-S25",
+    "group": "ZKHW-AI应用-销售管理",
+    "start_index": 690,
+    "end_exclusive": 714,
+    "message_count": 24,
+    "title": "检验资料与不合格阻塞",
+    "remaining_goal_disposition": "新增035前史",
+    "reason": "后续按最终独立化诉求成题。",
+    "packaged_task_ids": [
+      "ZK-004",
+      "ZK-032"
+    ],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "SALES-S26",
+    "group": "ZKHW-AI应用-销售管理",
+    "start_index": 714,
+    "end_exclusive": 770,
+    "message_count": 56,
+    "title": "裸芯删除、岗位及编号",
+    "remaining_goal_disposition": "候选待核图及字段",
+    "reason": "编号CDFX与OA CDLC区别明确，尚未核完整检索界面与生效。",
+    "packaged_task_ids": [
+      "ZK-004",
+      "ZK-018"
+    ],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "SALES-S27",
+    "group": "ZKHW-AI应用-销售管理",
+    "start_index": 770,
+    "end_exclusive": 826,
+    "message_count": 56,
+    "title": "照片留痕、后补合同与流程字段",
+    "remaining_goal_disposition": "新增035/032背景及候选",
+    "reason": "已有照片不等实际数量核验；后补在销售不能推广至采购。",
+    "packaged_task_ids": [
+      "ZK-004",
+      "ZK-032",
+      "ZK-035"
+    ],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "SALES-S28",
+    "group": "ZKHW-AI应用-销售管理",
+    "start_index": 826,
+    "end_exclusive": 862,
+    "message_count": 36,
+    "title": "选人缺失、打印与删分支保护",
+    "remaining_goal_disposition": "新增018及已有004后续",
+    "reason": "前置分支依赖不能强删；原题冻结不追溯改变。",
+    "packaged_task_ids": [
+      "ZK-004",
+      "ZK-018"
+    ],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "SALES-S29",
+    "group": "ZKHW-AI应用-销售管理",
+    "start_index": 862,
+    "end_exclusive": 877,
+    "message_count": 15,
+    "title": "标识返工与打印局部反馈",
+    "remaining_goal_disposition": "新增032",
+    "reason": "定点返工不能无条件绕过全部审批。",
+    "packaged_task_ids": [
+      "ZK-032"
+    ],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "SALES-S30",
+    "group": "ZKHW-AI应用-销售管理",
+    "start_index": 877,
+    "end_exclusive": 934,
+    "message_count": 57,
+    "title": "合格品交付与不合格独立处置",
+    "remaining_goal_disposition": "新增035",
+    "reason": "保留不重复录入、审批成果打印及实物移交。",
+    "packaged_task_ids": [
+      "ZK-035"
+    ],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "SALES-S31",
+    "group": "ZKHW-AI应用-销售管理",
+    "start_index": 934,
+    "end_exclusive": 960,
+    "message_count": 26,
+    "title": "人员池14/12项仍失败",
+    "remaining_goal_disposition": "新增018",
+    "reason": "实际加池和步骤指定不是同一层。",
+    "packaged_task_ids": [
+      "ZK-018"
+    ],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "SALES-S32",
+    "group": "ZKHW-AI应用-销售管理",
+    "start_index": 960,
+    "end_exclusive": 1001,
+    "message_count": 41,
+    "title": "人员配置、错选不合格与恢复",
+    "remaining_goal_disposition": "新增018/035后续及候选",
+    "reason": "数量0但选是需核具体提交；不能只凭数值猜触发。",
+    "packaged_task_ids": [
+      "ZK-017",
+      "ZK-018",
+      "ZK-035"
+    ],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "SALES-S33",
+    "group": "ZKHW-AI应用-销售管理",
+    "start_index": 1001,
+    "end_exclusive": 1020,
+    "message_count": 19,
+    "title": "岗位推送、个人指定与重复填写",
+    "remaining_goal_disposition": "新增017",
+    "reason": "用户感受全岗位与按岗位解释并存，筛选卡顿仍未知。",
+    "packaged_task_ids": [
+      "ZK-017"
+    ],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "SALES-S34",
+    "group": "ZKHW-AI应用-销售管理",
+    "start_index": 1020,
+    "end_exclusive": 1033,
+    "message_count": 13,
+    "title": "批量导出与卡顿关联",
+    "remaining_goal_disposition": "候选待原生网关/性能记录",
+    "reason": "消息提供165次请求统计和当事人承认，足以关联线索但不足认证所有卡顿因果。",
+    "packaged_task_ids": [
+      "ZK-035"
+    ],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "SALES-S35",
+    "group": "ZKHW-AI应用-销售管理",
+    "start_index": 1033,
+    "end_exclusive": 1062,
+    "message_count": 29,
+    "title": "成果后补、文件替换与退换货",
+    "remaining_goal_disposition": "新增032背景及候选",
+    "reason": "成果待完善不等已验收；上传移除已有按钮无需再造修复题。",
+    "packaged_task_ids": [
+      "ZK-035"
+    ],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "SALES-S36",
+    "group": "ZKHW-AI应用-销售管理",
+    "start_index": 1062,
+    "end_exclusive": 1077,
+    "message_count": 15,
+    "title": "质量和不合格流程是否重设",
+    "remaining_goal_disposition": "新增035",
+    "reason": "能跑通与是否需业务重设分开。",
+    "packaged_task_ids": [
+      "ZK-013",
+      "ZK-031",
+      "ZK-035"
+    ],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "SALES-S37",
+    "group": "ZKHW-AI应用-销售管理",
+    "start_index": 1077,
+    "end_exclusive": 1084,
+    "message_count": 7,
+    "title": "再次分析触发二轮计划",
+    "remaining_goal_disposition": "新增031",
+    "reason": "自动再次分析和手动退回需分轮核对。",
+    "packaged_task_ids": [
+      "ZK-013",
+      "ZK-031",
+      "ZK-035"
+    ],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "SALES-S38",
+    "group": "ZKHW-AI应用-销售管理",
+    "start_index": 1084,
+    "end_exclusive": 1097,
+    "message_count": 13,
+    "title": "独立处置与单文件导出",
+    "remaining_goal_disposition": "新增035及已有012",
+    "reason": "导出需求已经独立成题，不再拆按钮小题。",
+    "packaged_task_ids": [
+      "ZK-012",
+      "ZK-013",
+      "ZK-035"
+    ],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "SALES-S39",
+    "group": "ZKHW-AI应用-销售管理",
+    "start_index": 1097,
+    "end_exclusive": 1106,
+    "message_count": 9,
+    "title": "合同多人并行会签",
+    "remaining_goal_disposition": "新增016",
+    "reason": "不只是多选控件。",
+    "packaged_task_ids": [
+      "ZK-016",
+      "ZK-032",
+      "ZK-035"
+    ],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "SALES-S40",
+    "group": "ZKHW-AI应用-销售管理",
+    "start_index": 1106,
+    "end_exclusive": 1116,
+    "message_count": 10,
+    "title": "错误流程、暂停和会签重审",
+    "remaining_goal_disposition": "新增016/032",
+    "reason": "暂停只是应该，非用户成功回执。",
+    "packaged_task_ids": [
+      "ZK-016",
+      "ZK-032"
+    ],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "SALES-S41",
+    "group": "ZKHW-AI应用-销售管理",
+    "start_index": 1116,
+    "end_exclusive": 1128,
+    "message_count": 12,
+    "title": "质量会议与六图原件",
+    "remaining_goal_disposition": "已有013",
+    "reason": "有会议邀请与会后诉求，不冒称已看录像。",
+    "packaged_task_ids": [
+      "ZK-013",
+      "ZK-035"
+    ],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "SALES-S42",
+    "group": "ZKHW-AI应用-销售管理",
+    "start_index": 1128,
+    "end_exclusive": 1135,
+    "message_count": 7,
+    "title": "会签驳回范围与发版",
+    "remaining_goal_disposition": "新增016/035",
+    "reason": "合同本步骤全员重做，通知单多计划另有需求。",
+    "packaged_task_ids": [
+      "ZK-016",
+      "ZK-035"
+    ],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "SALES-S43",
+    "group": "ZKHW-AI应用-销售管理",
+    "start_index": 1135,
+    "end_exclusive": 1145,
+    "message_count": 10,
+    "title": "岗位异常与恢复",
+    "remaining_goal_disposition": "候选待核部署/原生事件",
+    "reason": "恢复一例不证明所有版本/角色已无误。",
+    "packaged_task_ids": [],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "SALES-S44",
+    "group": "ZKHW-AI应用-销售管理",
+    "start_index": 1145,
+    "end_exclusive": 1162,
+    "message_count": 17,
+    "title": "六质量业务独立与条件争论",
+    "remaining_goal_disposition": "已有013",
+    "reason": "原独立入口题保留，不同业务不强串。",
+    "packaged_task_ids": [
+      "ZK-013"
+    ],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "SALES-S45",
+    "group": "ZKHW-AI应用-销售管理",
+    "start_index": 1162,
+    "end_exclusive": 1164,
+    "message_count": 2,
+    "title": "会签误选不可取消",
+    "remaining_goal_disposition": "新增016",
+    "reason": "上线声明不能抵销后续实际反馈。",
+    "packaged_task_ids": [
+      "ZK-013",
+      "ZK-016"
+    ],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "SALES-S46",
+    "group": "ZKHW-AI应用-销售管理",
+    "start_index": 1164,
+    "end_exclusive": 1183,
+    "message_count": 19,
+    "title": "六分支配置与布局展开",
+    "remaining_goal_disposition": "已有013及候选",
+    "reason": "折叠操作有实际录屏但本轮未逐帧看，不以文字宣布全UI通过。",
+    "packaged_task_ids": [
+      "ZK-013"
+    ],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "SALES-S47",
+    "group": "ZKHW-AI应用-销售管理",
+    "start_index": 1183,
+    "end_exclusive": 1187,
+    "message_count": 4,
+    "title": "六入口和附件不同步",
+    "remaining_goal_disposition": "已有013",
+    "reason": "图区正确不等线上已同步。",
+    "packaged_task_ids": [
+      "ZK-013"
+    ],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "SALES-S48",
+    "group": "ZKHW-AI应用-销售管理",
+    "start_index": 1187,
+    "end_exclusive": 1192,
+    "message_count": 5,
+    "title": "取消选择修复说明",
+    "remaining_goal_disposition": "新增016",
+    "reason": "再次点击取消只是说明，还缺用户独立复验。",
+    "packaged_task_ids": [
+      "ZK-012",
+      "ZK-013",
+      "ZK-016"
+    ],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  },
+  {
+    "scene_id": "SALES-S49",
+    "group": "ZKHW-AI应用-销售管理",
+    "start_index": 1192,
+    "end_exclusive": 1199,
+    "message_count": 7,
+    "title": "导出计划报告和原格式",
+    "remaining_goal_disposition": "已有012",
+    "reason": "格式和审核前后取文件规则已有独立题。",
+    "packaged_task_ids": [
+      "ZK-012"
+    ],
+    "boundary": "主上下文区间，可能夹杂其他话题/系统通知；纳入任务是输入关系，不代表每条消息都是正确答案依据。"
+  }
+]

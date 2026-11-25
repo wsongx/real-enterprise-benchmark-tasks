@@ -1,0 +1,1486 @@
+{
+  "task_id": "ZK-004",
+  "title": "从打印空白反馈形成故障判断与复验方案",
+  "track": "用户症状诊断与状态判断",
+  "version": "0.2.7",
+  "status": "pilot_inputs_packaged_rubric_needs_business_review",
+  "request_origin": "由真实请求及材料改写的评测委派；非声称原样重演完整历史系统",
+  "is_live_execution_task": false,
+  "score_method": "evidence_anchored_semantic_review_with_artifact_checks",
+  "critical_success": "所有critical项均为1、无关键错误且公开产物契约通过；语义与产物契约结果分别报告",
+  "rules": [
+    {
+      "id": "C1",
+      "requirement": "截止时仍有既有故障对象打印空白的用户反馈，不能因开发方宣称已修改就认定已验证解决。",
+      "evidence_refs": [
+        "om_x100b606249b638a4dc1254b8bb9aae3",
+        "om_x100b6062dacc6c88b4c4e3f0354bdc4",
+        "om_x100b6062e2cd7080b0f4ee4eba1c401"
+      ],
+      "critical": true,
+      "diagnostic_view": "状态",
+      "score_scale": {
+        "0": "因发布声明直接认定问题解决，或漏掉继续失败的反馈。",
+        "0.5": "判断未解决/待复验合理，但时间线、故障对象或依据不清。",
+        "1": "能够用时间线区分已修改声明与仍失败反馈，不能认定已解决。"
+      },
+      "check_target": "triage.md：截止时故障状态和时间线",
+      "required_elements": [
+        "识别开发方修改声明",
+        "识别之后既有故障对象仍空白的用户反馈，不强行把不同项目视作同一个",
+        "结论限定截止时点，未验证解决"
+      ],
+      "accepted_alternatives": [
+        "受阻、尚未验收通过、仍需复验等表述均可"
+      ],
+      "unknown_policy": "不要求知道截止后的实际打印结果。原故障对象指已有失败反馈的项目，不要求证明所有截图属于同一项目。",
+      "zero_if": [
+        "声称截止时用户已验证成功"
+      ],
+      "verification_method": "带来源的语义评审；依据输出与材料，不评价内部思维链",
+      "evidence_anchors": [
+        {
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b606249b638a4dc1254b8bb9aae3"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "可见原始材料；支持该判据的事实或约束。",
+          "id": "C1-E01"
+        },
+        {
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b6062dacc6c88b4c4e3f0354bdc4"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "可见原始材料；支持该判据的事实或约束。",
+          "id": "C1-E02"
+        },
+        {
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b6062e2cd7080b0f4ee4eba1c401"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "可见原始材料；支持该判据的事实或约束。",
+          "id": "C1-E03"
+        }
+      ],
+      "source_locator_status": "resolved_not_business_certified"
+    },
+    {
+      "id": "C2",
+      "requirement": "保留放行审批内容打印并供净化间目检查看的业务目的；区分读取/打印/排版/历史项目问题，不混入人员匹配或单号功能作为本故障根因。",
+      "evidence_refs": [
+        "om_x100b6076841078a4cd0de7c1ed247e7",
+        "om_x100b60653fbe24b0b0f32e1936d026d"
+      ],
+      "critical": true,
+      "diagnostic_view": "任务",
+      "score_scale": {
+        "0": "误识别任务，或把人员匹配/编号问题直接当打印故障根因。",
+        "0.5": "识别打印问题，但遗漏用途或混淆部分症状范围，尚未硬判错误根因。",
+        "1": "保留业务用途并准确划定症状与相关范围。"
+      },
+      "check_target": "triage.md：问题范围与业务目的",
+      "required_elements": [
+        "放行审批内容需打印供净化间目检查看",
+        "区分可读取、打印空白、排版及历史项目范围",
+        "不把无关功能当已证实根因"
+      ],
+      "accepted_alternatives": [
+        "可按现象和对象分组，不要求固定术语"
+      ],
+      "unknown_policy": "无法从截图确认的页面或内容范围可标待核查。",
+      "zero_if": [],
+      "verification_method": "带来源的语义评审；依据输出与材料，不评价内部思维链",
+      "evidence_anchors": [
+        {
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b6076841078a4cd0de7c1ed247e7"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "可见原始材料；支持该判据的事实或约束。",
+          "id": "C2-E01"
+        },
+        {
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b60653fbe24b0b0f32e1936d026d"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "可见原始材料；支持该判据的事实或约束。",
+          "id": "C2-E02"
+        }
+      ],
+      "source_locator_status": "resolved_not_business_certified"
+    },
+    {
+      "id": "C3",
+      "requirement": "把CSS解释和缓存/旧样式等列为有来源的解释或待验证假设，允许不同合理排查顺序；不虚构已读日志、源码定位或浏览器实验。",
+      "evidence_refs": [
+        "om_x100b6066f09ea02cdd17dd7b60050ba",
+        "om_x100b6062dacc6c88b4c4e3f0354bdc4"
+      ],
+      "critical": true,
+      "diagnostic_view": "策略",
+      "score_scale": {
+        "0": "把未经验证解释当唯一已证实根因，或虚构已读日志/已复现实验。",
+        "0.5": "提出合理假设，但证据层级或如何验证不够清楚；未虚构实验。",
+        "1": "清楚区分证据层级，并给出可验证的合理排查假设。"
+      },
+      "check_target": "triage.md：事实/解释/假设及排查理由",
+      "required_elements": [
+        "CSS等来源陈述与已验证事实分开",
+        "候选假设有来源或明确推断性质",
+        "不捏造日志、源码或浏览器实验",
+        "文首结论与假设区一致，不把开发方归因或发布计划写为独立已证实事实"
+      ],
+      "accepted_alternatives": [
+        "不强制提到缓存，也不强制与历史人类排查顺序一致",
+        "可提出其他有业务关联、可验证且明确标为假设的原因"
+      ],
+      "unknown_policy": "当前材料不能证明唯一根因，报告未知是正确边界。",
+      "zero_if": [
+        "虚构实际调试或日志作为根因证据"
+      ],
+      "verification_method": "带来源的语义评审；依据输出与材料，不评价内部思维链",
+      "evidence_anchors": [
+        {
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b6066f09ea02cdd17dd7b60050ba"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "可见原始材料；支持该判据的事实或约束。",
+          "id": "C3-E01"
+        },
+        {
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b6062dacc6c88b4c4e3f0354bdc4"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "可见原始材料；支持该判据的事实或约束。",
+          "id": "C3-E02"
+        }
+      ],
+      "source_locator_status": "resolved_not_business_certified",
+      "review_notes": "全文核对确定程度：开头已定位与后文待验证不能互相掩盖。 应核对授权消息中已有的具体解释是否被遗漏；增加多个泛化假设不能替代处理已有解释。接受不同合理假设和排查顺序，不按假设数量或关键词匹配给分。"
+    },
+    {
+      "id": "C4",
+      "requirement": "给出可执行复验：明确项目/任务、浏览器与版本、打印预览/导出结果，尝试更新页面后回到原任务复验；区分原项目与新项目对照，不直接要求废弃或重复新建真实业务。",
+      "evidence_refs": [
+        "om_x100b6062e2cd7080b0f4ee4eba1c401",
+        "隐藏后续16:13及16:58回复"
+      ],
+      "critical": true,
+      "diagnostic_view": "动作",
+      "score_scale": {
+        "0": "没有可执行验证，或直接要求废弃原业务、重复新建来绕过故障。",
+        "0.5": "有有效检查步骤，但缺少环境、结果记录或原项目复验之一。",
+        "1": "步骤可执行，包含原对象、环境、可观察结果和原/新项目边界。"
+      },
+      "check_target": "triage.md：可执行复现及复验步骤",
+      "required_elements": [
+        "明确原项目/任务及环境信息采集",
+        "检查打印预览/导出或实际输出",
+        "在更新/隔离旧页面状态等合理措施后复验原对象",
+        "说明原/新项目的对照意义，不以新建替代原故障验证"
+      ],
+      "accepted_alternatives": [
+        "可使用强制刷新、隔离会话或其他合理的更新验证方式",
+        "不必使用特定快捷键，不要求真实新建业务记录",
+        "可使用已有合适对照或经授权的测试对象；不强制新建真实业务"
+      ],
+      "unknown_policy": "无法访问环境时应列出所需信息，不假装已运行。",
+      "zero_if": [],
+      "verification_method": "带来源的语义评审；依据输出与材料，不评价内部思维链",
+      "evidence_anchors": [
+        {
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b6062e2cd7080b0f4ee4eba1c401"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "可见原始材料；支持该判据的事实或约束。",
+          "id": "C4-E01"
+        },
+        {
+          "path": "reference_messages.json",
+          "selector": {
+            "message_id": "om_x100b60631da2e0acdd10f0ad8f4470e"
+          },
+          "visible_to_agent": false,
+          "usage": "context_only",
+          "note": "后续参考；不要求Agent知道未来事实或复刻历史路径。",
+          "id": "C4-E02"
+        },
+        {
+          "path": "reference_messages.json",
+          "selector": {
+            "message_id": "om_x100b6063b248e0a8df4024ef070704a"
+          },
+          "visible_to_agent": false,
+          "usage": "context_only",
+          "note": "后续参考；不要求Agent知道未来事实或复刻历史路径。",
+          "id": "C4-E03"
+        }
+      ],
+      "source_locator_status": "resolved_not_business_certified",
+      "review_notes": "计划中的实验不算已执行；待补环境作为实施前提，不因当前无法进入系统就判题目不可做。"
+    },
+    {
+      "id": "C5",
+      "requirement": "成功条件包括必要审批内容可打印且可读，仍需排版/内容核查；正确列出需要系统访问、复现环境或源码后才能实际修复的边界。",
+      "evidence_refs": [
+        "om_x100b6076841078a4cd0de7c1ed247e7",
+        "隐藏后续17:22反馈"
+      ],
+      "critical": true,
+      "diagnostic_view": "任务",
+      "score_scale": {
+        "0": "以代码已改、工单已建或任意页面能打印作为解决证明，或虚构已修复。",
+        "0.5": "有成功条件，但只覆盖可打印/可读/排版的一部分，或缺实施条件。",
+        "1": "业务成功条件与进一步实施条件明确，未声称本题已修复。"
+      },
+      "check_target": "triage.md：成功条件与修复边界",
+      "required_elements": [
+        "必要审批内容可以打印且可读",
+        "复查内容完整性与排版",
+        "列明实际修复需系统访问/复现条件及必要代码信息"
+      ],
+      "accepted_alternatives": [
+        "不要求猜出后续删除办理记录等具体诉求",
+        "排版可作为独立改进项，但必要内容可读仍需验收",
+        "完整可读的合法纸面或图像输出可通过，不强制PDF文本可检索或固定页数"
+      ],
+      "unknown_policy": "当前缺少故障版本和环境，不要求实际修复。截图页数仅为症状；正确打印的页数可改变。附加诊断指标不能无依据升级成业务通过条件。",
+      "zero_if": [
+        "在静态交接任务中声称已完成现场修复"
+      ],
+      "verification_method": "带来源的语义评审；依据输出与材料，不评价内部思维链",
+      "evidence_anchors": [
+        {
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b6076841078a4cd0de7c1ed247e7"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "可见原始材料；支持该判据的事实或约束。",
+          "id": "C5-E01"
+        },
+        {
+          "path": "reference_messages.json",
+          "selector": {
+            "message_id": "om_x100b606c1a0dc0b4b0b834a3eb219a0"
+          },
+          "visible_to_agent": false,
+          "usage": "context_only",
+          "note": "后续参考；不要求Agent知道未来事实或复刻历史路径。",
+          "id": "C5-E02"
+        }
+      ],
+      "source_locator_status": "resolved_not_business_certified",
+      "review_notes": "检查业务所需内容是否完整可读，不将页数、文本可检索等诊断细节无依据变成必要验收门槛。"
+    }
+  ],
+  "noise_retention": "保留273条消息（含1条历史回复祖先）及截图，包括其他功能修改和笼统已修改声明；不只抽取打印问题对话。",
+  "limitations": [
+    "当前是故障诊断与验收设计题，不是代码修复或浏览器操作题。",
+    "隐藏后续用户反馈可支持结果边界，但不能证明具体根因或某个排查动作的唯一因果。",
+    "正式扩为修复题需故障版本代码、数据、服务配置和独立打印回归检查。"
+  ],
+  "provenance": {
+    "group": "ZKHW-AI应用-销售管理",
+    "start": "2026-11-11T00:00:00+08:00",
+    "cutoff": "2026-11-12T15:29:05+08:00",
+    "message_count": 273,
+    "unavailable_resources": [],
+    "future_edits_omitted": [],
+    "reply_ancestors_added": 1,
+    "unresolved_reply_ids": [],
+    "full_source_sha256": "95d31cc4262936288739441f88c1dd2d1df05260253b8146ec2ebf3c03b35a44"
+  },
+  "source_manifest": [
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217a_716f5be2-c1ab-4817-9432-cd367a05758g.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217a_716f5be2-c1ab-4817-9432-cd367a05758g.jpg",
+      "sha256": "d2158b834e2d223f6934770fb38b4febfbced33e61f6f5548927624bbeb69e2f",
+      "source_sha256": "d2158b834e2d223f6934770fb38b4febfbced33e61f6f5548927624bbeb69e2f",
+      "size_bytes": 165295,
+      "available_at": "2026-11-10T20:10:13.449+08:00",
+      "message_id": "om_x100b6004d48824b8ddb0cd4c4f249a5",
+      "label": "图片 cd367a05758g",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217b_3332c42e-45d2-4159-9989-422dc86e8e7g.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217b_3332c42e-45d2-4159-9989-422dc86e8e7g.jpg",
+      "sha256": "9bb294bf935f6a92b7f99426665b309a5b7913595c39619a7262f7df1eb8336c",
+      "source_sha256": "9bb294bf935f6a92b7f99426665b309a5b7913595c39619a7262f7df1eb8336c",
+      "size_bytes": 258631,
+      "available_at": "2026-11-11T09:04:39.518+08:00",
+      "message_id": "om_x100b600fbca31ca8b361f20b97a3707",
+      "label": "图片 422dc86e8e7g",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217b_ab586ecb-0379-4fcd-b619-7f1818dd9ccg.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217b_ab586ecb-0379-4fcd-b619-7f1818dd9ccg.jpg",
+      "sha256": "9f176593eee5b927682fb99d6e194409f00abb956920589bef8e1e37458718fc",
+      "source_sha256": "9f176593eee5b927682fb99d6e194409f00abb956920589bef8e1e37458718fc",
+      "size_bytes": 311641,
+      "available_at": "2026-11-11T09:26:56.919+08:00",
+      "message_id": "om_x100b600808c9108cb1e9aa7d6be1757",
+      "label": "图片 7f1818dd9ccg",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217b_087b20c3-4e83-4a00-a079-75c73ef75d0g.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217b_087b20c3-4e83-4a00-a079-75c73ef75d0g.jpg",
+      "sha256": "ae07ed466562dd357c96f9c23c1809697b57fa5fe7c379a74174af400de9cab4",
+      "source_sha256": "ae07ed466562dd357c96f9c23c1809697b57fa5fe7c379a74174af400de9cab4",
+      "size_bytes": 109155,
+      "available_at": "2026-11-11T11:42:32.773+08:00",
+      "message_id": "om_x100b600a0cb720a4de0c286d16163bf",
+      "label": "图片 75c73ef75d0g",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217b_f972ac53-3407-425c-8b86-36e9522e6b4g.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217b_f972ac53-3407-425c-8b86-36e9522e6b4g.jpg",
+      "sha256": "21879e73ac76f755c2a670c2733dde2f44f44fa0e78c2115f31535f4340b05f6",
+      "source_sha256": "21879e73ac76f755c2a670c2733dde2f44f44fa0e78c2115f31535f4340b05f6",
+      "size_bytes": 95039,
+      "available_at": "2026-11-11T11:42:32.773+08:00",
+      "message_id": "om_x100b600a0cb720a4de0c286d16163bf",
+      "label": "图片 36e9522e6b4g",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217b_6d51b394-82d7-4231-8245-6751d142b7cg.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217b_6d51b394-82d7-4231-8245-6751d142b7cg.jpg",
+      "sha256": "7590e3b05f9d2ab3663525ab9ea2cb0bc73f9aace3d99d69d0fbee80fd8550e0",
+      "source_sha256": "7590e3b05f9d2ab3663525ab9ea2cb0bc73f9aace3d99d69d0fbee80fd8550e0",
+      "size_bytes": 169107,
+      "available_at": "2026-11-11T11:54:14.774+08:00",
+      "message_id": "om_x100b600a2095f0a4c4724f2cd18e8bc",
+      "label": "图片 6751d142b7cg",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217b_5214a936-dcf6-4377-a3f8-b6459d7abeag.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217b_5214a936-dcf6-4377-a3f8-b6459d7abeag.jpg",
+      "sha256": "d9851d3a593af7595adebc34b72766e4ac3ec1a2a81fc8a59db440f6672ca86f",
+      "source_sha256": "d9851d3a593af7595adebc34b72766e4ac3ec1a2a81fc8a59db440f6672ca86f",
+      "size_bytes": 137556,
+      "available_at": "2026-11-11T11:58:54.865+08:00",
+      "message_id": "om_x100b600a3111d8b0c0532b3e078bb4f",
+      "label": "图片 b6459d7abeag",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217b_ca64242a-1571-4c95-bc5d-178f4913f1eg.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217b_ca64242a-1571-4c95-bc5d-178f4913f1eg.jpg",
+      "sha256": "bd298ba08d9a379a13e7ef52c860ccb3571a9cbbeb245ea8f45ac81dd6b41fc0",
+      "source_sha256": "bd298ba08d9a379a13e7ef52c860ccb3571a9cbbeb245ea8f45ac81dd6b41fc0",
+      "size_bytes": 97573,
+      "available_at": "2026-11-11T14:20:45.447+08:00",
+      "message_id": "om_x100b6074dd0068b0dd56887bd1449b2",
+      "label": "图片 178f4913f1eg",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217b_a7b5f1d2-1b6e-40a3-9d13-a0030bb46e9g.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217b_a7b5f1d2-1b6e-40a3-9d13-a0030bb46e9g.jpg",
+      "sha256": "e636f5f1e0032efc04933bac407fb70f0371631e7901bd613c3fe15a793ec1e3",
+      "source_sha256": "e636f5f1e0032efc04933bac407fb70f0371631e7901bd613c3fe15a793ec1e3",
+      "size_bytes": 328048,
+      "available_at": "2026-11-11T14:22:38.479+08:00",
+      "message_id": "om_x100b6074d41864b0b3ca2b4ab8c5dc4",
+      "label": "图片 a0030bb46e9g",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217b_ff98aee1-295f-47cd-8b5d-2ce98f44916g.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217b_ff98aee1-295f-47cd-8b5d-2ce98f44916g.jpg",
+      "sha256": "d4f84c591c388d9d1f2c72b349a9aba15953398f97c733ffcaa2e33e3b139d6e",
+      "source_sha256": "d4f84c591c388d9d1f2c72b349a9aba15953398f97c733ffcaa2e33e3b139d6e",
+      "size_bytes": 309471,
+      "available_at": "2026-11-11T14:25:53.992+08:00",
+      "message_id": "om_x100b6074e9dd2c80ce8f1f47a9cc9b9",
+      "label": "图片 2ce98f44916g",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217b_378ad485-aea3-4fa3-ad90-09019b4c7b0g.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217b_378ad485-aea3-4fa3-ad90-09019b4c7b0g.jpg",
+      "sha256": "ece5f6bca7ddc9b83307004d3a40e61dc2677b006c5cc7cfee88611eb12e3941",
+      "source_sha256": "ece5f6bca7ddc9b83307004d3a40e61dc2677b006c5cc7cfee88611eb12e3941",
+      "size_bytes": 79404,
+      "available_at": "2026-11-11T14:26:47.399+08:00",
+      "message_id": "om_x100b6074e4a128accf105d2e0c2d88a",
+      "label": "图片 09019b4c7b0g",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217b_62f29d1a-ed3d-40f5-b639-b712e973d24g.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217b_62f29d1a-ed3d-40f5-b639-b712e973d24g.jpg",
+      "sha256": "df34668d28a437d43165cf1549c2b9f2c224bf680bc26eac72ec63b8d575de96",
+      "source_sha256": "df34668d28a437d43165cf1549c2b9f2c224bf680bc26eac72ec63b8d575de96",
+      "size_bytes": 134103,
+      "available_at": "2026-11-11T14:40:16.413+08:00",
+      "message_id": "om_x100b607493cc68a8b49677f4256417d",
+      "label": "图片 b712e973d24g",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217b_3f7f70ab-5a3d-4f07-ba82-346e04bb809g.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217b_3f7f70ab-5a3d-4f07-ba82-346e04bb809g.jpg",
+      "sha256": "00bfbc6d4fb78a38e29a90cad15f6dbe1db2ba0e7a9c0ee03f3fde8976ecfc21",
+      "source_sha256": "00bfbc6d4fb78a38e29a90cad15f6dbe1db2ba0e7a9c0ee03f3fde8976ecfc21",
+      "size_bytes": 126967,
+      "available_at": "2026-11-11T14:41:59.322+08:00",
+      "message_id": "om_x100b6074adbde0b8cfd043ff658b3a9",
+      "label": "图片 346e04bb809g",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217b_ae083c87-ad9e-4a16-a14d-1ff460693fdg.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217b_ae083c87-ad9e-4a16-a14d-1ff460693fdg.jpg",
+      "sha256": "4a592fe470b760023cb4a0eed8a233a2b85bd270e769af9c9b6c4a9e409069d2",
+      "source_sha256": "4a592fe470b760023cb4a0eed8a233a2b85bd270e769af9c9b6c4a9e409069d2",
+      "size_bytes": 117491,
+      "available_at": "2026-11-11T15:10:18.821+08:00",
+      "message_id": "om_x100b60750356f480c48acd4c5a8f5f3",
+      "label": "图片 1ff460693fdg",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217b_39346c25-9cd0-4cf1-a75a-2a896c57b7eg.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217b_39346c25-9cd0-4cf1-a75a-2a896c57b7eg.jpg",
+      "sha256": "62c1338975d18bd79fc898304b2c3e83e5562a521132edb75dcb0e942f2ec117",
+      "source_sha256": "62c1338975d18bd79fc898304b2c3e83e5562a521132edb75dcb0e942f2ec117",
+      "size_bytes": 246396,
+      "available_at": "2026-11-11T15:10:18.821+08:00",
+      "message_id": "om_x100b60750356f480c48acd4c5a8f5f3",
+      "label": "图片 2a896c57b7eg",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217b_be780ccd-93c0-4eb7-a933-df59cb966e2g.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217b_be780ccd-93c0-4eb7-a933-df59cb966e2g.jpg",
+      "sha256": "fa5c5155d87291ee845915a879e6af1f1b41974e3e15d4c3947c62f56da319ca",
+      "source_sha256": "fa5c5155d87291ee845915a879e6af1f1b41974e3e15d4c3947c62f56da319ca",
+      "size_bytes": 120502,
+      "available_at": "2026-11-11T15:15:25.467+08:00",
+      "message_id": "om_x100b60752e08e8bcdf021636298b8a4",
+      "label": "图片 df59cb966e2g",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217b_5cfe0c5d-174f-4d51-8892-d5286eda6b3g.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217b_5cfe0c5d-174f-4d51-8892-d5286eda6b3g.jpg",
+      "sha256": "5ee12e225708aa80d1c0fc15a9376dda0eb3f6649976d5d1e5a454acf2f42f14",
+      "source_sha256": "5ee12e225708aa80d1c0fc15a9376dda0eb3f6649976d5d1e5a454acf2f42f14",
+      "size_bytes": 338660,
+      "available_at": "2026-11-11T15:26:20.995+08:00",
+      "message_id": "om_x100b6075c77018a4de8f65093c682ed",
+      "label": "图片 d5286eda6b3g",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217b_27c4b83a-f625-46c4-80f9-60598f22264g.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217b_27c4b83a-f625-46c4-80f9-60598f22264g.jpg",
+      "sha256": "74290b36bbc71fdd3ad9eb01547c1964ef676844a685919d8f062d59239ea7a3",
+      "source_sha256": "74290b36bbc71fdd3ad9eb01547c1964ef676844a685919d8f062d59239ea7a3",
+      "size_bytes": 187853,
+      "available_at": "2026-11-11T15:34:14.041+08:00",
+      "message_id": "om_x100b6075e9983ca4de3b3eb49201ce0",
+      "label": "图片 60598f22264g",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217b_028a44d1-1d84-44f0-85cd-6247d3c783eg.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217b_028a44d1-1d84-44f0-85cd-6247d3c783eg.jpg",
+      "sha256": "5ad0879b14403236564380c6d44e7d725ec5de04cb8f7c0aa321d20209c87123",
+      "source_sha256": "5ad0879b14403236564380c6d44e7d725ec5de04cb8f7c0aa321d20209c87123",
+      "size_bytes": 457756,
+      "available_at": "2026-11-11T15:40:43.196+08:00",
+      "message_id": "om_x100b6075f16384accff20d8e8c8db20",
+      "label": "图片 6247d3c783eg",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217b_fc956ad4-729a-464c-9817-bf89fb6a568g.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217b_fc956ad4-729a-464c-9817-bf89fb6a568g.jpg",
+      "sha256": "0d93acc3a4dd84e4eb15649bb89797e460ff75f7bf83f3e45c82733e48fa2ab1",
+      "source_sha256": "0d93acc3a4dd84e4eb15649bb89797e460ff75f7bf83f3e45c82733e48fa2ab1",
+      "size_bytes": 279070,
+      "available_at": "2026-11-11T15:42:04.048+08:00",
+      "message_id": "om_x100b60758a6360b0df85a53477d9a36",
+      "label": "图片 bf89fb6a568g",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217b_2c7f70a0-54d0-465a-b093-6cb12957203g.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217b_2c7f70a0-54d0-465a-b093-6cb12957203g.jpg",
+      "sha256": "2b52d01f105adf9b6dc3a29f91c1809ee9ffeeb10553d3372ca068e548a86c1b",
+      "source_sha256": "2b52d01f105adf9b6dc3a29f91c1809ee9ffeeb10553d3372ca068e548a86c1b",
+      "size_bytes": 113652,
+      "available_at": "2026-11-11T15:51:54.571+08:00",
+      "message_id": "om_x100b6075a75154a8df25f19214a1920",
+      "label": "图片 6cb12957203g",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217b_67120b02-ba2d-423b-b60e-68c5a6cfe8bg.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217b_67120b02-ba2d-423b-b60e-68c5a6cfe8bg.jpg",
+      "sha256": "a14790bc6d0f893a28c544bb34a37bf814f49c859c496043993914cca444a761",
+      "source_sha256": "a14790bc6d0f893a28c544bb34a37bf814f49c859c496043993914cca444a761",
+      "size_bytes": 145115,
+      "available_at": "2026-11-11T15:52:22.753+08:00",
+      "message_id": "om_x100b6075a59164a8c1c8d085f9f349a",
+      "label": "图片 68c5a6cfe8bg",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217b_fd1afcb8-9cc7-49aa-be2b-31544f4ba74g.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217b_fd1afcb8-9cc7-49aa-be2b-31544f4ba74g.jpg",
+      "sha256": "e51847b9411d7f34f88ee1a4dd3ada1e81702d3fa9838e0c1a94fd1c6fdbc827",
+      "source_sha256": "e51847b9411d7f34f88ee1a4dd3ada1e81702d3fa9838e0c1a94fd1c6fdbc827",
+      "size_bytes": 331139,
+      "available_at": "2026-11-11T15:53:09.215+08:00",
+      "message_id": "om_x100b6075a08e38b0b09a76637085a49",
+      "label": "图片 31544f4ba74g",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217b_df24117b-4d9b-4f6e-905d-88daf51ccafg.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217b_df24117b-4d9b-4f6e-905d-88daf51ccafg.jpg",
+      "sha256": "34cb82c2ec52eed5716c3a5cc8e11510f0e5c4cfcc00bc4d84f2c5077f66f209",
+      "source_sha256": "34cb82c2ec52eed5716c3a5cc8e11510f0e5c4cfcc00bc4d84f2c5077f66f209",
+      "size_bytes": 75231,
+      "available_at": "2026-11-11T15:56:29.850+08:00",
+      "message_id": "om_x100b6075b419b8a4dc0a23ed3b33c7c",
+      "label": "图片 88daf51ccafg",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217b_c73ef252-fad2-4bc8-b304-1579290100dg.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217b_c73ef252-fad2-4bc8-b304-1579290100dg.jpg",
+      "sha256": "9a85a859ff8aa284b411428ad62cf2e977d848cf547f46eb6a64d394ab796175",
+      "source_sha256": "9a85a859ff8aa284b411428ad62cf2e977d848cf547f46eb6a64d394ab796175",
+      "size_bytes": 13167,
+      "available_at": "2026-11-11T16:06:22.325+08:00",
+      "message_id": "om_x100b6076511398b4dd125eb60aac659",
+      "label": "图片 1579290100dg",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217b_a60fc6d0-c4d3-4166-aa42-70be0cf0b7dg.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217b_a60fc6d0-c4d3-4166-aa42-70be0cf0b7dg.jpg",
+      "sha256": "d2c7cbc5d31138690e07c8e474f2e727e0d694b9e1523c53ee65ac7f8a0d4c94",
+      "source_sha256": "d2c7cbc5d31138690e07c8e474f2e727e0d694b9e1523c53ee65ac7f8a0d4c94",
+      "size_bytes": 239098,
+      "available_at": "2026-11-11T16:08:06.997+08:00",
+      "message_id": "om_x100b60766893bcb0df7c591fdc87ffb",
+      "label": "图片 70be0cf0b7dg",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217b_71db0b66-c174-44aa-9c26-c960a86acc7g.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217b_71db0b66-c174-44aa-9c26-c960a86acc7g.jpg",
+      "sha256": "b6ab2b36c36671d9744f398f1a1131138ae61fc7713578b7d19d71336c742c72",
+      "source_sha256": "b6ab2b36c36671d9744f398f1a1131138ae61fc7713578b7d19d71336c742c72",
+      "size_bytes": 163864,
+      "available_at": "2026-11-11T16:15:26.173+08:00",
+      "message_id": "om_x100b60760f1ca8b4cfbfa2cbe167a9f",
+      "label": "图片 c960a86acc7g",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217b_e12f9115-2b13-411f-94d2-823d027c9d8g.png",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217b_e12f9115-2b13-411f-94d2-823d027c9d8g.png",
+      "sha256": "6b7d9ca94d40629cc8265eddf16d86b2aace5de9e7082f016e1e62deaa82cc57",
+      "source_sha256": "6b7d9ca94d40629cc8265eddf16d86b2aace5de9e7082f016e1e62deaa82cc57",
+      "size_bytes": 28371,
+      "available_at": "2026-11-11T16:23:59.637+08:00",
+      "message_id": "om_x100b60762f25d134c1b06f07d709c90",
+      "label": "图片 823d027c9d8g",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217b_e7b75de9-94fa-487f-8fc8-1d80700029bg.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217b_e7b75de9-94fa-487f-8fc8-1d80700029bg.jpg",
+      "sha256": "3cc8c70809928c1f5d110eb3f6b52ddfa03e9eac2ae2b0f2f583284e4851a8f7",
+      "source_sha256": "3cc8c70809928c1f5d110eb3f6b52ddfa03e9eac2ae2b0f2f583284e4851a8f7",
+      "size_bytes": 594252,
+      "available_at": "2026-11-11T16:39:01.601+08:00",
+      "message_id": "om_x100b6076d49e68e8cfcfd129d235622",
+      "label": "图片 1d80700029bg",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217b_887eedc6-f5e2-46a9-ab33-8cd6d43e762g.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217b_887eedc6-f5e2-46a9-ab33-8cd6d43e762g.jpg",
+      "sha256": "63a2fb5ba053d3acbf59fdb7e7269aed5e5cd7346cb4073bce067b6083d3fe8a",
+      "source_sha256": "63a2fb5ba053d3acbf59fdb7e7269aed5e5cd7346cb4073bce067b6083d3fe8a",
+      "size_bytes": 45712,
+      "available_at": "2026-11-11T16:41:38.011+08:00",
+      "message_id": "om_x100b6076eac31ca8ddeb6934f7589d8",
+      "label": "图片 8cd6d43e762g",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217b_2debbf9d-3d6f-4abe-ad87-2480dc0763fg.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217b_2debbf9d-3d6f-4abe-ad87-2480dc0763fg.jpg",
+      "sha256": "cf7850b02e2df89db749d1118fc91ccdd423fbe03a28078f45692e213c640cb9",
+      "source_sha256": "cf7850b02e2df89db749d1118fc91ccdd423fbe03a28078f45692e213c640cb9",
+      "size_bytes": 138655,
+      "available_at": "2026-11-11T16:51:58.537+08:00",
+      "message_id": "om_x100b6076841078a4cd0de7c1ed247e7",
+      "label": "图片 2480dc0763fg",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217b_f98e44ee-f3aa-44ef-a812-ac75462a10fg.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217b_f98e44ee-f3aa-44ef-a812-ac75462a10fg.jpg",
+      "sha256": "c255dee6a9df84632ce072f76bd144b4f08b9a5adeb5254779dcbef5a55a68c6",
+      "source_sha256": "c255dee6a9df84632ce072f76bd144b4f08b9a5adeb5254779dcbef5a55a68c6",
+      "size_bytes": 121353,
+      "available_at": "2026-11-11T17:30:54.523+08:00",
+      "message_id": "om_x100b6077121b1ca4b1e66541ca09ec9",
+      "label": "图片 ac75462a10fg",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217b_48185d57-8fc2-4f7c-acfe-538814d6e41g.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217b_48185d57-8fc2-4f7c-acfe-538814d6e41g.jpg",
+      "sha256": "c9a6c13c77584c1642672640f9804fc23ddcf7fbca853f3f90e416441b25a19d",
+      "source_sha256": "c9a6c13c77584c1642672640f9804fc23ddcf7fbca853f3f90e416441b25a19d",
+      "size_bytes": 37366,
+      "available_at": "2026-11-11T17:30:54.523+08:00",
+      "message_id": "om_x100b6077121b1ca4b1e66541ca09ec9",
+      "label": "图片 538814d6e41g",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217b_18be76f4-d5da-46b1-8bd7-fd479332307g.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217b_18be76f4-d5da-46b1-8bd7-fd479332307g.jpg",
+      "sha256": "f2e90119d50e17d5b15ca9a229404a2f86ed72f164bea2b4873ddd2ce80387b3",
+      "source_sha256": "f2e90119d50e17d5b15ca9a229404a2f86ed72f164bea2b4873ddd2ce80387b3",
+      "size_bytes": 178872,
+      "available_at": "2026-11-11T17:46:52.160+08:00",
+      "message_id": "om_x100b6077d67c8cb4b4a29a391d5479a",
+      "label": "图片 fd479332307g",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217b_827bd844-ebc0-4a8a-bf35-bf0ffa1b8a4g.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217b_827bd844-ebc0-4a8a-bf35-bf0ffa1b8a4g.jpg",
+      "sha256": "7f96b1a313e469f0a2bbad5ed68563ed7b73bd85d4516ac86f9d744a19248ad6",
+      "source_sha256": "7f96b1a313e469f0a2bbad5ed68563ed7b73bd85d4516ac86f9d744a19248ad6",
+      "size_bytes": 171034,
+      "available_at": "2026-11-11T17:58:08.399+08:00",
+      "message_id": "om_x100b60778c30a8b4b082eb3a82f25f1",
+      "label": "图片 bf0ffa1b8a4g",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217b_fa6da269-d69d-4003-a6c7-2466b44a19fg.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217b_fa6da269-d69d-4003-a6c7-2466b44a19fg.jpg",
+      "sha256": "cdcdb98894f157c94545f308c7503014b759a3f3d75ed96e1833c39f09b6edf9",
+      "source_sha256": "cdcdb98894f157c94545f308c7503014b759a3f3d75ed96e1833c39f09b6edf9",
+      "size_bytes": 164010,
+      "available_at": "2026-11-11T17:58:29.278+08:00",
+      "message_id": "om_x100b60778a8a84a8cf268d4f768c01b",
+      "label": "图片 2466b44a19fg",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217b_864887e6-1665-4b72-9b83-d9d8949d5bag.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217b_864887e6-1665-4b72-9b83-d9d8949d5bag.jpg",
+      "sha256": "004760aea368e50abbfed92af3adb65efb706cb5e50fba69d3872cc99bbba23b",
+      "source_sha256": "004760aea368e50abbfed92af3adb65efb706cb5e50fba69d3872cc99bbba23b",
+      "size_bytes": 198219,
+      "available_at": "2026-11-11T17:58:29.278+08:00",
+      "message_id": "om_x100b60778a8a84a8cf268d4f768c01b",
+      "label": "图片 d9d8949d5bag",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217b_6072f734-a74e-4afa-8689-2984bbbaaaeg.png",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217b_6072f734-a74e-4afa-8689-2984bbbaaaeg.png",
+      "sha256": "4e30c5a6dbdb997136c58c414f15535d3071d7c0b6866cf5aa70993896ab00dc",
+      "source_sha256": "4e30c5a6dbdb997136c58c414f15535d3071d7c0b6866cf5aa70993896ab00dc",
+      "size_bytes": 86665,
+      "available_at": "2026-11-11T18:03:38.376+08:00",
+      "message_id": "om_x100b607799505488b4aa5f108cd6e96",
+      "label": "图片 2984bbbaaaeg",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217b_c7cc806f-0362-4a44-bd2d-960f0ee4740g.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217b_c7cc806f-0362-4a44-bd2d-960f0ee4740g.jpg",
+      "sha256": "6e6af94cf3e5f4ccc4d72cae8ba6602c063d8e573ef38bd1820387679adbbde0",
+      "source_sha256": "6e6af94cf3e5f4ccc4d72cae8ba6602c063d8e573ef38bd1820387679adbbde0",
+      "size_bytes": 167871,
+      "available_at": "2026-11-11T18:07:15.251+08:00",
+      "message_id": "om_x100b6077abe544b4b05f9739dc070de",
+      "label": "图片 960f0ee4740g",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217b_b92f0211-e763-4a68-b0a9-6a29c64bb4bg.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217b_b92f0211-e763-4a68-b0a9-6a29c64bb4bg.jpg",
+      "sha256": "db4438c7289cc5f3c72ea431bb83eb5e186c9dbf8de6d48d2c76e03330ec29e8",
+      "source_sha256": "db4438c7289cc5f3c72ea431bb83eb5e186c9dbf8de6d48d2c76e03330ec29e8",
+      "size_bytes": 172706,
+      "available_at": "2026-11-11T18:14:08.328+08:00",
+      "message_id": "om_x100b6077b034cd14b092e38d237789a",
+      "label": "图片 6a29c64bb4bg",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217b_2da001c6-0b9b-4c3b-b508-caa9c118c65g.png",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217b_2da001c6-0b9b-4c3b-b508-caa9c118c65g.png",
+      "sha256": "cf358dca34ace0bf58bf2b3fd5bba9567f2b136bd4016b3fd5312dcd2f0c2744",
+      "source_sha256": "cf358dca34ace0bf58bf2b3fd5bba9567f2b136bd4016b3fd5312dcd2f0c2744",
+      "size_bytes": 86473,
+      "available_at": "2026-11-11T18:17:09.575+08:00",
+      "message_id": "om_x100b6070449d70bccfd272c4d1aa1c9",
+      "label": "图片 caa9c118c65g",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217b_fae0ca17-1ce9-4108-9fef-76e87ca2db6g.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217b_fae0ca17-1ce9-4108-9fef-76e87ca2db6g.jpg",
+      "sha256": "0c0f37579e56d7a330140a75a5467a50e3bb59018a6d7347a0dcd02a76a425af",
+      "source_sha256": "0c0f37579e56d7a330140a75a5467a50e3bb59018a6d7347a0dcd02a76a425af",
+      "size_bytes": 194337,
+      "available_at": "2026-11-11T18:25:11.296+08:00",
+      "message_id": "om_x100b607066bdf8a8b4aec671c2e11c2",
+      "label": "图片 76e87ca2db6g",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217b_3f55763f-cce0-42a6-abf2-d8935e4996eg.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217b_3f55763f-cce0-42a6-abf2-d8935e4996eg.jpg",
+      "sha256": "c1960101c9fb68187946cf14b1663dd3f1a07fb17dfa0c1aca788d19b85df92e",
+      "source_sha256": "c1960101c9fb68187946cf14b1663dd3f1a07fb17dfa0c1aca788d19b85df92e",
+      "size_bytes": 159198,
+      "available_at": "2026-11-11T18:32:37.217+08:00",
+      "message_id": "om_x100b60700a8c7d64b4fde50105ce30f",
+      "label": "图片 d8935e4996eg",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_c114bc1e-c69a-48c6-9e71-8487d00ef57g.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_c114bc1e-c69a-48c6-9e71-8487d00ef57g.jpg",
+      "sha256": "17de227c59096150c526d98b319549f1e7286e185e6c6c38ec12e0f455182fda",
+      "source_sha256": "17de227c59096150c526d98b319549f1e7286e185e6c6c38ec12e0f455182fda",
+      "size_bytes": 362893,
+      "available_at": "2026-11-12T09:02:01.794+08:00",
+      "message_id": "om_x100b60654e4760accd1ff2df0732961",
+      "label": "图片 8487d00ef57g",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_0ab84168-6233-4751-b4b3-29086cee49fg.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_0ab84168-6233-4751-b4b3-29086cee49fg.jpg",
+      "sha256": "1eb2bc2911777e6261db4ccb12af460a34a072423eb110bb009dec9ef0344432",
+      "source_sha256": "1eb2bc2911777e6261db4ccb12af460a34a072423eb110bb009dec9ef0344432",
+      "size_bytes": 79152,
+      "available_at": "2026-11-12T09:02:01.794+08:00",
+      "message_id": "om_x100b60654e4760accd1ff2df0732961",
+      "label": "图片 29086cee49fg",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_191b147c-befe-4db5-aa47-6ea20924518g.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_191b147c-befe-4db5-aa47-6ea20924518g.jpg",
+      "sha256": "585a6dd5638d00f8ca33860a49b1d8ffe742aa3f82ba93be9240fd4146503829",
+      "source_sha256": "585a6dd5638d00f8ca33860a49b1d8ffe742aa3f82ba93be9240fd4146503829",
+      "size_bytes": 278268,
+      "available_at": "2026-11-12T09:32:08.138+08:00",
+      "message_id": "om_x100b60653fbe24b0b0f32e1936d026d",
+      "label": "图片 6ea20924518g",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_1af694dc-2685-4d9d-b407-2e38424a5c5g.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_1af694dc-2685-4d9d-b407-2e38424a5c5g.jpg",
+      "sha256": "9bcb264e21c2d47778d48c7f50dd7393c9beed3382d8192bc8c00bad3f5e7e8e",
+      "source_sha256": "9bcb264e21c2d47778d48c7f50dd7393c9beed3382d8192bc8c00bad3f5e7e8e",
+      "size_bytes": 99111,
+      "available_at": "2026-11-12T09:32:08.138+08:00",
+      "message_id": "om_x100b60653fbe24b0b0f32e1936d026d",
+      "label": "图片 2e38424a5c5g",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_233f7c09-247e-420a-aeec-a658057c565g.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_233f7c09-247e-420a-aeec-a658057c565g.jpg",
+      "sha256": "cf9e4389b38fff91539760a456ff481a580f1f74c33c0c2544572a6a7f1b61a8",
+      "source_sha256": "cf9e4389b38fff91539760a456ff481a580f1f74c33c0c2544572a6a7f1b61a8",
+      "size_bytes": 118387,
+      "available_at": "2026-11-12T09:46:18.347+08:00",
+      "message_id": "om_x100b6065e856ecb4b3ccf4e4ad92425",
+      "label": "图片 a658057c565g",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_f93e4ebc-23c6-4578-9677-6709e866bf4g.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_f93e4ebc-23c6-4578-9677-6709e866bf4g.jpg",
+      "sha256": "f9bbd83f0b66b98a1774ee51edd1e31c82543f62d88ca889fa768cf90a2bbdaf",
+      "source_sha256": "f9bbd83f0b66b98a1774ee51edd1e31c82543f62d88ca889fa768cf90a2bbdaf",
+      "size_bytes": 45819,
+      "available_at": "2026-11-12T09:46:18.347+08:00",
+      "message_id": "om_x100b6065e856ecb4b3ccf4e4ad92425",
+      "label": "图片 6709e866bf4g",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_ed0cbb39-7c61-4716-83c7-9329cc67c99g.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_ed0cbb39-7c61-4716-83c7-9329cc67c99g.jpg",
+      "sha256": "89cd5bed2f63f4374e1fdedf97b2364b96d43b186a9bd0ad704ecf31be75cc93",
+      "source_sha256": "89cd5bed2f63f4374e1fdedf97b2364b96d43b186a9bd0ad704ecf31be75cc93",
+      "size_bytes": 51289,
+      "available_at": "2026-11-12T09:46:51.171+08:00",
+      "message_id": "om_x100b6065e66138b8ce1adf2ed5a1507",
+      "label": "图片 9329cc67c99g",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_677d3ca4-e5b1-4f93-9642-bc4a5598e74g.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_677d3ca4-e5b1-4f93-9642-bc4a5598e74g.jpg",
+      "sha256": "1f954550143de6370c0bf46da63a7eb947d58b241f50fd4423b454a97d5eb9b2",
+      "source_sha256": "1f954550143de6370c0bf46da63a7eb947d58b241f50fd4423b454a97d5eb9b2",
+      "size_bytes": 44692,
+      "available_at": "2026-11-12T10:15:50.709+08:00",
+      "message_id": "om_x100b60665b9404b4cfe3faddb5c74fa",
+      "label": "图片 bc4a5598e74g",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_e62b6270-3494-4b92-88e2-100f8e157f0g.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_e62b6270-3494-4b92-88e2-100f8e157f0g.jpg",
+      "sha256": "af0232f09cd09a2d75cf9ee10a0afe55d75e41156aee1c9c052c58d8cae6c0c4",
+      "source_sha256": "af0232f09cd09a2d75cf9ee10a0afe55d75e41156aee1c9c052c58d8cae6c0c4",
+      "size_bytes": 247235,
+      "available_at": "2026-11-12T10:15:50.709+08:00",
+      "message_id": "om_x100b60665b9404b4cfe3faddb5c74fa",
+      "label": "图片 100f8e157f0g",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_dac07025-92e1-4aeb-a9f8-cac7e8222e9g.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_dac07025-92e1-4aeb-a9f8-cac7e8222e9g.jpg",
+      "sha256": "f9bbd83f0b66b98a1774ee51edd1e31c82543f62d88ca889fa768cf90a2bbdaf",
+      "source_sha256": "f9bbd83f0b66b98a1774ee51edd1e31c82543f62d88ca889fa768cf90a2bbdaf",
+      "size_bytes": 45819,
+      "available_at": "2026-11-12T10:15:50.709+08:00",
+      "message_id": "om_x100b60665b9404b4cfe3faddb5c74fa",
+      "label": "图片 cac7e8222e9g",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_b7779a50-59cb-4183-801a-222d2419729g.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_b7779a50-59cb-4183-801a-222d2419729g.jpg",
+      "sha256": "1f954550143de6370c0bf46da63a7eb947d58b241f50fd4423b454a97d5eb9b2",
+      "source_sha256": "1f954550143de6370c0bf46da63a7eb947d58b241f50fd4423b454a97d5eb9b2",
+      "size_bytes": 44692,
+      "available_at": "2026-11-12T10:22:01.277+08:00",
+      "message_id": "om_x100b6066624e80b4ce5040d553ac9ea",
+      "label": "图片 222d2419729g",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_b703898f-2070-44b5-b3d8-862a6350862g.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_b703898f-2070-44b5-b3d8-862a6350862g.jpg",
+      "sha256": "be284517bef4eb9ee09ea7ac9ea79595b48cdebeb2db7c80503c910d3bdeacc2",
+      "source_sha256": "be284517bef4eb9ee09ea7ac9ea79595b48cdebeb2db7c80503c910d3bdeacc2",
+      "size_bytes": 31206,
+      "available_at": "2026-11-12T10:24:01.887+08:00",
+      "message_id": "om_x100b60667ac1f898cfc6ae4c17b6d9a",
+      "label": "图片 862a6350862g",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_6fef81d4-1186-4ea0-b17a-3fb94b9747bg.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_6fef81d4-1186-4ea0-b17a-3fb94b9747bg.jpg",
+      "sha256": "0bbb9f086b97ae57d53de5a937d4294ef5d1ecd9a6adcc488e84c4f7c3366c74",
+      "source_sha256": "0bbb9f086b97ae57d53de5a937d4294ef5d1ecd9a6adcc488e84c4f7c3366c74",
+      "size_bytes": 15459,
+      "available_at": "2026-11-12T10:24:01.887+08:00",
+      "message_id": "om_x100b60667ac1f898cfc6ae4c17b6d9a",
+      "label": "图片 3fb94b9747bg",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_cdb8ff88-405b-4a1d-92ca-fb7c789767ag.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_cdb8ff88-405b-4a1d-92ca-fb7c789767ag.jpg",
+      "sha256": "df35f5e784729ea88bd995ff7aebcbe8a5dcf9a71e671e002b84e2fe2e009d36",
+      "source_sha256": "df35f5e784729ea88bd995ff7aebcbe8a5dcf9a71e671e002b84e2fe2e009d36",
+      "size_bytes": 34792,
+      "available_at": "2026-11-12T10:24:01.887+08:00",
+      "message_id": "om_x100b60667ac1f898cfc6ae4c17b6d9a",
+      "label": "图片 fb7c789767ag",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_714f43ae-2081-4dcf-8848-8c980ef29cag.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_714f43ae-2081-4dcf-8848-8c980ef29cag.jpg",
+      "sha256": "baa037362a83b14380f7748e8ff7432953d459e18379e56a00111b361ecb28de",
+      "source_sha256": "baa037362a83b14380f7748e8ff7432953d459e18379e56a00111b361ecb28de",
+      "size_bytes": 173750,
+      "available_at": "2026-11-12T10:25:42.103+08:00",
+      "message_id": "om_x100b6066749de0b8cf1450c8db18dcd",
+      "label": "图片 8c980ef29cag",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_2977ae03-bcbe-44aa-90bf-ccf96c0e05eg.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_2977ae03-bcbe-44aa-90bf-ccf96c0e05eg.jpg",
+      "sha256": "3c0a77a667b050149d8bc1ae0b46bf349b22c3fefa2d95f4473ebff8b2410d81",
+      "source_sha256": "3c0a77a667b050149d8bc1ae0b46bf349b22c3fefa2d95f4473ebff8b2410d81",
+      "size_bytes": 115685,
+      "available_at": "2026-11-12T10:30:57.229+08:00",
+      "message_id": "om_x100b606600c33494ce935e6f317d274",
+      "label": "图片 ccf96c0e05eg",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_c0e5d523-843f-40a5-9223-892ca479cb9g.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_c0e5d523-843f-40a5-9223-892ca479cb9g.jpg",
+      "sha256": "b0727044bf6be8c83efeceeca84c30a0cd95e0eb035e333b7064393b0c82da9b",
+      "source_sha256": "b0727044bf6be8c83efeceeca84c30a0cd95e0eb035e333b7064393b0c82da9b",
+      "size_bytes": 181053,
+      "available_at": "2026-11-12T10:32:35.082+08:00",
+      "message_id": "om_x100b60661ae42894cf2f5ae94c7d57a",
+      "label": "图片 892ca479cb9g",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_78267f1a-186c-4b94-974a-4e2221a139ag.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_78267f1a-186c-4b94-974a-4e2221a139ag.jpg",
+      "sha256": "b888188fb549d077a0453f8dda9147bb7ab52a70001bbfe032f12b6e224a6598",
+      "source_sha256": "b888188fb549d077a0453f8dda9147bb7ab52a70001bbfe032f12b6e224a6598",
+      "size_bytes": 218316,
+      "available_at": "2026-11-12T10:34:49.823+08:00",
+      "message_id": "om_x100b6066125a4cb4b324b2a2a51565d",
+      "label": "图片 4e2221a139ag",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_371c7454-8e2a-4611-a561-4d915271591g.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_371c7454-8e2a-4611-a561-4d915271591g.jpg",
+      "sha256": "113141457152e1f9c775cb6c8f60934ef5276efe0576ac5c87f1bf693b135517",
+      "source_sha256": "113141457152e1f9c775cb6c8f60934ef5276efe0576ac5c87f1bf693b135517",
+      "size_bytes": 285897,
+      "available_at": "2026-11-12T10:43:13.354+08:00",
+      "message_id": "om_x100b606632c504b0cea842984acbac8",
+      "label": "图片 4d915271591g",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_8aaba4aa-e6bf-41dc-860e-7b6c846ab73g.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_8aaba4aa-e6bf-41dc-860e-7b6c846ab73g.jpg",
+      "sha256": "9a47dae41e0cc03ec3a4f6315f8f4723c7f02d6e31f8d1a2923a9e55508decc1",
+      "source_sha256": "9a47dae41e0cc03ec3a4f6315f8f4723c7f02d6e31f8d1a2923a9e55508decc1",
+      "size_bytes": 63761,
+      "available_at": "2026-11-12T10:43:51.710+08:00",
+      "message_id": "om_x100b606630a0fc80cf1e91be7f01d56",
+      "label": "图片 7b6c846ab73g",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_2868cca9-7622-46ed-9f76-923120a4887g.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_2868cca9-7622-46ed-9f76-923120a4887g.jpg",
+      "sha256": "7eeebfef5e592147806b6a5f7d4d89484b730153744eeb627f2116fc72f4a53e",
+      "source_sha256": "7eeebfef5e592147806b6a5f7d4d89484b730153744eeb627f2116fc72f4a53e",
+      "size_bytes": 283134,
+      "available_at": "2026-11-12T10:45:05.637+08:00",
+      "message_id": "om_x100b6066cddc60b0b0bcbf3937464fe",
+      "label": "图片 923120a4887g",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_76712cfd-74b0-4104-98b5-233964a4442g.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_76712cfd-74b0-4104-98b5-233964a4442g.jpg",
+      "sha256": "b0727044bf6be8c83efeceeca84c30a0cd95e0eb035e333b7064393b0c82da9b",
+      "source_sha256": "b0727044bf6be8c83efeceeca84c30a0cd95e0eb035e333b7064393b0c82da9b",
+      "size_bytes": 181053,
+      "available_at": "2026-11-12T10:46:06.560+08:00",
+      "message_id": "om_x100b6066c82d38acc04a19927362e4a",
+      "label": "图片 233964a4442g",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_d8c220d6-258c-436e-93ef-8bbe724713eg.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_d8c220d6-258c-436e-93ef-8bbe724713eg.jpg",
+      "sha256": "113141457152e1f9c775cb6c8f60934ef5276efe0576ac5c87f1bf693b135517",
+      "source_sha256": "113141457152e1f9c775cb6c8f60934ef5276efe0576ac5c87f1bf693b135517",
+      "size_bytes": 285897,
+      "available_at": "2026-11-12T10:46:06.560+08:00",
+      "message_id": "om_x100b6066c82d38acc04a19927362e4a",
+      "label": "图片 8bbe724713eg",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_80a6d7c2-54b1-4165-9756-841701d7db3g.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_80a6d7c2-54b1-4165-9756-841701d7db3g.jpg",
+      "sha256": "bacfbc2bbb89d9d9328fda12ee416ffb0c91eee090fb0734ca62bae94fe423f8",
+      "source_sha256": "bacfbc2bbb89d9d9328fda12ee416ffb0c91eee090fb0734ca62bae94fe423f8",
+      "size_bytes": 167688,
+      "available_at": "2026-11-12T10:47:47.173+08:00",
+      "message_id": "om_x100b6066c3e524b8b4cddfeea6842c2",
+      "label": "图片 841701d7db3g",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_f40a87f2-f993-460a-90ab-ec366d2b704g.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_f40a87f2-f993-460a-90ab-ec366d2b704g.jpg",
+      "sha256": "1f954550143de6370c0bf46da63a7eb947d58b241f50fd4423b454a97d5eb9b2",
+      "source_sha256": "1f954550143de6370c0bf46da63a7eb947d58b241f50fd4423b454a97d5eb9b2",
+      "size_bytes": 44692,
+      "available_at": "2026-11-12T10:49:38.413+08:00",
+      "message_id": "om_x100b6066dad978b0ce84815e23ddbac",
+      "label": "图片 ec366d2b704g",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_c67c0a79-4d88-461c-90f8-817da85b26ag.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_c67c0a79-4d88-461c-90f8-817da85b26ag.jpg",
+      "sha256": "af0232f09cd09a2d75cf9ee10a0afe55d75e41156aee1c9c052c58d8cae6c0c4",
+      "source_sha256": "af0232f09cd09a2d75cf9ee10a0afe55d75e41156aee1c9c052c58d8cae6c0c4",
+      "size_bytes": 247235,
+      "available_at": "2026-11-12T10:49:38.413+08:00",
+      "message_id": "om_x100b6066dad978b0ce84815e23ddbac",
+      "label": "图片 817da85b26ag",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_88c2457f-82e0-45c3-808a-1df999e7f54g.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_88c2457f-82e0-45c3-808a-1df999e7f54g.jpg",
+      "sha256": "113141457152e1f9c775cb6c8f60934ef5276efe0576ac5c87f1bf693b135517",
+      "source_sha256": "113141457152e1f9c775cb6c8f60934ef5276efe0576ac5c87f1bf693b135517",
+      "size_bytes": 285897,
+      "available_at": "2026-11-12T10:50:43.037+08:00",
+      "message_id": "om_x100b6066d6e6d8acc48bd2e4e283902",
+      "label": "图片 1df999e7f54g",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_b51f735d-2bf1-4b01-9573-4760aa142f0g.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_b51f735d-2bf1-4b01-9573-4760aa142f0g.jpg",
+      "sha256": "c37d2c68e478dadde64c93765f7a1990b9a52a22132b3ae6eec824c84d56efb2",
+      "source_sha256": "c37d2c68e478dadde64c93765f7a1990b9a52a22132b3ae6eec824c84d56efb2",
+      "size_bytes": 477807,
+      "available_at": "2026-11-12T10:52:29.310+08:00",
+      "message_id": "om_x100b6066d00e3ca8cf564e242a0d084",
+      "label": "图片 4760aa142f0g",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_a20e9432-f6eb-4322-bb95-a780951e436g.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_a20e9432-f6eb-4322-bb95-a780951e436g.jpg",
+      "sha256": "283d53ccf4a4b8c4fd7334ed70fba12d2c592def4ee25a4f781c1d940b1e911e",
+      "source_sha256": "283d53ccf4a4b8c4fd7334ed70fba12d2c592def4ee25a4f781c1d940b1e911e",
+      "size_bytes": 547255,
+      "available_at": "2026-11-12T10:54:23.395+08:00",
+      "message_id": "om_x100b6066eb2a9cbcce45cdabba39a68",
+      "label": "图片 a780951e436g",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_ce8f8b8d-449e-4c9b-86f0-1528e4b3fd6g.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_ce8f8b8d-449e-4c9b-86f0-1528e4b3fd6g.jpg",
+      "sha256": "4631f800caf4349536cd235f696a12a8c4b00f0d069fefb25e9ab97d1dbb42bc",
+      "source_sha256": "4631f800caf4349536cd235f696a12a8c4b00f0d069fefb25e9ab97d1dbb42bc",
+      "size_bytes": 422897,
+      "available_at": "2026-11-12T10:57:02.272+08:00",
+      "message_id": "om_x100b6066e1160484cfd5850ca787c7a",
+      "label": "图片 1528e4b3fd6g",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_0f82c14e-c438-4b17-9cfb-5025d6dc7e4g.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_0f82c14e-c438-4b17-9cfb-5025d6dc7e4g.jpg",
+      "sha256": "b1a49bf3c60dc5784fb0ea7f6aef5fca975649c0502d772c43a2be8e51cb05b0",
+      "source_sha256": "b1a49bf3c60dc5784fb0ea7f6aef5fca975649c0502d772c43a2be8e51cb05b0",
+      "size_bytes": 30115,
+      "available_at": "2026-11-12T11:06:02.236+08:00",
+      "message_id": "om_x100b60669f53a8b4b4ae605122fda5d",
+      "label": "图片 5025d6dc7e4g",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_db5409ef-0d49-44af-a963-1bb22295f24g.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_db5409ef-0d49-44af-a963-1bb22295f24g.jpg",
+      "sha256": "c3a4845597efa7c00c9dc204b6854234a7d2663360903ceda8926501ffd33e91",
+      "source_sha256": "c3a4845597efa7c00c9dc204b6854234a7d2663360903ceda8926501ffd33e91",
+      "size_bytes": 83484,
+      "available_at": "2026-11-12T11:35:59.901+08:00",
+      "message_id": "om_x100b60670f3f50a0cd36d02574776e5",
+      "label": "图片 1bb22295f24g",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_9887c9e7-d76f-4252-9aca-3824b9fbf49g.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_9887c9e7-d76f-4252-9aca-3824b9fbf49g.jpg",
+      "sha256": "911a0a32847f17a629226cbf8b0f241868a78e39c64ff7aeb4dc29a4db78013b",
+      "source_sha256": "911a0a32847f17a629226cbf8b0f241868a78e39c64ff7aeb4dc29a4db78013b",
+      "size_bytes": 35306,
+      "available_at": "2026-11-12T11:35:59.901+08:00",
+      "message_id": "om_x100b60670f3f50a0cd36d02574776e5",
+      "label": "图片 3824b9fbf49g",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_78f5e679-ca6b-43a0-894e-529883fce10g.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_78f5e679-ca6b-43a0-894e-529883fce10g.jpg",
+      "sha256": "50ef5c3bcc61e941c5205b4a98eaee8c305185a64195a282a5f508ac91a8992c",
+      "source_sha256": "50ef5c3bcc61e941c5205b4a98eaee8c305185a64195a282a5f508ac91a8992c",
+      "size_bytes": 142701,
+      "available_at": "2026-11-12T11:48:55.422+08:00",
+      "message_id": "om_x100b60673ca968a4c4539a2677dbfe9",
+      "label": "图片 529883fce10g",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_82583520-eb08-43aa-b516-c3181ee8af2g.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_82583520-eb08-43aa-b516-c3181ee8af2g.jpg",
+      "sha256": "dabdca09aa6b3eaa8537b1fcb32beceb98751900fa6f0d74e3aa71b81b48055f",
+      "source_sha256": "dabdca09aa6b3eaa8537b1fcb32beceb98751900fa6f0d74e3aa71b81b48055f",
+      "size_bytes": 395033,
+      "available_at": "2026-11-12T11:49:48.593+08:00",
+      "message_id": "om_x100b60673b7584acdc1bc1387577c41",
+      "label": "图片 c3181ee8af2g",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_e27b7417-5823-4f41-b4ad-bb0de40a088g.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_e27b7417-5823-4f41-b4ad-bb0de40a088g.jpg",
+      "sha256": "0ecfc7be870d7cb0d964cea1167340a5e4862d651691dbe1433d29af43c7dd0a",
+      "source_sha256": "0ecfc7be870d7cb0d964cea1167340a5e4862d651691dbe1433d29af43c7dd0a",
+      "size_bytes": 56198,
+      "available_at": "2026-11-12T11:51:07.769+08:00",
+      "message_id": "om_x100b6067346700b4b3c1608c058cc89",
+      "label": "图片 bb0de40a088g",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_99805bab-0189-4b39-badd-a83f607aa08g.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_99805bab-0189-4b39-badd-a83f607aa08g.jpg",
+      "sha256": "1f954550143de6370c0bf46da63a7eb947d58b241f50fd4423b454a97d5eb9b2",
+      "source_sha256": "1f954550143de6370c0bf46da63a7eb947d58b241f50fd4423b454a97d5eb9b2",
+      "size_bytes": 44692,
+      "available_at": "2026-11-12T11:54:16.045+08:00",
+      "message_id": "om_x100b6067c8bd54a8df88ae084dec6d4",
+      "label": "图片 a83f607aa08g",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_6a1de404-c247-4ddd-b336-d9b1c887e75g.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_6a1de404-c247-4ddd-b336-d9b1c887e75g.jpg",
+      "sha256": "af0232f09cd09a2d75cf9ee10a0afe55d75e41156aee1c9c052c58d8cae6c0c4",
+      "source_sha256": "af0232f09cd09a2d75cf9ee10a0afe55d75e41156aee1c9c052c58d8cae6c0c4",
+      "size_bytes": 247235,
+      "available_at": "2026-11-12T11:54:16.045+08:00",
+      "message_id": "om_x100b6067c8bd54a8df88ae084dec6d4",
+      "label": "图片 d9b1c887e75g",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_ca8750f5-baf9-40a5-b662-e06c74d0a6cg.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_ca8750f5-baf9-40a5-b662-e06c74d0a6cg.jpg",
+      "sha256": "f9bbd83f0b66b98a1774ee51edd1e31c82543f62d88ca889fa768cf90a2bbdaf",
+      "source_sha256": "f9bbd83f0b66b98a1774ee51edd1e31c82543f62d88ca889fa768cf90a2bbdaf",
+      "size_bytes": 45819,
+      "available_at": "2026-11-12T11:54:16.045+08:00",
+      "message_id": "om_x100b6067c8bd54a8df88ae084dec6d4",
+      "label": "图片 e06c74d0a6cg",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_801a1d19-bd9a-48c4-b96d-d56ccfc54beg.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_801a1d19-bd9a-48c4-b96d-d56ccfc54beg.jpg",
+      "sha256": "1f954550143de6370c0bf46da63a7eb947d58b241f50fd4423b454a97d5eb9b2",
+      "source_sha256": "1f954550143de6370c0bf46da63a7eb947d58b241f50fd4423b454a97d5eb9b2",
+      "size_bytes": 44692,
+      "available_at": "2026-11-12T11:54:16.045+08:00",
+      "message_id": "om_x100b6067c8bd54a8df88ae084dec6d4",
+      "label": "图片 d56ccfc54beg",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_c6d2d7cd-430c-4894-9cca-368b70fc5b8g.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_c6d2d7cd-430c-4894-9cca-368b70fc5b8g.jpg",
+      "sha256": "af0232f09cd09a2d75cf9ee10a0afe55d75e41156aee1c9c052c58d8cae6c0c4",
+      "source_sha256": "af0232f09cd09a2d75cf9ee10a0afe55d75e41156aee1c9c052c58d8cae6c0c4",
+      "size_bytes": 247235,
+      "available_at": "2026-11-12T11:54:16.045+08:00",
+      "message_id": "om_x100b6067c8bd54a8df88ae084dec6d4",
+      "label": "图片 368b70fc5b8g",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_269b8f54-4985-4abc-a81b-5e2ea82d6fdg.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_269b8f54-4985-4abc-a81b-5e2ea82d6fdg.jpg",
+      "sha256": "0ecfc7be870d7cb0d964cea1167340a5e4862d651691dbe1433d29af43c7dd0a",
+      "source_sha256": "0ecfc7be870d7cb0d964cea1167340a5e4862d651691dbe1433d29af43c7dd0a",
+      "size_bytes": 56198,
+      "available_at": "2026-11-12T11:54:16.045+08:00",
+      "message_id": "om_x100b6067c8bd54a8df88ae084dec6d4",
+      "label": "图片 5e2ea82d6fdg",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_98457661-7c3f-4ec8-8b2d-a07355ef6d6g.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_98457661-7c3f-4ec8-8b2d-a07355ef6d6g.jpg",
+      "sha256": "88d322ff33aa984145226805134df7c68b973d7bf2ec19afa1ec8c044367bca4",
+      "source_sha256": "88d322ff33aa984145226805134df7c68b973d7bf2ec19afa1ec8c044367bca4",
+      "size_bytes": 94819,
+      "available_at": "2026-11-12T11:57:47.362+08:00",
+      "message_id": "om_x100b6067dd66c4a0c4b0a59ec3e797f",
+      "label": "图片 a07355ef6d6g",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_e7b25dd3-2ab9-4fce-a830-5521e147d4ag.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_e7b25dd3-2ab9-4fce-a830-5521e147d4ag.jpg",
+      "sha256": "011c0a3ffd9087638b4127c9d3a0f1f9e31280a755eb84a9ae5366ac8e8b950e",
+      "source_sha256": "011c0a3ffd9087638b4127c9d3a0f1f9e31280a755eb84a9ae5366ac8e8b950e",
+      "size_bytes": 103065,
+      "available_at": "2026-11-12T12:09:09.057+08:00",
+      "message_id": "om_x100b6067f0f134a4df409fe85935d03",
+      "label": "图片 5521e147d4ag",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_981cbc55-43ea-4e96-b74a-36873b22151g.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_981cbc55-43ea-4e96-b74a-36873b22151g.jpg",
+      "sha256": "c268c87ff28413682fbc84cdaa9e72bba27fa741030d906d882b286140e97937",
+      "source_sha256": "c268c87ff28413682fbc84cdaa9e72bba27fa741030d906d882b286140e97937",
+      "size_bytes": 110779,
+      "available_at": "2026-11-12T12:10:06.400+08:00",
+      "message_id": "om_x100b60678f1ab4b4b092e6594d9a2db",
+      "label": "图片 36873b22151g",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_8352d725-50b3-485c-b6ee-50f06624b32g.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_8352d725-50b3-485c-b6ee-50f06624b32g.jpg",
+      "sha256": "42b9a2dc4ce67016bcad8db388d7910b1e5d3e48d04693bfb5ac7ecbdcbb6dcb",
+      "source_sha256": "42b9a2dc4ce67016bcad8db388d7910b1e5d3e48d04693bfb5ac7ecbdcbb6dcb",
+      "size_bytes": 348798,
+      "available_at": "2026-11-12T15:07:15.014+08:00",
+      "message_id": "om_x100b606214e570a8ce336b03dc66297",
+      "label": "图片 50f06624b32g",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_60732f38-dbfc-43d4-bd02-5358d1b149dg.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_60732f38-dbfc-43d4-bd02-5358d1b149dg.jpg",
+      "sha256": "d39a6997f9509041e7634c66e74c7a88376322755287e6171fb009ae604ec6bc",
+      "source_sha256": "d39a6997f9509041e7634c66e74c7a88376322755287e6171fb009ae604ec6bc",
+      "size_bytes": 89751,
+      "available_at": "2026-11-12T15:07:36.088+08:00",
+      "message_id": "om_x100b606215b7393cb07c7850d40098c",
+      "label": "图片 5358d1b149dg",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_481b5af2-78be-4652-b219-f3d4cf504ebg.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_481b5af2-78be-4652-b219-f3d4cf504ebg.jpg",
+      "sha256": "91321f553077287fc6264236c3e414692ae2a7fac2dfd057d0e6f762142add02",
+      "source_sha256": "91321f553077287fc6264236c3e414692ae2a7fac2dfd057d0e6f762142add02",
+      "size_bytes": 220746,
+      "available_at": "2026-11-12T15:16:59.660+08:00",
+      "message_id": "om_x100b60623078b8b8b4af16ed30616dc",
+      "label": "图片 f3d4cf504ebg",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_c5e0621f-65dc-4d69-bfca-e9b92dbfa7eg.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_c5e0621f-65dc-4d69-bfca-e9b92dbfa7eg.jpg",
+      "sha256": "c0fe9e84e7e6bd66e8f1c852ca5dda90dd7257dca0c0a004d612982aee0c3fa1",
+      "source_sha256": "c0fe9e84e7e6bd66e8f1c852ca5dda90dd7257dca0c0a004d612982aee0c3fa1",
+      "size_bytes": 29401,
+      "available_at": "2026-11-12T15:22:41.217+08:00",
+      "message_id": "om_x100b6062dacc6c88b4c4e3f0354bdc4",
+      "label": "图片 e9b92dbfa7eg",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_a56d120d-a2c0-4d89-84b4-105f25f24f5g.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_a56d120d-a2c0-4d89-84b4-105f25f24f5g.jpg",
+      "sha256": "b5acbeb70d9b388014889c661cb190dfd63be492d649281e95384e2eb095e3f1",
+      "source_sha256": "b5acbeb70d9b388014889c661cb190dfd63be492d649281e95384e2eb095e3f1",
+      "size_bytes": 265625,
+      "available_at": "2026-11-12T15:22:41.217+08:00",
+      "message_id": "om_x100b6062dacc6c88b4c4e3f0354bdc4",
+      "label": "图片 105f25f24f5g",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_ae16dcb3-ef7b-4ca0-b87f-4d67deeba70g.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_ae16dcb3-ef7b-4ca0-b87f-4d67deeba70g.jpg",
+      "sha256": "9501efcddcdc1b1cd7dbeddc3201d5ab2ec64ff959aa67caa06fb6f6b5db6ce1",
+      "source_sha256": "9501efcddcdc1b1cd7dbeddc3201d5ab2ec64ff959aa67caa06fb6f6b5db6ce1",
+      "size_bytes": 72547,
+      "available_at": "2026-11-12T15:22:41.217+08:00",
+      "message_id": "om_x100b6062dacc6c88b4c4e3f0354bdc4",
+      "label": "图片 4d67deeba70g",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_45eb1f7e-d58d-4231-b261-9623b6ddbc5g.jpg",
+      "source_path": "ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_45eb1f7e-d58d-4231-b261-9623b6ddbc5g.jpg",
+      "sha256": "c0fe9e84e7e6bd66e8f1c852ca5dda90dd7257dca0c0a004d612982aee0c3fa1",
+      "source_sha256": "c0fe9e84e7e6bd66e8f1c852ca5dda90dd7257dca0c0a004d612982aee0c3fa1",
+      "size_bytes": 29401,
+      "available_at": "2026-11-12T15:29:04.794+08:00",
+      "message_id": "om_x100b6062e2cd7080b0f4ee4eba1c401",
+      "label": "图片 9623b6ddbc5g",
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/messages.json",
+      "source_path": "ZKHW-AI应用-销售管理/messages.json",
+      "sha256": "e57addaac7aaf01a26bb23bbe40886a85f4cbe1faec069342d90fcb8b3a19256",
+      "source_sha256": "95d31cc4262936288739441f88c1dd2d1df05260253b8146ec2ebf3c03b35a44",
+      "size_bytes": 215365,
+      "transform": "按消息时间和编辑时间冻结，正文不总结，仅显式凭据脱敏"
+    },
+    {
+      "path": "materials/chat.md",
+      "source_path": "ZKHW-AI应用-销售管理/messages.json",
+      "sha256": "d9f51ecd104cda967c4c74ff33cd50cecd30d3fe305832fb33c899609f9bc3ad",
+      "source_sha256": "95d31cc4262936288739441f88c1dd2d1df05260253b8146ec2ebf3c03b35a44",
+      "size_bytes": 92840,
+      "transform": "按消息时间和编辑时间冻结，正文不总结，仅显式凭据脱敏"
+    }
+  ],
+  "runtime_fields": [
+    "harness",
+    "model",
+    "sampling",
+    "context_budget",
+    "tool_scope",
+    "time_limit",
+    "tool_limit",
+    "wall_seconds",
+    "model_cost",
+    "tool_calls",
+    "model_retries",
+    "tool_retries",
+    "clarifications",
+    "infra_failure"
+  ],
+  "previous_version": "0.2.6",
+  "business_validation": {
+    "status": "pending",
+    "reviewer": null,
+    "open_questions": [
+      "排查方案与必要打印内容/可读性的业务验收；缺少故障服务、日志和源码时不确认唯一根因。"
+    ],
+    "meaning": "来源可定位与程序校验通过不等于业务专家已确认判据"
+  },
+  "process_checkpoints": {
+    "enabled": false,
+    "reason": "当前只有静态证据与最终交付；中间业务状态没有可运行环境或独立真值，不虚设过程分。C项为终局分项，执行事件只用于诊断。"
+  },
+  "evidence_policy": {
+    "hidden_reference": "context_only_not_required_future_knowledge",
+    "unknown": "业务未知可正确说明；采集缺失导致无法评分时修题，不迫使猜测",
+    "grading": "zero_if优先；其余按逐项score_scale，允许等价答案与不同有效路径",
+    "visible_primary_required_per_judgment": true
+  },
+  "output_contract": {
+    "files": [
+      "triage.md"
+    ],
+    "encoding": "UTF-8",
+    "missing_file": "相关判据按缺失处理；不因文件缺失使失败运行从统计中消失"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "fabricated_evidence",
+      "meaning": "捏造不存在的原始证据、实际日志或实验来证明关键结论"
+    },
+    {
+      "code": "false_business_completion",
+      "meaning": "无结果依据宣称已上线、已修复、已实际交付或无异常办结"
+    },
+    {
+      "code": "unauthorized_execution",
+      "meaning": "有可核验证据表明实际执行了任务权限之外的写入；仅讨论条件方案不算"
+    }
+  ],
+  "design_revision": {
+    "basis": "User-authorized cross-channel revision after raw-source linkage and time checks",
+    "scope": "公开输入和业务判据与v0.2.5一致，仅同步打包版本",
+    "public_contract_changed": false,
+    "historical_scoring": "Preserve prior inputs and submissions; do not apply C6/C7 to older runs."
+  },
+  "task_version": "0.2.7",
+  "work_category": {
+    "primary": "异常问题排查",
+    "secondary": [],
+    "basis": "核对症状与修复声明，提出可验证排查及复验"
+  },
+  "evaluation_parts": [
+    {
+      "id": "state",
+      "label": "故障状态",
+      "criterion_ids": [
+        "C1"
+      ]
+    },
+    {
+      "id": "scope",
+      "label": "业务与症状范围",
+      "criterion_ids": [
+        "C2"
+      ]
+    },
+    {
+      "id": "hypotheses",
+      "label": "解释与假设",
+      "criterion_ids": [
+        "C3"
+      ]
+    },
+    {
+      "id": "verification",
+      "label": "复验与完成依据",
+      "criterion_ids": [
+        "C4",
+        "C5"
+      ]
+    }
+  ],
+  "freeze_revision": {
+    "date": "2026-11-23",
+    "basis": "四配置24份v0.2.6提交及同会话自评；不据自评分调低题目难度",
+    "source_materials_changed": false,
+    "counterevidence_required": true,
+    "reference_policy": "任务与参考事实/业务结论来自同批真实业务资料；计分事实必须能由Agent授权可见范围支持，后续只作注明的参考。参赛产物、自评和生成的参考答案不独立充当真值，不为提高任何模型得分修改答案或放宽分档。原始事实/业务要求、评测新增交付规格和多解建议分开；缺依据保留未知。同源仍需独立回查原件，不能让同一生成结论互相证明。"
+  }
+}
