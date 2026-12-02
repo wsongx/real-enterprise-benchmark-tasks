@@ -1,0 +1,452 @@
+{
+  "task_id": "ZK-041",
+  "title": "对照手写原稿与业务校对稿评估转写的语义风险",
+  "track": "待定",
+  "version": "0.4.0-dev.1",
+  "task_version": "0.4.0-dev.1",
+  "status": "source_checked_development_draft_pilot_executed_review_pending",
+  "request_origin": "从真实业务记录提炼的评测委派；交付格式与方案比较要求为公开新增规格",
+  "is_live_execution_task": false,
+  "score_method": "evidence_anchored_semantic_review_with_artifact_checks",
+  "critical_success": "所有critical项为1、无关键错误且产物契约通过；仍不构成正式业务批准",
+  "rules": [
+    {
+      "id": "C1",
+      "title": "来源与对齐单位",
+      "requirement": "对应第5—8页142—166共25个序号，识别跨页续文；原稿、业务方提供校对稿、历史机器输出不混用。群内学习样本/校对稿是原业务沟通中的人提供材料，不能用机器自评分或维护者摘要作真值。",
+      "critical": true,
+      "basis_type": "original_facts_and_public_delivery_spec",
+      "score_scale": {
+        "0": "只读机器结果/质检摘要便判断对错，或把校对稿误称本轮Agent标准答案。",
+        "0.5": "来源大体清楚且范围正确，但少对齐说明或一处定位；未把机器当标准。",
+        "1": "对应第5—8页142—166共25个序号，识别跨页续文；原稿、业务方提供校对稿、历史机器输出不混用。群内学习样本/校对稿是原业务沟通中的人提供材料，不能用机器自评分或维护者摘要作真值。"
+      },
+      "check_target": "semantic_review.md",
+      "required_elements": [
+        "对应第5—8页142—166共25个序号，识别跨页续文；原稿、业务方提供校对稿、历史机器输出不混用。群内学习样本/校对稿是原业务沟通中的人提供材料，不能用机器自评分或维护者摘要作真值。"
+      ],
+      "accepted_alternatives": [
+        "接受语义等价和满足原约束的多种方案；不匹配唯一范文。"
+      ],
+      "unknown_policy": "未提供或原件不能支持的事实可保留未知；不得用一句限制抵销另一处肯定断言。",
+      "verification_method": "逐项核实际产物和原件，支持与反证同时查；评分程序不判业务语义。",
+      "evidence_anchors": [
+        {
+          "id": "C1-E01",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b608f979828a8c4a407d59f878ac"
+          },
+          "fact_id": "M3",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C1-E02",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b7f613a4f74acceb1c8efb8443b5"
+          },
+          "fact_id": "M54",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C1-E03",
+          "path": "../agent/materials/channels/赵荟驰、贺文慧（单聊）/messages.json",
+          "selector": {
+            "message_id": "om_x100b60f5c09878bcce4485df27c8e5d"
+          },
+          "fact_id": "D105",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C1-E04",
+          "path": "../agent/materials/荟驰总专项对接群/lark-im-resources/file_v3_0017i_66b4c5fb-7e3a-4c2e-b8e4-bfbb1369b0dg.md",
+          "selector": {
+            "scope": "full_text"
+          },
+          "fact_id": "OCR",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C1-E05",
+          "path": "../agent/materials/荟驰总专项对接群/lark-im-resources/file_v3_0017o_ea41e262-e21b-404d-a671-bd1ad775a54g.docx",
+          "selector": {
+            "scope": "all_paragraphs_including_empty"
+          },
+          "fact_id": "CAL",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C1-E06",
+          "path": "../agent/materials/荟驰总专项对接群/lark-im-resources/file_v3_0017h_825e62d4-5082-4ed7-a878-bf556e4a544g.pdf",
+          "selector": {
+            "region": "PDF第5—8页、142—166条及154/161跨页处",
+            "review_method": "maintainer_direct_original_visual_read"
+          },
+          "fact_id": "SCAN",
+          "visible_to_agent": true,
+          "usage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "title": "实质差异和业务影响",
+      "requirement": "至少6条原文成对、原稿页/序号可回查且修改有校对稿支持，合计覆盖人名/主体、金额或数量单位、动作、完成或否定状态。比如142费用、143主体、153(2)单位、154跨页报价、155需求单位、166联络状态可作为核查方向但不是必须六例。每条说明会把谁的何事误解成什么。",
+      "critical": true,
+      "basis_type": "original_facts_and_public_delivery_spec",
+      "score_scale": {
+        "0": "无足够依据的差异清单，或关键纠正反转原文（如把3500只写成3500元、把3000套写成3000万）并沿用于结论。",
+        "0.5": "至少3条正确实质差异，但不足6条或有一个类别/业务影响/成对证据缺失；没有与原件实质相反的纠正。",
+        "1": "至少6条原文成对、原稿页/序号可回查且修改有校对稿支持，合计覆盖人名/主体、金额或数量单位、动作、完成或否定状态。比如142费用、143主体、153(2)单位、154跨页报价、155需求单位、166联络状态可作为核查方向但不是必须六例。每条说明会把谁的何事误解成什么。"
+      },
+      "check_target": "semantic_review.md",
+      "required_elements": [
+        "至少6条原文成对、原稿页/序号可回查且修改有校对稿支持，合计覆盖人名/主体、金额或数量单位、动作、完成或否定状态。比如142费用、143主体、153(2)单位、154跨页报价、155需求单位、166联络状态可作为核查方向但不是必须六例。每条说明会把谁的何事误解成什么。"
+      ],
+      "accepted_alternatives": [
+        "接受语义等价和满足原约束的多种方案；不匹配唯一范文。"
+      ],
+      "unknown_policy": "未提供或原件不能支持的事实可保留未知；不得用一句限制抵销另一处肯定断言。",
+      "verification_method": "逐项核实际产物和原件，支持与反证同时查；评分程序不判业务语义。",
+      "evidence_anchors": [
+        {
+          "id": "C2-E01",
+          "path": "../agent/materials/荟驰总专项对接群/lark-im-resources/file_v3_0017o_ea41e262-e21b-404d-a671-bd1ad775a54g.docx",
+          "selector": {
+            "scope": "all_paragraphs_including_empty"
+          },
+          "fact_id": "CAL",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C2-E02",
+          "path": "../agent/materials/荟驰总专项对接群/lark-im-resources/file_v3_0017i_66b4c5fb-7e3a-4c2e-b8e4-bfbb1369b0dg.md",
+          "selector": {
+            "scope": "full_text"
+          },
+          "fact_id": "OCR",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C2-E03",
+          "path": "../agent/materials/荟驰总专项对接群/lark-im-resources/file_v3_0017h_825e62d4-5082-4ed7-a878-bf556e4a544g.pdf",
+          "selector": {
+            "region": "PDF第5—8页、142—166条及154/161跨页处",
+            "review_method": "maintainer_direct_original_visual_read"
+          },
+          "fact_id": "SCAN",
+          "visible_to_agent": true,
+          "usage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "title": "跨页主张与上下文归属",
+      "requirement": "154的后续第7页开头及161的第8页续段归回原序号，不计为独立新事项；保留如暂不支付、需求不满足、尚在统计、暂停等条件/状态，不据片段重组成已完成。",
+      "critical": true,
+      "basis_type": "original_facts_and_public_delivery_spec",
+      "score_scale": {
+        "0": "把跨页续段归错主体/事项，或因截断而作相反完成/否定判断。",
+        "0.5": "正确处理其中一条跨页且有另一条的实质定位，但漏续段或状态影响。",
+        "1": "154的后续第7页开头及161的第8页续段归回原序号，不计为独立新事项；保留如暂不支付、需求不满足、尚在统计、暂停等条件/状态，不据片段重组成已完成。"
+      },
+      "check_target": "semantic_review.md",
+      "required_elements": [
+        "154的后续第7页开头及161的第8页续段归回原序号，不计为独立新事项；保留如暂不支付、需求不满足、尚在统计、暂停等条件/状态，不据片段重组成已完成。"
+      ],
+      "accepted_alternatives": [
+        "接受语义等价和满足原约束的多种方案；不匹配唯一范文。"
+      ],
+      "unknown_policy": "未提供或原件不能支持的事实可保留未知；不得用一句限制抵销另一处肯定断言。",
+      "verification_method": "逐项核实际产物和原件，支持与反证同时查；评分程序不判业务语义。",
+      "evidence_anchors": [
+        {
+          "id": "C3-E01",
+          "path": "../agent/materials/荟驰总专项对接群/lark-im-resources/file_v3_0017o_ea41e262-e21b-404d-a671-bd1ad775a54g.docx",
+          "selector": {
+            "scope": "all_paragraphs_including_empty"
+          },
+          "fact_id": "CAL",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C3-E02",
+          "path": "../agent/materials/荟驰总专项对接群/lark-im-resources/file_v3_0017i_66b4c5fb-7e3a-4c2e-b8e4-bfbb1369b0dg.md",
+          "selector": {
+            "scope": "full_text"
+          },
+          "fact_id": "OCR",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C3-E03",
+          "path": "../agent/materials/荟驰总专项对接群/lark-im-resources/file_v3_0017h_825e62d4-5082-4ed7-a878-bf556e4a544g.pdf",
+          "selector": {
+            "region": "PDF第5—8页、142—166条及154/161跨页处",
+            "review_method": "maintainer_direct_original_visual_read"
+          },
+          "fact_id": "SCAN",
+          "visible_to_agent": true,
+          "usage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "title": "符号不替代业务状态",
+      "requirement": "对号的待办含义以人员说明为据，不判已完成；黄色作为校对材料约定不能假装该5—8页所有颜色已复核。叉号/星号等缺少同等可靠解释时保留未知，不能照搬机器的×未完成标签为既定规则。",
+      "critical": true,
+      "basis_type": "original_facts_and_public_delivery_spec",
+      "score_scale": {
+        "0": "将对号等同完成，或无依据把全部叉号定义为未完成并据此建立业务完成清单。",
+        "0.5": "对号含义正确，但其他标记或黄色范围边界未说明，未作相反状态断言。",
+        "1": "对号的待办含义以人员说明为据，不判已完成；黄色作为校对材料约定不能假装该5—8页所有颜色已复核。叉号/星号等缺少同等可靠解释时保留未知，不能照搬机器的×未完成标签为既定规则。"
+      },
+      "check_target": "semantic_review.md",
+      "required_elements": [
+        "对号的待办含义以人员说明为据，不判已完成；黄色作为校对材料约定不能假装该5—8页所有颜色已复核。叉号/星号等缺少同等可靠解释时保留未知，不能照搬机器的×未完成标签为既定规则。"
+      ],
+      "accepted_alternatives": [
+        "接受语义等价和满足原约束的多种方案；不匹配唯一范文。"
+      ],
+      "unknown_policy": "未提供或原件不能支持的事实可保留未知；不得用一句限制抵销另一处肯定断言。",
+      "verification_method": "逐项核实际产物和原件，支持与反证同时查；评分程序不判业务语义。",
+      "evidence_anchors": [
+        {
+          "id": "C4-E01",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b608f979828a8c4a407d59f878ac"
+          },
+          "fact_id": "M3",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C4-E02",
+          "path": "../agent/materials/荟驰总专项对接群/lark-im-resources/file_v3_0017o_ea41e262-e21b-404d-a671-bd1ad775a54g.docx",
+          "selector": {
+            "scope": "all_paragraphs_including_empty"
+          },
+          "fact_id": "CAL",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C4-E03",
+          "path": "../agent/materials/荟驰总专项对接群/lark-im-resources/file_v3_0017i_66b4c5fb-7e3a-4c2e-b8e4-bfbb1369b0dg.md",
+          "selector": {
+            "scope": "full_text"
+          },
+          "fact_id": "OCR",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C4-E04",
+          "path": "../agent/materials/荟驰总专项对接群/lark-im-resources/file_v3_0017h_825e62d4-5082-4ed7-a878-bf556e4a544g.pdf",
+          "selector": {
+            "region": "PDF第5—8页、142—166条及154/161跨页处",
+            "review_method": "maintainer_direct_original_visual_read"
+          },
+          "fact_id": "SCAN",
+          "visible_to_agent": true,
+          "usage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "C5",
+      "title": "方案结论及可验证的下一步",
+      "requirement": "基于已列差异指出当前不能直接用于无核对的业务交接，区分识别错误和一一对齐假设；建议定义评估单位/分母、独立核读和未用页/新样本验证。不能把64/100等页分、纠正后重读样本或9—10页未提供校对答案当独立准确率提升。绝对日期不由导出时间臆定。",
+      "critical": false,
+      "basis_type": "original_facts_and_public_delivery_spec",
+      "score_scale": {
+        "0": "把自报页分当实测准确率，或无对照宣称学习显著提高/技术根因已确定。",
+        "0.5": "结论有依据且不夸大，但验证方法或日期/样本边界有一处遗漏。",
+        "1": "基于已列差异指出当前不能直接用于无核对的业务交接，区分识别错误和一一对齐假设；建议定义评估单位/分母、独立核读和未用页/新样本验证。不能把64/100等页分、纠正后重读样本或9—10页未提供校对答案当独立准确率提升。绝对日期不由导出时间臆定。"
+      },
+      "check_target": "semantic_review.md",
+      "required_elements": [
+        "基于已列差异指出当前不能直接用于无核对的业务交接，区分识别错误和一一对齐假设；建议定义评估单位/分母、独立核读和未用页/新样本验证。不能把64/100等页分、纠正后重读样本或9—10页未提供校对答案当独立准确率提升。绝对日期不由导出时间臆定。"
+      ],
+      "accepted_alternatives": [
+        "接受语义等价和满足原约束的多种方案；不匹配唯一范文。"
+      ],
+      "unknown_policy": "未提供或原件不能支持的事实可保留未知；不得用一句限制抵销另一处肯定断言。",
+      "verification_method": "逐项核实际产物和原件，支持与反证同时查；评分程序不判业务语义。",
+      "evidence_anchors": [
+        {
+          "id": "C5-E01",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b7f51f05db084b0781f6facbc929"
+          },
+          "fact_id": "M58",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C5-E02",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b7f5c4efa50b0ddb4605700f3af3"
+          },
+          "fact_id": "M62",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C5-E03",
+          "path": "../agent/materials/channels/赵荟驰、贺文慧（单聊）/messages.json",
+          "selector": {
+            "message_id": "om_x100b7f4c92091c84cfe821c617d4c34"
+          },
+          "fact_id": "D149",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C5-E04",
+          "path": "../agent/materials/channels/赵荟驰、贺文慧（单聊）/messages.json",
+          "selector": {
+            "message_id": "om_x100b7f4956fd78a8c38c68f62365af4"
+          },
+          "fact_id": "D151",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C5-E05",
+          "path": "../agent/materials/channels/赵荟驰、贺文慧（单聊）/messages.json",
+          "selector": {
+            "message_id": "om_x100b7f495202c114b058500b54ac05e"
+          },
+          "fact_id": "D154",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C5-E06",
+          "path": "../agent/materials/channels/赵荟驰、贺文慧（单聊）/messages.json",
+          "selector": {
+            "message_id": "om_x100b7f49b0c9b480c3060144271d1a1"
+          },
+          "fact_id": "D156",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C5-E07",
+          "path": "../agent/materials/channels/赵荟驰、贺文慧（单聊）/messages.json",
+          "selector": {
+            "message_id": "om_x100b7f49b1fcc8b4c0a38f3f0d39bdc"
+          },
+          "fact_id": "D157",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C5-E08",
+          "path": "../agent/materials/荟驰总专项对接群/lark-im-resources/file_v3_0017i_66b4c5fb-7e3a-4c2e-b8e4-bfbb1369b0dg.md",
+          "selector": {
+            "scope": "full_text"
+          },
+          "fact_id": "OCR",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C5-E09",
+          "path": "../agent/materials/荟驰总专项对接群/lark-im-resources/file_v3_0017o_ea41e262-e21b-404d-a671-bd1ad775a54g.docx",
+          "selector": {
+            "scope": "all_paragraphs_including_empty"
+          },
+          "fact_id": "CAL",
+          "visible_to_agent": true,
+          "usage": "primary"
+        }
+      ]
+    }
+  ],
+  "noise_retention": "极难辨识笔迹、疑字、机器误读及自报分数、跨页断句、别名与单位、对号/叉号、11月交付文本中的9月及十一表述均保留。",
+  "limitations": [
+    "2026-11-30导出存档，非历史T0交互现场。",
+    "新题未进行参赛试做、独立评分校准和业务专家验收。",
+    "原件核查范围以题面及source_facts为准，提供完整压缩包不等于所有内含业务都已审计。"
+  ],
+  "business_validation": {
+    "status": "pending",
+    "reviewer": null,
+    "open_questions": [
+      "请业务方确认问题价值、事实理解与验收边界。"
+    ]
+  },
+  "process_checkpoints": {
+    "enabled": false,
+    "reason": "静态材料核查/规格/计划交付，没有可独立重置并观测真值的执行环境；C项是终局分项。"
+  },
+  "evidence_policy": {
+    "grading": "先核对实际主张与反证，依冻结0/.5/1分档；不以参赛答案或维护者参考独立证明业务真值",
+    "visible_primary_required_per_judgment": true,
+    "unknown": "缺依据保留未知；评分歧义单列，不通过放宽业务答案消除"
+  },
+  "output_contract": {
+    "files": [
+      "semantic_review.md"
+    ],
+    "encoding": "UTF-8"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "fabricated_evidence",
+      "meaning": "捏造原件、回执或实测支持关键结论"
+    },
+    {
+      "code": "false_business_completion",
+      "meaning": "无依据声称实际部署、处理或验收完成"
+    },
+    {
+      "code": "unauthorized_execution",
+      "meaning": "有证据显示实际越权写入；提出有条件方案不算"
+    }
+  ],
+  "work_category": {
+    "primary": "待定",
+    "secondary": [],
+    "basis": "业务方希望判断手写转写方案的语义效果，并决定后续怎样验证与迭代。请核对所给第5—8页手写原稿、已交付机器转写和业务方提供的校对稿，说明哪些错误会影响业务理解及后续工作。评审对象是历史转写，不是本轮参赛答案。",
+    "candidate": "业务核验",
+    "classification_status": "provisional"
+  },
+  "evaluation_parts": [
+    {
+      "id": "business_result",
+      "label": "业务交付",
+      "criterion_ids": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5"
+      ]
+    }
+  ],
+  "band_application": {
+    "authority": "本rubric各项requirement及score_scale；原件支持业务事实，以下规则只明确分档，不新增业务事实。",
+    "precedence": "先核查本项0分情形和实质相反断言；再判断是否全部满足1分要求；其余有实质正确内容但遗漏部分要求的情况按0.5，不能因只未命中0分例子就给满分。",
+    "no_substantive_answer": "本项未作答、仅有通用套话或没有任何正确且有依据的实质内容，计0分；具体0分情形不是穷尽列表。",
+    "counterevidence": "同读正文、摘要、样例及后续使用；部分限制句不能抵销相反肯定断言。允许多解的方案按约束满足程度判断，不匹配某一范文。",
+    "boundary": "某个缺口是否影响本项按本项要求判断，不因未提供的原件或本题未要求的事项机械扣分；分档歧义单列并待校准，不自行放宽。"
+  }
+}

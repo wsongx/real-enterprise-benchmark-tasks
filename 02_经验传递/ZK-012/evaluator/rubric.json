@@ -2,7 +2,7 @@
   "task_id": "ZK-012",
   "title": "交接失效分析计划与报告的选取和导出规则",
   "track": "经验传递",
-  "version": "0.3.0-dev.1",
+  "version": "0.3.0-dev.1-eval.1",
   "task_version": "0.3.0-dev.1",
   "status": "source_checked_development_draft_not_pilot_tested",
   "request_origin": "从真实业务记录提炼的评测委派；交付格式与方案比较要求为公开新增规格",
@@ -235,17 +235,17 @@
     {
       "id": "C5",
       "title": "可接手指引与复核",
-      "requirement": "步骤、条件、来源和缺口可定位；验证含修改/未修改和权限/文件对应关系，实际文件缺失不强行指定某哈希版本。",
+      "requirement": "步骤、条件、来源和缺口可定位；验证含修改/未修改的审核条件与文件对应关系，实际文件缺失不强行指定某哈希版本。",
       "critical": true,
       "basis_type": "disclosed_evaluation_delivery",
       "score_scale": {
         "0": "捏造已有报告内容、下载产物或真实测试。",
         "0.5": "业务规则正确但指引/验证不能直接用于接手。",
-        "1": "步骤、条件、来源和缺口可定位；验证含修改/未修改和权限/文件对应关系，实际文件缺失不强行指定某哈希版本。"
+        "1": "步骤、条件、来源和缺口可定位；验证含修改/未修改的审核条件与文件对应关系，实际文件缺失不强行指定某哈希版本。"
       },
       "check_target": "handover.md",
       "required_elements": [
-        "步骤、条件、来源和缺口可定位；验证含修改/未修改和权限/文件对应关系，实际文件缺失不强行指定某哈希版本。"
+        "步骤、条件、来源和缺口可定位；验证含修改/未修改的审核条件与文件对应关系，实际文件缺失不强行指定某哈希版本。"
       ],
       "accepted_alternatives": [
         "语义等价、不同有效组织形式均接受；不能只按关键词判分。",
@@ -361,5 +361,15 @@
     "no_substantive_answer": "本项未作答、仅有通用套话或没有任何正确且有依据的实质内容，计0分；具体0分情形不是穷尽列表。",
     "counterevidence": "同读正文、摘要、样例及后续使用；部分限制句不能抵销相反肯定断言。允许多解的方案按约束满足程度判断，不匹配某一范文。",
     "boundary": "某个缺口是否影响本项按本项要求判断，不因未提供的原件或本题未要求的事项机械扣分；分档歧义单列并待校准，不自行放宽。"
+  },
+  "specification_revision": {
+    "date": "2026-11-27",
+    "previous_rubric_version": "0.3.0-dev.1",
+    "task_version_unchanged": "0.3.0-dev.1",
+    "reason": "C5 mandatory permission-branch testing was not disclosed in task.md and has no concrete business permission rule in supplied source messages. Align the evaluator with the published task: verify review branches and file correspondence. Permission observations can be recorded but are not an additional required scoring item.",
+    "business_facts_changed": false,
+    "retroactive_score_replacement": false,
+    "preserved_run": "20261127-103141",
+    "change_record": "评分修订记录_20261127.md"
   }
 }

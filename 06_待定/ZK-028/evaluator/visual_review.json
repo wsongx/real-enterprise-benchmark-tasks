@@ -10,7 +10,7 @@
         "review_method": "maintainer_read_original_render_or_original_image",
         "quote_status": "manual_visual_observation_not_text_transcription"
       },
-      "observation": "ZKC1075S，26001，100；六行检验记录，功能性能抽样5合格5；有项目组汪越及审核人。",
+      "observation": "ZKC1075S，26001，100；六行检验记录，功能性能抽样5合格5；有项目组汪魁及审核人。",
       "inspection": "maintainer_visual_read_not_independent_business_validation",
       "preview": {
         "path": "validation/full-chat-20261124-r01/visual/ZK-028-V1.png",
@@ -36,5 +36,16 @@
       }
     }
   ],
-  "limitation": "程序只能核字节、页码及收据绑定；观察语义仍须独立评审/业务核验。没有把所有媒体宣称已阅读。"
+  "limitation": "程序只能核字节、页码及收据绑定；观察语义仍须独立评审/业务核验。没有把所有媒体宣称已阅读。",
+  "corrections": [
+    {
+      "date": "2026-12-01",
+      "fact_id": "V1",
+      "before": "有项目组汪越及审核人",
+      "after": "有项目组汪魁及审核人",
+      "basis": "original PDF page 1 selection and inspection rows directly viewed",
+      "source_sha256": "191ddb2ad896494b341fa8c19430f00293e47070abe631a97fdcc825fd848cf5",
+      "previous_receipt": "D:\\project\\benchmark\\docs\\engineering\\checks\\20261201-all36-task-review\\before\\ZK-028\\evaluator\\visual_review.json"
+    }
+  ]
 }

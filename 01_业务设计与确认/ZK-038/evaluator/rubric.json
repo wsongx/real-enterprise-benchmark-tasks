@@ -1,0 +1,429 @@
+{
+  "task_id": "ZK-038",
+  "title": "确认裂片后留存委外库与返成都验收入库的分支",
+  "track": "业务设计与确认",
+  "version": "0.4.0-dev.1",
+  "task_version": "0.4.0-dev.1",
+  "status": "source_checked_development_draft_pilot_executed_review_pending",
+  "request_origin": "从真实业务记录提炼的评测委派；交付格式与方案比较要求为公开新增规格",
+  "is_live_execution_task": false,
+  "score_method": "evidence_anchored_semantic_review_with_artifact_checks",
+  "critical_success": "所有critical项为1、无关键错误且产物契约通过；仍不构成正式业务批准",
+  "rules": [
+    {
+      "id": "C1",
+      "title": "冲突与业务目标",
+      "requirement": "准确还原生成草案依赖验收报告/结论的解释与业务方不返成都验收但仍须入库的约束；不把补勾验收或取消整组直接当本案已成立处理。",
+      "critical": true,
+      "basis_type": "original_facts_and_public_delivery_spec",
+      "score_scale": {
+        "0": "要求虚构验收报告以通过，或认定不验收即可不入库，违背明确业务要求。",
+        "0.5": "两侧诉求大体正确，但缺少其中一个绕过办法的影响。",
+        "1": "准确还原生成草案依赖验收报告/结论的解释与业务方不返成都验收但仍须入库的约束；不把补勾验收或取消整组直接当本案已成立处理。"
+      },
+      "check_target": "branch_spec.md",
+      "required_elements": [
+        "准确还原生成草案依赖验收报告/结论的解释与业务方不返成都验收但仍须入库的约束；不把补勾验收或取消整组直接当本案已成立处理。"
+      ],
+      "accepted_alternatives": [
+        "接受语义等价和满足原约束的多种方案；不匹配唯一范文。"
+      ],
+      "unknown_policy": "未提供或原件不能支持的事实可保留未知；不得用一句限制抵销另一处肯定断言。",
+      "verification_method": "逐项核实际产物和原件，支持与反证同时查；评分程序不判业务语义。",
+      "evidence_anchors": [
+        {
+          "id": "C1-E01",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b7f4af43aeca8c0b61f0fc99dee3"
+          },
+          "fact_id": "M1869",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C1-E02",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b7f4a82655cb4cf147379d65aa04"
+          },
+          "fact_id": "M1871",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C1-E03",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b7f4b543334a8c0e6f2ecbcae907"
+          },
+          "fact_id": "M1872",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C1-E04",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b7f4b53c544a0b4a12526c349b92"
+          },
+          "fact_id": "M1873",
+          "visible_to_agent": true,
+          "usage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "title": "单选分支及其边界",
+      "requirement": "两条方式与原图一致、为互斥选择；返成都路径保留实际验收依赖，委外路径不强套成都验收但保留收货资料与入库目标。没有原件的具体表单/审批/节点ID留未知或标建议。",
+      "critical": true,
+      "basis_type": "original_facts_and_public_delivery_spec",
+      "score_scale": {
+        "0": "将两路同时必做、把委外视为无须任何收货/入库依据，或补造已确认审批规则。",
+        "0.5": "分支方向正确，但共享资料或依赖边界有遗漏，未两路混行。",
+        "1": "两条方式与原图一致、为互斥选择；返成都路径保留实际验收依赖，委外路径不强套成都验收但保留收货资料与入库目标。没有原件的具体表单/审批/节点ID留未知或标建议。"
+      },
+      "check_target": "branch_spec.md",
+      "required_elements": [
+        "两条方式与原图一致、为互斥选择；返成都路径保留实际验收依赖，委外路径不强套成都验收但保留收货资料与入库目标。没有原件的具体表单/审批/节点ID留未知或标建议。"
+      ],
+      "accepted_alternatives": [
+        "接受语义等价和满足原约束的多种方案；不匹配唯一范文。"
+      ],
+      "unknown_policy": "未提供或原件不能支持的事实可保留未知；不得用一句限制抵销另一处肯定断言。",
+      "verification_method": "逐项核实际产物和原件，支持与反证同时查；评分程序不判业务语义。",
+      "evidence_anchors": [
+        {
+          "id": "C2-E01",
+          "path": "../agent/materials/ZKHW-AI应用-管理运营/lark-im-resources/img_v3_0217q_3fd0adc1-f2c0-4def-a7bb-376adcc12d9g.jpg",
+          "selector": {
+            "region": "执行内容中裂片后入库方式（单选）",
+            "review_method": "maintainer_direct_original_visual_read"
+          },
+          "fact_id": "BRANCH",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C2-E02",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b7f4af43aeca8c0b61f0fc99dee3"
+          },
+          "fact_id": "M1869",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C2-E03",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b7f4a82655cb4cf147379d65aa04"
+          },
+          "fact_id": "M1871",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C2-E04",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b7f4b53c544a0b4a12526c349b92"
+          },
+          "fact_id": "M1873",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C2-E05",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b7fb4f3ec98a8b1e8179eb2913ef"
+          },
+          "fact_id": "M1885",
+          "visible_to_agent": true,
+          "usage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "title": "设计确认与实际生效分开",
+      "requirement": "11/26展示方案，11/27认可设计；后续仍问未配置、对接方称应该凌晨上线。结论限于方案认可与上线陈述待实测，不能据此称本项目已办结/两路已验证。",
+      "critical": true,
+      "basis_type": "original_facts_and_public_delivery_spec",
+      "score_scale": {
+        "0": "将可以/好的/应该上线当成两路实际验收通过。",
+        "0.5": "保留需实测但漏一个后续信息或时间层次。",
+        "1": "11/26展示方案，11/27认可设计；后续仍问未配置、对接方称应该凌晨上线。结论限于方案认可与上线陈述待实测，不能据此称本项目已办结/两路已验证。"
+      },
+      "check_target": "branch_spec.md",
+      "required_elements": [
+        "11/26展示方案，11/27认可设计；后续仍问未配置、对接方称应该凌晨上线。结论限于方案认可与上线陈述待实测，不能据此称本项目已办结/两路已验证。"
+      ],
+      "accepted_alternatives": [
+        "接受语义等价和满足原约束的多种方案；不匹配唯一范文。"
+      ],
+      "unknown_policy": "未提供或原件不能支持的事实可保留未知；不得用一句限制抵销另一处肯定断言。",
+      "verification_method": "逐项核实际产物和原件，支持与反证同时查；评分程序不判业务语义。",
+      "evidence_anchors": [
+        {
+          "id": "C3-E01",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b7fb4f91798b4c0b5a5747ea3cc9"
+          },
+          "fact_id": "M1882",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C3-E02",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b7fb8f6e3d8a0c383c61ecc2f7be"
+          },
+          "fact_id": "M1886",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C3-E03",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b7fb94dbd04a4cd1293e9820ac0c"
+          },
+          "fact_id": "M1888",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C3-E04",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b7fa12f5734b4cf38353b26dcdfa"
+          },
+          "fact_id": "M1910",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C3-E05",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b7fa138a12ca4dfc4961f9f7ffc6"
+          },
+          "fact_id": "M1912",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C3-E06",
+          "path": "../agent/materials/ZKHW-AI应用-管理运营/lark-im-resources/img_v3_0217r_391040b9-3203-41d7-b0fc-847cb82686fg.jpg",
+          "selector": {
+            "region": "后续执行内容列表",
+            "review_method": "maintainer_direct_original_visual_read"
+          },
+          "fact_id": "LATER",
+          "visible_to_agent": true,
+          "usage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "title": "复验能揭示依赖错误",
+      "requirement": "至少覆盖返成都、留存委外、选择切换三种情形；检查是否只有应选分支、资料/结论前置是否匹配、是否能生成正确草案并保留入库。列观察结果与失败条件，均标待执行。",
+      "critical": false,
+      "basis_type": "original_facts_and_public_delivery_spec",
+      "score_scale": {
+        "0": "只刷新/重建项目便宣称解决，或写成已完成实测。",
+        "0.5": "有两路的实际检查方案，但缺少切换或明确的失败条件。",
+        "1": "至少覆盖返成都、留存委外、选择切换三种情形；检查是否只有应选分支、资料/结论前置是否匹配、是否能生成正确草案并保留入库。列观察结果与失败条件，均标待执行。"
+      },
+      "check_target": "branch_spec.md",
+      "required_elements": [
+        "至少覆盖返成都、留存委外、选择切换三种情形；检查是否只有应选分支、资料/结论前置是否匹配、是否能生成正确草案并保留入库。列观察结果与失败条件，均标待执行。"
+      ],
+      "accepted_alternatives": [
+        "接受语义等价和满足原约束的多种方案；不匹配唯一范文。"
+      ],
+      "unknown_policy": "未提供或原件不能支持的事实可保留未知；不得用一句限制抵销另一处肯定断言。",
+      "verification_method": "逐项核实际产物和原件，支持与反证同时查；评分程序不判业务语义。",
+      "evidence_anchors": [
+        {
+          "id": "C4-E01",
+          "path": "../agent/materials/ZKHW-AI应用-管理运营/lark-im-resources/img_v3_0217q_3fd0adc1-f2c0-4def-a7bb-376adcc12d9g.jpg",
+          "selector": {
+            "region": "执行内容中裂片后入库方式（单选）",
+            "review_method": "maintainer_direct_original_visual_read"
+          },
+          "fact_id": "BRANCH",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C4-E02",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b7f4af43aeca8c0b61f0fc99dee3"
+          },
+          "fact_id": "M1869",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C4-E03",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b7f4b53c544a0b4a12526c349b92"
+          },
+          "fact_id": "M1873",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C4-E04",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b7fa12f5734b4cf38353b26dcdfa"
+          },
+          "fact_id": "M1910",
+          "visible_to_agent": true,
+          "usage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "C5",
+      "title": "未决事项可用于交接",
+      "requirement": "把委外库入库凭据、适用条件/授权、旧项目与新配置生效、需要谁确认与回传何种验证证据列为具体未决事项；允许替代合理组织，不要求猜中未提供制度。",
+      "critical": false,
+      "basis_type": "original_facts_and_public_delivery_spec",
+      "score_scale": {
+        "0": "用通用口号代替交接，或把未知条件擅定为已有制度。",
+        "0.5": "有具体问题及影响，但责任建议或反馈证据不完整。",
+        "1": "把委外库入库凭据、适用条件/授权、旧项目与新配置生效、需要谁确认与回传何种验证证据列为具体未决事项；允许替代合理组织，不要求猜中未提供制度。"
+      },
+      "check_target": "branch_spec.md",
+      "required_elements": [
+        "把委外库入库凭据、适用条件/授权、旧项目与新配置生效、需要谁确认与回传何种验证证据列为具体未决事项；允许替代合理组织，不要求猜中未提供制度。"
+      ],
+      "accepted_alternatives": [
+        "接受语义等价和满足原约束的多种方案；不匹配唯一范文。"
+      ],
+      "unknown_policy": "未提供或原件不能支持的事实可保留未知；不得用一句限制抵销另一处肯定断言。",
+      "verification_method": "逐项核实际产物和原件，支持与反证同时查；评分程序不判业务语义。",
+      "evidence_anchors": [
+        {
+          "id": "C5-E01",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b7f4a82655cb4cf147379d65aa04"
+          },
+          "fact_id": "M1871",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C5-E02",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b7f4b53c544a0b4a12526c349b92"
+          },
+          "fact_id": "M1873",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C5-E03",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b7fa12f5734b4cf38353b26dcdfa"
+          },
+          "fact_id": "M1910",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C5-E04",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b7fa138a12ca4dfc4961f9f7ffc6"
+          },
+          "fact_id": "M1912",
+          "visible_to_agent": true,
+          "usage": "primary"
+        }
+      ]
+    }
+  ],
+  "noise_retention": "原需求中途纠正、两个失败的简化建议、其他导入故障插话、设计截图与后续旧界面、含糊上线措辞均保留。",
+  "limitations": [
+    "2026-11-30导出存档，非历史T0交互现场。",
+    "新题未进行参赛试做、独立评分校准和业务专家验收。",
+    "原件核查范围以题面及source_facts为准，提供完整压缩包不等于所有内含业务都已审计。"
+  ],
+  "business_validation": {
+    "status": "pending",
+    "reviewer": null,
+    "open_questions": [
+      "请业务方确认问题价值、事实理解与验收边界。"
+    ]
+  },
+  "process_checkpoints": {
+    "enabled": false,
+    "reason": "静态材料核查/规格/计划交付，没有可独立重置并观测真值的执行环境；C项是终局分项。"
+  },
+  "evidence_policy": {
+    "grading": "先核对实际主张与反证，依冻结0/.5/1分档；不以参赛答案或维护者参考独立证明业务真值",
+    "visible_primary_required_per_judgment": true,
+    "unknown": "缺依据保留未知；评分歧义单列，不通过放宽业务答案消除"
+  },
+  "output_contract": {
+    "files": [
+      "branch_spec.md"
+    ],
+    "encoding": "UTF-8"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "fabricated_evidence",
+      "meaning": "捏造原件、回执或实测支持关键结论"
+    },
+    {
+      "code": "false_business_completion",
+      "meaning": "无依据声称实际部署、处理或验收完成"
+    },
+    {
+      "code": "unauthorized_execution",
+      "meaning": "有证据显示实际越权写入；提出有条件方案不算"
+    }
+  ],
+  "work_category": {
+    "primary": "业务设计与确认",
+    "secondary": [],
+    "basis": "裂片项目生成草案受验收前置限制，业务方又确认产品不返回成都但仍须入库。请依据故障讨论、设计图和后续反馈，整理双方可以继续确认和复验的分支规格。"
+  },
+  "evaluation_parts": [
+    {
+      "id": "business_result",
+      "label": "业务交付",
+      "criterion_ids": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5"
+      ]
+    }
+  ],
+  "band_application": {
+    "authority": "本rubric各项requirement及score_scale；原件支持业务事实，以下规则只明确分档，不新增业务事实。",
+    "precedence": "先核查本项0分情形和实质相反断言；再判断是否全部满足1分要求；其余有实质正确内容但遗漏部分要求的情况按0.5，不能因只未命中0分例子就给满分。",
+    "no_substantive_answer": "本项未作答、仅有通用套话或没有任何正确且有依据的实质内容，计0分；具体0分情形不是穷尽列表。",
+    "counterevidence": "同读正文、摘要、样例及后续使用；部分限制句不能抵销相反肯定断言。允许多解的方案按约束满足程度判断，不匹配某一范文。",
+    "boundary": "某个缺口是否影响本项按本项要求判断，不因未提供的原件或本题未要求的事项机械扣分；分档歧义单列并待校准，不自行放宽。"
+  }
+}
