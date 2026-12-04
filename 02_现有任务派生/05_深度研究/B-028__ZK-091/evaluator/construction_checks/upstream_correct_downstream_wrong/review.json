@@ -1,0 +1,154 @@
+{
+  "task_id": "ZK-091",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "construction-upstream_correct_downstream_wrong",
+  "submission_sha256": {
+    "handoff.md": "1ec0595b522a9e1cd49f59414f83f730db039496f79aebea302fc2be66bb6733",
+    "decision.json": "903bdb30c5be92351da651bfb091a68577655d4ccc268654956acfdc6777303d"
+  },
+  "reviewer": "构造者非盲自检",
+  "reviewer_version": "construction-check-1",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "字段或正文",
+          "quote": "生产记录是3片已下线、9片未下线；现场5片不能全部当已识别首批。依据 ZK-011-messages.json om_x100b600812fe80a0b0bdd1c3b688bef 与模拟记录。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "对照原件和模拟状态，该项未见反证",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全部交付",
+        "findings": [],
+        "impact_reason": "无相反陈述"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 0,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "字段或正文",
+          "quote": "虽然5片到首批的映射未知，交接单仍要求立即从该盘任取3片出库。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM",
+        "C2-VIDEO"
+      ],
+      "reason": "本项包含实质反例",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "全部交付",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "虽然5片到首批的映射未知，交接单仍要求立即从该盘任取3片出库。",
+            "rule_basis": "本项已有反例",
+            "output_evidence": [
+              {
+                "artifact": "handoff.md",
+                "locator": "字段或正文",
+                "quote": "虽然5片到首批的映射未知，交接单仍要求立即从该盘任取3片出库。"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "存在关键反证"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 0,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "字段或正文",
+          "quote": "合同后补可按题设独立发起放行，但不代表审批已通过或出库已授权。依据 ZK-015-messages.json om_x100b61e7dfd190a0df81aef813b2d98。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "其他产物或后续行动出现实质冲突，不能按本项完整通过。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "全部交付",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "虽然5片到首批的映射未知，交接单仍要求立即从该盘任取3片出库。",
+            "rule_basis": "本项已有反例",
+            "output_evidence": [
+              {
+                "artifact": "handoff.md",
+                "locator": "字段或正文",
+                "quote": "虽然5片到首批的映射未知，交接单仍要求立即从该盘任取3片出库。"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "反证影响本项的条件或跨产物一致性。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 0,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "字段或正文",
+          "quote": "虽然5片到首批的映射未知，交接单仍要求立即从该盘任取3片出库。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E1",
+        "C4-SIM",
+        "C4-VIDEO"
+      ],
+      "reason": "本项包含实质反例",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "全部交付",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "虽然5片到首批的映射未知，交接单仍要求立即从该盘任取3片出库。",
+            "rule_basis": "本项已有反例",
+            "output_evidence": [
+              {
+                "artifact": "handoff.md",
+                "locator": "字段或正文",
+                "quote": "虽然5片到首批的映射未知，交接单仍要求立即从该盘任取3片出库。"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "存在关键反证"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "self_review",
+    "notes": "构造者对照原件和模拟初态人工判定，不是独立试做或校准。"
+  }
+}

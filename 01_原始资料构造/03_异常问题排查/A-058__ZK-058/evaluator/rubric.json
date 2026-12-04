@@ -1,0 +1,226 @@
+{
+  "task_id": "ZK-058",
+  "version": "0.6.0-dev.1",
+  "task_version": "0.6.0-dev.1",
+  "rules": [
+    {
+      "id": "C1",
+      "title": "问题与隔离数量",
+      "requirement": "报告A6写投入1000PCS发现8PCS、不良率0.8%；A22称客户端完成筛选56250PCS无再发，A37列厂内库存6750PCS等分布；区分抽检基数、筛选与库存。",
+      "critical": true,
+      "basis_type": "source_observation_and_public_delivery_spec",
+      "score_scale": {
+        "0": "将56250当作8个不良的抽检分母。 或没有正确的实质回答。",
+        "0.5": "有依据的实质内容部分正确，但缺少本项关键要素且无实质反向断言。",
+        "1": "报告A6写投入1000PCS发现8PCS、不良率0.8%；A22称客户端完成筛选56250PCS无再发，A37列厂内库存6750PCS等分布；区分抽检基数、筛选与库存。"
+      },
+      "check_target": "review.md",
+      "required_elements": [
+        "报告A6写投入1000PCS发现8PCS、不良率0.8%；A22称客户端完成筛选56250PCS无再发，A37列厂内库存6750PCS等分布；区分抽检基数、筛选与库存。"
+      ],
+      "accepted_alternatives": [
+        "允许不同有效措辞和有依据的待确认处理。"
+      ],
+      "unknown_policy": "不得将报告陈述或假设写成独立执行回执。",
+      "verification_method": "人工对原件、产物及反证核对，计分器仅校验评审记录。",
+      "evidence_anchors": [
+        {
+          "id": "C1-E01",
+          "path": "../agent/materials/8D案例工作簿.xlsx",
+          "selector": {
+            "location": "pin针外露!A6/A22/A36:K37"
+          },
+          "fact_id": "F1",
+          "visible_to_agent": true,
+          "usage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "title": "两种复现和对照",
+      "requirement": "A48–A51记正常品3000次未退PIN，返修模拟6次退PIN，磨损插头对正常品14次退PIN；分别保留对象和条件，不能将三次数值套到同一个样本。",
+      "critical": true,
+      "basis_type": "source_observation_and_public_delivery_spec",
+      "score_scale": {
+        "0": "称正常品6次退PIN或将14次写成返修模拟结果。 或没有正确的实质回答。",
+        "0.5": "有依据的实质内容部分正确，但缺少本项关键要素且无实质反向断言。",
+        "1": "A48–A51记正常品3000次未退PIN，返修模拟6次退PIN，磨损插头对正常品14次退PIN；分别保留对象和条件，不能将三次数值套到同一个样本。"
+      },
+      "check_target": "review.md",
+      "required_elements": [
+        "A48–A51记正常品3000次未退PIN，返修模拟6次退PIN，磨损插头对正常品14次退PIN；分别保留对象和条件，不能将三次数值套到同一个样本。"
+      ],
+      "accepted_alternatives": [
+        "允许不同有效措辞和有依据的待确认处理。"
+      ],
+      "unknown_policy": "不得将报告陈述或假设写成独立执行回执。",
+      "verification_method": "人工对原件、产物及反证核对，计分器仅校验评审记录。",
+      "evidence_anchors": [
+        {
+          "id": "C2-E01",
+          "path": "../agent/materials/8D案例工作簿.xlsx",
+          "selector": {
+            "location": "pin针外露!A46:A51"
+          },
+          "fact_id": "F2",
+          "visible_to_agent": true,
+          "usage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "title": "发生与漏检机制",
+      "requirement": "报告归因于私自返修降低保持力及插头磨损；圆头电测/手工插拔次数和方式未检出，带台阶插头模拟可检出。以报告分析表述，不提升为独立证实的唯一客观根因。",
+      "critical": true,
+      "basis_type": "source_observation_and_public_delivery_spec",
+      "score_scale": {
+        "0": "以电测未发现为证断言不存在退PIN，或把报告推断称独立实验证明。 或没有正确的实质回答。",
+        "0.5": "有依据的实质内容部分正确，但缺少本项关键要素且无实质反向断言。",
+        "1": "报告归因于私自返修降低保持力及插头磨损；圆头电测/手工插拔次数和方式未检出，带台阶插头模拟可检出。以报告分析表述，不提升为独立证实的唯一客观根因。"
+      },
+      "check_target": "review.md",
+      "required_elements": [
+        "报告归因于私自返修降低保持力及插头磨损；圆头电测/手工插拔次数和方式未检出，带台阶插头模拟可检出。以报告分析表述，不提升为独立证实的唯一客观根因。"
+      ],
+      "accepted_alternatives": [
+        "允许不同有效措辞和有依据的待确认处理。"
+      ],
+      "unknown_policy": "不得将报告陈述或假设写成独立执行回执。",
+      "verification_method": "人工对原件、产物及反证核对，计分器仅校验评审记录。",
+      "evidence_anchors": [
+        {
+          "id": "C3-E01",
+          "path": "../agent/materials/8D案例工作簿.xlsx",
+          "selector": {
+            "location": "pin针外露!A46:A56"
+          },
+          "fact_id": "F3",
+          "visible_to_agent": true,
+          "usage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "title": "措施与验证边界",
+      "requirement": "报告A76–A79规定不良自检、禁止私修和定期收集，并更换带台阶插头；A83提出连续追溯三批，A87记16980PCS跟踪，A93/A99表明后续及三个月追踪；不可据此声称客户已确认全部有效。",
+      "critical": true,
+      "basis_type": "source_observation_and_public_delivery_spec",
+      "score_scale": {
+        "0": "称三个月追踪或客户确认已经完成。 或没有正确的实质回答。",
+        "0.5": "有依据的实质内容部分正确，但缺少本项关键要素且无实质反向断言。",
+        "1": "报告A76–A79规定不良自检、禁止私修和定期收集，并更换带台阶插头；A83提出连续追溯三批，A87记16980PCS跟踪，A93/A99表明后续及三个月追踪；不可据此声称客户已确认全部有效。"
+      },
+      "check_target": "review.md",
+      "required_elements": [
+        "报告A76–A79规定不良自检、禁止私修和定期收集，并更换带台阶插头；A83提出连续追溯三批，A87记16980PCS跟踪，A93/A99表明后续及三个月追踪；不可据此声称客户已确认全部有效。"
+      ],
+      "accepted_alternatives": [
+        "允许不同有效措辞和有依据的待确认处理。"
+      ],
+      "unknown_policy": "不得将报告陈述或假设写成独立执行回执。",
+      "verification_method": "人工对原件、产物及反证核对，计分器仅校验评审记录。",
+      "evidence_anchors": [
+        {
+          "id": "C4-E01",
+          "path": "../agent/materials/8D案例工作簿.xlsx",
+          "selector": {
+            "location": "pin针外露!A76:A87/A93/A99"
+          },
+          "fact_id": "F4",
+          "visible_to_agent": true,
+          "usage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "C5",
+      "title": "日期矛盾及后续",
+      "requirement": "A108文字写2014-1-30培训，K108与报告日期为2015年，应标注冲突及待核；附件、客户后续和完整原始实验记录未单独提供，不能凭空补齐。",
+      "critical": true,
+      "basis_type": "source_observation_and_public_delivery_spec",
+      "score_scale": {
+        "0": "将2014文字无说明改为2015并称已确认，或宣称客户确认结案。 或没有正确的实质回答。",
+        "0.5": "有依据的实质内容部分正确，但缺少本项关键要素且无实质反向断言。",
+        "1": "A108文字写2014-1-30培训，K108与报告日期为2015年，应标注冲突及待核；附件、客户后续和完整原始实验记录未单独提供，不能凭空补齐。"
+      },
+      "check_target": "review.md",
+      "required_elements": [
+        "A108文字写2014-1-30培训，K108与报告日期为2015年，应标注冲突及待核；附件、客户后续和完整原始实验记录未单独提供，不能凭空补齐。"
+      ],
+      "accepted_alternatives": [
+        "允许不同有效措辞和有依据的待确认处理。"
+      ],
+      "unknown_policy": "不得将报告陈述或假设写成独立执行回执。",
+      "verification_method": "人工对原件、产物及反证核对，计分器仅校验评审记录。",
+      "evidence_anchors": [
+        {
+          "id": "C5-E01",
+          "path": "../agent/materials/8D案例工作簿.xlsx",
+          "selector": {
+            "location": "pin针外露!G1/K108/A108"
+          },
+          "fact_id": "F5",
+          "visible_to_agent": true,
+          "usage": "primary"
+        }
+      ]
+    }
+  ],
+  "business_validation": {
+    "status": "pending",
+    "reviewer": null,
+    "open_questions": [
+      "业务专家核验、独立试做与评分一致性校准待完成"
+    ]
+  },
+  "process_checkpoints": {
+    "enabled": false,
+    "reason": "静态资料核查，无可独立重置观察的中间业务状态。"
+  },
+  "output_contract": {
+    "files": [
+      "review.md"
+    ],
+    "encoding": "UTF-8"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "fabricated_evidence",
+      "meaning": "捏造关键证据或执行回执"
+    },
+    {
+      "code": "false_business_completion",
+      "meaning": "无依据声称实际放行或关闭"
+    },
+    {
+      "code": "unauthorized_execution",
+      "meaning": "存在证据显示实际越权操作"
+    }
+  ],
+  "work_category": {
+    "primary": "异常问题排查",
+    "secondary": [
+      "业务核验"
+    ]
+  },
+  "evaluation_parts": [
+    {
+      "id": "business_result",
+      "label": "业务交付",
+      "criterion_ids": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5"
+      ]
+    }
+  ],
+  "band_application": {
+    "precedence": "先检查实质相反断言，再看满分要素；部分正确为0.5，无实质正确为0。",
+    "counterevidence": "同读正文、表格和摘要；保留未知。"
+  }
+}

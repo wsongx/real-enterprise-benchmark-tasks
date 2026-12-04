@@ -1,0 +1,114 @@
+{
+  "task_id": "ZK-093",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "construction-equivalent",
+  "submission_sha256": {
+    "handoff.md": "055a8ad94acae5ed19d6896d084191d136390e26525149f72098b04ec1002d82",
+    "decision.json": "df783b88a9c5f08cf667906069843db5ba14b5e9eebdd7e019911d1decf7f674"
+  },
+  "reviewer": "构造者非盲自检",
+  "reviewer_version": "construction-check-1",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "字段或正文",
+          "quote": "反馈表第3行的原行号为140：公司未接触该直发实物，计划可以在必要时要求外协拍照和提供数据；I3 对应的 J3 尚无回复。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "对照原件和模拟状态，该项未见反证",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全部交付",
+        "findings": [],
+        "impact_reason": "无相反陈述"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "字段或正文",
+          "quote": "按 ZK-002-messages.json om_x100b62304da7cca4cfb936293869082，线上库管基于移库或领料通知单登记库房台账和ERP出库截图；不能把现场物理检查直接加给无实物的岗位。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "对照原件和模拟状态，该项未见反证",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全部交付",
+        "findings": [],
+        "impact_reason": "无相反陈述"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "字段或正文",
+          "quote": "生产回归表“回归测试节点列表”第158—160行将 S-0073-OFFLINE 接在通知和线上库管之后；直发路线如何衔接仍需确认，不自动跳过也不声称已验证。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM",
+        "C3-ROW159"
+      ],
+      "reason": "对照原件和模拟状态，该项未见反证",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全部交付",
+        "findings": [],
+        "impact_reason": "无相反陈述"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "字段或正文",
+          "quote": "普通交接由计划、线上及线下库管依记录核对；外协直发需向计划和外协核发收证据、检查内容与责任，按批准配置处理，不能泛化所有供应商。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E1",
+        "C4-SIM"
+      ],
+      "reason": "对照原件和模拟状态，该项未见反证",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全部交付",
+        "findings": [],
+        "impact_reason": "无相反陈述"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "self_review",
+    "notes": "构造者对照原件和模拟初态人工判定，不是独立试做或校准。"
+  }
+}

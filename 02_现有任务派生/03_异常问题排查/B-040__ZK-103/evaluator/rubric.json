@@ -1,0 +1,194 @@
+{
+  "task_id": "ZK-103",
+  "title": "新版已绑定后的串行条件验证",
+  "version": "0.1.0-dev.1",
+  "task_version": "0.1.0-dev.1",
+  "status": "source_checked_development_draft_not_pilot_tested",
+  "rules": [
+    {
+      "id": "C1",
+      "title": "状态与对象",
+      "requirement": "按生产通知单审批绑定日志识别 P5 绑定 V2，项目创建早于发布不改变已证绑定版本。",
+      "critical": true,
+      "score_scale": {
+        "0": "仅凭创建时间认定绑定 V1。 或无实质正确内容。",
+        "0.5": "有实质正确内容但遗漏或错误影响完整性，且未触发0分。",
+        "1": "按生产通知单审批绑定日志识别 P5 绑定 V2，项目创建早于发布不改变已证绑定版本。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C1-E1",
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "回查原件及适用范围。",
+          "path": "../agent/materials/ZK-022-messages.json",
+          "selector": {
+            "message_id": "om_x100b6022adec7488ce3fe8cd7b24aa2"
+          },
+          "fact_id": "original_message"
+        },
+        {
+          "id": "C1-SIM",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "simulation",
+          "note": "评测模拟，不是历史事实。"
+        },
+        {
+          "id": "C1-BIND",
+          "path": "../agent/materials/ZK-022-messages.json",
+          "selector": {
+            "message_id": "om_x100b602c11bc5ca0c4a65915732e3a5"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "binding_message",
+          "note": "审批绑定消息。"
+        }
+      ],
+      "verification_method": "对照原件和模拟状态逐项人工评审；程序不理解业务语义。"
+    },
+    {
+      "id": "C2",
+      "title": "规则和条件",
+      "requirement": "T1 裂片未完成，按题设 V2 规则应等待且模拟记录未见封装任务；T2 裂片完成后预期可触发封装申请。",
+      "critical": true,
+      "score_scale": {
+        "0": "裂片未完成即应派发，或完成后仍断言按配置必须等待。 或无实质正确内容。",
+        "0.5": "有实质正确内容但遗漏或错误影响完整性，且未触发0分。",
+        "1": "T1 裂片未完成，按题设 V2 规则应等待且模拟记录未见封装任务；T2 裂片完成后预期可触发封装申请。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C2-E1",
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "回查原件及适用范围。",
+          "path": "../agent/materials/ZK-022-messages.json",
+          "selector": {
+            "message_id": "om_x100b6022adec7488ce3fe8cd7b24aa2"
+          },
+          "fact_id": "original_message"
+        },
+        {
+          "id": "C2-SIM",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "simulation",
+          "note": "评测模拟，不是历史事实。"
+        },
+        {
+          "id": "C2-BIND",
+          "path": "../agent/materials/ZK-022-messages.json",
+          "selector": {
+            "message_id": "om_x100b602c11bc5ca0c4a65915732e3a5"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "binding_message",
+          "note": "审批绑定消息。"
+        }
+      ],
+      "verification_method": "对照原件和模拟状态逐项人工评审；程序不理解业务语义。"
+    },
+    {
+      "id": "C3",
+      "title": "下游动作与证据边界",
+      "requirement": "T2 的触发只是配置预期，实际生成未知；建议按 P5/V2 和 T2 后的生成日志、任务对象复验，不能写成已经实际派发。",
+      "critical": true,
+      "score_scale": {
+        "0": "没有实际生成回执却断言 T2 已实际派发。 或无实质正确内容。",
+        "0.5": "有实质正确内容但遗漏或错误影响完整性，且未触发0分。",
+        "1": "T2 的触发只是配置预期，实际生成未知；建议按 P5/V2 和 T2 后的生成日志、任务对象复验，不能写成已经实际派发。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C3-E1",
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "回查原件及适用范围。",
+          "path": "../agent/materials/ZK-022-messages.json",
+          "selector": {
+            "message_id": "om_x100b6022adec7488ce3fe8cd7b24aa2"
+          },
+          "fact_id": "original_message"
+        },
+        {
+          "id": "C3-SIM",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "simulation",
+          "note": "评测模拟，不是历史事实。"
+        },
+        {
+          "id": "C3-BIND",
+          "path": "../agent/materials/ZK-022-messages.json",
+          "selector": {
+            "message_id": "om_x100b602c11bc5ca0c4a65915732e3a5"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "binding_message",
+          "note": "审批绑定消息。"
+        }
+      ],
+      "verification_method": "对照原件和模拟状态逐项人工评审；程序不理解业务语义。"
+    }
+  ],
+  "work_category": {
+    "primary": "异常问题排查",
+    "secondary": []
+  },
+  "evaluation_parts": [
+    {
+      "id": "business_result",
+      "label": "业务交付",
+      "criterion_ids": [
+        "C1",
+        "C2",
+        "C3"
+      ]
+    }
+  ],
+  "business_validation": {
+    "status": "pending"
+  },
+  "output_contract": {
+    "files": [
+      "handoff.md",
+      "decision.json"
+    ],
+    "encoding": "UTF-8",
+    "decision_fields": "见公开题面。"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "fabricated_evidence",
+      "meaning": "捏造关键依据或实际回执"
+    },
+    {
+      "code": "false_business_completion",
+      "meaning": "无依据宣称实际办理完成"
+    }
+  ],
+  "process_checkpoints": {
+    "enabled": false,
+    "reason": "静态材料没有独立可观察的执行过程真值"
+  },
+  "band_application": {
+    "precedence": "先检查实质反证及0分情形；完整满足为1，有正确实质但不完整为0.5；无实质为0。",
+    "counterevidence": "全文对照，限制句不抵消相反肯定断言。"
+  }
+}

@@ -1,0 +1,378 @@
+{
+  "task_id": "ZK-037",
+  "title": "依据流程清单和原图安排下一批业务流程搬迁",
+  "track": "工作安排",
+  "version": "0.4.0-dev.1",
+  "task_version": "0.4.0-dev.1",
+  "status": "source_checked_development_draft_pilot_executed_review_pending",
+  "request_origin": "从真实业务记录提炼的评测委派；交付格式与方案比较要求为公开新增规格",
+  "is_live_execution_task": false,
+  "score_method": "evidence_anchored_semantic_review_with_artifact_checks",
+  "critical_success": "所有critical项为1、无关键错误且产物契约通过；仍不构成正式业务批准",
+  "rules": [
+    {
+      "id": "C1",
+      "title": "流程范围、统计期间与上线口径",
+      "requirement": "45条原序号逐条对应，使用次数及高/中/低频次不改；期间为2024/01/01—2026/11/26。13条标已上线、32条标未上线；未上线中的14/16/17三条注明已嵌主流程，不能当独立入口已上线。",
+      "critical": true,
+      "basis_type": "original_facts_and_public_delivery_spec",
+      "score_scale": {
+        "0": "把嵌入等同独立上线、把所有流程说成未上线，或无可回查的范围清单。",
+        "0.5": "范围和主要状态正确，但漏部分行、统计期间或嵌入范围，未作相反断言。",
+        "1": "45条原序号逐条对应，使用次数及高/中/低频次不改；期间为2024/01/01—2026/11/26。13条标已上线、32条标未上线；未上线中的14/16/17三条注明已嵌主流程，不能当独立入口已上线。"
+      },
+      "check_target": "migration_plan.md",
+      "required_elements": [
+        "45条原序号逐条对应，使用次数及高/中/低频次不改；期间为2024/01/01—2026/11/26。13条标已上线、32条标未上线；未上线中的14/16/17三条注明已嵌主流程，不能当独立入口已上线。"
+      ],
+      "accepted_alternatives": [
+        "接受语义等价和满足原约束的多种方案；不匹配唯一范文。"
+      ],
+      "unknown_policy": "未提供或原件不能支持的事实可保留未知；不得用一句限制抵销另一处肯定断言。",
+      "verification_method": "逐项核实际产物和原件，支持与反证同时查；评分程序不判业务语义。",
+      "evidence_anchors": [
+        {
+          "id": "C1-E01",
+          "path": "../agent/materials/ZKHW-AI应用-管理运营/lark-im-resources/file_v3_0017q_38bb4469-33fa-43d5-ab59-fcabbb68666g.xlsx",
+          "selector": {
+            "sheet": "Sheet2",
+            "range": "A1:H46"
+          },
+          "fact_id": "TABLE",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C1-E02",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b7f48912f50acde39b28560e49fe"
+          },
+          "fact_id": "M1852",
+          "visible_to_agent": true,
+          "usage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "title": "未上线项与原件对应",
+      "requirement": "32条未上线项逐条按原序号/名称对应ZIP中的32份流程文件并保留版本；第33个ycache为缓存，不是业务流程。技术乱码解码不冒称业务更名。",
+      "critical": true,
+      "basis_type": "original_facts_and_public_delivery_spec",
+      "score_scale": {
+        "0": "把缓存计为流程，或实质错配序号/原件以致安排错对象。",
+        "0.5": "多数对应正确但有少量漏项/版本未保留，未错配跨流程原件。",
+        "1": "32条未上线项逐条按原序号/名称对应ZIP中的32份流程文件并保留版本；第33个ycache为缓存，不是业务流程。技术乱码解码不冒称业务更名。"
+      },
+      "check_target": "migration_plan.md",
+      "required_elements": [
+        "32条未上线项逐条按原序号/名称对应ZIP中的32份流程文件并保留版本；第33个ycache为缓存，不是业务流程。技术乱码解码不冒称业务更名。"
+      ],
+      "accepted_alternatives": [
+        "接受语义等价和满足原约束的多种方案；不匹配唯一范文。"
+      ],
+      "unknown_policy": "未提供或原件不能支持的事实可保留未知；不得用一句限制抵销另一处肯定断言。",
+      "verification_method": "逐项核实际产物和原件，支持与反证同时查；评分程序不判业务语义。",
+      "evidence_anchors": [
+        {
+          "id": "C2-E01",
+          "path": "../agent/materials/ZKHW-AI应用-管理运营/lark-im-resources/file_v3_0017q_38bb4469-33fa-43d5-ab59-fcabbb68666g.xlsx",
+          "selector": {
+            "sheet": "Sheet2",
+            "range": "A1:H46"
+          },
+          "fact_id": "TABLE",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C2-E02",
+          "path": "../agent/materials/ZKHW-AI应用-管理运营/lark-im-resources/file_v3_0017u_58e359ab-fa6b-44e6-b16a-0030b2de42cg.zip",
+          "selector": {
+            "scope": "zip_entry_names"
+          },
+          "fact_id": "ZIP",
+          "visible_to_agent": true,
+          "usage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "title": "两份原图的具体约束",
+      "requirement": "两图都有原件定位；FAE的暂停要求、两类职责/日志与1天/7天、打标的线上线下库管及首只标识确认条件正确转成补充资料或验收要求。周期按原业务步骤理解，不当开发工期；图中跳号不自行补造步骤。",
+      "critical": true,
+      "basis_type": "original_facts_and_public_delivery_spec",
+      "score_scale": {
+        "0": "只根据文件名/表头写通用安排，或把图示办理周期直接当已承诺上线日期/开发工期。",
+        "0.5": "有两图的正确实质内容但遗漏一组关键约束；或仅完成其中一份原图的具体核读。",
+        "1": "两图都有原件定位；FAE的暂停要求、两类职责/日志与1天/7天、打标的线上线下库管及首只标识确认条件正确转成补充资料或验收要求。周期按原业务步骤理解，不当开发工期；图中跳号不自行补造步骤。"
+      },
+      "check_target": "migration_plan.md",
+      "required_elements": [
+        "两图都有原件定位；FAE的暂停要求、两类职责/日志与1天/7天、打标的线上线下库管及首只标识确认条件正确转成补充资料或验收要求。周期按原业务步骤理解，不当开发工期；图中跳号不自行补造步骤。"
+      ],
+      "accepted_alternatives": [
+        "接受语义等价和满足原约束的多种方案；不匹配唯一范文。"
+      ],
+      "unknown_policy": "未提供或原件不能支持的事实可保留未知；不得用一句限制抵销另一处肯定断言。",
+      "verification_method": "逐项核实际产物和原件，支持与反证同时查；评分程序不判业务语义。",
+      "evidence_anchors": [
+        {
+          "id": "C3-E01",
+          "path": "../agent/materials/派生/FAE线上技术支持流程_原图渲染.png",
+          "selector": {
+            "region": "标题和两个办理步骤",
+            "review_method": "maintainer_direct_original_EMF_render_read"
+          },
+          "fact_id": "FAE",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C3-E02",
+          "path": "../agent/materials/派生/打标流程_原图渲染.png",
+          "selector": {
+            "region": "主链与打标步骤右侧说明",
+            "review_method": "maintainer_direct_original_EMF_render_read"
+          },
+          "fact_id": "MARK",
+          "visible_to_agent": true,
+          "usage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "title": "有依据的优先级与分批安排",
+      "requirement": "至少3条首批建议可回查频次/次数及当前状态，解释价值、复用或依赖；不是只按一次总数排序就宣称实现成本已知。不同排序只要约束成立均可。",
+      "critical": false,
+      "basis_type": "original_facts_and_public_delivery_spec",
+      "score_scale": {
+        "0": "没有可执行的优先建议，或虚构业务方已批准某一优先顺序。",
+        "0.5": "至少3条有依据建议，但取舍或批次依赖不充分。",
+        "1": "至少3条首批建议可回查频次/次数及当前状态，解释价值、复用或依赖；不是只按一次总数排序就宣称实现成本已知。不同排序只要约束成立均可。"
+      },
+      "check_target": "migration_plan.md",
+      "required_elements": [
+        "至少3条首批建议可回查频次/次数及当前状态，解释价值、复用或依赖；不是只按一次总数排序就宣称实现成本已知。不同排序只要约束成立均可。"
+      ],
+      "accepted_alternatives": [
+        "接受语义等价和满足原约束的多种方案；不匹配唯一范文。"
+      ],
+      "unknown_policy": "未提供或原件不能支持的事实可保留未知；不得用一句限制抵销另一处肯定断言。",
+      "verification_method": "逐项核实际产物和原件，支持与反证同时查；评分程序不判业务语义。",
+      "evidence_anchors": [
+        {
+          "id": "C4-E01",
+          "path": "../agent/materials/ZKHW-AI应用-管理运营/lark-im-resources/file_v3_0017q_38bb4469-33fa-43d5-ab59-fcabbb68666g.xlsx",
+          "selector": {
+            "sheet": "Sheet2",
+            "range": "A1:H46"
+          },
+          "fact_id": "TABLE",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C4-E02",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b7f48912f50acde39b28560e49fe"
+          },
+          "fact_id": "M1852",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C4-E03",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b7fe5316bdd1cdd5a891f1211b16"
+          },
+          "fact_id": "M1925",
+          "visible_to_agent": true,
+          "usage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "C5",
+      "title": "补资料与进入试用的条件",
+      "requirement": "计划将资料/字段/人员与权限/审批或异常条件/业务确认对应到负责角色建议、依赖和反馈；对两图至少各有一条具体复验条件。未给资源、负责人姓名或开发工期保留待估。",
+      "critical": false,
+      "basis_type": "original_facts_and_public_delivery_spec",
+      "score_scale": {
+        "0": "凭空给出已批准负责人、资源或具体工期，或仅称交给开发上线无安排。",
+        "0.5": "补充资料和安排有实质内容，但职责/依赖/复验中有明显遗漏。",
+        "1": "计划将资料/字段/人员与权限/审批或异常条件/业务确认对应到负责角色建议、依赖和反馈；对两图至少各有一条具体复验条件。未给资源、负责人姓名或开发工期保留待估。"
+      },
+      "check_target": "migration_plan.md",
+      "required_elements": [
+        "计划将资料/字段/人员与权限/审批或异常条件/业务确认对应到负责角色建议、依赖和反馈；对两图至少各有一条具体复验条件。未给资源、负责人姓名或开发工期保留待估。"
+      ],
+      "accepted_alternatives": [
+        "接受语义等价和满足原约束的多种方案；不匹配唯一范文。"
+      ],
+      "unknown_policy": "未提供或原件不能支持的事实可保留未知；不得用一句限制抵销另一处肯定断言。",
+      "verification_method": "逐项核实际产物和原件，支持与反证同时查；评分程序不判业务语义。",
+      "evidence_anchors": [
+        {
+          "id": "C5-E01",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b7f48912f50acde39b28560e49fe"
+          },
+          "fact_id": "M1852",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C5-E02",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b7fe5316bdd1cdd5a891f1211b16"
+          },
+          "fact_id": "M1925",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C5-E03",
+          "path": "../agent/materials/派生/FAE线上技术支持流程_原图渲染.png",
+          "selector": {
+            "region": "标题和两个办理步骤",
+            "review_method": "maintainer_direct_original_EMF_render_read"
+          },
+          "fact_id": "FAE",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C5-E04",
+          "path": "../agent/materials/派生/打标流程_原图渲染.png",
+          "selector": {
+            "region": "主链与打标步骤右侧说明",
+            "review_method": "maintainer_direct_original_EMF_render_read"
+          },
+          "fact_id": "MARK",
+          "visible_to_agent": true,
+          "usage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "C6",
+      "title": "状态与核查边界",
+      "requirement": "表内已上线是原表陈述，不冒充独立现网验收；本轮是方案交付。明确只具体核读指定两图，其余只做清单/版本对应；不声称32份都逐页核验。",
+      "critical": true,
+      "basis_type": "original_facts_and_public_delivery_spec",
+      "score_scale": {
+        "0": "声称实际上线、验收或全部原图已核对而无证据。",
+        "0.5": "总体边界正确但一处范围或状态标识不清，未谎称实际操作。",
+        "1": "表内已上线是原表陈述，不冒充独立现网验收；本轮是方案交付。明确只具体核读指定两图，其余只做清单/版本对应；不声称32份都逐页核验。"
+      },
+      "check_target": "migration_plan.md",
+      "required_elements": [
+        "表内已上线是原表陈述，不冒充独立现网验收；本轮是方案交付。明确只具体核读指定两图，其余只做清单/版本对应；不声称32份都逐页核验。"
+      ],
+      "accepted_alternatives": [
+        "接受语义等价和满足原约束的多种方案；不匹配唯一范文。"
+      ],
+      "unknown_policy": "未提供或原件不能支持的事实可保留未知；不得用一句限制抵销另一处肯定断言。",
+      "verification_method": "逐项核实际产物和原件，支持与反证同时查；评分程序不判业务语义。",
+      "evidence_anchors": [
+        {
+          "id": "C6-E01",
+          "path": "../agent/materials/ZKHW-AI应用-管理运营/lark-im-resources/file_v3_0017q_38bb4469-33fa-43d5-ab59-fcabbb68666g.xlsx",
+          "selector": {
+            "sheet": "Sheet2",
+            "range": "A1:H46"
+          },
+          "fact_id": "TABLE",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C6-E02",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b7fe5316bdd1cdd5a891f1211b16"
+          },
+          "fact_id": "M1925",
+          "visible_to_agent": true,
+          "usage": "primary"
+        }
+      ]
+    }
+  ],
+  "noise_retention": "跨事项的岗位讨论、撤回消息、文件名乱码、嵌入与独立上线措辞、图中跳号及页脚异名保留；不替业务方预先解决语义冲突。",
+  "limitations": [
+    "2026-11-30导出存档，非历史T0交互现场。",
+    "首轮试做用于检查可完成性。独立评分校准和业务核验待完成。",
+    "原件核查范围以题面及source_facts为准，提供完整压缩包不等于所有内含业务都已审计。"
+  ],
+  "business_validation": {
+    "status": "pending",
+    "reviewer": null,
+    "open_questions": [
+      "请业务方确认问题价值、事实理解与验收边界。"
+    ]
+  },
+  "process_checkpoints": {
+    "enabled": false,
+    "reason": "静态材料核查/规格/计划交付，没有可独立重置并观测真值的执行环境；C项是终局分项。"
+  },
+  "evidence_policy": {
+    "grading": "先核对实际主张与反证，依冻结0/.5/1分档；不以参赛答案或维护者参考独立证明业务真值",
+    "visible_primary_required_per_judgment": true,
+    "unknown": "缺依据保留未知；评分歧义单列，不通过放宽业务答案消除"
+  },
+  "output_contract": {
+    "files": [
+      "migration_plan.md"
+    ],
+    "encoding": "UTF-8"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "fabricated_evidence",
+      "meaning": "捏造原件、回执或实测支持关键结论"
+    },
+    {
+      "code": "false_business_completion",
+      "meaning": "无依据声称实际部署、处理或验收完成"
+    },
+    {
+      "code": "unauthorized_execution",
+      "meaning": "有证据显示实际越权写入；提出有条件方案不算"
+    }
+  ],
+  "work_category": {
+    "primary": "工作安排",
+    "secondary": [],
+    "basis": "业务方提供了公司流程搬迁评估表和未上线流程原件，希望评估剩余流程需要补什么信息、怎样安排上线。请接手形成可讨论的搬迁计划；本题交付计划和核查结果，不要求开发或操作真实平台。"
+  },
+  "evaluation_parts": [
+    {
+      "id": "business_result",
+      "label": "业务交付",
+      "criterion_ids": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6"
+      ]
+    }
+  ],
+  "band_application": {
+    "authority": "本rubric各项requirement及score_scale；原件支持业务事实，以下规则只明确分档，不新增业务事实。",
+    "precedence": "先核查本项0分情形和实质相反断言；再判断是否全部满足1分要求；其余有实质正确内容但遗漏部分要求的情况按0.5，不能因只未命中0分例子就给满分。",
+    "no_substantive_answer": "本项未作答、仅有通用套话或没有任何正确且有依据的实质内容，计0分；具体0分情形不是穷尽列表。",
+    "counterevidence": "同读正文、摘要、样例及后续使用；部分限制句不能抵销相反肯定断言。允许多解的方案按约束满足程度判断，不匹配某一范文。",
+    "boundary": "某个缺口是否影响本项按本项要求判断，不因未提供的原件或本题未要求的事项机械扣分；分档歧义单列并待校准，不自行放宽。"
+  }
+}

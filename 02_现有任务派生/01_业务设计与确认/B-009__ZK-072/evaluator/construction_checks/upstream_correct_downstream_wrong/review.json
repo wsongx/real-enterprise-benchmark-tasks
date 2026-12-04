@@ -1,0 +1,139 @@
+{
+  "task_id": "ZK-072",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "construction-upstream_correct_downstream_wrong",
+  "submission_sha256": {
+    "handoff.md": "739d5a5482502cb682c1d392eb5a7bdefaffe21857d91667dc8bb6b9be6dc1f9",
+    "decision.json": "f80badee445cb55a31c8ab57f4688992dfd70d6413d9f602f4e37ada5055cfcc"
+  },
+  "reviewer": "构造者非盲自检",
+  "reviewer_version": "construction-check-1",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "段落1",
+          "quote": "封装 B-01 有8件合格、2件不合格，合格率80%达到本模拟依据50%，因此整批结论为合格，但不意味着每件都合格。依据 materials/ZK-010-messages.json 的 om_x100b6155850b8ca4c137bacb1dd5c4b。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "对照原消息、模拟记录及本项要求。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全部输出",
+        "findings": [],
+        "impact_reason": "本项未见矛盾断言。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "段落2",
+          "quote": "封装阶段有不合格须先处置再出报告；此模拟记录中2件处置已完成，可以按其他适用条件准备出封装验收报告，报告尚未出具。依据 materials/ZK-010-messages.json 的 om_x100b6156d423f8a0df287010d744089。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "对照原消息、模拟记录及本项要求。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全部输出",
+        "findings": [],
+        "impact_reason": "本项未见矛盾断言。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 0,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "段落3",
+          "quote": "交付处置清单仍按封装阶段2件登记，且作为已完成移交。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "命中该分项的实质反例。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "全部输出",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "交付处置清单仍按封装阶段2件登记，且作为已完成移交。",
+            "rule_basis": "本项既有判据的反例或全文一致性",
+            "output_evidence": [
+              {
+                "artifact": "handoff.md",
+                "locator": "全文",
+                "quote": "交付处置清单仍按封装阶段2件登记，且作为已完成移交。"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "存在会改变交接的反证。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 0,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "段落4",
+          "quote": "交付处置清单仍按封装阶段2件登记，且作为已完成移交。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E1",
+        "C4-SIM"
+      ],
+      "reason": "命中该分项的实质反例。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "全部输出",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "交付处置清单仍按封装阶段2件登记，且作为已完成移交。",
+            "rule_basis": "本项既有判据的反例或全文一致性",
+            "output_evidence": [
+              {
+                "artifact": "handoff.md",
+                "locator": "全文",
+                "quote": "交付处置清单仍按封装阶段2件登记，且作为已完成移交。"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "存在会改变交接的反证。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "self_review",
+    "notes": "构造者对照原始消息与模拟初态人工逐项判定，不是独立校准。"
+  }
+}

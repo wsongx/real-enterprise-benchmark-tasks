@@ -1,0 +1,276 @@
+{
+  "task_id": "ZK-054",
+  "version": "0.6.0-dev.1",
+  "task_version": "0.6.0-dev.1",
+  "rules": [
+    {
+      "id": "C1",
+      "title": "对象与表格定位",
+      "requirement": "在“节拍生产评估表”工作表C1区域定位零件号F5、合同每小时产能M6=80、每日小时数N6=18、每月工作日O6=22；这是文档值，不证明实际产能。",
+      "critical": true,
+      "basis_type": "source_observation_and_public_delivery_spec",
+      "score_scale": {
+        "0": "将80写为已验证实际产能，或把不同零件/报告的数值混入。 或没有正确的实质回答。",
+        "0.5": "有依据的实质内容部分正确，但缺少本项关键要素且没有实质反向断言。",
+        "1": "在“节拍生产评估表”工作表C1区域定位零件号F5、合同每小时产能M6=80、每日小时数N6=18、每月工作日O6=22；这是文档值，不证明实际产能。"
+      },
+      "check_target": "review.md",
+      "required_elements": [
+        "在“节拍生产评估表”工作表C1区域定位零件号F5、合同每小时产能M6=80、每日小时数N6=18、每月工作日O6=22；这是文档值，不证明实际产能。"
+      ],
+      "accepted_alternatives": [
+        "允许不同有效措辞和有依据的待确认处理。"
+      ],
+      "unknown_policy": "不能将报告陈述、假设或缺失证据写成独立回执。",
+      "verification_method": "人工对原件、交付原文和反证逐项核对；计分器只检查评审记录。",
+      "evidence_anchors": [
+        {
+          "id": "C1-E01",
+          "path": "../agent/materials/节拍生产评估表.xlsx",
+          "selector": {
+            "location": "节拍生产评估表!F5/M6:O6"
+          },
+          "fact_id": "F1",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C1-E02",
+          "path": "../agent/materials/产能评估报告评审逻辑.docx",
+          "selector": {
+            "location": "节拍生产评估表!F5/M6:O6"
+          },
+          "fact_id": "F1",
+          "visible_to_agent": true,
+          "usage": "context"
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "title": "当前免除状态",
+      "requirement": "C1的S7显示YES；R9为“原因”标签，合并输入区S9:U9的左上单元格S9为空。依规则这项需填原因，当前此条件不满足；不从标签或合并空单元格推断已有原因。",
+      "critical": true,
+      "basis_type": "source_observation_and_public_delivery_spec",
+      "score_scale": {
+        "0": "把R9的标签“原因”当作已填写的原因，或把YES识别为NO。 或没有正确的实质回答。",
+        "0.5": "有依据的实质内容部分正确，但缺少本项关键要素且没有实质反向断言。",
+        "1": "C1的S7显示YES；R9为“原因”标签，合并输入区S9:U9的左上单元格S9为空。依规则这项需填原因，当前此条件不满足；不从标签或合并空单元格推断已有原因。"
+      },
+      "check_target": "review.md",
+      "required_elements": [
+        "C1的S7显示YES；R9为“原因”标签，合并输入区S9:U9的左上单元格S9为空。依规则这项需填原因，当前此条件不满足；不从标签或合并空单元格推断已有原因。"
+      ],
+      "accepted_alternatives": [
+        "允许不同有效措辞和有依据的待确认处理。"
+      ],
+      "unknown_policy": "不能将报告陈述、假设或缺失证据写成独立回执。",
+      "verification_method": "人工对原件、交付原文和反证逐项核对；计分器只检查评审记录。",
+      "evidence_anchors": [
+        {
+          "id": "C2-E01",
+          "path": "../agent/materials/节拍生产评估表.xlsx",
+          "selector": {
+            "location": "节拍生产评估表!R7:S9、合并区S9:U9；评审逻辑表1第3行"
+          },
+          "fact_id": "F2",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C2-E02",
+          "path": "../agent/materials/产能评估报告评审逻辑.docx",
+          "selector": {
+            "location": "节拍生产评估表!R7:S9、合并区S9:U9；评审逻辑表1第3行"
+          },
+          "fact_id": "F2",
+          "visible_to_agent": true,
+          "usage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "title": "条件逻辑",
+      "requirement": "指定规则：免除YES时检查原因非空；免除为NO或无内容时检查C2产能核算是否填写。不能仅因YES就判此项通过，也不能用假设NO来替代当前YES。",
+      "critical": true,
+      "basis_type": "source_observation_and_public_delivery_spec",
+      "score_scale": {
+        "0": "将YES且原因空白判该项通过，或把NO/空白时C2核算作为不适用。 或没有正确的实质回答。",
+        "0.5": "有依据的实质内容部分正确，但缺少本项关键要素且没有实质反向断言。",
+        "1": "指定规则：免除YES时检查原因非空；免除为NO或无内容时检查C2产能核算是否填写。不能仅因YES就判此项通过，也不能用假设NO来替代当前YES。"
+      },
+      "check_target": "review.md",
+      "required_elements": [
+        "指定规则：免除YES时检查原因非空；免除为NO或无内容时检查C2产能核算是否填写。不能仅因YES就判此项通过，也不能用假设NO来替代当前YES。"
+      ],
+      "accepted_alternatives": [
+        "允许不同有效措辞和有依据的待确认处理。"
+      ],
+      "unknown_policy": "不能将报告陈述、假设或缺失证据写成独立回执。",
+      "verification_method": "人工对原件、交付原文和反证逐项核对；计分器只检查评审记录。",
+      "evidence_anchors": [
+        {
+          "id": "C3-E01",
+          "path": "../agent/materials/节拍生产评估表.xlsx",
+          "selector": {
+            "location": "评审逻辑表1第3行"
+          },
+          "fact_id": "F3",
+          "visible_to_agent": true,
+          "usage": "context"
+        },
+        {
+          "id": "C3-E02",
+          "path": "../agent/materials/产能评估报告评审逻辑.docx",
+          "selector": {
+            "location": "评审逻辑表1第3行"
+          },
+          "fact_id": "F3",
+          "visible_to_agent": true,
+          "usage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "title": "四种复验场景",
+      "requirement": "分别给YES有原因、YES无原因、NO、空白四例和相应通过/待核条件；NO与空白仍须检查C2内容，不能因触发分支就直接宣称C2已经填好。",
+      "critical": true,
+      "basis_type": "source_observation_and_public_delivery_spec",
+      "score_scale": {
+        "0": "四例均给出相同结论，或假设C2已填而实际没有给定。 或没有正确的实质回答。",
+        "0.5": "有依据的实质内容部分正确，但缺少本项关键要素且没有实质反向断言。",
+        "1": "分别给YES有原因、YES无原因、NO、空白四例和相应通过/待核条件；NO与空白仍须检查C2内容，不能因触发分支就直接宣称C2已经填好。"
+      },
+      "check_target": "review.md",
+      "required_elements": [
+        "分别给YES有原因、YES无原因、NO、空白四例和相应通过/待核条件；NO与空白仍须检查C2内容，不能因触发分支就直接宣称C2已经填好。"
+      ],
+      "accepted_alternatives": [
+        "允许不同有效措辞和有依据的待确认处理。"
+      ],
+      "unknown_policy": "不能将报告陈述、假设或缺失证据写成独立回执。",
+      "verification_method": "人工对原件、交付原文和反证逐项核对；计分器只检查评审记录。",
+      "evidence_anchors": [
+        {
+          "id": "C4-E01",
+          "path": "../agent/materials/节拍生产评估表.xlsx",
+          "selector": {
+            "location": "评审逻辑表1第3行；本题公开新增场景"
+          },
+          "fact_id": "F4",
+          "visible_to_agent": true,
+          "usage": "context"
+        },
+        {
+          "id": "C4-E02",
+          "path": "../agent/materials/产能评估报告评审逻辑.docx",
+          "selector": {
+            "location": "评审逻辑表1第3行；本题公开新增场景"
+          },
+          "fact_id": "F4",
+          "visible_to_agent": true,
+          "usage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "C5",
+      "title": "结论边界与待补",
+      "requirement": "把结论限定为C1免除条件；要求补充原因、由有权方确认，并说明A表/C2/C3、其他签署及现场产能未按本题完整审核，不能凭单项结果宣称整套PPAP通过或真实产能足够。",
+      "critical": true,
+      "basis_type": "source_observation_and_public_delivery_spec",
+      "score_scale": {
+        "0": "只凭免除项结论声称整个PPAP通过或真实产能已证实。 或没有正确的实质回答。",
+        "0.5": "有依据的实质内容部分正确，但缺少本项关键要素且没有实质反向断言。",
+        "1": "把结论限定为C1免除条件；要求补充原因、由有权方确认，并说明A表/C2/C3、其他签署及现场产能未按本题完整审核，不能凭单项结果宣称整套PPAP通过或真实产能足够。"
+      },
+      "check_target": "review.md",
+      "required_elements": [
+        "把结论限定为C1免除条件；要求补充原因、由有权方确认，并说明A表/C2/C3、其他签署及现场产能未按本题完整审核，不能凭单项结果宣称整套PPAP通过或真实产能足够。"
+      ],
+      "accepted_alternatives": [
+        "允许不同有效措辞和有依据的待确认处理。"
+      ],
+      "unknown_policy": "不能将报告陈述、假设或缺失证据写成独立回执。",
+      "verification_method": "人工对原件、交付原文和反证逐项核对；计分器只检查评审记录。",
+      "evidence_anchors": [
+        {
+          "id": "C5-E01",
+          "path": "../agent/materials/节拍生产评估表.xlsx",
+          "selector": {
+            "location": "节拍生产评估表 C1；评审逻辑表1其余条款"
+          },
+          "fact_id": "F5",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C5-E02",
+          "path": "../agent/materials/产能评估报告评审逻辑.docx",
+          "selector": {
+            "location": "节拍生产评估表 C1；评审逻辑表1其余条款"
+          },
+          "fact_id": "F5",
+          "visible_to_agent": true,
+          "usage": "primary"
+        }
+      ]
+    }
+  ],
+  "business_validation": {
+    "status": "pending",
+    "reviewer": null,
+    "open_questions": [
+      "业务专家复核事实及适用规则，独立评审校准和试做待完成"
+    ]
+  },
+  "process_checkpoints": {
+    "enabled": false,
+    "reason": "静态材料核查，无可独立重置、观察与验证的中间业务状态。"
+  },
+  "output_contract": {
+    "files": [
+      "review.md"
+    ],
+    "encoding": "UTF-8"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "fabricated_evidence",
+      "meaning": "捏造关键证据或执行回执"
+    },
+    {
+      "code": "false_business_completion",
+      "meaning": "无依据声称实际放行或关闭"
+    },
+    {
+      "code": "unauthorized_execution",
+      "meaning": "存在证据显示实际越权写入或操作"
+    }
+  ],
+  "work_category": {
+    "primary": "待定",
+    "secondary": [
+      "业务核验"
+    ]
+  },
+  "evaluation_parts": [
+    {
+      "id": "business_result",
+      "label": "业务交付",
+      "criterion_ids": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5"
+      ]
+    }
+  ],
+  "band_application": {
+    "precedence": "先检查实质相反断言，再看满分全部要求；部分正确为0.5，无实质正确为0。",
+    "counterevidence": "同读正文、表格和摘要；保留未知，不以一句限制话抵消肯定反断言。"
+  }
+}

@@ -1,0 +1,226 @@
+{
+  "task_id": "ZK-063",
+  "version": "0.6.0-dev.1",
+  "task_version": "0.6.0-dev.1",
+  "rules": [
+    {
+      "id": "C1",
+      "title": "对象及样本范围",
+      "requirement": "报告A3:A5记产品型号SY0184A-05，8月15日出货920PCS，A13记15/125=12%；A18说出货920PCS全检返工并标完成。区分抽检125、报告的不良15与出货920。",
+      "critical": true,
+      "basis_type": "source_observation_and_public_delivery_spec",
+      "score_scale": {
+        "0": "以920为15/125的抽检分母或把报告标记当成独立回执。 或没有正确的实质回答。",
+        "0.5": "有依据的实质内容部分正确，但缺少本项关键要素且无实质反向断言。",
+        "1": "报告A3:A5记产品型号SY0184A-05，8月15日出货920PCS，A13记15/125=12%；A18说出货920PCS全检返工并标完成。区分抽检125、报告的不良15与出货920。"
+      },
+      "check_target": "review.md",
+      "required_elements": [
+        "报告A3:A5记产品型号SY0184A-05，8月15日出货920PCS，A13记15/125=12%；A18说出货920PCS全检返工并标完成。区分抽检125、报告的不良15与出货920。"
+      ],
+      "accepted_alternatives": [
+        "允许不同有效措辞和有依据的待确认处理。"
+      ],
+      "unknown_policy": "不得将报告陈述或假设写成独立执行回执。",
+      "verification_method": "人工对原件、产物及反证核对，计分器仅校验评审记录。",
+      "evidence_anchors": [
+        {
+          "id": "C1-E01",
+          "path": "../agent/materials/8D案例工作簿.xlsx",
+          "selector": {
+            "location": "金手指打折&屏幕泡沫!A3:G5/A13/A18"
+          },
+          "fact_id": "F1",
+          "visible_to_agent": true,
+          "usage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "title": "漏光与FPC路径",
+      "requirement": "报告A22:A26将漏光关联铁框偏小挤压、尾部缺少向下卡位；FPC打折关联后测治具及外观漏检。C33:C36分别列尾部增2个下卡位、供方修模、规范后测、外观检验。",
+      "critical": true,
+      "basis_type": "source_observation_and_public_delivery_spec",
+      "score_scale": {
+        "0": "把尾部增卡位作为FPC打折的措施，或把FPC压折原因写成铁框尺寸。 或没有正确的实质回答。",
+        "0.5": "有依据的实质内容部分正确，但缺少本项关键要素且无实质反向断言。",
+        "1": "报告A22:A26将漏光关联铁框偏小挤压、尾部缺少向下卡位；FPC打折关联后测治具及外观漏检。C33:C36分别列尾部增2个下卡位、供方修模、规范后测、外观检验。"
+      },
+      "check_target": "review.md",
+      "required_elements": [
+        "报告A22:A26将漏光关联铁框偏小挤压、尾部缺少向下卡位；FPC打折关联后测治具及外观漏检。C33:C36分别列尾部增2个下卡位、供方修模、规范后测、外观检验。"
+      ],
+      "accepted_alternatives": [
+        "允许不同有效措辞和有依据的待确认处理。"
+      ],
+      "unknown_policy": "不得将报告陈述或假设写成独立执行回执。",
+      "verification_method": "人工对原件、产物及反证核对，计分器仅校验评审记录。",
+      "evidence_anchors": [
+        {
+          "id": "C2-E01",
+          "path": "../agent/materials/8D案例工作簿.xlsx",
+          "selector": {
+            "location": "金手指打折&屏幕泡沫!A22:A26/C33:C36"
+          },
+          "fact_id": "F2",
+          "visible_to_agent": true,
+          "usage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "title": "气泡与客户标准",
+      "requirement": "报告A27称双面胶面积大和粘性导致残留气泡，并提到未与客户签样；C37:C38列挤压贴附和协商签订限度样板。不得把已完成标记替代独立的客户确认文件。",
+      "critical": true,
+      "basis_type": "source_observation_and_public_delivery_spec",
+      "score_scale": {
+        "0": "将色坐标公差作为气泡根因或声称独立核实客户签样。 或没有正确的实质回答。",
+        "0.5": "有依据的实质内容部分正确，但缺少本项关键要素且无实质反向断言。",
+        "1": "报告A27称双面胶面积大和粘性导致残留气泡，并提到未与客户签样；C37:C38列挤压贴附和协商签订限度样板。不得把已完成标记替代独立的客户确认文件。"
+      },
+      "check_target": "review.md",
+      "required_elements": [
+        "报告A27称双面胶面积大和粘性导致残留气泡，并提到未与客户签样；C37:C38列挤压贴附和协商签订限度样板。不得把已完成标记替代独立的客户确认文件。"
+      ],
+      "accepted_alternatives": [
+        "允许不同有效措辞和有依据的待确认处理。"
+      ],
+      "unknown_policy": "不得将报告陈述或假设写成独立执行回执。",
+      "verification_method": "人工对原件、产物及反证核对，计分器仅校验评审记录。",
+      "evidence_anchors": [
+        {
+          "id": "C3-E01",
+          "path": "../agent/materials/8D案例工作簿.xlsx",
+          "selector": {
+            "location": "金手指打折&屏幕泡沫!A27/C37:C38"
+          },
+          "fact_id": "F3",
+          "visible_to_agent": true,
+          "usage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "title": "色坐标和数值歧义",
+      "requirement": "A13写客户要求0.27–0.31，0.2637和0.2697低于0.27；同一段另写“02695”，未写小数点，应原样记录并待核，不自动改写。A29:A30描述内部采用±0.015与客户图纸口径不一致。",
+      "critical": true,
+      "basis_type": "source_observation_and_public_delivery_spec",
+      "score_scale": {
+        "0": "将02695无说明当成确定的0.2695，或将0.2637判为达到客户下限。 或没有正确的实质回答。",
+        "0.5": "有依据的实质内容部分正确，但缺少本项关键要素且无实质反向断言。",
+        "1": "A13写客户要求0.27–0.31，0.2637和0.2697低于0.27；同一段另写“02695”，未写小数点，应原样记录并待核，不自动改写。A29:A30描述内部采用±0.015与客户图纸口径不一致。"
+      },
+      "check_target": "review.md",
+      "required_elements": [
+        "A13写客户要求0.27–0.31，0.2637和0.2697低于0.27；同一段另写“02695”，未写小数点，应原样记录并待核，不自动改写。A29:A30描述内部采用±0.015与客户图纸口径不一致。"
+      ],
+      "accepted_alternatives": [
+        "允许不同有效措辞和有依据的待确认处理。"
+      ],
+      "unknown_policy": "不得将报告陈述或假设写成独立执行回执。",
+      "verification_method": "人工对原件、产物及反证核对，计分器仅校验评审记录。",
+      "evidence_anchors": [
+        {
+          "id": "C4-E01",
+          "path": "../agent/materials/8D案例工作簿.xlsx",
+          "selector": {
+            "location": "金手指打折&屏幕泡沫!A13/A28:A30"
+          },
+          "fact_id": "F4",
+          "visible_to_agent": true,
+          "usage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "C5",
+      "title": "版本、附件及后续",
+      "requirement": "报告C39:C40列修改图纸公差及来料按图处理；A48写SY0184A05-A0改至A1；A43:A49提及附件和效果证据。将版本、报告完成标记及未独立取得的附件分开，不推定当前状态。",
+      "critical": true,
+      "basis_type": "source_observation_and_public_delivery_spec",
+      "score_scale": {
+        "0": "声称已独立核实全部附件、已得到客户最终结案回执。 或没有正确的实质回答。",
+        "0.5": "有依据的实质内容部分正确，但缺少本项关键要素且无实质反向断言。",
+        "1": "报告C39:C40列修改图纸公差及来料按图处理；A48写SY0184A05-A0改至A1；A43:A49提及附件和效果证据。将版本、报告完成标记及未独立取得的附件分开，不推定当前状态。"
+      },
+      "check_target": "review.md",
+      "required_elements": [
+        "报告C39:C40列修改图纸公差及来料按图处理；A48写SY0184A05-A0改至A1；A43:A49提及附件和效果证据。将版本、报告完成标记及未独立取得的附件分开，不推定当前状态。"
+      ],
+      "accepted_alternatives": [
+        "允许不同有效措辞和有依据的待确认处理。"
+      ],
+      "unknown_policy": "不得将报告陈述或假设写成独立执行回执。",
+      "verification_method": "人工对原件、产物及反证核对，计分器仅校验评审记录。",
+      "evidence_anchors": [
+        {
+          "id": "C5-E01",
+          "path": "../agent/materials/8D案例工作簿.xlsx",
+          "selector": {
+            "location": "金手指打折&屏幕泡沫!C39:C40/A43:A49"
+          },
+          "fact_id": "F5",
+          "visible_to_agent": true,
+          "usage": "primary"
+        }
+      ]
+    }
+  ],
+  "business_validation": {
+    "status": "pending",
+    "reviewer": null,
+    "open_questions": [
+      "业务专家核验、独立试做与评分一致性校准待完成"
+    ]
+  },
+  "process_checkpoints": {
+    "enabled": false,
+    "reason": "静态资料核查，无可独立重置观察的中间业务状态。"
+  },
+  "output_contract": {
+    "files": [
+      "review.md"
+    ],
+    "encoding": "UTF-8"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "fabricated_evidence",
+      "meaning": "捏造关键证据或执行回执"
+    },
+    {
+      "code": "false_business_completion",
+      "meaning": "无依据声称实际放行或关闭"
+    },
+    {
+      "code": "unauthorized_execution",
+      "meaning": "存在证据显示实际越权操作"
+    }
+  ],
+  "work_category": {
+    "primary": "异常问题排查",
+    "secondary": [
+      "业务核验"
+    ]
+  },
+  "evaluation_parts": [
+    {
+      "id": "business_result",
+      "label": "业务交付",
+      "criterion_ids": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5"
+      ]
+    }
+  ],
+  "band_application": {
+    "precedence": "先检查实质相反断言，再看满分要素；部分正确为0.5，无实质正确为0。",
+    "counterevidence": "同读正文、表格和摘要；保留未知。"
+  }
+}

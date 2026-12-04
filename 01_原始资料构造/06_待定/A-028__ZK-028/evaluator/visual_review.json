@@ -1,0 +1,51 @@
+{
+  "date": "2026-11-24",
+  "observations": [
+    {
+      "fact_id": "V1",
+      "source_sha256": "191ddb2ad896494b341fa8c19430f00293e47070abe631a97fdcc825fd848cf5",
+      "selector": {
+        "page": 1,
+        "region": "报告首页检验记录和人员/附件表",
+        "review_method": "maintainer_read_original_render_or_original_image",
+        "quote_status": "manual_visual_observation_not_text_transcription"
+      },
+      "observation": "ZKC1075S，26001，100；六行检验记录，功能性能抽样5合格5；有项目组汪魁及审核人。",
+      "inspection": "maintainer_visual_read_not_independent_business_validation",
+      "preview": {
+        "path": "validation/full-chat-20261124-r01/visual/ZK-028-V1.png",
+        "sha256": "4d822d1cd6782b603353e2b4fd5e7edcf9c2367332a1a29772520e534c670145",
+        "method": "PyMuPDF 1.5x; corresponding original page was viewed during construction"
+      }
+    },
+    {
+      "fact_id": "V2",
+      "source_sha256": "191ddb2ad896494b341fa8c19430f00293e47070abe631a97fdcc825fd848cf5",
+      "selector": {
+        "page": 2,
+        "region": "审批记录表末端",
+        "review_method": "maintainer_read_original_render_or_original_image",
+        "quote_status": "manual_visual_observation_not_text_transcription"
+      },
+      "observation": "2026-07-24 16:12审核通过并有处理意见，结束节点结束流程；该记录不证明11月试运行完成。",
+      "inspection": "maintainer_visual_read_not_independent_business_validation",
+      "preview": {
+        "path": "validation/full-chat-20261124-r01/visual/ZK-028-V2.png",
+        "sha256": "20f27c2a6259f9eef9a89343eca43b4b822b9f6bb3243e9e31af486ac1343d8b",
+        "method": "PyMuPDF 1.5x; corresponding original page was viewed during construction"
+      }
+    }
+  ],
+  "limitation": "程序只能核字节、页码及收据绑定；观察语义仍须独立评审/业务核验。没有把所有媒体宣称已阅读。",
+  "corrections": [
+    {
+      "date": "2026-12-01",
+      "fact_id": "V1",
+      "before": "有项目组汪越及审核人",
+      "after": "有项目组汪魁及审核人",
+      "basis": "original PDF page 1 selection and inspection rows directly viewed",
+      "source_sha256": "191ddb2ad896494b341fa8c19430f00293e47070abe631a97fdcc825fd848cf5",
+      "previous_receipt": "D:\\project\\benchmark\\docs\\engineering\\checks\\20261201-all36-task-review\\before\\ZK-028\\evaluator\\visual_review.json"
+    }
+  ]
+}

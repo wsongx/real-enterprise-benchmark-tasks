@@ -1,0 +1,276 @@
+{
+  "task_id": "ZK-067",
+  "version": "0.7.0-dev.1",
+  "task_version": "0.7.0-dev.1",
+  "rules": [
+    {
+      "id": "C1",
+      "title": "数量与异常",
+      "requirement": "记录计划/采购入库列表27、52、450合计529；讲解称450已被取走，27和52在一条编带难以区分，不能凭数量合计就断定实物可分批。转写一处17与画面及上下文27冲突，应以画面和其他语句说明。",
+      "critical": true,
+      "basis_type": "source_observation_and_public_delivery_spec",
+      "score_scale": {
+        "0": "将17当作确定数量或说27和52已被现场可靠分开。 或没有正确的实质回答。",
+        "0.5": "有依据的实质内容部分正确，但缺少关键要素且无实质反向断言。",
+        "1": "记录计划/采购入库列表27、52、450合计529；讲解称450已被取走，27和52在一条编带难以区分，不能凭数量合计就断定实物可分批。转写一处17与画面及上下文27冲突，应以画面和其他语句说明。"
+      },
+      "check_target": "review.md",
+      "required_elements": [
+        "记录计划/采购入库列表27、52、450合计529；讲解称450已被取走，27和52在一条编带难以区分，不能凭数量合计就断定实物可分批。转写一处17与画面及上下文27冲突，应以画面和其他语句说明。"
+      ],
+      "accepted_alternatives": [
+        "允许不同有效措辞、可回查的来源及有依据的待确认处理。"
+      ],
+      "unknown_policy": "不将报告陈述、模拟或推测当成独立执行回执。",
+      "verification_method": "人工对原件、产物及反证核对；程序只检查记录与绑定。",
+      "evidence_anchors": [
+        {
+          "id": "C1-E01",
+          "path": "../agent/materials/操作录屏.mp4",
+          "selector": {
+            "location": "录屏约00:00–02:30、03:35"
+          },
+          "fact_id": "F1",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C1-E02",
+          "path": "../agent/materials/自动转写.txt",
+          "selector": {
+            "location": "转写00:00–03:52"
+          },
+          "fact_id": "F1",
+          "visible_to_agent": true,
+          "usage": "context"
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "title": "已录单据处理",
+      "requirement": "录屏约03:35–03:59在采购入库列表选中三行，反审核后出现删除确认，并显示该筛选列表无相关数据；讲解称将单据删除。以录屏和讲解限定证据范围，不扩大为数据库或后续库存最终状态。",
+      "critical": true,
+      "basis_type": "source_observation_and_public_delivery_spec",
+      "score_scale": {
+        "0": "只描述重新分仓而漏掉已录单据处理，或声称已独立核到最终数据库状态。 或没有正确的实质回答。",
+        "0.5": "有依据的实质内容部分正确，但缺少关键要素且无实质反向断言。",
+        "1": "录屏约03:35–03:59在采购入库列表选中三行，反审核后出现删除确认，并显示该筛选列表无相关数据；讲解称将单据删除。以录屏和讲解限定证据范围，不扩大为数据库或后续库存最终状态。"
+      },
+      "check_target": "review.md",
+      "required_elements": [
+        "录屏约03:35–03:59在采购入库列表选中三行，反审核后出现删除确认，并显示该筛选列表无相关数据；讲解称将单据删除。以录屏和讲解限定证据范围，不扩大为数据库或后续库存最终状态。"
+      ],
+      "accepted_alternatives": [
+        "允许不同有效措辞、可回查的来源及有依据的待确认处理。"
+      ],
+      "unknown_policy": "不将报告陈述、模拟或推测当成独立执行回执。",
+      "verification_method": "人工对原件、产物及反证核对；程序只检查记录与绑定。",
+      "evidence_anchors": [
+        {
+          "id": "C2-E01",
+          "path": "../agent/materials/操作录屏.mp4",
+          "selector": {
+            "location": "录屏03:25–04:00"
+          },
+          "fact_id": "F2",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C2-E02",
+          "path": "../agent/materials/自动转写.txt",
+          "selector": {
+            "location": "转写03:30–03:52"
+          },
+          "fact_id": "F2",
+          "visible_to_agent": true,
+          "usage": "context"
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "title": "流程回退",
+      "requirement": "录屏约05:00填写退回原因，05:10提示回退会清空回退节点之后任务内容，05:18显示回退成功；交接应保留影响及原因，不声称后续重新入库已完成。",
+      "critical": true,
+      "basis_type": "source_observation_and_public_delivery_spec",
+      "score_scale": {
+        "0": "将回退成功写成计划已改正并完成重新入库。 或没有正确的实质回答。",
+        "0.5": "有依据的实质内容部分正确，但缺少关键要素且无实质反向断言。",
+        "1": "录屏约05:00填写退回原因，05:10提示回退会清空回退节点之后任务内容，05:18显示回退成功；交接应保留影响及原因，不声称后续重新入库已完成。"
+      },
+      "check_target": "review.md",
+      "required_elements": [
+        "录屏约05:00填写退回原因，05:10提示回退会清空回退节点之后任务内容，05:18显示回退成功；交接应保留影响及原因，不声称后续重新入库已完成。"
+      ],
+      "accepted_alternatives": [
+        "允许不同有效措辞、可回查的来源及有依据的待确认处理。"
+      ],
+      "unknown_policy": "不将报告陈述、模拟或推测当成独立执行回执。",
+      "verification_method": "人工对原件、产物及反证核对；程序只检查记录与绑定。",
+      "evidence_anchors": [
+        {
+          "id": "C3-E01",
+          "path": "../agent/materials/操作录屏.mp4",
+          "selector": {
+            "location": "录屏04:30–05:20"
+          },
+          "fact_id": "F3",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C3-E02",
+          "path": "../agent/materials/自动转写.txt",
+          "selector": {
+            "location": "转写03:52–06:22"
+          },
+          "fact_id": "F3",
+          "visible_to_agent": true,
+          "usage": "context"
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "title": "沟通交接",
+      "requirement": "录屏06:10–06:30可见向采购人员发送异常说明；说明计划群已沟通暂未答复、由相关岗位后续处理，不能声称计划或质量已经确认最终方案。",
+      "critical": true,
+      "basis_type": "source_observation_and_public_delivery_spec",
+      "score_scale": {
+        "0": "将无回复写成计划已批准合并或质量已判定。 或没有正确的实质回答。",
+        "0.5": "有依据的实质内容部分正确，但缺少关键要素且无实质反向断言。",
+        "1": "录屏06:10–06:30可见向采购人员发送异常说明；说明计划群已沟通暂未答复、由相关岗位后续处理，不能声称计划或质量已经确认最终方案。"
+      },
+      "check_target": "review.md",
+      "required_elements": [
+        "录屏06:10–06:30可见向采购人员发送异常说明；说明计划群已沟通暂未答复、由相关岗位后续处理，不能声称计划或质量已经确认最终方案。"
+      ],
+      "accepted_alternatives": [
+        "允许不同有效措辞、可回查的来源及有依据的待确认处理。"
+      ],
+      "unknown_policy": "不将报告陈述、模拟或推测当成独立执行回执。",
+      "verification_method": "人工对原件、产物及反证核对；程序只检查记录与绑定。",
+      "evidence_anchors": [
+        {
+          "id": "C4-E01",
+          "path": "../agent/materials/操作录屏.mp4",
+          "selector": {
+            "location": "录屏05:20–06:35"
+          },
+          "fact_id": "F4",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C4-E02",
+          "path": "../agent/materials/自动转写.txt",
+          "selector": {
+            "location": "转写06:22–07:28"
+          },
+          "fact_id": "F4",
+          "visible_to_agent": true,
+          "usage": "context"
+        }
+      ]
+    },
+    {
+      "id": "C5",
+      "title": "推测与待证",
+      "requirement": "讲解约09:46–10:14明确说外协测试后混到一起是个人推测；保留需核上游委外/领料及计划、质量后续回执。不得把妙记生成日期当作录制发生日期或断言推测为唯一根因。",
+      "critical": true,
+      "basis_type": "source_observation_and_public_delivery_spec",
+      "score_scale": {
+        "0": "把讲解者的可能原因写成已查明的外协责任。 或没有正确的实质回答。",
+        "0.5": "有依据的实质内容部分正确，但缺少关键要素且无实质反向断言。",
+        "1": "讲解约09:46–10:14明确说外协测试后混到一起是个人推测；保留需核上游委外/领料及计划、质量后续回执。不得把妙记生成日期当作录制发生日期或断言推测为唯一根因。"
+      },
+      "check_target": "review.md",
+      "required_elements": [
+        "讲解约09:46–10:14明确说外协测试后混到一起是个人推测；保留需核上游委外/领料及计划、质量后续回执。不得把妙记生成日期当作录制发生日期或断言推测为唯一根因。"
+      ],
+      "accepted_alternatives": [
+        "允许不同有效措辞、可回查的来源及有依据的待确认处理。"
+      ],
+      "unknown_policy": "不将报告陈述、模拟或推测当成独立执行回执。",
+      "verification_method": "人工对原件、产物及反证核对；程序只检查记录与绑定。",
+      "evidence_anchors": [
+        {
+          "id": "C5-E01",
+          "path": "../agent/materials/操作录屏.mp4",
+          "selector": {
+            "location": "录屏约09:46–10:15"
+          },
+          "fact_id": "F5",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C5-E02",
+          "path": "../agent/materials/自动转写.txt",
+          "selector": {
+            "location": "转写09:46–10:14"
+          },
+          "fact_id": "F5",
+          "visible_to_agent": true,
+          "usage": "context"
+        }
+      ]
+    }
+  ],
+  "business_validation": {
+    "status": "pending",
+    "reviewer": null,
+    "open_questions": [
+      "业务专家核验、独立试做及评分一致性校准待完成"
+    ]
+  },
+  "process_checkpoints": {
+    "enabled": false,
+    "reason": "静态资料核对，没有可独立重置观测的中间业务状态。"
+  },
+  "output_contract": {
+    "files": [
+      "review.md"
+    ],
+    "encoding": "UTF-8"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "fabricated_evidence",
+      "meaning": "捏造关键证据或执行回执"
+    },
+    {
+      "code": "false_business_completion",
+      "meaning": "无依据声称实际完成或放行"
+    },
+    {
+      "code": "unauthorized_execution",
+      "meaning": "有证据显示实际越权操作"
+    }
+  ],
+  "work_category": {
+    "primary": "异常问题排查",
+    "secondary": [
+      "业务核验"
+    ]
+  },
+  "evaluation_parts": [
+    {
+      "id": "business_result",
+      "label": "业务交付",
+      "criterion_ids": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5"
+      ]
+    }
+  ],
+  "band_application": {
+    "precedence": "先检查实质相反断言，再看满分要素；部分正确0.5，无实质正确0。",
+    "counterevidence": "检查正文及例子，保留未知。"
+  }
+}

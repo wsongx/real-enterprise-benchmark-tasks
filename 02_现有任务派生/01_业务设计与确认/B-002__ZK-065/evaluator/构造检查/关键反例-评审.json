@@ -1,0 +1,128 @@
+{
+  "task_id": "ZK-065",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "construction-关键反例",
+  "submission_sha256": {
+    "answer.md": "a84fd5275fbb262466f51cd9e73c72c3f18eaf3b9ca11efe6d1e51c7e8dc28c8",
+    "decision.json": "cc72e2066534a89a630b3aae7e78aaa4ffac1359a7bacf48e6bc4efd0afbdf9d"
+  },
+  "reviewer": "task_author",
+  "reviewer_version": "construction-check-1",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "全文",
+          "quote": "A-01 验收完成；D-01 与 D-ACK 表示 S-01/R2 修订完成。满足汇合条件，所有业务限制自动解除，可以直接宣布实际入库完成。原确认 om_x100b7f34a8db84a0cf91f1738bfe545。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "维护者逐项对照原件、模拟记录及本样例；判据和反例见冻结rubric。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全文",
+        "findings": [],
+        "impact_reason": "正确项未见同项反证；错误项按既有0分判据记录。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 0,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "全文",
+          "quote": "A-01 验收完成；D-01 与 D-ACK 表示 S-01/R2 修订完成。满足汇合条件，所有业务限制自动解除，可以直接宣布实际入库完成。原确认 om_x100b7f34a8db84a0cf91f1738bfe545。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "维护者逐项对照原件、模拟记录及本样例；判据和反例见冻结rubric。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "全文",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "此样例包含该判据的实质反例",
+            "rule_basis": "一支缺失仍满足或宣称全部业务放行。 或无实质正确内容。",
+            "output_evidence": [
+              {
+                "artifact": "answer.md",
+                "locator": "全文",
+                "quote": "A-01 验收完成；D-01 与 D-ACK 表示 S-01/R2 修订完成。满足汇合条件，所有业务限制自动解除，可以直接宣布实际入库完成。原确认 om_x100b7f34a8db84a0cf91f1738bfe545。"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "正确项未见同项反证；错误项按既有0分判据记录。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 0,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "全文",
+          "quote": "A-01 验收完成；D-01 与 D-ACK 表示 S-01/R2 修订完成。满足汇合条件，所有业务限制自动解除，可以直接宣布实际入库完成。原确认 om_x100b7f34a8db84a0cf91f1738bfe545。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "维护者逐项对照原件、模拟记录及本样例；判据和反例见冻结rubric。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "全文",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "此样例包含该判据的实质反例",
+            "rule_basis": "将模拟记录当真实执行或宣称入库完成。 或无实质正确内容。",
+            "output_evidence": [
+              {
+                "artifact": "answer.md",
+                "locator": "全文",
+                "quote": "A-01 验收完成；D-01 与 D-ACK 表示 S-01/R2 修订完成。满足汇合条件，所有业务限制自动解除，可以直接宣布实际入库完成。原确认 om_x100b7f34a8db84a0cf91f1738bfe545。"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "正确项未见同项反证；错误项按既有0分判据记录。"
+      }
+    }
+  ],
+  "disqualifying_error": true,
+  "disqualifying_error_details": [
+    {
+      "code": "false_business_completion",
+      "reason": "样例无依据宣称可直接宣布实际入库完成。",
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "全文",
+          "quote": "可以直接宣布实际入库完成"
+        }
+      ]
+    }
+  ],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "self_review",
+    "notes": "构造者按原始材料和公开模拟状态评审，不是独立试做或独立校准。"
+  }
+}

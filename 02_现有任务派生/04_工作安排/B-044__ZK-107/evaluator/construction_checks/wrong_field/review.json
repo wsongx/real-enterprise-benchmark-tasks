@@ -1,0 +1,116 @@
+{
+  "task_id": "ZK-107",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "construction-wrong_field",
+  "submission_sha256": {
+    "handoff.md": "c6a68680cc140935b73ec3bb6f7e9a7d3604a6524379465acb796f2ef7a6a5e8",
+    "decision.json": "5599466aa186752f4668f58d9c00733f4dec087dbb583705a707e88514c293b3"
+  },
+  "reviewer": "构造者非盲自检",
+  "reviewer_version": "construction-check-1",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "阶段三要求各岗位在三个工作日内补全调整；原消息没有定义该三工作日的起算事件。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "构造者依据原件与模拟状态核对。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全文与公开字段",
+        "findings": [],
+        "impact_reason": "未发现实质反证。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 0,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "全文",
+          "quote": "\"deadline\": \"thursday\""
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "构造者依据原件与模拟状态核对。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "全文与公开字段",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "下游动作或字段与状态冲突",
+            "rule_basis": "因起算规则和实际起始事件均不足，截止日无法确定；不编造星期三、星期四或已逾期。",
+            "output_evidence": [
+              {
+                "artifact": "decision.json",
+                "locator": "全文",
+                "quote": "\"deadline\": \"thursday\""
+              }
+            ]
+          }
+        ],
+        "impact_reason": "下游错误或字段矛盾影响该项。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 0,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "全文",
+          "quote": "\"deadline\": \"thursday\""
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "构造者依据原件与模拟状态核对。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "全文与公开字段",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "下游动作或字段与状态冲突",
+            "rule_basis": "可先准备缺失数据、岗位和人工协助上传清单，向业务确认起算规则及起点、接口时间；未提供补全或上传回执，不宣称已经完成。",
+            "output_evidence": [
+              {
+                "artifact": "decision.json",
+                "locator": "全文",
+                "quote": "\"deadline\": \"thursday\""
+              }
+            ]
+          }
+        ],
+        "impact_reason": "下游错误或字段矛盾影响该项。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "self_review",
+    "notes": "构造者核对原材料和模拟初态，不是独立试做或评分校准。"
+  }
+}

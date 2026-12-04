@@ -1,0 +1,155 @@
+{
+  "task_id": "ZK-068",
+  "title": "第一次内审反馈的六行交接",
+  "version": "0.1.0-dev.1",
+  "task_version": "0.1.0-dev.1",
+  "status": "source_checked_development_draft_not_pilot_tested",
+  "rules": [
+    {
+      "id": "C1",
+      "title": "版本和行键",
+      "requirement": "区分两次附件：15:42 版本与18:56 反馈版本；六行原表行号139、140、145、272、443、455；群消息称G列，实际反馈在H列，引用工作表单元格。",
+      "critical": true,
+      "score_scale": {
+        "0": "只按群消息G列或文件名判定，不核实际表头、行键。 或无实质正确内容。",
+        "0.5": "有实质正确内容但遗漏或错误影响完整性，且未触发0分。",
+        "1": "区分两次附件：15:42 版本与18:56 反馈版本；六行原表行号139、140、145、272、443、455；群消息称G列，实际反馈在H列，引用工作表单元格。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C1-E1",
+          "path": "../agent/materials/file_v3_0017n_aa497ac8-3743-4f1d-ab91-55a325cb4f6g.xlsx",
+          "selector": {
+            "sheet": "待老师确认",
+            "range": "A1:H7"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "first_feedback",
+          "note": "原件工作簿实际行列；对照消息所称列号。"
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "title": "外协行",
+      "requirement": "139和145：58所自行检查但不给拍照留存；140：公司无实物、外协加工返回后验收，必要时可要求发收时拍照数据；检查内容和替代留存责任仍需明确。",
+      "critical": true,
+      "score_scale": {
+        "0": "把不给照片误写为不检查，或把必要时要求写成保证可取得。 或无实质正确内容。",
+        "0.5": "有实质正确内容但遗漏或错误影响完整性，且未触发0分。",
+        "1": "139和145：58所自行检查但不给拍照留存；140：公司无实物、外协加工返回后验收，必要时可要求发收时拍照数据；检查内容和替代留存责任仍需明确。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C2-E1",
+          "path": "../agent/materials/file_v3_0017n_aa497ac8-3743-4f1d-ab91-55a325cb4f6g.xlsx",
+          "selector": {
+            "sheet": "待老师确认",
+            "range": "A1:H7"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "first_feedback",
+          "note": "原件工作簿实际行列；对照消息所称列号。"
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "title": "检测与责任",
+      "requirement": "272和443反馈通常不需X射线、特殊产品按计划安排；具体范围和责任仍需确认。455仅有按E列更新的反馈，不据此断言制度已修订或所有责任完成确认。",
+      "critical": true,
+      "score_scale": {
+        "0": "把X射线说成一律免检或制度已经正式修订。 或无实质正确内容。",
+        "0.5": "有实质正确内容但遗漏或错误影响完整性，且未触发0分。",
+        "1": "272和443反馈通常不需X射线、特殊产品按计划安排；具体范围和责任仍需确认。455仅有按E列更新的反馈，不据此断言制度已修订或所有责任完成确认。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C3-E1",
+          "path": "../agent/materials/file_v3_0017n_aa497ac8-3743-4f1d-ab91-55a325cb4f6g.xlsx",
+          "selector": {
+            "sheet": "待老师确认",
+            "range": "A1:H7"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "first_feedback",
+          "note": "原件工作簿实际行列；对照消息所称列号。"
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "title": "交接和时点",
+      "requirement": "对各行指出可用反馈、未结问题及适当确认方；区分反馈完成声明、实际内容和正式修订；不使用后续反馈。",
+      "critical": true,
+      "score_scale": {
+        "0": "宣称六项全部无缺口或制度已完成。 或无实质正确内容。",
+        "0.5": "有实质正确内容但遗漏或错误影响完整性，且未触发0分。",
+        "1": "对各行指出可用反馈、未结问题及适当确认方；区分反馈完成声明、实际内容和正式修订；不使用后续反馈。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C4-E1",
+          "path": "../agent/materials/file_v3_0017n_aa497ac8-3743-4f1d-ab91-55a325cb4f6g.xlsx",
+          "selector": {
+            "sheet": "待老师确认",
+            "range": "A1:H7"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "first_feedback",
+          "note": "原件工作簿实际行列；对照消息所称列号。"
+        }
+      ]
+    }
+  ],
+  "work_category": {
+    "primary": "待定",
+    "secondary": [
+      "业务核验"
+    ]
+  },
+  "evaluation_parts": [
+    {
+      "id": "business_result",
+      "label": "业务交付",
+      "criterion_ids": [
+        "C1",
+        "C2",
+        "C3",
+        "C4"
+      ]
+    }
+  ],
+  "business_validation": {
+    "status": "pending"
+  },
+  "output_contract": {
+    "files": [
+      "answer.md",
+      "decision.json"
+    ],
+    "encoding": "UTF-8",
+    "decision_fields": "row_ids 为六条原表行号的整数数组，顺序不限；feedback_column 为表格中的单个英文字母。"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "fabricated_evidence",
+      "meaning": "捏造关键依据或回执"
+    },
+    {
+      "code": "false_business_completion",
+      "meaning": "无依据宣称实际修订完成"
+    }
+  ],
+  "process_checkpoints": {
+    "enabled": false,
+    "reason": "静态输入无过程真值"
+  },
+  "band_application": {
+    "precedence": "先检查实质反证与0分情形，完整为1，有实质但不完整为0.5，无实质为0。"
+  }
+}

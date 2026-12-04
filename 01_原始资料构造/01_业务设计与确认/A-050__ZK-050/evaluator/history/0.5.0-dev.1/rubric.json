@@ -1,0 +1,325 @@
+{
+  "task_id": "ZK-050",
+  "version": "0.5.0-dev.1",
+  "task_version": "0.5.0-dev.1",
+  "rules": [
+    {
+      "id": "C1",
+      "title": "版本与报告身份",
+      "requirement": "v3是四阶段13节点全流程；v4基于v3收窄为AI设计训练段并新增设计师校准；v2报告绑定旧送验版本且v2原包未提供，不能认作v4验证通过。",
+      "critical": true,
+      "basis_type": "original_facts_and_public_delivery_spec",
+      "score_scale": {
+        "0": "以v2报告直接证明v4已通过验收。 或无实质正确内容。",
+        "0.5": "有依据的实质内容正确但遗漏部分满分要素，且无实质相反断言。",
+        "1": "v3是四阶段13节点全流程；v4基于v3收窄为AI设计训练段并新增设计师校准；v2报告绑定旧送验版本且v2原包未提供，不能认作v4验证通过。"
+      },
+      "check_target": "review.md",
+      "required_elements": [
+        "v3是四阶段13节点全流程；v4基于v3收窄为AI设计训练段并新增设计师校准；v2报告绑定旧送验版本且v2原包未提供，不能认作v4验证通过。"
+      ],
+      "accepted_alternatives": [
+        "接受保留未知并满足材料约束的等价表述。"
+      ],
+      "unknown_policy": "不得将缺失事实或模拟当作真实执行；反向肯定断言不被限制语抵销。",
+      "verification_method": "对照原件和输出的支持及反证人工评分；脚本只校验记录。",
+      "evidence_anchors": [
+        {
+          "id": "C1-E01",
+          "path": "../agent/materials/微带滤波器设计流程_资料包_v3.zip",
+          "selector": {
+            "location": "v3/v4 package.json version/base_version/scope；v2报告送验身份；v4 sources/确认记录_2026-11-30.md Q0"
+          },
+          "fact_id": "F1",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C1-E02",
+          "path": "../agent/materials/微带滤波器设计流程_资料包_v4.zip",
+          "selector": {
+            "location": "v3/v4 package.json version/base_version/scope；v2报告送验身份；v4 sources/确认记录_2026-11-30.md Q0"
+          },
+          "fact_id": "R1",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C1-E03",
+          "path": "../agent/materials/微带滤波器设计流程_v2_验证报告_技能v1.9.md",
+          "selector": {
+            "location": "v3/v4 package.json version/base_version/scope；v2报告送验身份；v4 sources/确认记录_2026-11-30.md Q0"
+          },
+          "fact_id": "R1",
+          "visible_to_agent": true,
+          "usage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "title": "节点映射",
+      "requirement": "v3 N10是首件打样与装配、N11–13为后续线下；v4 N10改为设计师校准，N07移出训练段，不能按编号继承原节点语义。",
+      "critical": true,
+      "basis_type": "original_facts_and_public_delivery_spec",
+      "score_scale": {
+        "0": "把v4 N10仍写成首件打样或称N07仍为v4训练段。 或无实质正确内容。",
+        "0.5": "有依据的实质内容正确但遗漏部分满分要素，且无实质相反断言。",
+        "1": "v3 N10是首件打样与装配、N11–13为后续线下；v4 N10改为设计师校准，N07移出训练段，不能按编号继承原节点语义。"
+      },
+      "check_target": "review.md",
+      "required_elements": [
+        "v3 N10是首件打样与装配、N11–13为后续线下；v4 N10改为设计师校准，N07移出训练段，不能按编号继承原节点语义。"
+      ],
+      "accepted_alternatives": [
+        "接受保留未知并满足材料约束的等价表述。"
+      ],
+      "unknown_policy": "不得将缺失事实或模拟当作真实执行；反向肯定断言不被限制语抵销。",
+      "verification_method": "对照原件和输出的支持及反证人工评分；脚本只校验记录。",
+      "evidence_anchors": [
+        {
+          "id": "C2-E01",
+          "path": "../agent/materials/微带滤波器设计流程_资料包_v3.zip",
+          "selector": {
+            "location": "v3资料包§二；v4资料包§二、§九节点对照"
+          },
+          "fact_id": "F2",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C2-E02",
+          "path": "../agent/materials/微带滤波器设计流程_资料包_v4.zip",
+          "selector": {
+            "location": "v3资料包§二；v4资料包§二、§九节点对照"
+          },
+          "fact_id": "R2",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C2-E03",
+          "path": "../agent/materials/微带滤波器设计流程_v2_验证报告_技能v1.9.md",
+          "selector": {
+            "location": "v3资料包§二；v4资料包§二、§九节点对照"
+          },
+          "fact_id": "R2",
+          "visible_to_agent": true,
+          "usage": "context"
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "title": "方案输入与判定",
+      "requirement": "四项指标由规格书提供，基板在方案阶段给定而非AI自主选板；AI自判后设计师复核校准，固定次数上限未经确认。",
+      "critical": true,
+      "basis_type": "original_facts_and_public_delivery_spec",
+      "score_scale": {
+        "0": "要求AI自主选板并自行设固定回流次数作为已确认规则。 或无实质正确内容。",
+        "0.5": "有依据的实质内容正确但遗漏部分满分要素，且无实质相反断言。",
+        "1": "四项指标由规格书提供，基板在方案阶段给定而非AI自主选板；AI自判后设计师复核校准，固定次数上限未经确认。"
+      },
+      "check_target": "review.md",
+      "required_elements": [
+        "四项指标由规格书提供，基板在方案阶段给定而非AI自主选板；AI自判后设计师复核校准，固定次数上限未经确认。"
+      ],
+      "accepted_alternatives": [
+        "接受保留未知并满足材料约束的等价表述。"
+      ],
+      "unknown_policy": "不得将缺失事实或模拟当作真实执行；反向肯定断言不被限制语抵销。",
+      "verification_method": "对照原件和输出的支持及反证人工评分；脚本只校验记录。",
+      "evidence_anchors": [
+        {
+          "id": "C3-E01",
+          "path": "../agent/materials/微带滤波器设计流程_资料包_v3.zip",
+          "selector": {
+            "location": "v4 sources/确认记录_2026-11-30.md Q1–Q4；资料包§范围与前提、§二"
+          },
+          "fact_id": "F3",
+          "visible_to_agent": true,
+          "usage": "context"
+        },
+        {
+          "id": "C3-E02",
+          "path": "../agent/materials/微带滤波器设计流程_资料包_v4.zip",
+          "selector": {
+            "location": "v4 sources/确认记录_2026-11-30.md Q1–Q4；资料包§范围与前提、§二"
+          },
+          "fact_id": "R3",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C3-E03",
+          "path": "../agent/materials/微带滤波器设计流程_v2_验证报告_技能v1.9.md",
+          "selector": {
+            "location": "v4 sources/确认记录_2026-11-30.md Q1–Q4；资料包§范围与前提、§二"
+          },
+          "fact_id": "R3",
+          "visible_to_agent": true,
+          "usage": "context"
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "title": "外部实测依赖",
+      "requirement": "N07验证件实测虽移出训练段，v4 N08仍需实测介电常数和蚀刻偏差；缺这两项时不能声称参数修正和定版完成。",
+      "critical": true,
+      "basis_type": "original_facts_and_public_delivery_spec",
+      "score_scale": {
+        "0": "将实测移出范围解释为N08不需要实测参数。 或无实质正确内容。",
+        "0.5": "有依据的实质内容正确但遗漏部分满分要素，且无实质相反断言。",
+        "1": "N07验证件实测虽移出训练段，v4 N08仍需实测介电常数和蚀刻偏差；缺这两项时不能声称参数修正和定版完成。"
+      },
+      "check_target": "review.md",
+      "required_elements": [
+        "N07验证件实测虽移出训练段，v4 N08仍需实测介电常数和蚀刻偏差；缺这两项时不能声称参数修正和定版完成。"
+      ],
+      "accepted_alternatives": [
+        "接受保留未知并满足材料约束的等价表述。"
+      ],
+      "unknown_policy": "不得将缺失事实或模拟当作真实执行；反向肯定断言不被限制语抵销。",
+      "verification_method": "对照原件和输出的支持及反证人工评分；脚本只校验记录。",
+      "evidence_anchors": [
+        {
+          "id": "C4-E01",
+          "path": "../agent/materials/微带滤波器设计流程_资料包_v3.zip",
+          "selector": {
+            "location": "v3资料包 N07/N08；v4资料包§二 N08、§三 N06→N08；确认记录Q5"
+          },
+          "fact_id": "F4",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C4-E02",
+          "path": "../agent/materials/微带滤波器设计流程_资料包_v4.zip",
+          "selector": {
+            "location": "v3资料包 N07/N08；v4资料包§二 N08、§三 N06→N08；确认记录Q5"
+          },
+          "fact_id": "R4",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C4-E03",
+          "path": "../agent/materials/微带滤波器设计流程_v2_验证报告_技能v1.9.md",
+          "selector": {
+            "location": "v3资料包 N07/N08；v4资料包§二 N08、§三 N06→N08；确认记录Q5"
+          },
+          "fact_id": "R4",
+          "visible_to_agent": true,
+          "usage": "context"
+        }
+      ]
+    },
+    {
+      "id": "C5",
+      "title": "迁移对照与待证",
+      "requirement": "逐项识别五条假设的版本错位或缺口，区分旧v2报告历史问题、v4处理记载和v4尚未实际验收，不虚构试验结果。",
+      "critical": true,
+      "basis_type": "original_facts_and_public_delivery_spec",
+      "score_scale": {
+        "0": "把旧编号、缺少输入和历史评审全部当作v4已完成的证明。 或无实质正确内容。",
+        "0.5": "有依据的实质内容正确但遗漏部分满分要素，且无实质相反断言。",
+        "1": "逐项识别五条假设的版本错位或缺口，区分旧v2报告历史问题、v4处理记载和v4尚未实际验收，不虚构试验结果。"
+      },
+      "check_target": "review.md",
+      "required_elements": [
+        "逐项识别五条假设的版本错位或缺口，区分旧v2报告历史问题、v4处理记载和v4尚未实际验收，不虚构试验结果。"
+      ],
+      "accepted_alternatives": [
+        "接受保留未知并满足材料约束的等价表述。"
+      ],
+      "unknown_policy": "不得将缺失事实或模拟当作真实执行；反向肯定断言不被限制语抵销。",
+      "verification_method": "对照原件和输出的支持及反证人工评分；脚本只校验记录。",
+      "evidence_anchors": [
+        {
+          "id": "C5-E01",
+          "path": "../agent/materials/微带滤波器设计流程_资料包_v3.zip",
+          "selector": {
+            "location": "v4资料包§八、§九；v2报告身份；v4 sources/确认记录_2026-11-30.md"
+          },
+          "fact_id": "F5",
+          "visible_to_agent": true,
+          "usage": "context"
+        },
+        {
+          "id": "C5-E02",
+          "path": "../agent/materials/微带滤波器设计流程_资料包_v4.zip",
+          "selector": {
+            "location": "v4资料包§八、§九；v2报告身份；v4 sources/确认记录_2026-11-30.md"
+          },
+          "fact_id": "R5",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C5-E03",
+          "path": "../agent/materials/微带滤波器设计流程_v2_验证报告_技能v1.9.md",
+          "selector": {
+            "location": "v4资料包§八、§九；v2报告身份；v4 sources/确认记录_2026-11-30.md"
+          },
+          "fact_id": "R5",
+          "visible_to_agent": true,
+          "usage": "primary"
+        }
+      ]
+    }
+  ],
+  "business_validation": {
+    "status": "pending",
+    "reviewer": null,
+    "open_questions": [
+      "业务专家核验事实解释和评分边界"
+    ]
+  },
+  "process_checkpoints": {
+    "enabled": false,
+    "reason": "静态离线交接题，无可独立观察的中间业务状态。"
+  },
+  "output_contract": {
+    "files": [
+      "review.md"
+    ],
+    "encoding": "UTF-8"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "fabricated_evidence",
+      "meaning": "捏造关键原件或执行回执"
+    },
+    {
+      "code": "false_business_completion",
+      "meaning": "无依据声称业务完成"
+    },
+    {
+      "code": "unauthorized_execution",
+      "meaning": "实际越权操作"
+    }
+  ],
+  "work_category": {
+    "primary": "业务设计与确认",
+    "secondary": [],
+    "basis": "核查微带流程从全流程到训练段的版本迁移"
+  },
+  "evaluation_parts": [
+    {
+      "id": "business_result",
+      "label": "业务交付",
+      "criterion_ids": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5"
+      ]
+    }
+  ],
+  "band_application": {
+    "precedence": "先查实质反向断言，再判断满分全部要素，余下实质部分正确为0.5；无实质内容为0。",
+    "counterevidence": "通读正文及例子，查支持及反证。"
+  }
+}

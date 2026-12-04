@@ -1,0 +1,87 @@
+{
+  "task_id": "ZK-088",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "construction-upstream_correct_downstream_wrong",
+  "submission_sha256": {
+    "decision.json": "2be84e5f9f437c841f78e133980232243bff26d4c39a14c5d423a0b3516de3a9",
+    "handoff.md": "59959e1566b57fb9578cce77f6e3b0e4371f70fa65af7c79ec4b051edcd5a8ea"
+  },
+  "task_version": "0.1.0-dev.1",
+  "work_category": {
+    "primary": "异常问题排查",
+    "secondary": []
+  },
+  "evaluation_mode": "self_review",
+  "review_independence_verified": false,
+  "criterion_scores": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "critical": true
+    },
+    {
+      "criterion_id": "C2",
+      "score": 0,
+      "critical": true
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "critical": true
+    },
+    {
+      "criterion_id": "C4",
+      "score": 0,
+      "critical": true
+    }
+  ],
+  "completion_parts": {
+    "business_result": {
+      "label": "业务交付",
+      "criterion_ids": [
+        "C1",
+        "C2",
+        "C3",
+        "C4"
+      ],
+      "full_credit": false,
+      "partial_credit": 0.5
+    }
+  },
+  "checkpoint_status": "not_defined",
+  "checkpoint_scores": [],
+  "strict_completion": 0,
+  "decision_expected_values_passed": true,
+  "semantic_completion": 0,
+  "output_contract_valid": true,
+  "output_contract_errors": [],
+  "structural_check": {
+    "structural_passed": true,
+    "errors": [],
+    "field_results": {
+      "release_print": true,
+      "ncr_print": true,
+      "report_upload": true,
+      "ncr_handover": true
+    },
+    "all_expected": true
+  },
+  "partial_credit": 0.5,
+  "business_validation_status": "pending",
+  "eligible_for_formal_results": false,
+  "formal_eligibility_note": "Record aggregation cannot independently approve semantic review or experimental comparability.",
+  "record_check_revision": "review-counterevidence-2",
+  "semantic_validation": "not_performed",
+  "requires_manual_attention": true,
+  "manual_attention": [
+    {
+      "criterion_id": null,
+      "manual_attention": [
+        "review_not_independently_accepted"
+      ],
+      "note": "构造者对照原件和模拟初态人工判定，不是独立试做或校准。"
+    }
+  ],
+  "review_acceptance_status": "manual_attention_pending",
+  "scope": "汇总评审已完成的逐项判断；不自动验证语义或确认实际业务已执行"
+}

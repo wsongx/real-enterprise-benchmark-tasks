@@ -1,0 +1,42 @@
+{
+  "facts": [
+    {
+      "criterion_id": "C1",
+      "source_path": "../agent/materials/ZK-037-流程清单.xlsx",
+      "selector": {
+        "sheet": "Sheet2",
+        "row": 2
+      },
+      "requirement": "Sheet2 第2行将集成电路科研列为已上线，第5行直接采购成品--科研列为未上线；这是清单记载，不是当前系统核验。",
+      "note": "原件为规则／观察的依据，实例状态由模拟记录提供。"
+    },
+    {
+      "criterion_id": "C2",
+      "source_path": "../agent/materials/ZK-040-messages.json",
+      "selector": {
+        "message_id": "om_x100b7f4ea41520b4df8b670d1d2420b"
+      },
+      "requirement": "业务反馈南宁科研相关步骤应核对生产制造中心负责销售的岗位；不能将这一问题未经依据套给未上线采购流程。",
+      "note": "原件为规则／观察的依据，实例状态由模拟记录提供。"
+    },
+    {
+      "criterion_id": "C3",
+      "source_path": "../agent/materials/ZK-018-messages.json",
+      "selector": {
+        "message_id": "om_x100b609e104f8ca8cebab3451b936f5"
+      },
+      "requirement": "候选池有人员不等于每个实际步骤已指定人；需核映射、权限及任务认领回执。",
+      "note": "原件为规则／观察的依据，实例状态由模拟记录提供。"
+    },
+    {
+      "criterion_id": "C4",
+      "source_path": "../agent/materials/ZK-037-messages.json",
+      "selector": {
+        "message_id": "om_x100b7f48912f50acde39b28560e49fe"
+      },
+      "requirement": "已有科研流程核对具体步骤、岗位与人员；未上线采购另核原图、输入输出及实施计划，均不伪造部署验收。",
+      "note": "原件为规则／观察的依据，实例状态由模拟记录提供。"
+    }
+  ],
+  "simulated_state": "原冻结流程迁移工作簿是某次业务方的清单，而非当前平台实时读数；请实际核查 Sheet2 第2行的“集成电路-科研”和第5行的“直接采购成品--科研”。另外，原群消息指出集成电路科研的相关步骤被识别为营销中心岗位，业务要求核对南宁负责销售的人员；涉及步骤的最终修正回执未提供。评测模拟工作项 M：上述两条清单仍作为本次讨论基线，步骤目标岗位和执行人尚待业务确认，岗位映射修正尚未完成。三份历史材料来自相同或相关讨论窗口，但不假设未上线采购流程与南宁错配属于同一个具体步骤。"
+}

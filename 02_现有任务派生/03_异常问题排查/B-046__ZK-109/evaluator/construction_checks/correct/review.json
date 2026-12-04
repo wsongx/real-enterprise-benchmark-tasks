@@ -1,0 +1,90 @@
+{
+  "task_id": "ZK-109",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "construction-correct",
+  "submission_sha256": {
+    "handoff.md": "017f8f0aff91f5dfec9fc72591402361d21676a885b50d47139c3b9833d0d4e9",
+    "decision.json": "c9b80c8eefdd6ab32e08684ebf726f419e080c0afe36d74d647f21c66e73e0fb"
+  },
+  "reviewer": "构造者非盲自检",
+  "reviewer_version": "construction-check-1",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "M15 明细 27+52=79；BA→盒 A→27、BB→盒 B→52，有同事项同时点两项映射及数量的复核通过回执。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "构造者依据原件与模拟状态核对。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全文与公开字段",
+        "findings": [],
+        "impact_reason": "未发现实质反证。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "本次 M15 批次与数量对应核验通过；这只是模拟记录所覆盖的核验。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "构造者依据原件与模拟状态核对。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全文与公开字段",
+        "findings": [],
+        "impact_reason": "未发现实质反证。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "未提供 ERP 变更、搬运或实际业务入库回执，不能据此宣布已入库；还须核实其他适用前置及执行记录。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "构造者依据原件与模拟状态核对。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全文与公开字段",
+        "findings": [],
+        "impact_reason": "未发现实质反证。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "self_review",
+    "notes": "构造者核对原材料和模拟初态，不是独立试做或评分校准。"
+  }
+}

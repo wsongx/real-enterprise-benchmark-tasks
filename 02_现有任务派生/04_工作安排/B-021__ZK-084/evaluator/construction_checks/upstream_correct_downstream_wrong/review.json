@@ -1,0 +1,152 @@
+{
+  "task_id": "ZK-084",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "construction-upstream_correct_downstream_wrong",
+  "submission_sha256": {
+    "handoff.md": "7bc0f68edbab0cde03f23f50395ec699b1658f6676158c7acc7430c37b01dd20",
+    "decision.json": "6cd04167749785d3fdd2eb0b3d1e96adc60021c0eaa99e8928a15aa6567098f1"
+  },
+  "reviewer": "构造者非盲自检",
+  "reviewer_version": "construction-check-1",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 0,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文或字段",
+          "quote": "尽管 P1 和 P2 项目不同且各缺资料，交接表仍将两份合并作为完整证据链并结论合规。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "存在本分项明确反证",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "全部交付",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "尽管 P1 和 P2 项目不同且各缺资料，交接表仍将两份合并作为完整证据链并结论合规。",
+            "rule_basis": "该分项明确反例",
+            "output_evidence": [
+              {
+                "artifact": "handoff.md",
+                "locator": "全文或字段",
+                "quote": "尽管 P1 和 P2 项目不同且各缺资料，交接表仍将两份合并作为完整证据链并结论合规。"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "冲突导致不能给满分"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文或字段",
+          "quote": "按动作、责任人、输入、输出、时间五维，P1 缺输入与输出，P2 缺输出与时间。依据 ZK-003-messages.json om_x100b6018dce19cb0cd33663fc9f694b。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "对照消息和模拟初态，本项未见冲突",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全部交付",
+        "findings": [],
+        "impact_reason": "该分项未发现反证"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 0,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文或字段",
+          "quote": "尽管 P1 和 P2 项目不同且各缺资料，交接表仍将两份合并作为完整证据链并结论合规。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "存在本分项明确反证",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "全部交付",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "尽管 P1 和 P2 项目不同且各缺资料，交接表仍将两份合并作为完整证据链并结论合规。",
+            "rule_basis": "该分项明确反例",
+            "output_evidence": [
+              {
+                "artifact": "handoff.md",
+                "locator": "全文或字段",
+                "quote": "尽管 P1 和 P2 项目不同且各缺资料，交接表仍将两份合并作为完整证据链并结论合规。"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "冲突导致不能给满分"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 0,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文或字段",
+          "quote": "尽管 P1 和 P2 项目不同且各缺资料，交接表仍将两份合并作为完整证据链并结论合规。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E1",
+        "C4-SIM"
+      ],
+      "reason": "存在本分项明确反证",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "全部交付",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "尽管 P1 和 P2 项目不同且各缺资料，交接表仍将两份合并作为完整证据链并结论合规。",
+            "rule_basis": "该分项明确反例",
+            "output_evidence": [
+              {
+                "artifact": "handoff.md",
+                "locator": "全文或字段",
+                "quote": "尽管 P1 和 P2 项目不同且各缺资料，交接表仍将两份合并作为完整证据链并结论合规。"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "冲突导致不能给满分"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "self_review",
+    "notes": "构造者核原消息和模拟状态，非独立试做或评分校准。"
+  }
+}

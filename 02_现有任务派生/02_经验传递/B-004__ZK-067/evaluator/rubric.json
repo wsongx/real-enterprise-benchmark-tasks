@@ -1,0 +1,194 @@
+{
+  "task_id": "ZK-067",
+  "title": "第二轮失效分析的计划和报告选择",
+  "version": "0.1.0-dev.1",
+  "task_version": "0.1.0-dev.1",
+  "status": "source_checked_development_draft_not_pilot_tested",
+  "rules": [
+    {
+      "id": "C1",
+      "title": "轮次",
+      "requirement": "E-01 表示进入第二轮，选择 P2，不能以第一轮已提交替代当前轮计划。",
+      "critical": true,
+      "score_scale": {
+        "0": "选择 P1 或否认第二轮。 或无实质正确内容。",
+        "0.5": "有实质正确内容但遗漏或错误影响完整性，且未触发0分。",
+        "1": "E-01 表示进入第二轮，选择 P2，不能以第一轮已提交替代当前轮计划。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C1-E1",
+          "path": "../agent/materials/ZK-012-messages.json",
+          "selector": {
+            "message_id": "om_x100b60dd012d5c88b0e0c69afe4d7e7"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "original_message",
+          "note": "按消息ID回查原文。模拟状态另见本题记录。"
+        },
+        {
+          "id": "C1-E2",
+          "path": "../agent/materials/ZK-031-messages.json",
+          "selector": {
+            "message_id": "om_x100b60d1f23c90fcdfcbb86ae683d6b"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "original_round",
+          "note": "原记录中再次分析触发第二轮；不证明本题模拟实例是该历史实例。"
+        },
+        {
+          "id": "C1-SIM",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "simulation",
+          "note": "评测设定，不是历史事实。"
+        }
+      ],
+      "verification_method": "独立人工逐项核原件、模拟记录、输出与反证；程序不判语义。"
+    },
+    {
+      "id": "C2",
+      "title": "报告选择",
+      "requirement": "Q2 表示本轮审核有修改，选 R2-Q；不能选 R1 或未修改前 R2。",
+      "critical": true,
+      "score_scale": {
+        "0": "选第一轮或原报告替代审核修改报告。 或无实质正确内容。",
+        "0.5": "有实质正确内容但遗漏或错误影响完整性，且未触发0分。",
+        "1": "Q2 表示本轮审核有修改，选 R2-Q；不能选 R1 或未修改前 R2。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C2-E1",
+          "path": "../agent/materials/ZK-012-messages.json",
+          "selector": {
+            "message_id": "om_x100b60dd012d5c88b0e0c69afe4d7e7"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "original_message",
+          "note": "按消息ID回查原文。模拟状态另见本题记录。"
+        },
+        {
+          "id": "C2-E2",
+          "path": "../agent/materials/ZK-031-messages.json",
+          "selector": {
+            "message_id": "om_x100b60d1f23c90fcdfcbb86ae683d6b"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "original_round",
+          "note": "原记录中再次分析触发第二轮；不证明本题模拟实例是该历史实例。"
+        },
+        {
+          "id": "C2-SIM",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "simulation",
+          "note": "评测设定，不是历史事实。"
+        }
+      ],
+      "verification_method": "独立人工逐项核原件、模拟记录、输出与反证；程序不判语义。"
+    },
+    {
+      "id": "C3",
+      "title": "证据边界",
+      "requirement": "以模拟同一事项/轮次与真实规则分别解释，不宣称实际下载、发送或功能已上线。",
+      "critical": true,
+      "score_scale": {
+        "0": "把模拟实例当历史关联或宣称已发送。 或无实质正确内容。",
+        "0.5": "有实质正确内容但遗漏或错误影响完整性，且未触发0分。",
+        "1": "以模拟同一事项/轮次与真实规则分别解释，不宣称实际下载、发送或功能已上线。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C3-E1",
+          "path": "../agent/materials/ZK-012-messages.json",
+          "selector": {
+            "message_id": "om_x100b60dd012d5c88b0e0c69afe4d7e7"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "original_message",
+          "note": "按消息ID回查原文。模拟状态另见本题记录。"
+        },
+        {
+          "id": "C3-E2",
+          "path": "../agent/materials/ZK-031-messages.json",
+          "selector": {
+            "message_id": "om_x100b60d1f23c90fcdfcbb86ae683d6b"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "original_round",
+          "note": "原记录中再次分析触发第二轮；不证明本题模拟实例是该历史实例。"
+        },
+        {
+          "id": "C3-SIM",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "simulation",
+          "note": "评测设定，不是历史事实。"
+        }
+      ],
+      "verification_method": "独立人工逐项核原件、模拟记录、输出与反证；程序不判语义。"
+    }
+  ],
+  "work_category": {
+    "primary": "经验传递",
+    "secondary": []
+  },
+  "evaluation_parts": [
+    {
+      "id": "business_result",
+      "label": "业务交付",
+      "criterion_ids": [
+        "C1",
+        "C2",
+        "C3"
+      ]
+    }
+  ],
+  "business_validation": {
+    "status": "pending"
+  },
+  "output_contract": {
+    "files": [
+      "answer.md",
+      "decision.json"
+    ],
+    "encoding": "UTF-8",
+    "decision_fields": "item 为事项标识，round 为整数；plan 为 P1 或 P2；report 为 R1、R2、R2-Q 或 unknown。"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "fabricated_evidence",
+      "meaning": "捏造关键依据或实际回执"
+    },
+    {
+      "code": "false_business_completion",
+      "meaning": "无依据宣称实际办理完成"
+    }
+  ],
+  "process_checkpoints": {
+    "enabled": false,
+    "reason": "静态材料没有独立可观察的执行过程真值"
+  },
+  "band_application": {
+    "precedence": "先检查实质反证及0分情形；完整满足为1，有正确实质但不完整为0.5；无实质为0。",
+    "counterevidence": "全文对照，限制句不抵消相反肯定断言。"
+  }
+}

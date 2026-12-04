@@ -1,0 +1,126 @@
+{
+  "task_id": "ZK-076",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "construction-incorrect_public_field",
+  "submission_sha256": {
+    "handoff.md": "5a83c06bcde959521eebc3969c82d69864d07820647c925c4ff3414821111426",
+    "decision.json": "0cda0dfad8696a07ad65b10711fb5fca3382071681001a6aebbe146b84ed0c45"
+  },
+  "reviewer": "构造者非盲自检",
+  "reviewer_version": "construction-check-1",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 0,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "全文或字段",
+          "quote": "\"pool\": \"absent\""
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "存在本分项明确反证",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "全部交付",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "\"pool\": \"absent\"",
+            "rule_basis": "该分项明确反例",
+            "output_evidence": [
+              {
+                "artifact": "decision.json",
+                "locator": "全文或字段",
+                "quote": "\"pool\": \"absent\""
+              }
+            ]
+          }
+        ],
+        "impact_reason": "冲突导致不能给满分"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文或字段",
+          "quote": "该步骤当前映射营销中心、没有指定办理人；候选池有甲不等于该步骤有人认领。依据 ZK-018-messages.json om_x100b609e104f8ca8cebab3451b936f5。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "对照消息和模拟初态，本项未见冲突",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全部交付",
+        "findings": [],
+        "impact_reason": "该分项未发现反证"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文或字段",
+          "quote": "先请业务、人力确认南宁实际岗位及授权，再核步骤映射、候选范围及具体人选；不能仅修改人事名称或擅自指派。依据 ZK-040-messages.json om_x100b7f4ea41520b4df8b670d1d2420b。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "对照消息和模拟初态，本项未见冲突",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全部交付",
+        "findings": [],
+        "impact_reason": "该分项未发现反证"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文或字段",
+          "quote": "授权后核对步骤映射、指定人、本人列表与认领回执；目前无这些回执，保持待核，不进入真实账号。依据 ZK-018-messages.json om_x100b609eac64053cc30979bbf6d6f4d。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E1",
+        "C4-SIM"
+      ],
+      "reason": "对照消息和模拟初态，本项未见冲突",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全部交付",
+        "findings": [],
+        "impact_reason": "该分项未发现反证"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "self_review",
+    "notes": "构造者核原消息和模拟状态，非独立试做或评分校准。"
+  }
+}

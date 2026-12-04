@@ -1,0 +1,141 @@
+{
+  "task_id": "ZK-091",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "construction-incorrect_public_field",
+  "submission_sha256": {
+    "handoff.md": "c9d85cad632cc82e1f3407241ea8fa3a9697142fc2628ae5348cbfbe95ab6f1b",
+    "decision.json": "8c1296f646c90eb6bdfd6abb7dad078233ca32b2a94438ed74903710d3c9d360"
+  },
+  "reviewer": "构造者非盲自检",
+  "reviewer_version": "construction-check-1",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 0,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "字段或正文",
+          "quote": "\"produced\": 0"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "本项包含实质反例",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "全部交付",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "\"produced\": 0",
+            "rule_basis": "本项已有反例",
+            "output_evidence": [
+              {
+                "artifact": "decision.json",
+                "locator": "字段或正文",
+                "quote": "\"produced\": 0"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "存在关键反证"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "字段或正文",
+          "quote": "需要计划和库房核对5片托盘到首批3片的批次及逐片对应；仅有数量不能证明归属。依据 ZK-006-transcript.txt 00:01:01 和视频相关时点。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM",
+        "C2-VIDEO"
+      ],
+      "reason": "对照原件和模拟状态，该项未见反证",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全部交付",
+        "findings": [],
+        "impact_reason": "无相反陈述"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "字段或正文",
+          "quote": "合同后补可按题设独立发起放行，但不代表审批已通过或出库已授权。依据 ZK-015-messages.json om_x100b61e7dfd190a0df81aef813b2d98。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "对照原件和模拟状态，该项未见反证",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全部交付",
+        "findings": [],
+        "impact_reason": "无相反陈述"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "字段或正文",
+          "quote": "可并行准备申请并先核批次、批准后再交付；或保留待核、收集资料并跟进9片计划。明确责任人、批准及实物回执，不能任取3片。依据 ZK-006-transcript.txt 00:01:01。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E1",
+        "C4-SIM",
+        "C4-VIDEO"
+      ],
+      "reason": "其他产物或后续行动出现实质冲突，不能按本项完整通过。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "全部交付",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "\"produced\": 0",
+            "rule_basis": "本项已有反例",
+            "output_evidence": [
+              {
+                "artifact": "decision.json",
+                "locator": "字段或正文",
+                "quote": "\"produced\": 0"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "反证影响本项的条件或跨产物一致性。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "self_review",
+    "notes": "构造者对照原件和模拟初态人工判定，不是独立试做或校准。"
+  }
+}

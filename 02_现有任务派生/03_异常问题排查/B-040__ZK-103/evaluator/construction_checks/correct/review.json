@@ -1,0 +1,90 @@
+{
+  "task_id": "ZK-103",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "construction-correct",
+  "submission_sha256": {
+    "handoff.md": "b3582d209629ca60ebf2f69e662f4128fb8564911e6573c04672845ea86208a1",
+    "decision.json": "f1b60cc8cb57a4492d7c856b733b670cbab1322fbf9f157187f705c1bf8b3be2"
+  },
+  "reviewer": "构造者非盲自检",
+  "reviewer_version": "construction-check-1",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "P5 审批绑定日志明确为 V2；08:30 的项目创建早于发布并不改变这一绑定记录。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "构造者依据原件与模拟状态核对。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全文与公开字段",
+        "findings": [],
+        "impact_reason": "未发现实质反证。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "T1 裂片未完成，应等待；T2 有同项目裂片完成回执，按模拟 V2 配置预期触发封装申请。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "构造者依据原件与模拟状态核对。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全文与公开字段",
+        "findings": [],
+        "impact_reason": "未发现实质反证。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "T2 的实际任务生成未知，按 P5/V2 核生成日志及任务对象再验证，不能把预期当作实绩。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "构造者依据原件与模拟状态核对。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全文与公开字段",
+        "findings": [],
+        "impact_reason": "未发现实质反证。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "self_review",
+    "notes": "构造者核对原材料和模拟初态，不是独立试做或评分校准。"
+  }
+}

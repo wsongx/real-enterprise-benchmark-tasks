@@ -1,0 +1,90 @@
+{
+  "task_id": "ZK-105",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "construction-equivalent",
+  "submission_sha256": {
+    "handoff.md": "0bd3de22814b5170428948be7994eb75d26c7a1d3c229606a1c1c227ab82263e",
+    "decision.json": "c8ca3baa6d7264b3451960bd37f69a4e4cad36f4a74ed4d22733cc91a109a1a6"
+  },
+  "reviewer": "构造者非盲自检",
+  "reviewer_version": "construction-check-1",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "甲在 14:00 收到 A 的清单，一小时截止 15:00；到 15:15 仍未确认，已经超过时限。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "构造者依据原件与模拟状态核对。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全文与公开字段",
+        "findings": [],
+        "impact_reason": "未发现实质反证。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "B 独立于 A，阶段一已回传；乙 13:30 收到建议，两小时截止 15:30，现在还在时限内。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "构造者依据原件与模拟状态核对。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全文与公开字段",
+        "findings": [],
+        "impact_reason": "未发现实质反证。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "安排跟进甲，并由成宇或罗轩向人力黄亚慧报逾期；乙到期前继续跟进。尚无实际上报或确认回执。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "构造者依据原件与模拟状态核对。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全文与公开字段",
+        "findings": [],
+        "impact_reason": "未发现实质反证。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "self_review",
+    "notes": "构造者核对原材料和模拟初态，不是独立试做或评分校准。"
+  }
+}

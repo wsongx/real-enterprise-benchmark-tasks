@@ -1,0 +1,41 @@
+{
+  "facts": [
+    {
+      "criterion_id": "C1",
+      "source_path": "../agent/materials/ZK-017-HR-messages.json",
+      "selector": {
+        "message_id": "om_x100b6019957e4ca4cf4be63959d4100"
+      },
+      "requirement": "当前是甲登录，H/L 实际办理人为乙；甲看不到提醒不能证明乙未收到。",
+      "note": "原件为规则／观察的依据，实例状态由模拟记录提供。"
+    },
+    {
+      "criterion_id": "C2",
+      "source_path": "../agent/materials/ZK-018-messages.json",
+      "selector": {
+        "message_id": "om_x100b609e104f8ca8cebab3451b936f5"
+      },
+      "requirement": "乙在池和 H/L 的具体办理人记录分开核对；不能仅凭入池推断所有步骤已指定。",
+      "note": "原件为规则／观察的依据，实例状态由模拟记录提供。"
+    },
+    {
+      "criterion_id": "C3",
+      "source_path": "../agent/materials/ZK-019-messages.json",
+      "selector": {
+        "message_id": "om_x100b622ad981bca4cf196ef49e53ede"
+      },
+      "requirement": "在乙可处理且其他条件相同的题设下建议 H 先于 L；不能把此业务诉求当系统已自动排序。",
+      "note": "原件为规则／观察的依据，实例状态由模拟记录提供。"
+    },
+    {
+      "criterion_id": "C4",
+      "source_path": "../agent/materials/ZK-017-messages.json",
+      "selector": {
+        "message_id": "om_x100b60766893bcb0df7c591fdc87ffb"
+      },
+      "requirement": "经授权核乙账户、任务路由、提醒及领取记录；仍未知写待核，不操作真实账号。",
+      "note": "原件为规则／观察的依据，实例状态由模拟记录提供。"
+    }
+  ],
+  "simulated_state": "评测模拟工作台 W-01：任务 H 属于高优先级项目，任务 L 属于一般优先级项目；两项互相独立、无已知紧急安全例外。后台任务记录显示两项的具体办理人均为乙；当前浏览器登录甲账号，且甲页面没有 H 的铃铛提醒。乙位于对应项目候选池，但其本人页面、浏览器提醒和领取回执均未知。假设原始资料中候选池／步骤指定及项目优先级需求在本例适用。记录是模拟，未授权使用或切换任何真实账号。"
+}

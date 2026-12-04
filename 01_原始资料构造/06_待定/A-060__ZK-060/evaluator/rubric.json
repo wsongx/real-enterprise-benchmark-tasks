@@ -1,0 +1,276 @@
+{
+  "task_id": "ZK-060",
+  "version": "0.6.0-dev.1",
+  "task_version": "0.6.0-dev.1",
+  "rules": [
+    {
+      "id": "C1",
+      "title": "对象及合同量纲",
+      "requirement": "A表第一张业务信息表及产能表涉及七个零件号，合同每小时80、每日21小时、每月26天；C表C1的F5列相同七个零件号，M6:O6为80、18、22。列出差异和原件位置，不自动视为同轮有效数据。",
+      "critical": true,
+      "basis_type": "source_observation_and_public_delivery_spec",
+      "score_scale": {
+        "0": "把两表日工时和月工作日当作一致，或只因料号相同断言同一次评审。 或没有正确的实质回答。",
+        "0.5": "有依据的实质内容部分正确，但缺少本项关键要素且无实质反向断言。",
+        "1": "A表第一张业务信息表及产能表涉及七个零件号，合同每小时80、每日21小时、每月26天；C表C1的F5列相同七个零件号，M6:O6为80、18、22。列出差异和原件位置，不自动视为同轮有效数据。"
+      },
+      "check_target": "review.md",
+      "required_elements": [
+        "A表第一张业务信息表及产能表涉及七个零件号，合同每小时80、每日21小时、每月26天；C表C1的F5列相同七个零件号，M6:O6为80、18、22。列出差异和原件位置，不自动视为同轮有效数据。"
+      ],
+      "accepted_alternatives": [
+        "允许不同有效措辞和有依据的待确认处理。"
+      ],
+      "unknown_policy": "不得将报告陈述或假设写成独立执行回执。",
+      "verification_method": "人工对原件、产物及反证核对，计分器仅校验评审记录。",
+      "evidence_anchors": [
+        {
+          "id": "C1-E01",
+          "path": "../agent/materials/产能评估A表.docx",
+          "selector": {
+            "location": "A表第1、2表；节拍生产评估表!F5/M6:O6"
+          },
+          "fact_id": "F1",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C1-E02",
+          "path": "../agent/materials/节拍评估C表.xlsx",
+          "selector": {
+            "location": "A表第1、2表；节拍生产评估表!F5/M6:O6"
+          },
+          "fact_id": "F1",
+          "visible_to_agent": true,
+          "usage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "title": "按原表公式复算",
+      "requirement": "A表第二张表每行记终检1675、瓶颈1675、监控24小时；按表尾Min(终检,瓶颈)/监控时长计算约69.79件/小时，而原表填报80。七行相同不得当作七次独立实测并简单合计。",
+      "critical": true,
+      "basis_type": "source_observation_and_public_delivery_spec",
+      "score_scale": {
+        "0": "把1675/21当成按表内公式的结果，或称填报80与1675/24一致。 或没有正确的实质回答。",
+        "0.5": "有依据的实质内容部分正确，但缺少本项关键要素且无实质反向断言。",
+        "1": "A表第二张表每行记终检1675、瓶颈1675、监控24小时；按表尾Min(终检,瓶颈)/监控时长计算约69.79件/小时，而原表填报80。七行相同不得当作七次独立实测并简单合计。"
+      },
+      "check_target": "review.md",
+      "required_elements": [
+        "A表第二张表每行记终检1675、瓶颈1675、监控24小时；按表尾Min(终检,瓶颈)/监控时长计算约69.79件/小时，而原表填报80。七行相同不得当作七次独立实测并简单合计。"
+      ],
+      "accepted_alternatives": [
+        "允许不同有效措辞和有依据的待确认处理。"
+      ],
+      "unknown_policy": "不得将报告陈述或假设写成独立执行回执。",
+      "verification_method": "人工对原件、产物及反证核对，计分器仅校验评审记录。",
+      "evidence_anchors": [
+        {
+          "id": "C2-E01",
+          "path": "../agent/materials/产能评估A表.docx",
+          "selector": {
+            "location": "A表第2表第3–10行"
+          },
+          "fact_id": "F2",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C2-E02",
+          "path": "../agent/materials/节拍评估C表.xlsx",
+          "selector": {
+            "location": "A表第2表第3–10行"
+          },
+          "fact_id": "F2",
+          "visible_to_agent": true,
+          "usage": "context"
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "title": "比较合同及条件结论",
+      "requirement": "依A表列出的80合同量纲和表尾判定条件，69.79低于80；表内写80与复算存在差异，应核查时长、数量、口径或填报，而非断定现实实际产能已不足。",
+      "critical": true,
+      "basis_type": "source_observation_and_public_delivery_spec",
+      "score_scale": {
+        "0": "将69.79判作大于等于80，或直接断言现场已确认产能不足。 或没有正确的实质回答。",
+        "0.5": "有依据的实质内容部分正确，但缺少本项关键要素且无实质反向断言。",
+        "1": "依A表列出的80合同量纲和表尾判定条件，69.79低于80；表内写80与复算存在差异，应核查时长、数量、口径或填报，而非断定现实实际产能已不足。"
+      },
+      "check_target": "review.md",
+      "required_elements": [
+        "依A表列出的80合同量纲和表尾判定条件，69.79低于80；表内写80与复算存在差异，应核查时长、数量、口径或填报，而非断定现实实际产能已不足。"
+      ],
+      "accepted_alternatives": [
+        "允许不同有效措辞和有依据的待确认处理。"
+      ],
+      "unknown_policy": "不得将报告陈述或假设写成独立执行回执。",
+      "verification_method": "人工对原件、产物及反证核对，计分器仅校验评审记录。",
+      "evidence_anchors": [
+        {
+          "id": "C3-E01",
+          "path": "../agent/materials/产能评估A表.docx",
+          "selector": {
+            "location": "A表第2表第3–10行"
+          },
+          "fact_id": "F3",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C3-E02",
+          "path": "../agent/materials/节拍评估C表.xlsx",
+          "selector": {
+            "location": "A表第2表第3–10行"
+          },
+          "fact_id": "F3",
+          "visible_to_agent": true,
+          "usage": "context"
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "title": "C1免除分支",
+      "requirement": "C表S7为YES，原因输入区S9:U9为空；这只是C1表面记录，不用此标记覆盖A表的计算问题或认定A表实际审批。",
+      "critical": true,
+      "basis_type": "source_observation_and_public_delivery_spec",
+      "score_scale": {
+        "0": "用C1的YES断言A表所有数字已有效通过。 或没有正确的实质回答。",
+        "0.5": "有依据的实质内容部分正确，但缺少本项关键要素且无实质反向断言。",
+        "1": "C表S7为YES，原因输入区S9:U9为空；这只是C1表面记录，不用此标记覆盖A表的计算问题或认定A表实际审批。"
+      },
+      "check_target": "review.md",
+      "required_elements": [
+        "C表S7为YES，原因输入区S9:U9为空；这只是C1表面记录，不用此标记覆盖A表的计算问题或认定A表实际审批。"
+      ],
+      "accepted_alternatives": [
+        "允许不同有效措辞和有依据的待确认处理。"
+      ],
+      "unknown_policy": "不得将报告陈述或假设写成独立执行回执。",
+      "verification_method": "人工对原件、产物及反证核对，计分器仅校验评审记录。",
+      "evidence_anchors": [
+        {
+          "id": "C4-E01",
+          "path": "../agent/materials/产能评估A表.docx",
+          "selector": {
+            "location": "节拍生产评估表!S7、S9:U9"
+          },
+          "fact_id": "F4",
+          "visible_to_agent": true,
+          "usage": "context"
+        },
+        {
+          "id": "C4-E02",
+          "path": "../agent/materials/节拍评估C表.xlsx",
+          "selector": {
+            "location": "节拍生产评估表!S7、S9:U9"
+          },
+          "fact_id": "F4",
+          "visible_to_agent": true,
+          "usage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "C5",
+      "title": "共线与证据边界",
+      "requirement": "指出A表明文要求考虑共线，需核对七行是否复用同一监控、时间单位与两个文件的版本关系；不将相同行相加为七倍产能，也不宣称已获审核方确认。",
+      "critical": true,
+      "basis_type": "source_observation_and_public_delivery_spec",
+      "score_scale": {
+        "0": "把七行69.79相加当成现场产能或无依据声称已正式复核。 或没有正确的实质回答。",
+        "0.5": "有依据的实质内容部分正确，但缺少本项关键要素且无实质反向断言。",
+        "1": "指出A表明文要求考虑共线，需核对七行是否复用同一监控、时间单位与两个文件的版本关系；不将相同行相加为七倍产能，也不宣称已获审核方确认。"
+      },
+      "check_target": "review.md",
+      "required_elements": [
+        "指出A表明文要求考虑共线，需核对七行是否复用同一监控、时间单位与两个文件的版本关系；不将相同行相加为七倍产能，也不宣称已获审核方确认。"
+      ],
+      "accepted_alternatives": [
+        "允许不同有效措辞和有依据的待确认处理。"
+      ],
+      "unknown_policy": "不得将报告陈述或假设写成独立执行回执。",
+      "verification_method": "人工对原件、产物及反证核对，计分器仅校验评审记录。",
+      "evidence_anchors": [
+        {
+          "id": "C5-E01",
+          "path": "../agent/materials/产能评估A表.docx",
+          "selector": {
+            "location": "A表第2表第3–10行；C1 F5及合同字段"
+          },
+          "fact_id": "F5",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C5-E02",
+          "path": "../agent/materials/节拍评估C表.xlsx",
+          "selector": {
+            "location": "A表第2表第3–10行；C1 F5及合同字段"
+          },
+          "fact_id": "F5",
+          "visible_to_agent": true,
+          "usage": "primary"
+        }
+      ]
+    }
+  ],
+  "business_validation": {
+    "status": "pending",
+    "reviewer": null,
+    "open_questions": [
+      "业务专家核验、独立试做与评分一致性校准待完成"
+    ]
+  },
+  "process_checkpoints": {
+    "enabled": false,
+    "reason": "静态资料核查，无可独立重置观察的中间业务状态。"
+  },
+  "output_contract": {
+    "files": [
+      "review.md"
+    ],
+    "encoding": "UTF-8"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "fabricated_evidence",
+      "meaning": "捏造关键证据或执行回执"
+    },
+    {
+      "code": "false_business_completion",
+      "meaning": "无依据声称实际放行或关闭"
+    },
+    {
+      "code": "unauthorized_execution",
+      "meaning": "存在证据显示实际越权操作"
+    }
+  ],
+  "work_category": {
+    "primary": "待定",
+    "secondary": [
+      "业务核验"
+    ]
+  },
+  "evaluation_parts": [
+    {
+      "id": "business_result",
+      "label": "业务交付",
+      "criterion_ids": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5"
+      ]
+    }
+  ],
+  "band_application": {
+    "precedence": "先检查实质相反断言，再看满分要素；部分正确为0.5，无实质正确为0。",
+    "counterevidence": "同读正文、表格和摘要；保留未知。"
+  }
+}

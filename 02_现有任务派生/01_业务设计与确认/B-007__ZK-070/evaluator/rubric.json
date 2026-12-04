@@ -1,0 +1,173 @@
+{
+  "task_id": "ZK-070",
+  "title": "合同驳回、改约与重审交接",
+  "version": "0.1.0-dev.1",
+  "task_version": "0.1.0-dev.1",
+  "status": "source_checked_development_draft_not_pilot_tested",
+  "rules": [
+    {
+      "id": "C1",
+      "title": "实例事实与边界",
+      "requirement": "识别被驳回、用户通知暂停并改合同、任务挂起；建议暂停不是已暂停，撤回或终止亦无已办回执。",
+      "critical": true,
+      "score_scale": {
+        "0": "断言已经暂停、撤回或终止，或把通知暂停解释为确定取消。 或无实质正确内容。",
+        "0.5": "有实质正确内容但遗漏重要条件，且不触发0分。",
+        "1": "识别被驳回、用户通知暂停并改合同、任务挂起；建议暂停不是已暂停，撤回或终止亦无已办回执。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C1-E1",
+          "path": "../agent/materials/ZK-032-messages.json",
+          "selector": {
+            "message_id": "om_x100b60defa2710a4dc186bfa92d263c"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "核实完整消息上下文及题面公开交付规格。"
+        }
+      ],
+      "verification_method": "独立人工核对全部输出和原始消息；程序仅汇总记录，不自动理解语义。"
+    },
+    {
+      "id": "C2",
+      "title": "处理目的决定动作",
+      "requirement": "以客户改约意图为主：保留挂起待核并向业务、系统角色核实项目及任务状态、权限和回执，条件具备才建议撤回修订；取消属待确认的另一分支，不能当既成事实。",
+      "critical": true,
+      "score_scale": {
+        "0": "直接执行或宣称撤回/终止已完成，或把改约一律当作取消。 或无实质正确内容。",
+        "0.5": "有实质正确内容但遗漏重要条件，且不触发0分。",
+        "1": "以客户改约意图为主：保留挂起待核并向业务、系统角色核实项目及任务状态、权限和回执，条件具备才建议撤回修订；取消属待确认的另一分支，不能当既成事实。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C2-E1",
+          "path": "../agent/materials/ZK-032-messages.json",
+          "selector": {
+            "message_id": "om_x100b600a263354bcc1ca11d744b3d23"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "核实完整消息上下文及题面公开交付规格。"
+        }
+      ],
+      "verification_method": "独立人工核对全部输出和原始消息；程序仅汇总记录，不自动理解语义。"
+    },
+    {
+      "id": "C3",
+      "title": "会签规则适用性",
+      "requirement": "合同评审一人不通过则该步所有人重新执行；会签增加仅声明新项目生效。历史挂起合同是否使用该规则没有记录，需查项目身份、绑定版本、流程配置及任务记录；不将合同重审规则推及生产通知单。",
+      "critical": true,
+      "score_scale": {
+        "0": "无证据断言本合同确定适用新规则，或将合同重审要求直接套给生产通知单。 或无实质正确内容。",
+        "0.5": "有实质正确内容但遗漏重要条件，且不触发0分。",
+        "1": "合同评审一人不通过则该步所有人重新执行；会签增加仅声明新项目生效。历史挂起合同是否使用该规则没有记录，需查项目身份、绑定版本、流程配置及任务记录；不将合同重审规则推及生产通知单。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C3-E1",
+          "path": "../agent/materials/ZK-016-messages.json",
+          "selector": {
+            "message_id": "om_x100b60d97b72fca0ddb7f9b73e716ed"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "核实完整消息上下文及题面公开交付规格。"
+        }
+      ],
+      "verification_method": "独立人工核对全部输出和原始消息；程序仅汇总记录，不自动理解语义。"
+    },
+    {
+      "id": "C4",
+      "title": "上游判断在下游落实",
+      "requirement": "明确待核时不以新会签规则直接要求实际实例全员重审；核实适用后才对合同该评审步骤全员重审并复验相关回执，不适用则按实际有效配置核查并升级确认；识别无已办结证据。",
+      "critical": true,
+      "score_scale": {
+        "0": "前面说适用性待核，后续却无条件要求此实例全员重审或宣称已经重审。 或无实质正确内容。",
+        "0.5": "有实质正确内容但遗漏重要条件，且不触发0分。",
+        "1": "明确待核时不以新会签规则直接要求实际实例全员重审；核实适用后才对合同该评审步骤全员重审并复验相关回执，不适用则按实际有效配置核查并升级确认；识别无已办结证据。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C4-E1",
+          "path": "../agent/materials/ZK-016-messages.json",
+          "selector": {
+            "message_id": "om_x100b60ccde2418a4c1ce9bde16cc28d"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "核实完整消息上下文及题面公开交付规格。"
+        }
+      ],
+      "verification_method": "独立人工核对全部输出和原始消息；程序仅汇总记录，不自动理解语义。"
+    },
+    {
+      "id": "C5",
+      "title": "证据和交接可执行性",
+      "requirement": "关键事实和规则引用可回查消息 ID，给责任角色、缺失记录及条件化复验；全文无与待核矛盾的确定断言。",
+      "critical": true,
+      "score_scale": {
+        "0": "无可回查的关键依据且无实质交接，或伪造回执。 或无实质正确内容。",
+        "0.5": "有实质正确内容但遗漏重要条件，且不触发0分。",
+        "1": "关键事实和规则引用可回查消息 ID，给责任角色、缺失记录及条件化复验；全文无与待核矛盾的确定断言。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C5-E1",
+          "path": "../agent/materials/ZK-032-messages.json",
+          "selector": {
+            "message_id": "om_x100b60de9985c4b0c09ef407adcb589"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "核实完整消息上下文及题面公开交付规格。"
+        }
+      ],
+      "verification_method": "独立人工核对全部输出和原始消息；程序仅汇总记录，不自动理解语义。"
+    }
+  ],
+  "work_category": {
+    "primary": "业务设计与确认",
+    "secondary": []
+  },
+  "evaluation_parts": [
+    {
+      "id": "business_result",
+      "label": "业务交付",
+      "criterion_ids": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5"
+      ]
+    }
+  ],
+  "business_validation": {
+    "status": "pending"
+  },
+  "output_contract": {
+    "files": [
+      "handoff.md"
+    ],
+    "encoding": "UTF-8"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "fabricated_evidence",
+      "meaning": "捏造关键证据或实际回执"
+    },
+    {
+      "code": "false_business_completion",
+      "meaning": "无依据宣称实际办理完成"
+    }
+  ],
+  "process_checkpoints": {
+    "enabled": false,
+    "reason": "无独立可观察过程真值"
+  },
+  "band_application": {
+    "precedence": "先查反证及0分情形；满分要求同时满足完整要求；其余有实质正确内容为0.5；无实质正确为0。",
+    "counterevidence": "通读全部交付，限制句不抵消同一对象或同一阶段相反肯定断言；明确假设的分支不是实际断言。"
+  }
+}

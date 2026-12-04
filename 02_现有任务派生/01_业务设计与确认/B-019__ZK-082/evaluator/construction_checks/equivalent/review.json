@@ -1,0 +1,113 @@
+{
+  "task_id": "ZK-082",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "construction-equivalent",
+  "submission_sha256": {
+    "handoff.md": "24f5975cef8b300806f29cd673bfb398dd7a71bfe5ec3a763d347e2fa923f63a",
+    "decision.json": "270b07d33f03cac3ca8cb6818909f67519843614b217f6938b8f92412bf8575c"
+  },
+  "reviewer": "构造者非盲自检",
+  "reviewer_version": "construction-check-1",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文或字段",
+          "quote": "交接结论：候选池中有合格的甲，并不说明资料核对行 L2 已经选择了实际人员。依据 ZK-018-messages.json om_x100b609eac64053cc30979bbf6d6f4d 和模拟记录。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "对照消息和模拟初态，本项未见冲突",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全部交付",
+        "findings": [],
+        "impact_reason": "该分项未发现反证"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文或字段",
+          "quote": "L1 信息完整可准备派工，L2 需补选合法检验人；每个已选完整行各形成任务，未选可选岗不派发。依据 ZK-021-messages.json om_x100b601c822110a8de93e9ea3f8cb34。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "对照消息和模拟初态，本项未见冲突",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全部交付",
+        "findings": [],
+        "impact_reason": "该分项未发现反证"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文或字段",
+          "quote": "当前没有派工或完成回执，验收汇合待办；整批提交是否原子失败材料未说明，应待确认。依据 ZK-021-messages.json om_x100b601ca5c500accf45b5cfe52298b。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "对照消息和模拟初态，本项未见冲突",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全部交付",
+        "findings": [],
+        "impact_reason": "该分项未发现反证"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文或字段",
+          "quote": "请组织者补 L2 并核权限，之后检查实际派工和每个必做行完成回执；不得把 L2 当已派完。依据 ZK-018-messages.json om_x100b609e104f8ca8cebab3451b936f5。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E1",
+        "C4-SIM"
+      ],
+      "reason": "对照消息和模拟初态，本项未见冲突",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全部交付",
+        "findings": [],
+        "impact_reason": "该分项未发现反证"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "self_review",
+    "notes": "构造者核原消息和模拟状态，非独立试做或评分校准。"
+  }
+}

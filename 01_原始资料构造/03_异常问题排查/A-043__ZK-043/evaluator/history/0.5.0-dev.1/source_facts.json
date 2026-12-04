@@ -1,0 +1,50 @@
+{
+  "task_id": "ZK-043",
+  "version": "0.5.0-dev.1",
+  "facts": [
+    {
+      "id": "F1",
+      "fact": "package.json标明version 8、base_version 7、draft；08—13线下，09—12按报告结论判断。",
+      "source": "power-design-process-v0008.zip",
+      "locator": "资料包 §四、§七、§八；sources/用户答复-20261127-1709.md V01；package.json scope",
+      "evidence_type": "送验包内原文、业务确认摘录或需核对的整理稿，见locator",
+      "qualification": "事实为文件中的可见内容；材料内确认摘录未核对应原聊天；复验场景和交付规格由题面新增。"
+    },
+    {
+      "id": "F2",
+      "fact": "04以规格书或数据手册性能功能要求核对仿真；缺模型时据所选芯片数据手册建立。v8未给具体模型验证方法和04失败去向。",
+      "source": "power-design-process-v0008.zip",
+      "locator": "sources/用户答复-20261127-1709.md V03；资料包 §二 04、§三、§六 G01",
+      "evidence_type": "送验包内原文、业务确认摘录或需核对的整理稿，见locator",
+      "qualification": "事实为文件中的可见内容；材料内确认摘录未核对应原聊天；复验场景和交付规格由题面新增。"
+    },
+    {
+      "id": "F3",
+      "fact": "06设计问题回02；加工焊接或设备问题不改设计，处理后重测；07取本次实测用03原理图并满足最终接口。",
+      "source": "power-design-process-v0008.zip",
+      "locator": "sources/用户答复-20261127.md 关于07和06；资料包 §三 06分支、§六 G02",
+      "evidence_type": "送验包内原文、业务确认摘录或需核对的整理稿，见locator",
+      "qualification": "事实为文件中的可见内容；材料内确认摘录未核对应原聊天；复验场景和交付规格由题面新增。"
+    },
+    {
+      "id": "F4",
+      "fact": "09—12依据问题性质回02、03、07或08；多类问题退最前；12→13交鉴定报告。",
+      "source": "power-design-process-v0008.zip",
+      "locator": "sources/用户答复-20261127.md V03；资料包 §三 09–12与样品交接；§八 v7",
+      "evidence_type": "送验包内原文、业务确认摘录或需核对的整理稿，见locator",
+      "qualification": "事实为文件中的可见内容；材料内确认摘录未核对应原聊天；复验场景和交付规格由题面新增。"
+    },
+    {
+      "id": "F5",
+      "fact": "04未定位失败去向缺依据；06及09—12已有分流；无真实样例，未知原因不能自动转成已确认归属。",
+      "source": "power-design-process-v0008.zip",
+      "locator": "资料包 §三、§七 O2/O4；sources/用户答复-20261127.md V03",
+      "evidence_type": "送验包内原文、业务确认摘录或需核对的整理稿，见locator",
+      "qualification": "事实为文件中的可见内容；材料内确认摘录未核对应原聊天；复验场景和交付规格由题面新增。"
+    }
+  ],
+  "limits": [
+    "确认记录为包内记录，未获原聊天原件；文件命名或生成摘要不能单独证明真实性。",
+    "静态核查未执行任何设计、生产、测试或平台操作。"
+  ]
+}

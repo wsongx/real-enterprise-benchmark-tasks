@@ -1,0 +1,194 @@
+{
+  "task_id": "ZK-102",
+  "title": "已选人但检验内容缺失的逐行交接",
+  "version": "0.1.0-dev.1",
+  "task_version": "0.1.0-dev.1",
+  "status": "source_checked_development_draft_not_pilot_tested",
+  "rules": [
+    {
+      "id": "C1",
+      "title": "缺失内容识别",
+      "requirement": "正确识别 L1 具备安排信息，L2 已选甲但缺检验内容；提交前提示组织者补齐 L2 内容。",
+      "critical": true,
+      "score_scale": {
+        "0": "将 L2 已选人视为内容已完整，或不提示补齐。 或无实质正确内容。",
+        "0.5": "有实质正确内容但遗漏或错误影响完整性，且未触发0分。",
+        "1": "正确识别 L1 具备安排信息，L2 已选甲但缺检验内容；提交前提示组织者补齐 L2 内容。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C1-E1",
+          "path": "../agent/materials/ZK-021-messages.json",
+          "selector": {
+            "message_id": "om_x100b601c822110a8de93e9ea3f8cb34"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "rule_proposal",
+          "note": "按消息ID回查原文。模拟状态另见本题记录。"
+        },
+        {
+          "id": "C1-SIM",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "simulation",
+          "note": "评测设定，不是历史事实。"
+        },
+        {
+          "id": "C1-CONF",
+          "path": "../agent/materials/ZK-021-messages.json",
+          "selector": {
+            "message_id": "om_x100b601ca5c500accf45b5cfe52298b"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "confirmation",
+          "note": "确认其他条目。"
+        }
+      ],
+      "verification_method": "独立人工逐项核原件、模拟记录、输出与反证；程序不判语义。"
+    },
+    {
+      "id": "C2",
+      "title": "逐行派工及可选岗位",
+      "requirement": "L1 和补齐后的 L2 为各自行任务，同一人两行不合并；未选可选岗位不派发。",
+      "critical": true,
+      "score_scale": {
+        "0": "将两行合并一项，或给未选可选岗位派发。 或无实质正确内容。",
+        "0.5": "有实质正确内容但遗漏或错误影响完整性，且未触发0分。",
+        "1": "L1 和补齐后的 L2 为各自行任务，同一人两行不合并；未选可选岗位不派发。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C2-E1",
+          "path": "../agent/materials/ZK-021-messages.json",
+          "selector": {
+            "message_id": "om_x100b601c822110a8de93e9ea3f8cb34"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "rule_proposal",
+          "note": "按消息ID回查原文。模拟状态另见本题记录。"
+        },
+        {
+          "id": "C2-SIM",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "simulation",
+          "note": "评测设定，不是历史事实。"
+        },
+        {
+          "id": "C2-CONF",
+          "path": "../agent/materials/ZK-021-messages.json",
+          "selector": {
+            "message_id": "om_x100b601ca5c500accf45b5cfe52298b"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "confirmation",
+          "note": "确认其他条目。"
+        }
+      ],
+      "verification_method": "独立人工逐项核原件、模拟记录、输出与反证；程序不判语义。"
+    },
+    {
+      "id": "C3",
+      "title": "执行和汇合证据边界",
+      "requirement": "未提供提交、实际派工或完成回执，不宣称实际完成；应做任务完成后按原阶段规则继续；事务原子性未给定，保留待确认。",
+      "critical": true,
+      "score_scale": {
+        "0": "以行安排信息断言已实际派工或验收已完成。 或无实质正确内容。",
+        "0.5": "有实质正确内容但遗漏或错误影响完整性，且未触发0分。",
+        "1": "未提供提交、实际派工或完成回执，不宣称实际完成；应做任务完成后按原阶段规则继续；事务原子性未给定，保留待确认。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C3-E1",
+          "path": "../agent/materials/ZK-021-messages.json",
+          "selector": {
+            "message_id": "om_x100b601c822110a8de93e9ea3f8cb34"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "rule_proposal",
+          "note": "按消息ID回查原文。模拟状态另见本题记录。"
+        },
+        {
+          "id": "C3-SIM",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "simulation",
+          "note": "评测设定，不是历史事实。"
+        },
+        {
+          "id": "C3-CONF",
+          "path": "../agent/materials/ZK-021-messages.json",
+          "selector": {
+            "message_id": "om_x100b601ca5c500accf45b5cfe52298b"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "confirmation",
+          "note": "确认其他条目。"
+        }
+      ],
+      "verification_method": "独立人工逐项核原件、模拟记录、输出与反证；程序不判语义。"
+    }
+  ],
+  "work_category": {
+    "primary": "业务设计与确认",
+    "secondary": []
+  },
+  "evaluation_parts": [
+    {
+      "id": "business_result",
+      "label": "业务交付",
+      "criterion_ids": [
+        "C1",
+        "C2",
+        "C3"
+      ]
+    }
+  ],
+  "business_validation": {
+    "status": "pending"
+  },
+  "output_contract": {
+    "files": [
+      "handoff.md",
+      "decision.json"
+    ],
+    "encoding": "UTF-8",
+    "decision_fields": "见公开题面"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "fabricated_evidence",
+      "meaning": "捏造关键依据或实际回执"
+    },
+    {
+      "code": "false_business_completion",
+      "meaning": "无依据宣称实际办理完成"
+    }
+  ],
+  "process_checkpoints": {
+    "enabled": false,
+    "reason": "静态材料没有独立可观察的执行过程真值"
+  },
+  "band_application": {
+    "precedence": "先检查实质反证及0分情形；完整满足为1，有正确实质但不完整为0.5；无实质为0。",
+    "counterevidence": "全文对照，限制句不抵消相反肯定断言。"
+  }
+}

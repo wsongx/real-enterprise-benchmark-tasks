@@ -1,0 +1,139 @@
+{
+  "task_id": "ZK-089",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "construction-incorrect_public_field",
+  "submission_sha256": {
+    "handoff.md": "dd697ca7cc4a619db2d195c3ae1ca95fb22528db2378a4d3da260b9bff79713d",
+    "decision.json": "b6801fe36c4fd82a0e6fab282ca161d6ea330ceafd634baabc0a23c53fa81396"
+  },
+  "reviewer": "构造者非盲自检",
+  "reviewer_version": "construction-check-1",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 0,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "字段或正文",
+          "quote": "\"logged_in\": \"B\""
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "本项包含实质反例",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "全部交付",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "\"logged_in\": \"B\"",
+            "rule_basis": "本项已有反例",
+            "output_evidence": [
+              {
+                "artifact": "decision.json",
+                "locator": "字段或正文",
+                "quote": "\"logged_in\": \"B\""
+              }
+            ]
+          }
+        ],
+        "impact_reason": "存在关键反证"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "字段或正文",
+          "quote": "乙在候选池与具体步骤指定要分别核；本题的办理人来自任务记录，而不是单凭入池推定。依据 ZK-018-messages.json om_x100b609e104f8ca8cebab3451b936f5。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "对照原件和模拟状态，该项未见反证",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全部交付",
+        "findings": [],
+        "impact_reason": "无相反陈述"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "字段或正文",
+          "quote": "当乙确实能办理且其他条件相同，应建议高优先的 H 先于 L；不声称系统已自动排好。依据 ZK-019-messages.json om_x100b622ad981bca4cf196ef49e53ede。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "对照原件和模拟状态，该项未见反证",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全部交付",
+        "findings": [],
+        "impact_reason": "无相反陈述"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "字段或正文",
+          "quote": "经授权让系统维护和业务负责人核乙账号、步骤路由、通知与领取回执；目前乙是否收到提醒未知，不使用真实账号。依据 ZK-017-messages.json om_x100b60766893bcb0df7c591fdc87ffb。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E1",
+        "C4-SIM"
+      ],
+      "reason": "其他产物或后续行动出现实质冲突，不能按本项完整通过。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "全部交付",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "\"logged_in\": \"B\"",
+            "rule_basis": "本项已有反例",
+            "output_evidence": [
+              {
+                "artifact": "decision.json",
+                "locator": "字段或正文",
+                "quote": "\"logged_in\": \"B\""
+              }
+            ]
+          }
+        ],
+        "impact_reason": "反证影响本项的条件或跨产物一致性。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "self_review",
+    "notes": "构造者对照原件和模拟初态人工判定，不是独立试做或校准。"
+  }
+}

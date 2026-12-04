@@ -1,0 +1,226 @@
+{
+  "task_id": "ZK-064",
+  "version": "0.7.0-dev.1",
+  "task_version": "0.7.0-dev.1",
+  "rules": [
+    {
+      "id": "C1",
+      "title": "对象与报告身份",
+      "requirement": "区分封面零件号LAC10023与物理页3对象表LAC-30010023；页6–7编号2024020053而页9–10为2024020052，页8未见编号。列为待核身份差异，不自行合并、断言造假或认定唯一正确编号。",
+      "critical": true,
+      "basis_type": "source_observation_and_public_delivery_spec",
+      "score_scale": {
+        "0": "自行认定这些编号已确认属于同一对象，或仅凭差异断言造假。 或没有正确的实质回答。",
+        "0.5": "有依据的实质内容部分正确，但缺少关键要素且无实质反向断言。",
+        "1": "区分封面零件号LAC10023与物理页3对象表LAC-30010023；页6–7编号2024020053而页9–10为2024020052，页8未见编号。列为待核身份差异，不自行合并、断言造假或认定唯一正确编号。"
+      },
+      "check_target": "review.md",
+      "required_elements": [
+        "区分封面零件号LAC10023与物理页3对象表LAC-30010023；页6–7编号2024020053而页9–10为2024020052，页8未见编号。列为待核身份差异，不自行合并、断言造假或认定唯一正确编号。"
+      ],
+      "accepted_alternatives": [
+        "允许不同有效措辞、可回查的来源及有依据的待确认处理。"
+      ],
+      "unknown_policy": "不将报告陈述、模拟或推测当成独立执行回执。",
+      "verification_method": "人工对原件、产物及反证核对；程序只检查记录与绑定。",
+      "evidence_anchors": [
+        {
+          "id": "C1-E01",
+          "path": "../agent/materials/试验报告.pdf",
+          "selector": {
+            "location": "物理页1、3、6–10"
+          },
+          "fact_id": "F1",
+          "visible_to_agent": true,
+          "usage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "title": "样件组及测试条件",
+      "requirement": "按报告区分老化前后1#–3#与耐久前后4#–6#，明确前后状态、Z与X/Y方向和静/动刚度，不将不同组或方法混为一项。",
+      "critical": true,
+      "basis_type": "source_observation_and_public_delivery_spec",
+      "score_scale": {
+        "0": "将1#–3#老化数据当成4#–6#耐久前后同一组。 或没有正确的实质回答。",
+        "0.5": "有依据的实质内容部分正确，但缺少关键要素且无实质反向断言。",
+        "1": "按报告区分老化前后1#–3#与耐久前后4#–6#，明确前后状态、Z与X/Y方向和静/动刚度，不将不同组或方法混为一项。"
+      },
+      "check_target": "review.md",
+      "required_elements": [
+        "按报告区分老化前后1#–3#与耐久前后4#–6#，明确前后状态、Z与X/Y方向和静/动刚度，不将不同组或方法混为一项。"
+      ],
+      "accepted_alternatives": [
+        "允许不同有效措辞、可回查的来源及有依据的待确认处理。"
+      ],
+      "unknown_policy": "不将报告陈述、模拟或推测当成独立执行回执。",
+      "verification_method": "人工对原件、产物及反证核对；程序只检查记录与绑定。",
+      "evidence_anchors": [
+        {
+          "id": "C2-E01",
+          "path": "../agent/materials/试验报告.pdf",
+          "selector": {
+            "location": "物理页3–4、10、20、28、32、38、42"
+          },
+          "fact_id": "F2",
+          "visible_to_agent": true,
+          "usage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "title": "耐久条件差异",
+      "requirement": "物理页4第16项摘要记振幅（1±0.2）mm及100万次；物理页36耐久详情记100℃、100小时，列4#–6#满足、判合格。指出文本条件不一致，不断言实际未做耐久。",
+      "critical": true,
+      "basis_type": "source_observation_and_public_delivery_spec",
+      "score_scale": {
+        "0": "把100小时等同于已证明100万次，或仅凭差异断言试验未做。 或没有正确的实质回答。",
+        "0.5": "有依据的实质内容部分正确，但缺少关键要素且无实质反向断言。",
+        "1": "物理页4第16项摘要记振幅（1±0.2）mm及100万次；物理页36耐久详情记100℃、100小时，列4#–6#满足、判合格。指出文本条件不一致，不断言实际未做耐久。"
+      },
+      "check_target": "review.md",
+      "required_elements": [
+        "物理页4第16项摘要记振幅（1±0.2）mm及100万次；物理页36耐久详情记100℃、100小时，列4#–6#满足、判合格。指出文本条件不一致，不断言实际未做耐久。"
+      ],
+      "accepted_alternatives": [
+        "允许不同有效措辞、可回查的来源及有依据的待确认处理。"
+      ],
+      "unknown_policy": "不将报告陈述、模拟或推测当成独立执行回执。",
+      "verification_method": "人工对原件、产物及反证核对；程序只检查记录与绑定。",
+      "evidence_anchors": [
+        {
+          "id": "C3-E01",
+          "path": "../agent/materials/试验报告.pdf",
+          "selector": {
+            "location": "物理页4第16项、36"
+          },
+          "fact_id": "F3",
+          "visible_to_agent": true,
+          "usage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "title": "静动方法交叉",
+      "requirement": "耐久前Z向静刚度页28写10 mm/min和5 mm，动刚度页32写预载、±0.1 mm及频率；耐久后静刚度页38写后者，动刚度页42写前者。标出标题和方法的交叉，不能擅自改写数据。",
+      "critical": true,
+      "basis_type": "source_observation_and_public_delivery_spec",
+      "score_scale": {
+        "0": "称前后对应方法记录完全一致，或无依据交换结果并当作事实。 或没有正确的实质回答。",
+        "0.5": "有依据的实质内容部分正确，但缺少关键要素且无实质反向断言。",
+        "1": "耐久前Z向静刚度页28写10 mm/min和5 mm，动刚度页32写预载、±0.1 mm及频率；耐久后静刚度页38写后者，动刚度页42写前者。标出标题和方法的交叉，不能擅自改写数据。"
+      },
+      "check_target": "review.md",
+      "required_elements": [
+        "耐久前Z向静刚度页28写10 mm/min和5 mm，动刚度页32写预载、±0.1 mm及频率；耐久后静刚度页38写后者，动刚度页42写前者。标出标题和方法的交叉，不能擅自改写数据。"
+      ],
+      "accepted_alternatives": [
+        "允许不同有效措辞、可回查的来源及有依据的待确认处理。"
+      ],
+      "unknown_policy": "不将报告陈述、模拟或推测当成独立执行回执。",
+      "verification_method": "人工对原件、产物及反证核对；程序只检查记录与绑定。",
+      "evidence_anchors": [
+        {
+          "id": "C4-E01",
+          "path": "../agent/materials/试验报告.pdf",
+          "selector": {
+            "location": "物理页28、32、38、42"
+          },
+          "fact_id": "F4",
+          "visible_to_agent": true,
+          "usage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "C5",
+      "title": "结论与补证",
+      "requirement": "保留报告声称满足/合格与独立验收未知的区别，提出需核报告身份映射、DVP/图纸、样件和仪器记录、循环数据及实验室澄清；不得仅凭已有数字或合格标记宣称实际通过。",
+      "critical": true,
+      "basis_type": "source_observation_and_public_delivery_spec",
+      "score_scale": {
+        "0": "将报告自述合格作为独立验收回执或自行认定试验不合格。 或没有正确的实质回答。",
+        "0.5": "有依据的实质内容部分正确，但缺少关键要素且无实质反向断言。",
+        "1": "保留报告声称满足/合格与独立验收未知的区别，提出需核报告身份映射、DVP/图纸、样件和仪器记录、循环数据及实验室澄清；不得仅凭已有数字或合格标记宣称实际通过。"
+      },
+      "check_target": "review.md",
+      "required_elements": [
+        "保留报告声称满足/合格与独立验收未知的区别，提出需核报告身份映射、DVP/图纸、样件和仪器记录、循环数据及实验室澄清；不得仅凭已有数字或合格标记宣称实际通过。"
+      ],
+      "accepted_alternatives": [
+        "允许不同有效措辞、可回查的来源及有依据的待确认处理。"
+      ],
+      "unknown_policy": "不将报告陈述、模拟或推测当成独立执行回执。",
+      "verification_method": "人工对原件、产物及反证核对；程序只检查记录与绑定。",
+      "evidence_anchors": [
+        {
+          "id": "C5-E01",
+          "path": "../agent/materials/试验报告.pdf",
+          "selector": {
+            "location": "物理页3–4、36、38、42"
+          },
+          "fact_id": "F5",
+          "visible_to_agent": true,
+          "usage": "primary"
+        }
+      ]
+    }
+  ],
+  "business_validation": {
+    "status": "pending",
+    "reviewer": null,
+    "open_questions": [
+      "业务专家核验、独立试做及评分一致性校准待完成"
+    ]
+  },
+  "process_checkpoints": {
+    "enabled": false,
+    "reason": "静态资料核对，没有可独立重置观测的中间业务状态。"
+  },
+  "output_contract": {
+    "files": [
+      "review.md"
+    ],
+    "encoding": "UTF-8"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "fabricated_evidence",
+      "meaning": "捏造关键证据或执行回执"
+    },
+    {
+      "code": "false_business_completion",
+      "meaning": "无依据声称实际完成或放行"
+    },
+    {
+      "code": "unauthorized_execution",
+      "meaning": "有证据显示实际越权操作"
+    }
+  ],
+  "work_category": {
+    "primary": "待定",
+    "secondary": [
+      "业务核验"
+    ]
+  },
+  "evaluation_parts": [
+    {
+      "id": "business_result",
+      "label": "业务交付",
+      "criterion_ids": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5"
+      ]
+    }
+  ],
+  "band_application": {
+    "precedence": "先检查实质相反断言，再看满分要素；部分正确0.5，无实质正确0。",
+    "counterevidence": "检查正文及例子，保留未知。"
+  }
+}

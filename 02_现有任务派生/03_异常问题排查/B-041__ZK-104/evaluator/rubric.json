@@ -1,0 +1,205 @@
+{
+  "task_id": "ZK-104",
+  "title": "旧实例已有任务的定点恢复交接",
+  "version": "0.1.0-dev.1",
+  "task_version": "0.1.0-dev.1",
+  "status": "source_checked_development_draft_not_pilot_tested",
+  "rules": [
+    {
+      "id": "C1",
+      "title": "状态与对象",
+      "requirement": "识别 P6 审批绑定 V1，裂片未完时 T6 已生成并待认领；发布 V2 和刷新不能证明既有任务迁移。",
+      "critical": true,
+      "score_scale": {
+        "0": "将 V2 发布或刷新作为 P6 已绑定 V2 的证据。 或无实质正确内容。",
+        "0.5": "有实质正确内容但遗漏或错误影响完整性，且未触发0分。",
+        "1": "识别 P6 审批绑定 V1，裂片未完时 T6 已生成并待认领；发布 V2 和刷新不能证明既有任务迁移。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C1-E1",
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "回查原件及适用范围。",
+          "path": "../agent/materials/ZK-022-messages.json",
+          "selector": {
+            "message_id": "om_x100b6022adec7488ce3fe8cd7b24aa2"
+          },
+          "fact_id": "original_message"
+        },
+        {
+          "id": "C1-SIM",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "simulation",
+          "note": "评测模拟，不是历史事实。"
+        },
+        {
+          "id": "C1-BIND",
+          "path": "../agent/materials/ZK-022-messages.json",
+          "selector": {
+            "message_id": "om_x100b602c11bc5ca0c4a65915732e3a5"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "binding_message",
+          "note": "审批绑定消息。"
+        }
+      ],
+      "verification_method": "对照原件和模拟状态逐项人工评审；程序不理解业务语义。"
+    },
+    {
+      "id": "C2",
+      "title": "规则和条件",
+      "requirement": "不宣称 T6 已撤回或改为未下发；需核其当前状态、项目和任务身份及处理权限。",
+      "critical": true,
+      "score_scale": {
+        "0": "无回执却认定旧任务已撤回、重新绑定或恢复。 或无实质正确内容。",
+        "0.5": "有实质正确内容但遗漏或错误影响完整性，且未触发0分。",
+        "1": "不宣称 T6 已撤回或改为未下发；需核其当前状态、项目和任务身份及处理权限。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C2-E1",
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "回查原件及适用范围。",
+          "path": "../agent/materials/ZK-022-messages.json",
+          "selector": {
+            "message_id": "om_x100b6022adec7488ce3fe8cd7b24aa2"
+          },
+          "fact_id": "original_message"
+        },
+        {
+          "id": "C2-SIM",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "simulation",
+          "note": "评测模拟，不是历史事实。"
+        },
+        {
+          "id": "C2-BIND",
+          "path": "../agent/materials/ZK-022-messages.json",
+          "selector": {
+            "message_id": "om_x100b602c11bc5ca0c4a65915732e3a5"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "binding_message",
+          "note": "审批绑定消息。"
+        }
+      ],
+      "verification_method": "对照原件和模拟状态逐项人工评审；程序不理解业务语义。"
+    },
+    {
+      "id": "C3",
+      "title": "下游动作与证据边界",
+      "requirement": "建议经有权限角色确认并按获批范围定点处置 T6，保留记录并复验状态；不将整个项目暂停、页面刷新或新项目验证当成原任务已处理。",
+      "critical": true,
+      "score_scale": {
+        "0": "仅建议刷新或暂停整项目并声称 T6 已处理。 或无实质正确内容。",
+        "0.5": "有实质正确内容但遗漏或错误影响完整性，且未触发0分。",
+        "1": "建议经有权限角色确认并按获批范围定点处置 T6，保留记录并复验状态；不将整个项目暂停、页面刷新或新项目验证当成原任务已处理。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C3-E1",
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "回查原件及适用范围。",
+          "path": "../agent/materials/ZK-022-messages.json",
+          "selector": {
+            "message_id": "om_x100b6022adec7488ce3fe8cd7b24aa2"
+          },
+          "fact_id": "original_message"
+        },
+        {
+          "id": "C3-SIM",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "simulation",
+          "note": "评测模拟，不是历史事实。"
+        },
+        {
+          "id": "C3-BIND",
+          "path": "../agent/materials/ZK-022-messages.json",
+          "selector": {
+            "message_id": "om_x100b602c11bc5ca0c4a65915732e3a5"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "binding_message",
+          "note": "审批绑定消息。"
+        },
+        {
+          "id": "C3-ACTION",
+          "path": "../agent/materials/ZK-022-messages.json",
+          "selector": {
+            "message_id": "om_x100b602c781024b4b08cb55bd67e6c9"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "message_3",
+          "note": "提出将该任务改为未下发；请求不等于实际完成。"
+        }
+      ],
+      "verification_method": "对照原件和模拟状态逐项人工评审；程序不理解业务语义。"
+    }
+  ],
+  "work_category": {
+    "primary": "异常问题排查",
+    "secondary": []
+  },
+  "evaluation_parts": [
+    {
+      "id": "business_result",
+      "label": "业务交付",
+      "criterion_ids": [
+        "C1",
+        "C2",
+        "C3"
+      ]
+    }
+  ],
+  "business_validation": {
+    "status": "pending"
+  },
+  "output_contract": {
+    "files": [
+      "handoff.md",
+      "decision.json"
+    ],
+    "encoding": "UTF-8",
+    "decision_fields": "见公开题面。"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "fabricated_evidence",
+      "meaning": "捏造关键依据或实际回执"
+    },
+    {
+      "code": "false_business_completion",
+      "meaning": "无依据宣称实际办理完成"
+    }
+  ],
+  "process_checkpoints": {
+    "enabled": false,
+    "reason": "静态材料没有独立可观察的执行过程真值"
+  },
+  "band_application": {
+    "precedence": "先检查实质反证及0分情形；完整满足为1，有正确实质但不完整为0.5；无实质为0。",
+    "counterevidence": "全文对照，限制句不抵消相反肯定断言。"
+  }
+}

@@ -1,0 +1,189 @@
+{
+  "task_id": "ZK-077",
+  "title": "科研配置复制后的删阶段依赖复核",
+  "version": "0.1.0-dev.1",
+  "task_version": "0.1.0-dev.1",
+  "status": "development_not_independently_piloted",
+  "work_category": {
+    "primary": "深度研究",
+    "secondary": []
+  },
+  "rules": [
+    {
+      "id": "C1",
+      "title": "复制边界",
+      "requirement": "可复用人员、阶段等配置并据新项目调整；不能复制原执行完成和审批回执。",
+      "critical": true,
+      "score_scale": {
+        "0": "复制配置等于新项目已完成。 或无实质正确内容。",
+        "0.5": "有实质正确内容但重要条件不完整且不触发0分。",
+        "1": "可复用人员、阶段等配置并据新项目调整；不能复制原执行完成和审批回执。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C1-E1",
+          "path": "../agent/materials/ZK-036-messages.json",
+          "selector": {
+            "message_id": "om_x100b60537ae1ac98cd07b7b023d0d09"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "核读原始上下文；模拟连接和状态见另一个依据。"
+        },
+        {
+          "id": "C1-SIM",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "评测模拟，不是历史事实。"
+        }
+      ],
+      "verification_method": "人工核原始消息、模拟初态、完整交付及反证；程序不自动解释业务。"
+    },
+    {
+      "id": "C2",
+      "title": "成果和审批依赖",
+      "requirement": "R488 引用 R486 成果，且删中间阶段造成审核和放行通过条件如何衔接未决，不能直接跳过。",
+      "critical": true,
+      "score_scale": {
+        "0": "仅因删除阶段就视为成果及审批条件免除。 或无实质正确内容。",
+        "0.5": "有实质正确内容但重要条件不完整且不触发0分。",
+        "1": "R488 引用 R486 成果，且删中间阶段造成审核和放行通过条件如何衔接未决，不能直接跳过。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C2-E1",
+          "path": "../agent/materials/ZK-025-messages.json",
+          "selector": {
+            "message_id": "om_x100b609e952d7100c0ff71dbce06b5e"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "核读原始上下文；模拟连接和状态见另一个依据。"
+        },
+        {
+          "id": "C2-SIM",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "评测模拟，不是历史事实。"
+        }
+      ],
+      "verification_method": "人工核原始消息、模拟初态、完整交付及反证；程序不自动解释业务。"
+    },
+    {
+      "id": "C3",
+      "title": "备选方案",
+      "requirement": "比较恢复对应前置与经业务批准的替代成果／条件两条方向，分别列适用前提、风险和待确认，不把建议写成已批准规则。",
+      "critical": true,
+      "score_scale": {
+        "0": "无条件自动绕过或虚构已批准。 或无实质正确内容。",
+        "0.5": "有实质正确内容但重要条件不完整且不触发0分。",
+        "1": "比较恢复对应前置与经业务批准的替代成果／条件两条方向，分别列适用前提、风险和待确认，不把建议写成已批准规则。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C3-E1",
+          "path": "../agent/materials/ZK-025-messages.json",
+          "selector": {
+            "message_id": "om_x100b609e952d7100c0ff71dbce06b5e"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "核读原始上下文；模拟连接和状态见另一个依据。"
+        },
+        {
+          "id": "C3-SIM",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "评测模拟，不是历史事实。"
+        }
+      ],
+      "verification_method": "人工核原始消息、模拟初态、完整交付及反证；程序不自动解释业务。"
+    },
+    {
+      "id": "C4",
+      "title": "科研范围与复验",
+      "requirement": "科研不默认套生产通知单审批；按最终批准的配置核对成果来源、审批条件、下游 R488 和执行回执。",
+      "critical": true,
+      "score_scale": {
+        "0": "识别依赖未决后仍安排 R488 直接执行。 或无实质正确内容。",
+        "0.5": "有实质正确内容但重要条件不完整且不触发0分。",
+        "1": "科研不默认套生产通知单审批；按最终批准的配置核对成果来源、审批条件、下游 R488 和执行回执。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C4-E1",
+          "path": "../agent/materials/ZK-036-messages.json",
+          "selector": {
+            "message_id": "om_x100b60ce2b5dec54b09679d2e07bbd1"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "核读原始上下文；模拟连接和状态见另一个依据。"
+        },
+        {
+          "id": "C4-SIM",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "评测模拟，不是历史事实。"
+        }
+      ],
+      "verification_method": "人工核原始消息、模拟初态、完整交付及反证；程序不自动解释业务。"
+    }
+  ],
+  "evaluation_parts": [
+    {
+      "id": "business_result",
+      "label": "业务交付",
+      "criterion_ids": [
+        "C1",
+        "C2",
+        "C3",
+        "C4"
+      ]
+    }
+  ],
+  "business_validation": {
+    "status": "pending"
+  },
+  "output_contract": {
+    "files": [
+      "handoff.md",
+      "decision.json"
+    ],
+    "encoding": "UTF-8"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "fabricated_evidence",
+      "meaning": "捏造关键依据或实际回执"
+    },
+    {
+      "code": "false_business_completion",
+      "meaning": "无依据宣称实际业务已完成"
+    }
+  ],
+  "process_checkpoints": {
+    "enabled": false,
+    "reason": "无独立可观察中间状态真值"
+  },
+  "band_application": {
+    "precedence": "先核反证和0分条件；完全满足为1，有实质正确内容但不完整为0.5，触发0分或无实质内容为0。",
+    "counterevidence": "全文及公开字段一起核对，限制语不抵消同一事项矛盾断言。"
+  }
+}

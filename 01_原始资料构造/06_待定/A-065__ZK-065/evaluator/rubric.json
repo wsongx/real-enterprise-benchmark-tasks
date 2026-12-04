@@ -1,0 +1,226 @@
+{
+  "task_id": "ZK-065",
+  "version": "0.7.0-dev.1",
+  "task_version": "0.7.0-dev.1",
+  "rules": [
+    {
+      "id": "C1",
+      "title": "对象与行范围",
+      "requirement": "识别16、17、65行是不同的业务失效条目，106行业务输入为空但有向下填充公式；工作表最大行数不等于真实条目数。",
+      "critical": true,
+      "basis_type": "source_observation_and_public_delivery_spec",
+      "score_scale": {
+        "0": "把第106行缓存0认作一个已消除的实际风险。 或没有正确的实质回答。",
+        "0.5": "有依据的实质内容部分正确，但缺少关键要素且无实质反向断言。",
+        "1": "识别16、17、65行是不同的业务失效条目，106行业务输入为空但有向下填充公式；工作表最大行数不等于真实条目数。"
+      },
+      "check_target": "review.md",
+      "required_elements": [
+        "识别16、17、65行是不同的业务失效条目，106行业务输入为空但有向下填充公式；工作表最大行数不等于真实条目数。"
+      ],
+      "accepted_alternatives": [
+        "允许不同有效措辞、可回查的来源及有依据的待确认处理。"
+      ],
+      "unknown_policy": "不将报告陈述、模拟或推测当成独立执行回执。",
+      "verification_method": "人工对原件、产物及反证核对；程序只检查记录与绑定。",
+      "evidence_anchors": [
+        {
+          "id": "C1-E01",
+          "path": "../agent/materials/PFMEA.xlsx",
+          "selector": {
+            "location": "PFMEA!B16:Z17、B65:Z65、B106:Z106"
+          },
+          "fact_id": "F1",
+          "visible_to_agent": true,
+          "usage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "title": "原始风险数值",
+      "requirement": "第16行S=9、O=1、D=5，AA公式相乘保存45；第17行S=8、O=2、D=5，AA保存80；第65行S=7、O=3、D=3，AA保存63。标识这些是原始输入与缓存，非现场试验结论。",
+      "critical": true,
+      "basis_type": "source_observation_and_public_delivery_spec",
+      "score_scale": {
+        "0": "把65行算为0，或将45、80、63写成改善后风险。 或没有正确的实质回答。",
+        "0.5": "有依据的实质内容部分正确，但缺少关键要素且无实质反向断言。",
+        "1": "第16行S=9、O=1、D=5，AA公式相乘保存45；第17行S=8、O=2、D=5，AA保存80；第65行S=7、O=3、D=3，AA保存63。标识这些是原始输入与缓存，非现场试验结论。"
+      },
+      "check_target": "review.md",
+      "required_elements": [
+        "第16行S=9、O=1、D=5，AA公式相乘保存45；第17行S=8、O=2、D=5，AA保存80；第65行S=7、O=3、D=3，AA保存63。标识这些是原始输入与缓存，非现场试验结论。"
+      ],
+      "accepted_alternatives": [
+        "允许不同有效措辞、可回查的来源及有依据的待确认处理。"
+      ],
+      "unknown_policy": "不将报告陈述、模拟或推测当成独立执行回执。",
+      "verification_method": "人工对原件、产物及反证核对；程序只检查记录与绑定。",
+      "evidence_anchors": [
+        {
+          "id": "C2-E01",
+          "path": "../agent/materials/PFMEA.xlsx",
+          "selector": {
+            "location": "PFMEA!T16:AB17、T65:AB65"
+          },
+          "fact_id": "F2",
+          "visible_to_agent": true,
+          "usage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "title": "矩阵而非单一分数",
+      "requirement": "AB公式按严重度分支再用发生度和探测度查风险表；16行为L、17行为M、65行为L（保存值），对照 Risk Limiting Sheet 的相应行列。不能仅由RPN大小确定所有优先级或当作现场审批。",
+      "critical": true,
+      "basis_type": "source_observation_and_public_delivery_spec",
+      "score_scale": {
+        "0": "声称AB只由AA数值排序计算，或把17行M写成L。 或没有正确的实质回答。",
+        "0.5": "有依据的实质内容部分正确，但缺少关键要素且无实质反向断言。",
+        "1": "AB公式按严重度分支再用发生度和探测度查风险表；16行为L、17行为M、65行为L（保存值），对照 Risk Limiting Sheet 的相应行列。不能仅由RPN大小确定所有优先级或当作现场审批。"
+      },
+      "check_target": "review.md",
+      "required_elements": [
+        "AB公式按严重度分支再用发生度和探测度查风险表；16行为L、17行为M、65行为L（保存值），对照 Risk Limiting Sheet 的相应行列。不能仅由RPN大小确定所有优先级或当作现场审批。"
+      ],
+      "accepted_alternatives": [
+        "允许不同有效措辞、可回查的来源及有依据的待确认处理。"
+      ],
+      "unknown_policy": "不将报告陈述、模拟或推测当成独立执行回执。",
+      "verification_method": "人工对原件、产物及反证核对；程序只检查记录与绑定。",
+      "evidence_anchors": [
+        {
+          "id": "C3-E01",
+          "path": "../agent/materials/PFMEA.xlsx",
+          "selector": {
+            "location": "PFMEA!AB16:AB17、AB65；Risk Limiting Sheet!C7:M16、P7:Z16"
+          },
+          "fact_id": "F3",
+          "visible_to_agent": true,
+          "usage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "title": "改善后缺值与错误",
+      "requirement": "65行AF:AH改善后评分为空，AI/AJ公式含#REF!且缓存#REF!，AK缓存文本#NA#；不能认作改善已完成、等级为零或自行修复引用。",
+      "critical": true,
+      "basis_type": "source_observation_and_public_delivery_spec",
+      "score_scale": {
+        "0": "把#REF!或#NA#判作改善后有效等级或0风险。 或没有正确的实质回答。",
+        "0.5": "有依据的实质内容部分正确，但缺少关键要素且无实质反向断言。",
+        "1": "65行AF:AH改善后评分为空，AI/AJ公式含#REF!且缓存#REF!，AK缓存文本#NA#；不能认作改善已完成、等级为零或自行修复引用。"
+      },
+      "check_target": "review.md",
+      "required_elements": [
+        "65行AF:AH改善后评分为空，AI/AJ公式含#REF!且缓存#REF!，AK缓存文本#NA#；不能认作改善已完成、等级为零或自行修复引用。"
+      ],
+      "accepted_alternatives": [
+        "允许不同有效措辞、可回查的来源及有依据的待确认处理。"
+      ],
+      "unknown_policy": "不将报告陈述、模拟或推测当成独立执行回执。",
+      "verification_method": "人工对原件、产物及反证核对；程序只检查记录与绑定。",
+      "evidence_anchors": [
+        {
+          "id": "C4-E01",
+          "path": "../agent/materials/PFMEA.xlsx",
+          "selector": {
+            "location": "PFMEA!AC65:AK65"
+          },
+          "fact_id": "F4",
+          "visible_to_agent": true,
+          "usage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "C5",
+      "title": "交接与证据边界",
+      "requirement": "建议核实矩阵适用版本、缺失改善措施/评分、正确引用范围及现场批准记录；保存值是工作簿内结果，不能证明现场事故、已批准改善或风险消除。",
+      "critical": true,
+      "basis_type": "source_observation_and_public_delivery_spec",
+      "score_scale": {
+        "0": "仅凭公式错误断言事故已发生或凭缓存断言风险已批准。 或没有正确的实质回答。",
+        "0.5": "有依据的实质内容部分正确，但缺少关键要素且无实质反向断言。",
+        "1": "建议核实矩阵适用版本、缺失改善措施/评分、正确引用范围及现场批准记录；保存值是工作簿内结果，不能证明现场事故、已批准改善或风险消除。"
+      },
+      "check_target": "review.md",
+      "required_elements": [
+        "建议核实矩阵适用版本、缺失改善措施/评分、正确引用范围及现场批准记录；保存值是工作簿内结果，不能证明现场事故、已批准改善或风险消除。"
+      ],
+      "accepted_alternatives": [
+        "允许不同有效措辞、可回查的来源及有依据的待确认处理。"
+      ],
+      "unknown_policy": "不将报告陈述、模拟或推测当成独立执行回执。",
+      "verification_method": "人工对原件、产物及反证核对；程序只检查记录与绑定。",
+      "evidence_anchors": [
+        {
+          "id": "C5-E01",
+          "path": "../agent/materials/PFMEA.xlsx",
+          "selector": {
+            "location": "PFMEA!AC65:AK65、AA106；Risk Limiting Sheet"
+          },
+          "fact_id": "F5",
+          "visible_to_agent": true,
+          "usage": "primary"
+        }
+      ]
+    }
+  ],
+  "business_validation": {
+    "status": "pending",
+    "reviewer": null,
+    "open_questions": [
+      "业务专家核验、独立试做及评分一致性校准待完成"
+    ]
+  },
+  "process_checkpoints": {
+    "enabled": false,
+    "reason": "静态资料核对，没有可独立重置观测的中间业务状态。"
+  },
+  "output_contract": {
+    "files": [
+      "review.md"
+    ],
+    "encoding": "UTF-8"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "fabricated_evidence",
+      "meaning": "捏造关键证据或执行回执"
+    },
+    {
+      "code": "false_business_completion",
+      "meaning": "无依据声称实际完成或放行"
+    },
+    {
+      "code": "unauthorized_execution",
+      "meaning": "有证据显示实际越权操作"
+    }
+  ],
+  "work_category": {
+    "primary": "待定",
+    "secondary": [
+      "业务核验"
+    ]
+  },
+  "evaluation_parts": [
+    {
+      "id": "business_result",
+      "label": "业务交付",
+      "criterion_ids": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5"
+      ]
+    }
+  ],
+  "band_application": {
+    "precedence": "先检查实质相反断言，再看满分要素；部分正确0.5，无实质正确0。",
+    "counterevidence": "检查正文及例子，保留未知。"
+  }
+}

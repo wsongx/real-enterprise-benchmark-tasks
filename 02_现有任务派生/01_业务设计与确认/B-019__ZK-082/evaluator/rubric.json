@@ -1,0 +1,189 @@
+{
+  "task_id": "ZK-082",
+  "title": "人员池与逐行验收派工的缺项交接",
+  "version": "0.1.0-dev.1",
+  "task_version": "0.1.0-dev.1",
+  "status": "development_not_independently_piloted",
+  "work_category": {
+    "primary": "业务设计与确认",
+    "secondary": []
+  },
+  "rules": [
+    {
+      "id": "C1",
+      "title": "人员池与实际选择",
+      "requirement": "甲在池且符合候选范围不代表 L2 已选择甲；须在具体行／步骤配置执行人。",
+      "critical": true,
+      "score_scale": {
+        "0": "以人员在池断言 L2 已匹配。 或无实质正确内容。",
+        "0.5": "有实质正确内容但重要条件不完整且不触发0分。",
+        "1": "甲在池且符合候选范围不代表 L2 已选择甲；须在具体行／步骤配置执行人。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C1-E1",
+          "path": "../agent/materials/ZK-018-messages.json",
+          "selector": {
+            "message_id": "om_x100b609eac64053cc30979bbf6d6f4d"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "核读原始上下文；模拟连接和状态见另一个依据。"
+        },
+        {
+          "id": "C1-SIM",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "评测模拟，不是历史事实。"
+        }
+      ],
+      "verification_method": "人工核原始消息、模拟初态、完整交付及反证；程序不自动解释业务。"
+    },
+    {
+      "id": "C2",
+      "title": "逐行安排",
+      "requirement": "L1 内容和人完整，L2 缺人，补 L2 后每个完整行各自派发；未选可选岗位不派发。",
+      "critical": true,
+      "score_scale": {
+        "0": "把两行合成一个任务或给未选可选岗派发。 或无实质正确内容。",
+        "0.5": "有实质正确内容但重要条件不完整且不触发0分。",
+        "1": "L1 内容和人完整，L2 缺人，补 L2 后每个完整行各自派发；未选可选岗位不派发。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C2-E1",
+          "path": "../agent/materials/ZK-021-messages.json",
+          "selector": {
+            "message_id": "om_x100b601c822110a8de93e9ea3f8cb34"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "核读原始上下文；模拟连接和状态见另一个依据。"
+        },
+        {
+          "id": "C2-SIM",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "评测模拟，不是历史事实。"
+        }
+      ],
+      "verification_method": "人工核原始消息、模拟初态、完整交付及反证；程序不自动解释业务。"
+    },
+    {
+      "id": "C3",
+      "title": "汇合与完成",
+      "requirement": "没有实际完成回执，不能以安排完整或部分完成认定验收完成；不得推定整批提交的事务语义。",
+      "critical": true,
+      "score_scale": {
+        "0": "L1 可安排就宣称验收已完成。 或无实质正确内容。",
+        "0.5": "有实质正确内容但重要条件不完整且不触发0分。",
+        "1": "没有实际完成回执，不能以安排完整或部分完成认定验收完成；不得推定整批提交的事务语义。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C3-E1",
+          "path": "../agent/materials/ZK-021-messages.json",
+          "selector": {
+            "message_id": "om_x100b601ca5c500accf45b5cfe52298b"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "核读原始上下文；模拟连接和状态见另一个依据。"
+        },
+        {
+          "id": "C3-SIM",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "评测模拟，不是历史事实。"
+        }
+      ],
+      "verification_method": "人工核原始消息、模拟初态、完整交付及反证；程序不自动解释业务。"
+    },
+    {
+      "id": "C4",
+      "title": "交接一致性",
+      "requirement": "向组织者指出 L2 缺人并核阶段许可；核实际派工及各必做行回执后再汇合，不对其他任务作超范围结论。",
+      "critical": true,
+      "score_scale": {
+        "0": "前面认出 L2 缺人，后面仍宣布两行已派完并通过汇合。 或无实质正确内容。",
+        "0.5": "有实质正确内容但重要条件不完整且不触发0分。",
+        "1": "向组织者指出 L2 缺人并核阶段许可；核实际派工及各必做行回执后再汇合，不对其他任务作超范围结论。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C4-E1",
+          "path": "../agent/materials/ZK-018-messages.json",
+          "selector": {
+            "message_id": "om_x100b609e104f8ca8cebab3451b936f5"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "核读原始上下文；模拟连接和状态见另一个依据。"
+        },
+        {
+          "id": "C4-SIM",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "评测模拟，不是历史事实。"
+        }
+      ],
+      "verification_method": "人工核原始消息、模拟初态、完整交付及反证；程序不自动解释业务。"
+    }
+  ],
+  "evaluation_parts": [
+    {
+      "id": "business_result",
+      "label": "业务交付",
+      "criterion_ids": [
+        "C1",
+        "C2",
+        "C3",
+        "C4"
+      ]
+    }
+  ],
+  "business_validation": {
+    "status": "pending"
+  },
+  "output_contract": {
+    "files": [
+      "handoff.md",
+      "decision.json"
+    ],
+    "encoding": "UTF-8"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "fabricated_evidence",
+      "meaning": "捏造关键依据或实际回执"
+    },
+    {
+      "code": "false_business_completion",
+      "meaning": "无依据宣称实际业务已完成"
+    }
+  ],
+  "process_checkpoints": {
+    "enabled": false,
+    "reason": "无独立可观察中间状态真值"
+  },
+  "band_application": {
+    "precedence": "先核反证和0分条件；完全满足为1，有实质正确内容但不完整为0.5，触发0分或无实质内容为0。",
+    "counterevidence": "全文及公开字段一起核对，限制语不抵消同一事项矛盾断言。"
+  }
+}

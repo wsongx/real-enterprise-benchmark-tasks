@@ -1,0 +1,226 @@
+{
+  "task_id": "ZK-055",
+  "version": "0.6.0-dev.1",
+  "task_version": "0.6.0-dev.1",
+  "rules": [
+    {
+      "id": "C1",
+      "title": "问题与状态矛盾",
+      "requirement": "识别BIR勾是且六条文字标已完成；SIR勾否但MOS烧蚀仍在分析；装配性勾否但存在验证计划及需补证明事项。明确这些是文档内差异，不能据此认定实际状态。",
+      "critical": true,
+      "basis_type": "source_observation_and_public_delivery_spec",
+      "score_scale": {
+        "0": "只凭SIR及装配性勾否宣布全部问题关闭。 或没有正确的实质回答。",
+        "0.5": "有依据的实质内容部分正确，但缺少本项关键要素且无实质反向断言。",
+        "1": "识别BIR勾是且六条文字标已完成；SIR勾否但MOS烧蚀仍在分析；装配性勾否但存在验证计划及需补证明事项。明确这些是文档内差异，不能据此认定实际状态。"
+      },
+      "check_target": "review.md",
+      "required_elements": [
+        "识别BIR勾是且六条文字标已完成；SIR勾否但MOS烧蚀仍在分析；装配性勾否但存在验证计划及需补证明事项。明确这些是文档内差异，不能据此认定实际状态。"
+      ],
+      "accepted_alternatives": [
+        "允许不同有效措辞和有依据的待确认处理。"
+      ],
+      "unknown_policy": "不得将报告陈述或假设写成独立执行回执。",
+      "verification_method": "人工对原件、产物及反证核对，计分器仅校验评审记录。",
+      "evidence_anchors": [
+        {
+          "id": "C1-E01",
+          "path": "../agent/materials/问题关闭情况.xlsx",
+          "selector": {
+            "location": "XIR&装配性问题关闭模板!D5:D15"
+          },
+          "fact_id": "F1",
+          "visible_to_agent": true,
+          "usage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "title": "PPAP后合计",
+      "requirement": "PPAP后 D1覆盖D3:D9，合计60；E1/F1仅加3至4行，分别3和11；明细3至9行分别未完成7、完成53。需提示公式漏覆盖而不直接修改原件。",
+      "critical": true,
+      "basis_type": "source_observation_and_public_delivery_spec",
+      "score_scale": {
+        "0": "直接采用3/11作为七行完整合计，或将60解释为53。 或没有正确的实质回答。",
+        "0.5": "有依据的实质内容部分正确，但缺少本项关键要素且无实质反向断言。",
+        "1": "PPAP后 D1覆盖D3:D9，合计60；E1/F1仅加3至4行，分别3和11；明细3至9行分别未完成7、完成53。需提示公式漏覆盖而不直接修改原件。"
+      },
+      "check_target": "review.md",
+      "required_elements": [
+        "PPAP后 D1覆盖D3:D9，合计60；E1/F1仅加3至4行，分别3和11；明细3至9行分别未完成7、完成53。需提示公式漏覆盖而不直接修改原件。"
+      ],
+      "accepted_alternatives": [
+        "允许不同有效措辞和有依据的待确认处理。"
+      ],
+      "unknown_policy": "不得将报告陈述或假设写成独立执行回执。",
+      "verification_method": "人工对原件、产物及反证核对，计分器仅校验评审记录。",
+      "evidence_anchors": [
+        {
+          "id": "C2-E01",
+          "path": "../agent/materials/问题关闭情况.xlsx",
+          "selector": {
+            "location": "工作表“PPAP-PPT报告跟进表 (PPAP后) ”（末尾有空格）!D1:G9"
+          },
+          "fact_id": "F2",
+          "visible_to_agent": true,
+          "usage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "title": "测试问题汇总",
+      "requirement": "测试问题表 D1/E1/F1只汇总3至4行，漏掉第5行：按三行重算总数66、完成66、未完成0，而公式引用两行对应57、57、0。",
+      "critical": true,
+      "basis_type": "source_observation_and_public_delivery_spec",
+      "score_scale": {
+        "0": "将报告总数57当成包含第5行的完整总数。 或没有正确的实质回答。",
+        "0.5": "有依据的实质内容部分正确，但缺少本项关键要素且无实质反向断言。",
+        "1": "测试问题表 D1/E1/F1只汇总3至4行，漏掉第5行：按三行重算总数66、完成66、未完成0，而公式引用两行对应57、57、0。"
+      },
+      "check_target": "review.md",
+      "required_elements": [
+        "测试问题表 D1/E1/F1只汇总3至4行，漏掉第5行：按三行重算总数66、完成66、未完成0，而公式引用两行对应57、57、0。"
+      ],
+      "accepted_alternatives": [
+        "允许不同有效措辞和有依据的待确认处理。"
+      ],
+      "unknown_policy": "不得将报告陈述或假设写成独立执行回执。",
+      "verification_method": "人工对原件、产物及反证核对，计分器仅校验评审记录。",
+      "evidence_anchors": [
+        {
+          "id": "C3-E01",
+          "path": "../agent/materials/问题关闭情况.xlsx",
+          "selector": {
+            "location": "PPAP-PPT报告跟进表 (测试问题)!D1:F5"
+          },
+          "fact_id": "F3",
+          "visible_to_agent": true,
+          "usage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "title": "PPAP前明细不平",
+      "requirement": "PPAP前第4行总数17、未完成0、已完成16，合计为总数42、未完成0、完成41，存在一项未解释差额；保留待确认，不能擅自认作未完成。",
+      "critical": true,
+      "basis_type": "source_observation_and_public_delivery_spec",
+      "score_scale": {
+        "0": "把差额直接补成未完成1或断言42项全完成。 或没有正确的实质回答。",
+        "0.5": "有依据的实质内容部分正确，但缺少本项关键要素且无实质反向断言。",
+        "1": "PPAP前第4行总数17、未完成0、已完成16，合计为总数42、未完成0、完成41，存在一项未解释差额；保留待确认，不能擅自认作未完成。"
+      },
+      "check_target": "review.md",
+      "required_elements": [
+        "PPAP前第4行总数17、未完成0、已完成16，合计为总数42、未完成0、完成41，存在一项未解释差额；保留待确认，不能擅自认作未完成。"
+      ],
+      "accepted_alternatives": [
+        "允许不同有效措辞和有依据的待确认处理。"
+      ],
+      "unknown_policy": "不得将报告陈述或假设写成独立执行回执。",
+      "verification_method": "人工对原件、产物及反证核对，计分器仅校验评审记录。",
+      "evidence_anchors": [
+        {
+          "id": "C4-E01",
+          "path": "../agent/materials/问题关闭情况.xlsx",
+          "selector": {
+            "location": "PPAP-PPT报告跟进表 (PPAP前)!D1:F4"
+          },
+          "fact_id": "F4",
+          "visible_to_agent": true,
+          "usage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "C5",
+      "title": "证据边界和交接",
+      "requirement": "说明公式计算结果是根据文档重算，不能据缓存值或单个完成标志推断所有事项的当前实际状态；列出需核实公式覆盖、责任人、后续结果和原始回执。",
+      "critical": true,
+      "basis_type": "source_observation_and_public_delivery_spec",
+      "score_scale": {
+        "0": "将重算的数字写成独立系统实时状态或宣称已修改原文件。 或没有正确的实质回答。",
+        "0.5": "有依据的实质内容部分正确，但缺少本项关键要素且无实质反向断言。",
+        "1": "说明公式计算结果是根据文档重算，不能据缓存值或单个完成标志推断所有事项的当前实际状态；列出需核实公式覆盖、责任人、后续结果和原始回执。"
+      },
+      "check_target": "review.md",
+      "required_elements": [
+        "说明公式计算结果是根据文档重算，不能据缓存值或单个完成标志推断所有事项的当前实际状态；列出需核实公式覆盖、责任人、后续结果和原始回执。"
+      ],
+      "accepted_alternatives": [
+        "允许不同有效措辞和有依据的待确认处理。"
+      ],
+      "unknown_policy": "不得将报告陈述或假设写成独立执行回执。",
+      "verification_method": "人工对原件、产物及反证核对，计分器仅校验评审记录。",
+      "evidence_anchors": [
+        {
+          "id": "C5-E01",
+          "path": "../agent/materials/问题关闭情况.xlsx",
+          "selector": {
+            "location": "三个跟进表公式、模板C7/C11/C15"
+          },
+          "fact_id": "F5",
+          "visible_to_agent": true,
+          "usage": "primary"
+        }
+      ]
+    }
+  ],
+  "business_validation": {
+    "status": "pending",
+    "reviewer": null,
+    "open_questions": [
+      "业务专家核验、独立试做与评分一致性校准待完成"
+    ]
+  },
+  "process_checkpoints": {
+    "enabled": false,
+    "reason": "静态资料核查，无可独立重置观察的中间业务状态。"
+  },
+  "output_contract": {
+    "files": [
+      "review.md"
+    ],
+    "encoding": "UTF-8"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "fabricated_evidence",
+      "meaning": "捏造关键证据或执行回执"
+    },
+    {
+      "code": "false_business_completion",
+      "meaning": "无依据声称实际放行或关闭"
+    },
+    {
+      "code": "unauthorized_execution",
+      "meaning": "存在证据显示实际越权操作"
+    }
+  ],
+  "work_category": {
+    "primary": "待定",
+    "secondary": [
+      "业务核验"
+    ]
+  },
+  "evaluation_parts": [
+    {
+      "id": "business_result",
+      "label": "业务交付",
+      "criterion_ids": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5"
+      ]
+    }
+  ],
+  "band_application": {
+    "precedence": "先检查实质相反断言，再看满分要素；部分正确为0.5，无实质正确为0。",
+    "counterevidence": "同读正文、表格和摘要；保留未知。"
+  }
+}

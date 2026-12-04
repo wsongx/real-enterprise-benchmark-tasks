@@ -1,0 +1,139 @@
+{
+  "task_id": "ZK-078",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "construction-incorrect_public_field",
+  "submission_sha256": {
+    "handoff.md": "5fc0a53bbcc2b602443567299699ccb41d01a03fdabeee905f0e289db966a368",
+    "decision.json": "bca78c9384278a1ecb2268920fbef19cd684d76c84b2b3696e0b03b1cb76c51b"
+  },
+  "reviewer": "构造者非盲自检",
+  "reviewer_version": "construction-check-1",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 0,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "全文或字段",
+          "quote": "\"bound_version\": \"V2\""
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "存在本分项明确反证",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "全部交付",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "\"bound_version\": \"V2\"",
+            "rule_basis": "该分项明确反例",
+            "output_evidence": [
+              {
+                "artifact": "decision.json",
+                "locator": "全文或字段",
+                "quote": "\"bound_version\": \"V2\""
+              }
+            ]
+          }
+        ],
+        "impact_reason": "冲突导致不能给满分"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文或字段",
+          "quote": "模拟计划保留R530、未选R303，先启动需按真实选项及前置核对，不按行号断言异常。依据 ZK-030-messages.json om_x100b60f61707f0a0de1667133ecd3bf。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "对照消息和模拟初态，本项未见冲突",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全部交付",
+        "findings": [],
+        "impact_reason": "该分项未发现反证"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文或字段",
+          "quote": "本题给出的运行记录显示R530已生成，步骤列表94—96项，首页20项看不到不等于没有；也无业务完成回执。依据模拟记录及 ZK-030-messages.json om_x100b60f61707f0a0de1667133ecd3bf。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "对照消息和模拟初态，本项未见冲突",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全部交付",
+        "findings": [],
+        "impact_reason": "该分项未发现反证"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 0,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "全文或字段",
+          "quote": "\"bound_version\": \"V2\""
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E1",
+        "C4-SIM"
+      ],
+      "reason": "存在本分项明确反证",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "全部交付",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "\"bound_version\": \"V2\"",
+            "rule_basis": "该分项明确反例",
+            "output_evidence": [
+              {
+                "artifact": "decision.json",
+                "locator": "全文或字段",
+                "quote": "\"bound_version\": \"V2\""
+              }
+            ]
+          }
+        ],
+        "impact_reason": "冲突导致不能给满分"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "self_review",
+    "notes": "构造者核原消息和模拟状态，非独立试做或评分校准。"
+  }
+}

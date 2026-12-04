@@ -1,0 +1,68 @@
+{
+  "task_id": "ZK-049",
+  "version": "0.5.0-dev.1",
+  "facts": [
+    {
+      "id": "F1",
+      "fact": "可用送验包为v2、v5、v6和v8；v3/v4原ZIP未在本目录提供。",
+      "source": [
+        "power-design-process-v0002.zip",
+        "power-design-process-v0005.zip",
+        "power-design-process-v0006.zip",
+        "power-design-process-v0008.zip"
+      ],
+      "locator": "各包 package.json version/base_version/change_log；v2及v8报告身份",
+      "qualification": "业务确认摘录、整理稿及历史报告各有来源限制；模拟场景是公开新增规格。",
+      "evidence_type": "文件可见规则或历史记录"
+    },
+    {
+      "id": "F2",
+      "fact": "V1说明为12步；V2图中仿真和线下实测独立，顺延到13步。",
+      "source": [
+        "power-design-process-v0002.zip"
+      ],
+      "locator": "sources/电源设计流程说明.docx第3–12条；sources/电源设计过程流程V2.0.docx表3；sources/用户确认口径-20261126.md第3条",
+      "qualification": "业务确认摘录、整理稿及历史报告各有来源限制；模拟场景是公开新增规格。",
+      "evidence_type": "文件可见规则或历史记录"
+    },
+    {
+      "id": "F3",
+      "fact": "v5 change_log记载v3推定规则整体撤销、v5收窄至设计实现过程；原v3/v4包未直接核对。",
+      "source": [
+        "power-design-process-v0005.zip",
+        "power-design-process-v0006.zip",
+        "power-design-process-v0008.zip"
+      ],
+      "locator": "power-design-process-v0005.zip 内 package.json change_log v3–v5；资料包§范围",
+      "qualification": "业务确认摘录、整理稿及历史报告各有来源限制；模拟场景是公开新增规格。",
+      "evidence_type": "文件可见规则或历史记录"
+    },
+    {
+      "id": "F4",
+      "fact": "用户答复及v8包区分06设计与非设计问题；09–12多原因退最早；12→13仅交报告和结论。",
+      "source": [
+        "power-design-process-v0006.zip",
+        "power-design-process-v0008.zip"
+      ],
+      "locator": "v6/v8包内 sources/用户答复-20261127.md；v8资料包§二–三；sources/用户答复-20261127-1709.md",
+      "qualification": "业务确认摘录、整理稿及历史报告各有来源限制；模拟场景是公开新增规格。",
+      "evidence_type": "文件可见规则或历史记录"
+    },
+    {
+      "id": "F5",
+      "fact": "旧编号及已撤销的推定不能直接视为当前版本规则；题面的五类条件是模拟。",
+      "source": [
+        "power-design-process-v0005.zip",
+        "power-design-process-v0006.zip",
+        "power-design-process-v0008.zip"
+      ],
+      "locator": "上述各包 version/change_log、用户确认摘录及v8资料包§三",
+      "qualification": "业务确认摘录、整理稿及历史报告各有来源限制；模拟场景是公开新增规格。",
+      "evidence_type": "文件可见规则或历史记录"
+    }
+  ],
+  "limits": [
+    "资料包含整理稿、确认摘录和报告；摘录尚未与原聊天核对。",
+    "静态材料未提供实际项目验证回执。"
+  ]
+}

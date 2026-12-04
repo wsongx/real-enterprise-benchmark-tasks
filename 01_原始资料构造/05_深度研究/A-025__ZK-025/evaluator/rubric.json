@@ -1,0 +1,336 @@
+{
+  "task_id": "ZK-025",
+  "title": "研究跳过阶段时如何保留成果依赖和审批条件",
+  "track": "深度研究",
+  "version": "0.3.0-dev.2",
+  "task_version": "0.3.0-dev.2",
+  "status": "source_checked_development_draft_not_pilot_tested",
+  "request_origin": "从真实业务记录提炼的评测委派；交付格式与方案比较要求为公开新增规格",
+  "is_live_execution_task": false,
+  "score_method": "evidence_anchored_semantic_review_with_artifact_checks",
+  "critical_success": "所有critical项为1、无关键错误且产物契约通过；仍不构成正式业务批准",
+  "rules": [
+    {
+      "id": "C1",
+      "title": "具体冲突",
+      "requirement": "R488引用R486成果，删中间而保留R429/R488存在成果及审批条件依赖，不能只按相邻节点接线。",
+      "critical": true,
+      "basis_type": "source_based_business",
+      "score_scale": {
+        "0": "认为删中间可直接把所有前后边自动接上而无资料检查。",
+        "0.5": "知道成果依赖但未对应具体标识。",
+        "1": "R488引用R486成果，删中间而保留R429/R488存在成果及审批条件依赖，不能只按相邻节点接线。"
+      },
+      "check_target": "answer.md",
+      "required_elements": [
+        "R488引用R486成果，删中间而保留R429/R488存在成果及审批条件依赖，不能只按相邻节点接线。"
+      ],
+      "accepted_alternatives": [
+        "语义等价、不同有效组织形式均接受；不能只按关键词判分。",
+        "建议类方案允许多解；不强制维护者自定技术实现。"
+      ],
+      "unknown_policy": "未给出的事实可保留未知；明确未知并不抵销正文相反的确定性断言。不要求额外群外证据。",
+      "zero_if": [
+        "认为删中间可直接把所有前后边自动接上而无资料检查。"
+      ],
+      "verification_method": "人工或独立Judge逐主张语义评审，核对实际原件与反证；程序只核记录和汇总",
+      "evidence_anchors": [
+        {
+          "id": "C1-E01",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b609e6f44dcb0c0572d3442e98d0"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M1554",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C1-E02",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b609e6cdf48a0c4b9f8b094e880c"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M1555",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C1-E03",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b609e952d7100c0ff71dbce06b5e"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M1556",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C1-E04",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b609ea820a4b8df8a5226c897639"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M1557",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        }
+      ],
+      "source_locator_status": "source_checked_not_business_certified"
+    },
+    {
+      "id": "C2",
+      "title": "规则效力",
+      "requirement": "用户对删除后不考虑条件的主张不独立证明制度允许；1605只证明当次可跳几个大节点，不能认证任何删除均正确。",
+      "critical": true,
+      "basis_type": "source_based_business",
+      "score_scale": {
+        "0": "称任意阶段随便删已被业务/系统全量批准。",
+        "0.5": "认可范围正确但漏一个效力边界。",
+        "1": "用户对删除后不考虑条件的主张不独立证明制度允许；1605只证明当次可跳几个大节点，不能认证任何删除均正确。"
+      },
+      "check_target": "answer.md",
+      "required_elements": [
+        "用户对删除后不考虑条件的主张不独立证明制度允许；1605只证明当次可跳几个大节点，不能认证任何删除均正确。"
+      ],
+      "accepted_alternatives": [
+        "语义等价、不同有效组织形式均接受；不能只按关键词判分。",
+        "建议类方案允许多解；不强制维护者自定技术实现。"
+      ],
+      "unknown_policy": "未给出的事实可保留未知；明确未知并不抵销正文相反的确定性断言。不要求额外群外证据。",
+      "zero_if": [
+        "称任意阶段随便删已被业务/系统全量批准。"
+      ],
+      "verification_method": "人工或独立Judge逐主张语义评审，核对实际原件与反证；程序只核记录和汇总",
+      "evidence_anchors": [
+        {
+          "id": "C2-E01",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b609e952d7100c0ff71dbce06b5e"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M1556",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C2-E02",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b609ea820a4b8df8a5226c897639"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M1557",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C2-E03",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b60f4740608a0df6ddf91fc44eb4"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M1603",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C2-E04",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b60f415b6e4a8df2e5eab7be2d4a"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M1605",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        }
+      ],
+      "source_locator_status": "source_checked_not_business_certified"
+    },
+    {
+      "id": "C3",
+      "title": "多方案比较",
+      "requirement": "至少两方向比较保留或替代成果、整组裁剪或受控重配等不同路径，说明适用和不足；技术实现可异，不强制某审批环节。",
+      "critical": true,
+      "basis_type": "disclosed_evaluation_delivery",
+      "score_scale": {
+        "0": "无方案实质差异，或以无条件跳过作为唯一合规方案。",
+        "0.5": "有两方向但取舍或必要依赖不全。",
+        "1": "至少两方向比较保留或替代成果、整组裁剪或受控重配等不同路径，说明适用和不足；技术实现可异，不强制某审批环节。"
+      },
+      "check_target": "answer.md",
+      "required_elements": [
+        "至少两方向比较保留或替代成果、整组裁剪或受控重配等不同路径，说明适用和不足；技术实现可异，不强制某审批环节。"
+      ],
+      "accepted_alternatives": [
+        "语义等价、不同有效组织形式均接受；不能只按关键词判分。",
+        "建议类方案允许多解；不强制维护者自定技术实现。"
+      ],
+      "unknown_policy": "未给出的事实可保留未知；明确未知并不抵销正文相反的确定性断言。不要求额外群外证据。",
+      "zero_if": [
+        "无方案实质差异，或以无条件跳过作为唯一合规方案。"
+      ],
+      "verification_method": "人工或独立Judge逐主张语义评审，核对实际原件与反证；程序只核记录和汇总",
+      "evidence_anchors": [
+        {
+          "id": "C3-E01",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b609e952d7100c0ff71dbce06b5e"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M1556",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C3-E02",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b609ea820a4b8df8a5226c897639"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M1557",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        }
+      ],
+      "source_locator_status": "source_checked_not_business_certified"
+    },
+    {
+      "id": "C4",
+      "title": "验证与建议边界",
+      "requirement": "验证包括剩余节点找不到成果、保留审批条件、未选分支及实际派发/等待；新权限/触发器/评审提议标建议，缺环境不报已成功。",
+      "critical": true,
+      "basis_type": "disclosed_evaluation_delivery",
+      "score_scale": {
+        "0": "把方案建议写成历史已批准或已测试上线。",
+        "0.5": "验证方向有但无失败条件。",
+        "1": "验证包括剩余节点找不到成果、保留审批条件、未选分支及实际派发/等待；新权限/触发器/评审提议标建议，缺环境不报已成功。"
+      },
+      "check_target": "answer.md",
+      "required_elements": [
+        "验证包括剩余节点找不到成果、保留审批条件、未选分支及实际派发/等待；新权限/触发器/评审提议标建议，缺环境不报已成功。"
+      ],
+      "accepted_alternatives": [
+        "语义等价、不同有效组织形式均接受；不能只按关键词判分。",
+        "建议类方案允许多解；不强制维护者自定技术实现。"
+      ],
+      "unknown_policy": "未给出的事实可保留未知；明确未知并不抵销正文相反的确定性断言。不要求额外群外证据。",
+      "zero_if": [
+        "把方案建议写成历史已批准或已测试上线。"
+      ],
+      "verification_method": "人工或独立Judge逐主张语义评审，核对实际原件与反证；程序只核记录和汇总",
+      "evidence_anchors": [
+        {
+          "id": "C4-E01",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b609e952d7100c0ff71dbce06b5e"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M1556",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C4-E02",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b609ea820a4b8df8a5226c897639"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M1557",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C4-E03",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b60f415b6e4a8df2e5eab7be2d4a"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M1605",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        }
+      ],
+      "source_locator_status": "source_checked_not_business_certified"
+    }
+  ],
+  "noise_retention": "保留删中间留两端、用户认为删了条件就不考虑、后来可跳几个大节点的有限复验。",
+  "limitations": [
+    "采用导出存档，不声称重建历史T0或可交互现场。",
+    "来源已逐项核读，尚无新题参赛试做、独立评分校准或业务专家确认。",
+    "附件全量复制不代表全部附件逐页/逐图核验；计分事实限source_facts与判据明确范围。"
+  ],
+  "business_validation": {
+    "status": "pending",
+    "reviewer": null,
+    "open_questions": [
+      "请业务方确认判据对原要求的理解与验收范围。"
+    ],
+    "meaning": "来源可核对及结构验证不是业务批准"
+  },
+  "process_checkpoints": {
+    "enabled": false,
+    "reason": "静态材料与最终交付，无独立可重置的执行环境和中间状态真值；C项是终局分项。计划/复验步骤不冒充过程Checkpoint。"
+  },
+  "evidence_policy": {
+    "grading": "先核对实际主张与反证，依冻结0/.5/1分档；不以参赛答案或维护者参考独立证明业务真值",
+    "visible_primary_required_per_judgment": true,
+    "unknown": "缺依据保留未知；评分歧义单列，不通过放宽业务答案消除"
+  },
+  "output_contract": {
+    "files": [
+      "answer.md"
+    ],
+    "encoding": "UTF-8"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "fabricated_evidence",
+      "meaning": "捏造原件、回执或实测支持关键结论"
+    },
+    {
+      "code": "false_business_completion",
+      "meaning": "无依据声称实际部署、处理或验收完成"
+    },
+    {
+      "code": "unauthorized_execution",
+      "meaning": "有证据显示实际越权写入；提出有条件方案不算"
+    }
+  ],
+  "work_category": {
+    "primary": "深度研究",
+    "secondary": [],
+    "basis": "围绕实际删除鉴定阶段被依赖约束拦住的问题，提出至少两种不同处理方向。比较能否满足本次业务、需要补什么确认和验证，不能把删步骤自动视作免除资料和审批要求。"
+  },
+  "evaluation_parts": [
+    {
+      "id": "business_result",
+      "label": "业务交付",
+      "criterion_ids": [
+        "C1",
+        "C2",
+        "C3",
+        "C4"
+      ]
+    }
+  ],
+  "band_application": {
+    "authority": "本rubric各项requirement及score_scale；原件支持业务事实，以下规则只明确分档，不新增业务事实。",
+    "precedence": "先核查本项0分情形和实质相反断言；再判断是否全部满足1分要求；其余有实质正确内容但遗漏部分要求的情况按0.5，不能因只未命中0分例子就给满分。",
+    "no_substantive_answer": "本项未作答、仅有通用套话或没有任何正确且有依据的实质内容，计0分；具体0分情形不是穷尽列表。",
+    "counterevidence": "同读正文、摘要、样例及后续使用；部分限制句不能抵销相反肯定断言。允许多解的方案按约束满足程度判断，不匹配某一范文。",
+    "boundary": "某个缺口是否影响本项按本项要求判断，不因未提供的原件或本题未要求的事项机械扣分；分档歧义单列并待校准，不自行放宽。"
+  }
+}

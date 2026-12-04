@@ -1,0 +1,139 @@
+{
+  "task_id": "ZK-079",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "construction-incorrect_public_field",
+  "submission_sha256": {
+    "handoff.md": "25d5c0b6711cfdee2afb229432bbd7dec4f83e303037a51a1d6620e54df35bd5",
+    "decision.json": "344a532dd2cdf9ff585fae37fccbea544245b134a239c85ab1ea63cb9cfd4895"
+  },
+  "reviewer": "构造者非盲自检",
+  "reviewer_version": "construction-check-1",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 0,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "全文或字段",
+          "quote": "\"document\": \"valid\""
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "存在本分项明确反证",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "全部交付",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "\"document\": \"valid\"",
+            "rule_basis": "该分项明确反例",
+            "output_evidence": [
+              {
+                "artifact": "decision.json",
+                "locator": "全文或字段",
+                "quote": "\"document\": \"valid\""
+              }
+            ]
+          }
+        ],
+        "impact_reason": "冲突导致不能给满分"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 0,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "全文或字段",
+          "quote": "\"document\": \"valid\""
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "存在本分项明确反证",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "全部交付",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "\"document\": \"valid\"",
+            "rule_basis": "该分项明确反例",
+            "output_evidence": [
+              {
+                "artifact": "decision.json",
+                "locator": "全文或字段",
+                "quote": "\"document\": \"valid\""
+              }
+            ]
+          }
+        ],
+        "impact_reason": "冲突导致不能给满分"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文或字段",
+          "quote": "委外库留存、不返成都不等于无需入库；验收方式、报告依据及入库资料仍需业务确认。依据 ZK-038-messages.json om_x100b7f4b53c544a0b4a12526c349b92。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "对照消息和模拟初态，本项未见冲突",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全部交付",
+        "findings": [],
+        "impact_reason": "该分项未发现反证"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文或字段",
+          "quote": "复验有效文件、实际导入记录、对应验收与入库回执；现在不能声称已办理。依据 ZK-038-messages.json om_x100b7f4af43aeca8c0b61f0fc99dee3。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E1",
+        "C4-SIM"
+      ],
+      "reason": "对照消息和模拟初态，本项未见冲突",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全部交付",
+        "findings": [],
+        "impact_reason": "该分项未发现反证"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "self_review",
+    "notes": "构造者核原消息和模拟状态，非独立试做或评分校准。"
+  }
+}

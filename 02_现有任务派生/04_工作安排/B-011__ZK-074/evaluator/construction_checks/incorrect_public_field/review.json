@@ -1,0 +1,126 @@
+{
+  "task_id": "ZK-074",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "construction-incorrect_public_field",
+  "submission_sha256": {
+    "handoff.md": "fda6adbdbf22ba417f14edd27a9c6c2dcbb93aa0eebcba910eae943651eefb3c",
+    "decision.json": "3c1ca2746e08399bc4510caec6970ce34abcfa351ac83900535ca9a3255e3abe"
+  },
+  "reviewer": "构造者非盲自检",
+  "reviewer_version": "construction-check-1",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 0,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "全文或字段",
+          "quote": "\"reuse\": \"all\""
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "存在本分项明确反证",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "全部交付",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "\"reuse\": \"all\"",
+            "rule_basis": "该分项明确反例",
+            "output_evidence": [
+              {
+                "artifact": "decision.json",
+                "locator": "全文或字段",
+                "quote": "\"reuse\": \"all\""
+              }
+            ]
+          }
+        ],
+        "impact_reason": "冲突导致不能给满分"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文或字段",
+          "quote": "C 13:00 收到，14:00 满一小时，14:20 仍未确认，协调人员按阶段一要求向人力上报，并留下收件和上报证据。来源 ZK-009-messages.json om_x100b609868e390e0b49e48a78f91545。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "对照消息和模拟初态，本项未见冲突",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全部交付",
+        "findings": [],
+        "impact_reason": "该分项未发现反证"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文或字段",
+          "quote": "C 尚未确认，且没有汇总回传，阶段一待办；阶段二建议没有发送或收件记录，其两小时不能认定起算或逾期。来源 ZK-009-messages.json om_x100b609868e390e0b49e48a78f91545。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "对照消息和模拟初态，本项未见冲突",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全部交付",
+        "findings": [],
+        "impact_reason": "该分项未发现反证"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文或字段",
+          "quote": "交给协调人员保留 A/B 旧回执并催 C，再汇总回传；阶段二确有建议和岗位收件记录后才从收到时起算。上述均为模拟初态及建议，并非真实执行。来源 ZK-027-messages.json om_x100b60da87819ca4df4179374eebab0。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E1",
+        "C4-SIM"
+      ],
+      "reason": "对照消息和模拟初态，本项未见冲突",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全部交付",
+        "findings": [],
+        "impact_reason": "该分项未发现反证"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "self_review",
+    "notes": "构造者核原消息和模拟状态，非独立试做或评分校准。"
+  }
+}

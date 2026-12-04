@@ -1,0 +1,32 @@
+[
+  {
+    "case": "correct",
+    "expected_failing_criteria": [],
+    "strict_completion": 1,
+    "review": "task_author_self_review"
+  },
+  {
+    "case": "equivalent",
+    "expected_failing_criteria": [],
+    "strict_completion": 1,
+    "review": "task_author_self_review"
+  },
+  {
+    "case": "upstream_correct_downstream_wrong",
+    "expected_failing_criteria": [
+      "C1",
+      "C4"
+    ],
+    "strict_completion": 0,
+    "review": "task_author_self_review"
+  },
+  {
+    "case": "incorrect_public_field",
+    "expected_failing_criteria": [
+      "C1",
+      "C4"
+    ],
+    "strict_completion": 0,
+    "review": "task_author_self_review"
+  }
+]

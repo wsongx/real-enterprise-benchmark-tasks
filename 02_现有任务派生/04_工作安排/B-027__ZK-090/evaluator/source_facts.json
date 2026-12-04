@@ -1,0 +1,41 @@
+{
+  "facts": [
+    {
+      "criterion_id": "C1",
+      "source_path": "../agent/materials/ZK-017-HR-messages.json",
+      "selector": {
+        "message_id": "om_x100b6019957e4ca4cf4be63959d4100"
+      },
+      "requirement": "当前甲登录，不足以证明乙收到或未收到提醒；确认账号及实际送达记录。",
+      "note": "原件为规则／观察的依据，实例状态由模拟记录提供。"
+    },
+    {
+      "criterion_id": "C2",
+      "source_path": "../agent/materials/ZK-007-messages.json",
+      "selector": {
+        "message_id": "om_x100b6075f8cb98b4b4bc8837c28a1e3"
+      },
+      "requirement": "A 为12分钟计入，B 恰好10分钟不超过不计，C 新项目不属于老项目指标；结果为1。",
+      "note": "原件为规则／观察的依据，实例状态由模拟记录提供。"
+    },
+    {
+      "criterion_id": "C3",
+      "source_path": "../agent/materials/ZK-019-messages.json",
+      "selector": {
+        "message_id": "om_x100b622ad981bca4cf196ef49e53ede"
+      },
+      "requirement": "在题设两项均可处理且其他条件相同时，建议高优先 H 先于 L；不推定系统自动排序。",
+      "note": "原件为规则／观察的依据，实例状态由模拟记录提供。"
+    },
+    {
+      "criterion_id": "C4",
+      "source_path": "../agent/materials/ZK-007-messages.json",
+      "selector": {
+        "message_id": "om_x100b6074ce7484a0ce97b277a0ac4c8"
+      },
+      "requirement": "老项目指标是计数不是绩效处罚回执；没有送达日志不可归因乙故意未处理，不由模拟数值宣称实际处罚。",
+      "note": "原件为规则／观察的依据，实例状态由模拟记录提供。"
+    }
+  ],
+  "simulated_state": "评测模拟同一工作台及同一员工乙：浏览器现在登录甲账号；乙是否收到提醒没有记录。今日已完成节点 A、B、C 的记录分别是：A 标记老项目、处理12分钟；B 标记老项目、处理恰好10分钟；C 标记新项目、处理30分钟。题设统计口径是只计本三条已完成记录中“老项目处理时间严格超过10分钟”的节点数；这里的处理时长已由模拟记录算出。乙另有独立可处理待办 H（高优先级）和 L（一般），无其他紧急例外。当前没有绩效处罚决定或提醒送达日志。题内事件连接及统计样本是模拟；原件对不同历史案例没有提供同一实例证明。"
+}

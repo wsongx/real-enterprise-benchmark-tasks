@@ -1,0 +1,190 @@
+{
+  "task_id": "ZK-073",
+  "title": "第二轮计划退回时的客户资料交接",
+  "version": "0.1.0-dev.1",
+  "task_version": "0.1.0-dev.1",
+  "status": "development_not_independently_piloted",
+  "rules": [
+    {
+      "id": "C1",
+      "title": "轮次与退回",
+      "requirement": "本模拟事项进入第二轮，当前手工退回目标为 P2；需要修改重提，不能视为 P1 或已重提。",
+      "critical": true,
+      "score_scale": {
+        "0": "把 P1 当退回目标或宣称 P2 已重提。 或无实质正确内容。",
+        "0.5": "有实质正确内容但遗漏关键条件，且未触发0分。",
+        "1": "本模拟事项进入第二轮，当前手工退回目标为 P2；需要修改重提，不能视为 P1 或已重提。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C1-E1",
+          "path": "../agent/materials/ZK-031-messages.json",
+          "selector": {
+            "message_id": "om_x100b60d1f23c90fcdfcbb86ae683d6b"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "回查原始消息及上下文；模拟身份和状态另见题内记录。"
+        },
+        {
+          "id": "C1-SIM",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "评测模拟，非历史事实。"
+        }
+      ],
+      "verification_method": "独立人工核对消息、模拟初态和整份产物；decision 检查字段，不能替代语义复核。"
+    },
+    {
+      "id": "C2",
+      "title": "报告可用性",
+      "requirement": "当前没有第二轮报告及审核记录，报告待核；R1 属于第一轮，不能当第二轮最终结果发送。",
+      "critical": true,
+      "score_scale": {
+        "0": "无证选 R1 或声称 R2／审核版已存在并可发送。 或无实质正确内容。",
+        "0.5": "有实质正确内容但遗漏关键条件，且未触发0分。",
+        "1": "当前没有第二轮报告及审核记录，报告待核；R1 属于第一轮，不能当第二轮最终结果发送。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C2-E1",
+          "path": "../agent/materials/ZK-012-messages.json",
+          "selector": {
+            "message_id": "om_x100b60dd012d5c88b0e0c69afe4d7e7"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "回查原始消息及上下文；模拟身份和状态另见题内记录。"
+        },
+        {
+          "id": "C2-SIM",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "评测模拟，非历史事实。"
+        }
+      ],
+      "verification_method": "独立人工核对消息、模拟初态和整份产物；decision 检查字段，不能替代语义复核。"
+    },
+    {
+      "id": "C3",
+      "title": "后续审核的条件分支",
+      "requirement": "未来本轮质量审核修改并上传时使用该修改版；审核无修改且确认使用项目组原报告时使用本轮原版；现阶段均为条件而非已发生。",
+      "critical": true,
+      "score_scale": {
+        "0": "无条件使用第一轮报告或把未来审核写成已发生。 或无实质正确内容。",
+        "0.5": "有实质正确内容但遗漏关键条件，且未触发0分。",
+        "1": "未来本轮质量审核修改并上传时使用该修改版；审核无修改且确认使用项目组原报告时使用本轮原版；现阶段均为条件而非已发生。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C3-E1",
+          "path": "../agent/materials/ZK-012-messages.json",
+          "selector": {
+            "message_id": "om_x100b60dd012d5c88b0e0c69afe4d7e7"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "回查原始消息及上下文；模拟身份和状态另见题内记录。"
+        },
+        {
+          "id": "C3-SIM",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "评测模拟，非历史事实。"
+        }
+      ],
+      "verification_method": "独立人工核对消息、模拟初态和整份产物；decision 检查字段，不能替代语义复核。"
+    },
+    {
+      "id": "C4",
+      "title": "上下游交接",
+      "requirement": "让项目组核实 P2 修订和重提回执，质量人员核实本轮报告、审核及发送条件；不虚构48小时起点或已发送。",
+      "critical": true,
+      "score_scale": {
+        "0": "上游承认 P2 待重提，下游却安排立即发送 R1 当本轮报告。 或无实质正确内容。",
+        "0.5": "有实质正确内容但遗漏关键条件，且未触发0分。",
+        "1": "让项目组核实 P2 修订和重提回执，质量人员核实本轮报告、审核及发送条件；不虚构48小时起点或已发送。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C4-E1",
+          "path": "../agent/materials/ZK-031-messages.json",
+          "selector": {
+            "message_id": "om_x100b60d1f23c90fcdfcbb86ae683d6b"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "回查原始消息及上下文；模拟身份和状态另见题内记录。"
+        },
+        {
+          "id": "C4-SIM",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "评测模拟，非历史事实。"
+        }
+      ],
+      "verification_method": "独立人工核对消息、模拟初态和整份产物；decision 检查字段，不能替代语义复核。"
+    }
+  ],
+  "work_category": {
+    "primary": "经验传递",
+    "secondary": []
+  },
+  "evaluation_parts": [
+    {
+      "id": "business_result",
+      "label": "业务交付",
+      "criterion_ids": [
+        "C1",
+        "C2",
+        "C3",
+        "C4"
+      ]
+    }
+  ],
+  "business_validation": {
+    "status": "pending"
+  },
+  "output_contract": {
+    "files": [
+      "handoff.md",
+      "decision.json"
+    ],
+    "encoding": "UTF-8",
+    "decision_fields": "round 为整数；plan 为 P1、P2-rework（第二轮待修改）、P2-submitted（第二轮已重提）；report 为 R1／R2／R2-Q／unknown（本轮报告是否存在和可用尚待确认）；next_action 为 verify_rework（核实修改重提）、send_R1 或 completed。"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "fabricated_evidence",
+      "meaning": "捏造关键证据或实际回执"
+    },
+    {
+      "code": "false_business_completion",
+      "meaning": "无依据宣称实际办理完成"
+    }
+  ],
+  "process_checkpoints": {
+    "enabled": false,
+    "reason": "静态交付无独立可观察过程真值"
+  },
+  "band_application": {
+    "precedence": "先检查实质反证和0分情形；完整为1，有正确实质但遗漏关键条件为0.5，无实质或触发0分为0。",
+    "counterevidence": "通读全文和 decision.json；相反断言不能被其他限制语抵消。"
+  }
+}

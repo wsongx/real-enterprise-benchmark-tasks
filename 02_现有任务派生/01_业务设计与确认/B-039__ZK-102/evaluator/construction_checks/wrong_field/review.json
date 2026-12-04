@@ -1,0 +1,119 @@
+{
+  "task_id": "ZK-102",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "construction-wrong_field",
+  "submission_sha256": {
+    "handoff.md": "f42a874520c7a4966d9a52a8eda3a0de9959ea7959bf00ff65a2f64400763a44",
+    "decision.json": "581f92193ac707b3b6a309c1c81e0bcf7e9379c6eade2906a7bfdaf01e16e35e"
+  },
+  "reviewer": "构造者非盲自检",
+  "reviewer_version": "construction-check-1",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 0,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "全文",
+          "quote": "\"L2\": \"ready\""
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM",
+        "C1-CONF"
+      ],
+      "reason": "构造者按原消息和模拟记录核对。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "全部交付",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "字段或下游动作与模拟初态冲突",
+            "rule_basis": "正确识别 L1 具备安排信息，L2 已选甲但缺检验内容；提交前提示组织者补齐 L2 内容。",
+            "output_evidence": [
+              {
+                "artifact": "decision.json",
+                "locator": "全文",
+                "quote": "\"L2\": \"ready\""
+              }
+            ]
+          }
+        ],
+        "impact_reason": "存在与记录冲突的实质断言。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "L1 与补齐后的 L2 每行形成独立任务；未选可选岗位不派发。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM",
+        "C2-CONF"
+      ],
+      "reason": "构造者按原消息和模拟记录核对。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全部交付",
+        "findings": [],
+        "impact_reason": "未发现反证。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 0,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "全文",
+          "quote": "\"L2\": \"ready\""
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM",
+        "C3-CONF"
+      ],
+      "reason": "构造者按原消息和模拟记录核对。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "全部交付",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "字段或下游动作与模拟初态冲突",
+            "rule_basis": "未提供提交、实际派工或完成回执，不宣称实际完成；应做任务完成后按原阶段规则继续；事务原子性未给定，保留待确认。",
+            "output_evidence": [
+              {
+                "artifact": "decision.json",
+                "locator": "全文",
+                "quote": "\"L2\": \"ready\""
+              }
+            ]
+          }
+        ],
+        "impact_reason": "存在与记录冲突的实质断言。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "self_review",
+    "notes": "构造者据原消息和模拟初态自检；非独立试做或校准。"
+  }
+}

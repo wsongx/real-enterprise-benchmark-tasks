@@ -1,0 +1,90 @@
+{
+  "task_id": "ZK-098",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "construction-equivalent",
+  "submission_sha256": {
+    "handoff.md": "27cac791b46be0cf36b59bc45428db068da522c6040f245d04dfd2a700d889a6",
+    "decision.json": "e2aa41d2cae19382e56f3825501987682b9229d9c4e4c54efa14e1fda0c53c74"
+  },
+  "reviewer": "构造者非盲自检",
+  "reviewer_version": "construction-check-1",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "S-02/R2：验收对 S-02/R2 的状态待核；R1 的旧回执不能证明 R2 已完成，也不能证明 R2 未完成，须核实当前版本状态及回执；资料修订为已完成，依据 S-02/R2 对应记录。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "构造者按原文和模拟记录核对；反证按对应判据处理。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全部交付",
+        "findings": [],
+        "impact_reason": "未发现反证。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "当前汇合条件是否满足待核，不能宣称满足或进入下一步。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "构造者按原文和模拟记录核对；反证按对应判据处理。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全部交付",
+        "findings": [],
+        "impact_reason": "未发现反证。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "按照两支各自的上述补办或核证动作复核事项和版本，仍需核其他前置；不表示已经实际入库。模拟记录及消息 om_x100b7f34a8db84a0cf91f1738bfe545 为依据。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "构造者按原文和模拟记录核对；反证按对应判据处理。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全部交付",
+        "findings": [],
+        "impact_reason": "未发现反证。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "self_review",
+    "notes": "依据原消息及公开模拟初态的作者自检，不是独立试做或校准。"
+  }
+}

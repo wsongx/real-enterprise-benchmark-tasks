@@ -1,0 +1,29 @@
+{
+  "observations": [
+    {
+      "fact_id": "FAE",
+      "source_sha256": "7b72b76c9289cce7634fb0eb3de305f2c4cb8e170ebeca0f71be1154c8556ee0",
+      "path": "../agent/materials/派生/FAE线上技术支持流程_原图渲染.png",
+      "selector": {
+        "region": "标题和两个办理步骤",
+        "review_method": "maintainer_direct_original_EMF_render_read"
+      },
+      "observation": "FAE线上技术支持流程（需具备暂停功能）；项目负责人：01 FAE线上支持任务，技术支持要求信息包括单位、客户要求、产品型号，以日志信息填写，周期1天；执行人：02 执行FAE任务，技术支持记录日志，周期7天。图底部另有老化板开发流程字样，不能据该字样改称主体流程。",
+      "reviewer": "Codex maintainer original visual inspection",
+      "independent_business_approval": false
+    },
+    {
+      "fact_id": "MARK",
+      "source_sha256": "5f2b36e88170f07f10f152e7e72ed707a91bc55ed2282cc5721e58c3306ec1b9",
+      "path": "../agent/materials/派生/打标流程_原图渲染.png",
+      "selector": {
+        "region": "主链与打标步骤右侧说明",
+        "review_method": "maintainer_direct_original_EMF_render_read"
+      },
+      "observation": "打标图显示计划专员调度打标、线上库管出库登记、线下库管出库、打标员执行、检验员打标验收、计划专员安排入库、线上及线下库管入库、计划专员确认；04到06的编号跳号保留。首只标识图片和调度单需计划专员确认，客户标识还需销售助理确认；执行打标2天，其余图示各步骤1天。",
+      "reviewer": "Codex maintainer original visual inspection",
+      "independent_business_approval": false
+    }
+  ],
+  "boundary": "人工视觉核读记录；程序只能查字节和定位，不独立证明解释正确。"
+}

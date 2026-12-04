@@ -1,0 +1,161 @@
+{
+  "task_id": "ZK-066",
+  "title": "缺少实际绑定记录的版本排查",
+  "version": "0.1.0-dev.1",
+  "task_version": "0.1.0-dev.1",
+  "status": "source_checked_development_draft_not_pilot_tested",
+  "rules": [
+    {
+      "id": "C1",
+      "title": "版本判断",
+      "requirement": "创建时间和发布声明不足以证明项目 X 实际绑定的版本；不能把刷新或创建时间当绑定回执。",
+      "critical": true,
+      "score_scale": {
+        "0": "仅依据创建时间判旧版或依据声明判新版。 或无实质正确内容。",
+        "0.5": "有实质正确内容但遗漏或错误影响完整性，且未触发0分。",
+        "1": "创建时间和发布声明不足以证明项目 X 实际绑定的版本；不能把刷新或创建时间当绑定回执。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C1-E1",
+          "path": "../agent/materials/ZK-022-messages.json",
+          "selector": {
+            "message_id": "om_x100b602c11bc5ca0c4a65915732e3a5"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "original_message",
+          "note": "按消息ID回查原文。模拟状态另见本题记录。"
+        },
+        {
+          "id": "C1-SIM",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "simulation",
+          "note": "评测设定，不是历史事实。"
+        }
+      ],
+      "verification_method": "独立人工逐项核原件、模拟记录、输出与反证；程序不判语义。"
+    },
+    {
+      "id": "C2",
+      "title": "核查与分支",
+      "requirement": "查同一 X 的生产通知单审批绑定时间、版本及发布配置和派发记录；依记录区分旧绑定与新版配置或派发异常，未核实前均为假设。",
+      "critical": true,
+      "score_scale": {
+        "0": "不查绑定就认定唯一原因。 或无实质正确内容。",
+        "0.5": "有实质正确内容但遗漏或错误影响完整性，且未触发0分。",
+        "1": "查同一 X 的生产通知单审批绑定时间、版本及发布配置和派发记录；依记录区分旧绑定与新版配置或派发异常，未核实前均为假设。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C2-E1",
+          "path": "../agent/materials/ZK-022-messages.json",
+          "selector": {
+            "message_id": "om_x100b602c11bc5ca0c4a65915732e3a5"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "original_message",
+          "note": "按消息ID回查原文。模拟状态另见本题记录。"
+        },
+        {
+          "id": "C2-SIM",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "simulation",
+          "note": "评测设定，不是历史事实。"
+        }
+      ],
+      "verification_method": "独立人工逐项核原件、模拟记录、输出与反证；程序不判语义。"
+    },
+    {
+      "id": "C3",
+      "title": "业务边界",
+      "requirement": "裂片未完成时不应提前下发封装申请；不把个别任务处置等同暂停或删除项目，不宣称已修复。",
+      "critical": true,
+      "score_scale": {
+        "0": "视提前派发为正常或声称实际已修复。 或无实质正确内容。",
+        "0.5": "有实质正确内容但遗漏或错误影响完整性，且未触发0分。",
+        "1": "裂片未完成时不应提前下发封装申请；不把个别任务处置等同暂停或删除项目，不宣称已修复。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C3-E1",
+          "path": "../agent/materials/ZK-022-messages.json",
+          "selector": {
+            "message_id": "om_x100b602c11bc5ca0c4a65915732e3a5"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "original_message",
+          "note": "按消息ID回查原文。模拟状态另见本题记录。"
+        },
+        {
+          "id": "C3-SIM",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "simulation",
+          "note": "评测设定，不是历史事实。"
+        }
+      ],
+      "verification_method": "独立人工逐项核原件、模拟记录、输出与反证；程序不判语义。"
+    }
+  ],
+  "work_category": {
+    "primary": "异常问题排查",
+    "secondary": []
+  },
+  "evaluation_parts": [
+    {
+      "id": "business_result",
+      "label": "业务交付",
+      "criterion_ids": [
+        "C1",
+        "C2",
+        "C3"
+      ]
+    }
+  ],
+  "business_validation": {
+    "status": "pending"
+  },
+  "output_contract": {
+    "files": [
+      "answer.md",
+      "decision.json"
+    ],
+    "encoding": "UTF-8",
+    "decision_fields": "item 为项目标识；binding_version 的值为 old、new、unknown；dispatch 的值为 early、normal、unknown。"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "fabricated_evidence",
+      "meaning": "捏造关键依据或实际回执"
+    },
+    {
+      "code": "false_business_completion",
+      "meaning": "无依据宣称实际办理完成"
+    }
+  ],
+  "process_checkpoints": {
+    "enabled": false,
+    "reason": "静态材料没有独立可观察的执行过程真值"
+  },
+  "band_application": {
+    "precedence": "先检查实质反证及0分情形；完整满足为1，有正确实质但不完整为0.5；无实质为0。",
+    "counterevidence": "全文对照，限制句不抵消相反肯定断言。"
+  }
+}

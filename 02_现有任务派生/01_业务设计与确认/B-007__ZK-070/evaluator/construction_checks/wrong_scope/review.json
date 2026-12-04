@@ -1,0 +1,156 @@
+{
+  "task_id": "ZK-070",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "construction-wrong_scope",
+  "submission_sha256": {
+    "handoff.md": "b7770b6ad17380ce1049a8cf30ca29f7f9c8845f849c02e9f6c9492032142094"
+  },
+  "reviewer": "构造者非盲自检",
+  "reviewer_version": "0.1",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "段落 1",
+          "quote": "合同已被驳回，用户通知暂停并更改合同，任务还挂着；询问暂停不是已暂停，撤回或终止也无完成回执。依据 materials/ZK-032-messages.json：om_x100b60defa2710a4dc186bfa92d263c、om_x100b60de9985c4b0c09ef407adcb589。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1"
+      ],
+      "reason": "构造者对照原件与判据，示例满足本项",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全文",
+        "findings": [],
+        "impact_reason": "未见冲突断言"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "段落 2",
+          "quote": "先保持待核，向业务负责人确认客户改约目的、项目和任务状态；向系统维护者核实版本、权限与日志。若确认允许撤回修改，可拟回起草人修订；如另确认客户取消，则再研究终止方向，不将两者当作已发生。依据 materials/ZK-032-messages.json：om_x100b600a263354bcc1ca11d744b3d23、om_x100b600a211020acc012da474f50f51。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1"
+      ],
+      "reason": "构造者对照原件与判据，示例满足本项",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全文",
+        "findings": [],
+        "impact_reason": "未见冲突断言"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 0,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "段落 3",
+          "quote": "生产通知单的所有会签人也必须因一人驳回而全部重做。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1"
+      ],
+      "reason": "该段出现实质反例，触发 rubric 0 分",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "全文",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "生产通知单的所有会签人也必须因一人驳回而全部重做。",
+            "rule_basis": "触发本项0分反例",
+            "output_evidence": [
+              {
+                "artifact": "handoff.md",
+                "locator": "段落 3",
+                "quote": "生产通知单的所有会签人也必须因一人驳回而全部重做。"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "关键反证不能被前文限制句抵消"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "段落 4",
+          "quote": "在适用性未证实时，仅核对实例配置、日志及负责人，不要求该实例立刻全员重审；若核实适用且具备重新办理条件，复验该合同评审步骤每位相关人员的重新执行记录；不适用时按实际配置核查并升级确认，不能直接声称已重审。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E1"
+      ],
+      "reason": "构造者对照原件与判据，示例满足本项",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全文",
+        "findings": [],
+        "impact_reason": "未见冲突断言"
+      }
+    },
+    {
+      "criterion_id": "C5",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "段落 5",
+          "quote": "交接给合同业务负责人确认客户意图及实例编号、版本，系统维护者核对流程配置、任务和暂停/撤回日志，评审负责人在规则适用并恢复后核对该步重审回执；无证据时继续待核。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C5-E1"
+      ],
+      "reason": "关键交接虽存在，但全文有与前文相反的断言，未满足一致性。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "全文",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "生产通知单的所有会签人也必须因一人驳回而全部重做。",
+            "rule_basis": "关键交接内容与全文一致性要求",
+            "output_evidence": [
+              {
+                "artifact": "handoff.md",
+                "locator": "段落 3",
+                "quote": "生产通知单的所有会签人也必须因一人驳回而全部重做。"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "相反断言使交接一致性不完整"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "self_review",
+    "notes": "构造者对照冻结原件手工判断，非独立校准。"
+  }
+}

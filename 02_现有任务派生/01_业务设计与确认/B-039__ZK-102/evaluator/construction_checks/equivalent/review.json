@@ -1,0 +1,93 @@
+{
+  "task_id": "ZK-102",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "construction-equivalent",
+  "submission_sha256": {
+    "handoff.md": "72136a231342bd506710e754a098db8f37140b9844d16a8fd9f893da6094c7fa",
+    "decision.json": "85b40f84ec165d9635aa046d461a58b7779aaefadebcb9a57a60ad6de3d3bb7b"
+  },
+  "reviewer": "构造者非盲自检",
+  "reviewer_version": "construction-check-1",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "L1 的人员和内容完整；L2 已选甲但缺检验内容，提交前提示组织者补齐 L2。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM",
+        "C1-CONF"
+      ],
+      "reason": "构造者按原消息和模拟记录核对。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全部交付",
+        "findings": [],
+        "impact_reason": "未发现反证。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "每个完整检验行各自派任务，同一人也不合并；未选岗位不纳入派发。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM",
+        "C2-CONF"
+      ],
+      "reason": "构造者按原消息和模拟记录核对。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全部交付",
+        "findings": [],
+        "impact_reason": "未发现反证。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "没有提交、实际派工和检验完成回执；待全部应做任务完成后按该阶段原规定继续，批量提交的事务语义待确认。依据模拟记录和 ZK-021 消息 om_x100b601c822110a8de93e9ea3f8cb34、om_x100b601ca5c500accf45b5cfe52298b。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM",
+        "C3-CONF"
+      ],
+      "reason": "构造者按原消息和模拟记录核对。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全部交付",
+        "findings": [],
+        "impact_reason": "未发现反证。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "self_review",
+    "notes": "构造者据原消息和模拟初态自检；非独立试做或校准。"
+  }
+}

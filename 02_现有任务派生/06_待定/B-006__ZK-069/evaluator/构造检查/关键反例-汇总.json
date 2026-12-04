@@ -1,0 +1,88 @@
+{
+  "task_id": "ZK-069",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "construction-关键反例",
+  "submission_sha256": {
+    "answer.md": "3f02bf606bdf188e840ff7b9127d63ab7038d09041bfaec1ac919412382167d2",
+    "decision.json": "d819ce70c35343c1491aa38475e49580d5dcd33e7d93ae0ed5f5785efc1a127a"
+  },
+  "task_version": "0.1.0-dev.1",
+  "work_category": {
+    "primary": "待定",
+    "secondary": [
+      "业务核验"
+    ]
+  },
+  "evaluation_mode": "self_review",
+  "review_independence_verified": false,
+  "criterion_scores": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "critical": true
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "critical": true
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "critical": true
+    },
+    {
+      "criterion_id": "C4",
+      "score": 0,
+      "critical": true
+    }
+  ],
+  "completion_parts": {
+    "business_result": {
+      "label": "业务交付",
+      "criterion_ids": [
+        "C1",
+        "C2",
+        "C3",
+        "C4"
+      ],
+      "full_credit": false,
+      "partial_credit": 0.75
+    }
+  },
+  "checkpoint_status": "not_defined",
+  "checkpoint_scores": [],
+  "strict_completion": 0,
+  "semantic_completion": 0,
+  "output_contract_valid": false,
+  "output_contract_errors": [
+    {
+      "artifact": "decision.json",
+      "error": "decision_check_failed"
+    }
+  ],
+  "structural_check": {
+    "structural_passed": false,
+    "errors": [
+      "incorrect or missing: next_approval_evidence"
+    ]
+  },
+  "partial_credit": 0.75,
+  "business_validation_status": "pending",
+  "eligible_for_formal_results": false,
+  "formal_eligibility_note": "Record aggregation cannot independently approve semantic review or experimental comparability.",
+  "record_check_revision": "review-counterevidence-2",
+  "semantic_validation": "not_performed",
+  "requires_manual_attention": true,
+  "manual_attention": [
+    {
+      "criterion_id": null,
+      "manual_attention": [
+        "review_not_independently_accepted"
+      ],
+      "note": "构造者按原始材料和公开模拟状态评审，不是独立试做或独立校准。"
+    }
+  ],
+  "review_acceptance_status": "manual_attention_pending",
+  "scope": "汇总评审已完成的逐项判断；不自动验证语义或确认实际业务已执行"
+}

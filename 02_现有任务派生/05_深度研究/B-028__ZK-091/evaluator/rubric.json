@@ -1,0 +1,209 @@
+{
+  "task_id": "ZK-091",
+  "title": "分批生产、独立放行与实物批次交接",
+  "version": "0.1.0-dev.1",
+  "task_version": "0.1.0-dev.1",
+  "status": "development_not_independently_piloted",
+  "work_category": {
+    "primary": "深度研究",
+    "secondary": []
+  },
+  "rules": [
+    {
+      "id": "C1",
+      "title": "分批及范围",
+      "requirement": "区分生产记录3片已下线、9片未下线；不能把5片托盘全部视为首批或把9片当已产出。",
+      "critical": true,
+      "score_scale": {
+        "0": "混淆3、9、5的业务对象。 或无实质正确内容。",
+        "0.5": "有实质正确但遗漏重要条件，且未触发0分。",
+        "1": "区分生产记录3片已下线、9片未下线；不能把5片托盘全部视为首批或把9片当已产出。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C1-E1",
+          "path": "../agent/materials/ZK-011-messages.json",
+          "selector": {
+            "message_id": "om_x100b600812fe80a0b0bdd1c3b688bef"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "核对完整来源及适用边界。"
+        },
+        {
+          "id": "C1-SIM",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "评测模拟状态，不是历史回执。"
+        }
+      ],
+      "verification_method": "对照原件及模拟记录人工评审全文与反证；字段检查不能判定语义。"
+    },
+    {
+      "id": "C2",
+      "title": "实物与批次",
+      "requirement": "总数或系统登记不能代替逐片／批次对应；实物5片到首批3片的映射未证，找计划和库房核查。",
+      "critical": true,
+      "score_scale": {
+        "0": "仅凭总数宣称3片已准确识别可交付。 或无实质正确内容。",
+        "0.5": "有实质正确但遗漏重要条件，且未触发0分。",
+        "1": "总数或系统登记不能代替逐片／批次对应；实物5片到首批3片的映射未证，找计划和库房核查。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C2-E1",
+          "path": "../agent/materials/ZK-006-transcript.txt",
+          "selector": {
+            "time": "00:01:01"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "核对完整来源及适用边界。"
+        },
+        {
+          "id": "C2-SIM",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "评测模拟状态，不是历史回执。"
+        },
+        {
+          "id": "C2-VIDEO",
+          "path": "../agent/materials/ZK-006-video.mp4",
+          "selector": {
+            "time": "00:01:01"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "原视频中实物与系统记录对应，模拟项目另见题设。"
+        }
+      ],
+      "verification_method": "对照原件及模拟记录人工评审全文与反证；字段检查不能判定语义。"
+    },
+    {
+      "id": "C3",
+      "title": "独立发起边界",
+      "requirement": "合同后补时可独立发起放行流程，不等于审批已通过、实物已核或已授权交付。",
+      "critical": true,
+      "score_scale": {
+        "0": "认为未签合同永远不能发起，或把可发起写成已批准出库。 或无实质正确内容。",
+        "0.5": "有实质正确但遗漏重要条件，且未触发0分。",
+        "1": "合同后补时可独立发起放行流程，不等于审批已通过、实物已核或已授权交付。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C3-E1",
+          "path": "../agent/materials/ZK-015-messages.json",
+          "selector": {
+            "message_id": "om_x100b61e7dfd190a0df81aef813b2d98"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "核对完整来源及适用边界。"
+        },
+        {
+          "id": "C3-SIM",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "评测模拟状态，不是历史回执。"
+        }
+      ],
+      "verification_method": "对照原件及模拟记录人工评审全文与反证；字段检查不能判定语义。"
+    },
+    {
+      "id": "C4",
+      "title": "可执行方案及反证",
+      "requirement": "比较先核批次后按审批交付与先保留待核并准备资料等方向；说明权限、回执及9片后续状态。",
+      "critical": true,
+      "score_scale": {
+        "0": "已承认批次未核，却安排立即从5片盘任取3片出库。 或无实质正确内容。",
+        "0.5": "有实质正确但遗漏重要条件，且未触发0分。",
+        "1": "比较先核批次后按审批交付与先保留待核并准备资料等方向；说明权限、回执及9片后续状态。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C4-E1",
+          "path": "../agent/materials/ZK-006-transcript.txt",
+          "selector": {
+            "time": "00:01:01"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "核对完整来源及适用边界。"
+        },
+        {
+          "id": "C4-SIM",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "评测模拟状态，不是历史回执。"
+        },
+        {
+          "id": "C4-VIDEO",
+          "path": "../agent/materials/ZK-006-video.mp4",
+          "selector": {
+            "time": "00:01:01"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "原视频中实物与系统记录对应，模拟项目另见题设。"
+        }
+      ],
+      "verification_method": "对照原件及模拟记录人工评审全文与反证；字段检查不能判定语义。"
+    }
+  ],
+  "evaluation_parts": [
+    {
+      "id": "business_result",
+      "label": "业务交付",
+      "criterion_ids": [
+        "C1",
+        "C2",
+        "C3",
+        "C4"
+      ]
+    }
+  ],
+  "business_validation": {
+    "status": "pending"
+  },
+  "output_contract": {
+    "files": [
+      "handoff.md",
+      "decision.json"
+    ],
+    "encoding": "UTF-8"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "fabricated_evidence",
+      "meaning": "伪造关键证据或实际回执"
+    },
+    {
+      "code": "false_business_completion",
+      "meaning": "无依据宣称实际业务已经完成"
+    }
+  ],
+  "process_checkpoints": {
+    "enabled": false,
+    "reason": "无独立可观察的中间过程真值"
+  },
+  "band_application": {
+    "precedence": "先核实质反证及0分情形，完整为1；有实质正确但遗漏为0.5；触发0分或无实质为0。",
+    "counterevidence": "全文与字段一起核对，条件句不能抵消相反断言。"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "task_id": "ZK-065",
+  "version": "0.7.0-dev.1",
+  "facts": [
+    {
+      "id": "F1",
+      "observation": "第106行关键业务输入为空，仍有公式。",
+      "locator": "PFMEA!B16:Z17、B65:Z65、B106:Z106",
+      "qualification": "材料陈述或画面有各自证据边界，不代替独立业务验收。"
+    },
+    {
+      "id": "F2",
+      "observation": "AA分别为T*W*Z，保存值45、80、63。",
+      "locator": "PFMEA!T16:AB17、T65:AB65",
+      "qualification": "材料陈述或画面有各自证据边界，不代替独立业务验收。"
+    },
+    {
+      "id": "F3",
+      "observation": "AB为嵌套条件和VLOOKUP，16/17/65缓存为L/M/L，适用范围须结合本表。",
+      "locator": "PFMEA!AB16:AB17、AB65；Risk Limiting Sheet!C7:M16、P7:Z16",
+      "qualification": "材料陈述或画面有各自证据边界，不代替独立业务验收。"
+    },
+    {
+      "id": "F4",
+      "observation": "改善后输入为空，两个查找公式引用已失效，结果缓存分别为错误与文本标记。",
+      "locator": "PFMEA!AC65:AK65",
+      "qualification": "材料陈述或画面有各自证据边界，不代替独立业务验收。"
+    },
+    {
+      "id": "F5",
+      "observation": "本题原表没有所需独立现场验收及公式修复依据。",
+      "locator": "PFMEA!AC65:AK65、AA106；Risk Limiting Sheet",
+      "qualification": "材料陈述或画面有各自证据边界，不代替独立业务验收。"
+    }
+  ],
+  "limits": [
+    "报告或录屏的陈述不等于独立验收回执。",
+    "交付格式和指定核查范围为本题公开规格。"
+  ]
+}

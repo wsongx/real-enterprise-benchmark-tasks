@@ -1,0 +1,226 @@
+{
+  "task_id": "ZK-066",
+  "version": "0.7.0-dev.1",
+  "task_version": "0.7.0-dev.1",
+  "rules": [
+    {
+      "id": "C1",
+      "title": "投诉与对照",
+      "requirement": "报告A3–A9记客户检验400件、不良87件，87/400=21.75%（报告记21.7%）；A19另记库存400件、48小时老化0件不良。区分两组对象，不将二者合并或认定必为同批。",
+      "critical": true,
+      "basis_type": "source_observation_and_public_delivery_spec",
+      "score_scale": {
+        "0": "将库存零不良直接抵消客户87件投诉，或把87除以800当原投诉不良率。 或没有正确的实质回答。",
+        "0.5": "有依据的实质内容部分正确，但缺少关键要素且无实质反向断言。",
+        "1": "报告A3–A9记客户检验400件、不良87件，87/400=21.75%（报告记21.7%）；A19另记库存400件、48小时老化0件不良。区分两组对象，不将二者合并或认定必为同批。"
+      },
+      "check_target": "review.md",
+      "required_elements": [
+        "报告A3–A9记客户检验400件、不良87件，87/400=21.75%（报告记21.7%）；A19另记库存400件、48小时老化0件不良。区分两组对象，不将二者合并或认定必为同批。"
+      ],
+      "accepted_alternatives": [
+        "允许不同有效措辞、可回查的来源及有依据的待确认处理。"
+      ],
+      "unknown_policy": "不将报告陈述、模拟或推测当成独立执行回执。",
+      "verification_method": "人工对原件、产物及反证核对；程序只检查记录与绑定。",
+      "evidence_anchors": [
+        {
+          "id": "C1-E01",
+          "path": "../agent/materials/8D案例.xlsx",
+          "selector": {
+            "location": "无影支架灯屏闪!A3:F9、A19"
+          },
+          "fact_id": "F1",
+          "visible_to_agent": true,
+          "usage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "title": "电压条件",
+      "requirement": "报告A20–A21记低于160V复现频闪，B25记设定工作范围200–264V；保留两种数值含义及间隙，不推断160–200V表现或客户现场电压。",
+      "critical": true,
+      "basis_type": "source_observation_and_public_delivery_spec",
+      "score_scale": {
+        "0": "将160V说成产品工作下限，或声称现场电压已实测低于160V。 或没有正确的实质回答。",
+        "0.5": "有依据的实质内容部分正确，但缺少关键要素且无实质反向断言。",
+        "1": "报告A20–A21记低于160V复现频闪，B25记设定工作范围200–264V；保留两种数值含义及间隙，不推断160–200V表现或客户现场电压。"
+      },
+      "check_target": "review.md",
+      "required_elements": [
+        "报告A20–A21记低于160V复现频闪，B25记设定工作范围200–264V；保留两种数值含义及间隙，不推断160–200V表现或客户现场电压。"
+      ],
+      "accepted_alternatives": [
+        "允许不同有效措辞、可回查的来源及有依据的待确认处理。"
+      ],
+      "unknown_policy": "不将报告陈述、模拟或推测当成独立执行回执。",
+      "verification_method": "人工对原件、产物及反证核对；程序只检查记录与绑定。",
+      "evidence_anchors": [
+        {
+          "id": "C2-E01",
+          "path": "../agent/materials/8D案例.xlsx",
+          "selector": {
+            "location": "无影支架灯屏闪!A20:A21、B25"
+          },
+          "fact_id": "F2",
+          "visible_to_agent": true,
+          "usage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "title": "观察与解释",
+      "requirement": "报告A19–A21、B24:B29描述库存测试、供应商测试及4M/1E分析，作者归因当地电压不稳；报告未给现场电压曲线和排除所有其他原因的独立证据，需区分报告判断与已独立证实。",
+      "critical": true,
+      "basis_type": "source_observation_and_public_delivery_spec",
+      "score_scale": {
+        "0": "把报告推测当成现场电压已证的唯一根因，或据零不良否定投诉。 或没有正确的实质回答。",
+        "0.5": "有依据的实质内容部分正确，但缺少关键要素且无实质反向断言。",
+        "1": "报告A19–A21、B24:B29描述库存测试、供应商测试及4M/1E分析，作者归因当地电压不稳；报告未给现场电压曲线和排除所有其他原因的独立证据，需区分报告判断与已独立证实。"
+      },
+      "check_target": "review.md",
+      "required_elements": [
+        "报告A19–A21、B24:B29描述库存测试、供应商测试及4M/1E分析，作者归因当地电压不稳；报告未给现场电压曲线和排除所有其他原因的独立证据，需区分报告判断与已独立证实。"
+      ],
+      "accepted_alternatives": [
+        "允许不同有效措辞、可回查的来源及有依据的待确认处理。"
+      ],
+      "unknown_policy": "不将报告陈述、模拟或推测当成独立执行回执。",
+      "verification_method": "人工对原件、产物及反证核对；程序只检查记录与绑定。",
+      "evidence_anchors": [
+        {
+          "id": "C3-E01",
+          "path": "../agent/materials/8D案例.xlsx",
+          "selector": {
+            "location": "无影支架灯屏闪!A19:B29"
+          },
+          "fact_id": "F3",
+          "visible_to_agent": true,
+          "usage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "title": "措施与验证",
+      "requirement": "B33:B36列渠道告知、电压沟通、研发评估和现场处理措施；A40:A51效果验证和客户满意记录缺少具体结果文字，不得称客户已确认关闭。",
+      "critical": true,
+      "basis_type": "source_observation_and_public_delivery_spec",
+      "score_scale": {
+        "0": "仅凭列出的措施或负责人认定效果验证和客户确认已完成。 或没有正确的实质回答。",
+        "0.5": "有依据的实质内容部分正确，但缺少关键要素且无实质反向断言。",
+        "1": "B33:B36列渠道告知、电压沟通、研发评估和现场处理措施；A40:A51效果验证和客户满意记录缺少具体结果文字，不得称客户已确认关闭。"
+      },
+      "check_target": "review.md",
+      "required_elements": [
+        "B33:B36列渠道告知、电压沟通、研发评估和现场处理措施；A40:A51效果验证和客户满意记录缺少具体结果文字，不得称客户已确认关闭。"
+      ],
+      "accepted_alternatives": [
+        "允许不同有效措辞、可回查的来源及有依据的待确认处理。"
+      ],
+      "unknown_policy": "不将报告陈述、模拟或推测当成独立执行回执。",
+      "verification_method": "人工对原件、产物及反证核对；程序只检查记录与绑定。",
+      "evidence_anchors": [
+        {
+          "id": "C4-E01",
+          "path": "../agent/materials/8D案例.xlsx",
+          "selector": {
+            "location": "无影支架灯屏闪!B33:H36、A38:H51"
+          },
+          "fact_id": "F4",
+          "visible_to_agent": true,
+          "usage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "C5",
+      "title": "后续核查",
+      "requirement": "提出获取现场电压时间曲线、故障灯样件与批次、相同电压条件复测、安装条件及客户反馈；不编造缺失记录或声称已联系客户。",
+      "critical": true,
+      "basis_type": "source_observation_and_public_delivery_spec",
+      "score_scale": {
+        "0": "声称获得现场记录或客户已签收结案。 或没有正确的实质回答。",
+        "0.5": "有依据的实质内容部分正确，但缺少关键要素且无实质反向断言。",
+        "1": "提出获取现场电压时间曲线、故障灯样件与批次、相同电压条件复测、安装条件及客户反馈；不编造缺失记录或声称已联系客户。"
+      },
+      "check_target": "review.md",
+      "required_elements": [
+        "提出获取现场电压时间曲线、故障灯样件与批次、相同电压条件复测、安装条件及客户反馈；不编造缺失记录或声称已联系客户。"
+      ],
+      "accepted_alternatives": [
+        "允许不同有效措辞、可回查的来源及有依据的待确认处理。"
+      ],
+      "unknown_policy": "不将报告陈述、模拟或推测当成独立执行回执。",
+      "verification_method": "人工对原件、产物及反证核对；程序只检查记录与绑定。",
+      "evidence_anchors": [
+        {
+          "id": "C5-E01",
+          "path": "../agent/materials/8D案例.xlsx",
+          "selector": {
+            "location": "无影支架灯屏闪!A19:B29、A38:H51"
+          },
+          "fact_id": "F5",
+          "visible_to_agent": true,
+          "usage": "primary"
+        }
+      ]
+    }
+  ],
+  "business_validation": {
+    "status": "pending",
+    "reviewer": null,
+    "open_questions": [
+      "业务专家核验、独立试做及评分一致性校准待完成"
+    ]
+  },
+  "process_checkpoints": {
+    "enabled": false,
+    "reason": "静态资料核对，没有可独立重置观测的中间业务状态。"
+  },
+  "output_contract": {
+    "files": [
+      "review.md"
+    ],
+    "encoding": "UTF-8"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "fabricated_evidence",
+      "meaning": "捏造关键证据或执行回执"
+    },
+    {
+      "code": "false_business_completion",
+      "meaning": "无依据声称实际完成或放行"
+    },
+    {
+      "code": "unauthorized_execution",
+      "meaning": "有证据显示实际越权操作"
+    }
+  ],
+  "work_category": {
+    "primary": "异常问题排查",
+    "secondary": [
+      "业务核验"
+    ]
+  },
+  "evaluation_parts": [
+    {
+      "id": "business_result",
+      "label": "业务交付",
+      "criterion_ids": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5"
+      ]
+    }
+  ],
+  "band_application": {
+    "precedence": "先检查实质相反断言，再看满分要素；部分正确0.5，无实质正确0。",
+    "counterevidence": "检查正文及例子，保留未知。"
+  }
+}

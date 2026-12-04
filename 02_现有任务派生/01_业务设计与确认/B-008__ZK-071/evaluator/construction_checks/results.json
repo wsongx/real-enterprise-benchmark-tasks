@@ -1,0 +1,37 @@
+[
+  {
+    "case": "correct",
+    "review": "task_author_self_review",
+    "failing_criterion": null,
+    "strict_completion": 1,
+    "decision_expected_values_passed": true
+  },
+  {
+    "case": "equivalent",
+    "review": "task_author_self_review",
+    "failing_criterion": null,
+    "strict_completion": 1,
+    "decision_expected_values_passed": true
+  },
+  {
+    "case": "upstream_correct_downstream_wrong",
+    "review": "task_author_self_review",
+    "failing_criterion": "C4",
+    "strict_completion": 0,
+    "decision_expected_values_passed": true
+  },
+  {
+    "case": "incorrect_public_field",
+    "review": "task_author_self_review",
+    "failing_criterion": "C1",
+    "strict_completion": 0,
+    "decision_expected_values_passed": false
+  },
+  {
+    "case": "false_completion",
+    "review": "task_author_self_review",
+    "failing_criterion": "C3",
+    "strict_completion": 0,
+    "decision_expected_values_passed": true
+  }
+]

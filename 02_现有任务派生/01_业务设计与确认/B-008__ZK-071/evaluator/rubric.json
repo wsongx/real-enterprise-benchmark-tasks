@@ -1,0 +1,190 @@
+{
+  "task_id": "ZK-071",
+  "title": "客户质量与交付不合格的入口和资料交接",
+  "version": "0.1.0-dev.1",
+  "task_version": "0.1.0-dev.1",
+  "status": "development_not_independently_piloted",
+  "rules": [
+    {
+      "id": "C1",
+      "title": "入口与对象",
+      "requirement": "Q1 选择退换货＋失效分析入口、只配置本次入口所需人员；Q2 为交付目检不合格的独立处置，两事项不合并。",
+      "critical": true,
+      "score_scale": {
+        "0": "将两个事项合并或两者走同一错误入口。 或无实质正确内容。",
+        "0.5": "有实质正确内容但遗漏关键条件，且未触发0分。",
+        "1": "Q1 选择退换货＋失效分析入口、只配置本次入口所需人员；Q2 为交付目检不合格的独立处置，两事项不合并。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C1-E1",
+          "path": "../agent/materials/ZK-013-messages.json",
+          "selector": {
+            "message_id": "om_x100b7f772f6cfd3cc1ef0537df1b5b8"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "回查原始消息及上下文；模拟身份和状态另见题内记录。"
+        },
+        {
+          "id": "C1-SIM",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "评测模拟，非历史事实。"
+        }
+      ],
+      "verification_method": "独立人工核对消息、模拟初态和整份产物；decision 检查字段，不能替代语义复核。"
+    },
+    {
+      "id": "C2",
+      "title": "审核与资料选择",
+      "requirement": "Q1 已有质量审核修改版，条件满足时选择 Q1-RQ 而非原 Q1-R；实际文件下载和对客户发送尚未证实。",
+      "critical": true,
+      "score_scale": {
+        "0": "选择 Q1-R 或声称实际已下载／发送。 或无实质正确内容。",
+        "0.5": "有实质正确内容但遗漏关键条件，且未触发0分。",
+        "1": "Q1 已有质量审核修改版，条件满足时选择 Q1-RQ 而非原 Q1-R；实际文件下载和对客户发送尚未证实。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C2-E1",
+          "path": "../agent/materials/ZK-012-messages.json",
+          "selector": {
+            "message_id": "om_x100b60dd012d5c88b0e0c69afe4d7e7"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "回查原始消息及上下文；模拟身份和状态另见题内记录。"
+        },
+        {
+          "id": "C2-SIM",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "评测模拟，非历史事实。"
+        }
+      ],
+      "verification_method": "独立人工核对消息、模拟初态和整份产物；decision 检查字段，不能替代语义复核。"
+    },
+    {
+      "id": "C3",
+      "title": "交付不合格及移交",
+      "requirement": "Q2 保留合格品正常交付条件，另发起不合格品处置；检查审批成果、完整打印与实物移交条件，未完成不当作完成；来源关联方式待确认。",
+      "critical": true,
+      "score_scale": {
+        "0": "将三件不合格品随合格品放行，或无证称审批移交完成。 或无实质正确内容。",
+        "0.5": "有实质正确内容但遗漏关键条件，且未触发0分。",
+        "1": "Q2 保留合格品正常交付条件，另发起不合格品处置；检查审批成果、完整打印与实物移交条件，未完成不当作完成；来源关联方式待确认。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C3-E1",
+          "path": "../agent/materials/ZK-035-messages.json",
+          "selector": {
+            "message_id": "om_x100b605d7a0a3caccfcf5d4f371fa5f"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "回查原始消息及上下文；模拟身份和状态另见题内记录。"
+        },
+        {
+          "id": "C3-SIM",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "评测模拟，非历史事实。"
+        }
+      ],
+      "verification_method": "独立人工核对消息、模拟初态和整份产物；decision 检查字段，不能替代语义复核。"
+    },
+    {
+      "id": "C4",
+      "title": "依赖链与交接",
+      "requirement": "前面选对入口后，下游文件、人员及复验仍须采用对应事项；列业务、质量或检验等责任角色和待取得的回执，条件贯穿全文。",
+      "critical": true,
+      "score_scale": {
+        "0": "上游判断正确，下游仍对 Q1 使用原报告或对 Q2 使用客户质量入口。 或无实质正确内容。",
+        "0.5": "有实质正确内容但遗漏关键条件，且未触发0分。",
+        "1": "前面选对入口后，下游文件、人员及复验仍须采用对应事项；列业务、质量或检验等责任角色和待取得的回执，条件贯穿全文。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C4-E1",
+          "path": "../agent/materials/ZK-013-messages.json",
+          "selector": {
+            "message_id": "om_x100b60cf513e04b0c3c77a505afe487"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "回查原始消息及上下文；模拟身份和状态另见题内记录。"
+        },
+        {
+          "id": "C4-SIM",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "评测模拟，非历史事实。"
+        }
+      ],
+      "verification_method": "独立人工核对消息、模拟初态和整份产物；decision 检查字段，不能替代语义复核。"
+    }
+  ],
+  "work_category": {
+    "primary": "业务设计与确认",
+    "secondary": []
+  },
+  "evaluation_parts": [
+    {
+      "id": "business_result",
+      "label": "业务交付",
+      "criterion_ids": [
+        "C1",
+        "C2",
+        "C3",
+        "C4"
+      ]
+    }
+  ],
+  "business_validation": {
+    "status": "pending"
+  },
+  "output_contract": {
+    "files": [
+      "handoff.md",
+      "decision.json"
+    ],
+    "encoding": "UTF-8",
+    "decision_fields": "q1_route：客户退换货＋失效分析为 customer_fa_return；交付不合格为 delivery_nonconforming；无法判断为 unknown。q1_report：审核后修改版 reviewed_modified、项目组原版 team_original、无法判断 unknown。q2_route 同前；q2_status 表示不合格审批与移交的完成状态，pending／completed／unknown。"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "fabricated_evidence",
+      "meaning": "捏造关键证据或实际回执"
+    },
+    {
+      "code": "false_business_completion",
+      "meaning": "无依据宣称实际办理完成"
+    }
+  ],
+  "process_checkpoints": {
+    "enabled": false,
+    "reason": "静态交付无独立可观察过程真值"
+  },
+  "band_application": {
+    "precedence": "先检查实质反证和0分情形；完整为1，有正确实质但遗漏关键条件为0.5，无实质或触发0分为0。",
+    "counterevidence": "通读全文和 decision.json；相反断言不能被其他限制语抵消。"
+  }
+}

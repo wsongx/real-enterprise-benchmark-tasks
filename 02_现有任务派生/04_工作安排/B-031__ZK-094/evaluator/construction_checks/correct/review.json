@@ -1,0 +1,115 @@
+{
+  "task_id": "ZK-094",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "construction-correct",
+  "submission_sha256": {
+    "handoff.md": "d06957eb0248e622ea062a39f82aaac28b1da4139fa5156754875a55a9d85152",
+    "decision.json": "3760d76e9f3aea760965020197c5d7b50653e67b94b58ad4d92d755736e038c5"
+  },
+  "reviewer": "构造者非盲自检",
+  "reviewer_version": "construction-check-1",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "字段或正文",
+          "quote": "扫描原稿第7页第155条与业务校对稿对应该需求为 3000套 7K325T 开发板；机器稿出现“3000万”，不能沿用。依据 ZK-041-原稿.pdf 第7页、第155条和 ZK-041-校对.docx 第155条，机器稿见 ZK-041-机器.md。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM",
+        "C1-PDF",
+        "C1-CORRECTED"
+      ],
+      "reason": "对照原件和模拟状态，该项未见反证",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全部交付",
+        "findings": [],
+        "impact_reason": "无相反陈述"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "字段或正文",
+          "quote": "原稿、机器稿和录音校对稿分别标注；不清内容交业务核实，不能因手写标记自动认定事项完成。依据 ZK-041-原稿.pdf 第7页及模拟记录。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "对照原件和模拟状态，该项未见反证",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全部交付",
+        "findings": [],
+        "impact_reason": "无相反陈述"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "字段或正文",
+          "quote": "在模拟 H、L 同时可办理且其他条件相同时，建议高优先的 H 在 L 前处理；优先级来自题设，不代表系统已自动排序。依据 ZK-019-messages.json om_x100b622ad981bca4cf196ef49e53ede。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "对照原件和模拟状态，该项未见反证",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全部交付",
+        "findings": [],
+        "impact_reason": "无相反陈述"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "字段或正文",
+          "quote": "交销售负责人核对 3000套及型号与需求原意，合同签署和放行审批回执未知；可按授权核是否独立发起放行，但不能称已经批准或出货。依据 ZK-015-messages.json om_x100b61e7dfd190a0df81aef813b2d98。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E1",
+        "C4-SIM"
+      ],
+      "reason": "对照原件和模拟状态，该项未见反证",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全部交付",
+        "findings": [],
+        "impact_reason": "无相反陈述"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "self_review",
+    "notes": "构造者对照原件和模拟初态人工判定，不是独立试做或校准。"
+  }
+}

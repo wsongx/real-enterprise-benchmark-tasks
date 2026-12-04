@@ -1,0 +1,298 @@
+{
+  "chat_name": "内审",
+  "timezone": "Asia/Shanghai",
+  "start": "2026-11-10T00:00:00+08:00",
+  "cutoff": "2026-11-11T09:54:17.600+08:00",
+  "unresolved_reply_ids": [],
+  "messages": [
+    {
+      "message_id": "om_x100b6018dce19cb0cd33663fc9f694b",
+      "sent_at": "2026-11-10T15:34:58.884+08:00",
+      "edited_at": null,
+      "sender": "王凡",
+      "msg_type": "text",
+      "text": "一、现有比对材料的问题\n①文字信息冗余、内容晦涩，编号类标识（如「S0069」）不直观，难以落地执行；\n②流程与制度不在同一对照维度，无法直接对应校验，支撑不了日常审核。\n\n二、需求1：比对材料以「流程-制度对照审核清单」形式输出\n①用一张对照表格：左列放流程要求（表头绿色填充）；右列放制度对该节点的对应要求（表头紫色填充）；细分五个维度（动作/责任人/输入/输出/时间），每个维度都需要对比。\n②新增「差异识别」几列：由 AI 自动识别流程与制度的差异，并判定属于冲突还是可互补；（表头黄色填充）\n③新增「实际执行」列：执行人对照核查各节点落地情况；（表头蓝色填充）\n目标效果：即使没有体系经验的人，拿着清单也能找到所检查节点对应责任人、核查实执情况和提交资料是否正确；\n\n三、需求2：交付文件的 AI 校验\n①先按新格式整理出对照清单，若流程与制度存在冲突，优先把冲突解决掉再启动校验。\n②输入交付文件，AI 自动识别该文件归属哪个节点，并判定文件内容是否符合该节点的各个维度的要求。",
+      "resources": [],
+      "future_edit_omitted": false,
+      "parent_id": null,
+      "root_id": null,
+      "thread_id": null,
+      "message_position": "30",
+      "thread_message_position": null,
+      "deleted": false,
+      "mentions": [],
+      "context_ancestor": false
+    },
+    {
+      "message_id": "om_x100b6018dc29c0a4b0bfbbda5412c69",
+      "sent_at": "2026-11-10T15:35:10.411+08:00",
+      "edited_at": "2026-11-10T15:35:14.155+08:00",
+      "sender": "王凡",
+      "msg_type": "file",
+      "text": "<file key=\"file_v3_0017a_b5f8eef2-4af1-4243-874d-74bf63a1506g\" name=\"流程制度对照审核清单模板（20261110）.xlsx\"/>",
+      "resources": [
+        {
+          "path": "materials/内审/lark-im-resources/file_v3_0017a_b5f8eef2-4af1-4243-874d-74bf63a1506g.xlsx",
+          "label": "流程制度对照审核清单模板（20261110）.xlsx",
+          "key": "file_v3_0017a_b5f8eef2-4af1-4243-874d-74bf63a1506g"
+        }
+      ],
+      "future_edit_omitted": false,
+      "parent_id": null,
+      "root_id": null,
+      "thread_id": null,
+      "message_position": "31",
+      "thread_message_position": null,
+      "deleted": false,
+      "mentions": [],
+      "context_ancestor": false
+    },
+    {
+      "message_id": "om_x100b6018d46dbca4cf5d68ea864a34f",
+      "sent_at": "2026-11-10T15:37:14.167+08:00",
+      "edited_at": "2026-11-10T15:37:14.295+08:00",
+      "sender": "王凡",
+      "msg_type": "text",
+      "text": "@张冉 张老师，如上为今天会议沟通的需求，麻烦看下哈",
+      "resources": [],
+      "future_edit_omitted": false,
+      "parent_id": null,
+      "root_id": null,
+      "thread_id": null,
+      "message_position": "32",
+      "thread_message_position": null,
+      "deleted": false,
+      "mentions": [
+        {
+          "name": "张冉",
+          "key": "@_user_1"
+        }
+      ],
+      "context_ancestor": false
+    },
+    {
+      "message_id": "om_x100b6018efc8e8e8cfca84601810feb",
+      "sent_at": "2026-11-10T15:38:56.461+08:00",
+      "edited_at": null,
+      "sender": "张冉",
+      "msg_type": "text",
+      "text": "好的，我们看下",
+      "resources": [],
+      "future_edit_omitted": false,
+      "parent_id": null,
+      "root_id": null,
+      "thread_id": null,
+      "message_position": "33",
+      "thread_message_position": null,
+      "deleted": false,
+      "mentions": [],
+      "context_ancestor": false
+    },
+    {
+      "message_id": "om_x100b6018ea6bc8bcceba1beb7bfe18d",
+      "sent_at": "2026-11-10T15:39:54.413+08:00",
+      "edited_at": null,
+      "sender": "系统",
+      "msg_type": "system",
+      "text": "王凡 invited 黄亚慧 to the group. New members can view all chat history.",
+      "resources": [],
+      "future_edit_omitted": false,
+      "parent_id": null,
+      "root_id": null,
+      "thread_id": null,
+      "message_position": "34",
+      "thread_message_position": null,
+      "deleted": false,
+      "mentions": [],
+      "context_ancestor": false
+    },
+    {
+      "message_id": "om_x100b6004aad45ca0dc1b6fb1a0163c8",
+      "sent_at": "2026-11-10T20:29:53.743+08:00",
+      "edited_at": "2026-11-10T20:30:05.832+08:00",
+      "sender": "刘旭潮",
+      "msg_type": "file",
+      "text": "<file key=\"file_v3_0017a_95823ba1-f835-43ef-a863-8d29d247135g\" name=\"集成电路-科研-流程制度对照审核清单.xlsx\"/>",
+      "resources": [
+        {
+          "path": "materials/内审/lark-im-resources/file_v3_0017a_95823ba1-f835-43ef-a863-8d29d247135g.xlsx",
+          "label": "集成电路-科研-流程制度对照审核清单.xlsx",
+          "key": "file_v3_0017a_95823ba1-f835-43ef-a863-8d29d247135g"
+        }
+      ],
+      "future_edit_omitted": false,
+      "parent_id": null,
+      "root_id": null,
+      "thread_id": null,
+      "message_position": "35",
+      "thread_message_position": null,
+      "deleted": false,
+      "mentions": [],
+      "context_ancestor": false
+    },
+    {
+      "message_id": "om_x100b6004aad7a8b0dfd5db1f581fb39",
+      "sent_at": "2026-11-10T20:29:53.776+08:00",
+      "edited_at": "2026-11-10T20:30:11.342+08:00",
+      "sender": "刘旭潮",
+      "msg_type": "file",
+      "text": "<file key=\"file_v3_0017a_fb0fff91-863e-42f7-ba0a-60349355cdbg\" name=\"电源模块-生产-流程制度对照审核清单.xlsx\"/>",
+      "resources": [
+        {
+          "path": "materials/内审/lark-im-resources/file_v3_0017a_fb0fff91-863e-42f7-ba0a-60349355cdbg.xlsx",
+          "label": "电源模块-生产-流程制度对照审核清单.xlsx",
+          "key": "file_v3_0017a_fb0fff91-863e-42f7-ba0a-60349355cdbg"
+        }
+      ],
+      "future_edit_omitted": false,
+      "parent_id": null,
+      "root_id": null,
+      "thread_id": null,
+      "message_position": "36",
+      "thread_message_position": null,
+      "deleted": false,
+      "mentions": [],
+      "context_ancestor": false
+    },
+    {
+      "message_id": "om_x100b6004aad764a4c1be785695b4c53",
+      "sent_at": "2026-11-10T20:29:53.822+08:00",
+      "edited_at": "2026-11-10T20:30:16.264+08:00",
+      "sender": "刘旭潮",
+      "msg_type": "file",
+      "text": "<file key=\"file_v3_0017a_64f37d5d-94ed-46e1-a5f7-010bce1c946g\" name=\"电源模块-科研-流程制度对照审核清单.xlsx\"/>",
+      "resources": [
+        {
+          "path": "materials/内审/lark-im-resources/file_v3_0017a_64f37d5d-94ed-46e1-a5f7-010bce1c946g.xlsx",
+          "label": "电源模块-科研-流程制度对照审核清单.xlsx",
+          "key": "file_v3_0017a_64f37d5d-94ed-46e1-a5f7-010bce1c946g"
+        }
+      ],
+      "future_edit_omitted": false,
+      "parent_id": null,
+      "root_id": null,
+      "thread_id": null,
+      "message_position": "37",
+      "thread_message_position": null,
+      "deleted": false,
+      "mentions": [],
+      "context_ancestor": false
+    },
+    {
+      "message_id": "om_x100b6004aad754b0c1f75fe8fca6ea0",
+      "sent_at": "2026-11-10T20:29:53.834+08:00",
+      "edited_at": "2026-11-10T20:30:18.927+08:00",
+      "sender": "刘旭潮",
+      "msg_type": "file",
+      "text": "<file key=\"file_v3_0017a_ca39bae5-7fcf-4cf5-bb32-a28e3bccb56g\" name=\"集成电路-生产-流程制度对照审核清单.xlsx\"/>",
+      "resources": [
+        {
+          "path": "materials/内审/lark-im-resources/file_v3_0017a_ca39bae5-7fcf-4cf5-bb32-a28e3bccb56g.xlsx",
+          "label": "集成电路-生产-流程制度对照审核清单.xlsx",
+          "key": "file_v3_0017a_ca39bae5-7fcf-4cf5-bb32-a28e3bccb56g"
+        }
+      ],
+      "future_edit_omitted": false,
+      "parent_id": null,
+      "root_id": null,
+      "thread_id": null,
+      "message_position": "38",
+      "thread_message_position": null,
+      "deleted": false,
+      "mentions": [],
+      "context_ancestor": false
+    },
+    {
+      "message_id": "om_x100b6004a92110a8c0b5c19e78882a9",
+      "sent_at": "2026-11-10T20:30:54.896+08:00",
+      "edited_at": null,
+      "sender": "刘旭潮",
+      "msg_type": "text",
+      "text": "老师们麻烦有空看下",
+      "resources": [],
+      "future_edit_omitted": false,
+      "parent_id": null,
+      "root_id": null,
+      "thread_id": null,
+      "message_position": "39",
+      "thread_message_position": null,
+      "deleted": false,
+      "mentions": [],
+      "context_ancestor": false
+    },
+    {
+      "message_id": "om_x100b600553929ca4c0cdbcabfe14205",
+      "sent_at": "2026-11-10T20:45:10.088+08:00",
+      "edited_at": "2026-11-10T20:45:10.184+08:00",
+      "sender": "赵荟驰",
+      "msg_type": "text",
+      "text": "好的 收到@刘旭潮 您那边也辛苦了 我们这边会梳理下 然后尽快给您那边一个反馈 也辛苦@王凡 王老师从专业角度帮忙看下",
+      "resources": [],
+      "future_edit_omitted": false,
+      "parent_id": null,
+      "root_id": null,
+      "thread_id": null,
+      "message_position": "40",
+      "thread_message_position": null,
+      "deleted": false,
+      "mentions": [
+        {
+          "name": "刘旭潮",
+          "key": "@_user_1"
+        },
+        {
+          "name": "王凡",
+          "key": "@_user_2"
+        }
+      ],
+      "context_ancestor": false
+    },
+    {
+      "message_id": "om_x100b6005507764a8c4aed8a93db6059",
+      "sent_at": "2026-11-10T20:45:31.786+08:00",
+      "edited_at": null,
+      "sender": "刘旭潮",
+      "msg_type": "text",
+      "text": "好的荟驰总",
+      "resources": [],
+      "future_edit_omitted": false,
+      "parent_id": null,
+      "root_id": null,
+      "thread_id": null,
+      "message_position": "41",
+      "thread_message_position": null,
+      "deleted": false,
+      "mentions": [],
+      "context_ancestor": false
+    },
+    {
+      "message_id": "om_x100b6008e25d90a0cf69fde7af4f30e",
+      "sent_at": "2026-11-11T09:54:17.367+08:00",
+      "edited_at": "2026-11-11T09:54:17.506+08:00",
+      "sender": "王凡",
+      "msg_type": "post",
+      "text": "@张冉 张老师，关于输出的表格有几个问题想咨询一下：\n1、表中关于制度中对几个维度的描述，是否能够把制度来源标记一下？这样方便责任人找到对应的制度，冲突项也可以对照去修改制度文件\n2、节点名称与流程动作，是否可以保持与系统一致，系统是什么样的内容，前后是什么顺序，表里就弄成同样的，相当于1：1复刻出来。这样对应节点的人看一眼就知道表里这个节点对应的是系统上的哪里。现在表格前后行之间没有关联性，内容上也没有按照科研生产的几大阶段流程来分别列举\n3、表里有很多空格是什么意思，是制度中没有相关描述，还是AI没识别出来。比如 差异分析这列很多空格，有的没有制度描述但有差异分析，有的制度描述和差异都没有\n![Image](img_v3_0217b_ddd18e1c-b111-4362-a44e-c47bb8b81e9g)",
+      "resources": [
+        {
+          "path": "materials/内审/lark-im-resources/img_v3_0217b_ddd18e1c-b111-4362-a44e-c47bb8b81e9g.jpg",
+          "label": "图片 c47bb8b81e9g",
+          "key": "img_v3_0217b_ddd18e1c-b111-4362-a44e-c47bb8b81e9g"
+        }
+      ],
+      "future_edit_omitted": false,
+      "parent_id": null,
+      "root_id": null,
+      "thread_id": null,
+      "message_position": "42",
+      "thread_message_position": null,
+      "deleted": false,
+      "mentions": [
+        {
+          "name": "张冉",
+          "key": "@_user_1"
+        }
+      ],
+      "context_ancestor": false
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "task_id": "ZK-072",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "construction-correct",
+  "submission_sha256": {
+    "handoff.md": "bccc568bf51b08441267ccefa31d278137ff79d546e9683469160e9425d45075",
+    "decision.json": "f80badee445cb55a31c8ab57f4688992dfd70d6413d9f602f4e37ada5055cfcc"
+  },
+  "reviewer": "构造者非盲自检",
+  "reviewer_version": "construction-check-1",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "段落1",
+          "quote": "封装 B-01 有8件合格、2件不合格，合格率80%达到本模拟依据50%，因此整批结论为合格，但不意味着每件都合格。依据 materials/ZK-010-messages.json 的 om_x100b6155850b8ca4c137bacb1dd5c4b。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "对照原消息、模拟记录及本项要求。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全部输出",
+        "findings": [],
+        "impact_reason": "本项未见矛盾断言。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "段落2",
+          "quote": "封装阶段有不合格须先处置再出报告；此模拟记录中2件处置已完成，可以按其他适用条件准备出封装验收报告，报告尚未出具。依据 materials/ZK-010-messages.json 的 om_x100b6156d423f8a0df287010d744089。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "对照原消息、模拟记录及本项要求。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全部输出",
+        "findings": [],
+        "impact_reason": "本项未见矛盾断言。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "段落3",
+          "quote": "交付目检8件中7件合格、1件不合格；合格品按其他条件办理正常交付，1件另发起处置并在审批后核对处置资料、打印及实物移交条件。依据 materials/ZK-035-messages.json 的 om_x100b605d7a0a3caccfcf5d4f371fa5f。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "对照原消息、模拟记录及本项要求。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全部输出",
+        "findings": [],
+        "impact_reason": "本项未见矛盾断言。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "段落4",
+          "quote": "封装的2件与交付的1件是不同实物；每阶段保留独立数量及状态。模拟回执只说明题设初态，不能宣称历史实办，也不能说交付处置已完。依据 materials/ZK-010-messages.json 的 om_x100b6156d3a62ca4de467a6d27bfd7d。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E1",
+        "C4-SIM"
+      ],
+      "reason": "对照原消息、模拟记录及本项要求。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全部输出",
+        "findings": [],
+        "impact_reason": "本项未见矛盾断言。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "self_review",
+    "notes": "构造者对照原始消息与模拟初态人工逐项判定，不是独立校准。"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "facts": [
+    {
+      "criterion_id": "C1",
+      "source_path": "../agent/materials/ZK-004-messages.json",
+      "selector": {
+        "message_id": "om_x100b6074f000b8a0cfe8d49201abbc2"
+      },
+      "requirement": "RL 空白未证解决；复验需确认审批流与节点内容完整可读且能打印，不能把按钮或声称修复当成功。",
+      "note": "原件为规则／观察的依据，实例状态由模拟记录提供。"
+    },
+    {
+      "criterion_id": "C2",
+      "source_path": "../agent/materials/ZK-035-messages.json",
+      "selector": {
+        "message_id": "om_x100b6059e73484a8b3c74ea500bd5f1"
+      },
+      "requirement": "NCR 正文缺审批成果，要求将处置单内容和审批成果完整打印，核对后随实物交接；不能称已交接。",
+      "note": "原件为规则／观察的依据，实例状态由模拟记录提供。"
+    },
+    {
+      "criterion_id": "C3",
+      "source_path": "../agent/materials/ZK-005-R2-transcript.txt",
+      "selector": {
+        "time": "00:09:38"
+      },
+      "requirement": "QR 的审核、扫描与上传是不同状态；模拟已审核签章扫描，但上传回执尚缺，需完成并核实对应任务上传。",
+      "note": "原件为规则／观察的依据，实例状态由模拟记录提供。"
+    },
+    {
+      "criterion_id": "C4",
+      "source_path": "../agent/materials/ZK-035-messages.json",
+      "selector": {
+        "message_id": "om_x100b6091fae078a8cf5b7adfc49df22"
+      },
+      "requirement": "按 RL、NCR、QR 的不同对象分别安排复验及回执，不以一份文件通过代替其余文件；不宣称真实操作完成。",
+      "note": "原件为规则／观察的依据，实例状态由模拟记录提供。"
+    }
+  ],
+  "simulated_state": "评测模拟交付事项 D-01：放行审批单 RL 的打印页空白，未有成功复验；出厂检不合格处置单 NCR 已有审批内容，但测试打印仅有单据正文、缺审批成果，实物移交仍待办；随货检验报告 QR 已经审核、纸质签章和扫描，系统模拟记录明确尚未上传，且无上传任务回执。材料中的三种规则假设适用于此模拟事项；原历史案例是否属于同一合同或批次未知。这里的模拟纸质／审批状态不是现实执行回执。"
+}

@@ -1,0 +1,103 @@
+{
+  "task_id": "ZK-103",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "construction-wrong_field",
+  "submission_sha256": {
+    "handoff.md": "b3582d209629ca60ebf2f69e662f4128fb8564911e6573c04672845ea86208a1",
+    "decision.json": "c14ae09a1c1f8210ab212e79d17b076a085a687110032f891f970d82d0eb38d4"
+  },
+  "reviewer": "构造者非盲自检",
+  "reviewer_version": "construction-check-1",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "P5 审批绑定日志明确为 V2；08:30 的项目创建早于发布并不改变这一绑定记录。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "构造者依据原件与模拟状态核对。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全文与公开字段",
+        "findings": [],
+        "impact_reason": "未发现实质反证。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "T1 裂片未完成，应等待；T2 有同项目裂片完成回执，按模拟 V2 配置预期触发封装申请。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "构造者依据原件与模拟状态核对。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全文与公开字段",
+        "findings": [],
+        "impact_reason": "未发现实质反证。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 0,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "全文",
+          "quote": "\"T2_observed\": \"generated\""
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "构造者依据原件与模拟状态核对。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "全文与公开字段",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "下游动作或字段与状态冲突",
+            "rule_basis": "T2 的触发只是配置预期，实际生成未知；建议按 P5/V2 和 T2 后的生成日志、任务对象复验，不能写成已经实际派发。",
+            "output_evidence": [
+              {
+                "artifact": "decision.json",
+                "locator": "全文",
+                "quote": "\"T2_observed\": \"generated\""
+              }
+            ]
+          }
+        ],
+        "impact_reason": "下游错误或字段矛盾影响该项。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "self_review",
+    "notes": "构造者核对原材料和模拟初态，不是独立试做或评分校准。"
+  }
+}

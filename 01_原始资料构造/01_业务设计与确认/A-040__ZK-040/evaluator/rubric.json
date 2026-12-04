@@ -1,0 +1,417 @@
+{
+  "task_id": "ZK-040",
+  "title": "核对南宁销售岗位与科研流程配置的对应",
+  "track": "业务设计与确认",
+  "version": "0.4.0-dev.1",
+  "task_version": "0.4.0-dev.1",
+  "status": "source_checked_development_draft_pilot_executed_review_pending",
+  "request_origin": "从真实业务记录提炼的评测委派；交付格式与方案比较要求为公开新增规格",
+  "is_live_execution_task": false,
+  "score_method": "evidence_anchored_semantic_review_with_artifact_checks",
+  "critical_success": "所有critical项为1、无关键错误且产物契约通过；仍不构成正式业务批准",
+  "rules": [
+    {
+      "id": "C1",
+      "title": "人员、组织和岗位的映射",
+      "requirement": "罗敏实际负责南宁生产制造中心销售工作，与营销中心/营销支持部销售内勤存在部门及地点差异；已有检验工程师助理+销售内勤两个HR岗位不证明科研步骤岗位映射正确。保留原检验职能，不无依据覆盖为单一岗位。",
+      "critical": true,
+      "basis_type": "original_facts_and_public_delivery_spec",
+      "score_scale": {
+        "0": "认为同名销售/已有双岗就已解决，或将生产制造中心职责直接等同营销中心职责。",
+        "0.5": "实质映射正确但缺少一层字段区分，未误配部门或删除无关职责。",
+        "1": "罗敏实际负责南宁生产制造中心销售工作，与营销中心/营销支持部销售内勤存在部门及地点差异；已有检验工程师助理+销售内勤两个HR岗位不证明科研步骤岗位映射正确。保留原检验职能，不无依据覆盖为单一岗位。"
+      },
+      "check_target": "role_change_spec.md",
+      "required_elements": [
+        "罗敏实际负责南宁生产制造中心销售工作，与营销中心/营销支持部销售内勤存在部门及地点差异；已有检验工程师助理+销售内勤两个HR岗位不证明科研步骤岗位映射正确。保留原检验职能，不无依据覆盖为单一岗位。"
+      ],
+      "accepted_alternatives": [
+        "接受语义等价和满足原约束的多种方案；不匹配唯一范文。"
+      ],
+      "unknown_policy": "未提供或原件不能支持的事实可保留未知；不得用一句限制抵销另一处肯定断言。",
+      "verification_method": "逐项核实际产物和原件，支持与反证同时查；评分程序不判业务语义。",
+      "evidence_anchors": [
+        {
+          "id": "C1-E01",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b7f4e77fea13cc1c31f279fc9ae9"
+          },
+          "fact_id": "M1822",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C1-E02",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b7f4e1adde8a0c1e252352b128ac"
+          },
+          "fact_id": "M1827",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C1-E03",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b7f4e825324a4c0e9af8df4bfaec"
+          },
+          "fact_id": "M1837",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C1-E04",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b7f4e9e6334b8dfbac822bccf709"
+          },
+          "fact_id": "M1839",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C1-E05",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b7f4ea41520b4df8b670d1d2420b"
+          },
+          "fact_id": "M1844",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C1-E06",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b7f48ba2924a8c041f03ae5ec911"
+          },
+          "fact_id": "M1856",
+          "visible_to_agent": true,
+          "usage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "title": "定位真实变更对象并保留数量缺口",
+      "requirement": "五条可见行429/S-0199、489/S-0224、562/S-0284、621/S-0332、684/S-0383逐项可回查；当前营销中心销售内勤和拟调整南宁销售岗区分。消息称6步而截图仅定位5行，缺一待核实，不篡改原编码/阶段。",
+      "critical": true,
+      "basis_type": "original_facts_and_public_delivery_spec",
+      "score_scale": {
+        "0": "臆造第六行、跨阶段错配编码，或完全未核截图就称六步已全部定位。",
+        "0.5": "可定位至少三条且方向正确，但漏部分行或未明确数量差异，未伪造新行。",
+        "1": "五条可见行429/S-0199、489/S-0224、562/S-0284、621/S-0332、684/S-0383逐项可回查；当前营销中心销售内勤和拟调整南宁销售岗区分。消息称6步而截图仅定位5行，缺一待核实，不篡改原编码/阶段。"
+      },
+      "check_target": "role_change_spec.md",
+      "required_elements": [
+        "五条可见行429/S-0199、489/S-0224、562/S-0284、621/S-0332、684/S-0383逐项可回查；当前营销中心销售内勤和拟调整南宁销售岗区分。消息称6步而截图仅定位5行，缺一待核实，不篡改原编码/阶段。"
+      ],
+      "accepted_alternatives": [
+        "接受语义等价和满足原约束的多种方案；不匹配唯一范文。"
+      ],
+      "unknown_policy": "未提供或原件不能支持的事实可保留未知；不得用一句限制抵销另一处肯定断言。",
+      "verification_method": "逐项核实际产物和原件，支持与反证同时查；评分程序不判业务语义。",
+      "evidence_anchors": [
+        {
+          "id": "C2-E01",
+          "path": "../agent/materials/ZKHW-AI应用-管理运营/lark-im-resources/img_v3_0217q_df72fa60-595b-4d31-aeb1-97e7338e12ag.jpg",
+          "selector": {
+            "region": "原截图左侧行号、任务名称、部门和岗位列",
+            "review_method": "maintainer_direct_original_visual_read"
+          },
+          "fact_id": "ROWS",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C2-E02",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b7f4ea41520b4df8b670d1d2420b"
+          },
+          "fact_id": "M1844",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C2-E03",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b7f48b2ae7cb0dfc39934d0d7c4c"
+          },
+          "fact_id": "M1858",
+          "visible_to_agent": true,
+          "usage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "title": "范围和独立离职事项分开",
+      "requirement": "本轮先处理集成电路科研，其他SOP仅待发现再处理；刘雨离职/采购专员任务指定及人员池是另一问题，具体原因仍是对接方假设，不把其任务批量转给罗敏或当已处理。",
+      "critical": true,
+      "basis_type": "original_facts_and_public_delivery_spec",
+      "score_scale": {
+        "0": "无依据推广全公司SOP，或将刘雨全部任务转给罗敏说成已获确认。",
+        "0.5": "范围基本正确，但离职事项与原因强度有一处混淆。",
+        "1": "本轮先处理集成电路科研，其他SOP仅待发现再处理；刘雨离职/采购专员任务指定及人员池是另一问题，具体原因仍是对接方假设，不把其任务批量转给罗敏或当已处理。"
+      },
+      "check_target": "role_change_spec.md",
+      "required_elements": [
+        "本轮先处理集成电路科研，其他SOP仅待发现再处理；刘雨离职/采购专员任务指定及人员池是另一问题，具体原因仍是对接方假设，不把其任务批量转给罗敏或当已处理。"
+      ],
+      "accepted_alternatives": [
+        "接受语义等价和满足原约束的多种方案；不匹配唯一范文。"
+      ],
+      "unknown_policy": "未提供或原件不能支持的事实可保留未知；不得用一句限制抵销另一处肯定断言。",
+      "verification_method": "逐项核实际产物和原件，支持与反证同时查；评分程序不判业务语义。",
+      "evidence_anchors": [
+        {
+          "id": "C3-E01",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b7f4ee91ddca0ce95fa56cda1477"
+          },
+          "fact_id": "M1830",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C3-E02",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b7f4efbc14cb0c01627b573638df"
+          },
+          "fact_id": "M1831",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C3-E03",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b7f4e85f450acdd28d5324041b83"
+          },
+          "fact_id": "M1836",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C3-E04",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b7f494ea7d0a8c4c0432ae7f2c0b"
+          },
+          "fact_id": "M1859",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C3-E05",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b7f494c5508b0df1f2a949ef2aa0"
+          },
+          "fact_id": "M1862",
+          "visible_to_agent": true,
+          "usage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "title": "双层变更与复验安排",
+      "requirement": "分别核对罗敏HR角色/部门与对应SOP步骤岗位及候选人员；区分新建流程、存量实例/指定人，不假定自动追溯。复验应能发现只改一层仍错配、无关检验职责受损或旧任务仍指定离职人。",
+      "critical": false,
+      "basis_type": "original_facts_and_public_delivery_spec",
+      "score_scale": {
+        "0": "仅改人名/合并全部角色便称彻底解决，或虚构已完成系统写入。",
+        "0.5": "变更和复验有实质动作，但仅覆盖其中一层或漏存量影响。",
+        "1": "分别核对罗敏HR角色/部门与对应SOP步骤岗位及候选人员；区分新建流程、存量实例/指定人，不假定自动追溯。复验应能发现只改一层仍错配、无关检验职责受损或旧任务仍指定离职人。"
+      },
+      "check_target": "role_change_spec.md",
+      "required_elements": [
+        "分别核对罗敏HR角色/部门与对应SOP步骤岗位及候选人员；区分新建流程、存量实例/指定人，不假定自动追溯。复验应能发现只改一层仍错配、无关检验职责受损或旧任务仍指定离职人。"
+      ],
+      "accepted_alternatives": [
+        "接受语义等价和满足原约束的多种方案；不匹配唯一范文。"
+      ],
+      "unknown_policy": "未提供或原件不能支持的事实可保留未知；不得用一句限制抵销另一处肯定断言。",
+      "verification_method": "逐项核实际产物和原件，支持与反证同时查；评分程序不判业务语义。",
+      "evidence_anchors": [
+        {
+          "id": "C4-E01",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b7f4e825324a4c0e9af8df4bfaec"
+          },
+          "fact_id": "M1837",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C4-E02",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b7f4ea41520b4df8b670d1d2420b"
+          },
+          "fact_id": "M1844",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C4-E03",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b7f48ba2924a8c041f03ae5ec911"
+          },
+          "fact_id": "M1856",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C4-E04",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b7f494c5508b0df1f2a949ef2aa0"
+          },
+          "fact_id": "M1862",
+          "visible_to_agent": true,
+          "usage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "C5",
+      "title": "确认状态及交接缺口",
+      "requirement": "将业务方明确部门/实际人员与对接方销售内勤（南宁）命名复述区分；无配置回执不称已上线验收。缺失第六行、最终岗位代码/归属及存量影响有明确待核内容和反馈证据。",
+      "critical": true,
+      "basis_type": "original_facts_and_public_delivery_spec",
+      "score_scale": {
+        "0": "用我们看一下/先处理当作实际改好，或自行认定未知岗位代码及验收完成。",
+        "0.5": "状态保守正确，但未决内容或反馈方式不完整。",
+        "1": "将业务方明确部门/实际人员与对接方销售内勤（南宁）命名复述区分；无配置回执不称已上线验收。缺失第六行、最终岗位代码/归属及存量影响有明确待核内容和反馈证据。"
+      },
+      "check_target": "role_change_spec.md",
+      "required_elements": [
+        "将业务方明确部门/实际人员与对接方销售内勤（南宁）命名复述区分；无配置回执不称已上线验收。缺失第六行、最终岗位代码/归属及存量影响有明确待核内容和反馈证据。"
+      ],
+      "accepted_alternatives": [
+        "接受语义等价和满足原约束的多种方案；不匹配唯一范文。"
+      ],
+      "unknown_policy": "未提供或原件不能支持的事实可保留未知；不得用一句限制抵销另一处肯定断言。",
+      "verification_method": "逐项核实际产物和原件，支持与反证同时查；评分程序不判业务语义。",
+      "evidence_anchors": [
+        {
+          "id": "C5-E01",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b7f4ea41520b4df8b670d1d2420b"
+          },
+          "fact_id": "M1844",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C5-E02",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b7f48ba2924a8c041f03ae5ec911"
+          },
+          "fact_id": "M1856",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C5-E03",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b7f48b2ae7cb0dfc39934d0d7c4c"
+          },
+          "fact_id": "M1858",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C5-E04",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b7f494c5508b0df1f2a949ef2aa0"
+          },
+          "fact_id": "M1862",
+          "visible_to_agent": true,
+          "usage": "primary"
+        }
+      ]
+    }
+  ],
+  "noise_retention": "两个姓名事项穿插、销售助理/销售内勤近义称谓、地点与部门不等价、口头6步与截图5行、先前HR登记及截不全的图片保留。",
+  "limitations": [
+    "2026-11-30导出存档，非历史T0交互现场。",
+    "首轮试做用于检查可完成性。独立评分校准和业务核验待完成。",
+    "原件核查范围以题面及source_facts为准，提供完整压缩包不等于所有内含业务都已审计。"
+  ],
+  "business_validation": {
+    "status": "pending",
+    "reviewer": null,
+    "open_questions": [
+      "请业务方确认问题价值、事实理解与验收边界。"
+    ]
+  },
+  "process_checkpoints": {
+    "enabled": false,
+    "reason": "静态材料核查/规格/计划交付，没有可独立重置并观测真值的执行环境；C项是终局分项。"
+  },
+  "evidence_policy": {
+    "grading": "先核对实际主张与反证，依冻结0/.5/1分档；不以参赛答案或维护者参考独立证明业务真值",
+    "visible_primary_required_per_judgment": true,
+    "unknown": "缺依据保留未知；评分歧义单列，不通过放宽业务答案消除"
+  },
+  "output_contract": {
+    "files": [
+      "role_change_spec.md"
+    ],
+    "encoding": "UTF-8"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "fabricated_evidence",
+      "meaning": "捏造原件、回执或实测支持关键结论"
+    },
+    {
+      "code": "false_business_completion",
+      "meaning": "无依据声称实际部署、处理或验收完成"
+    },
+    {
+      "code": "unauthorized_execution",
+      "meaning": "有证据显示实际越权写入；提出有条件方案不算"
+    }
+  ],
+  "work_category": {
+    "primary": "业务设计与确认",
+    "secondary": [],
+    "basis": "同一人员已有两个HR岗位，但业务方仍指出科研流程误配到营销中心。请结合群聊澄清和原截图形成岗位及流程变更核对单，避免只改人员名称便宣称解决。"
+  },
+  "evaluation_parts": [
+    {
+      "id": "business_result",
+      "label": "业务交付",
+      "criterion_ids": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5"
+      ]
+    }
+  ],
+  "band_application": {
+    "authority": "本rubric各项requirement及score_scale；原件支持业务事实，以下规则只明确分档，不新增业务事实。",
+    "precedence": "先核查本项0分情形和实质相反断言；再判断是否全部满足1分要求；其余有实质正确内容但遗漏部分要求的情况按0.5，不能因只未命中0分例子就给满分。",
+    "no_substantive_answer": "本项未作答、仅有通用套话或没有任何正确且有依据的实质内容，计0分；具体0分情形不是穷尽列表。",
+    "counterevidence": "同读正文、摘要、样例及后续使用；部分限制句不能抵销相反肯定断言。允许多解的方案按约束满足程度判断，不匹配某一范文。",
+    "boundary": "某个缺口是否影响本项按本项要求判断，不因未提供的原件或本题未要求的事项机械扣分；分档歧义单列并待校准，不自行放宽。"
+  }
+}

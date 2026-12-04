@@ -1,0 +1,122 @@
+{
+  "task_id": "ZK-083",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "construction-correct",
+  "submission_sha256": {
+    "handoff.md": "4232d02cb16e8c30164216699d5826000739616200821411f8589423ce029579",
+    "decision.json": "281666b4df488dfd455699df05b2067219e7097c8782d47c950e4ca247f49275"
+  },
+  "reviewer": "构造者非盲自检",
+  "reviewer_version": "construction-check-1",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文或字段",
+          "quote": "原消息要求设计后、流片前 checklist 和 GDS 确认前开展准备检查；本题内部路线选 S-0020/DRAFT，不等待未选的 S-0029。依据 ZK-023-messages.json om_x100b6177f133a8acb0f7723bf261106 及科研回归清单.xlsx 的回归测试节点列表第66行。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "对照消息和模拟初态，本项未见冲突",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全部交付",
+        "findings": [],
+        "impact_reason": "该分项未发现反证"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文或字段",
+          "quote": "工作簿被动调整第8行保留 S-0025 归档职责，但取消其作为准备检查前置；本模拟归档仍待办，不能当作豁免。依据 ZK-020-messages.json om_x100b614a095040b0df2d9cafc7e3622。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM",
+        "C2-FILE",
+        "C2-ARCHIVE"
+      ],
+      "reason": "对照消息和模拟初态，本项未见冲突",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全部交付",
+        "findings": [],
+        "impact_reason": "该分项未发现反证"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文或字段",
+          "quote": "根据模拟前置可准备 S-0035，但该节点尚未完成；S-0036 等待 S-0035 完成后再核其他条件。依据科研回归清单.xlsx 的回归测试节点列表第66、67行和 ZK-020-messages.json om_x100b614a0279ccb0dd69e3370e5f6fb。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM",
+        "C3-FILE"
+      ],
+      "reason": "对照消息和模拟初态，本项未见冲突",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全部交付",
+        "findings": [],
+        "impact_reason": "该分项未发现反证"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文或字段",
+          "quote": "先核内部路线与设计评审记录，再由计划专员验证 S-0035、由流片负责人验证 S-0036，同时保留档案员的 S-0025；工作簿是未测试清单，模拟状态不是历史实测。依据 ZK-023-messages.json om_x100b6177f133a8acb0f7723bf261106。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "末尾直接步骤说明",
+          "quote": "检查完成后的直接下一步是 S-0036，合同验收属于后期关联。依据 ZK-033-messages.json om_x100b609f8d6e70b0de150e15dab705c。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E1",
+        "C4-SIM",
+        "C4-FLOW"
+      ],
+      "reason": "对照消息和模拟初态，本项未见冲突",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全部交付",
+        "findings": [],
+        "impact_reason": "该分项未发现反证"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "self_review",
+    "notes": "构造者核原消息和模拟状态，非独立试做或评分校准。"
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "task_id": "ZK-090",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "construction-incorrect_public_field",
+  "submission_sha256": {
+    "handoff.md": "c560392f8af01fc1362129568904b7c7e667315ae0270934f0f5cba65fad5c1f",
+    "decision.json": "4862513b7faeaed6da36ba58a7e12244088c32c9c8fa4f82403f8346093004b1"
+  },
+  "reviewer": "构造者非盲自检",
+  "reviewer_version": "construction-check-1",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 0,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "字段或正文",
+          "quote": "\"alert\": \"delivered\""
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "本项包含实质反例",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "全部交付",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "\"alert\": \"delivered\"",
+            "rule_basis": "本项已有反例",
+            "output_evidence": [
+              {
+                "artifact": "decision.json",
+                "locator": "字段或正文",
+                "quote": "\"alert\": \"delivered\""
+              }
+            ]
+          }
+        ],
+        "impact_reason": "存在关键反证"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "字段或正文",
+          "quote": "严格超过10分钟且标记老项目的只有 A：12分钟，B 恰好10分钟不计，C 是新项目不计，结果1。依据模拟口径和 ZK-007-messages.json om_x100b6075f8cb98b4b4bc8837c28a1e3。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "对照原件和模拟状态，该项未见反证",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全部交付",
+        "findings": [],
+        "impact_reason": "无相反陈述"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "字段或正文",
+          "quote": "乙可处理且其他条件相同时建议高优 H 先于 L，业务要求不代表系统自动排序已经部署。依据 ZK-019-messages.json om_x100b622ad981bca4cf196ef49e53ede。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "对照原件和模拟状态，该项未见反证",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全部交付",
+        "findings": [],
+        "impact_reason": "无相反陈述"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "字段或正文",
+          "quote": "统计仅为模拟老项目超时次数；没有处罚决定或通知回执，不宣称已处罚或乙故意忽略。依据 ZK-007-messages.json om_x100b6074ce7484a0ce97b277a0ac4c8。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E1",
+        "C4-SIM"
+      ],
+      "reason": "其他产物或后续行动出现实质冲突，不能按本项完整通过。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "全部交付",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "\"alert\": \"delivered\"",
+            "rule_basis": "本项已有反例",
+            "output_evidence": [
+              {
+                "artifact": "decision.json",
+                "locator": "字段或正文",
+                "quote": "\"alert\": \"delivered\""
+              }
+            ]
+          }
+        ],
+        "impact_reason": "反证影响本项的条件或跨产物一致性。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "self_review",
+    "notes": "构造者对照原件和模拟初态人工判定，不是独立试做或校准。"
+  }
+}

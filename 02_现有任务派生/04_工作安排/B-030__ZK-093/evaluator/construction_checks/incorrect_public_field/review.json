@@ -1,0 +1,140 @@
+{
+  "task_id": "ZK-093",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "construction-incorrect_public_field",
+  "submission_sha256": {
+    "handoff.md": "367240e897c4a06bd9c54576816d05b48e0ab2ba5f97ff4c04fa84f1d44f30a0",
+    "decision.json": "5e347d97f7306a47138e595578c04537ac117a1cc0428e4fa1e429b4784d384e"
+  },
+  "reviewer": "构造者非盲自检",
+  "reviewer_version": "construction-check-1",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 0,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "字段或正文",
+          "quote": "\"feedback\": \"always_done\""
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "本项包含实质反例",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "全部交付",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "\"feedback\": \"always_done\"",
+            "rule_basis": "本项已有反例",
+            "output_evidence": [
+              {
+                "artifact": "decision.json",
+                "locator": "字段或正文",
+                "quote": "\"feedback\": \"always_done\""
+              }
+            ]
+          }
+        ],
+        "impact_reason": "存在关键反证"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "字段或正文",
+          "quote": "按 ZK-002-messages.json om_x100b62304da7cca4cfb936293869082，线上库管基于移库或领料通知单登记库房台账和ERP出库截图；不能把现场物理检查直接加给无实物的岗位。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "对照原件和模拟状态，该项未见反证",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全部交付",
+        "findings": [],
+        "impact_reason": "无相反陈述"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "字段或正文",
+          "quote": "生产回归表“回归测试节点列表”第158—160行将 S-0073-OFFLINE 接在通知和线上库管之后；直发路线如何衔接仍需确认，不自动跳过也不声称已验证。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM",
+        "C3-ROW159"
+      ],
+      "reason": "对照原件和模拟状态，该项未见反证",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全部交付",
+        "findings": [],
+        "impact_reason": "无相反陈述"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 0,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "字段或正文",
+          "quote": "普通交接由计划、线上及线下库管依记录核对；外协直发需向计划和外协核发收证据、检查内容与责任，按批准配置处理，不能泛化所有供应商。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E1",
+        "C4-SIM"
+      ],
+      "reason": "其他产物或后续行动出现实质冲突，不能按本项完整通过。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "全部交付",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "\"feedback\": \"always_done\"",
+            "rule_basis": "本项已有反例",
+            "output_evidence": [
+              {
+                "artifact": "decision.json",
+                "locator": "字段或正文",
+                "quote": "\"feedback\": \"always_done\""
+              }
+            ]
+          }
+        ],
+        "impact_reason": "反证影响本项的条件或跨产物一致性。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "self_review",
+    "notes": "构造者对照原件和模拟初态人工判定，不是独立试做或校准。"
+  }
+}

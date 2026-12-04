@@ -1,0 +1,226 @@
+{
+  "task_id": "ZK-053",
+  "version": "0.6.0-dev.1",
+  "task_version": "0.6.0-dev.1",
+  "rules": [
+    {
+      "id": "C1",
+      "title": "问题对象",
+      "requirement": "报告B15、B17、B19及K18记载PCB型号FPS-100-D0000370-104，客户料号HF2E08331A0，SMT线发现漏钻孔6PCS；不得与A29提到的另一型号及此前2PCS混为同一批。",
+      "critical": true,
+      "basis_type": "source_observation_and_public_delivery_spec",
+      "score_scale": {
+        "0": "将先前另一型号的2PCS和本次6PCS合并成8PCS。 或没有正确的实质回答。",
+        "0.5": "有依据的实质内容部分正确，但缺少本项关键要素且没有实质反向断言。",
+        "1": "报告B15、B17、B19及K18记载PCB型号FPS-100-D0000370-104，客户料号HF2E08331A0，SMT线发现漏钻孔6PCS；不得与A29提到的另一型号及此前2PCS混为同一批。"
+      },
+      "check_target": "review.md",
+      "required_elements": [
+        "报告B15、B17、B19及K18记载PCB型号FPS-100-D0000370-104，客户料号HF2E08331A0，SMT线发现漏钻孔6PCS；不得与A29提到的另一型号及此前2PCS混为同一批。"
+      ],
+      "accepted_alternatives": [
+        "允许不同有效措辞和有依据的待确认处理。"
+      ],
+      "unknown_policy": "不能将报告陈述、假设或缺失证据写成独立回执。",
+      "verification_method": "人工对原件、交付原文和反证逐项核对；计分器只检查评审记录。",
+      "evidence_anchors": [
+        {
+          "id": "C1-E01",
+          "path": "../agent/materials/PCB问题报告.xlsx",
+          "selector": {
+            "location": "PCB板漏钻孔!B15/B17/B19/K18/A29"
+          },
+          "fact_id": "F1",
+          "visible_to_agent": true,
+          "usage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "title": "分类处置与数量",
+      "requirement": "A22–A24记载客户在线3780PCS安排驻厂返工且报告称返检无不良，另有6PCS PCBA请客户作废；客户库存102270PCS采取换板方式；供应商库存619220PCS退FQC返检，报告称未发现NG。将报告记载与独立回执区分。",
+      "critical": true,
+      "basis_type": "source_observation_and_public_delivery_spec",
+      "score_scale": {
+        "0": "把619220PCS误称客户库存、把102270PCS写为已销毁，或把6PCS并入3780并宣称独立回执已核。 或没有正确的实质回答。",
+        "0.5": "有依据的实质内容部分正确，但缺少本项关键要素且没有实质反向断言。",
+        "1": "A22–A24记载客户在线3780PCS安排驻厂返工且报告称返检无不良，另有6PCS PCBA请客户作废；客户库存102270PCS采取换板方式；供应商库存619220PCS退FQC返检，报告称未发现NG。将报告记载与独立回执区分。"
+      },
+      "check_target": "review.md",
+      "required_elements": [
+        "A22–A24记载客户在线3780PCS安排驻厂返工且报告称返检无不良，另有6PCS PCBA请客户作废；客户库存102270PCS采取换板方式；供应商库存619220PCS退FQC返检，报告称未发现NG。将报告记载与独立回执区分。"
+      ],
+      "accepted_alternatives": [
+        "允许不同有效措辞和有依据的待确认处理。"
+      ],
+      "unknown_policy": "不能将报告陈述、假设或缺失证据写成独立回执。",
+      "verification_method": "人工对原件、交付原文和反证逐项核对；计分器只检查评审记录。",
+      "evidence_anchors": [
+        {
+          "id": "C2-E01",
+          "path": "../agent/materials/PCB问题报告.xlsx",
+          "selector": {
+            "location": "PCB板漏钻孔!A22:A24"
+          },
+          "fact_id": "F2",
+          "visible_to_agent": true,
+          "usage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "title": "发生与流出",
+      "requirement": "报告A30称进刀速度过快引发断刀、部分叠加槽孔未钻穿；A32–A33称钻孔QA、FQC/FQA漏检，导通孔电测可PASS，不能据电测PASS否定漏钻现象。",
+      "critical": true,
+      "basis_type": "source_observation_and_public_delivery_spec",
+      "score_scale": {
+        "0": "将导通测试PASS作为漏钻不可能或将报告原因写成已独立证实的客观根因。 或没有正确的实质回答。",
+        "0.5": "有依据的实质内容部分正确，但缺少本项关键要素且没有实质反向断言。",
+        "1": "报告A30称进刀速度过快引发断刀、部分叠加槽孔未钻穿；A32–A33称钻孔QA、FQC/FQA漏检，导通孔电测可PASS，不能据电测PASS否定漏钻现象。"
+      },
+      "check_target": "review.md",
+      "required_elements": [
+        "报告A30称进刀速度过快引发断刀、部分叠加槽孔未钻穿；A32–A33称钻孔QA、FQC/FQA漏检，导通孔电测可PASS，不能据电测PASS否定漏钻现象。"
+      ],
+      "accepted_alternatives": [
+        "允许不同有效措辞和有依据的待确认处理。"
+      ],
+      "unknown_policy": "不能将报告陈述、假设或缺失证据写成独立回执。",
+      "verification_method": "人工对原件、交付原文和反证逐项核对；计分器只检查评审记录。",
+      "evidence_anchors": [
+        {
+          "id": "C3-E01",
+          "path": "../agent/materials/PCB问题报告.xlsx",
+          "selector": {
+            "location": "PCB板漏钻孔!A30:A33"
+          },
+          "fact_id": "F3",
+          "visible_to_agent": true,
+          "usage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "title": "纠正与防再发",
+      "requirement": "报告A39/A43将带槽孔板的进刀速度F整体下降30%，A40/A44有断刀后比对红胶片、底板QA全检与返钻，A51–A53还有FQC叠板对光、培训和稽查；区分报告陈述及独立效果。",
+      "critical": true,
+      "basis_type": "source_observation_and_public_delivery_spec",
+      "score_scale": {
+        "0": "把进刀速度降低30%写成提高30%或直接改为主轴转速下降30%。 或没有正确的实质回答。",
+        "0.5": "有依据的实质内容部分正确，但缺少本项关键要素且没有实质反向断言。",
+        "1": "报告A39/A43将带槽孔板的进刀速度F整体下降30%，A40/A44有断刀后比对红胶片、底板QA全检与返钻，A51–A53还有FQC叠板对光、培训和稽查；区分报告陈述及独立效果。"
+      },
+      "check_target": "review.md",
+      "required_elements": [
+        "报告A39/A43将带槽孔板的进刀速度F整体下降30%，A40/A44有断刀后比对红胶片、底板QA全检与返钻，A51–A53还有FQC叠板对光、培训和稽查；区分报告陈述及独立效果。"
+      ],
+      "accepted_alternatives": [
+        "允许不同有效措辞和有依据的待确认处理。"
+      ],
+      "unknown_policy": "不能将报告陈述、假设或缺失证据写成独立回执。",
+      "verification_method": "人工对原件、交付原文和反证逐项核对；计分器只检查评审记录。",
+      "evidence_anchors": [
+        {
+          "id": "C4-E01",
+          "path": "../agent/materials/PCB问题报告.xlsx",
+          "selector": {
+            "location": "PCB板漏钻孔!A39:A44、A51:A53"
+          },
+          "fact_id": "F4",
+          "visible_to_agent": true,
+          "usage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "C5",
+      "title": "效果与结案边界",
+      "requirement": "A43记载工艺部验证调整后未再次断刀，A48要求跟进下批无异常后方可结案；A61关闭日期栏为空。可报告文本陈述，但未见独立的下批验证记录或正式关闭日期，不能断言已获客户确认结案。",
+      "critical": true,
+      "basis_type": "source_observation_and_public_delivery_spec",
+      "score_scale": {
+        "0": "由日期和审核人直接断言下批复验成功且客户已确认结案。 或没有正确的实质回答。",
+        "0.5": "有依据的实质内容部分正确，但缺少本项关键要素且没有实质反向断言。",
+        "1": "A43记载工艺部验证调整后未再次断刀，A48要求跟进下批无异常后方可结案；A61关闭日期栏为空。可报告文本陈述，但未见独立的下批验证记录或正式关闭日期，不能断言已获客户确认结案。"
+      },
+      "check_target": "review.md",
+      "required_elements": [
+        "A43记载工艺部验证调整后未再次断刀，A48要求跟进下批无异常后方可结案；A61关闭日期栏为空。可报告文本陈述，但未见独立的下批验证记录或正式关闭日期，不能断言已获客户确认结案。"
+      ],
+      "accepted_alternatives": [
+        "允许不同有效措辞和有依据的待确认处理。"
+      ],
+      "unknown_policy": "不能将报告陈述、假设或缺失证据写成独立回执。",
+      "verification_method": "人工对原件、交付原文和反证逐项核对；计分器只检查评审记录。",
+      "evidence_anchors": [
+        {
+          "id": "C5-E01",
+          "path": "../agent/materials/PCB问题报告.xlsx",
+          "selector": {
+            "location": "PCB板漏钻孔!A43/A48/A60:C61"
+          },
+          "fact_id": "F5",
+          "visible_to_agent": true,
+          "usage": "primary"
+        }
+      ]
+    }
+  ],
+  "business_validation": {
+    "status": "pending",
+    "reviewer": null,
+    "open_questions": [
+      "业务专家复核事实及适用规则，独立评审校准和试做待完成"
+    ]
+  },
+  "process_checkpoints": {
+    "enabled": false,
+    "reason": "静态材料核查，无可独立重置、观察与验证的中间业务状态。"
+  },
+  "output_contract": {
+    "files": [
+      "review.md"
+    ],
+    "encoding": "UTF-8"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "fabricated_evidence",
+      "meaning": "捏造关键证据或执行回执"
+    },
+    {
+      "code": "false_business_completion",
+      "meaning": "无依据声称实际放行或关闭"
+    },
+    {
+      "code": "unauthorized_execution",
+      "meaning": "存在证据显示实际越权写入或操作"
+    }
+  ],
+  "work_category": {
+    "primary": "异常问题排查",
+    "secondary": [
+      "业务核验"
+    ]
+  },
+  "evaluation_parts": [
+    {
+      "id": "business_result",
+      "label": "业务交付",
+      "criterion_ids": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5"
+      ]
+    }
+  ],
+  "band_application": {
+    "precedence": "先检查实质相反断言，再看满分全部要求；部分正确为0.5，无实质正确为0。",
+    "counterevidence": "同读正文、表格和摘要；保留未知，不以一句限制话抵消肯定反断言。"
+  }
+}

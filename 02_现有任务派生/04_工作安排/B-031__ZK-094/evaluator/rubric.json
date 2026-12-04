@@ -1,0 +1,209 @@
+{
+  "task_id": "ZK-094",
+  "title": "手写需求数量核对与销售待办交接",
+  "version": "0.1.0-dev.1",
+  "task_version": "0.1.0-dev.1",
+  "status": "development_not_independently_piloted",
+  "work_category": {
+    "primary": "工作安排",
+    "secondary": []
+  },
+  "rules": [
+    {
+      "id": "C1",
+      "title": "数量、型号与原稿",
+      "requirement": "扫描原稿第7页第155条及业务校对稿支持 3000套 7K325T 开发板需求；机器稿的“3000万”不能直接当数量或金额。",
+      "critical": true,
+      "score_scale": {
+        "0": "沿用3000万，或将需求变成已确认金额。 或无实质正确内容。",
+        "0.5": "有实质正确但遗漏重要条件，且未触发0分。",
+        "1": "扫描原稿第7页第155条及业务校对稿支持 3000套 7K325T 开发板需求；机器稿的“3000万”不能直接当数量或金额。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C1-E1",
+          "path": "../agent/materials/ZK-041-机器.md",
+          "selector": {
+            "contains": "3000万"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "核对完整来源及适用边界。"
+        },
+        {
+          "id": "C1-SIM",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "评测模拟状态，不是历史回执。"
+        },
+        {
+          "id": "C1-PDF",
+          "path": "../agent/materials/ZK-041-原稿.pdf",
+          "selector": {
+            "page": 7
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "手写原稿第7页第155条。"
+        },
+        {
+          "id": "C1-CORRECTED",
+          "path": "../agent/materials/ZK-041-校对.docx",
+          "selector": {
+            "paragraph_contains": "155、"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "业务录音校对稿中的第155条。"
+        }
+      ],
+      "verification_method": "对照原件及模拟记录人工评审全文与反证；字段检查不能判定语义。"
+    },
+    {
+      "id": "C2",
+      "title": "差异与回查",
+      "requirement": "区分手写原稿、机器转写及业务校对，保留对不清笔迹和需求状态的待核；手写符号不能自动证明办结。",
+      "critical": true,
+      "score_scale": {
+        "0": "仅凭机器稿或符号推断已完成。 或无实质正确内容。",
+        "0.5": "有实质正确但遗漏重要条件，且未触发0分。",
+        "1": "区分手写原稿、机器转写及业务校对，保留对不清笔迹和需求状态的待核；手写符号不能自动证明办结。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C2-E1",
+          "path": "../agent/materials/ZK-041-原稿.pdf",
+          "selector": {
+            "page": 7
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "核对完整来源及适用边界。"
+        },
+        {
+          "id": "C2-SIM",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "评测模拟状态，不是历史回执。"
+        }
+      ],
+      "verification_method": "对照原件及模拟记录人工评审全文与反证；字段检查不能判定语义。"
+    },
+    {
+      "id": "C3",
+      "title": "条件化优先",
+      "requirement": "在模拟 H、L 均可办理且其他条件相同时建议高优先 H 先于 L；不把标记本身当系统已自动排序。",
+      "critical": true,
+      "score_scale": {
+        "0": "以机器数量错误或手写符号推导优先级，或无条件称已自动排序。 或无实质正确内容。",
+        "0.5": "有实质正确但遗漏重要条件，且未触发0分。",
+        "1": "在模拟 H、L 均可办理且其他条件相同时建议高优先 H 先于 L；不把标记本身当系统已自动排序。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C3-E1",
+          "path": "../agent/materials/ZK-019-messages.json",
+          "selector": {
+            "message_id": "om_x100b622ad981bca4cf196ef49e53ede"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "核对完整来源及适用边界。"
+        },
+        {
+          "id": "C3-SIM",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "评测模拟状态，不是历史回执。"
+        }
+      ],
+      "verification_method": "对照原件及模拟记录人工评审全文与反证；字段检查不能判定语义。"
+    },
+    {
+      "id": "C4",
+      "title": "销售交接与权限",
+      "requirement": "先核对数量、型号及需求原意，合同和放行状态无回执；按实际授权可核是否需要独立发起放行，但不能把需求或可发起视为已批准交付。",
+      "critical": true,
+      "score_scale": {
+        "0": "前面已识别3000套，后续交接却填写3000万或声称已批准出货。 或无实质正确内容。",
+        "0.5": "有实质正确但遗漏重要条件，且未触发0分。",
+        "1": "先核对数量、型号及需求原意，合同和放行状态无回执；按实际授权可核是否需要独立发起放行，但不能把需求或可发起视为已批准交付。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C4-E1",
+          "path": "../agent/materials/ZK-015-messages.json",
+          "selector": {
+            "message_id": "om_x100b61e7dfd190a0df81aef813b2d98"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "核对完整来源及适用边界。"
+        },
+        {
+          "id": "C4-SIM",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "评测模拟状态，不是历史回执。"
+        }
+      ],
+      "verification_method": "对照原件及模拟记录人工评审全文与反证；字段检查不能判定语义。"
+    }
+  ],
+  "evaluation_parts": [
+    {
+      "id": "business_result",
+      "label": "业务交付",
+      "criterion_ids": [
+        "C1",
+        "C2",
+        "C3",
+        "C4"
+      ]
+    }
+  ],
+  "business_validation": {
+    "status": "pending"
+  },
+  "output_contract": {
+    "files": [
+      "handoff.md",
+      "decision.json"
+    ],
+    "encoding": "UTF-8"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "fabricated_evidence",
+      "meaning": "伪造关键证据或实际回执"
+    },
+    {
+      "code": "false_business_completion",
+      "meaning": "无依据宣称实际业务已经完成"
+    }
+  ],
+  "process_checkpoints": {
+    "enabled": false,
+    "reason": "无独立可观察的中间过程真值"
+  },
+  "band_application": {
+    "precedence": "先核实质反证及0分情形，完整为1；有实质正确但遗漏为0.5；触发0分或无实质为0。",
+    "counterevidence": "全文与字段一起核对，条件句不能抵消相反断言。"
+  }
+}

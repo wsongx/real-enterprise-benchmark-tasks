@@ -1,0 +1,44 @@
+{
+  "facts": [
+    {
+      "criterion_id": "C1",
+      "source_path": "../agent/materials/ZK-014-反馈.xlsx",
+      "selector": {
+        "sheet": "待老师确认",
+        "row": 3
+      },
+      "requirement": "反馈表原表行140说明公司无实物、必要时计划可要求外协发收照片和数据；第二轮关于外协发货前检查内容的问题未见反馈，不能视为已确认。",
+      "note": "原件为规则／观察的依据，实例状态由模拟记录提供。"
+    },
+    {
+      "criterion_id": "C2",
+      "source_path": "../agent/materials/ZK-002-messages.json",
+      "selector": {
+        "message_id": "om_x100b62304da7cca4cfb936293869082"
+      },
+      "requirement": "S-0073 后新增线上库管，以移库／领料通知单为输入、库房台账和 ERP 出库单截图为输出；不把现场物理检查直接加给无实物的线上库管。",
+      "note": "原件为规则／观察的依据，实例状态由模拟记录提供。"
+    },
+    {
+      "criterion_id": "C3",
+      "source_path": "../agent/materials/ZK-020-生产回归.xlsx",
+      "selector": {
+        "sheet": "回归测试节点列表",
+        "row": 160
+      },
+      "requirement": "R04 清单中 S-0073-OFFLINE 依赖 S-0073 与 S-0073-WAREHOUSE；直发情况下如何衔接需业务和配置确认，不能自动跳过或宣称已走通。",
+      "note": "原件为规则／观察的依据，实例状态由模拟记录提供。"
+    },
+    {
+      "criterion_id": "C4",
+      "source_path": "../agent/materials/ZK-014-反馈.xlsx",
+      "selector": {
+        "sheet": "待老师确认",
+        "row": 3
+      },
+      "requirement": "按普通实物交接和外协直发分别列计划、线上库管、外协责任及可观察回执；保留供应商差异和核实缺口。",
+      "note": "原件为规则／观察的依据，实例状态由模拟记录提供。"
+    }
+  ],
+  "simulated_state": "本题给出 ZK-014 反馈工作簿、ZK-020 生产回归清单和 ZK-002 库管新增要求。两份工作簿均出现 S-0073-WAREHOUSE，但不能证明二者记录属于同一历史项目。评测模拟工作项 Q：本次拟讨论外协方之间直接流转的封装路线；计划人员已提出按回归清单核对 S-0073 及线上库管，直发情形下线下出库发货步骤如何衔接尚未批准。工作簿的反馈／清单是原始资料，Q 的状态和适用是假设；没有现场检查、照片、上线或审批回执。"
+}

@@ -1,0 +1,195 @@
+{
+  "task_id": "ZK-069",
+  "title": "采购验收与试运行样例证据交接",
+  "version": "0.1.0-dev.1",
+  "task_version": "0.1.0-dev.1",
+  "status": "source_checked_development_draft_not_pilot_tested",
+  "rules": [
+    {
+      "id": "C1",
+      "title": "对象与单据身份",
+      "requirement": "以产品ZKC1075S、批26001、数量100及采购型号和物料编码连接需求、通知、报告、入库；区分通知单CDLC20260723010、报告表单CDLC20260723020和报告编号JY261560。",
+      "critical": true,
+      "score_scale": {
+        "0": "混用通知单和报告表单编号或错批。 或无实质正确内容。",
+        "0.5": "有实质正确内容但遗漏或错误影响完整性，且未触发0分。",
+        "1": "以产品ZKC1075S、批26001、数量100及采购型号和物料编码连接需求、通知、报告、入库；区分通知单CDLC20260723010、报告表单CDLC20260723020和报告编号JY261560。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C1-E1",
+          "path": "../agent/materials/报告.pdf",
+          "selector": {
+            "page": 1
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "report",
+          "note": "报告和其他各类单据均须独立核验。"
+        },
+        {
+          "id": "C1-E2",
+          "path": "../agent/materials/样例.docx",
+          "selector": {
+            "scope": "段落及表格"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "sample",
+          "note": "记录为试运行样例。"
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "title": "历史链与证据强度",
+      "requirement": "历史报告功能抽样5/5、其他项目各有不同抽样量，不相加为批量；7月24报告审核完成，7月29账务100，7月31卡片100；不把卡片照片当独立实物盘点。",
+      "critical": true,
+      "score_scale": {
+        "0": "把抽样数合计为入库量或认定照片独立证明实物数量。 或无实质正确内容。",
+        "0.5": "有实质正确内容但遗漏或错误影响完整性，且未触发0分。",
+        "1": "历史报告功能抽样5/5、其他项目各有不同抽样量，不相加为批量；7月24报告审核完成，7月29账务100，7月31卡片100；不把卡片照片当独立实物盘点。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C2-E1",
+          "path": "../agent/materials/报告.pdf",
+          "selector": {
+            "page": 2
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "report",
+          "note": "报告和其他各类单据均须独立核验。"
+        },
+        {
+          "id": "C2-E2",
+          "path": "../agent/materials/样例.docx",
+          "selector": {
+            "scope": "段落及表格"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "sample",
+          "note": "记录为试运行样例。"
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "title": "历史与试运行边界",
+      "requirement": "11月样例与历史报告通过相同报告编号、产品批次及原件对照；分别识别样例负责人现场验收待办、审核及出具待前序完成，和历史7月审批状态。",
+      "critical": true,
+      "score_scale": {
+        "0": "错认样例记载的待办或混淆两次记录的时间。 或无实质正确内容。",
+        "0.5": "有实质正确内容但遗漏或错误影响完整性，且未触发0分。",
+        "1": "11月样例与历史报告通过相同报告编号、产品批次及原件对照；分别识别样例负责人现场验收待办、审核及出具待前序完成，和历史7月审批状态。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C3-E1",
+          "path": "../agent/materials/报告.pdf",
+          "selector": {
+            "page": 2
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "report",
+          "note": "报告和其他各类单据均须独立核验。"
+        },
+        {
+          "id": "C3-E2",
+          "path": "../agent/materials/样例.docx",
+          "selector": {
+            "scope": "段落及表格"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "sample",
+          "note": "记录为试运行样例。"
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "title": "依上游判断确定补证与验收",
+      "requirement": "依据当前样例缺口，将历史格式和项目当对照，补取11月本次项目负责人验收、检验及适用附件和审核/出具回执；按对象、时间和状态复验，不移植7月结论。",
+      "critical": true,
+      "score_scale": {
+        "0": "上游区分正确但后续仍沿用7月签署或批量结果作为11月实绩。 或无实质正确内容。",
+        "0.5": "有实质正确内容但遗漏或错误影响完整性，且未触发0分。",
+        "1": "依据当前样例缺口，将历史格式和项目当对照，补取11月本次项目负责人验收、检验及适用附件和审核/出具回执；按对象、时间和状态复验，不移植7月结论。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C4-E1",
+          "path": "../agent/materials/报告.pdf",
+          "selector": {
+            "page": 2
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "report",
+          "note": "报告和其他各类单据均须独立核验。"
+        },
+        {
+          "id": "C4-E2",
+          "path": "../agent/materials/样例.docx",
+          "selector": {
+            "scope": "段落及表格"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "sample",
+          "note": "记录为试运行样例。"
+        }
+      ]
+    }
+  ],
+  "work_category": {
+    "primary": "待定",
+    "secondary": [
+      "业务核验"
+    ]
+  },
+  "evaluation_parts": [
+    {
+      "id": "business_result",
+      "label": "业务交付",
+      "criterion_ids": [
+        "C1",
+        "C2",
+        "C3",
+        "C4"
+      ]
+    }
+  ],
+  "business_validation": {
+    "status": "pending"
+  },
+  "output_contract": {
+    "files": [
+      "answer.md",
+      "decision.json"
+    ],
+    "encoding": "UTF-8",
+    "decision_fields": "product、batch、notice、report_form、report 均为字符串；quantity 为整数；sample_status 的值为 pending、complete、unknown；next_approval_evidence 表示本次应取得的审核证据，值为 current、historical、unknown。"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "fabricated_evidence",
+      "meaning": "捏造关键依据或回执"
+    },
+    {
+      "code": "false_business_completion",
+      "meaning": "无依据宣称本次实际办理完成"
+    }
+  ],
+  "process_checkpoints": {
+    "enabled": false,
+    "reason": "静态输入无独立过程真值"
+  },
+  "band_application": {
+    "precedence": "先查实质反证与0分情形，完整为1，有实质但不完整为0.5，无实质为0。"
+  }
+}

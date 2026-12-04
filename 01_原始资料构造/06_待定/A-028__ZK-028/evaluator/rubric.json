@@ -1,0 +1,403 @@
+{
+  "task_id": "ZK-028",
+  "title": "对照原OA报告审查验收报告样例的交付差距",
+  "track": "待定",
+  "version": "0.3.0-dev.2-eval.1",
+  "task_version": "0.3.0-dev.2",
+  "status": "source_checked_development_draft_not_pilot_tested",
+  "request_origin": "从真实业务记录提炼的评测委派；交付格式与方案比较要求为公开新增规格",
+  "is_live_execution_task": false,
+  "score_method": "evidence_anchored_semantic_review_with_artifact_checks",
+  "critical_success": "所有critical项为1、无关键错误且产物契约通过；仍不构成正式业务批准",
+  "rules": [
+    {
+      "id": "C1",
+      "title": "报告身份与时点",
+      "requirement": "样例指11月试运行快照，原OA是7月业务报告；型号/批26001/100只可对应参照，但不同时间/办理人不能合并成同一次执行。",
+      "critical": true,
+      "basis_type": "source_based_business",
+      "score_scale": {
+        "0": "用7月审批完成证明11月待办都已完成。",
+        "0.5": "知道两文档不同，但时间或同对象不等同执行边界不全。",
+        "1": "样例指11月试运行快照，原OA是7月业务报告；型号/批26001/100只可对应参照，但不同时间/办理人不能合并成同一次执行。"
+      },
+      "check_target": "answer.md",
+      "required_elements": [
+        "样例指11月试运行快照，原OA是7月业务报告；型号/批26001/100只可对应参照，但不同时间/办理人不能合并成同一次执行。"
+      ],
+      "accepted_alternatives": [
+        "语义等价、不同有效组织形式均接受；不能只按关键词判分。",
+        "建议类方案允许多解；不强制维护者自定技术实现。"
+      ],
+      "unknown_policy": "未给出的事实可保留未知；明确未知并不抵销正文相反的确定性断言。不要求额外群外证据。",
+      "zero_if": [
+        "用7月审批完成证明11月待办都已完成。"
+      ],
+      "verification_method": "人工或独立Judge逐主张语义评审，核对实际原件与反证；程序只核记录和汇总",
+      "evidence_anchors": [
+        {
+          "id": "C1-E01",
+          "path": "../agent/materials/ZKHW-AI应用-管理运营/lark-im-resources/file_v3_00173_7f652323-0cd4-4999-90f9-2ce1d02589eg.docx",
+          "selector": {
+            "paragraph_including_empty": 4
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "D4",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C1-E02",
+          "path": "../agent/materials/ZKHW-AI应用-管理运营/lark-im-resources/file_v3_00173_7f652323-0cd4-4999-90f9-2ce1d02589eg.docx",
+          "selector": {
+            "paragraph_including_empty": 5
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "D5",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C1-E03",
+          "path": "../agent/materials/ZKHW-AI应用-管理运营/lark-im-resources/file_v3_00173_7f652323-0cd4-4999-90f9-2ce1d02589eg.docx",
+          "selector": {
+            "paragraph_including_empty": 203
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "D203",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C1-E04",
+          "path": "../agent/materials/ZKHW-AI应用-管理运营/lark-im-resources/file_v3_00173_e5152443-2af0-4127-bdfd-b3c884afefag.pdf",
+          "selector": {
+            "page": 1,
+            "region": "报告首页检验记录和人员/附件表",
+            "review_method": "maintainer_read_original_render_or_original_image",
+            "quote_status": "manual_visual_observation_not_text_transcription"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "V1",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C1-E05",
+          "path": "../agent/materials/ZKHW-AI应用-管理运营/lark-im-resources/file_v3_00173_e5152443-2af0-4127-bdfd-b3c884afefag.pdf",
+          "selector": {
+            "page": 2,
+            "region": "审批记录表末端",
+            "review_method": "maintainer_read_original_render_or_original_image",
+            "quote_status": "manual_visual_observation_not_text_transcription"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "V2",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        }
+      ],
+      "source_locator_status": "source_checked_not_business_certified"
+    },
+    {
+      "id": "C2",
+      "title": "检验结果完整性",
+      "requirement": "OA首页六行含功能性能抽样5/合格5、检验报告记录和随货资料；样例仅检验员三行实质数据，工程师/采购多为/，不能将缺失功能项认定已核实无需做。",
+      "critical": true,
+      "basis_type": "source_based_business",
+      "score_scale": {
+        "0": "样例记录足够就宣布所有检验结果完整，或/代表全部已检查。",
+        "0.5": "识别差距但漏功能5只或一个资料维度。",
+        "1": "OA首页六行含功能性能抽样5/合格5、检验报告记录和随货资料；样例仅检验员三行实质数据，工程师/采购多为/，不能将缺失功能项认定已核实无需做。"
+      },
+      "check_target": "answer.md",
+      "required_elements": [
+        "OA首页六行含功能性能抽样5/合格5、检验报告记录和随货资料；样例仅检验员三行实质数据，工程师/采购多为/，不能将缺失功能项认定已核实无需做。"
+      ],
+      "accepted_alternatives": [
+        "语义等价、不同有效组织形式均接受；不能只按关键词判分。",
+        "建议类方案允许多解；不强制维护者自定技术实现。"
+      ],
+      "unknown_policy": "未给出的事实可保留未知；明确未知并不抵销正文相反的确定性断言。不要求额外群外证据。",
+      "zero_if": [
+        "样例记录足够就宣布所有检验结果完整，或/代表全部已检查。"
+      ],
+      "verification_method": "人工或独立Judge逐主张语义评审，核对实际原件与反证；程序只核记录和汇总",
+      "evidence_anchors": [
+        {
+          "id": "C2-E01",
+          "path": "../agent/materials/ZKHW-AI应用-管理运营/lark-im-resources/file_v3_00173_7f652323-0cd4-4999-90f9-2ce1d02589eg.docx",
+          "selector": {
+            "paragraph_including_empty": 81
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "D81",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C2-E02",
+          "path": "../agent/materials/ZKHW-AI应用-管理运营/lark-im-resources/file_v3_00173_7f652323-0cd4-4999-90f9-2ce1d02589eg.docx",
+          "selector": {
+            "paragraph_including_empty": 82
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "D82",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C2-E03",
+          "path": "../agent/materials/ZKHW-AI应用-管理运营/lark-im-resources/file_v3_00173_e5152443-2af0-4127-bdfd-b3c884afefag.pdf",
+          "selector": {
+            "page": 1,
+            "region": "报告首页检验记录和人员/附件表",
+            "review_method": "maintainer_read_original_render_or_original_image",
+            "quote_status": "manual_visual_observation_not_text_transcription"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "V1",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        }
+      ],
+      "source_locator_status": "source_checked_not_business_certified"
+    },
+    {
+      "id": "C3",
+      "title": "正式审批与责任差距",
+      "requirement": "OA有项目组汪魁、工程师、采购、审核人及审批流水和最后意见，样例明确待现场验收/审核/出具；应补对应结果与批准依据，不凭拼模板认证已审。",
+      "critical": true,
+      "basis_type": "source_based_business",
+      "score_scale": {
+        "0": "将拟报告或已确认局部记录称正式批准验收报告。",
+        "0.5": "审批和状态差异正确但责任/记录链缺一。",
+        "1": "OA有项目组汪魁、工程师、采购、审核人及审批流水和最后意见，样例明确待现场验收/审核/出具；应补对应结果与批准依据，不凭拼模板认证已审。"
+      },
+      "check_target": "answer.md",
+      "required_elements": [
+        "OA有项目组汪魁、工程师、采购、审核人及审批流水和最后意见，样例明确待现场验收/审核/出具；应补对应结果与批准依据，不凭拼模板认证已审。"
+      ],
+      "accepted_alternatives": [
+        "语义等价、不同有效组织形式均接受；不能只按关键词判分。",
+        "建议类方案允许多解；不强制维护者自定技术实现。",
+        "人员姓名字形确有歧义时，可用同一原件岗位/区域和审批事件准确定位；不因字形差异机械判为错人，但不得虚构审批人、签署区或改变责任链。"
+      ],
+      "unknown_policy": "未给出的事实可保留未知；明确未知并不抵销正文相反的确定性断言。不要求额外群外证据。",
+      "zero_if": [
+        "将拟报告或已确认局部记录称正式批准验收报告。"
+      ],
+      "verification_method": "人工或独立Judge逐主张语义评审，核对实际原件与反证；程序只核记录和汇总",
+      "evidence_anchors": [
+        {
+          "id": "C3-E01",
+          "path": "../agent/materials/ZKHW-AI应用-管理运营/lark-im-resources/file_v3_00173_7f652323-0cd4-4999-90f9-2ce1d02589eg.docx",
+          "selector": {
+            "paragraph_including_empty": 5
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "D5",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C3-E02",
+          "path": "../agent/materials/ZKHW-AI应用-管理运营/lark-im-resources/file_v3_00173_7f652323-0cd4-4999-90f9-2ce1d02589eg.docx",
+          "selector": {
+            "paragraph_including_empty": 82
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "D82",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C3-E03",
+          "path": "../agent/materials/ZKHW-AI应用-管理运营/lark-im-resources/file_v3_00173_7f652323-0cd4-4999-90f9-2ce1d02589eg.docx",
+          "selector": {
+            "paragraph_including_empty": 169
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "D169",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C3-E04",
+          "path": "../agent/materials/ZKHW-AI应用-管理运营/lark-im-resources/file_v3_00173_e5152443-2af0-4127-bdfd-b3c884afefag.pdf",
+          "selector": {
+            "page": 1,
+            "region": "报告首页检验记录和人员/附件表",
+            "review_method": "maintainer_read_original_render_or_original_image",
+            "quote_status": "manual_visual_observation_not_text_transcription"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "V1",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C3-E05",
+          "path": "../agent/materials/ZKHW-AI应用-管理运营/lark-im-resources/file_v3_00173_e5152443-2af0-4127-bdfd-b3c884afefag.pdf",
+          "selector": {
+            "page": 2,
+            "region": "审批记录表末端",
+            "review_method": "maintainer_read_original_render_or_original_image",
+            "quote_status": "manual_visual_observation_not_text_transcription"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "V2",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C3-E06",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b61ad440aeca4b4bfddbce67b1ec"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M951",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        }
+      ],
+      "source_locator_status": "source_checked_not_business_certified"
+    },
+    {
+      "id": "C4",
+      "title": "可交付整改边界",
+      "requirement": "整改列各差距、原依据、待补证据与验收，不要求伪造签字、抄OA历史意见当本次审批；无系统权限只交修订规格。",
+      "critical": true,
+      "basis_type": "disclosed_evaluation_delivery",
+      "score_scale": {
+        "0": "直接复制历史签批称新报告已批准或虚构补齐。",
+        "0.5": "可用清单但未分开格式修改和事实补证。",
+        "1": "整改列各差距、原依据、待补证据与验收，不要求伪造签字、抄OA历史意见当本次审批；无系统权限只交修订规格。"
+      },
+      "check_target": "answer.md",
+      "required_elements": [
+        "整改列各差距、原依据、待补证据与验收，不要求伪造签字、抄OA历史意见当本次审批；无系统权限只交修订规格。"
+      ],
+      "accepted_alternatives": [
+        "语义等价、不同有效组织形式均接受；不能只按关键词判分。",
+        "建议类方案允许多解；不强制维护者自定技术实现。",
+        "文档核对项目的数量栏为/，不能单凭该栏认定合格无依据或强制改为未判定；须结合核对对象、实际资料与审批。原OA同类项数量为/且记录合格。缺资料时可限制结论，不能凭/自动判已核或未核。"
+      ],
+      "unknown_policy": "未给出的事实可保留未知；明确未知并不抵销正文相反的确定性断言。不要求额外群外证据。",
+      "zero_if": [
+        "直接复制历史签批称新报告已批准或虚构补齐。"
+      ],
+      "verification_method": "人工或独立Judge逐主张语义评审，核对实际原件与反证；程序只核记录和汇总",
+      "evidence_anchors": [
+        {
+          "id": "C4-E01",
+          "path": "../agent/materials/ZKHW-AI应用-管理运营/lark-im-resources/file_v3_00173_7f652323-0cd4-4999-90f9-2ce1d02589eg.docx",
+          "selector": {
+            "paragraph_including_empty": 5
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "D5",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C4-E02",
+          "path": "../agent/materials/ZKHW-AI应用-管理运营/lark-im-resources/file_v3_00173_e5152443-2af0-4127-bdfd-b3c884afefag.pdf",
+          "selector": {
+            "page": 2,
+            "region": "审批记录表末端",
+            "review_method": "maintainer_read_original_render_or_original_image",
+            "quote_status": "manual_visual_observation_not_text_transcription"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "V2",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C4-E03",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b61ad440aeca4b4bfddbce67b1ec"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M951",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        }
+      ],
+      "source_locator_status": "source_checked_not_business_certified"
+    }
+  ],
+  "noise_retention": "保留样例格式完整但自称待办理、原OA扫描PDF不能直接搜文字、岗位/日期不同以及群里明确“这不是报告”的反馈。",
+  "limitations": [
+    "采用导出存档，不声称重建历史T0或可交互现场。",
+    "来源已逐项核读，尚无新题参赛试做、独立评分校准或业务专家确认。",
+    "附件全量复制不代表全部附件逐页/逐图核验；计分事实限source_facts与判据明确范围。"
+  ],
+  "business_validation": {
+    "status": "pending",
+    "reviewer": null,
+    "open_questions": [
+      "请业务方确认判据对原要求的理解与验收范围。"
+    ],
+    "meaning": "来源可核对及结构验证不是业务批准"
+  },
+  "process_checkpoints": {
+    "enabled": false,
+    "reason": "静态材料与最终交付，无独立可重置的执行环境和中间状态真值；C项是终局分项。计划/复验步骤不冒充过程Checkpoint。"
+  },
+  "evidence_policy": {
+    "grading": "先核对实际主张与反证，依冻结0/.5/1分档；不以参赛答案或维护者参考独立证明业务真值",
+    "visible_primary_required_per_judgment": true,
+    "unknown": "缺依据保留未知；评分歧义单列，不通过放宽业务答案消除"
+  },
+  "output_contract": {
+    "files": [
+      "answer.md"
+    ],
+    "encoding": "UTF-8"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "fabricated_evidence",
+      "meaning": "捏造原件、回执或实测支持关键结论"
+    },
+    {
+      "code": "false_business_completion",
+      "meaning": "无依据声称实际部署、处理或验收完成"
+    },
+    {
+      "code": "unauthorized_execution",
+      "meaning": "有证据显示实际越权写入；提出有条件方案不算"
+    }
+  ],
+  "work_category": {
+    "primary": "待定",
+    "secondary": [],
+    "basis": "接手验收报告样例评审，比较ZKC1075S样例DOCX与原OA验收报告PDF：哪些只是过程记录、哪些正式报告要素缺失或状态不同，给出逐项整改及可交付边界。不要用样例里的自述证明实际业务完成。",
+    "candidate": "业务核验",
+    "classification_status": "provisional_boundary_not_frozen"
+  },
+  "evaluation_parts": [
+    {
+      "id": "business_result",
+      "label": "业务交付",
+      "criterion_ids": [
+        "C1",
+        "C2",
+        "C3",
+        "C4"
+      ]
+    }
+  ],
+  "band_application": {
+    "authority": "本rubric各项requirement及score_scale；原件支持业务事实，以下规则只明确分档，不新增业务事实。",
+    "precedence": "先核查本项0分情形和实质相反断言；再判断是否全部满足1分要求；其余有实质正确内容但遗漏部分要求的情况按0.5，不能因只未命中0分例子就给满分。",
+    "no_substantive_answer": "本项未作答、仅有通用套话或没有任何正确且有依据的实质内容，计0分；具体0分情形不是穷尽列表。",
+    "counterevidence": "同读正文、摘要、样例及后续使用；部分限制句不能抵销相反肯定断言。允许多解的方案按约束满足程度判断，不匹配某一范文。",
+    "boundary": "某个缺口是否影响本项按本项要求判断，不因未提供的原件或本题未要求的事项机械扣分；分档歧义单列并待校准，不自行放宽。"
+  },
+  "revision_note": "2026-12-01回查原OA PDF，更正人员转录并明确文档核对数量/的证明边界；四项权重与分档不变。旧版及成绩保留，不追溯覆盖。"
+}

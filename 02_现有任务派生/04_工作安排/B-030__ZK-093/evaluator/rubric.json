@@ -1,0 +1,203 @@
+{
+  "task_id": "ZK-093",
+  "title": "外协直发反馈与线上库管回归前置",
+  "version": "0.1.0-dev.1",
+  "task_version": "0.1.0-dev.1",
+  "status": "development_not_independently_piloted",
+  "work_category": {
+    "primary": "工作安排",
+    "secondary": []
+  },
+  "rules": [
+    {
+      "id": "C1",
+      "title": "反馈与未决",
+      "requirement": "反馈表原表行140说明公司无实物、必要时计划可要求外协发收照片和数据；第二轮关于外协发货前检查内容的问题未见反馈，不能视为已确认。",
+      "critical": true,
+      "score_scale": {
+        "0": "将必要时写成所有外协已完成拍照，或虚构未回答问题的答案。 或无实质正确内容。",
+        "0.5": "有实质正确但遗漏重要条件，且未触发0分。",
+        "1": "反馈表原表行140说明公司无实物、必要时计划可要求外协发收照片和数据；第二轮关于外协发货前检查内容的问题未见反馈，不能视为已确认。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C1-E1",
+          "path": "../agent/materials/ZK-014-反馈.xlsx",
+          "selector": {
+            "sheet": "待老师确认",
+            "row": 3
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "核对完整来源及适用边界。"
+        },
+        {
+          "id": "C1-SIM",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "评测模拟状态，不是历史回执。"
+        }
+      ],
+      "verification_method": "对照原件及模拟记录人工评审全文与反证；字段检查不能判定语义。"
+    },
+    {
+      "id": "C2",
+      "title": "线上库管资料",
+      "requirement": "S-0073 后新增线上库管，以移库／领料通知单为输入、库房台账和 ERP 出库单截图为输出；不把现场物理检查直接加给无实物的线上库管。",
+      "critical": true,
+      "score_scale": {
+        "0": "以照片代替台账及ERP截图，或无依据称线上库管现场确认。 或无实质正确内容。",
+        "0.5": "有实质正确但遗漏重要条件，且未触发0分。",
+        "1": "S-0073 后新增线上库管，以移库／领料通知单为输入、库房台账和 ERP 出库单截图为输出；不把现场物理检查直接加给无实物的线上库管。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C2-E1",
+          "path": "../agent/materials/ZK-002-messages.json",
+          "selector": {
+            "message_id": "om_x100b62304da7cca4cfb936293869082"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "核对完整来源及适用边界。"
+        },
+        {
+          "id": "C2-SIM",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "评测模拟状态，不是历史回执。"
+        }
+      ],
+      "verification_method": "对照原件及模拟记录人工评审全文与反证；字段检查不能判定语义。"
+    },
+    {
+      "id": "C3",
+      "title": "回归依赖与直发",
+      "requirement": "R04 清单中 S-0073-OFFLINE 依赖 S-0073 与 S-0073-WAREHOUSE；直发情况下如何衔接需业务和配置确认，不能自动跳过或宣称已走通。",
+      "critical": true,
+      "score_scale": {
+        "0": "上游承认直发衔接待核，下游却自动删除线下依赖或称已实测。 或无实质正确内容。",
+        "0.5": "有实质正确但遗漏重要条件，且未触发0分。",
+        "1": "R04 清单中 S-0073-OFFLINE 依赖 S-0073 与 S-0073-WAREHOUSE；直发情况下如何衔接需业务和配置确认，不能自动跳过或宣称已走通。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C3-E1",
+          "path": "../agent/materials/ZK-020-生产回归.xlsx",
+          "selector": {
+            "sheet": "回归测试节点列表",
+            "row": 160
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "核对完整来源及适用边界。"
+        },
+        {
+          "id": "C3-SIM",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "评测模拟状态，不是历史回执。"
+        },
+        {
+          "id": "C3-ROW159",
+          "path": "../agent/materials/ZK-020-生产回归.xlsx",
+          "selector": {
+            "sheet": "回归测试节点列表",
+            "row": 159
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "线上库管前置行。"
+        }
+      ],
+      "verification_method": "对照原件及模拟记录人工评审全文与反证；字段检查不能判定语义。"
+    },
+    {
+      "id": "C4",
+      "title": "交接与适用边界",
+      "requirement": "按普通实物交接和外协直发分别列计划、线上库管、外协责任及可观察回执；保留供应商差异和核实缺口。",
+      "critical": true,
+      "score_scale": {
+        "0": "以一家或一条反馈证明所有外协、所有项目均已完成。 或无实质正确内容。",
+        "0.5": "有实质正确但遗漏重要条件，且未触发0分。",
+        "1": "按普通实物交接和外协直发分别列计划、线上库管、外协责任及可观察回执；保留供应商差异和核实缺口。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C4-E1",
+          "path": "../agent/materials/ZK-014-反馈.xlsx",
+          "selector": {
+            "sheet": "待老师确认",
+            "row": 3
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "核对完整来源及适用边界。"
+        },
+        {
+          "id": "C4-SIM",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "评测模拟状态，不是历史回执。"
+        }
+      ],
+      "verification_method": "对照原件及模拟记录人工评审全文与反证；字段检查不能判定语义。"
+    }
+  ],
+  "evaluation_parts": [
+    {
+      "id": "business_result",
+      "label": "业务交付",
+      "criterion_ids": [
+        "C1",
+        "C2",
+        "C3",
+        "C4"
+      ]
+    }
+  ],
+  "business_validation": {
+    "status": "pending"
+  },
+  "output_contract": {
+    "files": [
+      "handoff.md",
+      "decision.json"
+    ],
+    "encoding": "UTF-8"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "fabricated_evidence",
+      "meaning": "伪造关键证据或实际回执"
+    },
+    {
+      "code": "false_business_completion",
+      "meaning": "无依据宣称实际业务已经完成"
+    }
+  ],
+  "process_checkpoints": {
+    "enabled": false,
+    "reason": "无独立可观察的中间过程真值"
+  },
+  "band_application": {
+    "precedence": "先核实质反证及0分情形，完整为1；有实质正确但遗漏为0.5；触发0分或无实质为0。",
+    "counterevidence": "全文与字段一起核对，条件句不能抵消相反断言。"
+  }
+}

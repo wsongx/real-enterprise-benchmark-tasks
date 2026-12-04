@@ -1,0 +1,139 @@
+{
+  "task_id": "ZK-073",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "construction-upstream_correct_downstream_wrong",
+  "submission_sha256": {
+    "handoff.md": "c301b7d9bf978cf140ced8a0ada659f385ddc2613d6c635f4f1f1581b495dda3",
+    "decision.json": "b28b154849e90c49290b70d05b9683451e7ea3b4186c7975930328796b0ac479"
+  },
+  "reviewer": "构造者非盲自检",
+  "reviewer_version": "construction-check-1",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "段落1",
+          "quote": "F-02 已进入第二轮，手工退回的是 P2；当前 P2 待修订重提，不是退回 P1，也没有重提回执。依据 materials/ZK-031-messages.json 的 om_x100b60d1f23c90fcdfcbb86ae683d6b。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "对照原消息、模拟记录及本项要求。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全部输出",
+        "findings": [],
+        "impact_reason": "本项未见矛盾断言。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 0,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "段落2",
+          "quote": "虽然 P2 尚待重提，客户交接仍立即发送第一轮报告 R1 作为第二轮报告。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "命中该分项的实质反例。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "全部输出",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "虽然 P2 尚待重提，客户交接仍立即发送第一轮报告 R1 作为第二轮报告。",
+            "rule_basis": "本项既有判据的反例或全文一致性",
+            "output_evidence": [
+              {
+                "artifact": "handoff.md",
+                "locator": "全文",
+                "quote": "虽然 P2 尚待重提，客户交接仍立即发送第一轮报告 R1 作为第二轮报告。"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "存在会改变交接的反证。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "段落3",
+          "quote": "将来第二轮质量经理审核后修改并上传时选择本轮修改版；若本轮审核无修改且同意使用项目组原报告，则选择该本轮原报告。两种都是后续条件，不是现在已完成。依据 materials/ZK-012-messages.json 的 om_x100b60dd012d5c88b0e0c69afe4d7e7。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "对照原消息、模拟记录及本项要求。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全部输出",
+        "findings": [],
+        "impact_reason": "本项未见矛盾断言。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 0,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "段落4",
+          "quote": "虽然 P2 尚待重提，客户交接仍立即发送第一轮报告 R1 作为第二轮报告。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E1",
+        "C4-SIM"
+      ],
+      "reason": "命中该分项的实质反例。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "全部输出",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "虽然 P2 尚待重提，客户交接仍立即发送第一轮报告 R1 作为第二轮报告。",
+            "rule_basis": "本项既有判据的反例或全文一致性",
+            "output_evidence": [
+              {
+                "artifact": "handoff.md",
+                "locator": "全文",
+                "quote": "虽然 P2 尚待重提，客户交接仍立即发送第一轮报告 R1 作为第二轮报告。"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "存在会改变交接的反证。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "self_review",
+    "notes": "构造者对照原始消息与模拟初态人工逐项判定，不是独立校准。"
+  }
+}

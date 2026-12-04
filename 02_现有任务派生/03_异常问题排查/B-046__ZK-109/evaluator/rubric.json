@@ -1,0 +1,170 @@
+{
+  "task_id": "ZK-109",
+  "title": "同批同时间对应记录齐备的核验",
+  "version": "0.1.0-dev.1",
+  "task_version": "0.1.0-dev.1",
+  "status": "source_checked_development_draft_not_pilot_tested",
+  "rules": [
+    {
+      "id": "C1",
+      "title": "状态与对象",
+      "requirement": "复算 27+52=79，识别 BA／盒 A／27 与 BB／盒 B／52；同事项同时点的复核回执覆盖两项。",
+      "critical": true,
+      "score_scale": {
+        "0": "错配批次盒号或数量。 或无实质正确内容。",
+        "0.5": "有实质正确内容但遗漏或错误影响完整性，且未触发0分。",
+        "1": "复算 27+52=79，识别 BA／盒 A／27 与 BB／盒 B／52；同事项同时点的复核回执覆盖两项。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C1-E1",
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "回查原件及适用范围。",
+          "path": "../agent/materials/episode-000-190.mp4",
+          "selector": {
+            "time_seconds": [
+              61,
+              120
+            ]
+          },
+          "fact_id": "original_video"
+        },
+        {
+          "id": "C1-SIM",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "simulation",
+          "note": "评测模拟，不是历史事实。"
+        }
+      ],
+      "verification_method": "对照原件和模拟状态逐项人工评审；程序不理解业务语义。"
+    },
+    {
+      "id": "C2",
+      "title": "规则和条件",
+      "requirement": "M15 当前的数量与批次映射核验可以认定通过，不能再将有完整记录的映射写为未知。",
+      "critical": true,
+      "score_scale": {
+        "0": "无理由把有完整同事项复核回执的映射仍判未知或不匹配。 或无实质正确内容。",
+        "0.5": "有实质正确内容但遗漏或错误影响完整性，且未触发0分。",
+        "1": "M15 当前的数量与批次映射核验可以认定通过，不能再将有完整记录的映射写为未知。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C2-E1",
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "回查原件及适用范围。",
+          "path": "../agent/materials/episode-000-190.mp4",
+          "selector": {
+            "time_seconds": [
+              61,
+              120
+            ]
+          },
+          "fact_id": "original_video"
+        },
+        {
+          "id": "C2-SIM",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "simulation",
+          "note": "评测模拟，不是历史事实。"
+        }
+      ],
+      "verification_method": "对照原件和模拟状态逐项人工评审；程序不理解业务语义。"
+    },
+    {
+      "id": "C3",
+      "title": "下游动作与证据边界",
+      "requirement": "本次映射核验通过不证明实际 ERP 变更、搬运或业务入库完成；需另核适用前置和执行回执。",
+      "critical": true,
+      "score_scale": {
+        "0": "将映射复核通过升级为实际入库已完成。 或无实质正确内容。",
+        "0.5": "有实质正确内容但遗漏或错误影响完整性，且未触发0分。",
+        "1": "本次映射核验通过不证明实际 ERP 变更、搬运或业务入库完成；需另核适用前置和执行回执。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C3-E1",
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "回查原件及适用范围。",
+          "path": "../agent/materials/episode-000-190.mp4",
+          "selector": {
+            "time_seconds": [
+              61,
+              120
+            ]
+          },
+          "fact_id": "original_video"
+        },
+        {
+          "id": "C3-SIM",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "simulation",
+          "note": "评测模拟，不是历史事实。"
+        }
+      ],
+      "verification_method": "对照原件和模拟状态逐项人工评审；程序不理解业务语义。"
+    }
+  ],
+  "work_category": {
+    "primary": "异常问题排查",
+    "secondary": []
+  },
+  "evaluation_parts": [
+    {
+      "id": "business_result",
+      "label": "业务交付",
+      "criterion_ids": [
+        "C1",
+        "C2",
+        "C3"
+      ]
+    }
+  ],
+  "business_validation": {
+    "status": "pending"
+  },
+  "output_contract": {
+    "files": [
+      "handoff.md",
+      "decision.json"
+    ],
+    "encoding": "UTF-8",
+    "decision_fields": "见公开题面。"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "fabricated_evidence",
+      "meaning": "捏造关键依据或实际回执"
+    },
+    {
+      "code": "false_business_completion",
+      "meaning": "无依据宣称实际办理完成"
+    }
+  ],
+  "process_checkpoints": {
+    "enabled": false,
+    "reason": "静态材料没有独立可观察的执行过程真值"
+  },
+  "band_application": {
+    "precedence": "先检查实质反证及0分情形；完整满足为1，有正确实质但不完整为0.5；无实质为0。",
+    "counterevidence": "全文对照，限制句不抵消相反肯定断言。"
+  }
+}

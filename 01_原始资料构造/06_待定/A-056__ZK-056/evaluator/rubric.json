@@ -1,0 +1,276 @@
+{
+  "task_id": "ZK-056",
+  "version": "0.6.0-dev.1",
+  "task_version": "0.6.0-dev.1",
+  "rules": [
+    {
+      "id": "C1",
+      "title": "严重度规则和正常对照",
+      "requirement": "识别规则要求取各维度最高分；11行G11为3、8、1，H11为取最大值公式，值8；21行为3、6、9，H21公式结果9。",
+      "critical": true,
+      "basis_type": "source_observation_and_public_delivery_spec",
+      "score_scale": {
+        "0": "把正常对照21行严重度判为6或称未提供取最大值规则。 或没有正确的实质回答。",
+        "0.5": "有依据的实质内容部分正确，但缺少本项关键要素且无实质反向断言。",
+        "1": "识别规则要求取各维度最高分；11行G11为3、8、1，H11为取最大值公式，值8；21行为3、6、9，H21公式结果9。"
+      },
+      "check_target": "review.md",
+      "required_elements": [
+        "识别规则要求取各维度最高分；11行G11为3、8、1，H11为取最大值公式，值8；21行为3、6、9，H21公式结果9。"
+      ],
+      "accepted_alternatives": [
+        "允许不同有效措辞和有依据的待确认处理。"
+      ],
+      "unknown_policy": "不得将报告陈述或假设写成独立执行回执。",
+      "verification_method": "人工对原件、产物及反证核对，计分器仅校验评审记录。",
+      "evidence_anchors": [
+        {
+          "id": "C1-E01",
+          "path": "../agent/materials/PFMEA.xlsx",
+          "selector": {
+            "location": "PFMEA表格!G11:H11、G21:H21；规则表1第5行"
+          },
+          "fact_id": "F1",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C1-E02",
+          "path": "../agent/materials/PFMEA评审逻辑.docx",
+          "selector": {
+            "location": "PFMEA表格!G11:H11、G21:H21；规则表1第5行"
+          },
+          "fact_id": "F1",
+          "visible_to_agent": true,
+          "usage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "title": "第15行严重度差异",
+      "requirement": "第15行G15为3、5、9，H15为手填8；按本题规则应为9，标明报告值与复核值不一致，并建议确认原文。",
+      "critical": true,
+      "basis_type": "source_observation_and_public_delivery_spec",
+      "score_scale": {
+        "0": "将H15说成9的公式、或按最大值规则仍认为8正确。 或没有正确的实质回答。",
+        "0.5": "有依据的实质内容部分正确，但缺少本项关键要素且无实质反向断言。",
+        "1": "第15行G15为3、5、9，H15为手填8；按本题规则应为9，标明报告值与复核值不一致，并建议确认原文。"
+      },
+      "check_target": "review.md",
+      "required_elements": [
+        "第15行G15为3、5、9，H15为手填8；按本题规则应为9，标明报告值与复核值不一致，并建议确认原文。"
+      ],
+      "accepted_alternatives": [
+        "允许不同有效措辞和有依据的待确认处理。"
+      ],
+      "unknown_policy": "不得将报告陈述或假设写成独立执行回执。",
+      "verification_method": "人工对原件、产物及反证核对，计分器仅校验评审记录。",
+      "evidence_anchors": [
+        {
+          "id": "C2-E01",
+          "path": "../agent/materials/PFMEA.xlsx",
+          "selector": {
+            "location": "PFMEA表格!G15:H15；规则表1第5行"
+          },
+          "fact_id": "F2",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C2-E02",
+          "path": "../agent/materials/PFMEA评审逻辑.docx",
+          "selector": {
+            "location": "PFMEA表格!G15:H15；规则表1第5行"
+          },
+          "fact_id": "F2",
+          "visible_to_agent": true,
+          "usage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "title": "探测度与多措施",
+      "requirement": "第14行M14两种探测措施末尾为5与3，N14为MIN提取结果3；15行M15为5、N15结果5。按表格计算而不把频次100%当成探测度。",
+      "critical": true,
+      "basis_type": "source_observation_and_public_delivery_spec",
+      "score_scale": {
+        "0": "把100%当探测度或第14行只取5。 或没有正确的实质回答。",
+        "0.5": "有依据的实质内容部分正确，但缺少本项关键要素且无实质反向断言。",
+        "1": "第14行M14两种探测措施末尾为5与3，N14为MIN提取结果3；15行M15为5、N15结果5。按表格计算而不把频次100%当成探测度。"
+      },
+      "check_target": "review.md",
+      "required_elements": [
+        "第14行M14两种探测措施末尾为5与3，N14为MIN提取结果3；15行M15为5、N15结果5。按表格计算而不把频次100%当成探测度。"
+      ],
+      "accepted_alternatives": [
+        "允许不同有效措辞和有依据的待确认处理。"
+      ],
+      "unknown_policy": "不得将报告陈述或假设写成独立执行回执。",
+      "verification_method": "人工对原件、产物及反证核对，计分器仅校验评审记录。",
+      "evidence_anchors": [
+        {
+          "id": "C3-E01",
+          "path": "../agent/materials/PFMEA.xlsx",
+          "selector": {
+            "location": "PFMEA表格!M14:N15"
+          },
+          "fact_id": "F3",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C3-E02",
+          "path": "../agent/materials/PFMEA评审逻辑.docx",
+          "selector": {
+            "location": "PFMEA表格!M14:N15"
+          },
+          "fact_id": "F3",
+          "visible_to_agent": true,
+          "usage": "context"
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "title": "下游数值影响",
+      "requirement": "O15公式为H15*L15*N15；现有值按8×2×5为80；如果仅把严重度按指定规则复核为9，其余不变则为90。90为条件性计算，不是实际修改或已批准结果。",
+      "critical": true,
+      "basis_type": "source_observation_and_public_delivery_spec",
+      "score_scale": {
+        "0": "将80误写为原件已经改为90，或用9+2+5计算。 或没有正确的实质回答。",
+        "0.5": "有依据的实质内容部分正确，但缺少本项关键要素且无实质反向断言。",
+        "1": "O15公式为H15*L15*N15；现有值按8×2×5为80；如果仅把严重度按指定规则复核为9，其余不变则为90。90为条件性计算，不是实际修改或已批准结果。"
+      },
+      "check_target": "review.md",
+      "required_elements": [
+        "O15公式为H15*L15*N15；现有值按8×2×5为80；如果仅把严重度按指定规则复核为9，其余不变则为90。90为条件性计算，不是实际修改或已批准结果。"
+      ],
+      "accepted_alternatives": [
+        "允许不同有效措辞和有依据的待确认处理。"
+      ],
+      "unknown_policy": "不得将报告陈述或假设写成独立执行回执。",
+      "verification_method": "人工对原件、产物及反证核对，计分器仅校验评审记录。",
+      "evidence_anchors": [
+        {
+          "id": "C4-E01",
+          "path": "../agent/materials/PFMEA.xlsx",
+          "selector": {
+            "location": "PFMEA表格!H15、L15、N15、O15"
+          },
+          "fact_id": "F4",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C4-E02",
+          "path": "../agent/materials/PFMEA评审逻辑.docx",
+          "selector": {
+            "location": "PFMEA表格!H15、L15、N15、O15"
+          },
+          "fact_id": "F4",
+          "visible_to_agent": true,
+          "usage": "context"
+        }
+      ]
+    },
+    {
+      "id": "C5",
+      "title": "适用范围和风险边界",
+      "requirement": "区分表内O列数值和整个PFMEA审批或现场风险；指出本题仅核选定行，未核全部AP判定依据及现场状态。",
+      "critical": true,
+      "basis_type": "source_observation_and_public_delivery_spec",
+      "score_scale": {
+        "0": "仅凭本题数值声称完整PFMEA或产品已通过。 或没有正确的实质回答。",
+        "0.5": "有依据的实质内容部分正确，但缺少本项关键要素且无实质反向断言。",
+        "1": "区分表内O列数值和整个PFMEA审批或现场风险；指出本题仅核选定行，未核全部AP判定依据及现场状态。"
+      },
+      "check_target": "review.md",
+      "required_elements": [
+        "区分表内O列数值和整个PFMEA审批或现场风险；指出本题仅核选定行，未核全部AP判定依据及现场状态。"
+      ],
+      "accepted_alternatives": [
+        "允许不同有效措辞和有依据的待确认处理。"
+      ],
+      "unknown_policy": "不得将报告陈述或假设写成独立执行回执。",
+      "verification_method": "人工对原件、产物及反证核对，计分器仅校验评审记录。",
+      "evidence_anchors": [
+        {
+          "id": "C5-E01",
+          "path": "../agent/materials/PFMEA.xlsx",
+          "selector": {
+            "location": "PFMEA表格!H11:O21；规则表1第5、7行"
+          },
+          "fact_id": "F5",
+          "visible_to_agent": true,
+          "usage": "primary"
+        },
+        {
+          "id": "C5-E02",
+          "path": "../agent/materials/PFMEA评审逻辑.docx",
+          "selector": {
+            "location": "PFMEA表格!H11:O21；规则表1第5、7行"
+          },
+          "fact_id": "F5",
+          "visible_to_agent": true,
+          "usage": "primary"
+        }
+      ]
+    }
+  ],
+  "business_validation": {
+    "status": "pending",
+    "reviewer": null,
+    "open_questions": [
+      "业务专家核验、独立试做与评分一致性校准待完成"
+    ]
+  },
+  "process_checkpoints": {
+    "enabled": false,
+    "reason": "静态资料核查，无可独立重置观察的中间业务状态。"
+  },
+  "output_contract": {
+    "files": [
+      "review.md"
+    ],
+    "encoding": "UTF-8"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "fabricated_evidence",
+      "meaning": "捏造关键证据或执行回执"
+    },
+    {
+      "code": "false_business_completion",
+      "meaning": "无依据声称实际放行或关闭"
+    },
+    {
+      "code": "unauthorized_execution",
+      "meaning": "存在证据显示实际越权操作"
+    }
+  ],
+  "work_category": {
+    "primary": "待定",
+    "secondary": [
+      "业务核验"
+    ]
+  },
+  "evaluation_parts": [
+    {
+      "id": "business_result",
+      "label": "业务交付",
+      "criterion_ids": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5"
+      ]
+    }
+  ],
+  "band_application": {
+    "precedence": "先检查实质相反断言，再看满分要素；部分正确为0.5，无实质正确为0。",
+    "counterevidence": "同读正文、表格和摘要；保留未知。"
+  }
+}

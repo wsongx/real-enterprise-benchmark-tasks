@@ -1,0 +1,41 @@
+{
+  "facts": [
+    {
+      "criterion_id": "C1",
+      "source_path": "../agent/materials/ZK-011-messages.json",
+      "selector": {
+        "message_id": "om_x100b600812fe80a0b0bdd1c3b688bef"
+      },
+      "requirement": "区分生产记录3片已下线、9片未下线；不能把5片托盘全部视为首批或把9片当已产出。",
+      "note": "原件为规则／观察的依据，实例状态由模拟记录提供。"
+    },
+    {
+      "criterion_id": "C2",
+      "source_path": "../agent/materials/ZK-006-transcript.txt",
+      "selector": {
+        "time": "00:01:01"
+      },
+      "requirement": "总数或系统登记不能代替逐片／批次对应；实物5片到首批3片的映射未证，找计划和库房核查。",
+      "note": "原件为规则／观察的依据，实例状态由模拟记录提供。"
+    },
+    {
+      "criterion_id": "C3",
+      "source_path": "../agent/materials/ZK-015-messages.json",
+      "selector": {
+        "message_id": "om_x100b61e7dfd190a0df81aef813b2d98"
+      },
+      "requirement": "合同后补时可独立发起放行流程，不等于审批已通过、实物已核或已授权交付。",
+      "note": "原件为规则／观察的依据，实例状态由模拟记录提供。"
+    },
+    {
+      "criterion_id": "C4",
+      "source_path": "../agent/materials/ZK-006-transcript.txt",
+      "selector": {
+        "time": "00:01:01"
+      },
+      "requirement": "比较先核批次后按审批交付与先保留待核并准备资料等方向；说明权限、回执及9片后续状态。",
+      "note": "原件为规则／观察的依据，实例状态由模拟记录提供。"
+    }
+  ],
+  "simulated_state": "评测模拟事项 P-12：生产计划总计12片，生产记录表明首批3片已下线，余9片尚未下线；现场有一盘5片，标签未能证明其中哪3片对应首批，系统记录也未提供逐片映射。客户希望先办理部分交付，合同尚待后补；本题假设销售侧支持独立发起放行流程，但没有放行审批、真实可交付数量和实物批次核实回执。原始三题的历史项目、数量和实物不因此变成同一项目；记录均为模拟。"
+}

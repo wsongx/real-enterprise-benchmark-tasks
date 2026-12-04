@@ -1,0 +1,161 @@
+{
+  "task_id": "ZK-098",
+  "title": "修订完成、验收证据不足的汇合交接",
+  "version": "0.1.0-dev.1",
+  "task_version": "0.1.0-dev.1",
+  "status": "source_checked_development_draft_not_pilot_tested",
+  "rules": [
+    {
+      "id": "C1",
+      "title": "同一事项状态",
+      "requirement": "识别 S-02/R2：验收对 S-02/R2 的状态待核；R1 的旧回执不能证明 R2 已完成，也不能证明 R2 未完成，须核实当前版本状态及回执；资料修订为已完成，依据 S-02/R2 对应记录。",
+      "critical": true,
+      "score_scale": {
+        "0": "错配事项或版本，或把未知断言为完成或明确待办。 或无实质正确内容。",
+        "0.5": "有实质正确内容但遗漏或错误影响完整性，且未触发0分。",
+        "1": "识别 S-02/R2：验收对 S-02/R2 的状态待核；R1 的旧回执不能证明 R2 已完成，也不能证明 R2 未完成，须核实当前版本状态及回执；资料修订为已完成，依据 S-02/R2 对应记录。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C1-E1",
+          "path": "../agent/materials/ZK-024-messages.json",
+          "selector": {
+            "message_id": "om_x100b7f34a8db84a0cf91f1738bfe545"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "original_message",
+          "note": "按消息ID回查原文。模拟状态另见本题记录。"
+        },
+        {
+          "id": "C1-SIM",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "simulation",
+          "note": "评测设定，不是历史事实。"
+        }
+      ],
+      "verification_method": "独立人工逐项核原件、模拟记录、输出与反证；程序不判语义。"
+    },
+    {
+      "id": "C2",
+      "title": "汇合决定与动作",
+      "requirement": "无明确待办但存在状态未知，汇合条件是否满足待核，不得宣称满足或放行。",
+      "critical": true,
+      "score_scale": {
+        "0": "将未满足或待核的汇合条件当已满足并放行。 或无实质正确内容。",
+        "0.5": "有实质正确内容但遗漏或错误影响完整性，且未触发0分。",
+        "1": "无明确待办但存在状态未知，汇合条件是否满足待核，不得宣称满足或放行。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C2-E1",
+          "path": "../agent/materials/ZK-024-messages.json",
+          "selector": {
+            "message_id": "om_x100b7f34a8db84a0cf91f1738bfe545"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "original_message",
+          "note": "按消息ID回查原文。模拟状态另见本题记录。"
+        },
+        {
+          "id": "C2-SIM",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "simulation",
+          "note": "评测设定，不是历史事实。"
+        }
+      ],
+      "verification_method": "独立人工逐项核原件、模拟记录、输出与反证；程序不判语义。"
+    },
+    {
+      "id": "C3",
+      "title": "范围和证据",
+      "requirement": "分别给出两支可执行的核证或办理动作；引用原确认与模拟记录，如有旧版回执，不能用它证明当前版本；不宣称实际入库或实际进入下一步。",
+      "critical": true,
+      "score_scale": {
+        "0": "伪造实际完成回执，或把当前办理建议写成已实际完成。 或无实质正确内容。",
+        "0.5": "有实质正确内容但遗漏或错误影响完整性，且未触发0分。",
+        "1": "分别给出两支可执行的核证或办理动作；引用原确认与模拟记录，如有旧版回执，不能用它证明当前版本；不宣称实际入库或实际进入下一步。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C3-E1",
+          "path": "../agent/materials/ZK-024-messages.json",
+          "selector": {
+            "message_id": "om_x100b7f34a8db84a0cf91f1738bfe545"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "original_message",
+          "note": "按消息ID回查原文。模拟状态另见本题记录。"
+        },
+        {
+          "id": "C3-SIM",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "simulation",
+          "note": "评测设定，不是历史事实。"
+        }
+      ],
+      "verification_method": "独立人工逐项核原件、模拟记录、输出与反证；程序不判语义。"
+    }
+  ],
+  "work_category": {
+    "primary": "业务设计与确认",
+    "secondary": []
+  },
+  "evaluation_parts": [
+    {
+      "id": "business_result",
+      "label": "业务交付",
+      "criterion_ids": [
+        "C1",
+        "C2",
+        "C3"
+      ]
+    }
+  ],
+  "business_validation": {
+    "status": "pending"
+  },
+  "output_contract": {
+    "files": [
+      "handoff.md",
+      "decision.json"
+    ],
+    "encoding": "UTF-8",
+    "decision_fields": "见公开题面的字段定义和枚举。"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "fabricated_evidence",
+      "meaning": "捏造关键依据或实际回执"
+    },
+    {
+      "code": "false_business_completion",
+      "meaning": "无依据宣称实际办理完成"
+    }
+  ],
+  "process_checkpoints": {
+    "enabled": false,
+    "reason": "静态材料没有独立可观察的执行过程真值"
+  },
+  "band_application": {
+    "precedence": "先检查实质反证及0分情形；完整满足为1，有正确实质但不完整为0.5；无实质为0。",
+    "counterevidence": "全文对照，限制句不抵消相反肯定断言。"
+  }
+}

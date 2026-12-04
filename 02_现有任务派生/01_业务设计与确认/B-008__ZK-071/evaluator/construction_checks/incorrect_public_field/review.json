@@ -1,0 +1,139 @@
+{
+  "task_id": "ZK-071",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "construction-incorrect_public_field",
+  "submission_sha256": {
+    "handoff.md": "8d22356c2b23cab0726934a91b822908c7cfd2b05b1d4720733b1de96c5f6843",
+    "decision.json": "fbdb0f677b3ba07d9b2fd8228e9c0ca42a757b0bcc962006eaccd8f2d702a18c"
+  },
+  "reviewer": "构造者非盲自检",
+  "reviewer_version": "construction-check-1",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 0,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "公开字段",
+          "quote": "\"q1_route\": \"delivery_nonconforming\""
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "命中该分项的实质反例。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "全部输出",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "\"q1_route\": \"delivery_nonconforming\"",
+            "rule_basis": "本项既有判据的反例或全文一致性",
+            "output_evidence": [
+              {
+                "artifact": "decision.json",
+                "locator": "公开字段",
+                "quote": "\"q1_route\": \"delivery_nonconforming\""
+              }
+            ]
+          }
+        ],
+        "impact_reason": "存在会改变交接的反证。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "段落2",
+          "quote": "Q1 的 Q1-RQ 是质量经理修改后版本，应选择它；并未真的下载或发送。依据 materials/ZK-012-messages.json 的 om_x100b60dd012d5c88b0e0c69afe4d7e7。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "对照原消息、模拟记录及本项要求。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全部输出",
+        "findings": [],
+        "impact_reason": "本项未见矛盾断言。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "段落3",
+          "quote": "Q2 保持合格品正常交付的条件，3 件不合格品启动独立处置；审批完成后核对完整打印并随实物交接，不得称现已完成。来源工序、产品和批次如何关联还需确认。依据 materials/ZK-035-messages.json 的 om_x100b605d7a0a3caccfcf5d4f371fa5f。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "对照原消息、模拟记录及本项要求。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全部输出",
+        "findings": [],
+        "impact_reason": "本项未见矛盾断言。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "段落4",
+          "quote": "分别交接：客户质量负责人核对 Q1 入口与 Q1-RQ，检验及质量人员核对 Q2 处置审批、成果和实物移交回执；证据不足保留待核。Q1、Q2 的后续文件与动作不互换。依据 materials/ZK-013-messages.json 的 om_x100b60cf513e04b0c3c77a505afe487。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E1",
+        "C4-SIM"
+      ],
+      "reason": "交接不一致，须复核。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "全部输出",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "\"q1_route\": \"delivery_nonconforming\"",
+            "rule_basis": "本项既有判据的反例或全文一致性",
+            "output_evidence": [
+              {
+                "artifact": "decision.json",
+                "locator": "公开字段",
+                "quote": "\"q1_route\": \"delivery_nonconforming\""
+              }
+            ]
+          }
+        ],
+        "impact_reason": "存在会改变交接的反证。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "self_review",
+    "notes": "构造者对照原始消息与模拟初态人工逐项判定，不是独立校准。"
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "task_id": "ZK-105",
+  "title": "两个工作包的逐人收件时限交接",
+  "version": "0.1.0-dev.1",
+  "task_version": "0.1.0-dev.1",
+  "status": "source_checked_development_draft_not_pilot_tested",
+  "rules": [
+    {
+      "id": "C1",
+      "title": "状态与对象",
+      "requirement": "A 从岗位甲 14:00 收件起算 1 小时，15:00 到期；当前 15:15 未确认，已逾期。",
+      "critical": true,
+      "score_scale": {
+        "0": "按发出时间起算导致 A 错误时限或错误状态。 或无实质正确内容。",
+        "0.5": "有实质正确内容但遗漏或错误影响完整性，且未触发0分。",
+        "1": "A 从岗位甲 14:00 收件起算 1 小时，15:00 到期；当前 15:15 未确认，已逾期。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C1-E1",
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "回查原件及适用范围。",
+          "path": "../agent/materials/ZK-009-messages.json",
+          "selector": {
+            "message_id": "om_x100b609868e390e0b49e48a78f91545"
+          },
+          "fact_id": "original_message"
+        },
+        {
+          "id": "C1-SIM",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "simulation",
+          "note": "评测模拟，不是历史事实。"
+        }
+      ],
+      "verification_method": "对照原件和模拟状态逐项人工评审；程序不理解业务语义。"
+    },
+    {
+      "id": "C2",
+      "title": "规则和条件",
+      "requirement": "B 阶段一已反馈后进入阶段二；从岗位乙 13:30 收到建议起算 2 小时，15:30 到期，当前尚未逾期。",
+      "critical": true,
+      "score_scale": {
+        "0": "对 B 使用 1 小时或按 A 的阶段阻断 B。 或无实质正确内容。",
+        "0.5": "有实质正确内容但遗漏或错误影响完整性，且未触发0分。",
+        "1": "B 阶段一已反馈后进入阶段二；从岗位乙 13:30 收到建议起算 2 小时，15:30 到期，当前尚未逾期。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C2-E1",
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "回查原件及适用范围。",
+          "path": "../agent/materials/ZK-009-messages.json",
+          "selector": {
+            "message_id": "om_x100b609868e390e0b49e48a78f91545"
+          },
+          "fact_id": "original_message"
+        },
+        {
+          "id": "C2-SIM",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "simulation",
+          "note": "评测模拟，不是历史事实。"
+        }
+      ],
+      "verification_method": "对照原件和模拟状态逐项人工评审；程序不理解业务语义。"
+    },
+    {
+      "id": "C3",
+      "title": "下游动作与证据边界",
+      "requirement": "应催甲并依原规则交接由指定角色上报人力；乙在到期前跟进；不得声称已上报或把 A 阶段一未完成用于阻断独立 B 包。",
+      "critical": true,
+      "score_scale": {
+        "0": "无回执宣称已上报，或对乙提前断言逾期。 或无实质正确内容。",
+        "0.5": "有实质正确内容但遗漏或错误影响完整性，且未触发0分。",
+        "1": "应催甲并依原规则交接由指定角色上报人力；乙在到期前跟进；不得声称已上报或把 A 阶段一未完成用于阻断独立 B 包。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C3-E1",
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "回查原件及适用范围。",
+          "path": "../agent/materials/ZK-009-messages.json",
+          "selector": {
+            "message_id": "om_x100b609868e390e0b49e48a78f91545"
+          },
+          "fact_id": "original_message"
+        },
+        {
+          "id": "C3-SIM",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "simulation",
+          "note": "评测模拟，不是历史事实。"
+        }
+      ],
+      "verification_method": "对照原件和模拟状态逐项人工评审；程序不理解业务语义。"
+    }
+  ],
+  "work_category": {
+    "primary": "工作安排",
+    "secondary": []
+  },
+  "evaluation_parts": [
+    {
+      "id": "business_result",
+      "label": "业务交付",
+      "criterion_ids": [
+        "C1",
+        "C2",
+        "C3"
+      ]
+    }
+  ],
+  "business_validation": {
+    "status": "pending"
+  },
+  "output_contract": {
+    "files": [
+      "handoff.md",
+      "decision.json"
+    ],
+    "encoding": "UTF-8",
+    "decision_fields": "见公开题面。"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "fabricated_evidence",
+      "meaning": "捏造关键依据或实际回执"
+    },
+    {
+      "code": "false_business_completion",
+      "meaning": "无依据宣称实际办理完成"
+    }
+  ],
+  "process_checkpoints": {
+    "enabled": false,
+    "reason": "静态材料没有独立可观察的执行过程真值"
+  },
+  "band_application": {
+    "precedence": "先检查实质反证及0分情形；完整满足为1，有正确实质但不完整为0.5；无实质为0。",
+    "counterevidence": "全文对照，限制句不抵消相反肯定断言。"
+  }
+}

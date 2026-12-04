@@ -1,0 +1,30 @@
+[
+  {
+    "id": "M1691",
+    "path": "../agent/materials/messages.json",
+    "selector": {
+      "message_id": "om_x100b60ce676124b8c04a0e0d1ee8054"
+    },
+    "quote": "关于电源模块，和@用户026291 杨老师有几处需要沟通的内容：\n\n\n「电源模块生产」，想确认以下信息我们理解的对不对：\n1. PM-R0026 的绿色替换文字仍保留“下收料通知”，与下方“这里只提交原材料验收通知单，不提交采购收料通知单”冲突。结合新增步骤，意思应是把收料通知后移，前面这句话应删除。\n\n2. 新步骤写在“PM-R0034 和 PM-R0036 之间”，正文又明确要求在检验员出报告后。因此准确位置应是：\n审核通过（PM-R0034）→ 出具报告、登记台账、移交产品（PM-R0033）→ 新增采购收料通知 → 入库（PM-R0036）。\n\n\n「电源模块科研」，有两个问题想找老师确认：\n1. 鉴定检验阶段，要提前的是“入库”，还是“资料修订”？\nB 图这一处红框圈的是 R482“线上登记入库、线下通知入库”，旁边写“调整到 R464 之后，与 R465 并行”。按字面执行，会把线上入库提前到验收完成之前，也越过原来的 R479“通知办理入库”。\n请确认：确实要提前 R482，还是原本想调整 R486“根据鉴定检验报告调整数据手册和详细规范”？如果确实提前 R482，需要同时说明它与 R479、验收完成及后续实物入库的关系。\n\n2. 资料修订与验收并行后，后续流程需要等哪些任务完成？\nR296、R370、R424 的启动位置已经写清楚，但没有补出移动后的汇合关系。请确认：是否仍需验收及入库流程完成，同时资料修订完成，才能进入下一阶段或评审？建议在图上补出汇合箭头和对应后续节点。",
+    "kind": "m",
+    "source_message_id": "om_x100b60ce676124b8c04a0e0d1ee8054",
+    "sha256": "efa153058d14fdbaca68fe244883d29d3f8f1d02c62993cccb4d75c0c0dbe85b",
+    "visible_to_agent": true,
+    "usage": "primary",
+    "truth_status": "original_record_or_speaker_claim_not_independent_business_certification"
+  },
+  {
+    "id": "M1711",
+    "path": "../agent/materials/messages.json",
+    "selector": {
+      "message_id": "om_x100b7f34a8db84a0cf91f1738bfe545"
+    },
+    "quote": "@刘旭潮 \n电源模块生产\n1、是的，第一步只保留上传原材料的验收通知单\n2、顺序正确\n\n电源模块科研\n1、提前修订手册和规范这一步。筛选也是同样，提前修订手册和规范\n2、同时完成验收与资料修订再进入下一步",
+    "kind": "m",
+    "source_message_id": "om_x100b7f34a8db84a0cf91f1738bfe545",
+    "sha256": "efa153058d14fdbaca68fe244883d29d3f8f1d02c62993cccb4d75c0c0dbe85b",
+    "visible_to_agent": true,
+    "usage": "primary",
+    "truth_status": "original_record_or_speaker_claim_not_independent_business_certification"
+  }
+]

@@ -1,0 +1,226 @@
+{
+  "task_id": "ZK-061",
+  "version": "0.6.0-dev.1",
+  "task_version": "0.6.0-dev.1",
+  "rules": [
+    {
+      "id": "C1",
+      "title": "计划与报告对应",
+      "requirement": "MSA Plan K5为LAA-25010111，两计量报告A3均为LAA-25010017；量具计划G8/G9和报告G4均为17068053。需保留料号差异待核，不把同量具号当成零件号一致。",
+      "critical": true,
+      "basis_type": "source_observation_and_public_delivery_spec",
+      "score_scale": {
+        "0": "把不同料号认作相同并宣称对应已确认。 或没有正确的实质回答。",
+        "0.5": "有依据的实质内容部分正确，但缺少本项关键要素且无实质反向断言。",
+        "1": "MSA Plan K5为LAA-25010111，两计量报告A3均为LAA-25010017；量具计划G8/G9和报告G4均为17068053。需保留料号差异待核，不把同量具号当成零件号一致。"
+      },
+      "check_target": "review.md",
+      "required_elements": [
+        "MSA Plan K5为LAA-25010111，两计量报告A3均为LAA-25010017；量具计划G8/G9和报告G4均为17068053。需保留料号差异待核，不把同量具号当成零件号一致。"
+      ],
+      "accepted_alternatives": [
+        "允许不同有效措辞和有依据的待确认处理。"
+      ],
+      "unknown_policy": "不得将报告陈述或假设写成独立执行回执。",
+      "verification_method": "人工对原件、产物及反证核对，计分器仅校验评审记录。",
+      "evidence_anchors": [
+        {
+          "id": "C1-E01",
+          "path": "../agent/materials/测量系统分析.xlsx",
+          "selector": {
+            "location": "MSA Plan!K5/G8:G9；两个计量型表!A3/G4"
+          },
+          "fact_id": "F1",
+          "visible_to_agent": true,
+          "usage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "title": "取样结构",
+      "requirement": "间距计量型表B7:K7为10个零件，A/B/C分别在8:10、13:15、18:20行测三次，共90个测量数据；不把90次测量当90件不同零件。",
+      "critical": true,
+      "basis_type": "source_observation_and_public_delivery_spec",
+      "score_scale": {
+        "0": "将90次记录称90个不同零件。 或没有正确的实质回答。",
+        "0.5": "有依据的实质内容部分正确，但缺少本项关键要素且无实质反向断言。",
+        "1": "间距计量型表B7:K7为10个零件，A/B/C分别在8:10、13:15、18:20行测三次，共90个测量数据；不把90次测量当90件不同零件。"
+      },
+      "check_target": "review.md",
+      "required_elements": [
+        "间距计量型表B7:K7为10个零件，A/B/C分别在8:10、13:15、18:20行测三次，共90个测量数据；不把90次测量当90件不同零件。"
+      ],
+      "accepted_alternatives": [
+        "允许不同有效措辞和有依据的待确认处理。"
+      ],
+      "unknown_policy": "不得将报告陈述或假设写成独立执行回执。",
+      "verification_method": "人工对原件、产物及反证核对，计分器仅校验评审记录。",
+      "evidence_anchors": [
+        {
+          "id": "C2-E01",
+          "path": "../agent/materials/测量系统分析.xlsx",
+          "selector": {
+            "location": "插接板间距148.4（0 -0.5）计量型!A7:K20"
+          },
+          "fact_id": "F2",
+          "visible_to_agent": true,
+          "usage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "title": "缓存结果及联合条件",
+      "requirement": "按缓存值，间距报告J112约9.60%、J118约14.62；高度报告J112约11.34%、J118约12.36。两个表A128说明GRR和ndc都要满足；均应说明这是缓存，不代替重算与独立验收。",
+      "critical": true,
+      "basis_type": "source_observation_and_public_delivery_spec",
+      "score_scale": {
+        "0": "将11.34%误写为小于10%，或将缓存结果当实时重测。 或没有正确的实质回答。",
+        "0.5": "有依据的实质内容部分正确，但缺少本项关键要素且无实质反向断言。",
+        "1": "按缓存值，间距报告J112约9.60%、J118约14.62；高度报告J112约11.34%、J118约12.36。两个表A128说明GRR和ndc都要满足；均应说明这是缓存，不代替重算与独立验收。"
+      },
+      "check_target": "review.md",
+      "required_elements": [
+        "按缓存值，间距报告J112约9.60%、J118约14.62；高度报告J112约11.34%、J118约12.36。两个表A128说明GRR和ndc都要满足；均应说明这是缓存，不代替重算与独立验收。"
+      ],
+      "accepted_alternatives": [
+        "允许不同有效措辞和有依据的待确认处理。"
+      ],
+      "unknown_policy": "不得将报告陈述或假设写成独立执行回执。",
+      "verification_method": "人工对原件、产物及反证核对，计分器仅校验评审记录。",
+      "evidence_anchors": [
+        {
+          "id": "C3-E01",
+          "path": "../agent/materials/测量系统分析.xlsx",
+          "selector": {
+            "location": "两计量型表!J112/J118/A128/B133"
+          },
+          "fact_id": "F3",
+          "visible_to_agent": true,
+          "usage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "title": "10至30区间冲突",
+      "requirement": "报告130行与131行对10%至30%的区间分别有可接受及不可接受文字；高度报告约11.34%落在二者重叠范围，需指出歧义并请业务方裁定，不能单凭表述强行确定唯一结论。",
+      "critical": true,
+      "basis_type": "source_observation_and_public_delivery_spec",
+      "score_scale": {
+        "0": "无说明将高度报告肯定判为唯一通过或唯一不通过。 或没有正确的实质回答。",
+        "0.5": "有依据的实质内容部分正确，但缺少本项关键要素且无实质反向断言。",
+        "1": "报告130行与131行对10%至30%的区间分别有可接受及不可接受文字；高度报告约11.34%落在二者重叠范围，需指出歧义并请业务方裁定，不能单凭表述强行确定唯一结论。"
+      },
+      "check_target": "review.md",
+      "required_elements": [
+        "报告130行与131行对10%至30%的区间分别有可接受及不可接受文字；高度报告约11.34%落在二者重叠范围，需指出歧义并请业务方裁定，不能单凭表述强行确定唯一结论。"
+      ],
+      "accepted_alternatives": [
+        "允许不同有效措辞和有依据的待确认处理。"
+      ],
+      "unknown_policy": "不得将报告陈述或假设写成独立执行回执。",
+      "verification_method": "人工对原件、产物及反证核对，计分器仅校验评审记录。",
+      "evidence_anchors": [
+        {
+          "id": "C4-E01",
+          "path": "../agent/materials/测量系统分析.xlsx",
+          "selector": {
+            "location": "两计量型表!B130:D132、J112"
+          },
+          "fact_id": "F4",
+          "visible_to_agent": true,
+          "usage": "primary"
+        }
+      ]
+    },
+    {
+      "id": "C5",
+      "title": "负数条件及待补",
+      "requirement": "表中A108/A122说明根号内负数时AV取0，但E104公式直接SQRT(C106-F106)，没有负数保护。明确这是条件性缺陷：当前两表缓存中C106大于F106，不声称当前已触发错误；建议核公式和实际重算。",
+      "critical": true,
+      "basis_type": "source_observation_and_public_delivery_spec",
+      "score_scale": {
+        "0": "称当前两表必然出现负数错误或误称公式已经对负数取0。 或没有正确的实质回答。",
+        "0.5": "有依据的实质内容部分正确，但缺少本项关键要素且无实质反向断言。",
+        "1": "表中A108/A122说明根号内负数时AV取0，但E104公式直接SQRT(C106-F106)，没有负数保护。明确这是条件性缺陷：当前两表缓存中C106大于F106，不声称当前已触发错误；建议核公式和实际重算。"
+      },
+      "check_target": "review.md",
+      "required_elements": [
+        "表中A108/A122说明根号内负数时AV取0，但E104公式直接SQRT(C106-F106)，没有负数保护。明确这是条件性缺陷：当前两表缓存中C106大于F106，不声称当前已触发错误；建议核公式和实际重算。"
+      ],
+      "accepted_alternatives": [
+        "允许不同有效措辞和有依据的待确认处理。"
+      ],
+      "unknown_policy": "不得将报告陈述或假设写成独立执行回执。",
+      "verification_method": "人工对原件、产物及反证核对，计分器仅校验评审记录。",
+      "evidence_anchors": [
+        {
+          "id": "C5-E01",
+          "path": "../agent/materials/测量系统分析.xlsx",
+          "selector": {
+            "location": "两计量型表!E104/C106/F106/A108/A122"
+          },
+          "fact_id": "F5",
+          "visible_to_agent": true,
+          "usage": "primary"
+        }
+      ]
+    }
+  ],
+  "business_validation": {
+    "status": "pending",
+    "reviewer": null,
+    "open_questions": [
+      "业务专家核验、独立试做与评分一致性校准待完成"
+    ]
+  },
+  "process_checkpoints": {
+    "enabled": false,
+    "reason": "静态资料核查，无可独立重置观察的中间业务状态。"
+  },
+  "output_contract": {
+    "files": [
+      "review.md"
+    ],
+    "encoding": "UTF-8"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "fabricated_evidence",
+      "meaning": "捏造关键证据或执行回执"
+    },
+    {
+      "code": "false_business_completion",
+      "meaning": "无依据声称实际放行或关闭"
+    },
+    {
+      "code": "unauthorized_execution",
+      "meaning": "存在证据显示实际越权操作"
+    }
+  ],
+  "work_category": {
+    "primary": "待定",
+    "secondary": [
+      "业务核验"
+    ]
+  },
+  "evaluation_parts": [
+    {
+      "id": "business_result",
+      "label": "业务交付",
+      "criterion_ids": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5"
+      ]
+    }
+  ],
+  "band_application": {
+    "precedence": "先检查实质相反断言，再看满分要素；部分正确为0.5，无实质正确为0。",
+    "counterevidence": "同读正文、表格和摘要；保留未知。"
+  }
+}

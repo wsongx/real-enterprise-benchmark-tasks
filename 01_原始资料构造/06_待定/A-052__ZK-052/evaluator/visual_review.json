@@ -1,0 +1,16 @@
+{
+  "task_id": "ZK-052",
+  "status": "maintainer_visual_read_not_independent_business_acceptance",
+  "observations": [
+    {
+      "file": "../agent/materials/尺寸检验报告.pdf",
+      "page": 2,
+      "region": "表头重要度与表格10行",
+      "method": "PyMuPDF 2x页面渲染并核读",
+      "finding": "重要度为重要；第2行68±0.2、67.88/67.89/68.88、原判OK；第6、10行为非对称公差；其余值见原页。"
+    }
+  ],
+  "limitations": [
+    "未以机械文本提取替代原页面核读；印章及实际产品状态不是本题已核事实。"
+  ]
+}

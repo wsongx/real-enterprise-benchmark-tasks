@@ -1,0 +1,41 @@
+{
+  "facts": [
+    {
+      "criterion_id": "C1",
+      "source_path": "../agent/materials/ZK-041-机器.md",
+      "selector": {
+        "contains": "3000万"
+      },
+      "requirement": "扫描原稿第7页第155条及业务校对稿支持 3000套 7K325T 开发板需求；机器稿的“3000万”不能直接当数量或金额。",
+      "note": "原件为规则／观察的依据，实例状态由模拟记录提供。"
+    },
+    {
+      "criterion_id": "C2",
+      "source_path": "../agent/materials/ZK-041-原稿.pdf",
+      "selector": {
+        "page": 7
+      },
+      "requirement": "区分手写原稿、机器转写及业务校对，保留对不清笔迹和需求状态的待核；手写符号不能自动证明办结。",
+      "note": "原件为规则／观察的依据，实例状态由模拟记录提供。"
+    },
+    {
+      "criterion_id": "C3",
+      "source_path": "../agent/materials/ZK-019-messages.json",
+      "selector": {
+        "message_id": "om_x100b622ad981bca4cf196ef49e53ede"
+      },
+      "requirement": "在模拟 H、L 均可办理且其他条件相同时建议高优先 H 先于 L；不把标记本身当系统已自动排序。",
+      "note": "原件为规则／观察的依据，实例状态由模拟记录提供。"
+    },
+    {
+      "criterion_id": "C4",
+      "source_path": "../agent/materials/ZK-015-messages.json",
+      "selector": {
+        "message_id": "om_x100b61e7dfd190a0df81aef813b2d98"
+      },
+      "requirement": "先核对数量、型号及需求原意，合同和放行状态无回执；按实际授权可核是否需要独立发起放行，但不能把需求或可发起视为已批准交付。",
+      "note": "原件为规则／观察的依据，实例状态由模拟记录提供。"
+    }
+  ],
+  "simulated_state": "评测模拟工作台：销售待办 H 的内容来源于给出的 ZK-041 扫描原稿第7页第155条及对应转写和业务校对稿；H 在本模拟中标记高优先级，另一独立待办 L 标记一般优先级，二者在同一办理人处均可处理且没有其他紧急例外。H 的合同签订、放行审批和实物交付状态均没有记录。题内待办身份、优先级与流程适用由评测模拟建立，不是说历史手写事项已进入相同系统，也不由手写标记推断是否完成。"
+}
