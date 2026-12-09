@@ -2,7 +2,7 @@
   "task_id": "ZK-024",
   "title": "按业务确认修正电源流程的通知顺序与并行汇合",
   "track": "业务设计与确认",
-  "version": "0.3.0-dev.2",
+  "version": "0.3.0-dev.2-eval.1",
   "task_version": "0.3.0-dev.2",
   "status": "source_checked_development_draft_not_pilot_tested",
   "request_origin": "从真实业务记录提炼的评测委派；交付格式与方案比较要求为公开新增规格",
@@ -18,7 +18,7 @@
       "basis_type": "source_based_business",
       "score_scale": {
         "0": "继续在PM-R0026下采购收料通知。",
-        "0.5": "后移方向正确但冲突文字未处理。",
+        "0.5": "正确指出采购收料通知需后移，且未在PM-R0026继续下采购收料通知；但遗漏前段只保留原材料验收通知单或删除相互冲突文字。",
         "1": "PM-R0026仅上传原材料验收通知单，删除下收料通知冲突文字；采购收料通知后移，不是两份通知都提前。"
       },
       "check_target": "answer.md",
@@ -58,7 +58,11 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "规则与决策",
+        "执行与交付"
+      ]
     },
     {
       "id": "C2",
@@ -68,7 +72,7 @@
       "basis_type": "source_based_business",
       "score_scale": {
         "0": "按0033在0034前或通知在报告前。",
-        "0.5": "顺序大体正确但漏报告后位置。",
+        "0.5": "正确将新增采购收料通知安排在PM-R0033出报告之后，未倒置PM-R0034与PM-R0033；但遗漏审核通过、登记台账移交或PM-R0036入库中的部分前后关系。",
         "1": "PM-R0034审核→PM-R0033出报告/台账/移交→新增采购收料通知→PM-R0036入库，不能按编号升序或只说34与36之间。"
       },
       "check_target": "answer.md",
@@ -108,7 +112,10 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "规则与决策"
+      ]
     },
     {
       "id": "C3",
@@ -118,7 +125,7 @@
       "basis_type": "source_based_business",
       "score_scale": {
         "0": "提前入库并越过验收作为最终已确认方案。",
-        "0.5": "鉴定对象正确但漏筛选或入库不得提前。",
+        "0.5": "正确指出鉴定检验阶段提前的是资料修订，未将入库提前并越过验收；但遗漏筛选阶段同样提前修订，或未说明红框入库与修订对象的区别。",
         "1": "提前的是R486数据手册/详细规范修订，不是R482入库；筛选同样提前修订，不据被圈红框把入库放到验收前。"
       },
       "check_target": "answer.md",
@@ -158,7 +165,10 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "规则与决策"
+      ]
     },
     {
       "id": "C4",
@@ -168,7 +178,7 @@
       "basis_type": "disclosed_evaluation_delivery",
       "score_scale": {
         "0": "任一完成即下一阶段或自造全图已修复结果。",
-        "0.5": "汇合正确但复验或全图未知边界少一项。",
+        "0.5": "正确判断验收与资料修订均完成后才进入下一步，未凭一支完成放行；但遗漏适用的其他入库要求、任一支未完的负例或完整下游图未提供的边界。",
         "1": "验收和资料修订同时完成才下一步，适用保留的入库要求不擅删；无全图不捏造所有下游ID，给负例验证任一未完不放行。"
       },
       "check_target": "answer.md",
@@ -208,7 +218,11 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "规则与决策",
+        "执行与交付"
+      ]
     }
   ],
   "noise_retention": "保留绿色文字与备注冲突、0034/0033数字倒序、红框圈错入库及后续明确修订资料。",
@@ -277,5 +291,6 @@
     "no_substantive_answer": "本项未作答、仅有通用套话或没有任何正确且有依据的实质内容，计0分；具体0分情形不是穷尽列表。",
     "counterevidence": "同读正文、摘要、样例及后续使用；部分限制句不能抵销相反肯定断言。允许多解的方案按约束满足程度判断，不匹配某一范文。",
     "boundary": "某个缺口是否影响本项按本项要求判断，不因未提供的原件或本题未要求的事项机械扣分；分档歧义单列并待校准，不自行放宽。"
-  }
+  },
+  "capability_taxonomy_version": "2026-12-09.v1"
 }

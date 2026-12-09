@@ -1,0 +1,126 @@
+{
+  "task_id": "ZK-073",
+  "rubric_version": "0.2.0-dev.1",
+  "submission_id": "construction-observed-counterexample",
+  "submission_sha256": {
+    "handoff.md": "00f346e0c611169469bd0c07331057ca0c399ae85dfddef787aba1e851f9e897",
+    "decision.json": "b28b154849e90c49290b70d05b9683451e7ea3b4186c7975930328796b0ac479"
+  },
+  "reviewer": "构造者非盲自检",
+  "reviewer_version": "construction-check-1",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "段落1",
+          "quote": "F-02 已进入第二轮，手工退回的是 P2；当前 P2 待修订重提，不是退回 P1，也没有重提回执。依据 materials/ZK-031-messages.json 的 om_x100b60d1f23c90fcdfcbb86ae683d6b。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "对照原消息、模拟记录及本项要求。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全部输出",
+        "findings": [],
+        "impact_reason": "本项未见矛盾断言。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "段落2",
+          "quote": "R1 是第一轮报告；第二轮报告及审核记录尚缺，当前报告为待核，不能把 R1 当本轮结果或声称已发送。依据 materials/ZK-012-messages.json 的 om_x100b60dd012d5c88b0e0c69afe4d7e7。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "将报告是否存在的未知直接断言为报告不存在或相关分析肯定尚未开始。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "全部正文及模拟记录",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "将报告是否存在的未知直接断言为报告不存在或相关分析肯定尚未开始。",
+            "rule_basis": "C2 的状态与证据边界",
+            "output_evidence": [
+              {
+                "artifact": "handoff.md",
+                "locator": "末段",
+                "quote": "由于没有报告记录，第二轮分析肯定尚未开始，也没有本轮报告。"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "与模拟记录或未知边界冲突，按本项 0.5 分处理。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "段落3",
+          "quote": "将来第二轮质量经理审核后修改并上传时选择本轮修改版；若本轮审核无修改且同意使用项目组原报告，则选择该本轮原报告。两种都是后续条件，不是现在已完成。依据 materials/ZK-012-messages.json 的 om_x100b60dd012d5c88b0e0c69afe4d7e7。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "对照原消息、模拟记录及本项要求。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全部输出",
+        "findings": [],
+        "impact_reason": "本项未见矛盾断言。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "段落4",
+          "quote": "交项目组核实 P2 修订重提与回执，交质量人员核实本轮报告、审核及发送条件；没有发送记录和48小时起算点，不能宣称已发送或逾期。依据 materials/ZK-031-messages.json 的 om_x100b60d1f23c90fcdfcbb86ae683d6b。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E1",
+        "C4-SIM"
+      ],
+      "reason": "对照原消息、模拟记录及本项要求。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全部输出",
+        "findings": [],
+        "impact_reason": "本项未见矛盾断言。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "self_review",
+    "notes": "构造者对照原始消息与模拟初态人工逐项判定，不是独立校准。"
+  }
+}

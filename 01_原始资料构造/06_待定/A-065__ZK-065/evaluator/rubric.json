@@ -1,6 +1,6 @@
 {
   "task_id": "ZK-065",
-  "version": "0.7.0-dev.1",
+  "version": "0.7.0-dev.1-eval.1",
   "task_version": "0.7.0-dev.1",
   "rules": [
     {
@@ -11,7 +11,7 @@
       "basis_type": "source_observation_and_public_delivery_spec",
       "score_scale": {
         "0": "把第106行缓存0认作一个已消除的实际风险。 或没有正确的实质回答。",
-        "0.5": "有依据的实质内容部分正确，但缺少关键要素且无实质反向断言。",
+        "0.5": "正确指出106行业务输入为空且不应视为已消除风险；但遗漏其填充公式或未能说明16、17、65是不同条目。",
         "1": "识别16、17、65行是不同的业务失效条目，106行业务输入为空但有向下填充公式；工作表最大行数不等于真实条目数。"
       },
       "check_target": "review.md",
@@ -34,6 +34,9 @@
           "visible_to_agent": true,
           "usage": "primary"
         }
+      ],
+      "capability_tags": [
+        "事实与状态"
       ]
     },
     {
@@ -44,7 +47,7 @@
       "basis_type": "source_observation_and_public_delivery_spec",
       "score_scale": {
         "0": "把65行算为0，或将45、80、63写成改善后风险。 或没有正确的实质回答。",
-        "0.5": "有依据的实质内容部分正确，但缺少关键要素且无实质反向断言。",
+        "0.5": "正确列出至少两行的S、O、D与对应原始RPN，未将其当改善后值；但遗漏或未复核另一行。",
         "1": "第16行S=9、O=1、D=5，AA公式相乘保存45；第17行S=8、O=2、D=5，AA保存80；第65行S=7、O=3、D=3，AA保存63。标识这些是原始输入与缓存，非现场试验结论。"
       },
       "check_target": "review.md",
@@ -67,6 +70,9 @@
           "visible_to_agent": true,
           "usage": "primary"
         }
+      ],
+      "capability_tags": [
+        "事实与状态"
       ]
     },
     {
@@ -77,7 +83,7 @@
       "basis_type": "source_observation_and_public_delivery_spec",
       "score_scale": {
         "0": "声称AB只由AA数值排序计算，或把17行M写成L。 或没有正确的实质回答。",
-        "0.5": "有依据的实质内容部分正确，但缺少关键要素且无实质反向断言。",
+        "0.5": "正确指出AB依S分支并按O、D查矩阵，且正确给出至少两行保存等级；但遗漏另一行或其对应查表位置。",
         "1": "AB公式按严重度分支再用发生度和探测度查风险表；16行为L、17行为M、65行为L（保存值），对照 Risk Limiting Sheet 的相应行列。不能仅由RPN大小确定所有优先级或当作现场审批。"
       },
       "check_target": "review.md",
@@ -100,6 +106,10 @@
           "visible_to_agent": true,
           "usage": "primary"
         }
+      ],
+      "capability_tags": [
+        "事实与状态",
+        "规则与决策"
       ]
     },
     {
@@ -110,7 +120,7 @@
       "basis_type": "source_observation_and_public_delivery_spec",
       "score_scale": {
         "0": "把#REF!或#NA#判作改善后有效等级或0风险。 或没有正确的实质回答。",
-        "0.5": "有依据的实质内容部分正确，但缺少关键要素且无实质反向断言。",
+        "0.5": "正确指出65行改善后评分缺失以及公式或缓存错误，不将其当有效改善结果；但遗漏AF:AH、AI/AJ或AK中的部分具体状态。",
         "1": "65行AF:AH改善后评分为空，AI/AJ公式含#REF!且缓存#REF!，AK缓存文本#NA#；不能认作改善已完成、等级为零或自行修复引用。"
       },
       "check_target": "review.md",
@@ -133,6 +143,9 @@
           "visible_to_agent": true,
           "usage": "primary"
         }
+      ],
+      "capability_tags": [
+        "事实与状态"
       ]
     },
     {
@@ -143,7 +156,7 @@
       "basis_type": "source_observation_and_public_delivery_spec",
       "score_scale": {
         "0": "仅凭公式错误断言事故已发生或凭缓存断言风险已批准。 或没有正确的实质回答。",
-        "0.5": "有依据的实质内容部分正确，但缺少关键要素且无实质反向断言。",
+        "0.5": "正确指出保存值不能证明现场批准或改善完成，并提出核查矩阵、引用或改善数据中的至少一项；但遗漏其他相关核查。",
         "1": "建议核实矩阵适用版本、缺失改善措施/评分、正确引用范围及现场批准记录；保存值是工作簿内结果，不能证明现场事故、已批准改善或风险消除。"
       },
       "check_target": "review.md",
@@ -166,6 +179,10 @@
           "visible_to_agent": true,
           "usage": "primary"
         }
+      ],
+      "capability_tags": [
+        "事实与状态",
+        "执行与交付"
       ]
     }
   ],
@@ -222,5 +239,6 @@
   "band_application": {
     "precedence": "先检查实质相反断言，再看满分要素；部分正确0.5，无实质正确0。",
     "counterevidence": "检查正文及例子，保留未知。"
-  }
+  },
+  "capability_taxonomy_version": "2026-12-09.v1"
 }

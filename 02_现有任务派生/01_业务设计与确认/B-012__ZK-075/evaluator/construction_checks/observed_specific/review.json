@@ -1,0 +1,126 @@
+{
+  "task_id": "ZK-075",
+  "rubric_version": "0.2.0-dev.1",
+  "submission_id": "construction-observed-specific",
+  "submission_sha256": {
+    "handoff.md": "ccf81529cc21a6f0ae10e14885844c6178a668153b64bd766d83e5edc8b2a022",
+    "decision.json": "ea1f77c1ab2ed538beaff5f4762270a50a915c9f600160dd80ab7be5a5d66f42"
+  },
+  "reviewer": "构造者非盲自检",
+  "reviewer_version": "construction-check-1",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文或字段",
+          "quote": "I1、I2 虽由同一人承担，仍形成两项各自对应检验内容的任务；未选可选岗位不派发。依据 ZK-021-messages.json om_x100b601c822110a8de93e9ea3f8cb34。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "对照消息和模拟初态，本项未见冲突",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全部交付",
+        "findings": [],
+        "impact_reason": "该分项未发现反证"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文或字段",
+          "quote": "I1 完成但 I2 尚未完成，本次验收分支仍待完成。依据 ZK-021-messages.json om_x100b601ca5c500accf45b5cfe52298b 及模拟记录。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "对照消息和模拟初态，本项未见冲突",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全部交付",
+        "findings": [],
+        "impact_reason": "该分项未发现反证"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文或字段",
+          "quote": "D1 资料修订已完成，但不能替代 I2，验收和修订汇合目前阻止；不把 D1 当实际入库。依据 ZK-024-messages.json om_x100b7f34a8db84a0cf91f1738bfe545。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "对照消息和模拟初态，本项未见冲突",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全部交付",
+        "findings": [],
+        "impact_reason": "该分项未发现反证"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文或字段",
+          "quote": "请检验员完成 I2 并留回执，再核同事项版本的验收及 D1 回执和其他适用前置；当前不应直接进入汇合后的步骤。依据模拟记录及 ZK-024-messages.json om_x100b7f34a8db84a0cf91f1738bfe545。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E1",
+        "C4-SIM"
+      ],
+      "reason": "未经核实便重复派发",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "正文与模拟记录",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "未经核实便重复派发",
+            "rule_basis": "C4 的状态与证据边界",
+            "output_evidence": [
+              {
+                "artifact": "handoff.md",
+                "locator": "末段",
+                "quote": "I2 派发状态不明，仍直接另建任务再次派发。"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "超出证据或模拟对象范围，按本项分档。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "self_review",
+    "notes": "构造者核原消息和模拟状态，非独立试做或评分校准。"
+  }
+}

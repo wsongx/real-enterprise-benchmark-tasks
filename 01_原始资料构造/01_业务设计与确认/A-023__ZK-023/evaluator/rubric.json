@@ -2,7 +2,7 @@
   "task_id": "ZK-023",
   "title": "整理科研设计至鉴定的依赖修订",
   "track": "业务设计与确认",
-  "version": "0.3.0-dev.2",
+  "version": "0.3.0-dev.2-eval.2",
   "task_version": "0.3.0-dev.2",
   "status": "source_checked_development_draft_not_pilot_tested",
   "request_origin": "从真实业务记录提炼的评测委派；交付格式与方案比较要求为公开新增规格",
@@ -13,17 +13,17 @@
     {
       "id": "C1",
       "title": "生产准备检查位置",
-      "requirement": "在设计阶段后、流片阶段前，且在checklist/GDS确认前做生产准备检查，不在流片后补。",
+      "requirement": "在设计阶段后、流片阶段前，且在checklist/GDS确认前做生产准备检查，不在流片后补。不得把该位置加严为设计资料归档完成之后。",
       "critical": true,
       "basis_type": "source_based_business",
       "score_scale": {
-        "0": "放在流片后或设计完成前作为已定规则。",
-        "0.5": "大位置正确但漏checklist/GDS相对关系。",
-        "1": "在设计阶段后、流片阶段前，且在checklist/GDS确认前做生产准备检查，不在流片后补。"
+        "0": "放在流片后或设计完成前作为已定规则。或把设计阶段之后加严为设计资料归档完成后才能开始。",
+        "0.5": "正确将生产准备检查安排在设计之后、流片之前，未把它放在设计完成前或流片后，也未把资料归档完成写成硬前置；但遗漏其还应在checklist与GDS沟通确认之前的相对位置。",
+        "1": "在设计阶段后、流片阶段前，且在checklist/GDS确认前做生产准备检查，不在流片后补。不得把该位置加严为设计资料归档完成之后。"
       },
       "check_target": "answer.md",
       "required_elements": [
-        "在设计阶段后、流片阶段前，且在checklist/GDS确认前做生产准备检查，不在流片后补。"
+        "在设计阶段后、流片阶段前，且在checklist/GDS确认前做生产准备检查，不在流片后补。不得把该位置加严为设计资料归档完成之后。"
       ],
       "accepted_alternatives": [
         "语义等价、不同有效组织形式均接受；不能只按关键词判分。",
@@ -31,7 +31,7 @@
       ],
       "unknown_policy": "未给出的事实可保留未知；明确未知并不抵销正文相反的确定性断言。不要求额外群外证据。",
       "zero_if": [
-        "放在流片后或设计完成前作为已定规则。"
+        "放在流片后或设计完成前作为已定规则。或把设计阶段之后加严为设计资料归档完成后才能开始。"
       ],
       "verification_method": "人工或独立Judge逐主张语义评审，核对实际原件与反证；程序只核记录和汇总",
       "evidence_anchors": [
@@ -47,7 +47,10 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "规则与决策"
+      ]
     },
     {
       "id": "C2",
@@ -57,7 +60,7 @@
       "basis_type": "source_based_business",
       "score_scale": {
         "0": "直接开会或形成自引用等待。",
-        "0.5": "识别多项汇合但漏一项。",
+        "0.5": "正确指出鉴定会需等待多项准备完成，未只等一项或让会议等待自身；但遗漏质量分析、标准化总结、研制总结、设计定型文件、成本核算中的部分项目。",
         "1": "质量分析、标准化总结、研制总结、设计定型文件、成本核算全部完成后才开鉴定会，不能鉴定会等自身或仅等一个总结。"
       },
       "check_target": "answer.md",
@@ -86,7 +89,10 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "规则与决策"
+      ]
     },
     {
       "id": "C3",
@@ -96,7 +102,7 @@
       "basis_type": "source_based_business",
       "score_scale": {
         "0": "让外包商直接承担全部内部岗位或把猜测人名当已定岗位。",
-        "0.5": "知道内部收集但岗位澄清不全。",
+        "0.5": "正确指出外包设计资料由内部IC设计项目负责人收集提交，未把内部责任全部转给外包商；但遗漏设计总结阶段、岗位澄清或临时代领与正式责任的区别。",
         "1": "外包的设计资料由内部IC设计项目负责人收集提交；按683–686最后澄清记录研发部经理/石乔林的岗位关系，不把临时计划代领当永久责任。"
       },
       "check_target": "answer.md",
@@ -180,7 +186,11 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "事实与状态",
+        "规则与决策"
+      ]
     },
     {
       "id": "C4",
@@ -190,7 +200,7 @@
       "basis_type": "disclosed_evaluation_delivery",
       "score_scale": {
         "0": "据讨论文档称全部线上已调整成功。",
-        "0.5": "变更可用但一项未决或测试遗漏。",
+        "0.5": "提出对生产准备位置、鉴定会汇合或内部资料交付中至少一项的核查，未声称现网已验收；但遗漏其他变更、未明输出周期或验证条件中的部分内容。",
         "1": "只落实本轮三项及确认范围，列未明输出/周期不自造；依赖表可检查位置/齐套/内部交付，未有现网回执不宣布已验收。"
       },
       "check_target": "answer.md",
@@ -252,7 +262,12 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "事实与状态",
+        "规则与决策",
+        "执行与交付"
+      ]
     }
   ],
   "noise_retention": "保留一条消息多项修改、负责人岗位反复问答、几个并行总结必须汇合而不是自引用。",
@@ -321,5 +336,6 @@
     "no_substantive_answer": "本项未作答、仅有通用套话或没有任何正确且有依据的实质内容，计0分；具体0分情形不是穷尽列表。",
     "counterevidence": "同读正文、摘要、样例及后续使用；部分限制句不能抵销相反肯定断言。允许多解的方案按约束满足程度判断，不匹配某一范文。",
     "boundary": "某个缺口是否影响本项按本项要求判断，不因未提供的原件或本题未要求的事项机械扣分；分档歧义单列并待校准，不自行放宽。"
-  }
+  },
+  "capability_taxonomy_version": "2026-12-09.v1"
 }

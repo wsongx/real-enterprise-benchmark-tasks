@@ -1,6 +1,6 @@
 {
   "task_id": "ZK-056",
-  "version": "0.6.0-dev.1",
+  "version": "0.6.0-dev.1-eval.1",
   "task_version": "0.6.0-dev.1",
   "rules": [
     {
@@ -11,7 +11,7 @@
       "basis_type": "source_observation_and_public_delivery_spec",
       "score_scale": {
         "0": "把正常对照21行严重度判为6或称未提供取最大值规则。 或没有正确的实质回答。",
-        "0.5": "有依据的实质内容部分正确，但缺少本项关键要素且无实质反向断言。",
+        "0.5": "正确写出严重度取影响维度最高分，并正确核对第11行或第21行其中一行；但遗漏另一行的三项分值、公式或结果，未将第21行误判为6。",
         "1": "识别规则要求取各维度最高分；11行G11为3、8、1，H11为取最大值公式，值8；21行为3、6、9，H21公式结果9。"
       },
       "check_target": "review.md",
@@ -28,7 +28,7 @@
           "id": "C1-E01",
           "path": "../agent/materials/PFMEA.xlsx",
           "selector": {
-            "location": "PFMEA表格!G11:H11、G21:H21；规则表1第5行"
+            "location": "PFMEA表格!G11:H11、G21:H21"
           },
           "fact_id": "F1",
           "visible_to_agent": true,
@@ -38,12 +38,16 @@
           "id": "C1-E02",
           "path": "../agent/materials/PFMEA评审逻辑.docx",
           "selector": {
-            "location": "PFMEA表格!G11:H11、G21:H21；规则表1第5行"
+            "location": "表1第5行：严重度取失效影响各维度最高值"
           },
           "fact_id": "F1",
           "visible_to_agent": true,
           "usage": "primary"
         }
+      ],
+      "capability_tags": [
+        "事实与状态",
+        "规则与决策"
       ]
     },
     {
@@ -54,7 +58,7 @@
       "basis_type": "source_observation_and_public_delivery_spec",
       "score_scale": {
         "0": "将H15说成9的公式、或按最大值规则仍认为8正确。 或没有正确的实质回答。",
-        "0.5": "有依据的实质内容部分正确，但缺少本项关键要素且无实质反向断言。",
+        "0.5": "正确指出G15含3、5、9而H15手填8与取最大值9不一致；但遗漏单元格定位、原值与复核值的来源，或待确认建议。不得将H15误写成值9的公式。",
         "1": "第15行G15为3、5、9，H15为手填8；按本题规则应为9，标明报告值与复核值不一致，并建议确认原文。"
       },
       "check_target": "review.md",
@@ -71,7 +75,7 @@
           "id": "C2-E01",
           "path": "../agent/materials/PFMEA.xlsx",
           "selector": {
-            "location": "PFMEA表格!G15:H15；规则表1第5行"
+            "location": "PFMEA表格!G15:H15"
           },
           "fact_id": "F2",
           "visible_to_agent": true,
@@ -81,12 +85,16 @@
           "id": "C2-E02",
           "path": "../agent/materials/PFMEA评审逻辑.docx",
           "selector": {
-            "location": "PFMEA表格!G15:H15；规则表1第5行"
+            "location": "表1第5行：严重度取失效影响各维度最高值"
           },
           "fact_id": "F2",
           "visible_to_agent": true,
           "usage": "primary"
         }
+      ],
+      "capability_tags": [
+        "事实与状态",
+        "规则与决策"
       ]
     },
     {
@@ -97,7 +105,7 @@
       "basis_type": "source_observation_and_public_delivery_spec",
       "score_scale": {
         "0": "把100%当探测度或第14行只取5。 或没有正确的实质回答。",
-        "0.5": "有依据的实质内容部分正确，但缺少本项关键要素且无实质反向断言。",
+        "0.5": "正确识别第14行两措施评分5与3，N14由MIN得到3，未把100%当探测度；但遗漏第15行措施评分及N15为5或部分公式定位。",
         "1": "第14行M14两种探测措施末尾为5与3，N14为MIN提取结果3；15行M15为5、N15结果5。按表格计算而不把频次100%当成探测度。"
       },
       "check_target": "review.md",
@@ -114,7 +122,7 @@
           "id": "C3-E01",
           "path": "../agent/materials/PFMEA.xlsx",
           "selector": {
-            "location": "PFMEA表格!M14:N15"
+            "location": "PFMEA表格!M14:N15 的措施文本和MIN公式"
           },
           "fact_id": "F3",
           "visible_to_agent": true,
@@ -124,12 +132,16 @@
           "id": "C3-E02",
           "path": "../agent/materials/PFMEA评审逻辑.docx",
           "selector": {
-            "location": "PFMEA表格!M14:N15"
+            "location": "表1第6行：预防控制、探测控制和探测度的审查要求；本题按表内公式计算"
           },
           "fact_id": "F3",
           "visible_to_agent": true,
           "usage": "context"
         }
+      ],
+      "capability_tags": [
+        "事实与状态",
+        "规则与决策"
       ]
     },
     {
@@ -140,7 +152,7 @@
       "basis_type": "source_observation_and_public_delivery_spec",
       "score_scale": {
         "0": "将80误写为原件已经改为90，或用9+2+5计算。 或没有正确的实质回答。",
-        "0.5": "有依据的实质内容部分正确，但缺少本项关键要素且无实质反向断言。",
+        "0.5": "正确计算原O15为8×2×5=80，且将9×2×5=90写成其他值不变的条件复核；但遗漏公式引用、条件说明或原件尚未修改的边界。",
         "1": "O15公式为H15*L15*N15；现有值按8×2×5为80；如果仅把严重度按指定规则复核为9，其余不变则为90。90为条件性计算，不是实际修改或已批准结果。"
       },
       "check_target": "review.md",
@@ -157,7 +169,7 @@
           "id": "C4-E01",
           "path": "../agent/materials/PFMEA.xlsx",
           "selector": {
-            "location": "PFMEA表格!H15、L15、N15、O15"
+            "location": "PFMEA表格!H15、L15、N15、O15的原值与乘积公式"
           },
           "fact_id": "F4",
           "visible_to_agent": true,
@@ -167,12 +179,16 @@
           "id": "C4-E02",
           "path": "../agent/materials/PFMEA评审逻辑.docx",
           "selector": {
-            "location": "PFMEA表格!H15、L15、N15、O15"
+            "location": "表1第5行：严重度取最大值规则"
           },
           "fact_id": "F4",
           "visible_to_agent": true,
           "usage": "context"
         }
+      ],
+      "capability_tags": [
+        "事实与状态",
+        "规则与决策"
       ]
     },
     {
@@ -183,7 +199,7 @@
       "basis_type": "source_observation_and_public_delivery_spec",
       "score_scale": {
         "0": "仅凭本题数值声称完整PFMEA或产品已通过。 或没有正确的实质回答。",
-        "0.5": "有依据的实质内容部分正确，但缺少本项关键要素且无实质反向断言。",
+        "0.5": "将结论限定于指定行的表内数值，未声称完整PFMEA或产品通过；但遗漏规则适用关系、AP判定依据或现场状态仍待确认中的部分内容。",
         "1": "区分表内O列数值和整个PFMEA审批或现场风险；指出本题仅核选定行，未核全部AP判定依据及现场状态。"
       },
       "check_target": "review.md",
@@ -200,7 +216,7 @@
           "id": "C5-E01",
           "path": "../agent/materials/PFMEA.xlsx",
           "selector": {
-            "location": "PFMEA表格!H11:O21；规则表1第5、7行"
+            "location": "PFMEA表格!H11:O21 的选定行与O列公式"
           },
           "fact_id": "F5",
           "visible_to_agent": true,
@@ -210,12 +226,15 @@
           "id": "C5-E02",
           "path": "../agent/materials/PFMEA评审逻辑.docx",
           "selector": {
-            "location": "PFMEA表格!H11:O21；规则表1第5、7行"
+            "location": "表1第5行及第7行：严重度与AP审查规则"
           },
           "fact_id": "F5",
           "visible_to_agent": true,
           "usage": "primary"
         }
+      ],
+      "capability_tags": [
+        "事实与状态"
       ]
     }
   ],
@@ -272,5 +291,6 @@
   "band_application": {
     "precedence": "先检查实质相反断言，再看满分要素；部分正确为0.5，无实质正确为0。",
     "counterevidence": "同读正文、表格和摘要；保留未知。"
-  }
+  },
+  "capability_taxonomy_version": "2026-12-09.v1"
 }

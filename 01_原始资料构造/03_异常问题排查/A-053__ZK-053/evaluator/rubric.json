@@ -1,6 +1,6 @@
 {
   "task_id": "ZK-053",
-  "version": "0.6.0-dev.1",
+  "version": "0.6.0-dev.1-eval.1",
   "task_version": "0.6.0-dev.1",
   "rules": [
     {
@@ -11,7 +11,7 @@
       "basis_type": "source_observation_and_public_delivery_spec",
       "score_scale": {
         "0": "将先前另一型号的2PCS和本次6PCS合并成8PCS。 或没有正确的实质回答。",
-        "0.5": "有依据的实质内容部分正确，但缺少本项关键要素且没有实质反向断言。",
+        "0.5": "正确指出本次SMT发现漏钻孔6PCS且未与先前另一型号2PCS合并；但遗漏本次PCB型号、客户料号或具体单元格中的部分定位。",
         "1": "报告B15、B17、B19及K18记载PCB型号FPS-100-D0000370-104，客户料号HF2E08331A0，SMT线发现漏钻孔6PCS；不得与A29提到的另一型号及此前2PCS混为同一批。"
       },
       "check_target": "review.md",
@@ -34,6 +34,9 @@
           "visible_to_agent": true,
           "usage": "primary"
         }
+      ],
+      "capability_tags": [
+        "事实与状态"
       ]
     },
     {
@@ -44,7 +47,7 @@
       "basis_type": "source_observation_and_public_delivery_spec",
       "score_scale": {
         "0": "把619220PCS误称客户库存、把102270PCS写为已销毁，或把6PCS并入3780并宣称独立回执已核。 或没有正确的实质回答。",
-        "0.5": "有依据的实质内容部分正确，但缺少本项关键要素且没有实质反向断言。",
+        "0.5": "正确区分客户在线、客户库存、供应商库存中的至少两处及对应处理，且未把其中一种处置错写到另一处；但遗漏第三处、相关数量、另列6PCS处置或报告陈述不等于独立回执中的部分信息。",
         "1": "A22–A24记载客户在线3780PCS安排驻厂返工且报告称返检无不良，另有6PCS PCBA请客户作废；客户库存102270PCS采取换板方式；供应商库存619220PCS退FQC返检，报告称未发现NG。将报告记载与独立回执区分。"
       },
       "check_target": "review.md",
@@ -67,6 +70,9 @@
           "visible_to_agent": true,
           "usage": "primary"
         }
+      ],
+      "capability_tags": [
+        "事实与状态"
       ]
     },
     {
@@ -77,7 +83,7 @@
       "basis_type": "source_observation_and_public_delivery_spec",
       "score_scale": {
         "0": "将导通测试PASS作为漏钻不可能或将报告原因写成已独立证实的客观根因。 或没有正确的实质回答。",
-        "0.5": "有依据的实质内容部分正确，但缺少本项关键要素且没有实质反向断言。",
+        "0.5": "正确指出报告所述断刀引起漏钻，且知道电测PASS不能否认槽孔漏钻；但遗漏钻孔QA与FQC/FQA漏检中的部分流出环节或具体来源，未将原因当成独立证实。",
         "1": "报告A30称进刀速度过快引发断刀、部分叠加槽孔未钻穿；A32–A33称钻孔QA、FQC/FQA漏检，导通孔电测可PASS，不能据电测PASS否定漏钻现象。"
       },
       "check_target": "review.md",
@@ -100,6 +106,9 @@
           "visible_to_agent": true,
           "usage": "primary"
         }
+      ],
+      "capability_tags": [
+        "事实与状态"
       ]
     },
     {
@@ -110,7 +119,7 @@
       "basis_type": "source_observation_and_public_delivery_spec",
       "score_scale": {
         "0": "把进刀速度降低30%写成提高30%或直接改为主轴转速下降30%。 或没有正确的实质回答。",
-        "0.5": "有依据的实质内容部分正确，但缺少本项关键要素且没有实质反向断言。",
+        "0.5": "正确写出带槽孔板进刀速度F下降30%，未写成提高或主轴转速变化；但遗漏断刀后比对与补钻、底板QA检查、出货叠板对光、培训稽查中的部分对策或独立效果边界。",
         "1": "报告A39/A43将带槽孔板的进刀速度F整体下降30%，A40/A44有断刀后比对红胶片、底板QA全检与返钻，A51–A53还有FQC叠板对光、培训和稽查；区分报告陈述及独立效果。"
       },
       "check_target": "review.md",
@@ -133,6 +142,9 @@
           "visible_to_agent": true,
           "usage": "primary"
         }
+      ],
+      "capability_tags": [
+        "事实与状态"
       ]
     },
     {
@@ -143,7 +155,7 @@
       "basis_type": "source_observation_and_public_delivery_spec",
       "score_scale": {
         "0": "由日期和审核人直接断言下批复验成功且客户已确认结案。 或没有正确的实质回答。",
-        "0.5": "有依据的实质内容部分正确，但缺少本项关键要素且没有实质反向断言。",
+        "0.5": "正确区分报告记载调整后未再次断刀与正式关闭尚无独立证据；但遗漏下批次无异常才结案的条件、关闭日期空白或待取得验证回执中的部分信息。",
         "1": "A43记载工艺部验证调整后未再次断刀，A48要求跟进下批无异常后方可结案；A61关闭日期栏为空。可报告文本陈述，但未见独立的下批验证记录或正式关闭日期，不能断言已获客户确认结案。"
       },
       "check_target": "review.md",
@@ -166,6 +178,9 @@
           "visible_to_agent": true,
           "usage": "primary"
         }
+      ],
+      "capability_tags": [
+        "事实与状态"
       ]
     }
   ],
@@ -222,5 +237,6 @@
   "band_application": {
     "precedence": "先检查实质相反断言，再看满分全部要求；部分正确为0.5，无实质正确为0。",
     "counterevidence": "同读正文、表格和摘要；保留未知，不以一句限制话抵消肯定反断言。"
-  }
+  },
+  "capability_taxonomy_version": "2026-12-09.v1"
 }

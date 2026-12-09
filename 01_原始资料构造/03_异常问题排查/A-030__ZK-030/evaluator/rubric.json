@@ -2,7 +2,7 @@
   "task_id": "ZK-030",
   "title": "核查R530先启动且在任务列表找不到的原因",
   "track": "异常问题排查",
-  "version": "0.3.0-dev.2",
+  "version": "0.3.0-dev.2-eval.1",
   "task_version": "0.3.0-dev.2",
   "status": "source_checked_development_draft_not_pilot_tested",
   "request_origin": "从真实业务记录提炼的评测委派；交付格式与方案比较要求为公开新增规格",
@@ -18,7 +18,7 @@
       "basis_type": "source_based_business",
       "score_scale": {
         "0": "按编号大小裁定执行顺序错或R530必须删。",
-        "0.5": "解释大体正确但省略/三步关系少一项。",
+        "0.5": "正确指出计划保留R530且其原有前置有省略，未仅按编号断定执行顺序错误；但遗漏R303、中间步骤或R530出库三步后到R336的部分关系。",
         "1": "据1625保留R530而省略R303及中间步骤，实际R530出库三步→R336；R号非执行序，不凭530大而断定应晚办。"
       },
       "check_target": "answer.md",
@@ -58,7 +58,11 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "事实与状态",
+        "规则与决策"
+      ]
     },
     {
       "id": "C2",
@@ -68,7 +72,7 @@
       "basis_type": "source_based_business",
       "score_scale": {
         "0": "把首页未见当任务未生成，或建议重复新建来解决查找。",
-        "0.5": "分页方向对但缺具体位置/展示独立性。",
+        "0.5": "正确指出首页20条不能证明R530未生成，未建议重复新建；但遗漏全部步骤中94至96项、按R530搜索或总览展示顺序与实际执行顺序不同的部分定位。",
         "1": "1625称任务94–96、首页20条，全部步骤搜索R530；总览按原表与执行序不一是独立展示问题，不是任务不存在。"
       },
       "check_target": "answer.md",
@@ -119,7 +123,10 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "事实与状态"
+      ]
     },
     {
       "id": "C3",
@@ -129,7 +136,7 @@
       "basis_type": "source_based_business",
       "score_scale": {
         "0": "编造系统检查/全范围验收。",
-        "0.5": "知道局部确认但来源性质不清。",
+        "0.5": "正确说明后台人员解释得到用户对本例的确认，未声称独立审计或全范围验收；但遗漏解释来自人员转述或不能推广所有前置省略均合法的边界。",
         "1": "后台解释是人员报告，1627用户确认本例；不能称独立审计了系统或因此所有前置省略均合法。"
       },
       "check_target": "answer.md",
@@ -169,7 +176,10 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "事实与状态"
+      ]
     },
     {
       "id": "C4",
@@ -179,7 +189,7 @@
       "basis_type": "disclosed_evaluation_delivery",
       "score_scale": {
         "0": "只建议刷新或全部删重建，没有可判断条件。",
-        "0.5": "有定位但缺依赖复验或反例。",
+        "0.5": "提出核查原计划和实际派发，或在全部列表中定位R530的可执行方案，未仅让用户刷新；但遗漏另一方向、对应反例、依赖完成证据或缺证请求。",
         "1": "核对保留计划/实际依赖/派发及全部列表查询，分别给顺序正确、列表可定位判据和缺证请求；无现网不报实测。"
       },
       "check_target": "answer.md",
@@ -230,7 +240,11 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "事实与状态",
+        "执行与交付"
+      ]
     }
   ],
   "noise_retention": "保留原表号与执行序号混用、“不存在”感受与94–96项分页位置、用户简短是的回复。",
@@ -299,5 +313,6 @@
     "no_substantive_answer": "本项未作答、仅有通用套话或没有任何正确且有依据的实质内容，计0分；具体0分情形不是穷尽列表。",
     "counterevidence": "同读正文、摘要、样例及后续使用；部分限制句不能抵销相反肯定断言。允许多解的方案按约束满足程度判断，不匹配某一范文。",
     "boundary": "某个缺口是否影响本项按本项要求判断，不因未提供的原件或本题未要求的事项机械扣分；分档歧义单列并待校准，不自行放宽。"
-  }
+  },
+  "capability_taxonomy_version": "2026-12-09.v1"
 }

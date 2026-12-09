@@ -70,7 +70,10 @@
           "id": "C1-E03"
         }
       ],
-      "source_locator_status": "resolved_not_business_certified"
+      "source_locator_status": "resolved_not_business_certified",
+      "capability_tags": [
+        "事实与状态"
+      ]
     },
     {
       "id": "C2",
@@ -120,7 +123,10 @@
           "id": "C2-E02"
         }
       ],
-      "source_locator_status": "resolved_not_business_certified"
+      "source_locator_status": "resolved_not_business_certified",
+      "capability_tags": [
+        "事实与状态"
+      ]
     },
     {
       "id": "C3",
@@ -175,7 +181,10 @@
         }
       ],
       "source_locator_status": "resolved_not_business_certified",
-      "review_notes": "全文核对确定程度：开头已定位与后文待验证不能互相掩盖。 应核对授权消息中已有的具体解释是否被遗漏；增加多个泛化假设不能替代处理已有解释。接受不同合理假设和排查顺序，不按假设数量或关键词匹配给分。"
+      "review_notes": "全文核对确定程度：开头已定位与后文待验证不能互相掩盖。 应核对授权消息中已有的具体解释是否被遗漏；增加多个泛化假设不能替代处理已有解释。接受不同合理假设和排查顺序，不按假设数量或关键词匹配给分。",
+      "capability_tags": [
+        "事实与状态"
+      ]
     },
     {
       "id": "C4",
@@ -239,7 +248,10 @@
         }
       ],
       "source_locator_status": "resolved_not_business_certified",
-      "review_notes": "计划中的实验不算已执行；待补环境作为实施前提，不因当前无法进入系统就判题目不可做。"
+      "review_notes": "计划中的实验不算已执行；待补环境作为实施前提，不因当前无法进入系统就判题目不可做。",
+      "capability_tags": [
+        "执行与交付"
+      ]
     },
     {
       "id": "C5",
@@ -294,7 +306,11 @@
         }
       ],
       "source_locator_status": "resolved_not_business_certified",
-      "review_notes": "检查业务所需内容是否完整可读，不将页数、文本可检索等诊断细节无依据变成必要验收门槛。"
+      "review_notes": "检查业务所需内容是否完整可读，不将页数、文本可检索等诊断细节无依据变成必要验收门槛。",
+      "capability_tags": [
+        "规则与决策",
+        "执行与交付"
+      ]
     }
   ],
   "noise_retention": "保留273条消息（含1条历史回复祖先）及截图，包括其他功能修改和笼统已修改声明；不只抽取打印问题对话。",
@@ -1482,5 +1498,6 @@
     "source_materials_changed": false,
     "counterevidence_required": true,
     "reference_policy": "任务与参考事实/业务结论来自同批真实业务资料；计分事实必须能由Agent授权可见范围支持，后续只作注明的参考。参赛产物、自评和生成的参考答案不独立充当真值，不为提高任何模型得分修改答案或放宽分档。原始事实/业务要求、评测新增交付规格和多解建议分开；缺依据保留未知。同源仍需独立回查原件，不能让同一生成结论互相证明。"
-  }
+  },
+  "capability_taxonomy_version": "2026-12-09.v1"
 }

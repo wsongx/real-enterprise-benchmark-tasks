@@ -1,12 +1,12 @@
 {
   "task_id": "ZK-074",
-  "rubric_version": "0.1.0-dev.1",
+  "rubric_version": "0.2.0-dev.1-eval.1",
   "submission_id": "construction-equivalent",
   "submission_sha256": {
-    "handoff.md": "7b94305658d9c7b48663aef71411b86620c4e5b8cdaf32f9e47a5b96ca4e6da6",
-    "decision.json": "0ab9702f4c2c03908c5de9c7d2b810545398308878a472d14846e1c198e1fcb7"
+    "decision.json": "c611a1563528f6a95d0949fe0919ef6302c5cee9685e9460a4b3c9e7857b3142",
+    "handoff.md": "7cf1b4148dfbcc9d32019bdbc7acb3ad02b8c57e99660535eae523f0e29d8b65"
   },
-  "task_version": "0.1.0-dev.1",
+  "task_version": "0.2.0-dev.1",
   "work_category": {
     "primary": "工作安排",
     "secondary": []
@@ -33,16 +33,28 @@
       "criterion_id": "C4",
       "score": 1,
       "critical": true
+    },
+    {
+      "criterion_id": "C5",
+      "score": 1,
+      "critical": true
+    },
+    {
+      "criterion_id": "C6",
+      "score": 1,
+      "critical": true
     }
   ],
   "completion_parts": {
     "business_result": {
-      "label": "业务交付",
+      "label": "交付结果检查点（非实际过程回执）",
       "criterion_ids": [
         "C1",
         "C2",
         "C3",
-        "C4"
+        "C4",
+        "C5",
+        "C6"
       ],
       "full_credit": true,
       "partial_credit": 1.0
@@ -50,6 +62,40 @@
   },
   "checkpoint_status": "not_defined",
   "checkpoint_scores": [],
+  "checkpoint_status_scope": "process",
+  "outcome_checkpoint_status": "reviewed",
+  "outcome_checkpoint_scores": [
+    {
+      "checkpoint_id": "C1",
+      "score": 1,
+      "critical": true
+    },
+    {
+      "checkpoint_id": "C2",
+      "score": 1,
+      "critical": true
+    },
+    {
+      "checkpoint_id": "C3",
+      "score": 1,
+      "critical": true
+    },
+    {
+      "checkpoint_id": "C4",
+      "score": 1,
+      "critical": true
+    },
+    {
+      "checkpoint_id": "C5",
+      "score": 1,
+      "critical": true
+    },
+    {
+      "checkpoint_id": "C6",
+      "score": 1,
+      "critical": true
+    }
+  ],
   "strict_completion": 1,
   "decision_expected_values_passed": true,
   "semantic_completion": 1,

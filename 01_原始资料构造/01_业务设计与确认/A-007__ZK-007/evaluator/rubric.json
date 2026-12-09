@@ -2,7 +2,7 @@
   "task_id": "ZK-007",
   "title": "确认人力看板的统计口径与上线边界",
   "track": "业务设计与确认",
-  "version": "0.3.0-dev.1",
+  "version": "0.3.0-dev.1-eval.2",
   "task_version": "0.3.0-dev.1",
   "status": "source_checked_development_draft_not_pilot_tested",
   "request_origin": "从真实业务记录提炼的评测委派；交付格式与方案比较要求为公开新增规格",
@@ -18,7 +18,7 @@
       "basis_type": "source_based_business",
       "score_scale": {
         "0": "明确把到达至提交一概作为已确认平均办理时长。",
-        "0.5": "已正确识别领取后至提交，但未交代领取延迟另计或系统停留不能直接等同人工工时；未出现本项0分情形。累计范围另由C3评审。",
+        "0.5": "正确识别领取后到提交为办理时间，未把到达到提交全部称为已确认平均办理时间；但遗漏领取延迟另计或系统停留不等于人工工时的说明。累计范围由C3单独评价。",
         "1": "办理时间按领取后至提交，领取延迟另计；不得把系统停留全部当人工工时。"
       },
       "check_target": "metric_spec.md",
@@ -70,7 +70,10 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "规则与决策"
+      ]
     },
     {
       "id": "C2",
@@ -80,7 +83,7 @@
       "basis_type": "source_based_business",
       "score_scale": {
         "0": "推广为所有真实业务10分钟办结，或默认新项目视为已核验事实。",
-        "0.5": "正确限定老项目及超过10分钟，但漏标签默认值的质量风险。",
+        "0.5": "正确限定老项目单节点严格超过10分钟，未把恰好10分钟计入或把默认新项目当已核事实；但遗漏人工校对项目标签或默认值导致的统计风险。",
         "1": "超过10分钟限老项目单节点；新老需人工校正，默认新项目不证明真实新业务；不把恰好10分钟算超过。"
       },
       "check_target": "metric_spec.md",
@@ -164,7 +167,11 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "事实与状态",
+        "规则与决策"
+      ]
     },
     {
       "id": "C3",
@@ -174,7 +181,7 @@
       "basis_type": "source_based_business",
       "score_scale": {
         "0": "宣称已确定仅关键节点或凭示例数字认定实际饱和度。",
-        "0.5": "只写累计或只写明细，未反向限定关键步骤。",
+        "0.5": "正确提出按人汇总所有实际处理节点时长，或逐节点列明细中的一项，未限定只算关键节点；但遗漏另一项或合计工时的说明。",
         "1": "首版按每人实际处理的所有节点列明细并汇总时长，非仅关键步骤；合计工时可统计。"
       },
       "check_target": "metric_spec.md",
@@ -225,7 +232,10 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "规则与决策"
+      ]
     },
     {
       "id": "C4",
@@ -235,7 +245,7 @@
       "basis_type": "source_based_business",
       "score_scale": {
         "0": "把实时查看写成实时数据，缺失指标填0或称全功能已验收。",
-        "0.5": "日更及主要缺口正确，但漏上线/验收或后续边界。",
+        "0.5": "正确区分页面可随时访问与数据按天更新，并保留AI关联指标或非工作时段数据缺失，未将缺失值填零或声称全功能已验收；但遗漏另一类缺口、仅昨日数据或上线声明的证据边界。",
         "1": "页面可随时访问与数据按天生成分开；11-11仅昨天数据且AI关联指标暂无、非工作时段埋点后才有；11-12上线为消息声明，后续请求/故障不视为全项已验收。"
       },
       "check_target": "metric_spec.md",
@@ -319,7 +329,10 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "事实与状态"
+      ]
     },
     {
       "id": "C5",
@@ -329,7 +342,7 @@
       "basis_type": "source_based_business",
       "score_scale": {
         "0": "无冲突核对或擅自选定统一阈值并宣称是已确认要求。",
-        "0.5": "准确定位其中一组冲突并限制结论，另一组遗漏。",
+        "0.5": "准确指出红线1／3次与处罚1／2次不一致，或19点操作记录与18点停留指标不一致中的一组，且未自行裁定；但遗漏另一组冲突或相应口径。冲突和取值判断正确，但把F4、H4、E7或D9写成其他单元格的，最高本档。",
         "1": "识别F4红线分档1/3与H4处罚1/2不一致，E7从19点与D9从18点且操作时长/停留时长口径不同；保留待确认，不擅定处罚或以所有冲突均被群消息解决。"
       },
       "check_target": "metric_spec.md",
@@ -395,7 +408,10 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "事实与状态"
+      ]
     },
     {
       "id": "C6",
@@ -405,7 +421,7 @@
       "basis_type": "disclosed_evaluation_delivery",
       "score_scale": {
         "0": "捏造人员结果、审批或实测；只贴材料清单而无主张定位。",
-        "0.5": "主张大体有据但确认/验证项不能逐项执行。",
+        "0.5": "对计时、标签或数据更新至少一项给出有来源的可执行复核，未捏造人员结果或实测；但遗漏其他关键口径、缺失值处理或来源定位。",
         "1": "各口径、缺口和建议有可追溯原件，验证包含标签校对、时间起止、刷新与缺失值；方案不冒充历史已实施。"
       },
       "check_target": "metric_spec.md",
@@ -479,7 +495,11 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "事实与状态",
+        "执行与交付"
+      ]
     }
   ],
   "noise_retention": "完整保留专项群82条消息、反复催进度、设计图、误登账号后的纠正、重复的超时指标需求及较晚的提醒故障。工作簿的示例人员数据、冲突阈值与原表结构不清洗。",
@@ -550,5 +570,6 @@
     "no_substantive_answer": "本项未作答、仅有通用套话或没有任何正确且有依据的实质内容，计0分；具体0分情形不是穷尽列表。",
     "counterevidence": "同读正文、摘要、样例及后续使用；部分限制句不能抵销相反肯定断言。允许多解的方案按约束满足程度判断，不匹配某一范文。",
     "boundary": "某个缺口是否影响本项按本项要求判断，不因未提供的原件或本题未要求的事项机械扣分；分档歧义单列并待校准，不自行放宽。"
-  }
+  },
+  "capability_taxonomy_version": "2026-12-09.v1"
 }

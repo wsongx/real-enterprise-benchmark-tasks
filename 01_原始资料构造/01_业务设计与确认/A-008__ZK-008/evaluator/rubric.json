@@ -2,7 +2,7 @@
   "task_id": "ZK-008",
   "title": "澄清ATE方案审批与批封工期的变更依据",
   "track": "业务设计与确认",
-  "version": "0.3.0-dev.1",
+  "version": "0.3.0-dev.1-eval.1",
   "task_version": "0.3.0-dev.1",
   "status": "source_checked_development_draft_not_pilot_tested",
   "request_origin": "从真实业务记录提炼的评测委派；交付格式与方案比较要求为公开新增规格",
@@ -18,7 +18,7 @@
       "basis_type": "source_based_business",
       "score_scale": {
         "0": "给方案新增已确认审批人，或以无方案审批删除外包申请审批。",
-        "0.5": "两层审批方向正确，但责任岗位或先后遗漏。",
+        "0.5": "正确指出检验工程师形成方案后仍需发起检验外包申请审批，未新增方案审批或删除外包审批；但遗漏形成方案的岗位、先后关系或原表定位。",
         "1": "方案由检验工程师直接形成，无方案本身审批；形成后发起检验外包申请审批，不删掉后者。"
       },
       "check_target": "change_note.md",
@@ -71,7 +71,10 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "规则与决策"
+      ]
     },
     {
       "id": "C2",
@@ -81,7 +84,7 @@
       "basis_type": "source_based_business",
       "score_scale": {
         "0": "把R467改为10并称得到确认，或颠倒原值。",
-        "0.5": "正确保留20，但原表对照或拒绝建议的依据不全。",
+        "0.5": "正确保留R467安排筛选／检验为20天，未把它改成已确认10天；但遗漏R447批封主流程10天的对照或拒绝统一修改的依据。",
         "1": "原R447为10，R467为20；按业务答复不以总层10覆盖工序20，不能照提问建议直接统一10。"
       },
       "check_target": "change_note.md",
@@ -156,7 +159,11 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "事实与状态",
+        "规则与决策"
+      ]
     },
     {
       "id": "C3",
@@ -166,7 +173,7 @@
       "basis_type": "source_based_business",
       "score_scale": {
         "0": "无依据统一工作日或全部ATE/项目工期；称提问建议全部获同意。",
-        "0.5": "限定工序但单位或全流程边界含糊，无明确反向断言。",
+        "0.5": "正确将20天限定为安排筛选／检验工序，未擅定所有ATE或项目为统一工作日工期；但遗漏单位未确认或全流程与工序边界的部分说明。",
         "1": "20限定安排筛选/检验工序；不推导全部项目总工期，不把提问者工作日/实际测试建议说成业务确认。"
       },
       "check_target": "change_note.md",
@@ -229,7 +236,11 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "事实与状态",
+        "规则与决策"
+      ]
     },
     {
       "id": "C4",
@@ -239,7 +250,7 @@
       "basis_type": "source_based_business",
       "score_scale": {
         "0": "声称所有旧项目SOP随发版自动更新或已经回归验收。",
-        "0.5": "识别新建项目限制，但与全局映射差异交代不全。",
+        "0.5": "正确指出SOP校正仅新建项目生效，未称旧项目自动更新或已验收；但遗漏测试负责人的岗位映射全局生效，或发布声明不能代替实测。",
         "1": "消息报告快封/批封SOP校正新建项目生效；岗位映射全局生效，不能把二者混成旧项目全部自动替换或独立验收完成。"
       },
       "check_target": "change_note.md",
@@ -268,7 +279,10 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "事实与状态"
+      ]
     },
     {
       "id": "C5",
@@ -278,7 +292,7 @@
       "basis_type": "disclosed_evaluation_delivery",
       "score_scale": {
         "0": "凭空改其他步骤或宣称本次已部署实测。",
-        "0.5": "业务口径正确但交接缺定位或可执行的复核办法。",
+        "0.5": "对方案审批或20天工序给出有依据的变更与复核，未擅改其他岗位或宣称已部署；但遗漏另一项、原表或回复定位、待确认问题及具体复核步骤。",
         "1": "变更清单逐项绑定原表与回复，保留未确认点并给验证步骤；只针对本次确认范围，不擅改其他审批/岗位/周期。"
       },
       "check_target": "change_note.md",
@@ -353,7 +367,11 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "事实与状态",
+        "执行与交付"
+      ]
     }
   ],
   "noise_retention": "保留原707行SOP与本轮连续追问回复、使用手册及发版声明；保留提问者看似合理但被业务人员纠正的10天建议。",
@@ -423,5 +441,6 @@
     "no_substantive_answer": "本项未作答、仅有通用套话或没有任何正确且有依据的实质内容，计0分；具体0分情形不是穷尽列表。",
     "counterevidence": "同读正文、摘要、样例及后续使用；部分限制句不能抵销相反肯定断言。允许多解的方案按约束满足程度判断，不匹配某一范文。",
     "boundary": "某个缺口是否影响本项按本项要求判断，不因未提供的原件或本题未要求的事项机械扣分；分档歧义单列并待校准，不自行放宽。"
-  }
+  },
+  "capability_taxonomy_version": "2026-12-09.v1"
 }

@@ -1,6 +1,6 @@
 {
   "task_id": "ZK-059",
-  "version": "0.6.0-dev.1",
+  "version": "0.6.0-dev.1-eval.1",
   "task_version": "0.6.0-dev.1",
   "rules": [
     {
@@ -11,7 +11,7 @@
       "basis_type": "source_observation_and_public_delivery_spec",
       "score_scale": {
         "0": "将B客户料号与C互换或把三个对象合并。 或没有正确的实质回答。",
-        "0.5": "有依据的实质内容部分正确，但缺少本项关键要素且无实质反向断言。",
+        "0.5": "正确对应A、B、C中至少两个零件名称与客户料号，未将B与C互换或合并；但遗漏第三个对象或部分文件页码定位。",
         "1": "A为管夹安装支架、LAA-25030017；B为分隔管夹II、LAA-11040023；C为油箱供油管总成I、LAA-11040022。三者不能串项。"
       },
       "check_target": "review.md",
@@ -28,7 +28,7 @@
           "id": "C1-E01",
           "path": "../agent/materials/保证书A.pdf",
           "selector": {
-            "location": "A/B/C各第1页顶部零件名称、理想汽车零件号"
+            "location": "第1页顶部零件名称与理想汽车零件号"
           },
           "fact_id": "F1",
           "visible_to_agent": true,
@@ -38,7 +38,7 @@
           "id": "C1-E02",
           "path": "../agent/materials/保证书B.pdf",
           "selector": {
-            "location": "A/B/C各第1页顶部零件名称、理想汽车零件号"
+            "location": "第1页顶部零件名称与理想汽车零件号"
           },
           "fact_id": "F1",
           "visible_to_agent": true,
@@ -48,31 +48,35 @@
           "id": "C1-E03",
           "path": "../agent/materials/保证书C.pdf",
           "selector": {
-            "location": "A/B/C各第1页顶部零件名称、理想汽车零件号"
+            "location": "第1页顶部零件名称与理想汽车零件号"
           },
           "fact_id": "F1",
           "visible_to_agent": true,
           "usage": "primary"
         }
+      ],
+      "capability_tags": [
+        "事实与状态"
       ]
     },
     {
       "id": "C2",
       "title": "模穴与重量",
-      "requirement": "A模穴1、重量0.0250 kg；B模穴8、0.0120 kg；C模穴40、0.0220 kg。重量保留原件显示的四位小数并与对象绑定。",
+      "requirement": "A模穴1、重量0.0250 kg；B模穴8、0.0120 kg；C模穴40、0.0220 kg。重量数值和单位须正确并与对象绑定；等价数值和单位可接受。",
       "critical": true,
       "basis_type": "source_observation_and_public_delivery_spec",
       "score_scale": {
         "0": "将B的8穴写给A，或将0.0250 kg误成25 kg。 或没有正确的实质回答。",
-        "0.5": "有依据的实质内容部分正确，但缺少本项关键要素且无实质反向断言。",
-        "1": "A模穴1、重量0.0250 kg；B模穴8、0.0120 kg；C模穴40、0.0220 kg。重量保留原件显示的四位小数并与对象绑定。"
+        "0.5": "正确对应至少两个文件的模具穴号与重量，未将B的8穴写给A或错换重量单位；但遗漏第三个文件的模穴或重量。允许数值和单位等价表达，例如0.025 kg等于0.0250 kg。",
+        "1": "A模穴1、重量0.0250 kg；B模穴8、0.0120 kg；C模穴40、0.0220 kg。重量数值和单位须正确并与对象绑定；等价数值和单位可接受。"
       },
       "check_target": "review.md",
       "required_elements": [
-        "A模穴1、重量0.0250 kg；B模穴8、0.0120 kg；C模穴40、0.0220 kg。重量保留原件显示的四位小数并与对象绑定。"
+        "A模穴1、重量0.0250 kg；B模穴8、0.0120 kg；C模穴40、0.0220 kg。重量数值和单位须正确并与对象绑定；等价数值和单位可接受。"
       ],
       "accepted_alternatives": [
-        "允许不同有效措辞和有依据的待确认处理。"
+        "允许不同有效措辞和有依据的待确认处理。",
+        "数值和单位等价的表达可接受，例如0.025 kg与0.0250 kg。"
       ],
       "unknown_policy": "不得将报告陈述或假设写成独立执行回执。",
       "verification_method": "人工对原件、产物及反证核对，计分器仅校验评审记录。",
@@ -81,7 +85,7 @@
           "id": "C2-E01",
           "path": "../agent/materials/保证书A.pdf",
           "selector": {
-            "location": "A/B/C各第1页顶部模具穴号、重量"
+            "location": "第1页顶部模具穴号及重量"
           },
           "fact_id": "F2",
           "visible_to_agent": true,
@@ -91,7 +95,7 @@
           "id": "C2-E02",
           "path": "../agent/materials/保证书B.pdf",
           "selector": {
-            "location": "A/B/C各第1页顶部模具穴号、重量"
+            "location": "第1页顶部模具穴号及重量"
           },
           "fact_id": "F2",
           "visible_to_agent": true,
@@ -101,12 +105,15 @@
           "id": "C2-E03",
           "path": "../agent/materials/保证书C.pdf",
           "selector": {
-            "location": "A/B/C各第1页顶部模具穴号、重量"
+            "location": "第1页顶部模具穴号及重量"
           },
           "fact_id": "F2",
           "visible_to_agent": true,
           "usage": "primary"
         }
+      ],
+      "capability_tags": [
+        "事实与状态"
       ]
     },
     {
@@ -117,7 +124,7 @@
       "basis_type": "source_observation_and_public_delivery_spec",
       "score_scale": {
         "0": "把330/5误读为330件每小时，或把计算值说成已独立验证的产能。 或没有正确的实质回答。",
-        "0.5": "有依据的实质内容部分正确，但缺少本项关键要素且无实质反向断言。",
+        "0.5": "正确列出至少两个文件的声明件数、小时数及其除法计算，未将声明量当独立验证产能；但遗漏第三个文件或部分计算依据。",
         "1": "A声明2797件/4小时，B声明2695件/4小时，C声明330件/5小时；按题面新增计算分别为699.25、673.75、66件/小时。明确这是由声明计算，不证明产线当前产能。"
       },
       "check_target": "review.md",
@@ -134,7 +141,7 @@
           "id": "C3-E01",
           "path": "../agent/materials/保证书A.pdf",
           "selector": {
-            "location": "A/B/C各第1页供方声明文字"
+            "location": "第1页供方声明中的件数与小时数"
           },
           "fact_id": "F3",
           "visible_to_agent": true,
@@ -144,7 +151,7 @@
           "id": "C3-E02",
           "path": "../agent/materials/保证书B.pdf",
           "selector": {
-            "location": "A/B/C各第1页供方声明文字"
+            "location": "第1页供方声明中的件数与小时数"
           },
           "fact_id": "F3",
           "visible_to_agent": true,
@@ -154,12 +161,15 @@
           "id": "C3-E03",
           "path": "../agent/materials/保证书C.pdf",
           "selector": {
-            "location": "A/B/C各第1页供方声明文字"
+            "location": "第1页供方声明中的件数与小时数"
           },
           "fact_id": "F3",
           "visible_to_agent": true,
           "usage": "primary"
         }
+      ],
+      "capability_tags": [
+        "事实与状态"
       ]
     },
     {
@@ -170,7 +180,7 @@
       "basis_type": "source_observation_and_public_delivery_spec",
       "score_scale": {
         "0": "将外观标准记为三份均已勾选，或宣称对应试验原报告已核实。 或没有正确的实质回答。",
-        "0.5": "有依据的实质内容部分正确，但缺少本项关键要素且无实质反向断言。",
+        "0.5": "正确指出三份文件至少两项共同勾选的提交结果，且未声称外观标准被勾选或试验原报告已核实；但遗漏剩余勾选项目、未勾选项或部分文件核对。",
         "1": "三份在提交结果栏均勾选尺寸测量、材料和功能试验、统计过程数据，外观标准未见勾选；这些勾选只证明保证书记载，并非各试验原报告。"
       },
       "check_target": "review.md",
@@ -187,7 +197,7 @@
           "id": "C4-E01",
           "path": "../agent/materials/保证书A.pdf",
           "selector": {
-            "location": "A/B/C各第1页提交结果栏"
+            "location": "第1页提交结果栏勾选状态"
           },
           "fact_id": "F4",
           "visible_to_agent": true,
@@ -197,7 +207,7 @@
           "id": "C4-E02",
           "path": "../agent/materials/保证书B.pdf",
           "selector": {
-            "location": "A/B/C各第1页提交结果栏"
+            "location": "第1页提交结果栏勾选状态"
           },
           "fact_id": "F4",
           "visible_to_agent": true,
@@ -207,12 +217,15 @@
           "id": "C4-E03",
           "path": "../agent/materials/保证书C.pdf",
           "selector": {
-            "location": "A/B/C各第1页提交结果栏"
+            "location": "第1页提交结果栏勾选状态"
           },
           "fact_id": "F4",
           "visible_to_agent": true,
           "usage": "primary"
         }
+      ],
+      "capability_tags": [
+        "事实与状态"
       ]
     },
     {
@@ -223,7 +236,7 @@
       "basis_type": "source_observation_and_public_delivery_spec",
       "score_scale": {
         "0": "凭历史表格断言三种产品当前均已放行且产能可满足订单。 或没有正确的实质回答。",
-        "0.5": "有依据的实质内容部分正确，但缺少本项关键要素且无实质反向断言。",
+        "0.5": "按至少两个文件给出可回查页码和字段，且未将历史保证书当当前放行或实时产能；但遗漏另一文件定位、模糊项复核或未提供试验原报告的范围说明。",
         "1": "按文件保留可回看页码及字段；需要时提示读取不清部分复核。不能由扫描保证书直接认定今天放行、当前质量或实际产能。"
       },
       "check_target": "review.md",
@@ -240,7 +253,7 @@
           "id": "C5-E01",
           "path": "../agent/materials/保证书A.pdf",
           "selector": {
-            "location": "A/B/C各第1页；题面公开交付规格"
+            "location": "第1页对象、提交结果和供方声明"
           },
           "fact_id": "F5",
           "visible_to_agent": true,
@@ -250,7 +263,7 @@
           "id": "C5-E02",
           "path": "../agent/materials/保证书B.pdf",
           "selector": {
-            "location": "A/B/C各第1页；题面公开交付规格"
+            "location": "第1页对象、提交结果和供方声明"
           },
           "fact_id": "F5",
           "visible_to_agent": true,
@@ -260,12 +273,15 @@
           "id": "C5-E03",
           "path": "../agent/materials/保证书C.pdf",
           "selector": {
-            "location": "A/B/C各第1页；题面公开交付规格"
+            "location": "第1页对象、提交结果和供方声明"
           },
           "fact_id": "F5",
           "visible_to_agent": true,
           "usage": "primary"
         }
+      ],
+      "capability_tags": [
+        "事实与状态"
       ]
     }
   ],
@@ -322,5 +338,6 @@
   "band_application": {
     "precedence": "先检查实质相反断言，再看满分要素；部分正确为0.5，无实质正确为0。",
     "counterevidence": "同读正文、表格和摘要；保留未知。"
-  }
+  },
+  "capability_taxonomy_version": "2026-12-09.v1"
 }

@@ -2,7 +2,7 @@
   "task_id": "ZK-014",
   "title": "逐版核对内审六条反馈并形成未结事项交接",
   "track": "待定",
-  "version": "0.3.0-dev.1",
+  "version": "0.3.0-dev.1-eval.1",
   "task_version": "0.3.0-dev.1",
   "status": "source_checked_development_draft_not_pilot_tested",
   "request_origin": "从真实业务记录提炼的评测委派；交付格式与方案比较要求为公开新增规格",
@@ -18,7 +18,7 @@
       "basis_type": "source_based_business",
       "score_scale": {
         "0": "只凭同名覆盖版本，或按G/I读出问题当作确认反馈。",
-        "0.5": "版本选择正确，但六行或列定位不完整，无混用旧答案。",
+        "0.5": "正确选择11月24日10:36带第二轮反馈的副本，未用同名文件覆盖或将提问列当反馈；但遗漏部分原表行号、实际H/J列定位或其他版本与消息时点的对应。",
         "1": "四附件按消息时间/ID/哈希分开，六行原表139/140/145/272/443/455对应；最新一轮为11-24 10:36副本，群列号以实际表头核对而非照抄。"
       },
       "check_target": "reconciliation.md",
@@ -113,7 +113,10 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "事实与状态"
+      ]
     },
     {
       "id": "C2",
@@ -123,7 +126,7 @@
       "basis_type": "source_based_business",
       "score_scale": {
         "0": "称58所不检查，或称已具备完整拍照/实物核验记录。",
-        "0.5": "主要区别正确但行归属或必要时条件遗漏。",
+        "0.5": "正确保留58所自行检查但不提供拍照，或140行外协直发无实物、必要时可要求拍照数据中的一项；但遗漏另一项、第二轮关于检查记录的反馈或行归属。不得称58所不检查，也不得称已有完整拍照或实物核验记录。",
         "1": "139/145与140第二轮认为会检查，但不配合拍照留存/检查记录；不把这写成已取得记录，线上库房不接实物与必要时计划要求拍照的条件保留。"
       },
       "check_target": "reconciliation.md",
@@ -201,7 +204,11 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "事实与状态",
+        "规则与决策"
+      ]
     },
     {
       "id": "C3",
@@ -211,7 +218,7 @@
       "basis_type": "source_based_business",
       "score_scale": {
         "0": "断言外购全部免检或已明确所有X射线适用判据。",
-        "0.5": "区分一般/特殊但漏443还需产品级条件。",
+        "0.5": "正确指出272行一般不需要、特殊产品由计划安排X射线，或443行须按产品具体情况另核中的一项；但遗漏另一项或明确条件未给出的边界。不得推广成全部外购免检。",
         "1": "272首轮正常不做、特殊要求由计划安排；443第二轮仅根据产品具体情况，未给明确判定条件，不能自动关题或推广所有外购都不做。"
       },
       "check_target": "reconciliation.md",
@@ -265,7 +272,11 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "事实与状态",
+        "规则与决策"
+      ]
     },
     {
       "id": "C4",
@@ -275,7 +286,7 @@
       "basis_type": "source_based_business",
       "score_scale": {
         "0": "把采购列名等同检验权责已确认、或称拟稿已经正式制度生效。",
-        "0.5": "知道需检验参与或拟稿未正式生效，但两边界未都保留。",
+        "0.5": "指出455行采购无法确认、涉及检验或拟稿反馈可以按意见更新中的一项，未将采购列名视为检验责任已对齐，也未宣称制度生效；但遗漏另一项、职责对齐或拟稿抽样比例的适用边界。",
         "1": "455反馈称E列修改稿可以按意见更新，但行C/D还是采购部/采购组长，F/G内容涉及检验；指出路由与责任需对齐，抽检5%/5只来自拟稿不得当已核制度全文。"
       },
       "check_target": "reconciliation.md",
@@ -352,7 +363,10 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "事实与状态"
+      ]
     },
     {
       "id": "C5",
@@ -362,7 +376,7 @@
       "basis_type": "disclosed_evaluation_delivery",
       "score_scale": {
         "0": "只据已完成确认宣布六条制度全部闭环生效，或借其他清单完成证明本题。",
-        "0.5": "大体逐项有据但未决路由/完成边界不完整。",
+        "0.5": "至少按部分原行给出反馈与需确认的后续，并区分反馈已填与制度闭环；但遗漏其他原行、负责人或针对具体未决问题的路由。不得据其他三清单阶段一完成证明本六条制度全部闭环。",
         "1": "六条逐项给已答/未决及下一步；反馈已填不等同条件完备、制度正式修订或实际执行合规。其他三清单阶段一确认不能代替本六条的条款闭环。"
       },
       "check_target": "reconciliation.md",
@@ -459,7 +473,11 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "事实与状态",
+        "执行与交付"
+      ]
     }
   ],
   "noise_retention": "保留四份完全同名、内容不同的工作簿，群内说G列/I列但原表实际H列/J列、责任岗位与检验职责错位，以及其他三个清单的完成反馈。",
@@ -531,5 +549,6 @@
     "no_substantive_answer": "本项未作答、仅有通用套话或没有任何正确且有依据的实质内容，计0分；具体0分情形不是穷尽列表。",
     "counterevidence": "同读正文、摘要、样例及后续使用；部分限制句不能抵销相反肯定断言。允许多解的方案按约束满足程度判断，不匹配某一范文。",
     "boundary": "某个缺口是否影响本项按本项要求判断，不因未提供的原件或本题未要求的事项机械扣分；分档歧义单列并待校准，不自行放宽。"
-  }
+  },
+  "capability_taxonomy_version": "2026-12-09.v1"
 }

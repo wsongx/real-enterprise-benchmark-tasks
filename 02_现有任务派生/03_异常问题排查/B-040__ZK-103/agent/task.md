@@ -1,6 +1,6 @@
-# ZK-103 新版已绑定后的串行条件验证
+# ZK-103 项目版本绑定与任务处理交接
 
-任务版本：0.1.0-dev.1。离线模拟交接。比较同一项目 T1 与 T2 的绑定、实际可证状态和按照题设配置的下一步预期，形成验证清单。
+任务版本：0.2.1-dev.1。离线模拟交接。比较同一项目 T1 与 T2 的绑定、实际可证状态和按照题设配置的下一步预期，形成验证清单。
 
 读取 `materials/` 内冻结原材料、模拟记录和材料哈希清单。原消息是可能含后来编辑内容的冻结导出存档；图片、外链及未提供的附件不作为本题评分依据。 模拟对象、记录及适用条件由评测设定，不是历史事实或真实回执。
 
@@ -13,7 +13,7 @@
 另提交 UTF-8 `decision.json`，为仅含下列字段的 JSON 对象，每个字段均必填：
 - `binding`：该项目实际绑定版本；允许值 `V1`、`V2`、`unknown`（JSON 字符串）。
 - `T1_expectation`：T1 配置下应等待还是派发；允许值 `wait`、`dispatch`、`unknown`（JSON 字符串）。
-- `T2_expectation`：T2 配置下的预期动作；允许值 `dispatch_expected`、`wait`、`unknown`（JSON 字符串）。
+- `T2_expectation`：仅按已给配置可否确定 T2 的预期动作；允许值 `dispatch_expected`、`wait`、`unknown`（JSON 字符串）。
 - `T2_observed`：T2 实际生成状态；允许值 `unknown`、`generated`、`not_generated`（JSON 字符串）。
 
 机器核对字段，业务解释、证据效力与全文反证由人工评审。不得读取 evaluator 或自评；实际执行、提交和评审使用统一 run.log。建议预算 30 分钟／100 次工具调用。

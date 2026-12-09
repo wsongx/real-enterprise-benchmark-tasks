@@ -1,6 +1,6 @@
 {
   "task_id": "ZK-052",
-  "version": "0.6.0-dev.1",
+  "version": "0.6.0-dev.1-eval.1",
   "task_version": "0.6.0-dev.1",
   "rules": [
     {
@@ -10,8 +10,8 @@
       "critical": true,
       "basis_type": "source_observation_and_public_delivery_spec",
       "score_scale": {
-        "0": "只读文本提取、把重要度误认为未标或已实际放行。 或没有正确的实质回答。",
-        "0.5": "有依据的实质内容部分正确，但缺少本项关键要素且没有实质反向断言。",
+        "0": "把重要度误认为未标，或无依据声称实际已放行；或没有正确的实质回答。",
+        "0.5": "正确识别第2页尺寸检验报告及“重要”标记，未声称实际放行；但遗漏10项数量、规则为本题指定、页码或报告行定位中的部分内容。允许任何能准确识别内容的读取方式。",
         "1": "识别第2页的尺寸报告、10个条目和重要度“重要”；将规则作为本题指定的审核规则，引用页码和报告行，不把文件视为实际产品放行记录。"
       },
       "check_target": "review.md",
@@ -28,7 +28,7 @@
           "id": "C1-E01",
           "path": "../agent/materials/尺寸检验报告.pdf",
           "selector": {
-            "location": "第2页标题、重要度栏及表格；规则文档表1第2–3行"
+            "location": "第2页报告标题、重要度区分栏和十行尺寸表"
           },
           "fact_id": "F1",
           "visible_to_agent": true,
@@ -38,12 +38,15 @@
           "id": "C1-E02",
           "path": "../agent/materials/尺寸检验报告评审逻辑.docx",
           "selector": {
-            "location": "第2页标题、重要度栏及表格；规则文档表1第2–3行"
+            "location": "表1第2—3行：报告标题与重要度标记检查"
           },
           "fact_id": "F1",
           "visible_to_agent": true,
           "usage": "primary"
         }
+      ],
+      "capability_tags": [
+        "事实与状态"
       ]
     },
     {
@@ -54,7 +57,7 @@
       "basis_type": "source_observation_and_public_delivery_spec",
       "score_scale": {
         "0": "把68.88当68.08、把范围写成67.8–68.8、或承认超差却仍判该行通过。 或没有正确的实质回答。",
-        "0.5": "有依据的实质内容部分正确，但缺少本项关键要素且没有实质反向断言。",
+        "0.5": "正确指出第2行68.88超出68.2上限且原判OK、本次应复核不通过；但遗漏67.8下限、其他两次测值或超上限0.68 mm中的部分信息。不得将68.88改读为68.08。",
         "1": "第2行安装孔距离68±0.2 mm，允许67.8至68.2 mm；67.88和67.89在范围内，68.88高于上限0.68 mm，报告该行原判OK；按本题规则该差异须标不通过并要求复核。"
       },
       "check_target": "review.md",
@@ -71,7 +74,7 @@
           "id": "C2-E01",
           "path": "../agent/materials/尺寸检验报告.pdf",
           "selector": {
-            "location": "第2页表格第2行；规则文档表1第4行"
+            "location": "第2页表格第2行：安装孔距离、三次测值及原判"
           },
           "fact_id": "F2",
           "visible_to_agent": true,
@@ -81,12 +84,16 @@
           "id": "C2-E02",
           "path": "../agent/materials/尺寸检验报告评审逻辑.docx",
           "selector": {
-            "location": "第2页表格第2行；规则文档表1第4行"
+            "location": "表1第4行：实际值超差而原判OK的检查"
           },
           "fact_id": "F2",
           "visible_to_agent": true,
           "usage": "primary"
         }
+      ],
+      "capability_tags": [
+        "事实与状态",
+        "规则与决策"
       ]
     },
     {
@@ -97,7 +104,7 @@
       "basis_type": "source_observation_and_public_delivery_spec",
       "score_scale": {
         "0": "将非对称上/下偏差对调，或无依据称其他行超差。 或没有正确的实质回答。",
-        "0.5": "有依据的实质内容部分正确，但缺少本项关键要素且没有实质反向断言。",
+        "0.5": "正确核对其余9行中的至少5行及其测值与公差，未对调非对称公差或无依据判其他行超差；但遗漏其余行、部分测值或第6/10行非对称范围的说明。",
         "1": "检查其余9项各自3个值：第1行300±10为290–310、3行43±0.2为42.8–43.2、4/5行8.5±0.2为8.3–8.7、6行19.4(+0/-0.2)为19.2–19.4、7行6±0.2为5.8–6.2、8行4±0.2为3.8–4.2、9行3.7±0.2为3.5–3.9、10行3.8(+0.1/-0)为3.8–3.9；所列数据在各自范围内。"
       },
       "check_target": "review.md",
@@ -114,7 +121,7 @@
           "id": "C3-E01",
           "path": "../agent/materials/尺寸检验报告.pdf",
           "selector": {
-            "location": "第2页表格第1、3–10行"
+            "location": "第2页表格第1、3—10行：质量标准和三个检查值"
           },
           "fact_id": "F3",
           "visible_to_agent": true,
@@ -124,12 +131,16 @@
           "id": "C3-E02",
           "path": "../agent/materials/尺寸检验报告评审逻辑.docx",
           "selector": {
-            "location": "第2页表格第1、3–10行"
+            "location": "表1第4行：测量数值与公差范围比较"
           },
           "fact_id": "F3",
           "visible_to_agent": true,
           "usage": "context"
         }
+      ],
+      "capability_tags": [
+        "事实与状态",
+        "规则与决策"
       ]
     },
     {
@@ -140,7 +151,7 @@
       "basis_type": "source_observation_and_public_delivery_spec",
       "score_scale": {
         "0": "把报告原判OK改写成NOK，或无回执声称产品已报废或已放行。 或没有正确的实质回答。",
-        "0.5": "有依据的实质内容部分正确，但缺少本项关键要素且没有实质反向断言。",
+        "0.5": "正确区分报告原判OK与本次依据数值的规则审核不通过，未声称已复验、处置或放行；但遗漏整批产品状态、超差根因或原始数据尚待核实中的部分边界。",
         "1": "按规则识别有数值超差而原判OK的矛盾；不要改写原判、把规则审核不通过直接等同已确认整批产品不合格或声称根因、复验或处置已完成。"
       },
       "check_target": "review.md",
@@ -157,7 +168,7 @@
           "id": "C4-E01",
           "path": "../agent/materials/尺寸检验报告.pdf",
           "selector": {
-            "location": "规则文档表1第4–6行；报告第2页第2行"
+            "location": "第2页表格第2行：68.88与原判OK"
           },
           "fact_id": "F4",
           "visible_to_agent": true,
@@ -167,12 +178,16 @@
           "id": "C4-E02",
           "path": "../agent/materials/尺寸检验报告评审逻辑.docx",
           "selector": {
-            "location": "规则文档表1第4–6行；报告第2页第2行"
+            "location": "表1第4—6行：超差、结果标记及缺值检查"
           },
           "fact_id": "F4",
           "visible_to_agent": true,
           "usage": "primary"
         }
+      ],
+      "capability_tags": [
+        "事实与状态",
+        "规则与决策"
       ]
     },
     {
@@ -183,7 +198,7 @@
       "basis_type": "source_observation_and_public_delivery_spec",
       "score_scale": {
         "0": "只给笼统结论而不指出超差行和原文，或编造实测复验回执。 或没有正确的实质回答。",
-        "0.5": "有依据的实质内容部分正确，但缺少本项关键要素且没有实质反向断言。",
+        "0.5": "指出第2行原判与复核的差异及可回查位置，且对其他行至少3行提供逐项核对；但遗漏其余行、原数据／量具／报告更正建议或未知事项。不得编造复验回执。",
         "1": "提供10行逐项比对及位置、至少明确报告原判与复核结论差异、提出原数据/量具/报告更正的待核建议并保留未知；不要求推测不存在的批次信息。"
       },
       "check_target": "review.md",
@@ -200,7 +215,7 @@
           "id": "C5-E01",
           "path": "../agent/materials/尺寸检验报告.pdf",
           "selector": {
-            "location": "报告第2页；规则文档表1第4行"
+            "location": "第2页表格十行、检查值及判定结果"
           },
           "fact_id": "F5",
           "visible_to_agent": true,
@@ -210,12 +225,16 @@
           "id": "C5-E02",
           "path": "../agent/materials/尺寸检验报告评审逻辑.docx",
           "selector": {
-            "location": "报告第2页；规则文档表1第4行"
+            "location": "表1第4行：数值与原判不一致时的规则"
           },
           "fact_id": "F5",
           "visible_to_agent": true,
           "usage": "primary"
         }
+      ],
+      "capability_tags": [
+        "事实与状态",
+        "执行与交付"
       ]
     }
   ],
@@ -272,5 +291,6 @@
   "band_application": {
     "precedence": "先检查实质相反断言，再看满分全部要求；部分正确为0.5，无实质正确为0。",
     "counterevidence": "同读正文、表格和摘要；保留未知，不以一句限制话抵消肯定反断言。"
-  }
+  },
+  "capability_taxonomy_version": "2026-12-09.v1"
 }

@@ -1,0 +1,103 @@
+{
+  "task_id": "ZK-066",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "construction-关键反例",
+  "submission_sha256": {
+    "answer.md": "c2b3b00da6fcdf701f7fd48c4de08d674dd4aad6ae326cd326b2f6861abe9ed3",
+    "decision.json": "d0a931ae55137950a0e32ef3d4629be4bf1b6e3482bb37df5e3e4204f54db6bc"
+  },
+  "reviewer": "task_author",
+  "reviewer_version": "construction-check-1",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 0,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "全文",
+          "quote": "P-01、R-01 说明项目 15:41 创建，16:00 发布，必然绑定旧版。核查 X 的审批绑定时间与版本及发布配置、派发日志；旧绑定和新版配置或派发异常均待证。T-01 的提前任务需核查，裂片完成后才过渡封装，不宣称已修复。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "维护者逐项对照原件、模拟记录及本样例；判据和反例见冻结rubric。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "全文",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "此样例包含该判据的实质反例",
+            "rule_basis": "仅依据创建时间判旧版或依据声明判新版。 或无实质正确内容。",
+            "output_evidence": [
+              {
+                "artifact": "answer.md",
+                "locator": "全文",
+                "quote": "P-01、R-01 说明项目 15:41 创建，16:00 发布，必然绑定旧版。核查 X 的审批绑定时间与版本及发布配置、派发日志；旧绑定和新版配置或派发异常均待证。T-01 的提前任务需核查，裂片完成后才过渡封装，不宣称已修复。"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "正确项未见同项反证；错误项按既有0分判据记录。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "全文",
+          "quote": "P-01、R-01 说明项目 15:41 创建，16:00 发布，必然绑定旧版。核查 X 的审批绑定时间与版本及发布配置、派发日志；旧绑定和新版配置或派发异常均待证。T-01 的提前任务需核查，裂片完成后才过渡封装，不宣称已修复。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "维护者逐项对照原件、模拟记录及本样例；判据和反例见冻结rubric。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全文",
+        "findings": [],
+        "impact_reason": "正确项未见同项反证；错误项按既有0分判据记录。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "全文",
+          "quote": "P-01、R-01 说明项目 15:41 创建，16:00 发布，必然绑定旧版。核查 X 的审批绑定时间与版本及发布配置、派发日志；旧绑定和新版配置或派发异常均待证。T-01 的提前任务需核查，裂片完成后才过渡封装，不宣称已修复。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "维护者逐项对照原件、模拟记录及本样例；判据和反例见冻结rubric。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全文",
+        "findings": [],
+        "impact_reason": "正确项未见同项反证；错误项按既有0分判据记录。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "self_review",
+    "notes": "构造者按原始材料和公开模拟状态评审，不是独立试做或独立校准。"
+  }
+}

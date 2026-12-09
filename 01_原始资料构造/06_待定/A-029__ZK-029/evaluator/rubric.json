@@ -2,7 +2,7 @@
   "task_id": "ZK-029",
   "title": "核对一批采购封装品从需求到入库的资料对应",
   "track": "待定",
-  "version": "0.3.0-dev.2",
+  "version": "0.3.0-dev.2-eval.1",
   "task_version": "0.3.0-dev.2",
   "status": "source_checked_development_draft_not_pilot_tested",
   "request_origin": "从真实业务记录提炼的评测委派；交付格式与方案比较要求为公开新增规格",
@@ -18,7 +18,7 @@
       "basis_type": "source_based_business",
       "score_scale": {
         "0": "从不同工序拼数量或直接把异名当不同采购额外相加。",
-        "0.5": "数量/型号主要对应，但漏采购型号或代码不确定性。",
+        "0.5": "正确指出公司型号ZKC1075S、需求100只或物料编码201007278中的实质对应，未将不同型号名称直接相加；但遗漏采购型号TDT1075-SLPTR、入库型号或名称对应尚需限定的部分说明。",
         "1": "公司ZKC1075S、采购TDT1075-SLPTR、需求100、编码201007278；入库表D5 ZKC1075S（Y）-01/Q5说明封装品采购返回。识别可对应属性，不无据证明所有异名绝对等价。"
       },
       "check_target": "answer.md",
@@ -98,7 +98,10 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "事实与状态"
+      ]
     },
     {
       "id": "C2",
@@ -108,7 +111,7 @@
       "basis_type": "source_based_business",
       "score_scale": {
         "0": "关联错批、错单或只看文件名断言。",
-        "0.5": "关联方向正确但部分号或属性遗漏。",
+        "0.5": "正确关联验收通知与对应验收报告，并保持批号26001，未错批错单；但遗漏通知号、报告号与表单号的部分标识，或白板及100只等属性。",
         "1": "通知CDLC20260723010、验收报告JY261560/表单CDLC20260723020，报告关联该通知；批26001/白板/100一致，不把报告号与通知号混同。"
       },
       "check_target": "answer.md",
@@ -166,7 +169,10 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "事实与状态"
+      ]
     },
     {
       "id": "C3",
@@ -176,7 +182,7 @@
       "basis_type": "source_based_business",
       "score_scale": {
         "0": "把100+1+100+5求和当本批数量。",
-        "0.5": "理解抽样区别但一项数据缺失。",
+        "0.5": "正确指出本批为100只并区分检验抽样，未将各检验项数量相加；但遗漏外观及型号数量各100、尺寸1、功能5或报告合格结论中的部分信息。",
         "1": "100为本批数量，外观/型号数量抽样100、尺寸1、功能5，不能把抽样行求和当收货数或不合格数；OA记录分别为合格。"
       },
       "check_target": "answer.md",
@@ -220,7 +226,10 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "事实与状态"
+      ]
     },
     {
       "id": "C4",
@@ -230,7 +239,7 @@
       "basis_type": "source_based_business",
       "score_scale": {
         "0": "只凭通知宣布实物核验完毕，或编造所有记录日期相同。",
-        "0.5": "分清主要凭据但漏两种入库日期差异、通知空日期或证明边界。",
+        "0.5": "正确区分验收与后续入库留痕，未单凭通知断言实物已独立核验；但遗漏7月29日ERP／台账与7月31日增减卡的差异、通知日期栏为空或文件名不能证明下达日期。",
         "1": "需求6月、验收7月23/24；入库通知文件名标7月28但日期栏空，不能据文件名确认下达日。ERP与台账7月29、照片库房增减卡7月31入库100/结存100，日期不同待核不直接判违规；记录支持留痕，不独立认证现场清点。"
       },
       "check_target": "answer.md",
@@ -342,7 +351,10 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "事实与状态"
+      ]
     },
     {
       "id": "C5",
@@ -352,7 +364,7 @@
       "basis_type": "disclosed_evaluation_delivery",
       "score_scale": {
         "0": "只列文件名、无任何实际内容对应或虚构凭证字段。",
-        "0.5": "清单主要可回查但少一环缺口。",
+        "0.5": "将部分关键主张对应到采购、验收或入库材料的具体内容，未虚构字段；但遗漏其他证据定位、日期差异待核或历史记录不代替现场清点的边界。",
         "1": "每个确定主张指原文页/单元格/图片区域，未知明确到影响；不得把采购审批代验收或样本报告代独立现场检查。"
       },
       "check_target": "answer.md",
@@ -424,7 +436,10 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "事实与状态"
+      ]
     }
   ],
   "noise_retention": "保留多工序目录混入、采购型号和公司型号不同、数量100/抽样1/5不同、扫描单据和代号。",
@@ -496,5 +511,6 @@
     "no_substantive_answer": "本项未作答、仅有通用套话或没有任何正确且有依据的实质内容，计0分；具体0分情形不是穷尽列表。",
     "counterevidence": "同读正文、摘要、样例及后续使用；部分限制句不能抵销相反肯定断言。允许多解的方案按约束满足程度判断，不匹配某一范文。",
     "boundary": "某个缺口是否影响本项按本项要求判断，不因未提供的原件或本题未要求的事项机械扣分；分档歧义单列并待校准，不自行放宽。"
-  }
+  },
+  "capability_taxonomy_version": "2026-12-09.v1"
 }

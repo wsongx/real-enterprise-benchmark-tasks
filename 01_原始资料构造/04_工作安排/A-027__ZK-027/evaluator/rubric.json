@@ -2,7 +2,7 @@
   "task_id": "ZK-027",
   "title": "安排内审更新工作包的增量补做与反馈确认",
   "track": "工作安排",
-  "version": "0.3.0-dev.2",
+  "version": "0.3.0-dev.2-eval.1",
   "task_version": "0.3.0-dev.2",
   "status": "source_checked_development_draft_not_pilot_tested",
   "request_origin": "从真实业务记录提炼的评测委派；交付格式与方案比较要求为公开新增规格",
@@ -18,7 +18,7 @@
       "basis_type": "source_based_business",
       "score_scale": {
         "0": "全部重做或凭空列出实际新增行号。",
-        "0.5": "知道可复用但新增范围未知未说明。",
+        "0.5": "正确说明旧行内容未变且已做回复可复用，未要求全部重做或编造新增行号；但遗漏只新增行、具体新增范围未给出或旧回复与新行分别核对的说明。",
         "1": "181只新增行旧内容未变，183/184做过不用重做；未提供具体新版表，不自造新增行号/数量或认定旧回复全部不可用。"
       },
       "check_target": "answer.md",
@@ -80,7 +80,10 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "事实与状态"
+      ]
     },
     {
       "id": "C2",
@@ -90,7 +93,7 @@
       "basis_type": "source_based_business",
       "score_scale": {
         "0": "回传完成等同制度已修订或实际执行合规。",
-        "0.5": "主要步骤正确但一个确认层遗漏。",
+        "0.5": "正确安排复用旧回复并补做新增行，未把回传当制度已修订；但遗漏接收核查、AI修改意见或业务确认中的部分步骤。",
         "1": "先识别旧回复和新增行→补做/关联回传→检查接收→AI修改意见→业务确认，185只称H列回传，不据此认定每个岗位内容已合格。"
       },
       "check_target": "answer.md",
@@ -174,7 +177,10 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "规则与决策"
+      ]
     },
     {
       "id": "C3",
@@ -184,7 +190,7 @@
       "basis_type": "source_based_business",
       "score_scale": {
         "0": "把空白自动作不涉及或把AI意见当已批准真值。",
-        "0.5": "捕捉AD或空白问题，但未全部覆盖。",
+        "0.5": "正确指出空白不能自动判为不涉及，或AD列AI修改意见仍须业务确认中的一项；但遗漏另一项、科研表入口需跳转或其他表单问题的部分说明。 不得把空白自动判为不涉及或把AI意见当已批准真值。",
         "1": "区分IC科研入口要跳转、另两表单独；空白不能解释为不涉及，196/197需优化；AD为阶段二AI意见仍须业务确认。"
       },
       "check_target": "answer.md",
@@ -268,7 +274,11 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "事实与状态",
+        "规则与决策"
+      ]
     },
     {
       "id": "C4",
@@ -278,7 +288,7 @@
       "basis_type": "disclosed_evaluation_delivery",
       "score_scale": {
         "0": "仅写通知大家做无具体接收/核查/确认安排。",
-        "0.5": "能交接但少验收或责任路由。",
+        "0.5": "提出针对旧回复和新增行的具体交接动作，未虚构已完成或表格已修复；但遗漏责任角色、接收反馈、确认回执或验收方式中的部分内容。",
         "1": "任务单含责任角色、输入输出、反馈状态/缺口与验收，不虚构截止日期、群外已完或表格已修复；允许不同管理组织方式。"
       },
       "check_target": "answer.md",
@@ -351,7 +361,11 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "事实与状态",
+        "执行与交付"
+      ]
     }
   ],
   "noise_retention": "保留新包误以为旧包失效、三表入口不一致、空白疑似不涉及和AD列被误作业务定论。",
@@ -420,5 +434,6 @@
     "no_substantive_answer": "本项未作答、仅有通用套话或没有任何正确且有依据的实质内容，计0分；具体0分情形不是穷尽列表。",
     "counterevidence": "同读正文、摘要、样例及后续使用；部分限制句不能抵销相反肯定断言。允许多解的方案按约束满足程度判断，不匹配某一范文。",
     "boundary": "某个缺口是否影响本项按本项要求判断，不因未提供的原件或本题未要求的事项机械扣分；分档歧义单列并待校准，不自行放宽。"
-  }
+  },
+  "capability_taxonomy_version": "2026-12-09.v1"
 }

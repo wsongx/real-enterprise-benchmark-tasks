@@ -1,6 +1,6 @@
 {
   "task_id": "ZK-060",
-  "version": "0.6.0-dev.1",
+  "version": "0.6.0-dev.1-eval.1",
   "task_version": "0.6.0-dev.1",
   "rules": [
     {
@@ -11,7 +11,7 @@
       "basis_type": "source_observation_and_public_delivery_spec",
       "score_scale": {
         "0": "把两表日工时和月工作日当作一致，或只因料号相同断言同一次评审。 或没有正确的实质回答。",
-        "0.5": "有依据的实质内容部分正确，但缺少本项关键要素且无实质反向断言。",
+        "0.5": "正确指出A表与C1相同的零件或合同每小时80，且指出日工时或月工作日至少一项差异；但遗漏另一差异、完整料号或版本关联待核。不得因料号相同断言同轮评审。",
         "1": "A表第一张业务信息表及产能表涉及七个零件号，合同每小时80、每日21小时、每月26天；C表C1的F5列相同七个零件号，M6:O6为80、18、22。列出差异和原件位置，不自动视为同轮有效数据。"
       },
       "check_target": "review.md",
@@ -28,7 +28,7 @@
           "id": "C1-E01",
           "path": "../agent/materials/产能评估A表.docx",
           "selector": {
-            "location": "A表第1、2表；节拍生产评估表!F5/M6:O6"
+            "location": "第1表零件号；第2表合同量纲"
           },
           "fact_id": "F1",
           "visible_to_agent": true,
@@ -38,12 +38,15 @@
           "id": "C1-E02",
           "path": "../agent/materials/节拍评估C表.xlsx",
           "selector": {
-            "location": "A表第1、2表；节拍生产评估表!F5/M6:O6"
+            "location": "节拍生产评估表!F5/M6:O6"
           },
           "fact_id": "F1",
           "visible_to_agent": true,
           "usage": "primary"
         }
+      ],
+      "capability_tags": [
+        "事实与状态"
       ]
     },
     {
@@ -54,7 +57,7 @@
       "basis_type": "source_observation_and_public_delivery_spec",
       "score_scale": {
         "0": "把1675/21当成按表内公式的结果，或称填报80与1675/24一致。 或没有正确的实质回答。",
-        "0.5": "有依据的实质内容部分正确，但缺少本项关键要素且无实质反向断言。",
+        "0.5": "正确以1675除以24小时得约69.79件／小时，并指出与填报80不一致；但遗漏取终检与瓶颈较小值、七行重复或具体定位。不得用21小时代替监控时长。",
         "1": "A表第二张表每行记终检1675、瓶颈1675、监控24小时；按表尾Min(终检,瓶颈)/监控时长计算约69.79件/小时，而原表填报80。七行相同不得当作七次独立实测并简单合计。"
       },
       "check_target": "review.md",
@@ -71,7 +74,7 @@
           "id": "C2-E01",
           "path": "../agent/materials/产能评估A表.docx",
           "selector": {
-            "location": "A表第2表第3–10行"
+            "location": "第2表第3—9行监控数据及第10行公式"
           },
           "fact_id": "F2",
           "visible_to_agent": true,
@@ -81,12 +84,15 @@
           "id": "C2-E02",
           "path": "../agent/materials/节拍评估C表.xlsx",
           "selector": {
-            "location": "A表第2表第3–10行"
+            "location": "节拍生产评估表!M6:O6，作为合同口径对照"
           },
           "fact_id": "F2",
           "visible_to_agent": true,
           "usage": "context"
         }
+      ],
+      "capability_tags": [
+        "事实与状态"
       ]
     },
     {
@@ -97,7 +103,7 @@
       "basis_type": "source_observation_and_public_delivery_spec",
       "score_scale": {
         "0": "将69.79判作大于等于80，或直接断言现场已确认产能不足。 或没有正确的实质回答。",
-        "0.5": "有依据的实质内容部分正确，但缺少本项关键要素且无实质反向断言。",
+        "0.5": "正确指出表内复算约69.79低于合同80，且未断言现场产能已不足；但遗漏填报80与复算差异、量纲或待核数量／时长中的部分条件。",
         "1": "依A表列出的80合同量纲和表尾判定条件，69.79低于80；表内写80与复算存在差异，应核查时长、数量、口径或填报，而非断定现实实际产能已不足。"
       },
       "check_target": "review.md",
@@ -114,7 +120,7 @@
           "id": "C3-E01",
           "path": "../agent/materials/产能评估A表.docx",
           "selector": {
-            "location": "A表第2表第3–10行"
+            "location": "第2表第3—10行监控数、填报值与判定条件"
           },
           "fact_id": "F3",
           "visible_to_agent": true,
@@ -124,12 +130,16 @@
           "id": "C3-E02",
           "path": "../agent/materials/节拍评估C表.xlsx",
           "selector": {
-            "location": "A表第2表第3–10行"
+            "location": "节拍生产评估表!M6，作为每小时合同数对照"
           },
           "fact_id": "F3",
           "visible_to_agent": true,
           "usage": "context"
         }
+      ],
+      "capability_tags": [
+        "事实与状态",
+        "规则与决策"
       ]
     },
     {
@@ -140,7 +150,7 @@
       "basis_type": "source_observation_and_public_delivery_spec",
       "score_scale": {
         "0": "用C1的YES断言A表所有数字已有效通过。 或没有正确的实质回答。",
-        "0.5": "有依据的实质内容部分正确，但缺少本项关键要素且无实质反向断言。",
+        "0.5": "正确指出C1免除为YES且原因未填，不把YES视为A表批准；但遗漏S7、合并区S9:U9或文件身份关联待核。",
         "1": "C表S7为YES，原因输入区S9:U9为空；这只是C1表面记录，不用此标记覆盖A表的计算问题或认定A表实际审批。"
       },
       "check_target": "review.md",
@@ -157,7 +167,7 @@
           "id": "C4-E01",
           "path": "../agent/materials/产能评估A表.docx",
           "selector": {
-            "location": "节拍生产评估表!S7、S9:U9"
+            "location": "第2表产能计算与第3表C1/C2/C3问题"
           },
           "fact_id": "F4",
           "visible_to_agent": true,
@@ -167,12 +177,15 @@
           "id": "C4-E02",
           "path": "../agent/materials/节拍评估C表.xlsx",
           "selector": {
-            "location": "节拍生产评估表!S7、S9:U9"
+            "location": "节拍生产评估表!S7、R9及合并区S9:U9"
           },
           "fact_id": "F4",
           "visible_to_agent": true,
           "usage": "primary"
         }
+      ],
+      "capability_tags": [
+        "事实与状态"
       ]
     },
     {
@@ -183,7 +196,7 @@
       "basis_type": "source_observation_and_public_delivery_spec",
       "score_scale": {
         "0": "把七行69.79相加当成现场产能或无依据声称已正式复核。 或没有正确的实质回答。",
-        "0.5": "有依据的实质内容部分正确，但缺少本项关键要素且无实质反向断言。",
+        "0.5": "指出七行重复不能直接加总成七倍产能，并提出共线或监控记录需核查；但遗漏另一核查、时间口径或文件版本关系。不得声称审核方已确认。",
         "1": "指出A表明文要求考虑共线，需核对七行是否复用同一监控、时间单位与两个文件的版本关系；不将相同行相加为七倍产能，也不宣称已获审核方确认。"
       },
       "check_target": "review.md",
@@ -200,7 +213,7 @@
           "id": "C5-E01",
           "path": "../agent/materials/产能评估A表.docx",
           "selector": {
-            "location": "A表第2表第3–10行；C1 F5及合同字段"
+            "location": "第2表第3—10行重复数据与共线说明"
           },
           "fact_id": "F5",
           "visible_to_agent": true,
@@ -210,12 +223,15 @@
           "id": "C5-E02",
           "path": "../agent/materials/节拍评估C表.xlsx",
           "selector": {
-            "location": "A表第2表第3–10行；C1 F5及合同字段"
+            "location": "节拍生产评估表!F5/M6:O6"
           },
           "fact_id": "F5",
           "visible_to_agent": true,
           "usage": "primary"
         }
+      ],
+      "capability_tags": [
+        "事实与状态"
       ]
     }
   ],
@@ -272,5 +288,6 @@
   "band_application": {
     "precedence": "先检查实质相反断言，再看满分要素；部分正确为0.5，无实质正确为0。",
     "counterevidence": "同读正文、表格和摘要；保留未知。"
-  }
+  },
+  "capability_taxonomy_version": "2026-12-09.v1"
 }

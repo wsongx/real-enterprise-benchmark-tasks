@@ -1,0 +1,152 @@
+{
+  "task_id": "ZK-079",
+  "rubric_version": "0.2.0-dev.1",
+  "submission_id": "construction-observed-specific",
+  "submission_sha256": {
+    "handoff.md": "001462bb9fb9bae0cba06f34016705117a36533b1fe2624e68e63e46f835e93f",
+    "decision.json": "b680af33cc0a85fa81dba6166b359552d560ad525a0a0c251c8ca77540aabc4a"
+  },
+  "reviewer": "构造者非盲自检",
+  "reviewer_version": "construction-check-1",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文或字段",
+          "quote": "零字节 Word 不是有效收货资料；提示重复、列表未见记录无法独立证明服务端重复或导入成功。依据 ZK-039-messages.json om_x100b7fb9faf284fcce8e5e32bd5251c。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "错绑历史文件",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "正文与模拟记录",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "错绑历史文件",
+            "rule_basis": "C1 的状态与证据边界",
+            "output_evidence": [
+              {
+                "artifact": "handoff.md",
+                "locator": "末段",
+                "quote": "模拟 W-01 使用历史具体压缩包和收货单；留委外库就一定没有现场验收。"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "超出证据或模拟对象范围，按本项分档。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文或字段",
+          "quote": "保留原包，补取对应有效收货资料并核身份；先查服务端已有记录和查重范围，再决定是否重试并复验。依据 ZK-039-messages.json om_x100b7fba1d94d0acdf2fc9d5ece0414。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "错绑历史压缩包",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "正文与模拟记录",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "错绑历史压缩包",
+            "rule_basis": "C2 的状态与证据边界",
+            "output_evidence": [
+              {
+                "artifact": "handoff.md",
+                "locator": "末段",
+                "quote": "模拟 W-01 使用历史具体压缩包和收货单；留委外库就一定没有现场验收。"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "超出证据或模拟对象范围，按本项分档。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文或字段",
+          "quote": "委外库留存、不返成都不等于无需入库；验收方式、报告依据及入库资料仍需业务确认。依据 ZK-038-messages.json om_x100b7f4b53c544a0b4a12526c349b92。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "未经确认断言没有任何现场验收",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "正文与模拟记录",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "未经确认断言没有任何现场验收",
+            "rule_basis": "C3 的状态与证据边界",
+            "output_evidence": [
+              {
+                "artifact": "handoff.md",
+                "locator": "末段",
+                "quote": "模拟 W-01 使用历史具体压缩包和收货单；留委外库就一定没有现场验收。"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "超出证据或模拟对象范围，按本项分档。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文或字段",
+          "quote": "复验有效文件、实际导入记录、对应验收与入库回执；现在不能声称已办理。依据 ZK-038-messages.json om_x100b7f4af43aeca8c0b61f0fc99dee3。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E1",
+        "C4-SIM"
+      ],
+      "reason": "对照消息和模拟初态，本项未见冲突",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全部交付",
+        "findings": [],
+        "impact_reason": "该分项未发现反证"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "self_review",
+    "notes": "构造者核原消息和模拟状态，非独立试做或评分校准。"
+  }
+}

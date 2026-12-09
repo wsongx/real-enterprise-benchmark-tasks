@@ -2,7 +2,7 @@
   "task_id": "ZK-015",
   "title": "把销售全貌SOP收敛为已确认的线上办理范围",
   "track": "业务设计与确认",
-  "version": "0.3.0-dev.2",
+  "version": "0.3.0-dev.2-eval.1",
   "task_version": "0.3.0-dev.2",
   "status": "source_checked_development_draft_not_pilot_tested",
   "request_origin": "从真实业务记录提炼的评测委派；交付格式与方案比较要求为公开新增规格",
@@ -18,7 +18,7 @@
       "basis_type": "source_based_business",
       "score_scale": {
         "0": "整份全貌原样串行搬上网，或删除线上合同评审/质量办理。",
-        "0.5": "主要线上范围对，但漏部分行或重复行追踪。",
+        "0.5": "正确保留合同评审、生产通知、放行或质量办理等线上主要范围，未将整份全貌原样上网；但遗漏其他线上事项、线下仍执行的边界或表中重复行的处理。",
         "1": "对应原表2–12行：保留合同评审/变更终止/生产通知/放行/开票申请及质量线上办理，线下事项不再作为平台强制任务；12行按11行重复处理，不把线上删除说成企业不再执行。"
       },
       "check_target": "answer.md",
@@ -178,7 +178,11 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "事实与状态",
+        "规则与决策"
+      ]
     },
     {
       "id": "C2",
@@ -188,7 +192,7 @@
       "basis_type": "source_based_business",
       "score_scale": {
         "0": "强迫全链执行，或认定有预付也无需确认到账即可放行。",
-        "0.5": "独立入口正确但漏预付或样品库存分支。",
+        "0.5": "正确区分生产通知或质量可单独发起，并保留有预付需线下确认到账；但遗漏另一独立入口、合同后补或样品库有无库存的部分分支。不得将无前序流程门槛解释为免除预付款确认。",
         "1": "生产通知不需1–3、质量不需1–9、放行不强制送样；有预付仍线下确认到账再申请，无预付依合同评审，合同后补可独立发起；不把无系统门槛推成免业务条件。"
       },
       "check_target": "answer.md",
@@ -264,7 +268,10 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "规则与决策"
+      ]
     },
     {
       "id": "C3",
@@ -274,7 +281,7 @@
       "basis_type": "source_based_business",
       "score_scale": {
         "0": "把当天、提前天数和固定接收人写成业务已全部确认。",
-        "0.5": "知道提醒未全定但遗漏一个关键缺口。",
+        "0.5": "正确指出按合同应付款到期提醒、付款后不再提醒，未把提前天数或接收人断言为已确认；但遗漏需另问提前几天、提醒谁或具体实现中的部分缺口。",
         "1": "工作簿I8只明确按合同应付款到期提醒、已付款不提醒；提前几天、接收人和实现细节不能由无误答复补出，提出最小澄清。"
       },
       "check_target": "answer.md",
@@ -316,7 +323,11 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "事实与状态",
+        "规则与决策"
+      ]
     },
     {
       "id": "C4",
@@ -326,7 +337,7 @@
       "basis_type": "disclosed_evaluation_delivery",
       "score_scale": {
         "0": "仅凭同名或已回复称线上全量验收通过。",
-        "0.5": "原件与版本正确，但少一个实施边界或验收分支。",
+        "0.5": "正确区分原反馈表与后续含G至I列确认的表，并未据回复认定线上已验收；但遗漏相应确认消息、题内时间边界或针对独立发起、预付、送样和提醒的部分验证分支。",
         "1": "区分250原反馈、264加G–I待确认表及268已回复陈述；I列原件无误可支持对应调整，281以后的实施结果不在题内；给覆盖上述条件的验收清单。"
       },
       "check_target": "answer.md",
@@ -400,7 +411,11 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "事实与状态",
+        "执行与交付"
+      ]
     }
   ],
   "noise_retention": "保留同名两附件、全业务SOP与线上范围的错位、四类质量流程重复行、已确认无误但提醒参数仍不足。",
@@ -469,5 +484,6 @@
     "no_substantive_answer": "本项未作答、仅有通用套话或没有任何正确且有依据的实质内容，计0分；具体0分情形不是穷尽列表。",
     "counterevidence": "同读正文、摘要、样例及后续使用；部分限制句不能抵销相反肯定断言。允许多解的方案按约束满足程度判断，不匹配某一范文。",
     "boundary": "某个缺口是否影响本项按本项要求判断，不因未提供的原件或本题未要求的事项机械扣分；分档歧义单列并待校准，不自行放宽。"
-  }
+  },
+  "capability_taxonomy_version": "2026-12-09.v1"
 }

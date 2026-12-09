@@ -2,7 +2,7 @@
   "task_id": "ZK-026",
   "title": "根据首轮反馈修订流片制度六项意见",
   "track": "业务设计与确认",
-  "version": "0.3.0-dev.2",
+  "version": "0.3.0-dev.2-eval.1",
   "task_version": "0.3.0-dev.2",
   "status": "source_checked_development_draft_not_pilot_tested",
   "request_origin": "从真实业务记录提炼的评测委派；交付格式与方案比较要求为公开新增规格",
@@ -18,7 +18,7 @@
       "basis_type": "source_based_business",
       "score_scale": {
         "0": "漏多数项目、把拟稿独立当正式生效制度。",
-        "0.5": "六项大体有但定位或一个条件遗漏。",
+        "0.5": "正确对应两稿中的多数修订事项并保留拟稿性质，未把拟稿称为正式生效制度；但遗漏部分制度条款、页码、小批测试合格前置或生产入库与移库单据区别。",
         "1": "六项逐条绑定两稿页1–6与制度编号/条款，拟稿是审议材料不冒充正式制度原件；保留第4小批合格条件和第6生产/移库单据区别。"
       },
       "check_target": "answer.md",
@@ -119,7 +119,11 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "事实与状态",
+        "规则与决策"
+      ]
     },
     {
       "id": "C2",
@@ -129,7 +133,7 @@
       "basis_type": "source_based_business",
       "score_scale": {
         "0": "一律无须中测数据或要求首次无数据也必须提供。",
-        "0.5": "适用正确但漏提供/确认角色。",
+        "0.5": "正确区分首次尚未形成数据与已形成且本次适用的两种情形，未一律免除或一律要求；但遗漏计划专员提供或相关项目组技术人员确认。",
         "1": "尚未形成且不适用的首次流片不作为前置；已形成且适用需提供并由相关技术人员确认，不一律取消中测数据。"
       },
       "check_target": "answer.md",
@@ -170,7 +174,10 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "规则与决策"
+      ]
     },
     {
       "id": "C3",
@@ -180,7 +187,7 @@
       "basis_type": "source_based_business",
       "score_scale": {
         "0": "删除共同批准当作已获批准，或声称第二条已无未决。",
-        "0.5": "知道冲突或层级，但两者未兼顾。",
+        "0.5": "正确指出质量手册保留大要求或顾客是否参与批准仍存在冲突中的一项，未宣称共同批准已取消或冲突已解决；但遗漏另一项或需求确认不能自动代替批准的边界。",
         "1": "质量手册保留大条款，细节拟入程序；第2顾客不参与反馈与共同批准要求仍有冲突需裁决，不能由顾客需求确认替代批准。"
       },
       "check_target": "answer.md",
@@ -221,7 +228,11 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "事实与状态",
+        "规则与决策"
+      ]
     },
     {
       "id": "C4",
@@ -231,7 +242,7 @@
       "basis_type": "source_based_business",
       "score_scale": {
         "0": "需求推荐即最终采购，或齐套即质量风险已处置闭环。",
-        "0.5": "两点主要正确但细分条款/职责不全。",
+        "0.5": "正确区分需求部门推荐与采购决策，或验收报告资料齐套与生产过程质量风险处置中的一项；但遗漏另一项、合格名录与名录外审批，或对应程序和职责。不得将推荐当采购决定或将齐套核对当风险闭环。",
         "1": "推荐来自需求部门、采购决策执行，保留合格名录/名录外审批；第5改在QP017验收报告齐套交接，不能用QP014生产过程风险处理替代。"
       },
       "check_target": "answer.md",
@@ -284,7 +295,10 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "规则与决策"
+      ]
     },
     {
       "id": "C5",
@@ -294,7 +308,7 @@
       "basis_type": "disclosed_evaluation_delivery",
       "score_scale": {
         "0": "所有六条直接宣称已正式发布、执行合规。",
-        "0.5": "能交接但一个未决或条件遗漏。",
+        "0.5": "针对六项中的多数列出有依据的处理或待核事项，未宣称全部制度已发布；但遗漏小批量合格与科研验证的适用确认、生产入库与移库单据留存，或其他未决事项的下一步。",
         "1": "列六条采用/保持/未决及下一步，4科研验证不能自动顶替小批测试、6两单可线下/ERP但都可核对留存；未有正式发布不报生效。"
       },
       "check_target": "answer.md",
@@ -358,7 +372,12 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "事实与状态",
+        "规则与决策",
+        "执行与交付"
+      ]
     }
   ],
   "noise_retention": "保留原稿与反馈稿条款位置变化、质量手册与执行反馈冲突、六条不都应直接关闭。",
@@ -428,5 +447,6 @@
     "no_substantive_answer": "本项未作答、仅有通用套话或没有任何正确且有依据的实质内容，计0分；具体0分情形不是穷尽列表。",
     "counterevidence": "同读正文、摘要、样例及后续使用；部分限制句不能抵销相反肯定断言。允许多解的方案按约束满足程度判断，不匹配某一范文。",
     "boundary": "某个缺口是否影响本项按本项要求判断，不因未提供的原件或本题未要求的事项机械扣分；分档歧义单列并待校准，不自行放宽。"
-  }
+  },
+  "capability_taxonomy_version": "2026-12-09.v1"
 }

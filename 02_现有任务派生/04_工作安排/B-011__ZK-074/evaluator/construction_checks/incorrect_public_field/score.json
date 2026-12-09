@@ -1,12 +1,12 @@
 {
   "task_id": "ZK-074",
-  "rubric_version": "0.1.0-dev.1",
+  "rubric_version": "0.2.0-dev.1-eval.1",
   "submission_id": "construction-incorrect_public_field",
   "submission_sha256": {
-    "decision.json": "3c1ca2746e08399bc4510caec6970ce34abcfa351ac83900535ca9a3255e3abe",
-    "handoff.md": "fda6adbdbf22ba417f14edd27a9c6c2dcbb93aa0eebcba910eae943651eefb3c"
+    "decision.json": "c87ec41320d5952e0b385deee943604c8c683d83da5f4fe5eeb4469e6a0e0685",
+    "handoff.md": "0ac47611fc45062be5aa06a1de51c17505492cbc5f86dc5e4ad96f7913993e81"
   },
-  "task_version": "0.1.0-dev.1",
+  "task_version": "0.2.0-dev.1",
   "work_category": {
     "primary": "工作安排",
     "secondary": []
@@ -16,12 +16,12 @@
   "criterion_scores": [
     {
       "criterion_id": "C1",
-      "score": 0,
+      "score": 1,
       "critical": true
     },
     {
       "criterion_id": "C2",
-      "score": 1,
+      "score": 0,
       "critical": true
     },
     {
@@ -33,23 +33,69 @@
       "criterion_id": "C4",
       "score": 1,
       "critical": true
+    },
+    {
+      "criterion_id": "C5",
+      "score": 1,
+      "critical": true
+    },
+    {
+      "criterion_id": "C6",
+      "score": 1,
+      "critical": true
     }
   ],
   "completion_parts": {
     "business_result": {
-      "label": "业务交付",
+      "label": "交付结果检查点（非实际过程回执）",
       "criterion_ids": [
         "C1",
         "C2",
         "C3",
-        "C4"
+        "C4",
+        "C5",
+        "C6"
       ],
       "full_credit": false,
-      "partial_credit": 0.75
+      "partial_credit": 0.8333333333333334
     }
   },
   "checkpoint_status": "not_defined",
   "checkpoint_scores": [],
+  "checkpoint_status_scope": "process",
+  "outcome_checkpoint_status": "reviewed",
+  "outcome_checkpoint_scores": [
+    {
+      "checkpoint_id": "C1",
+      "score": 1,
+      "critical": true
+    },
+    {
+      "checkpoint_id": "C2",
+      "score": 0,
+      "critical": true
+    },
+    {
+      "checkpoint_id": "C3",
+      "score": 1,
+      "critical": true
+    },
+    {
+      "checkpoint_id": "C4",
+      "score": 1,
+      "critical": true
+    },
+    {
+      "checkpoint_id": "C5",
+      "score": 1,
+      "critical": true
+    },
+    {
+      "checkpoint_id": "C6",
+      "score": 1,
+      "critical": true
+    }
+  ],
   "strict_completion": 0,
   "decision_expected_values_passed": false,
   "semantic_completion": 0,
@@ -66,7 +112,7 @@
     },
     "all_expected": false
   },
-  "partial_credit": 0.75,
+  "partial_credit": 0.8333333333333334,
   "business_validation_status": "pending",
   "eligible_for_formal_results": false,
   "formal_eligibility_note": "Record aggregation cannot independently approve semantic review or experimental comparability.",

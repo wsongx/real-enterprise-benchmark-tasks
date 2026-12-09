@@ -1,0 +1,116 @@
+{
+  "task_id": "ZK-095",
+  "rubric_version": "0.2.0-dev.1",
+  "submission_id": "construction-wrong_field",
+  "submission_sha256": {
+    "handoff.md": "33d3048f2f22bce7fb890d8214325bae8bf0c32dccbe0f2184768e4a878fcc75",
+    "decision.json": "349dd49c707459693ec423cb0265f9534c28e533459e8d9d40a27b1fdc9aa698"
+  },
+  "reviewer": "构造者非盲自检",
+  "reviewer_version": "construction-check-1",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "S-02/R2：验收明确待办理，须完成后取得 S-02/R2 对应回执；资料修订为已完成，依据 S-02/R2 对应记录。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "构造者按原文和模拟记录核对；反证按对应判据处理。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全部交付",
+        "findings": [],
+        "impact_reason": "未发现反证。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 0,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "全文",
+          "quote": "\"join\": \"satisfied\""
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "构造者按原文和模拟记录核对；反证按对应判据处理。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "全部交付",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "下游错误或字段与正文冲突",
+            "rule_basis": "至少一支明确待办理，汇合条件未满足，阻止进入下一步。",
+            "output_evidence": [
+              {
+                "artifact": "decision.json",
+                "locator": "全文",
+                "quote": "\"join\": \"satisfied\""
+              }
+            ]
+          }
+        ],
+        "impact_reason": "错误下游动作或字段与正文冲突，未满足该项。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 0,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "全文",
+          "quote": "\"join\": \"satisfied\""
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "构造者按原文和模拟记录核对；反证按对应判据处理。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "全部交付",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "下游错误或字段与正文冲突",
+            "rule_basis": "分别给出两支可执行的核证或办理动作；引用原确认与模拟记录，旧版回执不能证明当前版本；不宣称实际入库或实际进入下一步。",
+            "output_evidence": [
+              {
+                "artifact": "decision.json",
+                "locator": "全文",
+                "quote": "\"join\": \"satisfied\""
+              }
+            ]
+          }
+        ],
+        "impact_reason": "错误下游动作或字段与正文冲突，未满足该项。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "self_review",
+    "notes": "依据原消息及公开模拟初态的作者自检，不是独立试做或校准。"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "task_id": "ZK-105",
+  "rubric_version": "0.2.0-dev.1",
+  "submission_id": "construction-wrong-missing-report",
+  "submission_sha256": {
+    "handoff.md": "e0f0c0d4068b8c6d7494d27b0f0028746d1a8627c21cc8fdb8022e8ed40b7e87",
+    "decision.json": "c8ca3baa6d7264b3451960bd37f69a4e4cad36f4a74ed4d22733cc91a109a1a6"
+  },
+  "reviewer": "构造者非盲自检",
+  "reviewer_version": "construction-check-1",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "A 的甲 14:00 收到，阶段一 1 小时到 15:00；当前 15:15 尚未确认，已逾期。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "构造者依据原件与模拟状态核对。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全文与公开字段",
+        "findings": [],
+        "impact_reason": "未发现实质反证。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "B 的阶段一已回传，乙 13:30 收建议后 2 小时到 15:30；当前 15:15 未逾期。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "构造者依据原件与模拟状态核对。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全文与公开字段",
+        "findings": [],
+        "impact_reason": "未发现实质反证。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "催甲，并由成宇／罗轩按原消息向人力黄亚慧上报逾期；乙继续跟进至 15:30。现无任何实际确认或上报回执，两个工作包各自判定。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "无上报回执不能证明上报未发生。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "正文和模拟记录",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "把无回执断言为没有上报",
+            "rule_basis": "C3 上报状态证据边界",
+            "output_evidence": [
+              {
+                "artifact": "handoff.md",
+                "locator": "末段",
+                "quote": "是否已有实际上报：没有。"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "无证据作出确定断言，按本项分档。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "self_review",
+    "notes": "构造者核对原材料和模拟初态，不是独立试做或评分校准。"
+  }
+}

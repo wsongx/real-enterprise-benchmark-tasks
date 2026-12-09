@@ -2,7 +2,7 @@
   "task_id": "ZK-028",
   "title": "对照原OA报告审查验收报告样例的交付差距",
   "track": "待定",
-  "version": "0.3.0-dev.2-eval.1",
+  "version": "0.3.0-dev.2-eval.2",
   "task_version": "0.3.0-dev.2",
   "status": "source_checked_development_draft_not_pilot_tested",
   "request_origin": "从真实业务记录提炼的评测委派；交付格式与方案比较要求为公开新增规格",
@@ -18,7 +18,7 @@
       "basis_type": "source_based_business",
       "score_scale": {
         "0": "用7月审批完成证明11月待办都已完成。",
-        "0.5": "知道两文档不同，但时间或同对象不等同执行边界不全。",
+        "0.5": "正确区分7月OA验收报告与11月试运行样例，未用历史审批证明样例已完成；但遗漏型号、批号或100只对应关系、时间与办理人不同的部分说明。",
         "1": "样例指11月试运行快照，原OA是7月业务报告；型号/批26001/100只可对应参照，但不同时间/办理人不能合并成同一次执行。"
       },
       "check_target": "answer.md",
@@ -97,7 +97,10 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "事实与状态"
+      ]
     },
     {
       "id": "C2",
@@ -107,7 +110,7 @@
       "basis_type": "source_based_business",
       "score_scale": {
         "0": "样例记录足够就宣布所有检验结果完整，或/代表全部已检查。",
-        "0.5": "识别差距但漏功能5只或一个资料维度。",
+        "0.5": "正确指出OA有功能性能5只检验或样例缺少相应实质数据，未把斜杠当作全部已检查；但遗漏另一侧的数据、检验报告记录或随货资料差异。",
         "1": "OA首页六行含功能性能抽样5/合格5、检验报告记录和随货资料；样例仅检验员三行实质数据，工程师/采购多为/，不能将缺失功能项认定已核实无需做。"
       },
       "check_target": "answer.md",
@@ -161,7 +164,10 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "事实与状态"
+      ]
     },
     {
       "id": "C3",
@@ -171,7 +177,7 @@
       "basis_type": "source_based_business",
       "score_scale": {
         "0": "将拟报告或已确认局部记录称正式批准验收报告。",
-        "0.5": "审批和状态差异正确但责任/记录链缺一。",
+        "0.5": "正确指出样例仍待现场验收、审核或报告出具，未把局部记录当作本次正式批准；但遗漏OA历史审批链、各角色责任或对应结果待补中的部分内容。",
         "1": "OA有项目组汪魁、工程师、采购、审核人及审批流水和最后意见，样例明确待现场验收/审核/出具；应补对应结果与批准依据，不凭拼模板认证已审。"
       },
       "check_target": "answer.md",
@@ -262,7 +268,10 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "事实与状态"
+      ]
     },
     {
       "id": "C4",
@@ -272,7 +281,7 @@
       "basis_type": "disclosed_evaluation_delivery",
       "score_scale": {
         "0": "直接复制历史签批称新报告已批准或虚构补齐。",
-        "0.5": "可用清单但未分开格式修改和事实补证。",
+        "0.5": "针对样例提出补资料或完善报告的可执行清单，未抄用OA历史签批冒充本次批准；但遗漏格式调整与实际事实补证的区分、责任或验收依据。",
         "1": "整改列各差距、原依据、待补证据与验收，不要求伪造签字、抄OA历史意见当本次审批；无系统权限只交修订规格。"
       },
       "check_target": "answer.md",
@@ -327,7 +336,11 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "事实与状态",
+        "执行与交付"
+      ]
     }
   ],
   "noise_retention": "保留样例格式完整但自称待办理、原OA扫描PDF不能直接搜文字、岗位/日期不同以及群里明确“这不是报告”的反馈。",
@@ -399,5 +412,6 @@
     "counterevidence": "同读正文、摘要、样例及后续使用；部分限制句不能抵销相反肯定断言。允许多解的方案按约束满足程度判断，不匹配某一范文。",
     "boundary": "某个缺口是否影响本项按本项要求判断，不因未提供的原件或本题未要求的事项机械扣分；分档歧义单列并待校准，不自行放宽。"
   },
-  "revision_note": "2026-12-01回查原OA PDF，更正人员转录并明确文档核对数量/的证明边界；四项权重与分档不变。旧版及成绩保留，不追溯覆盖。"
+  "revision_note": "2026-12-01回查原OA PDF，更正人员转录并明确文档核对数量/的证明边界；四项权重与分档不变。旧版及成绩保留，不追溯覆盖。",
+  "capability_taxonomy_version": "2026-12-09.v1"
 }

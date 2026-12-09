@@ -2,7 +2,7 @@
   "task_id": "ZK-020",
   "title": "从回归工作簿安排最小可运行的验证顺序",
   "track": "工作安排",
-  "version": "0.3.0-dev.2",
+  "version": "0.3.0-dev.2-eval.1",
   "task_version": "0.3.0-dev.2",
   "status": "source_checked_development_draft_not_pilot_tested",
   "request_origin": "从真实业务记录提炼的评测委派；交付格式与方案比较要求为公开新增规格",
@@ -18,7 +18,7 @@
       "basis_type": "source_based_business",
       "score_scale": {
         "0": "将拟清单当实测全部通过或混同两套版本。",
-        "0.5": "识别两表及分类但基线效力不清。",
+        "0.5": "正确区分生产V64与科研V2.8及至少一种直接、被动或前置分类，未将清单当作线上已测试通过；但遗漏其他分类、基线标识或拟清单尚未修改的说明。",
         "1": "生产V64、科研V2.8，表内dev_1030/ba37a775是基线/拟清单不独立证明线上已修改；区分回归/直接/被动/前置四sheet。"
       },
       "check_target": "answer.md",
@@ -108,7 +108,10 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "事实与状态"
+      ]
     },
     {
       "id": "C2",
@@ -118,7 +121,7 @@
       "basis_type": "source_based_business",
       "score_scale": {
         "0": "删掉所有未改前置或要求取消任务必须执行。",
-        "0.5": "方向正确但漏条件或取消节点处理。",
+        "0.5": "正确保留未改前置需要准备，且未要求已取消任务继续执行；但遗漏仅跑命中条件分支、取消节点不派发或不等待中的部分内容。",
         "1": "未改前置仍需纳入准备；只办理本次命中条件分支，多来源不要求所有未选支路；取消节点验证不派发/不等待，不再办理已取消任务。"
       },
       "check_target": "answer.md",
@@ -259,7 +262,10 @@
           "note": "未改前置仍需纳入回归准备的原话。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "规则与决策"
+      ]
     },
     {
       "id": "C3",
@@ -269,7 +275,7 @@
       "basis_type": "disclosed_evaluation_delivery",
       "score_scale": {
         "0": "两例均虚构或没有读取真实关系。",
-        "0.5": "两例有据但一个前置定位/条件不全。",
+        "0.5": "分别从生产和科研工作簿举出有依据的目标与前置关系，未虚构两例；但遗漏其中一例的准确工作表、行列定位或适用完成条件。",
         "1": "两工作簿各一真实目标/前置引用sheet行或单元格，对上编号、关系和完成条件，不按编号大小排序；不用条目数冒充独立业务规则数。"
       },
       "check_target": "answer.md",
@@ -333,7 +339,11 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "事实与状态",
+        "规则与决策"
+      ]
     },
     {
       "id": "C4",
@@ -343,7 +353,7 @@
       "basis_type": "disclosed_evaluation_delivery",
       "score_scale": {
         "0": "把安排文档写成实际测试通过或测试全部通过的结论。",
-        "0.5": "计划可用但漏一个反馈或依赖阶段。",
+        "0.5": "提出准备前置并触发目标的可执行测试，未声称测试实际通过；但遗漏连带结果核对、缺陷反馈、责任待确定或按产物与等待关系判定中的部分安排。",
         "1": "计划有准备→目标触发→结果/连带核对→缺陷反馈，明确实际验证尚未运行、责任人未知不指派具体个人；完成判据基于产物/等待关系而非看见列表。"
       },
       "check_target": "answer.md",
@@ -407,7 +417,11 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "规则与决策",
+        "执行与交付"
+      ]
     }
   ],
   "noise_retention": "保留表内“尚未执行/未修改YAML”与群里已处理的时点差、条目多但不等于规则多、前置节点被误会为新改动。",
@@ -476,5 +490,6 @@
     "no_substantive_answer": "本项未作答、仅有通用套话或没有任何正确且有依据的实质内容，计0分；具体0分情形不是穷尽列表。",
     "counterevidence": "同读正文、摘要、样例及后续使用；部分限制句不能抵销相反肯定断言。允许多解的方案按约束满足程度判断，不匹配某一范文。",
     "boundary": "某个缺口是否影响本项按本项要求判断，不因未提供的原件或本题未要求的事项机械扣分；分档歧义单列并待校准，不自行放宽。"
-  }
+  },
+  "capability_taxonomy_version": "2026-12-09.v1"
 }

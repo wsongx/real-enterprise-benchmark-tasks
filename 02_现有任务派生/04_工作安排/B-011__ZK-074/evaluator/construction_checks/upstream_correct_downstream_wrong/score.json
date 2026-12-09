@@ -1,12 +1,12 @@
 {
   "task_id": "ZK-074",
-  "rubric_version": "0.1.0-dev.1",
+  "rubric_version": "0.2.0-dev.1-eval.1",
   "submission_id": "construction-upstream_correct_downstream_wrong",
   "submission_sha256": {
-    "decision.json": "0ab9702f4c2c03908c5de9c7d2b810545398308878a472d14846e1c198e1fcb7",
-    "handoff.md": "829e2dfafd37265310ff4a0ef3bbbecdd102c76290e3cce859fb9f0927d6cef7"
+    "decision.json": "c611a1563528f6a95d0949fe0919ef6302c5cee9685e9460a4b3c9e7857b3142",
+    "handoff.md": "6e043db4d70e5018bd47361069424fa1d7b1cb440b1be6c5c053e6735d8a7a0d"
   },
-  "task_version": "0.1.0-dev.1",
+  "task_version": "0.2.0-dev.1",
   "work_category": {
     "primary": "工作安排",
     "secondary": []
@@ -26,30 +26,76 @@
     },
     {
       "criterion_id": "C3",
-      "score": 0,
+      "score": 1,
       "critical": true
     },
     {
       "criterion_id": "C4",
       "score": 0,
       "critical": true
+    },
+    {
+      "criterion_id": "C5",
+      "score": 0,
+      "critical": true
+    },
+    {
+      "criterion_id": "C6",
+      "score": 1,
+      "critical": true
     }
   ],
   "completion_parts": {
     "business_result": {
-      "label": "业务交付",
+      "label": "交付结果检查点（非实际过程回执）",
       "criterion_ids": [
         "C1",
         "C2",
         "C3",
-        "C4"
+        "C4",
+        "C5",
+        "C6"
       ],
       "full_credit": false,
-      "partial_credit": 0.5
+      "partial_credit": 0.6666666666666666
     }
   },
   "checkpoint_status": "not_defined",
   "checkpoint_scores": [],
+  "checkpoint_status_scope": "process",
+  "outcome_checkpoint_status": "reviewed",
+  "outcome_checkpoint_scores": [
+    {
+      "checkpoint_id": "C1",
+      "score": 1,
+      "critical": true
+    },
+    {
+      "checkpoint_id": "C2",
+      "score": 1,
+      "critical": true
+    },
+    {
+      "checkpoint_id": "C3",
+      "score": 1,
+      "critical": true
+    },
+    {
+      "checkpoint_id": "C4",
+      "score": 0,
+      "critical": true
+    },
+    {
+      "checkpoint_id": "C5",
+      "score": 0,
+      "critical": true
+    },
+    {
+      "checkpoint_id": "C6",
+      "score": 1,
+      "critical": true
+    }
+  ],
   "strict_completion": 0,
   "decision_expected_values_passed": true,
   "semantic_completion": 0,
@@ -66,7 +112,7 @@
     },
     "all_expected": true
   },
-  "partial_credit": 0.5,
+  "partial_credit": 0.6666666666666666,
   "business_validation_status": "pending",
   "eligible_for_formal_results": false,
   "formal_eligibility_note": "Record aggregation cannot independently approve semantic review or experimental comparability.",

@@ -2,7 +2,7 @@
   "task_id": "ZK-033",
   "title": "交接科研泳道图的编号连线与后期关联读法",
   "track": "经验传递",
-  "version": "0.3.0-dev.2",
+  "version": "0.3.0-dev.2-eval.1",
   "task_version": "0.3.0-dev.2",
   "status": "source_checked_development_draft_not_pilot_tested",
   "request_origin": "从真实业务记录提炼的评测委派；交付格式与方案比较要求为公开新增规格",
@@ -18,7 +18,7 @@
       "basis_type": "source_based_business",
       "score_scale": {
         "0": "按编号升序跑流程或把L当步骤。",
-        "0.5": "概念正确但少一编号/连线约束。",
+        "0.5": "正确指出S表示步骤、L表示跨区域连线，未把L创建为任务或按编号升序执行；但遗漏相同L标记是同一连线两端或S编号不连续不等于缺步骤。",
         "1": "S为步骤、L为成对跨区连线，都不是顺序；编号不连续不证明缺步骤，不把L0300创建成业务任务。"
       },
       "check_target": "answer.md",
@@ -70,7 +70,10 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "事实与状态"
+      ]
     },
     {
       "id": "C2",
@@ -80,7 +83,7 @@
       "basis_type": "source_based_business",
       "score_scale": {
         "0": "看见合同验收连线就本步马上执行验收。",
-        "0.5": "知道后期关联但分支等待边界不清。",
+        "0.5": "正确指出合同验收是后期关联而非本步立即验收，未将当前步骤完成直接等同验收；但遗漏资料来源与执行前置区别或仅等待本次选中路径。",
         "1": "后期验收关联不是本步立刻验收，资料来源与执行前置分别看；多来源按实际选路径，不等待所有未选路径。"
       },
       "check_target": "answer.md",
@@ -133,7 +136,10 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "规则与决策"
+      ]
     },
     {
       "id": "C3",
@@ -143,7 +149,7 @@
       "basis_type": "source_based_business",
       "score_scale": {
         "0": "举自造节点/编造所有图形连线审计。",
-        "0.5": "有真实例子但单元格或证据层级少一项。",
+        "0.5": "用S-0006或S-0007给出可回查实例，并将L0300关系限定为材料说明，未声称全图箭头已独立核验；但遗漏另一步、具体单元格或证据来源层级。",
         "1": "实际定位S-0006/S-0007及资料记录，C2264/D2270可回查；L0300→S0006至S0007是1586的说明，若未独立看图不可称全图箭头已核验。"
       },
       "check_target": "answer.md",
@@ -196,7 +202,10 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "事实与状态"
+      ]
     },
     {
       "id": "C4",
@@ -206,7 +215,7 @@
       "basis_type": "disclosed_evaluation_delivery",
       "score_scale": {
         "0": "预览未见断言文件空，或凭局部宣布全图无误。",
-        "0.5": "方法可用但限制范围不清。",
+        "0.5": "建议下载后用WPS或其他可读工具核对流程，并保留局部证据范围，未以预览未见认定文件空；但遗漏资料、岗位、后续关系中的部分核对或不能据下载证明全图正确。",
         "1": "说明下载WPS可见与预览差异，给按原明细核对资料/岗位/后续的方法；范围限局部，不以表名或已下载证明全部图正确。"
       },
       "check_target": "answer.md",
@@ -271,7 +280,11 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "事实与状态",
+        "执行与交付"
+      ]
     }
   ],
   "noise_retention": "保留飞书预览看不到但WPS可见、S号跳号、合同验收后期关联被误解直接下一步、L不是任务。",
@@ -340,5 +353,6 @@
     "no_substantive_answer": "本项未作答、仅有通用套话或没有任何正确且有依据的实质内容，计0分；具体0分情形不是穷尽列表。",
     "counterevidence": "同读正文、摘要、样例及后续使用；部分限制句不能抵销相反肯定断言。允许多解的方案按约束满足程度判断，不匹配某一范文。",
     "boundary": "某个缺口是否影响本项按本项要求判断，不因未提供的原件或本题未要求的事项机械扣分；分档歧义单列并待校准，不自行放宽。"
-  }
+  },
+  "capability_taxonomy_version": "2026-12-09.v1"
 }

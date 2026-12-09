@@ -7,7 +7,7 @@ import json
 import sys
 
 ROOT = Path(__file__).resolve().parent
-RECORD_CHECK_REVISION = 'review-counterevidence-2'
+RECORD_CHECK_REVISION = 'zk002-structural-review-1'
 
 
 def _text(value):
@@ -98,6 +98,34 @@ def score_review(review, submission_dir=None):
     manual_attention = []
     if context['mode'] in {'self_review', 'unknown'}:
         manual_attention.append({'criterion_id': None, 'manual_attention': ['review_not_independently_accepted'], 'note': context['notes']})
+    # 结构脚本的 review 表示未判定，不是通过，也不是失败。
+    structural_review = context.get('structural_review', [])
+    if not isinstance(structural_review, list):
+        raise ValueError('结构人工复核须为列表')
+    needed = {item['code'] for item in (structural_check or {}).get('findings', [])
+              if item.get('status') == 'review'}
+    resolutions = {}
+    for item in structural_review:
+        if (not isinstance(item, dict) or item.get('code') not in needed
+                or item['code'] in resolutions or item.get('decision') not in {'pass', 'fail'}
+                or not _text(item.get('reason'))):
+            raise ValueError('结构人工复核须逐项填写有效检查代码、结论及理由')
+        check_output_evidence(item.get('output_evidence'), True)
+        resolutions[item['code']] = item['decision']
+    if structural_check is None:
+        structural_review_status = 'unavailable'
+    elif structural_check.get('structural_passed') is False:
+        structural_review_status = 'failed'
+    elif any(value == 'fail' for value in resolutions.values()):
+        structural_review_status = 'failed'
+        contract_errors.append({'artifact': 'patch.json', 'error': 'structural_manual_review_failed'})
+    elif needed - resolutions.keys():
+        structural_review_status = 'pending'
+        manual_attention.append({'criterion_id': None,
+                                 'manual_attention': ['structural_review_pending'],
+                                 'note': '结构检查需人工核对：' + ', '.join(sorted(needed - resolutions.keys()))})
+    else:
+        structural_review_status = 'passed'
     for rule in rubric['rules']:
         judgment = by_id.get(rule['id'])
         if judgment is None:
@@ -157,6 +185,10 @@ def score_review(review, submission_dir=None):
         check_output_evidence(item.get('output_evidence'), True)
     semantic_completion = all(by_id[x['id']]['score'] == 1 for x in rubric['rules'] if x['critical']) and not flagged
     validation = rubric['business_validation']['status']
+    strict_completion = (0 if not semantic_completion or contract_errors else
+                         None if structural_review_status == 'pending' else 1)
+    output_contract_valid = (False if contract_errors else
+                             None if structural_review_status == 'pending' else True)
     return {
         'task_id': rubric['task_id'], 'rubric_version': rubric['version'],
         'submission_id': review['submission_id'], 'submission_sha256': hashes,
@@ -170,10 +202,11 @@ def score_review(review, submission_dir=None):
                               'partial_credit': sum(by_id[c]['score'] for c in p['criterion_ids'])/len(p['criterion_ids'])}
                              for p in rubric['evaluation_parts']},
         'checkpoint_status': 'not_defined', 'checkpoint_scores': [],
-        'strict_completion': int(semantic_completion and not contract_errors),
+        'strict_completion': strict_completion,
         'semantic_completion': int(semantic_completion),
-        'output_contract_valid': not contract_errors, 'output_contract_errors': contract_errors,
+        'output_contract_valid': output_contract_valid, 'output_contract_errors': contract_errors,
         'structural_check': structural_check,
+        'structural_review_status': structural_review_status,
         'partial_credit': sum(item['score'] for item in judgments) / len(judgments),
         'business_validation_status': validation,
         'eligible_for_formal_results': False,

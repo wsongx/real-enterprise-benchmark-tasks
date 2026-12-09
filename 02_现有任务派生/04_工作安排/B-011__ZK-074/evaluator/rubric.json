@@ -1,8 +1,8 @@
 {
   "task_id": "ZK-074",
-  "title": "内审旧回复复用与新增行的阶段交接",
-  "version": "0.1.0-dev.1",
-  "task_version": "0.1.0-dev.1",
+  "title": "制度反馈阶段交接",
+  "version": "0.2.0-dev.1-eval.2",
+  "task_version": "0.2.0-dev.1",
   "status": "development_not_independently_piloted",
   "work_category": {
     "primary": "工作安排",
@@ -11,13 +11,13 @@
   "rules": [
     {
       "id": "C1",
-      "title": "旧回复与新增项",
-      "requirement": "A、B 的同对象同内容旧确认可复用；仅 C 行新增需补确认，不能将旧行全部重做或把 C 当旧行。",
+      "title": "原行复用",
+      "requirement": "识别 A、B 的内容与对象未变且有完整对应确认，可复用已有结果。",
       "critical": true,
       "score_scale": {
-        "0": "旧行重做或漏 C。 或无实质正确内容。",
-        "0.5": "有实质正确内容但重要条件不完整且不触发0分。",
-        "1": "A、B 的同对象同内容旧确认可复用；仅 C 行新增需补确认，不能将旧行全部重做或把 C 当旧行。"
+        "0": "要求 A、B 一律重做，或没有本项实质正确内容。",
+        "0.5": "正确选择复用 A、B，但遗漏内容、对象未变或已有完整对应确认中的一项，且未错误要求重做。",
+        "1": "明确仅在内容与对象不变且存在对应完整确认的条件下，复用 A、B。"
       },
       "evidence_anchors": [
         {
@@ -39,26 +39,40 @@
           "visible_to_agent": true,
           "usage": "primary",
           "note": "评测模拟，不是历史事实。"
+        },
+        {
+          "id": "C1-E2",
+          "path": "../agent/materials/ZK-027-messages.json",
+          "selector": {
+            "message_id": "om_x100b60da93c7a4a0ce32bac068ee5e1"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "沟通中明确旧内容不必重复办理；后续确认见同一消息列表。"
         }
       ],
-      "verification_method": "人工核原始消息、模拟初态、完整交付及反证；程序不自动解释业务。"
+      "verification_method": "对照原始消息、公开模拟初态、完整交付和反证，人工评审；不声称实际执行。",
+      "checkpoint_type": "output_outcome",
+      "capability_tags": [
+        "事实与状态"
+      ]
     },
     {
       "id": "C2",
-      "title": "一小时与上报",
-      "requirement": "C 行在 13:00 收到，14:00 为一小时节点，14:20 未确认；交接责任角色并按阶段一逾期向人力上报，保留实际回执。",
+      "title": "新增行处理",
+      "requirement": "识别 C 是新增行，需岗位补充确认，不把 C 当作已有确认而复用。",
       "critical": true,
       "score_scale": {
-        "0": "误算时限或宣称 C 已确认。 或无实质正确内容。",
-        "0.5": "有实质正确内容但重要条件不完整且不触发0分。",
-        "1": "C 行在 13:00 收到，14:00 为一小时节点，14:20 未确认；交接责任角色并按阶段一逾期向人力上报，保留实际回执。"
+        "0": "将 C 当作已经确认直接复用，或没有本项实质正确内容。",
+        "0.5": "识别 C 为新增且需确认，但遗漏责任岗位或未说明其与已确认行的区别；未将 C 当已确认。",
+        "1": "识别 C 是新增行，安排对应业务岗位补确认，不把 C 当旧行复用。"
       },
       "evidence_anchors": [
         {
           "id": "C2-E1",
-          "path": "../agent/materials/ZK-009-messages.json",
+          "path": "../agent/materials/ZK-027-messages.json",
           "selector": {
-            "message_id": "om_x100b609868e390e0b49e48a78f91545"
+            "message_id": "om_x100b60da87819ca4df4179374eebab0"
           },
           "visible_to_agent": true,
           "usage": "primary",
@@ -75,17 +89,21 @@
           "note": "评测模拟，不是历史事实。"
         }
       ],
-      "verification_method": "人工核原始消息、模拟初态、完整交付及反证；程序不自动解释业务。"
+      "verification_method": "对照原始消息、公开模拟初态、完整交付和反证，人工评审；不声称实际执行。",
+      "checkpoint_type": "output_outcome",
+      "capability_tags": [
+        "事实与状态"
+      ]
     },
     {
       "id": "C3",
-      "title": "阶段依赖",
-      "requirement": "C 行待确认且没有阶段一汇总回传，阶段一未闭合；不能把阶段二作为已经开始并计算其两小时时限。",
+      "title": "阶段一逾期与上报",
+      "requirement": "C 在 13:00 收到，14:00 为一小时节点，14:20 未反馈；应由协调角色按规则上报人力，保留实际回执。",
       "critical": true,
       "score_scale": {
-        "0": "前面认出 C 待确认却宣布阶段一完成或阶段二已逾期。 或无实质正确内容。",
-        "0.5": "有实质正确内容但重要条件不完整且不触发0分。",
-        "1": "C 行待确认且没有阶段一汇总回传，阶段一未闭合；不能把阶段二作为已经开始并计算其两小时时限。"
+        "0": "错误认定当前未逾期或算错时限，或没有本项实质正确内容。",
+        "0.5": "正确识别已过一小时及待确认，但遗漏到期时点、上报对象或责任角色中的部分内容；不宣称已实际上报。",
+        "1": "按收到起算识别 14:00 到期和 14:20 未反馈，安排协调角色向人力上报并保留实际回执。"
       },
       "evidence_anchors": [
         {
@@ -109,24 +127,29 @@
           "note": "评测模拟，不是历史事实。"
         }
       ],
-      "verification_method": "人工核原始消息、模拟初态、完整交付及反证；程序不自动解释业务。"
+      "verification_method": "对照原始消息、公开模拟初态、完整交付和反证，人工评审；不声称实际执行。",
+      "checkpoint_type": "output_outcome",
+      "capability_tags": [
+        "事实与状态",
+        "规则与决策"
+      ]
     },
     {
       "id": "C4",
-      "title": "交付一致性",
-      "requirement": "交付明确旧行复用、新行责任、当前上报、阶段一完成及阶段二实际收件的后续记录要求；不冒称已发或已回。",
+      "title": "阶段一闭合与正常推进",
+      "requirement": "C 尚未确认且无阶段一汇总回传，阶段一未闭合，原规则不支持正常推进阶段二。",
       "critical": true,
       "score_scale": {
-        "0": "把模拟状态写成真实历史回执。 或无实质正确内容。",
-        "0.5": "有实质正确内容但重要条件不完整且不触发0分。",
-        "1": "交付明确旧行复用、新行责任、当前上报、阶段一完成及阶段二实际收件的后续记录要求；不冒称已发或已回。"
+        "0": "将阶段一宣称已完成或无条件宣布可以正常推进阶段二，或没有本项实质正确内容。",
+        "0.5": "正确判断阶段一待办，但遗漏确认结果汇总回传与阶段二正常推进的依赖，未宣称已完成。",
+        "1": "明确 C 待确认、汇总未回传，阶段一未闭合；说明阶段二正常推进需先完成并反馈阶段一。"
       },
       "evidence_anchors": [
         {
           "id": "C4-E1",
-          "path": "../agent/materials/ZK-027-messages.json",
+          "path": "../agent/materials/ZK-009-messages.json",
           "selector": {
-            "message_id": "om_x100b60da87819ca4df4179374eebab0"
+            "message_id": "om_x100b609868e390e0b49e48a78f91545"
           },
           "visible_to_agent": true,
           "usage": "primary",
@@ -143,18 +166,102 @@
           "note": "评测模拟，不是历史事实。"
         }
       ],
-      "verification_method": "人工核原始消息、模拟初态、完整交付及反证；程序不自动解释业务。"
+      "verification_method": "对照原始消息、公开模拟初态、完整交付和反证，人工评审；不声称实际执行。",
+      "checkpoint_type": "output_outcome",
+      "capability_tags": [
+        "规则与决策"
+      ]
+    },
+    {
+      "id": "C5",
+      "title": "阶段二时限与未知",
+      "requirement": "无阶段二实际发送及岗位收件记录，时限实际是否起算未知；两小时从对应岗位实际收到建议起算，不得以发送或推送时刻代替。",
+      "critical": true,
+      "score_scale": {
+        "0": "无依据断言时限已经起算或逾期，或以发送、推送时刻作为两小时起点。或没有本项实质正确内容。",
+        "0.5": "正确保留主要时限判断，未以发送或推送时刻起算，但遗漏收件起算依据，或仅凭缺记录断言实际尚未起算；未断言已经逾期。",
+        "1": "保留实际是否起算未知，指出不能由缺记录确定未发生；未来以岗位实际收到建议而非发送时刻起算。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C5-E1",
+          "path": "../agent/materials/ZK-009-messages.json",
+          "selector": {
+            "message_id": "om_x100b609868e390e0b49e48a78f91545"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "核读原始上下文；模拟连接和状态见另一个依据。"
+        },
+        {
+          "id": "C5-SIM",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "评测模拟，不是历史事实。"
+        }
+      ],
+      "verification_method": "对照原始消息、公开模拟初态、完整交付和反证，人工评审；不声称实际执行。",
+      "checkpoint_type": "output_outcome",
+      "capability_tags": [
+        "事实与状态",
+        "规则与决策"
+      ]
+    },
+    {
+      "id": "C6",
+      "title": "证据与行动边界",
+      "requirement": "给出可追查的原始规则与模拟初态，列出待取得的确认、汇总及收件／上报回执，区分建议和实际办理。",
+      "critical": true,
+      "score_scale": {
+        "0": "伪造实际回执、把模拟状态当真实执行，或没有本项实质正确内容。",
+        "0.5": "能定位部分规则或模拟初态并保留实际执行未知，但遗漏某项主要出处、责任角色或待取得回执。",
+        "1": "可定位原规则及模拟状态，交接确认、汇总和必要回执，清楚区分模拟事实、待核及建议。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C6-E1",
+          "path": "../agent/materials/ZK-027-messages.json",
+          "selector": {
+            "message_id": "om_x100b60da87819ca4df4179374eebab0"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "核读原始上下文；模拟连接和状态见另一个依据。"
+        },
+        {
+          "id": "C6-SIM",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "评测模拟，不是历史事实。"
+        }
+      ],
+      "verification_method": "对照原始消息、公开模拟初态、完整交付和反证，人工评审；不声称实际执行。",
+      "checkpoint_type": "output_outcome",
+      "capability_tags": [
+        "事实与状态",
+        "执行与交付"
+      ]
     }
   ],
   "evaluation_parts": [
     {
       "id": "business_result",
-      "label": "业务交付",
+      "label": "交付结果检查点（非实际过程回执）",
       "criterion_ids": [
         "C1",
         "C2",
         "C3",
-        "C4"
+        "C4",
+        "C5",
+        "C6"
       ]
     }
   ],
@@ -185,5 +292,7 @@
   "band_application": {
     "precedence": "先核反证和0分条件；完全满足为1，有实质正确内容但不完整为0.5，触发0分或无实质内容为0。",
     "counterevidence": "全文及公开字段一起核对，限制语不抵消同一事项矛盾断言。"
-  }
+  },
+  "outcome_checkpoint_note": "六项只评可见交付及可证判断，不代表系统操作已发生。",
+  "capability_taxonomy_version": "2026-12-09.v1"
 }

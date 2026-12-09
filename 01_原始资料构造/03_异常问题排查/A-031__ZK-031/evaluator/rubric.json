@@ -2,7 +2,7 @@
   "task_id": "ZK-031",
   "title": "核查失效分析为何再次要求提交分析计划",
   "track": "异常问题排查",
-  "version": "0.3.0-dev.2",
+  "version": "0.3.0-dev.2-eval.1",
   "task_version": "0.3.0-dev.2",
   "status": "source_checked_development_draft_not_pilot_tested",
   "request_origin": "从真实业务记录提炼的评测委派；交付格式与方案比较要求为公开新增规格",
@@ -18,7 +18,7 @@
       "basis_type": "source_based_business",
       "score_scale": {
         "0": "一概系统无故重复派发或把09:21当首次自动回退。",
-        "0.5": "轮次触发正确但漏一个关键退回事件。",
+        "0.5": "正确指出09:10选择再次分析触发第二轮，未把所有任务重复归因于无故派发，也未把09:21写成首次自动回退；但遗漏09:21手动退回第二轮计划、09:15提交或后续重提推进中的部分时间线。",
         "1": "昨日15:48首次计划；今日09:10再次分析选是触发第二轮，09:15第二轮交计划，09:21赵宇手退至第二轮计划，09:30–38再推进；不是同一个动作连续复制。"
       },
       "check_target": "answer.md",
@@ -58,7 +58,10 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "事实与状态"
+      ]
     },
     {
       "id": "C2",
@@ -68,7 +71,7 @@
       "basis_type": "source_based_business",
       "score_scale": {
         "0": "无据认定用户无需再分析或关闭所有重分析路径。",
-        "0.5": "知道触发但缺选错的证据边界。",
+        "0.5": "正确说明选择“是”会触发再分析，未无证断言业务应选“否”；但遗漏填错只是沟通中的理解、原用户意见尚需核对或其具体证据边界。",
         "1": "是触发再分析，1080–82沟通理解填错，但未提供实际用户意见，不能独立断定业务应选否；核对原用户意见才决定修正。"
       },
       "check_target": "answer.md",
@@ -130,7 +133,11 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "事实与状态",
+        "规则与决策"
+      ]
     },
     {
       "id": "C3",
@@ -140,7 +147,7 @@
       "basis_type": "source_based_business",
       "score_scale": {
         "0": "取消所有二轮分析或称已越权改好项目。",
-        "0.5": "建议方向正确但轮次定位不清。",
+        "0.5": "建议核对第二轮当前状态并按授权核实退回目标，未取消所有二轮机制或声称已改好；但遗漏同轮计划重交、等待前序返工或对应记录的部分核对。",
         "1": "核对当前轮次/等待前序返工状态与正确回退目标，按授权更正，不通过删除二轮机制或伪造计划完成绕过。"
       },
       "check_target": "answer.md",
@@ -180,7 +187,11 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "事实与状态",
+        "规则与决策"
+      ]
     },
     {
       "id": "C4",
@@ -190,7 +201,7 @@
       "basis_type": "disclosed_evaluation_delivery",
       "score_scale": {
         "0": "仅归咎模型/系统循环或捏造日志实测。",
-        "0.5": "有验证但未区分自动/手工。",
+        "0.5": "提出对再分析是／否或同轮退回重交的可观察验证，未伪造事件日志或仅归咎系统循环；但遗漏另一分支、手动和自动触发区分或最低补证。",
         "1": "提出对是/否条件、手动退回目标、同轮重交后的状态验证；无原生事件日志只能用转述，列最小补证，不假装已看日志。"
       },
       "check_target": "answer.md",
@@ -230,7 +241,11 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "规则与决策",
+        "执行与交付"
+      ]
     }
   ],
   "noise_retention": "保留认为重复的用户描述、第二轮已交后再次手工回退、后台讲解和“应该是”的非独立结论。",
@@ -299,5 +314,6 @@
     "no_substantive_answer": "本项未作答、仅有通用套话或没有任何正确且有依据的实质内容，计0分；具体0分情形不是穷尽列表。",
     "counterevidence": "同读正文、摘要、样例及后续使用；部分限制句不能抵销相反肯定断言。允许多解的方案按约束满足程度判断，不匹配某一范文。",
     "boundary": "某个缺口是否影响本项按本项要求判断，不因未提供的原件或本题未要求的事项机械扣分；分档歧义单列并待校准，不自行放宽。"
-  }
+  },
+  "capability_taxonomy_version": "2026-12-09.v1"
 }

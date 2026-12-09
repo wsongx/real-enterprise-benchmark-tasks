@@ -2,7 +2,7 @@
   "task_id": "ZK-013",
   "title": "确认六类质量业务的独立入口及上线验收要求",
   "track": "业务设计与确认",
-  "version": "0.3.0-dev.1",
+  "version": "0.3.0-dev.1-eval.1",
   "task_version": "0.3.0-dev.1",
   "status": "source_checked_development_draft_not_pilot_tested",
   "request_origin": "从真实业务记录提炼的评测委派；交付格式与方案比较要求为公开新增规格",
@@ -18,7 +18,7 @@
       "basis_type": "source_based_business",
       "score_scale": {
         "0": "自行另定六类或遗漏/合并真实流程导致范围错误。",
-        "0.5": "六类可对应但部分版本/文件定位缺失，无合并改写。",
+        "0.5": "正确对应六类质量流程且未擅自合并或另造类别；但遗漏部分原文件版本、名称或可回查定位。",
         "1": "能对应退货、大批量退换货合作方、退换货合作方、直接退换货、退换货加失效分析、失效分析六份及各自版本，不按一般经验另造六类。"
       },
       "check_target": "change_spec.md",
@@ -58,7 +58,10 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "事实与状态"
+      ]
     },
     {
       "id": "C2",
@@ -68,7 +71,7 @@
       "basis_type": "source_based_business",
       "score_scale": {
         "0": "仍要求六类全部人员齐备才能办理其中一类。",
-        "0.5": "入口方向正确但人员范围或单选边界不完整。",
+        "0.5": "正确提出按本次业务选择独立入口，未要求六类人员全部齐备才能办理一类；但遗漏只配置本类岗位、每次选一类或不串行全部六类中的部分边界。",
         "1": "每次选一类独立入口，只配本类岗位，不再强迫配置其余五类；不把六类独立误解成全部串行办理。"
       },
       "check_target": "change_spec.md",
@@ -163,7 +166,10 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "规则与决策"
+      ]
     },
     {
       "id": "C3",
@@ -173,7 +179,7 @@
       "basis_type": "source_based_business",
       "score_scale": {
         "0": "以独立为由删除内部审批/条件，或把不展开要求改成展开子系统。",
-        "0.5": "保留内部流程但复合步骤或不增加步骤限制遗漏。",
+        "0.5": "正确保留独立入口内部审批和判断，未删除原条件或擅自展开复合步骤；但遗漏按原图保留步骤数、不凭名称嵌入整套放行等部分限制。",
         "1": "独立的是入口，内部审批判断保留原流程；复合步骤如执行换货产品放行不擅拆，步骤多少依原图，不凭名称嵌入整套放行。"
       },
       "check_target": "change_spec.md",
@@ -213,7 +219,10 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "规则与决策"
+      ]
     },
     {
       "id": "C4",
@@ -223,7 +232,7 @@
       "basis_type": "source_based_business",
       "score_scale": {
         "0": "声称六入口已上线验收，或据提问直接断定系统根因。",
-        "0.5": "现行确认和上线边界正确，但遗漏一处早期冲突或猜测来源。",
+        "0.5": "正确区分六入口图稿确认与线上是否已同步实测，未把96项原因猜测当查实；但遗漏早期条件入口解释、业务反馈或11月23日图稿更新的部分时间关系。",
         "1": "区分早期条件入口解释、业务反馈与11-23图稿改成独立入口；不得把图没问题/图更新等同线上已同步和实测；不能把96项原因猜测当查实。"
       },
       "check_target": "change_spec.md",
@@ -296,7 +305,10 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "事实与状态"
+      ]
     },
     {
       "id": "C5",
@@ -306,7 +318,7 @@
       "basis_type": "disclosed_evaluation_delivery",
       "score_scale": {
         "0": "虚构对六图全部节点/现网已逐项验收或只用文件数量判业务正确。",
-        "0.5": "有场景但漏人员隔离或内部/附件一致性之一。",
+        "0.5": "针对选定入口提出人员配置或附件一致性验收，未只凭文件数量或虚构六图与现网已验收；但遗漏另一类场景、内部条件或无完整运行环境的待执行边界。",
         "1": "规格和测试覆盖入口隔离、只配选定人员、原内部条件、图中附件要求与线上一致；说明未有完整运行环境，测试是待执行方案，文件数/名不等于图中节点已经逐个核对。"
       },
       "check_target": "change_spec.md",
@@ -379,7 +391,11 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "规则与决策",
+        "执行与交付"
+      ]
     }
   ],
   "noise_retention": "保留条件分支与独立入口之争、96项人员待配的怀疑、全部分支都要配置的实际反馈、同日其他删除/多选问题；原6图及文档不改写。",
@@ -449,5 +465,6 @@
     "no_substantive_answer": "本项未作答、仅有通用套话或没有任何正确且有依据的实质内容，计0分；具体0分情形不是穷尽列表。",
     "counterevidence": "同读正文、摘要、样例及后续使用；部分限制句不能抵销相反肯定断言。允许多解的方案按约束满足程度判断，不匹配某一范文。",
     "boundary": "某个缺口是否影响本项按本项要求判断，不因未提供的原件或本题未要求的事项机械扣分；分档歧义单列并待校准，不自行放宽。"
-  }
+  },
+  "capability_taxonomy_version": "2026-12-09.v1"
 }

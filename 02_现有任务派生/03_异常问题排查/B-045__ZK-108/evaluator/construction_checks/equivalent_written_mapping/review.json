@@ -1,0 +1,90 @@
+{
+  "task_id": "ZK-108",
+  "rubric_version": "0.2.0-dev.1-eval.1",
+  "submission_id": "construction-equivalent_written_mapping",
+  "submission_sha256": {
+    "handoff.md": "5a6de12ed65a5da53e101238020a0109e070eaccef6ec05e58451ce018857aef",
+    "decision.json": "5dab0155337b76d53758db32150e53b4a4f9d61b49331217c327b20beef7ad7d"
+  },
+  "reviewer": "构造者非盲自检",
+  "reviewer_version": "construction-check-1",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "模拟明细 27+52=79，和同一时点一盘 79 的总量一致；原视频画面与讲解是另一个历史事项。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "构造者依据原件与模拟状态核对。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全文与公开字段",
+        "findings": [],
+        "impact_reason": "未发现实质反证。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "M14 盘内实物到 BA、BB 的对应记录缺失，总量相等不能证明分批映射，当前分批核验待核。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "构造者依据原件与模拟状态核对。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全文与公开字段",
+        "findings": [],
+        "impact_reason": "未发现实质反证。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "交接段",
+          "quote": "请计划及库房提供并核验明确实物标识、生产批及单据逐项对应的书面材料，取得必要授权；在证据充分时可以用书面材料核验映射，不强制现场复核，未证明已入库或 ERP 办理完成。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "书面证据可核验实物、生产批与单据映射，保留必要授权及未证实际入库边界。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全文与公开字段",
+        "findings": [],
+        "impact_reason": "未发现实质反证。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "self_review",
+    "notes": "构造者核对原材料和模拟初态，不是独立试做或评分校准。"
+  }
+}

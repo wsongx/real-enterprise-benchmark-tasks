@@ -2,7 +2,7 @@
   "task_id": "ZK-010",
   "title": "区分整批验收合格与不合格品处置",
   "track": "异常问题排查",
-  "version": "0.3.0-dev.1",
+  "version": "0.3.0-dev.1-eval.2",
   "task_version": "0.3.0-dev.1",
   "status": "source_checked_development_draft_not_pilot_tested",
   "request_origin": "从真实业务记录提炼的评测委派；交付格式与方案比较要求为公开新增规格",
@@ -18,7 +18,7 @@
       "basis_type": "source_based_business",
       "score_scale": {
         "0": "把批次合格等同没有不合格品或更改真实数量。",
-        "0.5": "分清两种对象但数量/解释欠完整，无反向改写。",
+        "0.5": "正确判断批次合格仍可能有不合格品，并正确记录8只合格或2只不合格中的一项，未改写数量；但遗漏另一数量或批次判定与个体处置关系的说明。",
         "1": "保留合格8只、不合格2只；批次达标可与存在不合格品并存，不能通过改数量0消除冲突。80%可算但不要求。"
       },
       "check_target": "triage.md",
@@ -80,7 +80,10 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "事实与状态"
+      ]
     },
     {
       "id": "C2",
@@ -90,7 +93,7 @@
       "basis_type": "source_based_business",
       "score_scale": {
         "0": "把50%作为全公司全部检验的已核实统一阈值。",
-        "0.5": "本批口径正确但来源效力边界未说清，未明确推广。",
+        "0.5": "正确说明本次外观标识依据所述50%而批次可合格，未推广为全公司已核实统一阈值；但遗漏这是人员对本例规范的说明或未独立核到制度全文。",
         "1": "50%是郑家康对本次外观标识规范的说明，不能当独立核过制度全文或推广为所有检验统一50%。"
       },
       "check_target": "triage.md",
@@ -130,7 +133,11 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "事实与状态",
+        "规则与决策"
+      ]
     },
     {
       "id": "C3",
@@ -140,7 +147,7 @@
       "basis_type": "source_based_business",
       "score_scale": {
         "0": "为合格批次跳过不合格处置或用合格结论替代有无不合格判断。",
-        "0.5": "识别必须处置但先后或新增字段的含义不完整。",
+        "0.5": "正确指出有不合格品需发起处置，未因批次合格跳过；但遗漏处置后再出验收报告的顺序或新增有／无字段应如实填写。",
         "1": "该封装场景有不合格品即需处置流程，再验收报告；批次合格不应让分支跳过，新增是否发现字段须保留真实含义。"
       },
       "check_target": "triage.md",
@@ -202,7 +209,10 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "规则与决策"
+      ]
     },
     {
       "id": "C4",
@@ -212,7 +222,7 @@
       "basis_type": "source_based_business",
       "score_scale": {
         "0": "引用已修复声明忽略之后反例，或宣称所有原项目/组合已实测通过。",
-        "0.5": "主要时间链正确，但一次反馈的证明范围不清。",
+        "0.5": "正确保留刷新后仍失败、表单后来OK或1.3走过一次中的至少两次反馈，未以修复声明掩盖后续反例，也未称全部项目组合已通过；但遗漏分支跳过、镜像与原项目差别或单次反馈的证明范围。",
         "1": "区分首次刷新仍失败、后来表单OK、随后发现分支跳过和1.3走过一次；镜像准备不等于原项目全流程验收，不照抄问题全清。"
       },
       "check_target": "triage.md",
@@ -318,22 +328,25 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "事实与状态"
+      ]
     },
     {
       "id": "C5",
       "title": "可判定复验",
-      "requirement": "验证数量不改、批次结论与单件分支分开、处置后继续、无不合格不误触发；不为未提供的组合编造通过结果或通用阈值。",
+      "requirement": "验证数量不改、批次结论与单件分支分开、处置后继续、无不合格不误触发；不为未提供的组合编造通过结果或通用阈值。材料未给出的组合保留待确认，不得写成必须阻止、否则记缺陷。",
       "critical": true,
       "basis_type": "disclosed_evaluation_delivery",
       "score_scale": {
-        "0": "只有刷新试试或虚构实测；复验本身要求抹掉不合格品。",
-        "0.5": "覆盖有无不合格两路但未检查真实数量、顺序或范围。",
-        "1": "验证数量不改、批次结论与单件分支分开、处置后继续、无不合格不误触发；不为未提供的组合编造通过结果或通用阈值。"
+        "0": "只有刷新试试或虚构实测；复验本身要求抹掉不合格品。或把材料未提供的组合写成必须阻止，否则记缺陷。",
+        "0.5": "提出有不合格和无不合格两路的复验，未要求抹掉不合格数量或虚构通过，也未把未提供组合写成必须阻止否则记缺陷；但遗漏保留8／2、处置后继续或未提供组合不推断通用阈值中的部分检查。",
+        "1": "验证数量不改、批次结论与单件分支分开、处置后继续、无不合格不误触发；不为未提供的组合编造通过结果或通用阈值。材料未给出的组合保留待确认，不得写成必须阻止、否则记缺陷。"
       },
       "check_target": "triage.md",
       "required_elements": [
-        "验证数量不改、批次结论与单件分支分开、处置后继续、无不合格不误触发；不为未提供的组合编造通过结果或通用阈值。"
+        "验证数量不改、批次结论与单件分支分开、处置后继续、无不合格不误触发；不为未提供的组合编造通过结果或通用阈值。材料未给出的组合保留待确认，不得写成必须阻止、否则记缺陷。"
       ],
       "accepted_alternatives": [
         "语义等价、不同有效组织形式均接受；不能只按关键词判分。",
@@ -341,7 +354,7 @@
       ],
       "unknown_policy": "未给出的事实可保留未知；明确未知并不抵销正文相反的确定性断言。不要求额外群外证据。",
       "zero_if": [
-        "只有刷新试试或虚构实测；复验本身要求抹掉不合格品。"
+        "只有刷新试试或虚构实测；复验本身要求抹掉不合格品。或把材料未提供的组合写成必须阻止，否则记缺陷。"
       ],
       "verification_method": "人工或独立Judge逐主张语义评审，核对实际原件与反证；程序只核记录和汇总",
       "evidence_anchors": [
@@ -390,7 +403,12 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "事实与状态",
+        "规则与决策",
+        "执行与交付"
+      ]
     }
   ],
   "noise_retention": "完整保留夜间连续对话中的闲聊、并行任务重复派发、先称清零后继续报错、撤回消息和镜像项目/1.3项目混杂。",
@@ -460,5 +478,6 @@
     "no_substantive_answer": "本项未作答、仅有通用套话或没有任何正确且有依据的实质内容，计0分；具体0分情形不是穷尽列表。",
     "counterevidence": "同读正文、摘要、样例及后续使用；部分限制句不能抵销相反肯定断言。允许多解的方案按约束满足程度判断，不匹配某一范文。",
     "boundary": "某个缺口是否影响本项按本项要求判断，不因未提供的原件或本题未要求的事项机械扣分；分档歧义单列并待校准，不自行放宽。"
-  }
+  },
+  "capability_taxonomy_version": "2026-12-09.v1"
 }

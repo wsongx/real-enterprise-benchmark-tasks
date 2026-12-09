@@ -2,7 +2,7 @@
   "task_id": "ZK-032",
   "title": "区分合同撤回终止与检验定点返工的处理方案",
   "track": "深度研究",
-  "version": "0.3.0-dev.2",
+  "version": "0.3.0-dev.2-eval.1",
   "task_version": "0.3.0-dev.2",
   "status": "source_checked_development_draft_not_pilot_tested",
   "request_origin": "从真实业务记录提炼的评测委派；交付格式与方案比较要求为公开新增规格",
@@ -18,7 +18,7 @@
       "basis_type": "source_based_business",
       "score_scale": {
         "0": "全部暂停项目即可等同满足两类需求。",
-        "0.5": "区分大目的但某动作/回返位置不全。",
+        "0.5": "正确区分合同变更或取消与检验资料返工的不同目的，未将暂停整个项目作为两类问题的通解；但遗漏合同退回起草人或终止、资料交计划更正后回检验中的部分路径。",
         "1": "合同未走完因需求变更/取消请求撤回到起草人或终止；检验为标识文件不符回计划上传正确资料再检验，不能两者统一作撤销整个项目。"
       },
       "check_target": "answer.md",
@@ -102,7 +102,11 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "事实与状态",
+        "规则与决策"
+      ]
     },
     {
       "id": "C2",
@@ -112,7 +116,7 @@
       "basis_type": "source_based_business",
       "score_scale": {
         "0": "称任意指定两节点跳转已全量批准或暂停已实际成功。",
-        "0.5": "知道权限边界但部分建议/状态未分开。",
+        "0.5": "正确指出返工跳过路径应按场景在SOP中预先定义，未将任意指定跳转或暂停写成已批准且执行；但遗漏授权范围、预设路径与建议的区别或暂停仅为讨论回复。",
         "1": "868建议SOP预先定义跳过路径，不放开任意发起人权限；872可以支持该方向，不等任意返工绕过全部审批；1115暂停只是应该的回复。"
       },
       "check_target": "answer.md",
@@ -174,7 +178,11 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "事实与状态",
+        "规则与决策"
+      ]
     },
     {
       "id": "C3",
@@ -184,7 +192,7 @@
       "basis_type": "disclosed_evaluation_delivery",
       "score_scale": {
         "0": "只给万能跳转按钮且无审批/成果约束。",
-        "0.5": "两方向有但缺风险/角色/代价之一。",
+        "0.5": "提出至少两种实质不同的预设返工、重新审批或受控配置方案，未以万能跳转替代审批与成果约束；但遗漏既有审批有效性、附件版本、决定权限或取舍成本中的部分分析。",
         "1": "至少两方向比较预设返工路径、重新审批或受控配置等；涵盖变更内容对既有审批/附件版本有效性的影响、谁有权决定，未定审核不能冒充原业务要求。"
       },
       "check_target": "answer.md",
@@ -246,7 +254,11 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "规则与决策",
+        "执行与交付"
+      ]
     },
     {
       "id": "C4",
@@ -256,7 +268,7 @@
       "basis_type": "disclosed_evaluation_delivery",
       "score_scale": {
         "0": "把分析方案写成已上线验收。",
-        "0.5": "有场景但缺反例/失败判据。",
+        "0.5": "针对资料改后返检验、影响审批变更、取消或暂停恢复至少一种情况提出可观察验证，未声称已上线；但遗漏其他情况、失败条件或所需证据。",
         "1": "覆盖资料改后返检验、会影响审批的变更、取消而非返工和暂停/恢复，列缺失证据；未给系统不可宣称已验证功能。"
       },
       "check_target": "answer.md",
@@ -307,7 +319,11 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "规则与决策",
+        "执行与交付"
+      ]
     }
   ],
   "noise_retention": "保留用户想避免重走7步、通用权限被拒但SOP预设路径获可以、暂停回复用应该而非已成功。",
@@ -376,5 +392,6 @@
     "no_substantive_answer": "本项未作答、仅有通用套话或没有任何正确且有依据的实质内容，计0分；具体0分情形不是穷尽列表。",
     "counterevidence": "同读正文、摘要、样例及后续使用；部分限制句不能抵销相反肯定断言。允许多解的方案按约束满足程度判断，不匹配某一范文。",
     "boundary": "某个缺口是否影响本项按本项要求判断，不因未提供的原件或本题未要求的事项机械扣分；分档歧义单列并待校准，不自行放宽。"
-  }
+  },
+  "capability_taxonomy_version": "2026-12-09.v1"
 }

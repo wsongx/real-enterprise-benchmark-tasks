@@ -2,7 +2,7 @@
   "task_id": "ZK-034",
   "title": "安排按项目片段接收内审证据并界定检查范围",
   "track": "工作安排",
-  "version": "0.3.0-dev.2",
+  "version": "0.3.0-dev.2-eval.1",
   "task_version": "0.3.0-dev.2",
   "status": "source_checked_development_draft_not_pilot_tested",
   "request_origin": "从真实业务记录提炼的评测委派；交付格式与方案比较要求为公开新增规格",
@@ -18,7 +18,7 @@
       "basis_type": "source_based_business",
       "score_scale": {
         "0": "强制全链齐套才开始，或跨项目拼接证明实际执行闭环。",
-        "0.5": "知道可分片段但项目隔离不全。",
+        "0.5": "正确指出可按项目的大节点或片段开展检查，未要求完整全流程齐套，也未拼接不同项目形成同一实际链；但遗漏各项目分别登记、阶段证据范围或来源说明。",
         "1": "不必等完整业务全流程，同一项目的大节点片段要按可得证据核对；不同项目各自登记，不能拼成一条已发生完整链。"
       },
       "check_target": "answer.md",
@@ -113,7 +113,11 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "事实与状态",
+        "规则与决策"
+      ]
     },
     {
       "id": "C2",
@@ -123,7 +127,7 @@
       "basis_type": "source_based_business",
       "score_scale": {
         "0": "直接拿AI清单认证全体实际执行合规。",
-        "0.5": "先后大体正确但确认/合规边界不全。",
+        "0.5": "正确说明制度流程匹配需经人工确认后再据标准核查执行，未把AI清单当作实际合规证明；但遗漏原制度已内嵌、新制度可补充或标准未确认时保留缺口。",
         "1": "工作清单/制度流程比对并人工反标定，再按已确认标准查运行；接收资料不等执行合规，原制度可内嵌新制度可补，未确认标准列缺口。"
       },
       "check_target": "answer.md",
@@ -196,7 +200,11 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "事实与状态",
+        "规则与决策"
+      ]
     },
     {
       "id": "C3",
@@ -206,7 +214,7 @@
       "basis_type": "source_based_business",
       "score_scale": {
         "0": "未见即未执行/不合规，或把不规范文件一律拒收。",
-        "0.5": "登记基本可用但状态或先审已有不全。",
+        "0.5": "按项目或步骤建立资料映射并区分未见与未开展，未将未见直接判为不合规或一律拒收不规范文件；但遗漏已有、不适用、待核实等部分状态，或先核已有内容及列缺项。",
         "1": "按项目/阶段/岗位/记录类型及内容建映射；五状态已有、未见、未开展、不适用、待核实分开，命名不规范/不完整先核已有且列缺项。"
       },
       "check_target": "answer.md",
@@ -279,7 +287,10 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "事实与状态"
+      ]
     },
     {
       "id": "C4",
@@ -289,7 +300,7 @@
       "basis_type": "disclosed_evaluation_delivery",
       "score_scale": {
         "0": "称本题已完成全量实际内审或现有方案正式批准。",
-        "0.5": "安排清楚但缺版本冲突或复查环节。",
+        "0.5": "提出按项目接收、核标准并补证复查的可执行安排，未宣称全量内审或方案正式批准；但遗漏负责人待定、有限检查范围或V1.1副标题与V1.2文件头冲突。",
         "1": "安排接收→项目归属→标准确认→有限核查→补证重查，角色/时限未定标建议；V1.2头部与V1.1副标题冲突保留，不猜正式版本已批准。"
       },
       "check_target": "answer.md",
@@ -351,7 +362,11 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "事实与状态",
+        "执行与交付"
+      ]
     }
   ],
   "noise_retention": "保留先以为整项目再改片段核对、制度内嵌与新增制度上传、修订文件名V1.2但副标题V1.1、命名不规范仍先审已有资料。",
@@ -420,5 +435,6 @@
     "no_substantive_answer": "本项未作答、仅有通用套话或没有任何正确且有依据的实质内容，计0分；具体0分情形不是穷尽列表。",
     "counterevidence": "同读正文、摘要、样例及后续使用；部分限制句不能抵销相反肯定断言。允许多解的方案按约束满足程度判断，不匹配某一范文。",
     "boundary": "某个缺口是否影响本项按本项要求判断，不因未提供的原件或本题未要求的事项机械扣分；分档歧义单列并待校准，不自行放宽。"
-  }
+  },
+  "capability_taxonomy_version": "2026-12-09.v1"
 }

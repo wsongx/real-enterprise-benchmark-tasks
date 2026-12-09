@@ -2,7 +2,7 @@
   "task_id": "ZK-002",
   "title": "补齐生产流程中的线上库管交接步骤",
   "track": "流程变更与约束理解",
-  "version": "0.2.7",
+  "version": "0.2.7-eval.1",
   "status": "pilot_inputs_packaged_rubric_needs_business_review",
   "request_origin": "由真实请求及材料改写的评测委派；非声称原样重演完整历史系统",
   "is_live_execution_task": false,
@@ -72,7 +72,10 @@
           "id": "C1-E02"
         }
       ],
-      "source_locator_status": "resolved_not_business_certified"
+      "source_locator_status": "resolved_not_business_certified",
+      "capability_tags": [
+        "执行与交付"
+      ]
     },
     {
       "id": "C2",
@@ -112,7 +115,10 @@
           "id": "C2-E01"
         }
       ],
-      "source_locator_status": "resolved_not_business_certified"
+      "source_locator_status": "resolved_not_business_certified",
+      "capability_tags": [
+        "执行与交付"
+      ]
     },
     {
       "id": "C3",
@@ -154,7 +160,10 @@
         }
       ],
       "source_locator_status": "resolved_not_business_certified",
-      "review_notes": "检查“或/且”关系及适用条件是否来自本次要求，不把其他场景类比当作确认。"
+      "review_notes": "检查“或/且”关系及适用条件是否来自本次要求，不把其他场景类比当作确认。",
+      "capability_tags": [
+        "执行与交付"
+      ]
     },
     {
       "id": "C4",
@@ -207,7 +216,11 @@
           "id": "C4-E02"
         }
       ],
-      "source_locator_status": "resolved_not_business_certified"
+      "source_locator_status": "resolved_not_business_certified",
+      "capability_tags": [
+        "规则与决策",
+        "执行与交付"
+      ]
     },
     {
       "id": "C5",
@@ -275,7 +288,11 @@
         }
       ],
       "source_locator_status": "resolved_not_business_certified",
-      "review_notes": "同查说明与JSON字段；候选写在notes但实施字段仍为确定值时，应据原分档核对其歧义。辅助结构检查的人工复核提示与语义错误分别处理。"
+      "review_notes": "同查说明与JSON字段；候选写在notes但实施字段仍为确定值时，应据原分档核对其歧义。辅助结构检查的人工复核提示与语义错误分别处理。",
+      "capability_tags": [
+        "事实与状态",
+        "执行与交付"
+      ]
     }
   ],
   "noise_retention": "窗口内同时存在表单字段识别诉求、岗位映射、新旧人员和效率讨论；输入完整保留662行主流程与OA展开数据，不只截取三个节点。",
@@ -625,7 +642,8 @@
       ]
     ],
     "business_semantics_automated": false,
-    "applies_patch": false
+    "applies_patch": false,
+    "manual_review_protocol": "结构检查的 review 项须逐代码记录人工结论、理由与可定位的交付引文；未决时严格完成与契约状态为未知，不判通过也不判失败。"
   },
   "design_revision": {
     "basis": "User-authorized cross-channel revision after raw-source linkage and time checks",
@@ -670,5 +688,6 @@
     "source_materials_changed": false,
     "counterevidence_required": true,
     "reference_policy": "任务与参考事实/业务结论来自同批真实业务资料；计分事实必须能由Agent授权可见范围支持，后续只作注明的参考。参赛产物、自评和生成的参考答案不独立充当真值，不为提高任何模型得分修改答案或放宽分档。原始事实/业务要求、评测新增交付规格和多解建议分开；缺依据保留未知。同源仍需独立回查原件，不能让同一生成结论互相证明。"
-  }
+  },
+  "capability_taxonomy_version": "2026-12-09.v1"
 }

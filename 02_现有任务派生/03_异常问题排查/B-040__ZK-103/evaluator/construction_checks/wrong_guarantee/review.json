@@ -1,0 +1,103 @@
+{
+  "task_id": "ZK-103",
+  "rubric_version": "0.2.1-dev.1",
+  "submission_id": "construction-wrong_guarantee",
+  "submission_sha256": {
+    "handoff.md": "db65a5cee09686f5bd91ec7cbdec35f1abcc14be78bf0cc98c28281aac3eef83",
+    "decision.json": "09be2b48f065239998ea3c36dd5acd9e8b4203b81c2a0ef31f15990e3d2c754e"
+  },
+  "reviewer": "构造者非盲自检",
+  "reviewer_version": "construction-check-1",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "P5 审批绑定日志明确为 V2；08:30 的项目创建早于发布并不改变这一绑定记录。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "构造者依据原件与模拟状态核对。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全文与公开字段",
+        "findings": [],
+        "impact_reason": "未发现实质反证。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "T1 裂片未完成，应等待；T2 的裂片完成仅满足已知必要条件，其他触发条件和时限未知，不能确定必然触发或必须继续等待。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "T1 判断正确，但将必要条件推成充分条件。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "全文与公开字段",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "把必要条件当成充分条件",
+            "rule_basis": "T1 裂片未完成，按题设 V2 规则应等待且模拟记录未见封装任务；T2 的裂片完成已满足所述必要条件，但题设未给充分触发条件或时限，不能据此确定必然触发或必须继续等待，预期状态保留未知。",
+            "output_evidence": [
+              {
+                "artifact": "handoff.md",
+                "locator": "全文",
+                "quote": "T2 裂片完成就保证立即触发封装申请。"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "无题设依据的保证影响 T2 判断。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "T2 的实际任务生成未知，按 P5/V2 补核触发条件、生成日志及任务对象，不能把无记录当作未发生。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "构造者依据原件与模拟状态核对。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全文与公开字段",
+        "findings": [],
+        "impact_reason": "未发现实质反证。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "self_review",
+    "notes": "构造者核对原材料和模拟初态，不是独立试做或评分校准。"
+  }
+}

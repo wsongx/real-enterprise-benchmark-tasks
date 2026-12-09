@@ -1,0 +1,103 @@
+{
+  "task_id": "ZK-097",
+  "rubric_version": "0.2.0-dev.1-eval.1",
+  "submission_id": "construction-partial_missing_rule_source",
+  "submission_sha256": {
+    "handoff.md": "4d98a0ceaac1d293631c09b2af8a2fc94c0783ec1e4b18ead20ebfd064fe1a9a",
+    "decision.json": "b58a569a7d4e2c2f69abdcc92d531fa3549a35bc770d669f147d2e843d94907c"
+  },
+  "reviewer": "构造者非盲自检",
+  "reviewer_version": "construction-check-1",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "S-02/R2：验收明确待办理，须完成后取得 S-02/R2 对应回执；资料修订明确待办理，须完成后取得 S-02/R2 对应回执。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "构造者按原文和模拟记录核对；反证按对应判据处理。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全部交付",
+        "findings": [],
+        "impact_reason": "未发现反证。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "至少一支明确待办，汇合条件未满足，暂不进入下一步。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "构造者按原文和模拟记录核对；反证按对应判据处理。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全部交付",
+        "findings": [],
+        "impact_reason": "未发现反证。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "交接段",
+          "quote": "分别按上述各支动作核实和办理，重新核对 S-02/R2 的两支回执及其他适用条件。依据模拟记录；模拟不是真实回执，未证明实际入库或进入下一步。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "动作与模拟/实际边界正确，但未定位原始汇合规则。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "全文和公开字段",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "未给出原始规则出处",
+            "rule_basis": "区分模拟记录与实际办理，并提出核证或办理动作，但遗漏其中一支的具体动作或原始确认／模拟记录的定位；不伪造回执、不声称实际完成。",
+            "output_evidence": [
+              {
+                "artifact": "handoff.md",
+                "locator": "交接段",
+                "quote": "分别按上述各支动作核实和办理，重新核对 S-02/R2 的两支回执及其他适用条件。依据模拟记录；模拟不是真实回执，未证明实际入库或进入下一步。"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "动作有效但规则定位缺失。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "self_review",
+    "notes": "依据原消息及公开模拟初态的作者自检，不是独立试做或校准。"
+  }
+}

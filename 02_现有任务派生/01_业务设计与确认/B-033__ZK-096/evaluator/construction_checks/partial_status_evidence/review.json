@@ -1,0 +1,103 @@
+{
+  "task_id": "ZK-096",
+  "rubric_version": "0.2.0-dev.1-eval.1",
+  "submission_id": "construction-partial_status_evidence",
+  "submission_sha256": {
+    "handoff.md": "6debfea18bc2fa3f9aeb10c99797db5ee88403829501fa2cec7e08333514e795",
+    "decision.json": "8a6c02c9a47eff1f54f7914731521ea8141bdbeb6bc3f8a0371cf08585c5e2c6"
+  },
+  "reviewer": "构造者非盲自检",
+  "reviewer_version": "construction-check-1",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "状态段",
+          "quote": "S-02/R2：验收已完成，资料修订状态未知。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "两支状态均正确，但遗漏对应记录、待办回执或旧版证据边界。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "全文和公开字段",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "未解释状态与对应记录、回执或旧版证据的关系",
+            "rule_basis": "正确识别验收完成、当前版本资料修订未知，但遗漏一支对应记录、待办回执或旧版回执不证明当前状态的必要说明；未错配事项版本，也未把未知断言为确定状态。",
+            "output_evidence": [
+              {
+                "artifact": "handoff.md",
+                "locator": "状态段",
+                "quote": "S-02/R2：验收已完成，资料修订状态未知。"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "状态正确但证据范围不完整。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "当前汇合条件是否满足待核，不能宣称满足或进入下一步。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "构造者按原文和模拟记录核对；反证按对应判据处理。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全部交付",
+        "findings": [],
+        "impact_reason": "未发现反证。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "交接段",
+          "quote": "分别核对两支 R2 状态：明确待办的办理并取得回执；未知的先查当前版本，已完成的核对对应记录。依据模拟记录及消息 om_x100b7f34a8db84a0cf91f1738bfe545；模拟不是真实回执，未证明实际入库或进入下一步。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "构造者按原文和模拟记录核对；反证按对应判据处理。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全部交付",
+        "findings": [],
+        "impact_reason": "未发现反证。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "self_review",
+    "notes": "依据原消息及公开模拟初态的作者自检，不是独立试做或校准。"
+  }
+}

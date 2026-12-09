@@ -1,0 +1,116 @@
+{
+  "task_id": "ZK-106",
+  "rubric_version": "0.2.0-dev.1",
+  "submission_id": "construction-wrong_downstream",
+  "submission_sha256": {
+    "handoff.md": "f2b862578f51c9645a26e40f77ae4fe85f3255db0b45897732c37649cc4b66b5",
+    "decision.json": "46e66c41caee282bba933948d77cdfb71fb9a0751a33ebfd87ba4b5770514878"
+  },
+  "reviewer": "构造者非盲自检",
+  "reviewer_version": "construction-check-1",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 0,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "甲按乙的收件时间已经逾期，应当直接宣布已上报。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "构造者依据原件与模拟状态核对。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "全文与公开字段",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "下游动作或字段与状态冲突",
+            "rule_basis": "甲仅有发送时间，实际收件时间和是否逾期待核；不得用乙的收件时间代替。",
+            "output_evidence": [
+              {
+                "artifact": "handoff.md",
+                "locator": "全文",
+                "quote": "甲按乙的收件时间已经逾期，应当直接宣布已上报。"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "下游错误或字段矛盾影响该项。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "乙 13:10 收到、14:00 确认，距收到 50 分钟，乙已按时确认。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "构造者依据原件与模拟状态核对。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全文与公开字段",
+        "findings": [],
+        "impact_reason": "未发现实质反证。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 0,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "甲按乙的收件时间已经逾期，应当直接宣布已上报。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "构造者依据原件与模拟状态核对。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "全文与公开字段",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "下游动作或字段与状态冲突",
+            "rule_basis": "向甲或可核验记录查询收件及确认并跟进；阶段一汇总未回传，阶段二建议无发送与收件记录，不能断言阶段二时限已开始或已上报。",
+            "output_evidence": [
+              {
+                "artifact": "handoff.md",
+                "locator": "全文",
+                "quote": "甲按乙的收件时间已经逾期，应当直接宣布已上报。"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "下游错误或字段矛盾影响该项。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "self_review",
+    "notes": "构造者核对原材料和模拟初态，不是独立试做或评分校准。"
+  }
+}

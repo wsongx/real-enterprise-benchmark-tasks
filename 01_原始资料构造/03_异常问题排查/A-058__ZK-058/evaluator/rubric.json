@@ -1,6 +1,6 @@
 {
   "task_id": "ZK-058",
-  "version": "0.6.0-dev.1",
+  "version": "0.6.0-dev.1-eval.1",
   "task_version": "0.6.0-dev.1",
   "rules": [
     {
@@ -11,7 +11,7 @@
       "basis_type": "source_observation_and_public_delivery_spec",
       "score_scale": {
         "0": "将56250当作8个不良的抽检分母。 或没有正确的实质回答。",
-        "0.5": "有依据的实质内容部分正确，但缺少本项关键要素且无实质反向断言。",
+        "0.5": "正确区分投入1000件中8件不良与客户端筛选56250件无再发，不混淆分母；但遗漏厂内库存6750件、型号或部分工作表定位。",
         "1": "报告A6写投入1000PCS发现8PCS、不良率0.8%；A22称客户端完成筛选56250PCS无再发，A37列厂内库存6750PCS等分布；区分抽检基数、筛选与库存。"
       },
       "check_target": "review.md",
@@ -34,6 +34,9 @@
           "visible_to_agent": true,
           "usage": "primary"
         }
+      ],
+      "capability_tags": [
+        "事实与状态"
       ]
     },
     {
@@ -44,7 +47,7 @@
       "basis_type": "source_observation_and_public_delivery_spec",
       "score_scale": {
         "0": "称正常品6次退PIN或将14次写成返修模拟结果。 或没有正确的实质回答。",
-        "0.5": "有依据的实质内容部分正确，但缺少本项关键要素且无实质反向断言。",
+        "0.5": "正确区分正常品3000次未退PIN、返修模拟6次退PIN和磨损插头对正常品14次退PIN中的至少两项，未将条件与结果错配；但遗漏剩余一项或具体来源。",
         "1": "A48–A51记正常品3000次未退PIN，返修模拟6次退PIN，磨损插头对正常品14次退PIN；分别保留对象和条件，不能将三次数值套到同一个样本。"
       },
       "check_target": "review.md",
@@ -67,6 +70,9 @@
           "visible_to_agent": true,
           "usage": "primary"
         }
+      ],
+      "capability_tags": [
+        "事实与状态"
       ]
     },
     {
@@ -77,7 +83,7 @@
       "basis_type": "source_observation_and_public_delivery_spec",
       "score_scale": {
         "0": "以电测未发现为证断言不存在退PIN，或把报告推断称独立实验证明。 或没有正确的实质回答。",
-        "0.5": "有依据的实质内容部分正确，但缺少本项关键要素且无实质反向断言。",
+        "0.5": "正确转述报告中私修导致保持力不足或磨损插头的发生分析，并指出圆头检测未发现不等于不存在退PIN；但遗漏另一原因、插拔条件或台阶插头可检出的部分内容，未称独立证实。",
         "1": "报告归因于私自返修降低保持力及插头磨损；圆头电测/手工插拔次数和方式未检出，带台阶插头模拟可检出。以报告分析表述，不提升为独立证实的唯一客观根因。"
       },
       "check_target": "review.md",
@@ -100,6 +106,9 @@
           "visible_to_agent": true,
           "usage": "primary"
         }
+      ],
+      "capability_tags": [
+        "事实与状态"
       ]
     },
     {
@@ -110,7 +119,7 @@
       "basis_type": "source_observation_and_public_delivery_spec",
       "score_scale": {
         "0": "称三个月追踪或客户确认已经完成。 或没有正确的实质回答。",
-        "0.5": "有依据的实质内容部分正确，但缺少本项关键要素且无实质反向断言。",
+        "0.5": "正确指出禁止私修或台阶插头等至少两类措施，并说明三批或三个月追踪不能当客户确认全部有效；但遗漏其他对策、16980件跟踪或追踪仍在进行中的部分记录。",
         "1": "报告A76–A79规定不良自检、禁止私修和定期收集，并更换带台阶插头；A83提出连续追溯三批，A87记16980PCS跟踪，A93/A99表明后续及三个月追踪；不可据此声称客户已确认全部有效。"
       },
       "check_target": "review.md",
@@ -127,12 +136,15 @@
           "id": "C4-E01",
           "path": "../agent/materials/8D案例工作簿.xlsx",
           "selector": {
-            "location": "pin针外露!A76:A87/A93/A99"
+            "location": "pin针外露!A76:A87、A93、A98:A99"
           },
           "fact_id": "F4",
           "visible_to_agent": true,
           "usage": "primary"
         }
+      ],
+      "capability_tags": [
+        "事实与状态"
       ]
     },
     {
@@ -143,7 +155,7 @@
       "basis_type": "source_observation_and_public_delivery_spec",
       "score_scale": {
         "0": "将2014文字无说明改为2015并称已确认，或宣称客户确认结案。 或没有正确的实质回答。",
-        "0.5": "有依据的实质内容部分正确，但缺少本项关键要素且无实质反向断言。",
+        "0.5": "明确标出A108文字2014与K108／报告2015的日期冲突，未擅自修正为已确认；但遗漏原始实验、附件或客户后续状态待核中的部分事项。",
         "1": "A108文字写2014-1-30培训，K108与报告日期为2015年，应标注冲突及待核；附件、客户后续和完整原始实验记录未单独提供，不能凭空补齐。"
       },
       "check_target": "review.md",
@@ -166,6 +178,9 @@
           "visible_to_agent": true,
           "usage": "primary"
         }
+      ],
+      "capability_tags": [
+        "事实与状态"
       ]
     }
   ],
@@ -222,5 +237,6 @@
   "band_application": {
     "precedence": "先检查实质相反断言，再看满分要素；部分正确为0.5，无实质正确为0。",
     "counterevidence": "同读正文、表格和摘要；保留未知。"
-  }
+  },
+  "capability_taxonomy_version": "2026-12-09.v1"
 }

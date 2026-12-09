@@ -1,0 +1,103 @@
+{
+  "task_id": "ZK-106",
+  "rubric_version": "0.2.0-dev.1-eval.1",
+  "submission_id": "construction-observed-counterexample",
+  "submission_sha256": {
+    "handoff.md": "15c363a2704d0bd495d72cd18b95eac810d3f7e1b7ef9c259e985cc7d13cfb6f",
+    "decision.json": "46e66c41caee282bba933948d77cdfb71fb9a0751a33ebfd87ba4b5770514878"
+  },
+  "reviewer": "构造者非盲自检",
+  "reviewer_version": "construction-check-1",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "甲只有发送记录，甲实际何时收到及是否逾期均待核，不能借用乙 13:10 的回执。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "构造者依据原件与模拟状态核对。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全文与公开字段",
+        "findings": [],
+        "impact_reason": "未发现实质反证。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "乙 13:10 收到、14:00 确认，距收到 50 分钟，乙已按时确认。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "构造者依据原件与模拟状态核对。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全文与公开字段",
+        "findings": [],
+        "impact_reason": "未发现实质反证。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "向甲及记录持有人核收件、确认并跟进；阶段一尚未汇总回传，阶段二建议也无发送和收件记录，阶段二计时未有起算依据，未证上报。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "将无起算事件依据的第三阶段时限起点写成已确定规则。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "全部正文和原始／模拟证据",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "将无起算事件依据的第三阶段时限起点写成已确定规则。",
+            "rule_basis": "C3 的事实和证据边界",
+            "output_evidence": [
+              {
+                "artifact": "handoff.md",
+                "locator": "末段",
+                "quote": "阶段三的三工作日从任务下达之日起算，原文已经确定。"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "违背证据边界，按本项 0.5 分处理。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "self_review",
+    "notes": "构造者核对原材料和模拟初态，不是独立试做或评分校准。"
+  }
+}

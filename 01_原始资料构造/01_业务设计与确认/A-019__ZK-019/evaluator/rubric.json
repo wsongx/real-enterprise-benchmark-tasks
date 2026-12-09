@@ -2,7 +2,7 @@
   "task_id": "ZK-019",
   "title": "把项目优先级转成执行人可感知的待办要求",
   "track": "业务设计与确认",
-  "version": "0.3.0-dev.2",
+  "version": "0.3.0-dev.2-eval.1",
   "task_version": "0.3.0-dev.2",
   "status": "source_checked_development_draft_not_pilot_tested",
   "request_origin": "从真实业务记录提炼的评测委派；交付格式与方案比较要求为公开新增规格",
@@ -18,7 +18,7 @@
       "basis_type": "source_based_business",
       "score_scale": {
         "0": "题目变成逐节点设置优先级或只改项目标签。",
-        "0.5": "项目级正确但传播到任务不清。",
+        "0.5": "正确说明先解决项目优先级并让项目节点执行人知悉优先级，未只停留在项目标签；但遗漏节点独立设置暂留以后或优先处理的部分业务含义。",
         "1": "优先先解决项目级，节点独立优先级留以后；项目优先传到该项目节点任务让执行人知道并优先处理。"
       },
       "check_target": "answer.md",
@@ -91,7 +91,10 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "规则与决策"
+      ]
     },
     {
       "id": "C2",
@@ -101,7 +104,7 @@
       "basis_type": "source_based_business",
       "score_scale": {
         "0": "只展示标签就算满足明确诉求，或强制中断作为已定规则。",
-        "0.5": "理解优先处理但提醒与显示区别不全。",
+        "0.5": "正确提出让同一执行人识别高优先任务并有助于优先处理，未仅以项目内标签判完成；但遗漏主动提醒与显示的区别，或未说明不得无依据强制中断正在办理的低优先任务。",
         "1": "执行人同时收A高B低，要能识别并先处理A；项目内能看到字段不足，不能宣称必须打断正在办理的B。"
       },
       "check_target": "answer.md",
@@ -185,7 +188,10 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "规则与决策"
+      ]
     },
     {
       "id": "C3",
@@ -195,7 +201,7 @@
       "basis_type": "source_based_business",
       "score_scale": {
         "0": "固定高频通知为唯一业务要求或越过业务依赖。",
-        "0.5": "多解正确但部分未决被漏掉。",
+        "0.5": "提出排序、主动提醒或其他可达成优先处理的合理方向，未将某一通知频率当唯一要求；但遗漏同级任务、依赖冲突、无响应或变更时点中的部分待确认条件。",
         "1": "排序/主动消息为示例，允许其他达成提醒和优先处理的方案；同优先级、冲突依赖、无响应、变更时点未知标待确认。"
       },
       "check_target": "answer.md",
@@ -246,7 +252,10 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "规则与决策"
+      ]
     },
     {
       "id": "C4",
@@ -256,7 +265,7 @@
       "basis_type": "disclosed_evaluation_delivery",
       "score_scale": {
         "0": "无实际效果检验或虚构上线成功。",
-        "0.5": "有验收但不足以区分标签与有效提醒。",
+        "0.5": "提出同一执行人接收高低优任务的可观察验收，未虚构上线；但遗漏主动提醒或排序效果的验证、优先级变更、依赖或反馈缺口中的部分检查。",
         "1": "用A/B到同一执行人的识别/排列或主动提醒测试，记录优先级变更、依赖和反馈缺口；只交规格不声称已上线。"
       },
       "check_target": "answer.md",
@@ -296,7 +305,11 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "规则与决策",
+        "执行与交付"
+      ]
     }
   ],
   "noise_retention": "保留对接方两次把优先级理解为标签、项目与节点混问、主动排序和消息只是举例。",
@@ -365,5 +378,6 @@
     "no_substantive_answer": "本项未作答、仅有通用套话或没有任何正确且有依据的实质内容，计0分；具体0分情形不是穷尽列表。",
     "counterevidence": "同读正文、摘要、样例及后续使用；部分限制句不能抵销相反肯定断言。允许多解的方案按约束满足程度判断，不匹配某一范文。",
     "boundary": "某个缺口是否影响本项按本项要求判断，不因未提供的原件或本题未要求的事项机械扣分；分档歧义单列并待校准，不自行放宽。"
-  }
+  },
+  "capability_taxonomy_version": "2026-12-09.v1"
 }

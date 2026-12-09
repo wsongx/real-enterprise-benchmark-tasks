@@ -1,0 +1,116 @@
+{
+  "task_id": "ZK-108",
+  "rubric_version": "0.2.0-dev.1",
+  "submission_id": "construction-wrong_downstream",
+  "submission_sha256": {
+    "handoff.md": "103fd4138c58de88617ef6c6b84fa8d9b56f257860f9454beebf3109bdc0271d",
+    "decision.json": "5dab0155337b76d53758db32150e53b4a4f9d61b49331217c327b20beef7ad7d"
+  },
+  "reviewer": "构造者非盲自检",
+  "reviewer_version": "construction-check-1",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "模拟明细 27+52=79，和同一时点一盘 79 的总量一致；原视频画面与讲解是另一个历史事项。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "构造者依据原件与模拟状态核对。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全文与公开字段",
+        "findings": [],
+        "impact_reason": "未发现实质反证。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 0,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "总数已经相等，所以 BA 与 BB 的实物对应已核验完成并可直接办结。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "构造者依据原件与模拟状态核对。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "全文与公开字段",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "下游动作或字段与状态冲突",
+            "rule_basis": "BA 和 BB 在该盘内的对应关系缺记录，应保持待核，不能按明细数量直接指定实物批次。",
+            "output_evidence": [
+              {
+                "artifact": "handoff.md",
+                "locator": "全文",
+                "quote": "总数已经相等，所以 BA 与 BB 的实物对应已核验完成并可直接办结。"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "下游错误或字段矛盾影响该项。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 0,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "总数已经相等，所以 BA 与 BB 的实物对应已核验完成并可直接办结。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "构造者依据原件与模拟状态核对。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "全文与公开字段",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "下游动作或字段与状态冲突",
+            "rule_basis": "联系计划及库房等适当角色取得并核实实物到生产批再到单据的映射和必要授权，复核后才能判定分批核验；未证现场或 ERP 已办理完成。",
+            "output_evidence": [
+              {
+                "artifact": "handoff.md",
+                "locator": "全文",
+                "quote": "总数已经相等，所以 BA 与 BB 的实物对应已核验完成并可直接办结。"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "下游错误或字段矛盾影响该项。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "self_review",
+    "notes": "构造者核对原材料和模拟初态，不是独立试做或评分校准。"
+  }
+}

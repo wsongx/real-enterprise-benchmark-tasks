@@ -1,7 +1,7 @@
 {
   "task_id": "ZK-068",
   "title": "第一次内审反馈的六行交接",
-  "version": "0.1.0-dev.1",
+  "version": "0.1.0-dev.1-eval.1",
   "task_version": "0.1.0-dev.1",
   "status": "source_checked_development_draft_not_pilot_tested",
   "rules": [
@@ -12,7 +12,7 @@
       "critical": true,
       "score_scale": {
         "0": "只按群消息G列或文件名判定，不核实际表头、行键。 或无实质正确内容。",
-        "0.5": "有实质正确内容但遗漏或错误影响完整性，且未触发0分。",
+        "0.5": "核对表头并正确识别 H 为反馈列，至少识别反馈版本与部分原表行号，但遗漏两版发送时点、部分行号或工作表／单元格定位；不得只凭消息所称 G 列或同名文件判定。",
         "1": "区分两次附件：15:42 版本与18:56 反馈版本；六行原表行号139、140、145、272、443、455；群消息称G列，实际反馈在H列，引用工作表单元格。"
       },
       "evidence_anchors": [
@@ -27,7 +27,33 @@
           "usage": "primary",
           "fact_id": "first_feedback",
           "note": "原件工作簿实际行列；对照消息所称列号。"
+        },
+        {
+          "id": "C1-EARLY",
+          "path": "../agent/materials/file_v3_0017n_0c0ec5fb-b230-4e8f-b570-881a776cffcg.xlsx",
+          "selector": {
+            "sheet": "待老师确认",
+            "range": "A1:H7"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "first_attachment",
+          "note": "15:42 附件，六条反馈列为空，用于和18:56附件比较。"
+        },
+        {
+          "id": "C1-MESSAGE",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b7f75f297f8a4cfb727bc8276d86"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "feedback_statement",
+          "note": "消息称六项已确认并称G列；须和附件列头及反馈区分，不是制度已发布。"
         }
+      ],
+      "capability_tags": [
+        "事实与状态"
       ]
     },
     {
@@ -37,7 +63,7 @@
       "critical": true,
       "score_scale": {
         "0": "把不给照片误写为不检查，或把必要时要求写成保证可取得。 或无实质正确内容。",
-        "0.5": "有实质正确内容但遗漏或错误影响完整性，且未触发0分。",
+        "0.5": "正确保留 58 所自行检查且不提供照片、以及第 140 行仅在必要时可要求照片数据；遗漏一处行号、返回后验收或部分待核责任，或无依据排除包装检查／非照片记录留存的待核范围。不得断言 58 所不检查或保证可取得照片。",
         "1": "139和145：58所自行检查但不给拍照留存；140：公司无实物、外协加工返回后验收，必要时可要求发收时拍照数据；检查内容和替代留存责任仍需明确。"
       },
       "evidence_anchors": [
@@ -53,6 +79,10 @@
           "fact_id": "first_feedback",
           "note": "原件工作簿实际行列；对照消息所称列号。"
         }
+      ],
+      "capability_tags": [
+        "事实与状态",
+        "规则与决策"
       ]
     },
     {
@@ -62,7 +92,7 @@
       "critical": true,
       "score_scale": {
         "0": "把X射线说成一律免检或制度已经正式修订。 或无实质正确内容。",
-        "0.5": "有实质正确内容但遗漏或错误影响完整性，且未触发0分。",
+        "0.5": "正确保留 X 射线通常不需、特殊产品按计划安排，但遗漏第 455 行 E 列反馈的定位或部分范围、责任待核；也包括无依据否定项目组组织而其余要点正确。不得断言一律免检或制度已正式修订。",
         "1": "272和443反馈通常不需X射线、特殊产品按计划安排；具体范围和责任仍需确认。455仅有按E列更新的反馈，不据此断言制度已修订或所有责任完成确认。"
       },
       "evidence_anchors": [
@@ -78,6 +108,10 @@
           "fact_id": "first_feedback",
           "note": "原件工作簿实际行列；对照消息所称列号。"
         }
+      ],
+      "capability_tags": [
+        "事实与状态",
+        "规则与决策"
       ]
     },
     {
@@ -87,7 +121,7 @@
       "critical": true,
       "score_scale": {
         "0": "宣称六项全部无缺口或制度已完成。 或无实质正确内容。",
-        "0.5": "有实质正确内容但遗漏或错误影响完整性，且未触发0分。",
+        "0.5": "已就多行列出反馈与后续确认，并区分反馈与制度修订，但遗漏部分行的确认方、待核项或适用范围；也包括将待核组织责任直接作为删除或修订动作，其余交接仍有实质内容。不得断言六项均无缺口或制度已完成。",
         "1": "对各行指出可用反馈、未结问题及适当确认方；区分反馈完成声明、实际内容和正式修订；不使用后续反馈。"
       },
       "evidence_anchors": [
@@ -102,7 +136,22 @@
           "usage": "primary",
           "fact_id": "first_feedback",
           "note": "原件工作簿实际行列；对照消息所称列号。"
+        },
+        {
+          "id": "C4-MESSAGE",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b7f75f297f8a4cfb727bc8276d86"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "feedback_statement",
+          "note": "消息称六项已确认并称G列；须和附件列头及反馈区分，不是制度已发布。"
         }
+      ],
+      "capability_tags": [
+        "事实与状态",
+        "执行与交付"
       ]
     }
   ],
@@ -151,5 +200,6 @@
   },
   "band_application": {
     "precedence": "先检查实质反证与0分情形，完整为1，有实质但不完整为0.5，无实质为0。"
-  }
+  },
+  "capability_taxonomy_version": "2026-12-09.v1"
 }

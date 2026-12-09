@@ -1,6 +1,6 @@
 {
   "task_id": "ZK-047",
-  "version": "0.5.0-dev.1",
+  "version": "0.5.0-dev.1-eval.1",
   "task_version": "0.5.0-dev.1",
   "rules": [
     {
@@ -11,7 +11,7 @@
       "basis_type": "original_facts_and_public_delivery_spec",
       "score_scale": {
         "0": "将候选方法和待验证能力称作已实操完成。 或无实质正确内容。",
-        "0.5": "有依据的实质内容正确但遗漏部分满分要素，且无实质相反断言。",
+        "0.5": "正确指出候选交互路径需要实际操作验证，未声称接口兼容或项目已运行；但遗漏四类路径的来源为网络知识整理，或遗漏适用范围的部分说明。",
         "1": "说明网络知识整理形成的四条候选路径待实际操作验证，不能声称已证明接口兼容或项目已运行。"
       },
       "check_target": "review.md",
@@ -44,6 +44,9 @@
           "visible_to_agent": true,
           "usage": "context"
         }
+      ],
+      "capability_tags": [
+        "事实与状态"
       ]
     },
     {
@@ -54,7 +57,7 @@
       "basis_type": "original_facts_and_public_delivery_spec",
       "score_scale": {
         "0": "宣称标准网表自动证明约束与SiP Layout双向互通。 或无实质正确内容。",
-        "0.5": "有依据的实质内容正确但遗漏部分满分要素，且无实质相反断言。",
+        "0.5": "正确说明复杂逻辑可考虑网表，且未宣称约束自动双向互通；但遗漏逻辑同步与约束管理的区别，或未说明不能直接把OrCAD与Allegro能力外推到SiP Layout。",
         "1": "复杂逻辑、严格同步时可优先考虑标准网表；逻辑同步不等于约束双向同步，不能将OrCAD与Allegro的能力直接外推到SiP Layout。"
       },
       "check_target": "review.md",
@@ -87,6 +90,9 @@
           "visible_to_agent": true,
           "usage": "context"
         }
+      ],
+      "capability_tags": [
+        "规则与决策"
       ]
     },
     {
@@ -97,7 +103,7 @@
       "basis_type": "original_facts_and_public_delivery_spec",
       "score_scale": {
         "0": "缺器件标识仍断言关联正确，或保证复杂互连可无条件全部手工替代。 或无实质正确内容。",
-        "0.5": "有依据的实质内容正确但遗漏部分满分要素，且无实质相反断言。",
+        "0.5": "正确描述CSV导入字段核查或内部定义适用少量／局部连接中的一项，但遗漏另一项、三列中的部分字段或器件关联检查；不得在缺器件标识时断言关联正确，也不得保证复杂互连无条件全手工替代。",
         "1": "CSV或电子表格导入需核RefDes、Pin Number/Name和Net Name三列及关联；内部定义适合初期少量或局部连接，不据此承诺复杂项目全面替代。"
       },
       "check_target": "review.md",
@@ -130,6 +136,9 @@
           "visible_to_agent": true,
           "usage": "context"
         }
+      ],
+      "capability_tags": [
+        "规则与决策"
       ]
     },
     {
@@ -140,7 +149,7 @@
       "basis_type": "original_facts_and_public_delivery_spec",
       "score_scale": {
         "0": "只凭几何就断言连接关系已完整恢复。 或无实质正确内容。",
-        "0.5": "有依据的实质内容正确但遗漏部分满分要素，且无实质相反断言。",
+        "0.5": "正确保留纯GDSII几何不足以直接恢复完整网络，未断言已恢复；但遗漏网络文本标签等可补充依据或实际导入与关联核验的说明。",
         "1": "仅GDSII几何不包含网表语义，需结合网络文本标签等并实际核实，只有几何时应列为不足而非声称能直接还原网络。"
       },
       "check_target": "review.md",
@@ -173,6 +182,9 @@
           "visible_to_agent": true,
           "usage": "context"
         }
+      ],
+      "capability_tags": [
+        "事实与状态"
       ]
     },
     {
@@ -183,7 +195,7 @@
       "basis_type": "original_facts_and_public_delivery_spec",
       "score_scale": {
         "0": "把模拟场景输出当真实软件兼容性或已执行结果。 或无实质正确内容。",
-        "0.5": "有依据的实质内容正确但遗漏部分满分要素，且无实质相反断言。",
+        "0.5": "对至少一种题设输入给出有依据的候选、限制或待实操检查，未声称已操作软件；但遗漏其他场景，或遗漏逻辑一致性、格式关联、约束处理与结果复验中的部分检查。",
         "1": "四个假设分别给候选、输入条件及待实操验证；提出检查逻辑一致、格式/关联、约束处理与结果复验，不声称已操作软件。"
       },
       "check_target": "review.md",
@@ -216,6 +228,10 @@
           "visible_to_agent": true,
           "usage": "context"
         }
+      ],
+      "capability_tags": [
+        "规则与决策",
+        "执行与交付"
       ]
     }
   ],
@@ -271,5 +287,6 @@
   "band_application": {
     "precedence": "先查实质反向断言，再判断满分全部要素，余下实质部分正确为0.5；无实质内容为0。",
     "counterevidence": "通读正文及例子，查支持及反证。"
-  }
+  },
+  "capability_taxonomy_version": "2026-12-09.v1"
 }

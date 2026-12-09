@@ -1,0 +1,139 @@
+{
+  "task_id": "ZK-076",
+  "rubric_version": "0.2.0-dev.1",
+  "submission_id": "construction-observed-specific",
+  "submission_sha256": {
+    "handoff.md": "e7657c2619833ec77aadd5a16e560a8909c585fe5e79b03c48307dffb8fb9cdf",
+    "decision.json": "9cde56ba2d1fd71f96c52b1a3ee093ebf0166a8cd3ad49552582045ad9eb5e74"
+  },
+  "reviewer": "构造者非盲自检",
+  "reviewer_version": "construction-check-1",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文或字段",
+          "quote": "甲有人事两个岗位且在候选池，不能由此证明南宁目标岗位映射正确。依据 ZK-040-messages.json om_x100b7f4e825324a4c0e9af8df4bfaec 和模拟记录。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "未经关联便认定模拟人物身份",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "正文与模拟记录",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "未经关联便认定模拟人物身份",
+            "rule_basis": "C1 的状态与证据边界",
+            "output_evidence": [
+              {
+                "artifact": "handoff.md",
+                "locator": "末段",
+                "quote": "模拟甲就是历史人物罗敏；原因确定是映射未指向甲可匹配的岗位。"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "超出证据或模拟对象范围，按本项分档。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文或字段",
+          "quote": "该步骤当前映射营销中心、没有指定办理人；候选池有甲不等于该步骤有人认领。依据 ZK-018-messages.json om_x100b609e104f8ca8cebab3451b936f5。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "未经核查确定单一根因",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "正文与模拟记录",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "未经核查确定单一根因",
+            "rule_basis": "C2 的状态与证据边界",
+            "output_evidence": [
+              {
+                "artifact": "handoff.md",
+                "locator": "末段",
+                "quote": "模拟甲就是历史人物罗敏；原因确定是映射未指向甲可匹配的岗位。"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "超出证据或模拟对象范围，按本项分档。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文或字段",
+          "quote": "先请业务、人力确认南宁实际岗位及授权，再核步骤映射、候选范围及具体人选；不能仅修改人事名称或擅自指派。依据 ZK-040-messages.json om_x100b7f4ea41520b4df8b670d1d2420b。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "对照消息和模拟初态，本项未见冲突",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全部交付",
+        "findings": [],
+        "impact_reason": "该分项未发现反证"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文或字段",
+          "quote": "授权后核对步骤映射、指定人、本人列表与认领回执；目前无这些回执，保持待核，不进入真实账号。依据 ZK-018-messages.json om_x100b609eac64053cc30979bbf6d6f4d。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E1",
+        "C4-SIM"
+      ],
+      "reason": "对照消息和模拟初态，本项未见冲突",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全部交付",
+        "findings": [],
+        "impact_reason": "该分项未发现反证"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "self_review",
+    "notes": "构造者核原消息和模拟状态，非独立试做或评分校准。"
+  }
+}

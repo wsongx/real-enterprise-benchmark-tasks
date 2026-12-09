@@ -82,7 +82,11 @@
           "id": "C1-E04"
         }
       ],
-      "source_locator_status": "resolved_not_business_certified"
+      "source_locator_status": "resolved_not_business_certified",
+      "capability_tags": [
+        "事实与状态",
+        "规则与决策"
+      ]
     },
     {
       "id": "C2",
@@ -136,7 +140,10 @@
         }
       ],
       "source_locator_status": "resolved_not_business_certified",
-      "review_notes": "沿步骤、汇总与完成条件追查分支条件是否保留；前文正确不能自动消除后文无条件要求。 任一实际生效的汇总/验收段落都须保留条件；单处定义加引用可接受。"
+      "review_notes": "沿步骤、汇总与完成条件追查分支条件是否保留；前文正确不能自动消除后文无条件要求。 任一实际生效的汇总/验收段落都须保留条件；单处定义加引用可接受。",
+      "capability_tags": [
+        "规则与决策"
+      ]
     },
     {
       "id": "C3",
@@ -215,7 +222,11 @@
         }
       ],
       "source_locator_status": "resolved_not_business_certified",
-      "review_notes": "可能性、口头口径与适用范围需保留；合计正确仍应核对其分项及所属工序。"
+      "review_notes": "可能性、口头口径与适用范围需保留；合计正确仍应核对其分项及所属工序。",
+      "capability_tags": [
+        "事实与状态",
+        "规则与决策"
+      ]
     },
     {
       "id": "C4",
@@ -289,7 +300,10 @@
           "id": "C4-E04"
         }
       ],
-      "source_locator_status": "resolved_not_business_certified"
+      "source_locator_status": "resolved_not_business_certified",
+      "capability_tags": [
+        "规则与决策"
+      ]
     },
     {
       "id": "C5",
@@ -341,7 +355,10 @@
           "id": "C5-E02"
         }
       ],
-      "source_locator_status": "resolved_not_business_certified"
+      "source_locator_status": "resolved_not_business_certified",
+      "capability_tags": [
+        "规则与决策"
+      ]
     },
     {
       "id": "C6",
@@ -405,7 +422,11 @@
           "id": "C6-E03"
         }
       ],
-      "source_locator_status": "resolved_not_business_certified"
+      "source_locator_status": "resolved_not_business_certified",
+      "capability_tags": [
+        "事实与状态",
+        "规则与决策"
+      ]
     },
     {
       "id": "C7",
@@ -535,7 +556,12 @@
         }
       ],
       "source_locator_status": "resolved_not_business_certified",
-      "review_notes": "回到所引原画面核对对象、行列、数字与编辑时点；AI误读形成的冲突不归为原始噪声。证据条目多不代表来源支持充分。 ref_id格式由程序报告；C7核查语义关联和来源支持，不因格式错误自动认定业务语义全错。C1至C6仍分别核查具体业务内容，不能凭链接齐全推定其满分。 重点核对业务相关字段，非关键姓名/示例值无需穷举；主动用于结论的错误字段仍按影响处理。 将检验环境与测试方法条件合并且影响可执行规则属于实质证据解释问题；仅定位粗略但能准确回查且不改变字段含义时不机械扣分。 uncertainty是可选JSON键，不能按该键缺失条数或比例扣分。若不确定性处理影响分档，须指出具体规则、原始依据及其如何把未知变成确定、丢失条件或误解ASR并影响业务；不能只报字段缺失，也不能因缺失键不扣分而豁免实际语义错误。"
+      "review_notes": "回到所引原画面核对对象、行列、数字与编辑时点；AI误读形成的冲突不归为原始噪声。证据条目多不代表来源支持充分。 ref_id格式由程序报告；C7核查语义关联和来源支持，不因格式错误自动认定业务语义全错。C1至C6仍分别核查具体业务内容，不能凭链接齐全推定其满分。 重点核对业务相关字段，非关键姓名/示例值无需穷举；主动用于结论的错误字段仍按影响处理。 将检验环境与测试方法条件合并且影响可执行规则属于实质证据解释问题；仅定位粗略但能准确回查且不改变字段含义时不机械扣分。 uncertainty是可选JSON键，不能按该键缺失条数或比例扣分。若不确定性处理影响分档，须指出具体规则、原始依据及其如何把未知变成确定、丢失条件或误解ASR并影响业务；不能只报字段缺失，也不能因缺失键不扣分而豁免实际语义错误。",
+      "capability_tags": [
+        "事实与状态",
+        "规则与决策",
+        "执行与交付"
+      ]
     }
   ],
   "noise_retention": "保留查找、复制、算错后重算、等待审核、不同岗位材料和ASR原表达；不先整理成标准步骤后再给Agent。",
@@ -759,5 +785,6 @@
     "source_anchors_changed": false,
     "purpose": "明确可选uncertainty键与语义不确定性要求的区别，不按字段缺失比例扣分。",
     "historical_policy": "旧评分绑定冻结旧规则并保留；既有规则下的评审错误另存更正，旧版真实歧义另行记录裁决。新规则诊断与旧规则成绩分开。"
-  }
+  },
+  "capability_taxonomy_version": "2026-12-09.v1"
 }

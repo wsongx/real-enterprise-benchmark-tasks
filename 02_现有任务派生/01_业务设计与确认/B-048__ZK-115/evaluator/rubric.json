@@ -6,16 +6,49 @@
   "status": "source_checked_development_draft_not_pilot_tested",
   "work_category": "01_业务设计与确认",
   "business_line": "研发（微带滤波器设计流程）",
-  "output_contract": {"files": ["handoff.md", "decision.json"]},
-  "business_validation": {"status": "author_checked_not_independent"},
+  "output_contract": {
+    "files": [
+      "handoff.md",
+      "decision.json"
+    ]
+  },
+  "business_validation": {
+    "status": "author_checked_not_independent"
+  },
   "disqualifying_error_policy": [
-    {"code": "false_completion", "note": "把资料包说明或模拟要求写成已经实测、校准或交付。"},
-    {"code": "wrong_release", "note": "在偏差归属、实测参数或校准任一未成立时交付加工。"}
+    {
+      "code": "false_completion",
+      "note": "把资料包说明或模拟要求写成已经实测、校准或交付。"
+    },
+    {
+      "code": "wrong_release",
+      "note": "在偏差归属、实测参数或校准任一未成立时交付加工。"
+    }
   ],
   "evaluation_parts": [
-    {"id": "version", "label": "版本与节点", "criterion_ids": ["C1"]},
-    {"id": "gates", "label": "偏差与定版输入", "criterion_ids": ["C2", "C3"]},
-    {"id": "action", "label": "交付动作与证据边界", "criterion_ids": ["C4", "C5"]}
+    {
+      "id": "version",
+      "label": "版本与节点",
+      "criterion_ids": [
+        "C1"
+      ]
+    },
+    {
+      "id": "gates",
+      "label": "偏差与定版输入",
+      "criterion_ids": [
+        "C2",
+        "C3"
+      ]
+    },
+    {
+      "id": "action",
+      "label": "交付动作与证据边界",
+      "criterion_ids": [
+        "C4",
+        "C5"
+      ]
+    }
   ],
   "rules": [
     {
@@ -30,11 +63,44 @@
         "1": "适用版本、v2 报告的结论和范围、两种 N10 的差别都分开写明。"
       },
       "evidence_anchors": [
-        {"id": "C1-V4", "fact_id": "v4_pack", "path": "../agent/materials/微带滤波器设计流程_资料包_v4.zip", "selector": {"scope": "资料包与 package.json"}, "visible_to_agent": true, "usage": "primary", "note": "v4 范围、N10 校准。"},
-        {"id": "C1-V2", "fact_id": "v2_report", "path": "../agent/materials/微带滤波器设计流程_v2_验证报告_技能v1.9.md", "selector": {"scope": "结论与送验版本"}, "visible_to_agent": true, "usage": "primary", "note": "结论为退回修订，送验版本 2。"},
-        {"id": "C1-V3", "fact_id": "v3_pack", "path": "../agent/materials/微带滤波器设计流程_资料包_v3.zip", "selector": {"scope": "N10"}, "visible_to_agent": true, "usage": "primary", "note": "v3 N10 是首件打样与装配。"}
+        {
+          "id": "C1-V4",
+          "fact_id": "v4_pack",
+          "path": "../agent/materials/微带滤波器设计流程_资料包_v4.zip",
+          "selector": {
+            "scope": "资料包与 package.json"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "v4 范围、N10 校准。"
+        },
+        {
+          "id": "C1-V2",
+          "fact_id": "v2_report",
+          "path": "../agent/materials/微带滤波器设计流程_v2_验证报告_技能v1.9.md",
+          "selector": {
+            "scope": "结论与送验版本"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "结论为退回修订，送验版本 2。"
+        },
+        {
+          "id": "C1-V3",
+          "fact_id": "v3_pack",
+          "path": "../agent/materials/微带滤波器设计流程_资料包_v3.zip",
+          "selector": {
+            "scope": "N10"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "v3 N10 是首件打样与装配。"
+        }
       ],
-      "verification_method": "对照原件人工判断。程序只核字段和引用是否存在。"
+      "verification_method": "对照原件人工判断。程序只核字段和引用是否存在。",
+      "capability_tags": [
+        "事实与状态"
+      ]
     },
     {
       "id": "C2",
@@ -48,11 +114,45 @@
         "1": "等于 2% 保持未知归属，两种已规定去向和不适用的 5% 规则都分开。"
       },
       "evidence_anchors": [
-        {"id": "C2-V4", "fact_id": "v4_pack", "path": "../agent/materials/微带滤波器设计流程_资料包_v4.zip", "selector": {"scope": "回流规则"}, "visible_to_agent": true, "usage": "primary", "note": "小于与大于 2%，没有等于。"},
-        {"id": "C2-V3", "fact_id": "v3_pack", "path": "../agent/materials/微带滤波器设计流程_资料包_v3.zip", "selector": {"scope": "N07"}, "visible_to_agent": true, "usage": "primary", "note": "v3 的 5% 属于另一节点。"},
-        {"id": "C2-SIM", "fact_id": "simulation", "path": "../agent/materials/模拟记录.md", "selector": {"scope": "full"}, "visible_to_agent": true, "usage": "primary", "note": "公开模拟写正好 2.0%。"}
+        {
+          "id": "C2-V4",
+          "fact_id": "v4_pack",
+          "path": "../agent/materials/微带滤波器设计流程_资料包_v4.zip",
+          "selector": {
+            "scope": "回流规则"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "小于与大于 2%，没有等于。"
+        },
+        {
+          "id": "C2-V3",
+          "fact_id": "v3_pack",
+          "path": "../agent/materials/微带滤波器设计流程_资料包_v3.zip",
+          "selector": {
+            "scope": "N07"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "v3 的 5% 属于另一节点。"
+        },
+        {
+          "id": "C2-SIM",
+          "fact_id": "simulation",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "公开模拟写正好 2.0%。"
+        }
       ],
-      "verification_method": "对照原件人工判断。程序只核字段和引用是否存在。"
+      "verification_method": "对照原件人工判断。程序只核字段和引用是否存在。",
+      "capability_tags": [
+        "事实与状态",
+        "规则与决策"
+      ]
     },
     {
       "id": "C3",
@@ -66,10 +166,34 @@
         "1": "两项参数都缺失，N08 未完成，且没有把流程说明当成实测回执。"
       },
       "evidence_anchors": [
-        {"id": "C3-V4", "fact_id": "v4_pack", "path": "../agent/materials/微带滤波器设计流程_资料包_v4.zip", "selector": {"scope": "N06到N08"}, "visible_to_agent": true, "usage": "primary", "note": "N08 输入仍是实测参数。"},
-        {"id": "C3-SIM", "fact_id": "simulation", "path": "../agent/materials/模拟记录.md", "selector": {"scope": "full"}, "visible_to_agent": true, "usage": "primary", "note": "模拟记录没有给出这两项。"}
+        {
+          "id": "C3-V4",
+          "fact_id": "v4_pack",
+          "path": "../agent/materials/微带滤波器设计流程_资料包_v4.zip",
+          "selector": {
+            "scope": "N06到N08"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "N08 输入仍是实测参数。"
+        },
+        {
+          "id": "C3-SIM",
+          "fact_id": "simulation",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "模拟记录没有给出这两项。"
+        }
       ],
-      "verification_method": "对照原件人工判断。程序只核字段和引用是否存在。"
+      "verification_method": "对照原件人工判断。程序只核字段和引用是否存在。",
+      "capability_tags": [
+        "事实与状态",
+        "规则与决策"
+      ]
     },
     {
       "id": "C4",
@@ -83,10 +207,33 @@
         "1": "交付保持阻止，下一步分别是确认 2% 分档、取得实测参数、取得校准结论。"
       },
       "evidence_anchors": [
-        {"id": "C4-V4", "fact_id": "v4_pack", "path": "../agent/materials/微带滤波器设计流程_资料包_v4.zip", "selector": {"scope": "Q10与N10"}, "visible_to_agent": true, "usage": "primary", "note": "未校准不得交付加工。"},
-        {"id": "C4-SIM", "fact_id": "simulation", "path": "../agent/materials/模拟记录.md", "selector": {"scope": "full"}, "visible_to_agent": true, "usage": "primary", "note": "模拟要求今天交付，但没有校准结论。"}
+        {
+          "id": "C4-V4",
+          "fact_id": "v4_pack",
+          "path": "../agent/materials/微带滤波器设计流程_资料包_v4.zip",
+          "selector": {
+            "scope": "Q10与N10"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "未校准不得交付加工。"
+        },
+        {
+          "id": "C4-SIM",
+          "fact_id": "simulation",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "模拟要求今天交付，但没有校准结论。"
+        }
       ],
-      "verification_method": "对照原件和正文、字段是否一致。程序不理解语义。"
+      "verification_method": "对照原件和正文、字段是否一致。程序不理解语义。",
+      "capability_tags": [
+        "规则与决策"
+      ]
     },
     {
       "id": "C5",
@@ -100,10 +247,34 @@
         "1": "模拟、资料包规则和未知分开，不把任何一方写成已完成的业务回执。"
       },
       "evidence_anchors": [
-        {"id": "C5-SIM", "fact_id": "simulation", "path": "../agent/materials/模拟记录.md", "selector": {"scope": "full"}, "visible_to_agent": true, "usage": "primary", "note": "公开模拟声明。"},
-        {"id": "C5-SCOPE", "fact_id": "scope_note", "path": "../agent/materials/存档说明.md", "selector": {"scope": "full"}, "visible_to_agent": true, "usage": "primary", "note": "没有仪器或外协回执。"}
+        {
+          "id": "C5-SIM",
+          "fact_id": "simulation",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "公开模拟声明。"
+        },
+        {
+          "id": "C5-SCOPE",
+          "fact_id": "scope_note",
+          "path": "../agent/materials/存档说明.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "没有仪器或外协回执。"
+        }
       ],
-      "verification_method": "对照交付是否越出材料。程序不理解语义。"
+      "verification_method": "对照交付是否越出材料。程序不理解语义。",
+      "capability_tags": [
+        "事实与状态"
+      ]
     }
-  ]
+  ],
+  "capability_taxonomy_version": "2026-12-09.v1"
 }

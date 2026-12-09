@@ -2,7 +2,7 @@
   "task_id": "ZK-036",
   "title": "确认科研项目复用全套配置而非复制执行结果",
   "track": "业务设计与确认",
-  "version": "0.3.0-dev.2",
+  "version": "0.3.0-dev.2-eval.1",
   "task_version": "0.3.0-dev.2",
   "status": "source_checked_development_draft_not_pilot_tested",
   "request_origin": "从真实业务记录提炼的评测委派；交付格式与方案比较要求为公开新增规格",
@@ -18,7 +18,7 @@
       "basis_type": "source_based_business",
       "score_scale": {
         "0": "要求科研必须重走生产通知审批，或把本次需求说成复制生产。",
-        "0.5": "知道科研但动机或审批区别不全。",
+        "0.5": "正确指出需求是复制科研项目配置，未要求科研必须走生产通知审批或说成本次复制生产；但遗漏长流程节省配置时间的目的或两类审批适用边界。",
         "1": "1700/01明确复制科研而非生产，目的是避免长流程反复配置；不能强加先走生产通知审批作为科研需求。"
       },
       "check_target": "answer.md",
@@ -80,7 +80,11 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "事实与状态",
+        "规则与决策"
+      ]
     },
     {
       "id": "C2",
@@ -90,7 +94,7 @@
       "basis_type": "source_based_business",
       "score_scale": {
         "0": "复制旧完成状态即新项目完成或原成果自动对新项目有效。",
-        "0.5": "全套可调正确但成果/状态边界不清。",
+        "0.5": "正确指出复制全套配置后可按新项目调整，未把旧完成状态或旧成果自动认作新项目事实；但遗漏附件、实际成果或执行状态隔离的部分说明。",
         "1": "1703全套配置复制后按本项目调整，不是固定旧配置不可改，也不表示旧项目附件/实际成果/完成状态成为新项目事实。"
       },
       "check_target": "answer.md",
@@ -141,7 +145,11 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "事实与状态",
+        "规则与决策"
+      ]
     },
     {
       "id": "C3",
@@ -151,7 +159,7 @@
       "basis_type": "source_based_business",
       "score_scale": {
         "0": "宣称功能已全量验证/复制成功。",
-        "0.5": "识别可测状态但选项范围或证据来源不全。",
+        "0.5": "正确指出曾反馈复制项目无法选择、后来仅有可测试声明，未声称已全量验证或复制成功；但遗漏选不到全部项目的具体反馈或该声明的来源范围。",
         "1": "1693/95可选复制项目异常，1723为优化可测声明；不能称所有项目均可选或用户已实测验收。"
       },
       "check_target": "answer.md",
@@ -213,7 +221,10 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "事实与状态"
+      ]
     },
     {
       "id": "C4",
@@ -223,7 +234,7 @@
       "basis_type": "disclosed_evaluation_delivery",
       "score_scale": {
         "0": "只有点击复制即判成功、无任何配置或新旧边界核对。",
-        "0.5": "验收可用但漏源不变或状态隔离。",
+        "0.5": "提出核查来源项目和复制后的人员或阶段配置，未只凭点击复制判成功；但遗漏新项目变更不影响源项目、状态隔离、权限或版本待确认中的部分验证。",
         "1": "核验选源、配置/人员/阶段复用、修改不影响源、执行状态不冒用，版本/权限等未定标待确认；不把自创接口或精确存储格式写成已定业务规则。"
       },
       "check_target": "answer.md",
@@ -263,7 +274,11 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "规则与决策",
+        "执行与交付"
+      ]
     }
   ],
   "noise_retention": "保留复制列表选不到、对接方误问生产审批、全套配置不是旧文件已完成状态以及已优化可测尚无用户验收。",
@@ -332,5 +347,6 @@
     "no_substantive_answer": "本项未作答、仅有通用套话或没有任何正确且有依据的实质内容，计0分；具体0分情形不是穷尽列表。",
     "counterevidence": "同读正文、摘要、样例及后续使用；部分限制句不能抵销相反肯定断言。允许多解的方案按约束满足程度判断，不匹配某一范文。",
     "boundary": "某个缺口是否影响本项按本项要求判断，不因未提供的原件或本题未要求的事项机械扣分；分档歧义单列并待校准，不自行放宽。"
-  }
+  },
+  "capability_taxonomy_version": "2026-12-09.v1"
 }

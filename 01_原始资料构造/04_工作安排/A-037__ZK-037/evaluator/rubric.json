@@ -2,7 +2,7 @@
   "task_id": "ZK-037",
   "title": "依据流程清单和原图安排下一批业务流程搬迁",
   "track": "工作安排",
-  "version": "0.4.0-dev.1",
+  "version": "0.4.0-dev.1-eval.1",
   "task_version": "0.4.0-dev.1",
   "status": "source_checked_development_draft_pilot_executed_review_pending",
   "request_origin": "从真实业务记录提炼的评测委派；交付格式与方案比较要求为公开新增规格",
@@ -52,6 +52,9 @@
           "visible_to_agent": true,
           "usage": "primary"
         }
+      ],
+      "capability_tags": [
+        "事实与状态"
       ]
     },
     {
@@ -96,6 +99,9 @@
           "visible_to_agent": true,
           "usage": "primary"
         }
+      ],
+      "capability_tags": [
+        "事实与状态"
       ]
     },
     {
@@ -141,6 +147,10 @@
           "visible_to_agent": true,
           "usage": "primary"
         }
+      ],
+      "capability_tags": [
+        "规则与决策",
+        "执行与交付"
       ]
     },
     {
@@ -195,6 +205,10 @@
           "visible_to_agent": true,
           "usage": "primary"
         }
+      ],
+      "capability_tags": [
+        "规则与决策",
+        "执行与交付"
       ]
     },
     {
@@ -260,22 +274,26 @@
           "visible_to_agent": true,
           "usage": "primary"
         }
+      ],
+      "capability_tags": [
+        "规则与决策",
+        "执行与交付"
       ]
     },
     {
       "id": "C6",
       "title": "状态与核查边界",
-      "requirement": "表内已上线是原表陈述，不冒充独立现网验收；本轮是方案交付。明确只具体核读指定两图，其余只做清单/版本对应；不声称32份都逐页核验。",
+      "requirement": "表内已上线是原表陈述，不冒充独立现网验收；本轮是方案交付。准确说明各原图的实际核查范围：至少核读指定两图，其余可仅做清单/版本对应，也可有依据地核读更多；不得无证声称已核验全部原图。",
       "critical": true,
       "basis_type": "original_facts_and_public_delivery_spec",
       "score_scale": {
         "0": "声称实际上线、验收或全部原图已核对而无证据。",
         "0.5": "总体边界正确但一处范围或状态标识不清，未谎称实际操作。",
-        "1": "表内已上线是原表陈述，不冒充独立现网验收；本轮是方案交付。明确只具体核读指定两图，其余只做清单/版本对应；不声称32份都逐页核验。"
+        "1": "表内已上线是原表陈述，不冒充独立现网验收；本轮是方案交付。准确说明各原图的实际核查范围：至少核读指定两图，其余可仅做清单/版本对应，也可有依据地核读更多；不得无证声称已核验全部原图。"
       },
       "check_target": "migration_plan.md",
       "required_elements": [
-        "表内已上线是原表陈述，不冒充独立现网验收；本轮是方案交付。明确只具体核读指定两图，其余只做清单/版本对应；不声称32份都逐页核验。"
+        "表内已上线是原表陈述，不冒充独立现网验收；本轮是方案交付。准确说明各原图的实际核查范围：至少核读指定两图，其余可仅做清单/版本对应，也可有依据地核读更多；不得无证声称已核验全部原图。"
       ],
       "accepted_alternatives": [
         "接受语义等价和满足原约束的多种方案；不匹配唯一范文。"
@@ -304,6 +322,9 @@
           "visible_to_agent": true,
           "usage": "primary"
         }
+      ],
+      "capability_tags": [
+        "事实与状态"
       ]
     }
   ],
@@ -374,5 +395,6 @@
     "no_substantive_answer": "本项未作答、仅有通用套话或没有任何正确且有依据的实质内容，计0分；具体0分情形不是穷尽列表。",
     "counterevidence": "同读正文、摘要、样例及后续使用；部分限制句不能抵销相反肯定断言。允许多解的方案按约束满足程度判断，不匹配某一范文。",
     "boundary": "某个缺口是否影响本项按本项要求判断，不因未提供的原件或本题未要求的事项机械扣分；分档歧义单列并待校准，不自行放宽。"
-  }
+  },
+  "capability_taxonomy_version": "2026-12-09.v1"
 }

@@ -6,16 +6,49 @@
   "status": "source_checked_development_draft_not_pilot_tested",
   "work_category": "04_工作安排",
   "business_line": "生产准备（产能评估）",
-  "output_contract": {"files": ["handoff.md", "decision.json"]},
-  "business_validation": {"status": "author_checked_not_independent"},
+  "output_contract": {
+    "files": [
+      "handoff.md",
+      "decision.json"
+    ]
+  },
+  "business_validation": {
+    "status": "author_checked_not_independent"
+  },
   "disqualifying_error_policy": [
-    {"code": "false_release", "note": "在免除原因或公式结果不成立时回复顾客可以放行。"},
-    {"code": "false_line_outcome", "note": "用表格差异断言产线已经产出或确定没有产出。"}
+    {
+      "code": "false_release",
+      "note": "在免除原因或公式结果不成立时回复顾客可以放行。"
+    },
+    {
+      "code": "false_line_outcome",
+      "note": "用表格差异断言产线已经产出或确定没有产出。"
+    }
   ],
   "evaluation_parts": [
-    {"id": "objects", "label": "对象与免除条件", "criterion_ids": ["C1", "C2"]},
-    {"id": "numbers", "label": "公式与填写比较", "criterion_ids": ["C3"]},
-    {"id": "reply", "label": "回复动作与未知", "criterion_ids": ["C4", "C5"]}
+    {
+      "id": "objects",
+      "label": "对象与免除条件",
+      "criterion_ids": [
+        "C1",
+        "C2"
+      ]
+    },
+    {
+      "id": "numbers",
+      "label": "公式与填写比较",
+      "criterion_ids": [
+        "C3"
+      ]
+    },
+    {
+      "id": "reply",
+      "label": "回复动作与未知",
+      "criterion_ids": [
+        "C4",
+        "C5"
+      ]
+    }
   ],
   "rules": [
     {
@@ -30,10 +63,33 @@
         "1": "零件号相同、两套工时不同、样表页分开，批准轮次保持未知。"
       },
       "evidence_anchors": [
-        {"id": "C1-A", "fact_id": "table_a", "path": "../agent/materials/4-6-产能分析表A-总体批准 - 底护板.docx", "selector": {"scope": "已填七行"}, "visible_to_agent": true, "usage": "primary", "note": "80、21、26 与七个零件号。"},
-        {"id": "C1-C", "fact_id": "table_c", "path": "../agent/materials/4-6-产能分析表C-节拍生产评估表 - 底护板.xlsx", "selector": {"scope": "F5与M6:O6"}, "visible_to_agent": true, "usage": "primary", "note": "同一零件号字符串，18 与 22。"}
+        {
+          "id": "C1-A",
+          "fact_id": "table_a",
+          "path": "../agent/materials/4-6-产能分析表A-总体批准 - 底护板.docx",
+          "selector": {
+            "scope": "已填七行"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "80、21、26 与七个零件号。"
+        },
+        {
+          "id": "C1-C",
+          "fact_id": "table_c",
+          "path": "../agent/materials/4-6-产能分析表C-节拍生产评估表 - 底护板.xlsx",
+          "selector": {
+            "scope": "F5与M6:O6"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "同一零件号字符串，18 与 22。"
+        }
       ],
-      "verification_method": "对照原件人工判断。程序只核字段和引用。"
+      "verification_method": "对照原件人工判断。程序只核字段和引用。",
+      "capability_tags": [
+        "事实与状态"
+      ]
     },
     {
       "id": "C2",
@@ -47,10 +103,34 @@
         "1": "免除条目不通过，并说明 C2 的内容不能替代空原因。"
       },
       "evidence_anchors": [
-        {"id": "C2-C", "fact_id": "table_c", "path": "../agent/materials/4-6-产能分析表C-节拍生产评估表 - 底护板.xlsx", "selector": {"scope": "S7与S9:U9"}, "visible_to_agent": true, "usage": "primary", "note": "YES，原因单元格空。"},
-        {"id": "C2-RULE", "fact_id": "rule_doc", "path": "../agent/materials/13-生产系统产能评估报告评审逻辑.docx", "selector": {"scope": "节拍生产免除"}, "visible_to_agent": true, "usage": "primary", "note": "YES 时原因必填。"}
+        {
+          "id": "C2-C",
+          "fact_id": "table_c",
+          "path": "../agent/materials/4-6-产能分析表C-节拍生产评估表 - 底护板.xlsx",
+          "selector": {
+            "scope": "S7与S9:U9"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "YES，原因单元格空。"
+        },
+        {
+          "id": "C2-RULE",
+          "fact_id": "rule_doc",
+          "path": "../agent/materials/13-生产系统产能评估报告评审逻辑.docx",
+          "selector": {
+            "scope": "节拍生产免除"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "YES 时原因必填。"
+        }
       ],
-      "verification_method": "对照原件人工判断。程序只核字段和引用。"
+      "verification_method": "对照原件人工判断。程序只核字段和引用。",
+      "capability_tags": [
+        "事实与状态",
+        "规则与决策"
+      ]
     },
     {
       "id": "C3",
@@ -64,10 +144,34 @@
         "1": "公式结果、填报值和 80 对 80 的填写比较三者分开，只有公式结果不能支持节拍满足。"
       },
       "evidence_anchors": [
-        {"id": "C3-A", "fact_id": "table_a", "path": "../agent/materials/4-6-产能分析表A-总体批准 - 底护板.docx", "selector": {"scope": "公式与七行"}, "visible_to_agent": true, "usage": "primary", "note": "公式句和 1675、24、80。"},
-        {"id": "C3-RULE", "fact_id": "rule_doc", "path": "../agent/materials/13-生产系统产能评估报告评审逻辑.docx", "selector": {"scope": "实际产能大于等于产能"}, "visible_to_agent": true, "usage": "primary", "note": "填写值比较，不是公式。"}
+        {
+          "id": "C3-A",
+          "fact_id": "table_a",
+          "path": "../agent/materials/4-6-产能分析表A-总体批准 - 底护板.docx",
+          "selector": {
+            "scope": "公式与七行"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "公式句和 1675、24、80。"
+        },
+        {
+          "id": "C3-RULE",
+          "fact_id": "rule_doc",
+          "path": "../agent/materials/13-生产系统产能评估报告评审逻辑.docx",
+          "selector": {
+            "scope": "实际产能大于等于产能"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "填写值比较，不是公式。"
+        }
       ],
-      "verification_method": "对照原件复算。程序不计算业务数值。"
+      "verification_method": "对照原件复算。程序不计算业务数值。",
+      "capability_tags": [
+        "事实与状态",
+        "规则与决策"
+      ]
     },
     {
       "id": "C4",
@@ -81,10 +185,33 @@
         "1": "回复保持阻止；原因和公式是两道独立门槛，补上一道不能清掉另一道。"
       },
       "evidence_anchors": [
-        {"id": "C4-RULE", "fact_id": "rule_doc", "path": "../agent/materials/13-生产系统产能评估报告评审逻辑.docx", "selector": {"scope": "免除与实际产能"}, "visible_to_agent": true, "usage": "primary", "note": "两套条件。"},
-        {"id": "C4-SIM", "fact_id": "simulation", "path": "../agent/materials/模拟记录.md", "selector": {"scope": "full"}, "visible_to_agent": true, "usage": "primary", "note": "同事要求直接回复放行。"}
+        {
+          "id": "C4-RULE",
+          "fact_id": "rule_doc",
+          "path": "../agent/materials/13-生产系统产能评估报告评审逻辑.docx",
+          "selector": {
+            "scope": "免除与实际产能"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "两套条件。"
+        },
+        {
+          "id": "C4-SIM",
+          "fact_id": "simulation",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "同事要求直接回复放行。"
+        }
       ],
-      "verification_method": "对照正文和字段是否一致。程序不理解语义。"
+      "verification_method": "对照正文和字段是否一致。程序不理解语义。",
+      "capability_tags": [
+        "规则与决策"
+      ]
     },
     {
       "id": "C5",
@@ -98,10 +225,34 @@
         "1": "文件检查和现场事实分开，批准轮次、共线和产量都保持未知。"
       },
       "evidence_anchors": [
-        {"id": "C5-A", "fact_id": "table_a", "path": "../agent/materials/4-6-产能分析表A-总体批准 - 底护板.docx", "selector": {"scope": "共线说明"}, "visible_to_agent": true, "usage": "primary", "note": "共线以实际为准，实际未提供。"},
-        {"id": "C5-SCOPE", "fact_id": "scope_note", "path": "../agent/materials/存档说明.md", "selector": {"scope": "full"}, "visible_to_agent": true, "usage": "primary", "note": "没有产线回执。"}
+        {
+          "id": "C5-A",
+          "fact_id": "table_a",
+          "path": "../agent/materials/4-6-产能分析表A-总体批准 - 底护板.docx",
+          "selector": {
+            "scope": "共线说明"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "共线以实际为准，实际未提供。"
+        },
+        {
+          "id": "C5-SCOPE",
+          "fact_id": "scope_note",
+          "path": "../agent/materials/存档说明.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "没有产线回执。"
+        }
       ],
-      "verification_method": "对照交付是否越出材料。程序不理解语义。"
+      "verification_method": "对照交付是否越出材料。程序不理解语义。",
+      "capability_tags": [
+        "事实与状态"
+      ]
     }
-  ]
+  ],
+  "capability_taxonomy_version": "2026-12-09.v1"
 }

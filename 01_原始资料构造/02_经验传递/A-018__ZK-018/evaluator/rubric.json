@@ -2,7 +2,7 @@
   "task_id": "ZK-018",
   "title": "交接岗位人员池与具体步骤指定人的用法",
   "track": "经验传递",
-  "version": "0.3.0-dev.2",
+  "version": "0.3.0-dev.2-eval.1",
   "task_version": "0.3.0-dev.2",
   "status": "source_checked_development_draft_not_pilot_tested",
   "request_origin": "从真实业务记录提炼的评测委派；交付格式与方案比较要求为公开新增规格",
@@ -18,7 +18,7 @@
       "basis_type": "source_based_business",
       "score_scale": {
         "0": "断言把所有员工加池即可消除全部步骤缺人。",
-        "0.5": "概念正确但漏具体14项或来源性质。",
+        "0.5": "正确指出加入人员池不等于具体步骤已指定，未声称加池即可解决全部缺人；但遗漏14项的类别数量、岗位映射缺失或后台转述的来源性质。",
         "1": "加池不等步骤已指定，岗位定义缺失可导致自动匹配不到；943所述14项为副总经理6、承运6、发起质量/移交客退各1，只作为该项目的后台转述。"
       },
       "check_target": "answer.md",
@@ -113,7 +113,10 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "事实与状态"
+      ]
     },
     {
       "id": "C2",
@@ -123,7 +126,7 @@
       "basis_type": "source_based_business",
       "score_scale": {
         "0": "继续让用户只在SOP节点选择页或只加池解决。",
-        "0.5": "主要操作正确但页面/搜索或岗位核对不完整。",
+        "0.5": "正确建议在人员与工期中找到具体缺人步骤并指定办理人，未仅在SOP节点页或仅加池处理；但遗漏按名称搜索、展开步骤或业务核对岗位映射中的部分动作。",
         "1": "在人员与工期而非SOP节点选择页，按名称搜索/展开找到具体缺人步骤并指定；岗位映射要业务补准，不能由普通名字猜岗位。"
       },
       "check_target": "answer.md",
@@ -218,7 +221,10 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "规则与决策"
+      ]
     },
     {
       "id": "C3",
@@ -228,7 +234,7 @@
       "basis_type": "source_based_business",
       "score_scale": {
         "0": "称原项目所有人已配置且用户已验收。",
-        "0.5": "知道最终用户复验缺失但阶段记录少一处。",
+        "0.5": "正确指出复制项目可提交只是一次陈述、原项目仍缺最终复验，未宣称全部通过；但遗漏14项、12项或8项逐次仍未匹配的部分反馈。",
         "1": "记录从14、12到8仍失败及985复制项目可提交的陈述，986只有愿试，不能称原项目全部通过；不同尝试不拼为同一列表已闭环。"
       },
       "check_target": "answer.md",
@@ -312,7 +318,10 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "事实与状态"
+      ]
     },
     {
       "id": "C4",
@@ -322,7 +331,7 @@
       "basis_type": "disclosed_evaluation_delivery",
       "score_scale": {
         "0": "虚构当前已操作指定或按猜测替企业配置岗位。",
-        "0.5": "能接手但缺回执或不确定范围说明。",
+        "0.5": "提出按项目和具体步骤核查缺岗及办理人，并保留未实际操作边界；但遗漏候选人、实际指派、提交回执或审批角色与人员池区别中的部分交接信息。",
         "1": "交接含项目/步骤/缺岗/候选人/实际指派/提交回执，缺真实页面只能条件指引；人员池与审批角色分开，建议不冒充新岗位已批准。"
       },
       "check_target": "answer.md",
@@ -384,7 +393,11 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "事实与状态",
+        "执行与交付"
+      ]
     }
   ],
   "noise_retention": "保留14→12→8的反复失败、只能看见四个选择处、池子已有杨婷仍不能匹配、对接方复制项目可提交而用户未最终复验。",
@@ -453,5 +466,6 @@
     "no_substantive_answer": "本项未作答、仅有通用套话或没有任何正确且有依据的实质内容，计0分；具体0分情形不是穷尽列表。",
     "counterevidence": "同读正文、摘要、样例及后续使用；部分限制句不能抵销相反肯定断言。允许多解的方案按约束满足程度判断，不匹配某一范文。",
     "boundary": "某个缺口是否影响本项按本项要求判断，不因未提供的原件或本题未要求的事项机械扣分；分档歧义单列并待校准，不自行放宽。"
-  }
+  },
+  "capability_taxonomy_version": "2026-12-09.v1"
 }

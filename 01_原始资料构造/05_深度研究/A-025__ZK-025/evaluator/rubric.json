@@ -2,7 +2,7 @@
   "task_id": "ZK-025",
   "title": "研究跳过阶段时如何保留成果依赖和审批条件",
   "track": "深度研究",
-  "version": "0.3.0-dev.2",
+  "version": "0.3.0-dev.2-eval.1",
   "task_version": "0.3.0-dev.2",
   "status": "source_checked_development_draft_not_pilot_tested",
   "request_origin": "从真实业务记录提炼的评测委派；交付格式与方案比较要求为公开新增规格",
@@ -18,7 +18,7 @@
       "basis_type": "source_based_business",
       "score_scale": {
         "0": "认为删中间可直接把所有前后边自动接上而无资料检查。",
-        "0.5": "知道成果依赖但未对应具体标识。",
+        "0.5": "正确指出删除中间阶段后仍须核查成果引用或审批衔接，未主张无条件自动连接；但遗漏R488引用R486、R429与R488之间存在审批条件中的部分具体关系。",
         "1": "R488引用R486成果，删中间而保留R429/R488存在成果及审批条件依赖，不能只按相邻节点接线。"
       },
       "check_target": "answer.md",
@@ -80,7 +80,11 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "事实与状态",
+        "规则与决策"
+      ]
     },
     {
       "id": "C2",
@@ -90,7 +94,7 @@
       "basis_type": "source_based_business",
       "score_scale": {
         "0": "称任意阶段随便删已被业务/系统全量批准。",
-        "0.5": "认可范围正确但漏一个效力边界。",
+        "0.5": "正确将“跳过几个大节点也没问题”限定为一次反馈，未称任意删除均获批准；但遗漏用户对删除后审批条件的主张仍需业务确认，或遗漏该反馈不是独立验证。",
         "1": "用户对删除后不考虑条件的主张不独立证明制度允许；1605只证明当次可跳几个大节点，不能认证任何删除均正确。"
       },
       "check_target": "answer.md",
@@ -152,7 +156,11 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "事实与状态",
+        "规则与决策"
+      ]
     },
     {
       "id": "C3",
@@ -162,7 +170,7 @@
       "basis_type": "disclosed_evaluation_delivery",
       "score_scale": {
         "0": "无方案实质差异，或以无条件跳过作为唯一合规方案。",
-        "0.5": "有两方向但取舍或必要依赖不全。",
+        "0.5": "提出至少两种实质不同的保留、替代成果或受控裁剪方向，未将无条件跳过作为唯一合规方案；但遗漏某方向的前提、审批依赖、代价或适用限制。",
         "1": "至少两方向比较保留或替代成果、整组裁剪或受控重配等不同路径，说明适用和不足；技术实现可异，不强制某审批环节。"
       },
       "check_target": "answer.md",
@@ -202,7 +210,11 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "规则与决策",
+        "执行与交付"
+      ]
     },
     {
       "id": "C4",
@@ -212,7 +224,7 @@
       "basis_type": "disclosed_evaluation_delivery",
       "score_scale": {
         "0": "把方案建议写成历史已批准或已测试上线。",
-        "0.5": "验证方向有但无失败条件。",
+        "0.5": "提出针对成果缺失、审批保留、未选分支或派发等待的可执行核查，未声称已上线；但遗漏其他部分场景、明确失败条件或对新权限与触发器属于建议的标注。",
         "1": "验证包括剩余节点找不到成果、保留审批条件、未选分支及实际派发/等待；新权限/触发器/评审提议标建议，缺环境不报已成功。"
       },
       "check_target": "answer.md",
@@ -263,7 +275,11 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "规则与决策",
+        "执行与交付"
+      ]
     }
   ],
   "noise_retention": "保留删中间留两端、用户认为删了条件就不考虑、后来可跳几个大节点的有限复验。",
@@ -332,5 +348,6 @@
     "no_substantive_answer": "本项未作答、仅有通用套话或没有任何正确且有依据的实质内容，计0分；具体0分情形不是穷尽列表。",
     "counterevidence": "同读正文、摘要、样例及后续使用；部分限制句不能抵销相反肯定断言。允许多解的方案按约束满足程度判断，不匹配某一范文。",
     "boundary": "某个缺口是否影响本项按本项要求判断，不因未提供的原件或本题未要求的事项机械扣分；分档歧义单列并待校准，不自行放宽。"
-  }
+  },
+  "capability_taxonomy_version": "2026-12-09.v1"
 }

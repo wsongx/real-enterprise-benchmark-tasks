@@ -2,7 +2,7 @@
   "task_id": "ZK-012",
   "title": "交接失效分析计划与报告的选取和导出规则",
   "track": "经验传递",
-  "version": "0.3.0-dev.1-eval.1",
+  "version": "0.3.0-dev.1-eval.2",
   "task_version": "0.3.0-dev.1",
   "status": "source_checked_development_draft_not_pilot_tested",
   "request_origin": "从真实业务记录提炼的评测委派；交付格式与方案比较要求为公开新增规格",
@@ -18,7 +18,7 @@
       "basis_type": "source_based_business",
       "score_scale": {
         "0": "把全流程所有附件设成此次必交或漏掉计划/报告之一。",
-        "0.5": "两类资料正确但适用业务边界不完整。",
+        "0.5": "正确识别需分别导出失效分析计划和报告，未把所有流程附件设为必交；但遗漏失效分析与失效分析加退换货的适用范围，或未说明其他环节需求未确认。",
         "1": "针对失效分析及失效分析加退换货，区分分析计划和分析报告，不替其他未经手环节定义全部导出需求。"
       },
       "check_target": "handover.md",
@@ -58,7 +58,10 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "事实与状态"
+      ]
     },
     {
       "id": "C2",
@@ -68,7 +71,7 @@
       "basis_type": "source_based_business",
       "score_scale": {
         "0": "只认质量经理必须重新上传或直接绕过审核用项目组稿。",
-        "0.5": "两分支方向对但漏无改时需要审核意见支持。",
+        "0.5": "正确说明审核修改并上传时使用修改版，以及无修改可用项目组原报告的分支，未绕过审核；但遗漏无修改时须依据质量经理的批复意见确认可用。",
         "1": "质量经理修改上传时用审核后报告；无修改且批复明确可用项目组报告时取项目组原报告，不能无条件总选最后附件。"
       },
       "check_target": "handover.md",
@@ -97,7 +100,10 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "规则与决策"
+      ]
     },
     {
       "id": "C3",
@@ -107,7 +113,7 @@
       "basis_type": "source_based_business",
       "score_scale": {
         "0": "位置颠倒或把48小时泛化为所有文件下载的统一期限。",
-        "0.5": "两文件对应步骤基本正确但一个定位粗或范围未限。",
+        "0.5": "正确将计划或报告对应到各自反馈步骤，未颠倒两者或将48小时泛化为所有下载期限；但遗漏另一文件的具体步骤定位或48小时属于工作计划步骤的范围说明。",
         "1": "计划在48小时内向用户反馈分析工作计划步骤，报告在向用户反馈分析结果步骤；48小时是该业务步骤名称/要求，不是本评测预算或所有下载期限。"
       },
       "check_target": "handover.md",
@@ -147,7 +153,10 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "规则与决策"
+      ]
     },
     {
       "id": "C4",
@@ -157,7 +166,7 @@
       "basis_type": "source_based_business",
       "score_scale": {
         "0": "称已确认上线/已成功导出，或擅定必须PDF/必须重排格式。",
-        "0.5": "格式及功能区别正确但上线未知交代不全。",
+        "0.5": "正确区分已有全步骤导出与拟新增的单文件导出，未宣称按钮已上线；但遗漏项目组原上传格式无特殊要求、两个按钮已获用户同意或上线实测未知的部分说明。",
         "1": "全步骤导出是已有不同用途功能；新增两按钮及原上传格式无特殊要求已获用户同意，但记录未提供后续上线实测；不因业务同意就称按钮可用。"
       },
       "check_target": "handover.md",
@@ -230,7 +239,10 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "事实与状态"
+      ]
     },
     {
       "id": "C5",
@@ -240,7 +252,7 @@
       "basis_type": "disclosed_evaluation_delivery",
       "score_scale": {
         "0": "捏造已有报告内容、下载产物或真实测试。",
-        "0.5": "业务规则正确但指引/验证不能直接用于接手。",
+        "0.5": "针对计划和报告提出有实质内容的资料选择或验证，未捏造文件、下载或实测；但遗漏修改／无修改分支之一的复核、可回查来源，或未列明实际文件与页面缺失对交接的影响。",
         "1": "步骤、条件、来源和缺口可定位；验证含修改/未修改的审核条件与文件对应关系，实际文件缺失不强行指定某哈希版本。"
       },
       "check_target": "handover.md",
@@ -291,7 +303,12 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "事实与状态",
+        "规则与决策",
+        "执行与交付"
+      ]
     }
   ],
   "noise_retention": "保留前次说过却再次追问、导出全步骤功能定位差异、同日其他流程附件诉求、未直给答案的截图及用户原本口语。",
@@ -371,5 +388,6 @@
     "retroactive_score_replacement": false,
     "preserved_run": "20261127-103141",
     "change_record": "评分修订记录_20261127.md"
-  }
+  },
+  "capability_taxonomy_version": "2026-12-09.v1"
 }

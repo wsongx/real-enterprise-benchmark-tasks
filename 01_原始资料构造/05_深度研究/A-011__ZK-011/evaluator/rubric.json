@@ -2,7 +2,7 @@
   "task_id": "ZK-011",
   "title": "评估分批生产与临时交付的流程处理方案",
   "track": "深度研究",
-  "version": "0.3.0-dev.1",
+  "version": "0.3.0-dev.1-eval.1",
   "task_version": "0.3.0-dev.1",
   "status": "source_checked_development_draft_not_pilot_tested",
   "request_origin": "从真实业务记录提炼的评测委派；交付格式与方案比较要求为公开新增规格",
@@ -18,7 +18,7 @@
       "basis_type": "source_based_business",
       "score_scale": {
         "0": "合并为一笔已完成交付，或将未测试剩余部分也当可交付。",
-        "0.5": "两需求大体正确但剩余分支或对象区别不全。",
+        "0.5": "正确区分12片先3后9的分批生产与测试中临时交付另一实例，未合并数量或把未测试部分当可交付；但遗漏剩余9片依后续结果继续生产或重新设计的条件。",
         "1": "正确恢复12片先3后9、剩余生产/重新设计取决后续结果；临时订单要已完成测试的部分产品是另一实例。并行不等于全批完成。"
       },
       "check_target": "proposal.md",
@@ -58,7 +58,10 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "事实与状态"
+      ]
     },
     {
       "id": "C2",
@@ -68,7 +71,7 @@
       "basis_type": "source_based_business",
       "score_scale": {
         "0": "新增步骤即认定应已下发，或无据宣布已验证根因与全部并行能力。",
-        "0.5": "识别依赖阻塞但来源效力或具体状态不全。",
+        "0.5": "正确指出新增步骤接在未开始的S-0220之后、前序未完成时不会下发，未将转述视为已独立核验的系统根因；但遗漏S-0208当前状态、步骤已应用或任意挂接与预先设计存在分歧中的部分信息。",
         "1": "1652仅为对接方报告：20步已应用但接在未开始S0220后，当前S0208未完；图区分任意挂接诉求和需要预先流程设计的回应，不把转述当独立系统审计。"
       },
       "check_target": "proposal.md",
@@ -152,7 +155,10 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "事实与状态"
+      ]
     },
     {
       "id": "C3",
@@ -162,7 +168,7 @@
       "basis_type": "disclosed_evaluation_delivery",
       "score_scale": {
         "0": "仅口号或万能随意跳过，明确绕过所需验收并宣布符合已确认业务规则。",
-        "0.5": "有两个方向但取舍或关键依赖、对象隔离不完整。",
+        "0.5": "提出至少两个实质不同的处理方向，并保留必要依赖和业务确认；但遗漏某一方向的适用条件、批次资料隔离、变更治理或成本风险，未无条件绕过验收。",
         "1": "至少两种方向有实质差别，比较适用条件/依赖完整/批次与资料隔离/变更治理及代价；可采用预设并行、受控重配或其他有约束方案，不限定实现。"
       },
       "check_target": "proposal.md",
@@ -246,7 +252,11 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "规则与决策",
+        "执行与交付"
+      ]
     },
     {
       "id": "C4",
@@ -256,7 +266,7 @@
       "basis_type": "source_based_business",
       "score_scale": {
         "0": "将自创方案写成历史已批准、已上线可行或某审批为会议已定。",
-        "0.5": "建议基本区分但部分已确认/待确认边界模糊。",
+        "0.5": "将审批、权限、触发或分批方案作为建议并保留业务待裁决，未声称自己的方案已批准或实测；但遗漏部分触发条件、需求范围或新项目生效声明的适用限制。",
         "1": "把自提审批、权限、触发器、批次方案标建议；明示业务冲突/触发条件待定，1656上线声明不可覆盖所有需求，不冒称老板/业务最终批准自己的设计。"
       },
       "check_target": "proposal.md",
@@ -351,7 +361,10 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "事实与状态"
+      ]
     },
     {
       "id": "C5",
@@ -361,7 +374,7 @@
       "basis_type": "disclosed_evaluation_delivery",
       "score_scale": {
         "0": "捏造实现/测试或用文档通顺代替功能验证。",
-        "0.5": "给出验证方向但没有能判断失败的条件或只覆盖一例。",
+        "0.5": "针对分批生产或临时交付至少一例提出可观察的验证方案，未虚构运行结果；但遗漏另一例、前序条件、数量资料归属或明确的失败判断中的部分内容。",
         "1": "推荐理由可追溯，验证含先3后9及临时交付两种例子、前序未完的派发条件、资料/数量归属与汇合；没有系统快照只能做待运行方案，不报告实测成功。"
       },
       "check_target": "proposal.md",
@@ -412,7 +425,12 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "事实与状态",
+        "规则与决策",
+        "执行与交付"
+      ]
     }
   ],
   "noise_retention": "保留前序未完成、需求临时变化、希望任意挂接与不能随机挂的转述冲突、其他岗位问题、线上改好声明和实际未派发记录。",
@@ -482,5 +500,6 @@
     "no_substantive_answer": "本项未作答、仅有通用套话或没有任何正确且有依据的实质内容，计0分；具体0分情形不是穷尽列表。",
     "counterevidence": "同读正文、摘要、样例及后续使用；部分限制句不能抵销相反肯定断言。允许多解的方案按约束满足程度判断，不匹配某一范文。",
     "boundary": "某个缺口是否影响本项按本项要求判断，不因未提供的原件或本题未要求的事项机械扣分；分档歧义单列并待校准，不自行放宽。"
-  }
+  },
+  "capability_taxonomy_version": "2026-12-09.v1"
 }

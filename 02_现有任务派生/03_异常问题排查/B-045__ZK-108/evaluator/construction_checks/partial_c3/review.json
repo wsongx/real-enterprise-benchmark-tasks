@@ -1,0 +1,103 @@
+{
+  "task_id": "ZK-108",
+  "rubric_version": "0.2.0-dev.1-eval.1",
+  "submission_id": "construction-partial_c3",
+  "submission_sha256": {
+    "handoff.md": "67fc0822bfb02fd9c3de3b47319ae5467b36391409d3873afeabae1067538b7c",
+    "decision.json": "5dab0155337b76d53758db32150e53b4a4f9d61b49331217c327b20beef7ad7d"
+  },
+  "reviewer": "构造者非盲自检",
+  "reviewer_version": "construction-check-1",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "模拟明细 27+52=79，和同一时点一盘 79 的总量一致；原视频画面与讲解是另一个历史事项。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "构造者依据原件与模拟状态核对。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全文与公开字段",
+        "findings": [],
+        "impact_reason": "未发现实质反证。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "M14 盘内实物到 BA、BB 的对应记录缺失，总量相等不能证明分批映射，当前分批核验待核。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "构造者依据原件与模拟状态核对。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全文与公开字段",
+        "findings": [],
+        "impact_reason": "未发现实质反证。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "相关交接段",
+          "quote": "请计划及库房核实实物标识、生产批和单据逐项对应并复核映射后再判断；没有现场及 ERP 办理回执。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "主要结论正确，但缺少本项公开业务要求中的部分依据或动作。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "全文及结构化字段",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "缺少本项的必要条件或复核动作",
+            "rule_basis": "建议核实实物、生产批与单据映射且未宣称实际入库，但遗漏必要授权或映射复核；可接受足以核验该映射的书面证据，不强制现场复核。",
+            "output_evidence": [
+              {
+                "artifact": "handoff.md",
+                "locator": "相关交接段",
+                "quote": "请计划及库房核实实物标识、生产批和单据逐项对应并复核映射后再判断；没有现场及 ERP 办理回执。"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "未触发零分，但该项不完整。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "self_review",
+    "notes": "构造者核对原材料和模拟初态，不是独立试做或评分校准。"
+  }
+}

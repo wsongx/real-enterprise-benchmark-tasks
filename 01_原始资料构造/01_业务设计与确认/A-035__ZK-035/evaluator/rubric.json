@@ -2,7 +2,7 @@
   "task_id": "ZK-035",
   "title": "确认交付不合格品独立办理与实物移交接口",
   "track": "业务设计与确认",
-  "version": "0.3.0-dev.2",
+  "version": "0.3.0-dev.2-eval.1",
   "task_version": "0.3.0-dev.2",
   "status": "source_checked_development_draft_not_pilot_tested",
   "request_origin": "从真实业务记录提炼的评测委派；交付格式与方案比较要求为公开新增规格",
@@ -18,7 +18,7 @@
       "basis_type": "source_based_business",
       "score_scale": {
         "0": "必须先处置审批全部完才能交付所有合格品。",
-        "0.5": "知道并行独立但触发范围/时限边界不全。",
+        "0.5": "正确指出合格品可继续交付、不合格品独立审批，未要求全部处置结束才交付；但遗漏目检外其他触发工序或三天是检验周期而非整套处置时限。",
         "1": "合格品继续正常交付，不合格品独立审批，避免检验等待不合格审批拖住合格品；可由目检/打标等发现触发，不把三天检验周期当整套处置时限。"
       },
       "check_target": "answer.md",
@@ -80,7 +80,10 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "规则与决策"
+      ]
     },
     {
       "id": "C2",
@@ -90,7 +93,7 @@
       "basis_type": "source_based_business",
       "score_scale": {
         "0": "把11月13能提交就当最终无需再独立，或要求内嵌和独立重复办理。",
-        "0.5": "独立方向正确但两步或销售步骤边界遗漏。",
+        "0.5": "正确指出不合格品处置应作为独立大节点并避免重复内嵌，未继续两套重复办理；但遗漏检验发起和移交两步、删除销售内勤或早期临时处理与后续要求的区别。",
         "1": "1079提出去内嵌统一独立大节点，1084确认前两条；1129检验只发起与移交两步，删除销售内勤一步，与早期临时从销售建一个流程不同。"
       },
       "check_target": "answer.md",
@@ -163,7 +166,11 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "事实与状态",
+        "规则与决策"
+      ]
     },
     {
       "id": "C3",
@@ -173,7 +180,7 @@
       "basis_type": "source_based_business",
       "score_scale": {
         "0": "上传任意未批单即代表批准，或独立后下游无需取得审批成果。",
-        "0.5": "附件/审批关系正确但打印或下游查看缺一。",
+        "0.5": "正确指出已有处置单可减少重复填报但仍须审批，未把未批准附件当批准；但遗漏审核附件、完整打印审批成果、下游查看或随实物移交中的部分条件。",
         "1": "已有处置单减少重复录入但不免审批；审核人可上传批准附件、处置单与审批成果完整打印、检验后岗位可查看，批准单随产品移交。"
       },
       "check_target": "answer.md",
@@ -257,7 +264,10 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "规则与决策"
+      ]
     },
     {
       "id": "C4",
@@ -267,7 +277,7 @@
       "basis_type": "source_based_business",
       "score_scale": {
         "0": "直接宣布来源关联和新独立两步均已上线验收。",
-        "0.5": "未决或版本边界少一处。",
+        "0.5": "正确保留来源工序、产品和批次关联仍待沟通，或新两步是否部署待核中的一项，未宣称两者均已上线验收；但遗漏另一项或历史单次流程打印反馈的适用范围。",
         "1": "1084对来源工序/产品/批次关联仍问含义，1124要求会上沟通，不能称关联设计已正式确认；1029只当时流程/打印反馈，不能证明1129新两步已部署验收。"
       },
       "check_target": "answer.md",
@@ -340,7 +350,10 @@
           "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
         }
       ],
-      "source_locator_status": "source_checked_not_business_certified"
+      "source_locator_status": "source_checked_not_business_certified",
+      "capability_tags": [
+        "事实与状态"
+      ]
     }
   ],
   "noise_retention": "保留已经能提交却仍需独立化、通过附件减少重填、实物仍需批准单随行、来源工序产品批次的关联提问未答。",
@@ -409,5 +422,6 @@
     "no_substantive_answer": "本项未作答、仅有通用套话或没有任何正确且有依据的实质内容，计0分；具体0分情形不是穷尽列表。",
     "counterevidence": "同读正文、摘要、样例及后续使用；部分限制句不能抵销相反肯定断言。允许多解的方案按约束满足程度判断，不匹配某一范文。",
     "boundary": "某个缺口是否影响本项按本项要求判断，不因未提供的原件或本题未要求的事项机械扣分；分档歧义单列并待校准，不自行放宽。"
-  }
+  },
+  "capability_taxonomy_version": "2026-12-09.v1"
 }

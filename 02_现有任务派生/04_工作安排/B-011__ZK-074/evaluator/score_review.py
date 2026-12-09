@@ -180,7 +180,15 @@ def score_review(review, submission_dir=None):
                               'full_credit': all(by_id[c]['score'] == 1 for c in p['criterion_ids']),
                               'partial_credit': sum(by_id[c]['score'] for c in p['criterion_ids'])/len(p['criterion_ids'])}
                              for p in rubric['evaluation_parts']},
+        # 兼容历史的 checkpoint_status 指过程事件；此题六项是交付结果检查点。
         'checkpoint_status': 'not_defined', 'checkpoint_scores': [],
+        'checkpoint_status_scope': 'process',
+        'outcome_checkpoint_status': 'reviewed',
+        'outcome_checkpoint_scores': [
+            {'checkpoint_id': rule['id'], 'score': by_id[rule['id']]['score'],
+             'critical': rule['critical']}
+            for rule in rubric['rules']
+        ],
         'strict_completion': int(semantic_completion and not contract_errors and machine_pass),
         'decision_expected_values_passed': machine_pass,
         'semantic_completion': int(semantic_completion),

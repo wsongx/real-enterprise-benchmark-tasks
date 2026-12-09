@@ -1,5 +1,5 @@
 ALLOWED={'binding': ['V1', 'V2', 'unknown'], 'T1_expectation': ['wait', 'dispatch', 'unknown'], 'T2_expectation': ['dispatch_expected', 'wait', 'unknown'], 'T2_observed': ['unknown', 'generated', 'not_generated']}
-EXPECTED={'binding': 'V2', 'T1_expectation': 'wait', 'T2_expectation': 'dispatch_expected', 'T2_observed': 'unknown'}
+EXPECTED={'binding': 'V2', 'T1_expectation': 'wait', 'T2_expectation': 'unknown', 'T2_observed': 'unknown'}
 def check_decision(obj):
  errors=[]
  if not isinstance(obj,dict): return {'structural_passed':False,'errors':['not_an_object'],'field_results':{},'all_expected':False}
