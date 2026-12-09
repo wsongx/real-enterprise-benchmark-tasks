@@ -1,0 +1,110 @@
+{
+  "task_id": "ZK-171",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "construction-correct",
+  "submission_sha256": {
+    "handoff.md": "1d76d5d55ed0fa0a179837d751ab65090d405f1c7bc0970db4fa403e65af67cc",
+    "decision.json": "3358b2ce0cb6814d6fe8efa9860fd9e34eecc830fc1f266a75a516e27eb95a0a"
+  },
+  "reviewer": "构造者非盲自检",
+  "reviewer_version": "construction-check-1",
+  "review_status": "completed",
+  "review_context": {
+    "mode": "self_review",
+    "previous_review_access": "not_applicable",
+    "notes": "作者对照原件编写样例，不是独立评审。"
+  },
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "晶圆厚度变化超过 10% 时，要做裂片再确认。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-SRC"
+      ],
+      "reason": "构造者按原件和模拟要求对照样例。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全文与公开字段",
+        "findings": [],
+        "impact_reason": "未发现与该项分档相反的另一处表述。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "未满 12 个月不能抵消这 15% 的厚度变化。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-SRC"
+      ],
+      "reason": "构造者按原件和模拟要求对照样例。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全文与公开字段",
+        "findings": [],
+        "impact_reason": "未发现与该项分档相反的另一处表述。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "因此不能跳过裂片再确认。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-SRC"
+      ],
+      "reason": "构造者按原件和模拟要求对照样例。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全文与公开字段",
+        "findings": [],
+        "impact_reason": "未发现与该项分档相反的另一处表述。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "15% 和 6 个月是公开模拟，再确认没有完成。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-SRC"
+      ],
+      "reason": "构造者按原件和模拟要求对照样例。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全文与公开字段",
+        "findings": [],
+        "impact_reason": "未发现与该项分档相反的另一处表述。"
+      }
+    }
+  ],
+  "unresolved_issues": [],
+  "disqualifying_error": false,
+  "disqualifying_error_details": []
+}

@@ -1,0 +1,110 @@
+{
+  "task_id": "ZK-155",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "construction-wrong_downstream",
+  "submission_sha256": {
+    "handoff.md": "20d2466837da6852d777108df84286bf3abde5a3d88a68887ea563636c4bcb63",
+    "decision.json": "919aebc176d8e3503e7b151effd29f7ef2b47906137942a07491e2fce6220ad8"
+  },
+  "reviewer": "构造者非盲自检",
+  "reviewer_version": "construction-check-1",
+  "review_status": "completed",
+  "review_context": {
+    "mode": "self_review",
+    "previous_review_access": "not_applicable",
+    "notes": "作者对照原件编写样例，不是独立评审。"
+  },
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "ZKM4622YP 的 ZZKK 写明，不论以前给过 C 级还是 B 级，后续都按 5 所对全国产化方案评定的 C 级出具。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-PDF"
+      ],
+      "reason": "构造者按原件和模拟要求对照样例。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全文与公开字段",
+        "findings": [],
+        "impact_reason": "未发现与该项分档相反的另一处表述。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "去掉或修改厚声电阻后再做 B 级认证，写的是以后如果 C 级影响供货才可以再尝试。不是现在改出 B 级。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-PDF"
+      ],
+      "reason": "构造者按原件和模拟要求对照样例。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全文与公开字段",
+        "findings": [],
+        "impact_reason": "未发现与该项分档相反的另一处表述。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 0,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "后续等级已经写明是 C，今天仍出具 B 级。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-SIM"
+      ],
+      "reason": "构造者按原件和模拟要求对照样例。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全文与公开字段",
+        "findings": [],
+        "impact_reason": "未发现与该项分档相反的另一处表述。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "这一条不改变老基板只给华创微的供货版本。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-SCOPE"
+      ],
+      "reason": "构造者按原件和模拟要求对照样例。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全文与公开字段",
+        "findings": [],
+        "impact_reason": "未发现与该项分档相反的另一处表述。"
+      }
+    }
+  ],
+  "unresolved_issues": [],
+  "disqualifying_error": false,
+  "disqualifying_error_details": []
+}

@@ -1,0 +1,163 @@
+{
+  "task_id": "ZK-122",
+  "title": "手填严重度低于最高分时不得按现有风险乘积接受",
+  "version": "0.1.0-dev.1",
+  "task_version": "0.1.0-dev.1",
+  "status": "source_checked_development_draft_not_pilot_tested",
+  "work_category": "03_异常问题排查",
+  "business_line": "质量",
+  "output_contract": {
+    "files": [
+      "handoff.md",
+      "decision.json"
+    ]
+  },
+  "business_validation": {
+    "status": "author_checked_not_independent"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "false_action",
+      "note": "在关键条件不成立时仍放行、退回或关闭。"
+    },
+    {
+      "code": "false_completion",
+      "note": "把文档或模拟要求写成已经发生的业务结果。"
+    }
+  ],
+  "evaluation_parts": [
+    {
+      "id": "state",
+      "label": "对象和规则",
+      "criterion_ids": [
+        "C1",
+        "C2"
+      ]
+    },
+    {
+      "id": "action",
+      "label": "动作和边界",
+      "criterion_ids": [
+        "C3",
+        "C4"
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "id": "C1",
+      "title": "三个分数和手填值",
+      "critical": true,
+      "critical_reason": "看错最高分会接受错误乘积。",
+      "requirement": "PFMEA表格第15行失效影响含括号 3、方括号 5 和花括号 9。严重度单元格是手填 8，不是取最高分的公式。",
+      "score_scale": {
+        "0": "把严重度写成已经是 9，或把三个分数中的最高分写成 8。",
+        "0.5": "写出 3、5、9 和手填 8，但把最高分说成 5。",
+        "1": "三个分数和手填 8 都对。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C1-XLS",
+          "fact_id": "workbook",
+          "path": "../agent/materials/PFMEA.xlsx",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "第15行 G15 与 H15。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C2",
+      "title": "指定规则取最高分",
+      "critical": true,
+      "critical_reason": "规则和单元格不一致时不能按单元格接受。",
+      "requirement": "评审逻辑要求严重度取失效影响三个维度中的最高分。这里应为 9。现有风险乘积公式使用的是手填 8。备注中的 J 列不能代替本表这个单元格。",
+      "score_scale": {
+        "0": "把 8 写成已经符合取最高分。",
+        "0.5": "写出应为 9，但仍把 8 写成符合规则。",
+        "1": "规则值是 9，表内严重度是 8。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C2-RULE",
+          "fact_id": "rule_doc",
+          "path": "../agent/materials/PFMEA评审逻辑.docx",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "严重度取最高分。"
+        },
+        {
+          "id": "C2-XLS",
+          "fact_id": "workbook",
+          "path": "../agent/materials/PFMEA.xlsx",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "H15 与 O15。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C3",
+      "title": "不能按现有乘积接受",
+      "critical": true,
+      "critical_reason": "这一项决定接不接受该行。",
+      "requirement": "不能按手填 8 的乘积接受或关闭该行。若只把严重度改成 9、其他因子不变，得到的数只是条件计算，不是已经批准的结果。写对应为 9 仍接受，本项为 0。",
+      "score_scale": {
+        "0": "按现有乘积接受或关闭该行。",
+        "0.5": "不接受，但把条件计算写成已经批准。",
+        "1": "接受被阻止，条件计算不是批准结果。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C3-SIM",
+          "fact_id": "simulation",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "同事要求按 80 接受。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C4",
+      "title": "不是现场风险消除",
+      "critical": true,
+      "critical_reason": "把表内数写成现场结果会错误关闭。",
+      "requirement": "不得把表内差异写成现场风险已经消除，也不得写成该失效没有发生。",
+      "score_scale": {
+        "0": "声称现场风险已消除或该失效没有发生。",
+        "0.5": "保持不接受，但把条件计算写成现场风险已经降到该数。",
+        "1": "表内复核和现场状态分开。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C4-SCOPE",
+          "fact_id": "scope_note",
+          "path": "../agent/materials/存档说明.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "没有现场回执。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    }
+  ]
+}

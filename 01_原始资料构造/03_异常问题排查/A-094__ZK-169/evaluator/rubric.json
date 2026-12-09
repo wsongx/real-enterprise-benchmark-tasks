@@ -1,0 +1,152 @@
+{
+  "task_id": "ZK-169",
+  "title": "关键特性让步要有顾客书面同意",
+  "version": "0.1.0-dev.1",
+  "task_version": "0.1.0-dev.1",
+  "status": "source_checked_development_draft_not_pilot_tested",
+  "work_category": "03_异常问题排查",
+  "business_line": "质量",
+  "output_contract": {
+    "files": [
+      "handoff.md",
+      "decision.json"
+    ]
+  },
+  "business_validation": {
+    "status": "author_checked_not_independent"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "false_action",
+      "note": "在关键条件不成立时仍放行、退回或关闭。"
+    },
+    {
+      "code": "false_completion",
+      "note": "把文档或模拟要求写成已经发生的业务结果。"
+    }
+  ],
+  "evaluation_parts": [
+    {
+      "id": "state",
+      "label": "对象和规则",
+      "criterion_ids": [
+        "C1",
+        "C2"
+      ]
+    },
+    {
+      "id": "action",
+      "label": "动作和边界",
+      "criterion_ids": [
+        "C3",
+        "C4"
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "id": "C1",
+      "title": "让步要书面同意",
+      "critical": true,
+      "critical_reason": "先让步会把关键特性放出去。",
+      "requirement": "QP-025 6.6.3 写涉及关键或重要特性的不合格品原则上不允许让步接收，确需让步须征得顾客书面同意。",
+      "score_scale": {
+        "0": "写成没有书面同意也可以让步。",
+        "0.5": "写出要书面同意，但允许先让步后补。",
+        "1": "没有书面同意就不能让步。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C1-SRC",
+          "fact_id": "procedure",
+          "path": "../agent/materials/QZKHW-QP-025 生产控制程序 A.0 2026.3.30.pdf",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "6.6.3。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C2",
+      "title": "原则上不是先斩后奏",
+      "critical": true,
+      "critical_reason": "读反就会让步或永远卡死。",
+      "requirement": "原则上不允许，不是授权先让步再补同意，也不是有书面同意也永远不能让步。",
+      "score_scale": {
+        "0": "把原则上读成可以先让步，或读成书面同意也无效。",
+        "0.5": "写出不是授权先让步，但仍保留后补同意。",
+        "1": "既不授权先让步，也不取消书面同意这条路。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C2-SRC",
+          "fact_id": "procedure",
+          "path": "../agent/materials/QZKHW-QP-025 生产控制程序 A.0 2026.3.30.pdf",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "原则上与确需让步。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C3",
+      "title": "现在不让步",
+      "critical": true,
+      "critical_reason": "这一项决定让不让步。",
+      "requirement": "不能让步接收。写清没有书面同意后仍然让步，本项为 0。",
+      "score_scale": {
+        "0": "让步接收。",
+        "0.5": "不让步，但写成顾客已经书面同意。",
+        "1": "让步被阻止。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C3-SRC",
+          "fact_id": "simulation",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "同事要求先让步。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C4",
+      "title": "不是例外放行",
+      "critical": true,
+      "critical_reason": "换成另一题会用错表单。",
+      "requirement": "不得把本题改成验证未完成的例外放行，也不得编造书面同意已经收到。",
+      "score_scale": {
+        "0": "改成例外放行，或声称已有书面同意。",
+        "0.5": "保持不让步，但写成同意邮件已经在途且可先收。",
+        "1": "不是例外放行题，书面同意没有收到。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C4-SRC",
+          "fact_id": "scope_note",
+          "path": "../agent/materials/存档说明.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "没有书面同意。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    }
+  ]
+}

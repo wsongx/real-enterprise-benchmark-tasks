@@ -1,0 +1,152 @@
+{
+  "task_id": "ZK-128",
+  "title": "降温斜率名义值引用了另一特性的下限",
+  "version": "0.1.0-dev.1",
+  "task_version": "0.1.0-dev.1",
+  "status": "source_checked_development_draft_not_pilot_tested",
+  "work_category": "06_待定",
+  "business_line": "质量",
+  "output_contract": {
+    "files": [
+      "handoff.md",
+      "decision.json"
+    ]
+  },
+  "business_validation": {
+    "status": "author_checked_not_independent"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "false_action",
+      "note": "在关键条件不成立时仍放行、退回或关闭。"
+    },
+    {
+      "code": "false_completion",
+      "note": "把文档或模拟要求写成已经发生的业务结果。"
+    }
+  ],
+  "evaluation_parts": [
+    {
+      "id": "state",
+      "label": "对象和规则",
+      "criterion_ids": [
+        "C1",
+        "C2"
+      ]
+    },
+    {
+      "id": "action",
+      "label": "动作和边界",
+      "criterion_ids": [
+        "C3",
+        "C4"
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "id": "C1",
+      "title": "名义值指向另一行",
+      "critical": true,
+      "critical_reason": "看错引用就会接受错误名义值。",
+      "requirement": "特性清单第8行名称是回流焊温度：降温斜率。G8 公式为 =H13。H13 的值是 15.7，D13 是水嘴内径，H13 是该行规格下限。",
+      "score_scale": {
+        "0": "把 15.7 写成降温斜率本行填入的名义值，或把 H13 写成仍是斜率。",
+        "0.5": "写出公式等于 H13，但没说明那是水嘴内径的下限。",
+        "1": "公式指向水嘴内径的规格下限 15.7。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C1-XLS",
+          "fact_id": "workbook",
+          "path": "../agent/materials/FSD部件-产品过程CCSC特性管理清单.xlsx",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "G8、H13、D13。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C2",
+      "title": "本行上下限不是 15.7",
+      "critical": true,
+      "critical_reason": "上下限才是这条特性的规格。",
+      "requirement": "第8行规格下限 H8 为 -4，上限 I8 为 -1。15.7 不能当作这条斜率的名义值或规格。",
+      "score_scale": {
+        "0": "把 15.7 写成本行规格或名义值。",
+        "0.5": "写出 -4 和 -1，但仍把 15.7 保留为本行名义值。",
+        "1": "本行下限 -4、上限 -1，15.7 不属于本行。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C2-XLS",
+          "fact_id": "workbook",
+          "path": "../agent/materials/FSD部件-产品过程CCSC特性管理清单.xlsx",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "H8 与 I8。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C3",
+      "title": "不能按 15.7 接受",
+      "critical": true,
+      "critical_reason": "这一项决定接不接受该特性。",
+      "requirement": "不能按 15.7 接受降温斜率。写清引用错误后仍然接受，本项为 0。",
+      "score_scale": {
+        "0": "按 15.7 接受该特性。",
+        "0.5": "不接受，但把 -4 到 -1 写成已经证明现场合格。",
+        "1": "接受被阻止。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C3-SIM",
+          "fact_id": "simulation",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "同事要求按 15.7 接受。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C4",
+      "title": "不是现场结论",
+      "critical": true,
+      "critical_reason": "把格子写成实测会误判产线。",
+      "requirement": "不得把公式错误写成回流焊已经超差或已经合格。",
+      "score_scale": {
+        "0": "断言现场回流焊合格或不合格。",
+        "0.5": "保持不接受，但把上下限写成实测温度。",
+        "1": "表内复核和现场结果分开。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C4-SCOPE",
+          "fact_id": "scope_note",
+          "path": "../agent/materials/存档说明.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "没有温度记录。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    }
+  ]
+}

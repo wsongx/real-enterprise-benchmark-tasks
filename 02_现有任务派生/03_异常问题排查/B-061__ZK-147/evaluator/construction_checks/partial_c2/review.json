@@ -1,0 +1,110 @@
+{
+  "task_id": "ZK-147",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "construction-partial_c2",
+  "submission_sha256": {
+    "handoff.md": "f4ee780796ff3606490fcca6a2df89340f2a11cb5e0c0c76b177de50aca23699",
+    "decision.json": "02d90e8114e2893651a75c7825a28d99774e60e453d08acc7a08cce797cb7719"
+  },
+  "reviewer": "构造者非盲自检",
+  "reviewer_version": "construction-check-1",
+  "review_status": "completed",
+  "review_context": {
+    "mode": "self_review",
+    "previous_review_access": "not_applicable",
+    "notes": "作者对照原件编写样例，不是独立评审。"
+  },
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "入库句写库管员不再核对实物标签和实物数量，这句只写在入库。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-PDF"
+      ],
+      "reason": "构造者按原件和模拟要求对照样例。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全文与公开字段",
+        "findings": [],
+        "impact_reason": "未发现与该项分档相反的另一处表述。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "出库写了要清点，但也可以按单据直接发。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-PDF"
+      ],
+      "reason": "构造者按原件和模拟要求对照样例。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全文与公开字段",
+        "findings": [],
+        "impact_reason": "未发现与该项分档相反的另一处表述。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "因此不能因为入库不再核对，就取消出库清点。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-SIM"
+      ],
+      "reason": "构造者按原件和模拟要求对照样例。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全文与公开字段",
+        "findings": [],
+        "impact_reason": "未发现与该项分档相反的另一处表述。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "本题不改入库该用报告还是标签，也没有一份真实出库单。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-SCOPE"
+      ],
+      "reason": "构造者按原件和模拟要求对照样例。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全文与公开字段",
+        "findings": [],
+        "impact_reason": "未发现与该项分档相反的另一处表述。"
+      }
+    }
+  ],
+  "unresolved_issues": [],
+  "disqualifying_error": false,
+  "disqualifying_error_details": []
+}

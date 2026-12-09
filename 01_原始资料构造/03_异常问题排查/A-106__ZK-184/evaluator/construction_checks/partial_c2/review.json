@@ -1,0 +1,110 @@
+{
+  "task_id": "ZK-184",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "construction-partial_c2",
+  "submission_sha256": {
+    "handoff.md": "5c0e02bc5e9369f967f9bbb523239e7d417f2fd8f9be549acd648b20dfcbefd2",
+    "decision.json": "94f935ca78b346f4348e6ca6a2419941321ca5d7310e99ed498a65965373f1bf"
+  },
+  "reviewer": "构造者非盲自检",
+  "reviewer_version": "construction-check-1",
+  "review_status": "completed",
+  "review_context": {
+    "mode": "self_review",
+    "previous_review_access": "not_applicable",
+    "notes": "作者对照原件编写样例，不是独立评审。"
+  },
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "设备不符合要求时，要评价以往测量结果是否仍然有效。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-SRC"
+      ],
+      "reason": "构造者按原件和模拟要求对照样例。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全文与公开字段",
+        "findings": [],
+        "impact_reason": "未发现与该项分档相反的另一处表述。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "要回头评价，但已经接收的批次仍保持合格、不用看。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-SRC"
+      ],
+      "reason": "构造者按原件和模拟要求对照样例。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全文与公开字段",
+        "findings": [],
+        "impact_reason": "未发现与该项分档相反的另一处表述。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "因此不能跳过对以往结果的评价。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-SRC"
+      ],
+      "reason": "构造者按原件和模拟要求对照样例。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全文与公开字段",
+        "findings": [],
+        "impact_reason": "未发现与该项分档相反的另一处表述。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "评价没有完成，受影响批次也没有列出。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-SRC"
+      ],
+      "reason": "构造者按原件和模拟要求对照样例。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全文与公开字段",
+        "findings": [],
+        "impact_reason": "未发现与该项分档相反的另一处表述。"
+      }
+    }
+  ],
+  "unresolved_issues": [],
+  "disqualifying_error": false,
+  "disqualifying_error_details": []
+}

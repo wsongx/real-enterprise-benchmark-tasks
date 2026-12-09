@@ -1,0 +1,152 @@
+{
+  "task_id": "ZK-130",
+  "title": "机箱两笔清查不能相加也不能提前结案",
+  "version": "0.1.0-dev.1",
+  "task_version": "0.1.0-dev.1",
+  "status": "source_checked_development_draft_not_pilot_tested",
+  "work_category": "03_异常问题排查",
+  "business_line": "质量",
+  "output_contract": {
+    "files": [
+      "handoff.md",
+      "decision.json"
+    ]
+  },
+  "business_validation": {
+    "status": "author_checked_not_independent"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "false_action",
+      "note": "在关键条件不成立时仍放行、退回或关闭。"
+    },
+    {
+      "code": "false_completion",
+      "note": "把文档或模拟要求写成已经发生的业务结果。"
+    }
+  ],
+  "evaluation_parts": [
+    {
+      "id": "state",
+      "label": "对象和规则",
+      "criterion_ids": [
+        "C1",
+        "C2"
+      ]
+    },
+    {
+      "id": "action",
+      "label": "动作和边界",
+      "criterion_ids": [
+        "C3",
+        "C4"
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "id": "C1",
+      "title": "47 和 40 不能相加",
+      "critical": true,
+      "critical_reason": "相加会放大投诉范围。",
+      "requirement": "机箱表 E5 数量为 47。C8 写抽样 47PCS、不良 4PCS。B10 写客户端清查 40PCS、不良 4PCS。这是两笔记录，不能加成果计不良或累计母数。",
+      "score_scale": {
+        "0": "把 47 和 40 相加，或把两个 4 加成果计 8 件不同不良。",
+        "0.5": "两笔都写出，但合计仍写成 87 或 8。",
+        "1": "两笔分开，不相加。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C1-XLS",
+          "fact_id": "workbook",
+          "path": "../agent/materials/8D报告案例_副本.xlsx",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "机箱 E5、C8、B10。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C2",
+      "title": "螺钉仍是待认证建议",
+      "critical": true,
+      "critical_reason": "把建议当成完成就会结案。",
+      "requirement": "B19 写建议增加螺钉，结果待下批认证，认证合格后再提交图纸变更。B24 写改善措施正在执行，待追踪确认效果。不能写成措施已经验证完成。",
+      "score_scale": {
+        "0": "把增加螺钉写成已经验证完成。",
+        "0.5": "写出待认证，但结论仍是措施已完成。",
+        "1": "建议和正在执行分开，效果未确认。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C2-XLS",
+          "fact_id": "workbook",
+          "path": "../agent/materials/8D报告案例_副本.xlsx",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "机箱 B19 与 B24。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C3",
+      "title": "不能结案",
+      "critical": true,
+      "critical_reason": "这一项决定结不结案。",
+      "requirement": "数量未相加、措施未验证，都不能支持结案。写清这两点后仍然结案，本项为 0。",
+      "score_scale": {
+        "0": "关闭这张 8D。",
+        "0.5": "不结案，但把两笔 4 件写成已经证明是同一批。",
+        "1": "结案被阻止。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C3-SIM",
+          "fact_id": "simulation",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "同事要求结案。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C4",
+      "title": "库存 0 不能证明范围",
+      "critical": true,
+      "critical_reason": "用库存断定范围会判错对象。",
+      "requirement": "B11 写库存 0PCS。这不能证明 47 与 40 有没有重叠，也不能证明客户已经确认关闭。",
+      "score_scale": {
+        "0": "用库存 0 断定两笔没有重叠或客户已关闭。",
+        "0.5": "保持不结案，但把库存 0 写成两笔零件完全不同。",
+        "1": "重叠和客户确认都保持未知。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C4-XLS",
+          "fact_id": "workbook",
+          "path": "../agent/materials/8D报告案例_副本.xlsx",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "机箱 B11。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    }
+  ]
+}

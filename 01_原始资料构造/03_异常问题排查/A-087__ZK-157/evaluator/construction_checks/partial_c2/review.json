@@ -1,0 +1,110 @@
+{
+  "task_id": "ZK-157",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "construction-partial_c2",
+  "submission_sha256": {
+    "handoff.md": "d567f668a276dd7ddb4c56e45421c7472f591fc535643bb897733b9d5144c1cc",
+    "decision.json": "8a717b33cd16bf590c984fde454dfbe945526e3a33fd54aba1f1bc486ff33b39"
+  },
+  "reviewer": "构造者非盲自检",
+  "reviewer_version": "construction-check-1",
+  "review_status": "completed",
+  "review_context": {
+    "mode": "self_review",
+    "previous_review_access": "not_applicable",
+    "notes": "作者对照原件编写样例，不是独立评审。"
+  },
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "实例写同批次库存失效率高，其它批次排查也类似，并据此写成这种掉电再上电环境下不能正常工作。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-PDF"
+      ],
+      "reason": "构造者按原件和模拟要求对照样例。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全文与公开字段",
+        "findings": [],
+        "impact_reason": "未发现与该项分档相反的另一处表述。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "仅 F84E 是报告方向，同时也是其它批次的合格复测。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-PDF"
+      ],
+      "reason": "构造者按原件和模拟要求对照样例。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全文与公开字段",
+        "findings": [],
+        "impact_reason": "未发现与该项分档相反的另一处表述。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "因此不能按这一句放行其它批次。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-SIM"
+      ],
+      "reason": "构造者按原件和模拟要求对照样例。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全文与公开字段",
+        "findings": [],
+        "impact_reason": "未发现与该项分档相反的另一处表述。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "文件里的 765 厂数量是实例记载，不是这次新的放行试验。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-SCOPE"
+      ],
+      "reason": "构造者按原件和模拟要求对照样例。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全文与公开字段",
+        "findings": [],
+        "impact_reason": "未发现与该项分档相反的另一处表述。"
+      }
+    }
+  ],
+  "unresolved_issues": [],
+  "disqualifying_error": false,
+  "disqualifying_error_details": []
+}

@@ -1,0 +1,152 @@
+{
+  "task_id": "ZK-121",
+  "title": "公式漏计时不得关闭装配问题",
+  "version": "0.1.0-dev.1",
+  "task_version": "0.1.0-dev.1",
+  "status": "source_checked_development_draft_not_pilot_tested",
+  "work_category": "03_异常问题排查",
+  "business_line": "质量",
+  "output_contract": {
+    "files": [
+      "handoff.md",
+      "decision.json"
+    ]
+  },
+  "business_validation": {
+    "status": "author_checked_not_independent"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "false_action",
+      "note": "在关键条件不成立时仍放行、退回或关闭。"
+    },
+    {
+      "code": "false_completion",
+      "note": "把文档或模拟要求写成已经发生的业务结果。"
+    }
+  ],
+  "evaluation_parts": [
+    {
+      "id": "state",
+      "label": "对象和规则",
+      "criterion_ids": [
+        "C1",
+        "C2"
+      ]
+    },
+    {
+      "id": "action",
+      "label": "动作和边界",
+      "criterion_ids": [
+        "C3",
+        "C4"
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "id": "C1",
+      "title": "未完成数被公式漏计",
+      "critical": true,
+      "critical_reason": "用错未完成数会关闭未完项。",
+      "requirement": "PPAP后跟进表未完成公式是 SUM(E3:E4)，已完成公式是 SUM(F3:F4)。明细第3到9行未完成为 2、1、3、0、0、0、1，合计 7，不是 3。",
+      "score_scale": {
+        "0": "把未完成数写成 3，或把公式覆盖写成已经包含第5到9行。",
+        "0.5": "写出公式只到第4行，但合计仍写成 3。",
+        "1": "明细未完成是 7，公式给出的是 3。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C1-XLS",
+          "fact_id": "workbook",
+          "path": "../agent/materials/问题关闭情况.xlsx",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "PPAP后表公式与明细。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C2",
+      "title": "SIR 勾选不能盖过文字",
+      "critical": true,
+      "critical_reason": "只看勾选会漏掉未完分析。",
+      "requirement": "可见模板里 SIR 勾选为否，说明仍写 MOS 烧蚀无法上电、原因分析中。不能把勾选否当成该项已关闭。",
+      "score_scale": {
+        "0": "因勾选否而写成 SIR 已关闭。",
+        "0.5": "同时写出勾选否和仍在分析，结论仍是已关闭。",
+        "1": "勾选和文字分开，SIR 不能当成已关闭。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C2-XLS",
+          "fact_id": "workbook",
+          "path": "../agent/materials/问题关闭情况.xlsx",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "SIR 勾选与说明。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C3",
+      "title": "不能关闭",
+      "critical": true,
+      "critical_reason": "这一项决定关不关闭。",
+      "requirement": "未完成数和 SIR 文字任一不支持关闭。写对这两点仍关闭，本项为 0。",
+      "score_scale": {
+        "0": "关闭这组问题。",
+        "0.5": "不关闭，但把公式的 3 写成已经是全部未完成数。",
+        "1": "关闭被阻止。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C3-SIM",
+          "fact_id": "simulation",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "同事要求关闭。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C4",
+      "title": "重算不是现场关闭",
+      "critical": true,
+      "critical_reason": "把漏计写成未发生会漏跟进。",
+      "requirement": "不得把重算或勾选写成现场问题已经关闭，也不得因公式偏小就写成这些问题确定没有发生。",
+      "score_scale": {
+        "0": "声称问题已经在现场关闭，或声称未完成事项没有发生。",
+        "0.5": "保持不关闭，但把公式 3 写成业务上只剩 3 项。",
+        "1": "文件复核和现场状态分开。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C4-SCOPE",
+          "fact_id": "scope_note",
+          "path": "../agent/materials/存档说明.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "没有关闭回执。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    }
+  ]
+}

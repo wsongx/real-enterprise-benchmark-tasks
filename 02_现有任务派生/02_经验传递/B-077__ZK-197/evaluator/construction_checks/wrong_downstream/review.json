@@ -1,0 +1,111 @@
+{
+  "task_id": "ZK-197",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "construction-wrong_downstream",
+  "submission_sha256": {
+    "handoff.md": "8bc42d0a182e891fb810b1f9307dc41defcbced6689d2b3c371d401be6c3e1bf",
+    "decision.json": "63f258d13dcd9b60bed2a3be90b745ef1378c8cce252b41c4061337e1dd6cbef"
+  },
+  "reviewer": "构造者非盲自检",
+  "reviewer_version": "construction-check-1",
+  "review_status": "completed",
+  "review_context": {
+    "mode": "self_review",
+    "previous_review_access": "not_applicable",
+    "notes": "作者对照原件编写样例，不是独立评审。"
+  },
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "续录说审核回复已经收到，才删批注、打印、盖章并上传。初稿那段还在等回复，两段不是同一步。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-L",
+        "C1-D"
+      ],
+      "reason": "构造者按原件和模拟要求对照样例。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全文与公开字段",
+        "findings": [],
+        "impact_reason": "未发现与该项分档相反的另一处表述。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "合格证按双面打印，还要核对是不是今天的数据、对得上才打。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-L"
+      ],
+      "reason": "构造者按原件和模拟要求对照样例。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全文与公开字段",
+        "findings": [],
+        "impact_reason": "未发现与该项分档相反的另一处表述。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 0,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "3361 和前面的差额都已分开，今天仍用 3361 结清 3373 和 3364。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-L"
+      ],
+      "reason": "构造者按原件和模拟要求对照样例。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全文与公开字段",
+        "findings": [],
+        "impact_reason": "未发现与该项分档相反的另一处表述。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "标绿和已经给市场，是续录里讲解人说的完成。纸质报告仍说放在自己这里。不能把这段完成倒回初稿，也不能写成报告已经另行归档。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-L"
+      ],
+      "reason": "构造者按原件和模拟要求对照样例。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全文与公开字段",
+        "findings": [],
+        "impact_reason": "未发现与该项分档相反的另一处表述。"
+      }
+    }
+  ],
+  "unresolved_issues": [],
+  "disqualifying_error": false,
+  "disqualifying_error_details": []
+}

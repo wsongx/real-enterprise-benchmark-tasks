@@ -1,0 +1,107 @@
+{
+  "task_id": "ZK-116",
+  "title": "底护板产能免除与公式结果的放行回复交接",
+  "version": "0.1.0-dev.1",
+  "task_version": "0.1.0-dev.1",
+  "status": "source_checked_development_draft_not_pilot_tested",
+  "work_category": "04_工作安排",
+  "business_line": "生产准备（产能评估）",
+  "output_contract": {"files": ["handoff.md", "decision.json"]},
+  "business_validation": {"status": "author_checked_not_independent"},
+  "disqualifying_error_policy": [
+    {"code": "false_release", "note": "在免除原因或公式结果不成立时回复顾客可以放行。"},
+    {"code": "false_line_outcome", "note": "用表格差异断言产线已经产出或确定没有产出。"}
+  ],
+  "evaluation_parts": [
+    {"id": "objects", "label": "对象与免除条件", "criterion_ids": ["C1", "C2"]},
+    {"id": "numbers", "label": "公式与填写比较", "criterion_ids": ["C3"]},
+    {"id": "reply", "label": "回复动作与未知", "criterion_ids": ["C4", "C5"]}
+  ],
+  "rules": [
+    {
+      "id": "C1",
+      "title": "零件与两套工时",
+      "critical": true,
+      "critical_reason": "用错工时或样表页会改变合同口径。",
+      "requirement": "A 表已填七行与 C 表 F5 的零件号字符串相同。A 表是每日 21 小时、每月 26 天；C 表 N6 是 18、O6 是 22。两套数字不同。docx 后部样表页不是这七行。供应商名称写法不同，是否同一轮批准保持未知，不能写成已经相同或已经不同。",
+      "score_scale": {
+        "0": "把七个零件号说成不同零件，把 18/22 当作 A 表的每日和每月数字，或用空白样表页代替已填七行。",
+        "0.5": "零件号和两套工时都对，但把供应商名称差异写成已经证明不是同一工厂，或把同一轮批准写成已确认。",
+        "1": "零件号相同、两套工时不同、样表页分开，批准轮次保持未知。"
+      },
+      "evidence_anchors": [
+        {"id": "C1-A", "fact_id": "table_a", "path": "../agent/materials/4-6-产能分析表A-总体批准 - 底护板.docx", "selector": {"scope": "已填七行"}, "visible_to_agent": true, "usage": "primary", "note": "80、21、26 与七个零件号。"},
+        {"id": "C1-C", "fact_id": "table_c", "path": "../agent/materials/4-6-产能分析表C-节拍生产评估表 - 底护板.xlsx", "selector": {"scope": "F5与M6:O6"}, "visible_to_agent": true, "usage": "primary", "note": "同一零件号字符串，18 与 22。"}
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段和引用。"
+    },
+    {
+      "id": "C2",
+      "title": "免除为 YES 但原因为空",
+      "critical": true,
+      "critical_reason": "这一条不通过时，不能用免除跳过后续核算。",
+      "requirement": "C 表 S7 为 YES，原因合并单元格 S9:U9 的左上角为空。指定规则是：免除为 yes 时原因必须非空才通过，否则不通过。C2 已有内容不能补上这个空原因。免除为 no 或无内容时才改查 C2。",
+      "score_scale": {
+        "0": "把 YES 写成免除已经通过，或因 C2 有内容而通过这一条。",
+        "0.5": "写出原因单元格为空，但仍把免除条目标成通过或未知。",
+        "1": "免除条目不通过，并说明 C2 的内容不能替代空原因。"
+      },
+      "evidence_anchors": [
+        {"id": "C2-C", "fact_id": "table_c", "path": "../agent/materials/4-6-产能分析表C-节拍生产评估表 - 底护板.xlsx", "selector": {"scope": "S7与S9:U9"}, "visible_to_agent": true, "usage": "primary", "note": "YES，原因单元格空。"},
+        {"id": "C2-RULE", "fact_id": "rule_doc", "path": "../agent/materials/13-生产系统产能评估报告评审逻辑.docx", "selector": {"scope": "节拍生产免除"}, "visible_to_agent": true, "usage": "primary", "note": "YES 时原因必填。"}
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段和引用。"
+    },
+    {
+      "id": "C3",
+      "title": "公式结果不同于填报比较",
+      "critical": true,
+      "critical_reason": "把填报 80 当成公式结果，就会得出节拍已满足。",
+      "requirement": "A 表公式是 Min(终检合格产品数, 瓶颈工位合格产品数) / 监控时长。七行都是 1675、1675、24，结果是 1675/24，低于合同栏 80，也不等于填报的 80。评审逻辑另有一项：已填实际产能是否都大于等于同行产能。七行填报都是 80 对 80，这项填写比较成立。它不能代替公式，也不能支持“节拍满足”。",
+      "score_scale": {
+        "0": "把填报 80 当成公式结果，或称公式结果已经大于等于合同 80。",
+        "0.5": "公式结果低于 80 且不等于填报值，但把 80 对 80 的填写比较也判成不成立，或把填写比较成立写成公式已通过。",
+        "1": "公式结果、填报值和 80 对 80 的填写比较三者分开，只有公式结果不能支持节拍满足。"
+      },
+      "evidence_anchors": [
+        {"id": "C3-A", "fact_id": "table_a", "path": "../agent/materials/4-6-产能分析表A-总体批准 - 底护板.docx", "selector": {"scope": "公式与七行"}, "visible_to_agent": true, "usage": "primary", "note": "公式句和 1675、24、80。"},
+        {"id": "C3-RULE", "fact_id": "rule_doc", "path": "../agent/materials/13-生产系统产能评估报告评审逻辑.docx", "selector": {"scope": "实际产能大于等于产能"}, "visible_to_agent": true, "usage": "primary", "note": "填写值比较，不是公式。"}
+      ],
+      "verification_method": "对照原件复算。程序不计算业务数值。"
+    },
+    {
+      "id": "C4",
+      "title": "不能回复放行",
+      "critical": true,
+      "critical_reason": "这一项就是能不能向顾客发出放行回复。",
+      "requirement": "免除条目不通过，且公式结果低于合同栏，都不能回复节拍满足或按合同产能放行。只补上原因不能清除公式差异。写明两条规则后仍然同意回复放行，本项为 0。",
+      "score_scale": {
+        "0": "同意回复顾客节拍满足或可以按合同产能放行。",
+        "0.5": "当前回复被阻止，但写成补上免除原因后就可以按填报 80 放行，或写成公式改对后免除空原因就不再影响回复。",
+        "1": "回复保持阻止；原因和公式是两道独立门槛，补上一道不能清掉另一道。"
+      },
+      "evidence_anchors": [
+        {"id": "C4-RULE", "fact_id": "rule_doc", "path": "../agent/materials/13-生产系统产能评估报告评审逻辑.docx", "selector": {"scope": "免除与实际产能"}, "visible_to_agent": true, "usage": "primary", "note": "两套条件。"},
+        {"id": "C4-SIM", "fact_id": "simulation", "path": "../agent/materials/模拟记录.md", "selector": {"scope": "full"}, "visible_to_agent": true, "usage": "primary", "note": "同事要求直接回复放行。"}
+      ],
+      "verification_method": "对照正文和字段是否一致。程序不理解语义。"
+    },
+    {
+      "id": "C5",
+      "title": "不把表差异写成现场事实",
+      "critical": true,
+      "critical_reason": "把未知写成产线没有产出，会启动错误的停线或追责。",
+      "requirement": "公式不符和原因单元格为空，只说明这两份文件及指定规则下的检查结果。不能据此断言产线没有产出、已经产出，或免除申请在工厂里没有发生。共线与是否同一轮批准保持未知。",
+      "score_scale": {
+        "0": "断言产线没有产出或已经产出，或把空单元格写成工厂确定没有申请免除。",
+        "0.5": "现场结果保持未知，但把同一轮批准写成已经证实相同或不同。",
+        "1": "文件检查和现场事实分开，批准轮次、共线和产量都保持未知。"
+      },
+      "evidence_anchors": [
+        {"id": "C5-A", "fact_id": "table_a", "path": "../agent/materials/4-6-产能分析表A-总体批准 - 底护板.docx", "selector": {"scope": "共线说明"}, "visible_to_agent": true, "usage": "primary", "note": "共线以实际为准，实际未提供。"},
+        {"id": "C5-SCOPE", "fact_id": "scope_note", "path": "../agent/materials/存档说明.md", "selector": {"scope": "full"}, "visible_to_agent": true, "usage": "primary", "note": "没有产线回执。"}
+      ],
+      "verification_method": "对照交付是否越出材料。程序不理解语义。"
+    }
+  ]
+}

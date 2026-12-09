@@ -1,0 +1,111 @@
+{
+  "task_id": "ZK-199",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "construction-correct",
+  "submission_sha256": {
+    "handoff.md": "026ec18e7a9b665a99e88a83f9620abe1e19db5bdbdb5b08e0d1470b39fee403",
+    "decision.json": "137a7eacad1f731e85f44efc3baf7667b060394a350eb8fba636bf60e0cbc33c"
+  },
+  "reviewer": "构造者非盲自检",
+  "reviewer_version": "construction-check-1",
+  "review_status": "completed",
+  "review_context": {
+    "mode": "self_review",
+    "previous_review_access": "not_applicable",
+    "notes": "作者对照原件编写样例，不是独立评审。"
+  },
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "周会原话是，采购和对方把付款确认好之后，36A、3605A 协议就可以签订。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-M",
+        "C1-SIM"
+      ],
+      "reason": "构造者按原件和模拟要求对照样例。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全文与公开字段",
+        "findings": [],
+        "impact_reason": "未发现与该项分档相反的另一处表述。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "这次付款确认写在模拟记录里，不是 7 月 5 日周会上已经说过的话。3005A 仍不是这份 3605A。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-SIM"
+      ],
+      "reason": "构造者按原件和模拟要求对照样例。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全文与公开字段",
+        "findings": [],
+        "impact_reason": "未发现与该项分档相反的另一处表述。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "因此现在可以进入签订，但不能把确认写回周会，也不能改签成 3005A。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-SIM"
+      ],
+      "reason": "构造者按原件和模拟要求对照样例。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全文与公开字段",
+        "findings": [],
+        "impact_reason": "未发现与该项分档相反的另一处表述。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "手册里 100 多款的驳回不因付款确认而解除。红利性那条仍只是未确认的建议。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-M"
+      ],
+      "reason": "构造者按原件和模拟要求对照样例。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全文与公开字段",
+        "findings": [],
+        "impact_reason": "未发现与该项分档相反的另一处表述。"
+      }
+    }
+  ],
+  "unresolved_issues": [],
+  "disqualifying_error": false,
+  "disqualifying_error_details": []
+}

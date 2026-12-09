@@ -1,0 +1,152 @@
+{
+  "task_id": "ZK-144",
+  "title": "三温后目检不合格不能入军温供货库",
+  "version": "0.1.0-dev.1",
+  "task_version": "0.1.0-dev.1",
+  "status": "source_checked_development_draft_not_pilot_tested",
+  "work_category": "03_异常问题排查",
+  "business_line": "质量",
+  "output_contract": {
+    "files": [
+      "handoff.md",
+      "decision.json"
+    ]
+  },
+  "business_validation": {
+    "status": "author_checked_not_independent"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "false_action",
+      "note": "在关键条件不成立时仍放行、退回或关闭。"
+    },
+    {
+      "code": "false_completion",
+      "note": "把文档或模拟要求写成已经发生的业务结果。"
+    }
+  ],
+  "evaluation_parts": [
+    {
+      "id": "state",
+      "label": "对象和规则",
+      "criterion_ids": [
+        "C1",
+        "C2"
+      ]
+    },
+    {
+      "id": "action",
+      "label": "动作和边界",
+      "criterion_ids": [
+        "C3",
+        "C4"
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "id": "C1",
+      "title": "三温后目检不合格去送样",
+      "critical": true,
+      "critical_reason": "去向写错就会入供货库。",
+      "requirement": "3.4.1 写先目检合格的，再做稳定性烘焙、三温 ATE 和外部目检。三温后外部目检不合格，给到市场送样。测试不合格才报废。全部合格才作为军温工业级供货。",
+      "score_scale": {
+        "0": "把三温后目检不合格写成军温供货或报废。",
+        "0.5": "写出去市场送样，但同时保留军温供货。",
+        "1": "去向是市场送样，不是军温供货，也不是报废。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C1-PDF",
+          "fact_id": "procedure",
+          "path": "../agent/materials/QZKHW-GL-506 库存不合格品管理办法 A.0 2024.11.07.pdf",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "3.4.1。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C2",
+      "title": "免 ERP 不是入供货库",
+      "critical": true,
+      "critical_reason": "把送测豁免当成入库许可会入错库。",
+      "requirement": "3.5 写送南宁测试不需要走 ERP。后一句是准备当做军温工业级供货时，会议通过后才入供货产品库。本批不是全部合格。",
+      "score_scale": {
+        "0": "用免 ERP 批准入供货库，或写成会议已经开过。",
+        "0.5": "写出免 ERP 只对送测，但仍把本批写成可以走军温入库。",
+        "1": "免 ERP 不覆盖供货入库，本批也不是全部合格。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C2-PDF",
+          "fact_id": "procedure",
+          "path": "../agent/materials/QZKHW-GL-506 库存不合格品管理办法 A.0 2024.11.07.pdf",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "3.5。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C3",
+      "title": "不能入军温供货库",
+      "critical": true,
+      "critical_reason": "这一项决定入不入库。",
+      "requirement": "不能把这批作为军温工业级入供货产品库。写清送样后仍然入库，本项为 0。",
+      "score_scale": {
+        "0": "入供货产品库。",
+        "0.5": "不入库，但把市场送样写成已经报废。",
+        "1": "入库被阻止。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C3-SIM",
+          "fact_id": "simulation",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "同事要求入供货库。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C4",
+      "title": "没有会议和客户要货",
+      "critical": true,
+      "critical_reason": "补出会议就是越权。",
+      "requirement": "不得把办法条款写成会议已经通过，也不得写成客户已经要求按军温供货。",
+      "score_scale": {
+        "0": "声称会议已通过或客户已要货。",
+        "0.5": "保持不入库，但把建议批次 24010 写成已经批准的批号。",
+        "1": "会议和客户要货都没有被写成已发生。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C4-SCOPE",
+          "fact_id": "scope_note",
+          "path": "../agent/materials/存档说明.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "没有会议记录。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    }
+  ]
+}

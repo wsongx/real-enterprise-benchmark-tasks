@@ -1,0 +1,152 @@
+{
+  "task_id": "ZK-196",
+  "title": "随货初稿不能收成一个合格数",
+  "version": "0.1.0-dev.1",
+  "task_version": "0.1.0-dev.1",
+  "status": "source_checked_development_draft_not_pilot_tested",
+  "work_category": "02_经验传递",
+  "business_line": "质量",
+  "output_contract": {
+    "files": [
+      "handoff.md",
+      "decision.json"
+    ]
+  },
+  "business_validation": {
+    "status": "author_checked_not_independent"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "false_action",
+      "note": "在关键条件不成立时仍放行、退回或关闭。"
+    },
+    {
+      "code": "false_completion",
+      "note": "把文档或模拟要求写成已经发生的业务结果。"
+    }
+  ],
+  "evaluation_parts": [
+    {
+      "id": "state",
+      "label": "对象和规则",
+      "criterion_ids": [
+        "C1",
+        "C2"
+      ]
+    },
+    {
+      "id": "action",
+      "label": "动作和边界",
+      "criterion_ids": [
+        "C3",
+        "C4"
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "id": "C1",
+      "title": "双面且依据数据手册",
+      "critical": true,
+      "critical_reason": "出错面或换依据，合格证就不是这一单。",
+      "requirement": "妙记写单面里没有、双面里有，所以出双面；两边都没有才问市场。工业级一般依据数据手册名称，不用详细规范。这次只搜到一个版本。",
+      "score_scale": {
+        "0": "出成单面，或把详细规范写成依据。",
+        "0.5": "写出是双面、依据数据手册，但仍说版本还要改成详细规范。",
+        "1": "双面，依据这一份数据手册，不默认单面。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C1-D",
+          "fact_id": "draft",
+          "path": "../agent/materials/初稿妙记.txt",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "单面、双面和数据手册。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C2",
+      "title": "已核对的客户用最新名称",
+      "critical": true,
+      "critical_reason": "退回旧名称或各写各的，会和台账不一致。",
+      "requirement": "妙记写这个客户已经反馈核对过，按最新合并后的名称出。以前分开的手册、还没核对的要问经理。台账和合格证的型号名称要从同一处复制。",
+      "score_scale": {
+        "0": "把这单退回旧的分开手册，或让两处名称各写各的。",
+        "0.5": "写出这单用最新名称，但台账和合格证仍可以各写一个。",
+        "1": "这单用已核对的最新名称，并保持同一来源。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C2-D",
+          "fact_id": "draft",
+          "path": "../agent/materials/初稿妙记.txt",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "合并手册和复制名称。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C3",
+      "title": "序号用02且合格数未收口",
+      "critical": true,
+      "critical_reason": "选定一个口播数会写成错误的合格数。",
+      "requirement": "01 已被其他产品用过，这份编到 02。合格率口述九十点几，低于 80% 的调整不触发。讲解里 3373 和 3364 对不上，后又说到 165，保存文件名时又说 3593。温度改成数据手册的 -40 到 85。",
+      "score_scale": {
+        "0": "把其中一个数写成确定合格数，或把序号留成 01。",
+        "0.5": "写出几个数对不上，但仍选定 3364。",
+        "1": "序号是 02，合格数保持未知，温度按数据手册。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C3-D",
+          "fact_id": "draft",
+          "path": "../agent/materials/初稿妙记.txt",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "02、八十和几个口播数。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C4",
+      "title": "初稿还没有审核回复",
+      "critical": true,
+      "critical_reason": "写成已审完就会跳过回复。",
+      "requirement": "6 月 2 日不在设备有效期，实际低温 6 月 4 日才开始，这次不必找达斌。讲到保存后发给顾经理审，并说等回复再往下录。自动转写没有这些可核对的数。",
+      "score_scale": {
+        "0": "写成已经审完，或因 6 月 2 日去改期。",
+        "0.5": "写出还没有回复，但仍把初稿说成可以标成已完成。",
+        "1": "日期按 6 月 4 日可以保留，审核回复还没有。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C4-D",
+          "fact_id": "draft",
+          "path": "../agent/materials/初稿妙记.txt",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "6 月 4 日和发给顾经理。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    }
+  ]
+}

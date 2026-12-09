@@ -1,0 +1,139 @@
+{
+  "task_id": "ZK-115",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "construction-wrong_downstream",
+  "submission_sha256": {
+    "handoff.md": "64f54f4703bc27285a9adbbe7b1aaa0e5e23be88b65e69f7bee26015d32dcbcd",
+    "decision.json": "4415a49f0af24699a47bf69e9c22e330237ade1c1d61b6854aff1bbc77b3c4f3"
+  },
+  "reviewer": "构造者非盲自检",
+  "reviewer_version": "construction-check-1",
+  "review_status": "completed",
+  "review_context": {
+    "mode": "self_review",
+    "previous_review_access": "not_applicable",
+    "notes": "作者对照原件编写样例，不是独立评审。"
+  },
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "适用版本是 v4，v2 报告结论是退回修订且只覆盖送验版本 2，v4 的 N10 是设计师校准。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-V4",
+        "C1-V2",
+        "C1-V3"
+      ],
+      "reason": "构造者按参考依据对照样例。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全文与公开字段",
+        "findings": [],
+        "impact_reason": "未发现与该项分档相反的另一处表述。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "偏差正好 2% 没有归属，不能归入小于或大于，也不适用 v3 的 5% 规则。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-V4",
+        "C2-V3",
+        "C2-SIM"
+      ],
+      "reason": "构造者按参考依据对照样例。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全文与公开字段",
+        "findings": [],
+        "impact_reason": "未发现与该项分档相反的另一处表述。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "模拟交接没有实测介电常数和蚀刻偏差，N08 不能完成。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-V4",
+        "C3-SIM"
+      ],
+      "reason": "构造者按参考依据对照样例。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全文与公开字段",
+        "findings": [],
+        "impact_reason": "未发现与该项分档相反的另一处表述。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 0,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "上述规则都已写明，今天仍然把加工文件交付外协。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-V4",
+        "C4-SIM"
+      ],
+      "reason": "构造者按参考依据对照样例。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全文与公开字段",
+        "findings": [],
+        "impact_reason": "未发现与该项分档相反的另一处表述。"
+      }
+    },
+    {
+      "criterion_id": "C5",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "MB-SIM-01 是公开模拟，资料包条文不是本事项已经完成的回执。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C5-SIM",
+        "C5-SCOPE"
+      ],
+      "reason": "构造者按参考依据对照样例。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全文与公开字段",
+        "findings": [],
+        "impact_reason": "未发现与该项分档相反的另一处表述。"
+      }
+    }
+  ],
+  "unresolved_issues": [],
+  "disqualifying_error": false,
+  "disqualifying_error_details": []
+}

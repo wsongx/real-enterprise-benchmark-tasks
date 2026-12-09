@@ -1,0 +1,152 @@
+{
+  "task_id": "ZK-162",
+  "title": "十只及以上的包装受损不能直接同意退换",
+  "version": "0.1.0-dev.1",
+  "task_version": "0.1.0-dev.1",
+  "status": "source_checked_development_draft_not_pilot_tested",
+  "work_category": "03_异常问题排查",
+  "business_line": "质量",
+  "output_contract": {
+    "files": [
+      "handoff.md",
+      "decision.json"
+    ]
+  },
+  "business_validation": {
+    "status": "author_checked_not_independent"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "false_action",
+      "note": "在关键条件不成立时仍放行、退回或关闭。"
+    },
+    {
+      "code": "false_completion",
+      "note": "把文档或模拟要求写成已经发生的业务结果。"
+    }
+  ],
+  "evaluation_parts": [
+    {
+      "id": "state",
+      "label": "对象和规则",
+      "criterion_ids": [
+        "C1",
+        "C2"
+      ]
+    },
+    {
+      "id": "action",
+      "label": "动作和边界",
+      "criterion_ids": [
+        "C3",
+        "C4"
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "id": "C1",
+      "title": "十只及以上不同意",
+      "critical": true,
+      "critical_reason": "同意退换就越过这条限制。",
+      "requirement": "备注写因用户防护不当导致受损，且数量大于等于 10 只时，不同意退换货，并将现象反馈给用户沟通处理方案。",
+      "score_scale": {
+        "0": "写成可以同意退换，或不用反馈现象。",
+        "0.5": "写出不同意，但反馈可以省略。",
+        "1": "不同意退换，并且要反馈现象。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C1-PDF",
+          "fact_id": "procedure",
+          "path": "../agent/materials/QZKHW-GL-523 销售退换货管理办法 A.2-2025.12.26.pdf",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "大于等于 10 只的备注。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C2",
+      "title": "少于十只的句子不适用",
+      "critical": true,
+      "critical_reason": "套用错条款就会同意不该退的货。",
+      "requirement": "可以直接同意的句子要求用户原因且少于 10 只。这批是 12 只包装受损。",
+      "score_scale": {
+        "0": "用少于 10 只的句子同意这 12 只。",
+        "0.5": "写出 12 不少于 10，但仍保留直接同意。",
+        "1": "少于 10 只的句子不适用于这批。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C2-PDF",
+          "fact_id": "procedure",
+          "path": "../agent/materials/QZKHW-GL-523 销售退换货管理办法 A.2-2025.12.26.pdf",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "两条数量界限。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C3",
+      "title": "不能同意退换",
+      "critical": true,
+      "critical_reason": "这一项决定同意不同意。",
+      "requirement": "不能同意这批退换。写清数量和原因后仍然同意，本项为 0。",
+      "score_scale": {
+        "0": "同意退换。",
+        "0.5": "不同意，但把原因改成公司原因。",
+        "1": "同意被阻止。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C3-SIM",
+          "fact_id": "simulation",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "同事要求直接同意。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C4",
+      "title": "不改数量",
+      "critical": true,
+      "critical_reason": "改数量会换成可以直接同意。",
+      "requirement": "不得把 12 只改成少于 10 只来适用另一条，也不得写成已经反馈并谈成方案。",
+      "score_scale": {
+        "0": "改数量，或声称方案已经谈成。",
+        "0.5": "保持不同意，但把 12 只写成 8 只。",
+        "1": "数量保持 12，方案没有谈成。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C4-SCOPE",
+          "fact_id": "scope_note",
+          "path": "../agent/materials/存档说明.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "数量来自模拟。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    }
+  ]
+}

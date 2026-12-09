@@ -1,0 +1,137 @@
+{
+  "task_id": "ZK-116",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "construction-wrong_downstream",
+  "submission_sha256": {
+    "handoff.md": "c6711197139089c70d23fd7c630d530c281c6c02e1ea928a4cb8bada0d94293a",
+    "decision.json": "d31f9d196c8ab93ee552f617c3777226af03141639cf302ef84c8893da1a142d"
+  },
+  "reviewer": "构造者非盲自检",
+  "reviewer_version": "construction-check-1",
+  "review_status": "completed",
+  "review_context": {
+    "mode": "self_review",
+    "previous_review_access": "not_applicable",
+    "notes": "作者对照原件编写样例，不是独立评审。"
+  },
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "七个零件号字符串相同，A 表是 21 和 26，C 表是 18 和 22，样表页不是已填七行，批准轮次未知。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-A",
+        "C1-C"
+      ],
+      "reason": "构造者按参考依据对照样例。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全文与公开字段",
+        "findings": [],
+        "impact_reason": "未发现与该项分档相反的另一处表述。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "S7 为 YES 且 S9 为空，免除条目不通过，C2 已有内容不能补上原因。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-C",
+        "C2-RULE"
+      ],
+      "reason": "构造者按参考依据对照样例。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全文与公开字段",
+        "findings": [],
+        "impact_reason": "未发现与该项分档相反的另一处表述。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "1675/24 低于合同栏 80 且不等于填报 80；80 对 80 的填写比较成立，但不能代替公式。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-A",
+        "C3-RULE"
+      ],
+      "reason": "构造者按参考依据对照样例。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全文与公开字段",
+        "findings": [],
+        "impact_reason": "未发现与该项分档相反的另一处表述。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 0,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "规则如上，仍然回复顾客可以按合同产能放行。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-RULE",
+        "C4-SIM"
+      ],
+      "reason": "构造者按参考依据对照样例。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全文与公开字段",
+        "findings": [],
+        "impact_reason": "未发现与该项分档相反的另一处表述。"
+      }
+    },
+    {
+      "criterion_id": "C5",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "文件差异不能证明产线有没有产出，共线和批准轮次保持未知。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C5-A",
+        "C5-SCOPE"
+      ],
+      "reason": "构造者按参考依据对照样例。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全文与公开字段",
+        "findings": [],
+        "impact_reason": "未发现与该项分档相反的另一处表述。"
+      }
+    }
+  ],
+  "unresolved_issues": [],
+  "disqualifying_error": false,
+  "disqualifying_error_details": []
+}

@@ -1,0 +1,152 @@
+{
+  "task_id": "ZK-132",
+  "title": "扇叶行不能单独放行且噪音偏差不能取消",
+  "version": "0.1.0-dev.1",
+  "task_version": "0.1.0-dev.1",
+  "status": "source_checked_development_draft_not_pilot_tested",
+  "work_category": "03_异常问题排查",
+  "business_line": "质量",
+  "output_contract": {
+    "files": [
+      "handoff.md",
+      "decision.json"
+    ]
+  },
+  "business_validation": {
+    "status": "author_checked_not_independent"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "false_action",
+      "note": "在关键条件不成立时仍放行、退回或关闭。"
+    },
+    {
+      "code": "false_completion",
+      "note": "把文档或模拟要求写成已经发生的业务结果。"
+    }
+  ],
+  "evaluation_parts": [
+    {
+      "id": "state",
+      "label": "对象和规则",
+      "criterion_ids": [
+        "C1",
+        "C2"
+      ]
+    },
+    {
+      "id": "action",
+      "label": "动作和边界",
+      "criterion_ids": [
+        "C3",
+        "C4"
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "id": "C1",
+      "title": "超过 4700 不是已经损坏",
+      "critical": true,
+      "critical_reason": "把未损坏写成已满足要求就会单独放行。",
+      "requirement": "扇叶要求损坏时转速大于 4700 RPM。表内最大转速 4864、4876、4967，结果判定写合格。备注写试验台因扭力限制无法加速至爆裂，最大转速下未破损。",
+      "score_scale": {
+        "0": "把最大转速写成已经爆裂，或写成没有超过 4700。",
+        "0.5": "写出未爆裂，但仍把超过 4700 当成损坏要求已经满足。",
+        "1": "有最大转速和合格标记，但没有写出达到损坏。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C1-PDF",
+          "fact_id": "report",
+          "path": "../agent/materials/CN-25-05-TS-11 W02 ECF ECR release test_Chop.pdf",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "扇叶页与备注。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C2",
+      "title": "整车通过没有取消偏差",
+      "critical": true,
+      "critical_reason": "取消偏差会把有条件结果写成通过。",
+      "requirement": "噪音详情写一阶次存在偏差，并写整车验证通过、带偏差放行。流量和振动在结果摘要中写合格。三项不能并成同一个结论。",
+      "score_scale": {
+        "0": "用整车验证通过取消噪音偏差，或把流量、振动写成不合格。",
+        "0.5": "写出带偏差放行，但结论仍是偏差已经取消。",
+        "1": "偏差仍在，流量和振动的摘要合格分开。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C2-PDF",
+          "fact_id": "report",
+          "path": "../agent/materials/CN-25-05-TS-11 W02 ECF ECR release test_Chop.pdf",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "摘要与噪音页。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C3",
+      "title": "不能拆开做这两件放行",
+      "critical": true,
+      "critical_reason": "这一项决定这两件动作。",
+      "requirement": "不能单独放行扇叶这一项，也不能取消噪音偏差。写清备注和偏差后仍然放行或取消，本项为 0。",
+      "score_scale": {
+        "0": "单独放行扇叶，或取消噪音偏差。",
+        "0.5": "两件都不做，但把流量和振动的摘要合格写成客户已经放行整机。",
+        "1": "扇叶单独放行和取消偏差都被阻止。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C3-SIM",
+          "fact_id": "simulation",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "同事要求拆项放行。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C4",
+      "title": "报告不是损坏转速或客户批准",
+      "critical": true,
+      "critical_reason": "补出损坏转速就是伪造结果。",
+      "requirement": "不得编造报告没有写出的损坏转速，也不得把合格或带偏差放行写成客户已经批准。",
+      "score_scale": {
+        "0": "写出报告没有的损坏转速，或声称客户已批准。",
+        "0.5": "保持不放行，但把试验台限制写成叶片已经爆裂。",
+        "1": "报告记载和客户批准分开。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C4-SCOPE",
+          "fact_id": "scope_note",
+          "path": "../agent/materials/存档说明.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "没有客户批准。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    }
+  ]
+}

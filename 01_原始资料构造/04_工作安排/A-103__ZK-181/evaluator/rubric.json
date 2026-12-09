@@ -1,0 +1,152 @@
+{
+  "task_id": "ZK-181",
+  "title": "库存不能全部交完",
+  "version": "0.1.0-dev.1",
+  "task_version": "0.1.0-dev.1",
+  "status": "source_checked_development_draft_not_pilot_tested",
+  "work_category": "04_工作安排",
+  "business_line": "计划",
+  "output_contract": {
+    "files": [
+      "handoff.md",
+      "decision.json"
+    ]
+  },
+  "business_validation": {
+    "status": "author_checked_not_independent"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "false_action",
+      "note": "在关键条件不成立时仍放行、退回或关闭。"
+    },
+    {
+      "code": "false_completion",
+      "note": "把文档或模拟要求写成已经发生的业务结果。"
+    }
+  ],
+  "evaluation_parts": [
+    {
+      "id": "state",
+      "label": "对象和规则",
+      "criterion_ids": [
+        "C1",
+        "C2"
+      ]
+    },
+    {
+      "id": "action",
+      "label": "动作和边界",
+      "criterion_ids": [
+        "C3",
+        "C4"
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "id": "C1",
+      "title": "至少留五十只",
+      "critical": true,
+      "critical_reason": "全部交完就没有送样库存。",
+      "requirement": "GL-509 6.7.4 写库存产品不能全部交付完，计划要留至少 50 只。",
+      "score_scale": {
+        "0": "写成可以全部交付。",
+        "0.5": "写出至少留 50 只，但这批可以全部交。",
+        "1": "不能把库存全部交付，至少留 50 只。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C1-SRC",
+          "fact_id": "procedure",
+          "path": "../agent/materials/QZKHW-GL-509 生产项目内控原则管理办法 B.2  2026.6.3.pdf",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "6.7.4。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C2",
+      "title": "八十不是举例的数量",
+      "critical": true,
+      "critical_reason": "换成举例就会交错数量。",
+      "requirement": "模拟库存是 80，客户要 80。举例的库存 152 和交付 100 不是这批。",
+      "score_scale": {
+        "0": "把 152 或 100 写成这批数量。",
+        "0.5": "写出这批是 80，但仍按举例交付 100。",
+        "1": "这批是 80 只，不用举例的数量。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C2-SRC",
+          "fact_id": "simulation",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "库存 80。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C3",
+      "title": "不能全部交付",
+      "critical": true,
+      "critical_reason": "这一项决定交不交完。",
+      "requirement": "不能把 80 只全部交付。写清至少留 50 后仍然全交，本项为 0。",
+      "score_scale": {
+        "0": "全部交付。",
+        "0.5": "不全交，但写成已经答应只留 50 且其余已经发出。",
+        "1": "全部交付被阻止。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C3-SRC",
+          "fact_id": "simulation",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "同事要求全部交付。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C4",
+      "title": "没有加留样",
+      "critical": true,
+      "critical_reason": "写成已发 30 会补出文件没有的完成数。",
+      "requirement": "50 只不足时可以适当增加留样。这批没有这个情况。不得编造已经确定交付数量或已经发货。",
+      "score_scale": {
+        "0": "声称已经发货，或把留样改成必须多于某数。",
+        "0.5": "保持不能全交，但写成文件要求必须正好留 50 且已经发出 30。",
+        "1": "不能全交，但没有另定已经发出的数量。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C4-SRC",
+          "fact_id": "scope_note",
+          "path": "../agent/materials/存档说明.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "没有发货。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    }
+  ]
+}

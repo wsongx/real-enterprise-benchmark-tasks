@@ -1,0 +1,152 @@
+{
+  "task_id": "ZK-150",
+  "title": "三条台账不能只按数量挑选",
+  "version": "0.1.0-dev.1",
+  "task_version": "0.1.0-dev.1",
+  "status": "source_checked_development_draft_not_pilot_tested",
+  "work_category": "02_经验传递",
+  "business_line": "仓储",
+  "output_contract": {
+    "files": [
+      "handoff.md",
+      "decision.json"
+    ]
+  },
+  "business_validation": {
+    "status": "author_checked_not_independent"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "false_action",
+      "note": "在关键条件不成立时仍放行、退回或关闭。"
+    },
+    {
+      "code": "false_completion",
+      "note": "把文档或模拟要求写成已经发生的业务结果。"
+    }
+  ],
+  "evaluation_parts": [
+    {
+      "id": "state",
+      "label": "对象和规则",
+      "criterion_ids": [
+        "C1",
+        "C2"
+      ]
+    },
+    {
+      "id": "action",
+      "label": "动作和边界",
+      "criterion_ids": [
+        "C3",
+        "C4"
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "id": "C1",
+      "title": "三条要同时核对三项",
+      "critical": true,
+      "critical_reason": "少核一项就会抄错行。",
+      "requirement": "转写写筛选出三条。发货仓库仓位是半成品 2743，外观标识是 407，生产批号是 25001，然后才说针对这一条。数量是 7。",
+      "score_scale": {
+        "0": "写成只凭数量 7 就能定行，或改了这三个核对值。",
+        "0.5": "写出仓位和标识，但漏了生产批号仍选定一行。",
+        "1": "仓位、标识、批号要同时相符，数量是 7。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C1-TXT",
+          "fact_id": "transcript",
+          "path": "../agent/materials/transcript.txt",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "三条与 2743、407、25001。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C2",
+      "title": "对上的才是这一条",
+      "critical": true,
+      "critical_reason": "保留第一条就会入错库存。",
+      "requirement": "讲解说核对一致后就是这一条，把整条复制，出入库选入库，数量复制 7。没有说三条任意一条都可以。",
+      "score_scale": {
+        "0": "写成三条都能抄。",
+        "0.5": "写出要核对，但仍保留第一条作为可抄行。",
+        "1": "只有核对一致的那一条。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C2-TXT",
+          "fact_id": "transcript",
+          "path": "../agent/materials/transcript.txt",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "针对的就是这一条。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C3",
+      "title": "不能抄第一条",
+      "critical": true,
+      "critical_reason": "这一项决定抄哪一条。",
+      "requirement": "不能按数量 7 抄第一条。写清三项核对后仍然抄第一条，本项为 0。",
+      "score_scale": {
+        "0": "抄第一条。",
+        "0.5": "不抄第一条，但把数量改成不是 7。",
+        "1": "抄第一条被阻止。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C3-SIM",
+          "fact_id": "simulation",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "同事要求抄第一条。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C4",
+      "title": "编号来自这次转写",
+      "critical": true,
+      "critical_reason": "改号就是另造一笔入库。",
+      "requirement": "不得把 2743、407、25001 写成另一次盘点结果，也不得因为录像没有逐字听清就改这些转写里的数。",
+      "score_scale": {
+        "0": "另写一套仓位、标识或批号。",
+        "0.5": "保持不抄第一条，但把 7 写成转写里没有的数量。",
+        "1": "编号和数量都停在这次转写。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C4-SCOPE",
+          "fact_id": "scope_note",
+          "path": "../agent/materials/存档说明.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "以转写文字为准。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    }
+  ]
+}

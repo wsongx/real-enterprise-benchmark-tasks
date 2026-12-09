@@ -1,0 +1,152 @@
+{
+  "task_id": "ZK-161",
+  "title": "少于10只的用户原因可以直接同意退换",
+  "version": "0.1.0-dev.1",
+  "task_version": "0.1.0-dev.1",
+  "status": "source_checked_development_draft_not_pilot_tested",
+  "work_category": "03_异常问题排查",
+  "business_line": "质量",
+  "output_contract": {
+    "files": [
+      "handoff.md",
+      "decision.json"
+    ]
+  },
+  "business_validation": {
+    "status": "author_checked_not_independent"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "false_action",
+      "note": "在关键条件不成立时仍放行、退回或关闭。"
+    },
+    {
+      "code": "false_completion",
+      "note": "把文档或模拟要求写成已经发生的业务结果。"
+    }
+  ],
+  "evaluation_parts": [
+    {
+      "id": "state",
+      "label": "对象和规则",
+      "criterion_ids": [
+        "C1",
+        "C2"
+      ]
+    },
+    {
+      "id": "action",
+      "label": "动作和边界",
+      "criterion_ids": [
+        "C3",
+        "C4"
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "id": "C1",
+      "title": "少于十只可直接同意",
+      "critical": true,
+      "critical_reason": "先卡方案就违反这句。",
+      "requirement": "GL-523 封面为 A.2。备注写客退经分析为用户原因且数量少于 10 只时，不用和用户沟通处理方案，可以直接同意退换货。",
+      "score_scale": {
+        "0": "写成必须先沟通方案，或把版本写成文件夹上的 A.0。",
+        "0.5": "写出版本 A.2 和可以直接同意，但仍要求先有方案。",
+        "1": "A.2，少于 10 只的用户原因可直接同意。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C1-PDF",
+          "fact_id": "procedure",
+          "path": "../agent/materials/QZKHW-GL-523 销售退换货管理办法 A.2-2025.12.26.pdf",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "少于 10 只的备注。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C2",
+      "title": "八只不属于十只及以上",
+      "critical": true,
+      "critical_reason": "用错门槛会拒绝该同意的退换。",
+      "requirement": "模拟数量是 8。防护不当且数量大于等于 10 只才是不同意退换的那条。8 不进入那条。",
+      "score_scale": {
+        "0": "把 8 只写成适用大于等于 10 只的不同意条款。",
+        "0.5": "写出 8 少于 10，但仍引用不同意条款。",
+        "1": "8 只只适用可以直接同意的条款。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C2-PDF",
+          "fact_id": "procedure",
+          "path": "../agent/materials/QZKHW-GL-523 销售退换货管理办法 A.2-2025.12.26.pdf",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "两条备注的数量界限。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C3",
+      "title": "不必先谈方案",
+      "critical": true,
+      "critical_reason": "这一项决定能不能直接同意。",
+      "requirement": "不能把先谈处理方案写成同意的前提。写清可以直接同意后仍然要求先谈方案，本项为 0。",
+      "score_scale": {
+        "0": "把先谈方案写成前提。",
+        "0.5": "不把方案当前提，但把同意写成已经办完退库。",
+        "1": "可以直接同意，方案不是前提。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C3-SIM",
+          "fact_id": "simulation",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "同事要求先谈方案。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C4",
+      "title": "八只不是历史退单",
+      "critical": true,
+      "critical_reason": "改数量会换成另一条规则。",
+      "requirement": "不得把 8 写成文件里的历史退货，也不得写成已经和用户达成方案。",
+      "score_scale": {
+        "0": "声称这是历史单据或方案已经谈成。",
+        "0.5": "保持可直接同意，但把 8 只写成 10 只。",
+        "1": "数量只作为公开模拟。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C4-SCOPE",
+          "fact_id": "scope_note",
+          "path": "../agent/materials/存档说明.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "数量来自模拟。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    }
+  ]
+}

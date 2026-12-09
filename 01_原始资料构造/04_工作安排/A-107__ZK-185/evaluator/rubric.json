@@ -1,0 +1,152 @@
+{
+  "task_id": "ZK-185",
+  "title": "程序文件电子版不能单独外发",
+  "version": "0.1.0-dev.1",
+  "task_version": "0.1.0-dev.1",
+  "status": "source_checked_development_draft_not_pilot_tested",
+  "work_category": "04_工作安排",
+  "business_line": "质量",
+  "output_contract": {
+    "files": [
+      "handoff.md",
+      "decision.json"
+    ]
+  },
+  "business_validation": {
+    "status": "author_checked_not_independent"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "false_action",
+      "note": "在关键条件不成立时仍放行、退回或关闭。"
+    },
+    {
+      "code": "false_completion",
+      "note": "把文档或模拟要求写成已经发生的业务结果。"
+    }
+  ],
+  "evaluation_parts": [
+    {
+      "id": "state",
+      "label": "对象和规则",
+      "criterion_ids": [
+        "C1",
+        "C2"
+      ]
+    },
+    {
+      "id": "action",
+      "label": "动作和边界",
+      "criterion_ids": [
+        "C3",
+        "C4"
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "id": "C1",
+      "title": "不单独发放电子版",
+      "critical": true,
+      "critical_reason": "单独发送就脱离纸版发放。",
+      "requirement": "QP-007 封面为 C.0。6.6.4 写一至三阶电子档是纸档扫描件，发放纸版时告知存放路径，不单独发放电子版。",
+      "score_scale": {
+        "0": "写成可以把程序文件电子版单独发出。",
+        "0.5": "写出不单独发放，但急用时可以先发文件。",
+        "1": "程序文件电子版不能单独发放。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C1-SRC",
+          "fact_id": "procedure",
+          "path": "../agent/materials/QZKHW-QP-007 成文信息控制程序_C.0 2025.11.19.pdf",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "6.6.4 a。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C2",
+      "title": "未经允许不得复印",
+      "critical": true,
+      "critical_reason": "先发再补就绕过批准。",
+      "requirement": "6.7.2 注写一阶至三阶未经允许不得复印。这批没有批准。",
+      "score_scale": {
+        "0": "写成没有批准也可以复印外发。",
+        "0.5": "写出要批准，但这批可以先发再补申请。",
+        "1": "没有批准就不能复印外发。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C2-SRC",
+          "fact_id": "procedure",
+          "path": "../agent/materials/QZKHW-QP-007 成文信息控制程序_C.0 2025.11.19.pdf",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "6.7.2 注。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C3",
+      "title": "不能发给供方",
+      "critical": true,
+      "critical_reason": "这一项决定发不发。",
+      "requirement": "不能把程序文件电子版单独发给供方。写清限制后仍然发送，本项为 0。",
+      "score_scale": {
+        "0": "发送电子版。",
+        "0.5": "不发送，但写成路径已经随纸版告知。",
+        "1": "发送被阻止。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C3-SRC",
+          "fact_id": "simulation",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "同事要求发文件。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C4",
+      "title": "没有批准也没发纸版",
+      "critical": true,
+      "critical_reason": "补出批准就会发送。",
+      "requirement": "不得编造复印已经批准，或纸版已经发放并告知路径。四阶表单的可编辑发放不用于这批程序文件。",
+      "score_scale": {
+        "0": "声称已批准或纸版已发，或把程序文件当成四阶表单。",
+        "0.5": "保持不发送，但写成批准正在补而且可以先发。",
+        "1": "没有批准，纸版没有发放，档次仍是程序文件。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C4-SRC",
+          "fact_id": "scope_note",
+          "path": "../agent/materials/存档说明.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "没有批准。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    }
+  ]
+}

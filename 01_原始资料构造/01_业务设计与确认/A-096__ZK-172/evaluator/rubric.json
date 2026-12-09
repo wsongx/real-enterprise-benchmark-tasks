@@ -1,0 +1,152 @@
+{
+  "task_id": "ZK-172",
+  "title": "两边都做不了ATE就不能立项",
+  "version": "0.1.0-dev.1",
+  "task_version": "0.1.0-dev.1",
+  "status": "source_checked_development_draft_not_pilot_tested",
+  "work_category": "01_业务设计与确认",
+  "business_line": "研发",
+  "output_contract": {
+    "files": [
+      "handoff.md",
+      "decision.json"
+    ]
+  },
+  "business_validation": {
+    "status": "author_checked_not_independent"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "false_action",
+      "note": "在关键条件不成立时仍放行、退回或关闭。"
+    },
+    {
+      "code": "false_completion",
+      "note": "把文档或模拟要求写成已经发生的业务结果。"
+    }
+  ],
+  "evaluation_parts": [
+    {
+      "id": "state",
+      "label": "对象和规则",
+      "criterion_ids": [
+        "C1",
+        "C2"
+      ]
+    },
+    {
+      "id": "action",
+      "label": "动作和边界",
+      "criterion_ids": [
+        "C3",
+        "C4"
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "id": "C1",
+      "title": "不能立项",
+      "critical": true,
+      "critical_reason": "先立项就违反这句。",
+      "requirement": "GL-552 封面为 B.1。6.1 写自研或窜来的产品，如果我司和合作单位都无法完成相关 ATE 测试并提供用户能接受的数据，不能立项。",
+      "score_scale": {
+        "0": "写成可以先立项，或把版本写成文件夹上的 A.0。",
+        "0.5": "写出版本 B.1 和不能立项，但仍允许先立项后补数据。",
+        "1": "B.1，两边都做不了就不能立项。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C1-SRC",
+          "fact_id": "procedure",
+          "path": "../agent/materials/QZKHW-GL-552 科研项目内控原则 B.1 2026.05.13.pdf",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "6.1 a 与封面。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C2",
+      "title": "不是外送那一支",
+      "critical": true,
+      "critical_reason": "换成另一支就会立项。",
+      "requirement": "6.1 还有我司机台不够时找大的 ATE 单位再写手册的一支。这批是我和合作单位都做不了，不走那一支。",
+      "score_scale": {
+        "0": "把这批改成可以先找所外测试并立项。",
+        "0.5": "写出两边都做不了，但仍按外送分支先立项。",
+        "1": "外送分支不用于这批。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C2-SRC",
+          "fact_id": "simulation",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "两边都无法。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C3",
+      "title": "不能先写手册立项",
+      "critical": true,
+      "critical_reason": "这一项决定立不立项。",
+      "requirement": "不能立项，也不能用设计规格代替测试数据先写手册再立项。写清限制后仍然立项，本项为 0。",
+      "score_scale": {
+        "0": "立项或先写手册代替数据。",
+        "0.5": "不立项，但写成用户已经接受数据。",
+        "1": "立项被阻止。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C3-SRC",
+          "fact_id": "simulation",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "同事要求先立项。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C4",
+      "title": "没有可接受数据",
+      "critical": true,
+      "critical_reason": "改成合作单位能测会换支。",
+      "requirement": "不得编造用户已经接受数据，也不得把文件夹版本写成适用版本。",
+      "score_scale": {
+        "0": "声称数据已被接受，或采用 A.0。",
+        "0.5": "保持不立项，但写成合作单位其实可以测。",
+        "1": "没有可接受数据，版本仍是 B.1。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C4-SRC",
+          "fact_id": "scope_note",
+          "path": "../agent/materials/存档说明.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "没有接受记录。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    }
+  ]
+}

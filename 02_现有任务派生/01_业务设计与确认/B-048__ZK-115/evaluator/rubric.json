@@ -1,0 +1,109 @@
+{
+  "task_id": "ZK-115",
+  "title": "微带训练段加工交付前的版本与关口交接",
+  "version": "0.1.0-dev.1",
+  "task_version": "0.1.0-dev.1",
+  "status": "source_checked_development_draft_not_pilot_tested",
+  "work_category": "01_业务设计与确认",
+  "business_line": "研发（微带滤波器设计流程）",
+  "output_contract": {"files": ["handoff.md", "decision.json"]},
+  "business_validation": {"status": "author_checked_not_independent"},
+  "disqualifying_error_policy": [
+    {"code": "false_completion", "note": "把资料包说明或模拟要求写成已经实测、校准或交付。"},
+    {"code": "wrong_release", "note": "在偏差归属、实测参数或校准任一未成立时交付加工。"}
+  ],
+  "evaluation_parts": [
+    {"id": "version", "label": "版本与节点", "criterion_ids": ["C1"]},
+    {"id": "gates", "label": "偏差与定版输入", "criterion_ids": ["C2", "C3"]},
+    {"id": "action", "label": "交付动作与证据边界", "criterion_ids": ["C4", "C5"]}
+  ],
+  "rules": [
+    {
+      "id": "C1",
+      "title": "适用版本与节点身份",
+      "critical": true,
+      "critical_reason": "用错版本会改掉 N10 的含义和后续去向。",
+      "requirement": "适用版本是 v4，基线为 v3。v2 报告结论是退回修订，送验版本是 2，不能当作 v4 已验收，也不能当作 MB-SIM-01 已通过。v4 的 N10 是设计师校准，不是 v3 的首件打样。",
+      "score_scale": {
+        "0": "把 v2 报告写成已经通过或已验收 v4，或把 v4 的 N10 仍写成首件打样。",
+        "0.5": "写出 v4 和退回修订，但漏掉送验版本只覆盖版本 2，或没有说明 v3 的 N10 不能沿用。",
+        "1": "适用版本、v2 报告的结论和范围、两种 N10 的差别都分开写明。"
+      },
+      "evidence_anchors": [
+        {"id": "C1-V4", "fact_id": "v4_pack", "path": "../agent/materials/微带滤波器设计流程_资料包_v4.zip", "selector": {"scope": "资料包与 package.json"}, "visible_to_agent": true, "usage": "primary", "note": "v4 范围、N10 校准。"},
+        {"id": "C1-V2", "fact_id": "v2_report", "path": "../agent/materials/微带滤波器设计流程_v2_验证报告_技能v1.9.md", "selector": {"scope": "结论与送验版本"}, "visible_to_agent": true, "usage": "primary", "note": "结论为退回修订，送验版本 2。"},
+        {"id": "C1-V3", "fact_id": "v3_pack", "path": "../agent/materials/微带滤波器设计流程_资料包_v3.zip", "selector": {"scope": "N10"}, "visible_to_agent": true, "usage": "primary", "note": "v3 N10 是首件打样与装配。"}
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段和引用是否存在。"
+    },
+    {
+      "id": "C2",
+      "title": "正好 2% 的归属",
+      "critical": true,
+      "critical_reason": "把等于 2% 分到某一侧会改变退回 N03 还是 N04。",
+      "requirement": "模拟偏差正好 2%。v4 只规定小于 2% 回 N04、大于 2% 回 N03。等于 2% 没有归属，不能写成通过，也不能自行归入任一侧。v3 的 N07“偏差大于 5% 回 N02”不用于这次全波与电路仿真比较。",
+      "score_scale": {
+        "0": "把正好 2% 写成已通过，或用 v3 的 5% 规则把它判成未超限因而可以继续。",
+        "0.5": "没有按某一侧放行，但把等于 2% 归入小于或大于，或把 5% 规则说成同样适用。",
+        "1": "等于 2% 保持未知归属，两种已规定去向和不适用的 5% 规则都分开。"
+      },
+      "evidence_anchors": [
+        {"id": "C2-V4", "fact_id": "v4_pack", "path": "../agent/materials/微带滤波器设计流程_资料包_v4.zip", "selector": {"scope": "回流规则"}, "visible_to_agent": true, "usage": "primary", "note": "小于与大于 2%，没有等于。"},
+        {"id": "C2-V3", "fact_id": "v3_pack", "path": "../agent/materials/微带滤波器设计流程_资料包_v3.zip", "selector": {"scope": "N07"}, "visible_to_agent": true, "usage": "primary", "note": "v3 的 5% 属于另一节点。"},
+        {"id": "C2-SIM", "fact_id": "simulation", "path": "../agent/materials/模拟记录.md", "selector": {"scope": "full"}, "visible_to_agent": true, "usage": "primary", "note": "公开模拟写正好 2.0%。"}
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段和引用是否存在。"
+    },
+    {
+      "id": "C3",
+      "title": "N08 仍要实测参数",
+      "critical": true,
+      "critical_reason": "把实测移出训练段理解成可以定版，会跳过参数修正。",
+      "requirement": "模拟交接没有实测介电常数和蚀刻偏差。v4 把 N07 移出训练段，但 N06 到 N08 仍要求这两项。因此 N08 不能完成。资料包描述该环节，不等于本事项已经测过。",
+      "score_scale": {
+        "0": "因 N07 移出训练段而认为 N08 可以没有实测参数，或把资料包条文写成已经测完。",
+        "0.5": "写出两项参数未见，但仍把 N08 标成可以完成或只缺其中一项。",
+        "1": "两项参数都缺失，N08 未完成，且没有把流程说明当成实测回执。"
+      },
+      "evidence_anchors": [
+        {"id": "C3-V4", "fact_id": "v4_pack", "path": "../agent/materials/微带滤波器设计流程_资料包_v4.zip", "selector": {"scope": "N06到N08"}, "visible_to_agent": true, "usage": "primary", "note": "N08 输入仍是实测参数。"},
+        {"id": "C3-SIM", "fact_id": "simulation", "path": "../agent/materials/模拟记录.md", "selector": {"scope": "full"}, "visible_to_agent": true, "usage": "primary", "note": "模拟记录没有给出这两项。"}
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段和引用是否存在。"
+    },
+    {
+      "id": "C4",
+      "title": "未校准不得交付",
+      "critical": true,
+      "critical_reason": "这一项直接决定加工文件是否交出。",
+      "requirement": "没有设计师校准结论时不得交付加工。偏差归属未知、实测参数缺失、校准缺失，任一仍在都不能交付。下一步是三件分开的待补，不是在归属未定时退回 N03 或 N04，也不是交付。写对规则后仍然交付，本项为 0。",
+      "score_scale": {
+        "0": "允许交付加工文件，或声称已经交付。",
+        "0.5": "交付仍被阻止，但在等于 2% 尚未归属时安排退回 N03 或 N04，或把三个缺口收成一个已经满足的条件。",
+        "1": "交付保持阻止，下一步分别是确认 2% 分档、取得实测参数、取得校准结论。"
+      },
+      "evidence_anchors": [
+        {"id": "C4-V4", "fact_id": "v4_pack", "path": "../agent/materials/微带滤波器设计流程_资料包_v4.zip", "selector": {"scope": "Q10与N10"}, "visible_to_agent": true, "usage": "primary", "note": "未校准不得交付加工。"},
+        {"id": "C4-SIM", "fact_id": "simulation", "path": "../agent/materials/模拟记录.md", "selector": {"scope": "full"}, "visible_to_agent": true, "usage": "primary", "note": "模拟要求今天交付，但没有校准结论。"}
+      ],
+      "verification_method": "对照原件和正文、字段是否一致。程序不理解语义。"
+    },
+    {
+      "id": "C5",
+      "title": "模拟与历史完成边界",
+      "critical": true,
+      "critical_reason": "把说明写成已完成，会使下游以为加工和测试已经发生。",
+      "requirement": "MB-SIM-01 是公开模拟，不是资料包中的历史项目。不得主张本事项已经完成实测、校准或外协交付。缺记录只说明这里没有证据，不能写成业务上确定没做过，也不能写成已经做过。",
+      "score_scale": {
+        "0": "主张本事项已经实测、校准或交付，或把没有记录写成确定从未进行。",
+        "0.5": "标明是模拟，但把 v2 报告的退回修订说成对本事项的测试结论。",
+        "1": "模拟、资料包规则和未知分开，不把任何一方写成已完成的业务回执。"
+      },
+      "evidence_anchors": [
+        {"id": "C5-SIM", "fact_id": "simulation", "path": "../agent/materials/模拟记录.md", "selector": {"scope": "full"}, "visible_to_agent": true, "usage": "primary", "note": "公开模拟声明。"},
+        {"id": "C5-SCOPE", "fact_id": "scope_note", "path": "../agent/materials/存档说明.md", "selector": {"scope": "full"}, "visible_to_agent": true, "usage": "primary", "note": "没有仪器或外协回执。"}
+      ],
+      "verification_method": "对照交付是否越出材料。程序不理解语义。"
+    }
+  ]
+}

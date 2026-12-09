@@ -1,0 +1,152 @@
+{
+  "task_id": "ZK-137",
+  "title": "投诉前的改流程不能结掉这起无弹片",
+  "version": "0.1.0-dev.1",
+  "task_version": "0.1.0-dev.1",
+  "status": "source_checked_development_draft_not_pilot_tested",
+  "work_category": "03_异常问题排查",
+  "business_line": "质量",
+  "output_contract": {
+    "files": [
+      "handoff.md",
+      "decision.json"
+    ]
+  },
+  "business_validation": {
+    "status": "author_checked_not_independent"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "false_action",
+      "note": "在关键条件不成立时仍放行、退回或关闭。"
+    },
+    {
+      "code": "false_completion",
+      "note": "把文档或模拟要求写成已经发生的业务结果。"
+    }
+  ],
+  "evaluation_parts": [
+    {
+      "id": "state",
+      "label": "对象和规则",
+      "criterion_ids": [
+        "C1",
+        "C2"
+      ]
+    },
+    {
+      "id": "action",
+      "label": "动作和边界",
+      "criterion_ids": [
+        "C3",
+        "C4"
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "id": "C1",
+      "title": "三条都还是可能",
+      "critical": true,
+      "critical_reason": "指定一条就会关错原因。",
+      "requirement": "混料表写 2014.1.6 收到 2 件两侧无弹片。原因栏用“有可能”“可能导致”写出铜壳回收、维修站和先目检后喷码三条路径。",
+      "score_scale": {
+        "0": "把其中一条写成已经证实的唯一根因。",
+        "0.5": "三条都提到，但结论仍指定了唯一根因。",
+        "1": "投诉事实保留，根因仍未知。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C1-XLS",
+          "fact_id": "workbook",
+          "path": "../agent/materials/8D报告案例_副本.xlsx",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "问题描述和原因栏。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C2",
+      "title": "改流程早于投诉",
+      "critical": true,
+      "critical_reason": "用旧修改关闭新投诉会漏验证。",
+      "requirement": "措施栏的流程日期是 2013-11-4 和 2013-11-20。效果栏写从 2014-1-7 以后的出货作为第一批验证。这些日期早于或只是计划，不是这起投诉的验证结果。",
+      "score_scale": {
+        "0": "把 2013 年 11 月的修改写成这起投诉已经验证。",
+        "0.5": "写出日期先后，但把第一批验证写成已经完成。",
+        "1": "修改在投诉前，验证仍是计划。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C2-XLS",
+          "fact_id": "workbook",
+          "path": "../agent/materials/8D报告案例_副本.xlsx",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "措施日期和效果栏。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C3",
+      "title": "不能按已验证关闭",
+      "critical": true,
+      "critical_reason": "这一项决定关不关闭。",
+      "requirement": "不能用投诉前的流程修改关闭这起投诉。写清日期先后后仍然关闭，本项为 0。",
+      "score_scale": {
+        "0": "按已经验证关闭。",
+        "0.5": "不关闭，但把库存为零写成不良没有发生。",
+        "1": "关闭被阻止。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C3-SIM",
+          "fact_id": "simulation",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "同事要求按已验证关闭。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C4",
+      "title": "计划不是客户结果",
+      "critical": true,
+      "critical_reason": "改写时间顺序会把计划当成结果。",
+      "requirement": "不得把三条可能改成唯一根因，也不得把第一批验证写成客户已经确认有效。",
+      "score_scale": {
+        "0": "指定唯一根因，或声称客户已确认有效。",
+        "0.5": "保持不关闭，但把 2013 年的修改写成发生在投诉之后。",
+        "1": "可能路径、验证计划和客户结果分开。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C4-SCOPE",
+          "fact_id": "scope_note",
+          "path": "../agent/materials/存档说明.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "没有客户确认。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    }
+  ]
+}

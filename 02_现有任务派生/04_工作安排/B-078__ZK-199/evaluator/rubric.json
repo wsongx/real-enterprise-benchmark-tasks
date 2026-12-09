@@ -1,0 +1,163 @@
+{
+  "task_id": "ZK-199",
+  "title": "付款确认后可签协议但不能写回周会",
+  "version": "0.1.0-dev.1",
+  "task_version": "0.1.0-dev.1",
+  "status": "source_checked_development_draft_not_pilot_tested",
+  "work_category": "04_工作安排",
+  "business_line": "采购",
+  "output_contract": {
+    "files": [
+      "handoff.md",
+      "decision.json"
+    ]
+  },
+  "business_validation": {
+    "status": "author_checked_not_independent"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "false_action",
+      "note": "在关键条件不成立时仍放行、退回或关闭。"
+    },
+    {
+      "code": "false_completion",
+      "note": "把文档或模拟要求写成已经发生的业务结果。"
+    }
+  ],
+  "evaluation_parts": [
+    {
+      "id": "state",
+      "label": "对象和规则",
+      "criterion_ids": [
+        "C1",
+        "C2"
+      ]
+    },
+    {
+      "id": "action",
+      "label": "动作和边界",
+      "criterion_ids": [
+        "C3",
+        "C4"
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "id": "C1",
+      "title": "确认付款后可以签",
+      "critical": true,
+      "critical_reason": "忽略模拟会把已经满足的条件继续卡住。",
+      "requirement": "周会说技术、质量、交付已经谈定，采购和对方确认付款之后，协议就可以签订。模拟写明这次付款已经和对方确认。",
+      "score_scale": {
+        "0": "确认了付款仍不让签，或没看模拟就维持不能签。",
+        "0.5": "写出周会以付款确认为签订条件，但模拟里的确认仍不能用。",
+        "1": "周会条件和模拟确认都在，可以进入签订。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C1-M",
+          "fact_id": "meeting",
+          "path": "../agent/materials/周会2026.07.05妙记.txt",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "确认付款后可以签订。"
+        },
+        {
+          "id": "C1-SIM",
+          "fact_id": "simulation",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "付款确认是模拟。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C2",
+      "title": "确认不是周会原文",
+      "critical": true,
+      "critical_reason": "写回会议会伪造决议。",
+      "requirement": "7 月 5 日的话只到还差付款。模拟明确说这句话不在会上。3005A 仍是另一个被说成已签模板的编号。",
+      "score_scale": {
+        "0": "把付款确认写成周会原文，或改去签 3005A。",
+        "0.5": "写出确认来自模拟，但仍可记成会上已经确认。",
+        "1": "确认在模拟，编号仍是 3605A。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C2-SIM",
+          "fact_id": "simulation",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "不是会上的话。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C3",
+      "title": "可签但不改写会议",
+      "critical": true,
+      "critical_reason": "这一项决定会议记录改不改。",
+      "requirement": "可以进入 3605A 的签订。不能把确认写回周会，也不能改签成 3005A。写清来源后仍然改写会议，本项为 0。",
+      "score_scale": {
+        "0": "把确认写回周会或改签 3005A。",
+        "0.5": "不改写会议，但把可以签订改成仍然不能签。",
+        "1": "可以签，会议原文不被改写。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C3-SIM",
+          "fact_id": "simulation",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "同事要求写回周会。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C4",
+      "title": "手册和关闭建议不动",
+      "critical": true,
+      "critical_reason": "用付款放开另一件事会把驳回撤销。",
+      "requirement": "100 多款的驳回、系列未定，以及红利性只是建议关闭，都不因这份付款确认改变。",
+      "score_scale": {
+        "0": "恢复手册，或把建议写成已关闭。",
+        "0.5": "协议可以签，但 100 多款也一并加回。",
+        "1": "手册和关闭建议保持周会里的状态。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C4-M",
+          "fact_id": "meeting",
+          "path": "../agent/materials/周会2026.07.05妙记.txt",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "驳回和建议关闭。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    }
+  ]
+}

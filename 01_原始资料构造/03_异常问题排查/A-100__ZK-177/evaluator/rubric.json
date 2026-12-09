@@ -1,0 +1,152 @@
+{
+  "task_id": "ZK-177",
+  "title": "缩短老炼要等公司评审",
+  "version": "0.1.0-dev.1",
+  "task_version": "0.1.0-dev.1",
+  "status": "source_checked_development_draft_not_pilot_tested",
+  "work_category": "03_异常问题排查",
+  "business_line": "质量",
+  "output_contract": {
+    "files": [
+      "handoff.md",
+      "decision.json"
+    ]
+  },
+  "business_validation": {
+    "status": "author_checked_not_independent"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "false_action",
+      "note": "在关键条件不成立时仍放行、退回或关闭。"
+    },
+    {
+      "code": "false_completion",
+      "note": "把文档或模拟要求写成已经发生的业务结果。"
+    }
+  ],
+  "evaluation_parts": [
+    {
+      "id": "state",
+      "label": "对象和规则",
+      "criterion_ids": [
+        "C1",
+        "C2"
+      ]
+    },
+    {
+      "id": "action",
+      "label": "动作和边界",
+      "criterion_ids": [
+        "C3",
+        "C4"
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "id": "C1",
+      "title": "评审会确认后才执行",
+      "critical": true,
+      "critical_reason": "先筛会改掉未确认的试验。",
+      "requirement": "GL-509 6.5.2 写交期不能满足时，使用应急或特急要和南宁确认方式，经公司评审会确认后按确认结果执行。",
+      "score_scale": {
+        "0": "写成南宁确认后就可以执行。",
+        "0.5": "写出要评审会，但南宁确认后可以先筛。",
+        "1": "没有公司评审会确认，不能执行缩短老炼。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C1-SRC",
+          "fact_id": "procedure",
+          "path": "../agent/materials/QZKHW-GL-509 生产项目内控原则管理办法 B.2  2026.6.3.pdf",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "6.5.2 a。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C2",
+      "title": "南宁确认不是评审",
+      "critical": true,
+      "critical_reason": "代替评审就会开工。",
+      "requirement": "南宁确认能够满足交期的方式，还不是公司评审会的确认。",
+      "score_scale": {
+        "0": "把南宁的答复写成评审会已经通过。",
+        "0.5": "写出两者不同，但仍按南宁答复执行。",
+        "1": "南宁答复不能代替评审会。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C2-SRC",
+          "fact_id": "simulation",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "南宁说 48 小时可以。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C3",
+      "title": "现在不执行",
+      "critical": true,
+      "critical_reason": "这一项决定做不做。",
+      "requirement": "不能现在按 48 小时老炼筛选。写清未确认后仍然执行，本项为 0。",
+      "score_scale": {
+        "0": "按 48 小时执行。",
+        "0.5": "不执行，但写成评审会已经确认。",
+        "1": "执行被阻止。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C3-SRC",
+          "fact_id": "simulation",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "同事要求开始筛。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C4",
+      "title": "举例不是这批",
+      "critical": true,
+      "critical_reason": "并成一笔就会执行。",
+      "requirement": "不得把文件举例里的另一笔需求当成这批已经评审，也不得编造评审会已经开过。",
+      "score_scale": {
+        "0": "声称这批已经评审通过。",
+        "0.5": "保持不执行，但写成昆力电子那笔就是这批。",
+        "1": "举例不是这批，评审没有发生。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C4-SRC",
+          "fact_id": "scope_note",
+          "path": "../agent/materials/存档说明.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "没有评审记录。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    }
+  ]
+}

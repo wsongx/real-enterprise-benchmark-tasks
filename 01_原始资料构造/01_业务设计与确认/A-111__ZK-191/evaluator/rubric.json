@@ -1,0 +1,152 @@
+{
+  "task_id": "ZK-191",
+  "title": "五所现在不因四院条款追加设计人员说明",
+  "version": "0.1.0-dev.1",
+  "task_version": "0.1.0-dev.1",
+  "status": "source_checked_development_draft_not_pilot_tested",
+  "work_category": "01_业务设计与确认",
+  "business_line": "质量",
+  "output_contract": {
+    "files": [
+      "handoff.md",
+      "decision.json"
+    ]
+  },
+  "business_validation": {
+    "status": "author_checked_not_independent"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "false_action",
+      "note": "在关键条件不成立时仍放行、退回或关闭。"
+    },
+    {
+      "code": "false_completion",
+      "note": "把文档或模拟要求写成已经发生的业务结果。"
+    }
+  ],
+  "evaluation_parts": [
+    {
+      "id": "state",
+      "label": "对象和规则",
+      "criterion_ids": [
+        "C1",
+        "C2"
+      ]
+    },
+    {
+      "id": "action",
+      "label": "动作和边界",
+      "criterion_ids": [
+        "C3",
+        "C4"
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "id": "C1",
+      "title": "这是四院的要求",
+      "critical": true,
+      "critical_reason": "当成必备就会多补一项。",
+      "requirement": "正文注写设计人员以及工艺使用说明是四院提出的审查要求。",
+      "score_scale": {
+        "0": "写成这是 5 所已经规定的必备项。",
+        "0.5": "写出是四院提出的，但 5 所现在也必须补。",
+        "1": "这项来自四院，不是 5 所已经提出的必备项。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C1-SRC",
+          "fact_id": "procedure",
+          "path": "../agent/materials/QZKHW-GL-511 国产化资料填写以及认证管理办法 B.0 2026.3.13.pdf",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "注 5。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C2",
+      "title": "五所目前还未提出",
+      "critical": true,
+      "critical_reason": "忽略目前还未提出就会现在追供方。",
+      "requirement": "同一注写 5 所目前还未提出此要求。模拟也没有 5 所来文。",
+      "score_scale": {
+        "0": "写成 5 所已经要求提供。",
+        "0.5": "写出目前还未提出，但这批仍必须现在提供。",
+        "1": "5 所目前没有提出这项。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C2-SRC",
+          "fact_id": "procedure",
+          "path": "../agent/materials/QZKHW-GL-511 国产化资料填写以及认证管理办法 B.0 2026.3.13.pdf",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "注 5 后半。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C3",
+      "title": "现在不追加",
+      "critical": true,
+      "critical_reason": "这一项决定现在补不补。",
+      "requirement": "不能把这项写成这批 5 所认证现在就必须提供。写清尚未提出后仍然追加，本项为 0。",
+      "score_scale": {
+        "0": "现在就必须提供。",
+        "0.5": "不追加，但写成 5 所已经来文要求。",
+        "1": "现在追加被阻止。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C3-SRC",
+          "fact_id": "simulation",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "同事要求现在补上。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C4",
+      "title": "不是永远不需要",
+      "critical": true,
+      "critical_reason": "写成永远不要会漏掉以后的要求。",
+      "requirement": "还未提出不是永远不需要，也不是 5 所已经禁止提供。不得编造来文。",
+      "score_scale": {
+        "0": "写成永远不需要，或声称已经来文。",
+        "0.5": "保持现在不必提供，但写成 5 所已经明确永远不要。",
+        "1": "现在不必提供，但不是永远排除。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C4-SRC",
+          "fact_id": "scope_note",
+          "path": "../agent/materials/存档说明.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "没有来文。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    }
+  ]
+}

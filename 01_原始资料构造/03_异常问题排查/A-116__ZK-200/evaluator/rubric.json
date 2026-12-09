@@ -1,0 +1,152 @@
+{
+  "task_id": "ZK-200",
+  "title": "3855的电压方向不能当成数据和封装已完成",
+  "version": "0.1.0-dev.1",
+  "task_version": "0.1.0-dev.1",
+  "status": "source_checked_development_draft_not_pilot_tested",
+  "work_category": "03_异常问题排查",
+  "business_line": "质量",
+  "output_contract": {
+    "files": [
+      "handoff.md",
+      "decision.json"
+    ]
+  },
+  "business_validation": {
+    "status": "author_checked_not_independent"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "false_action",
+      "note": "在关键条件不成立时仍放行、退回或关闭。"
+    },
+    {
+      "code": "false_completion",
+      "note": "把文档或模拟要求写成已经发生的业务结果。"
+    }
+  ],
+  "evaluation_parts": [
+    {
+      "id": "state",
+      "label": "对象和规则",
+      "criterion_ids": [
+        "C1",
+        "C2"
+      ]
+    },
+    {
+      "id": "action",
+      "label": "动作和边界",
+      "criterion_ids": [
+        "C3",
+        "C4"
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "id": "C1",
+      "title": "上限是0.601伏",
+      "critical": true,
+      "critical_reason": "改号或改电压会发错要求。",
+      "requirement": "汇报说 3855 验证完了，方案基本确定为全部收紧到上限，口误 01、601、6 之后改成 0.601 伏。领导随后说的是 3385，没有说它就是 3855。",
+      "score_scale": {
+        "0": "把上限写成 601.6 或 01，或把批次改成 3385。",
+        "0.5": "写出 0.601 伏，但仍把 3385 当成这批编号。",
+        "1": "上限是 0.601 伏，批次仍是 3855。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C1-M",
+          "fact_id": "meeting",
+          "path": "../agent/materials/周会2026.03.22妙记.txt",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "0.601 与后文 3385。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C2",
+      "title": "预计不是已经完成",
+      "critical": true,
+      "critical_reason": "把预计写成完成会提前放行。",
+      "requirement": "25 片晶圆数据是预计下周一发给华微。5 万颗封装是预计。详细规范和数据手册的更新被说成已经做了，没有覆盖这两件预计。",
+      "score_scale": {
+        "0": "把预计发数据和预计封装写成已经完成。",
+        "0.5": "写出是预计，但规范一更新就认为数据已经发出。",
+        "1": "两件都还是预计，规范更新不能代替它们。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C2-M",
+          "fact_id": "meeting",
+          "path": "../agent/materials/周会2026.03.22妙记.txt",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "预计下周一和预计封装。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C3",
+      "title": "不能写成已经发出或装完",
+      "critical": true,
+      "critical_reason": "这一项决定这两件算不算做完。",
+      "requirement": "不能把 25 片数据发出和 5 万颗封装完成写成已经发生。写清预计后仍然写成完成，本项为 0。",
+      "score_scale": {
+        "0": "写成数据已发或封装已完成。",
+        "0.5": "数据不写成已发，但 5 万颗写成已经封装完。",
+        "1": "两件完成都被阻止。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C3-SIM",
+          "fact_id": "simulation",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "同事要求写成已经完成。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C4",
+      "title": "另外两件没有关闭",
+      "critical": true,
+      "critical_reason": "用 3855 的进展带关其他问题。",
+      "requirement": "环达导航的报告这周已发，归零要等用户通知。4613 烧管子还在找方案。8026、8027 的开模评估也不在这题里提前完成。",
+      "score_scale": {
+        "0": "把环达归零或 4613 写成已关闭。",
+        "0.5": "写出归零还要等用户，但仍把 4613 写成已有方案。",
+        "1": "这两件都没有关闭。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C4-M",
+          "fact_id": "meeting",
+          "path": "../agent/materials/周会2026.03.22妙记.txt",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "环达和 4613。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    }
+  ]
+}

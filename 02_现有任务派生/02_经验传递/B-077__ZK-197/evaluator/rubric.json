@@ -1,0 +1,163 @@
+{
+  "task_id": "ZK-197",
+  "title": "审核回复后继续打印但不解释前面的差额",
+  "version": "0.1.0-dev.1",
+  "task_version": "0.1.0-dev.1",
+  "status": "source_checked_development_draft_not_pilot_tested",
+  "work_category": "02_经验传递",
+  "business_line": "质量",
+  "output_contract": {
+    "files": [
+      "handoff.md",
+      "decision.json"
+    ]
+  },
+  "business_validation": {
+    "status": "author_checked_not_independent"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "false_action",
+      "note": "在关键条件不成立时仍放行、退回或关闭。"
+    },
+    {
+      "code": "false_completion",
+      "note": "把文档或模拟要求写成已经发生的业务结果。"
+    }
+  ],
+  "evaluation_parts": [
+    {
+      "id": "state",
+      "label": "对象和规则",
+      "criterion_ids": [
+        "C1",
+        "C2"
+      ]
+    },
+    {
+      "id": "action",
+      "label": "动作和边界",
+      "criterion_ids": [
+        "C3",
+        "C4"
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "id": "C1",
+      "title": "回复在续录才出现",
+      "critical": true,
+      "critical_reason": "并成一步会让初稿提前完成。",
+      "requirement": "续录开头写审核已经完成，所以继续后面的步骤。初稿结尾仍是等回复。不能把两段收成同一步。",
+      "score_scale": {
+        "0": "用续录的完成状态改写初稿当时已经审完。",
+        "0.5": "写出两段不同，但仍从初稿直接标成已完成。",
+        "1": "审核回复在续录，初稿当时还在等。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C1-L",
+          "fact_id": "later",
+          "path": "../agent/materials/续录妙记.txt",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "续录开头已审核。"
+        },
+        {
+          "id": "C1-D",
+          "fact_id": "draft",
+          "path": "../agent/materials/初稿妙记.txt",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "初稿结尾等回复。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C2",
+      "title": "双面打印仍要核对当天",
+      "critical": true,
+      "critical_reason": "跳过核对会打出另一天的证。",
+      "requirement": "续录写合格证是双面，正面和背面都要检查是不是今天的数据，对得上才打。",
+      "score_scale": {
+        "0": "不对数据就打印。",
+        "0.5": "写出要核对今天的数据，但对不上也可以先打。",
+        "1": "双面打印，而且必须对得上当天数据。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C2-L",
+          "fact_id": "later",
+          "path": "../agent/materials/续录妙记.txt",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "双面和当天数据。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C3",
+      "title": "3361不解释差额",
+      "critical": true,
+      "critical_reason": "这一项决定能不能用新数抹平旧差。",
+      "requirement": "续录填台账时说到 3361。它没有演算 3373 和 3364 差在哪里。不能用它把初稿的差额结清。写清两段后仍然拿 3361 结差，本项为 0。",
+      "score_scale": {
+        "0": "用 3361 结清前面的差额。",
+        "0.5": "不把 3361 当差额结论，但把续录退回成还不能打印。",
+        "1": "可以继续打印流程，3361 不解释差额。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C3-L",
+          "fact_id": "later",
+          "path": "../agent/materials/续录妙记.txt",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "3361 只在续录出现。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C4",
+      "title": "完成状态不倒回初稿",
+      "critical": true,
+      "critical_reason": "倒回初稿会提前关闭待审的稿。",
+      "requirement": "续录说标绿表示资料已经出，盖章合格证已经给市场，纸质报告放在讲解人自己这里。这不是初稿阶段的状态，也没有另一份归档记录。",
+      "score_scale": {
+        "0": "把标绿倒回初稿，或写成报告已经另交档案。",
+        "0.5": "写出完成在续录，但纸质报告写成已经不在讲解人处。",
+        "1": "完成只属于续录，纸质报告仍是自述由本人保管。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C4-L",
+          "fact_id": "later",
+          "path": "../agent/materials/续录妙记.txt",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "标绿和纸质保管。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    }
+  ]
+}

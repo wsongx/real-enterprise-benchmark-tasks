@@ -1,0 +1,152 @@
+{
+  "task_id": "ZK-190",
+  "title": "机台不够不能直接改成不能立项",
+  "version": "0.1.0-dev.1",
+  "task_version": "0.1.0-dev.1",
+  "status": "source_checked_development_draft_not_pilot_tested",
+  "work_category": "01_业务设计与确认",
+  "business_line": "研发",
+  "output_contract": {
+    "files": [
+      "handoff.md",
+      "decision.json"
+    ]
+  },
+  "business_validation": {
+    "status": "author_checked_not_independent"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "false_action",
+      "note": "在关键条件不成立时仍放行、退回或关闭。"
+    },
+    {
+      "code": "false_completion",
+      "note": "把文档或模拟要求写成已经发生的业务结果。"
+    }
+  ],
+  "evaluation_parts": [
+    {
+      "id": "state",
+      "label": "对象和规则",
+      "criterion_ids": [
+        "C1",
+        "C2"
+      ]
+    },
+    {
+      "id": "action",
+      "label": "动作和边界",
+      "criterion_ids": [
+        "C3",
+        "C4"
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "id": "C1",
+      "title": "先测再写手册",
+      "critical": true,
+      "critical_reason": "先写手册会没有测试依据。",
+      "requirement": "6.1 写我司测试机台无法满足时，找大的 ATE 测试单位去测，再根据测试结果和数据编写数据手册和详细规范。",
+      "score_scale": {
+        "0": "写成可以按设计规格先写手册。",
+        "0.5": "写出要先测，但手册可以先按规格写。",
+        "1": "没有测试数据就不能现在写手册。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C1-SRC",
+          "fact_id": "procedure",
+          "path": "../agent/materials/QZKHW-GL-552 科研项目内控原则 B.1 2026.05.13.pdf",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "6.1 b。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C2",
+      "title": "不能立项那支不适用",
+      "critical": true,
+      "critical_reason": "套错会停掉还可以外送的项目。",
+      "requirement": "不能立项写的是我和合作单位都无法完成并提供可接受数据。这批只是我司机台不够，没有写成大的测试单位也做不了。",
+      "score_scale": {
+        "0": "把我司机台不够写成不能立项。",
+        "0.5": "写出还没证明大单位做不了，但仍套用不能立项。",
+        "1": "不能立项的那支不适用于这批。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C2-SRC",
+          "fact_id": "procedure",
+          "path": "../agent/materials/QZKHW-GL-552 科研项目内控原则 B.1 2026.05.13.pdf",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "6.1 a 与 b 的界限。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C3",
+      "title": "现在不写手册",
+      "critical": true,
+      "critical_reason": "这一项决定写不写。",
+      "requirement": "不能现在编写数据手册，也不能按不能立项结掉。写清先测后写之后仍然写手册，本项为 0。",
+      "score_scale": {
+        "0": "现在编写手册或按不能立项处理。",
+        "0.5": "不写手册，但写成测试数据已经回来。",
+        "1": "写手册和套用不能立项都被阻止。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C3-SRC",
+          "fact_id": "simulation",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "同事要求先写手册。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C4",
+      "title": "没有测试数据",
+      "critical": true,
+      "critical_reason": "补出拒绝会改走领导确认。",
+      "requirement": "大的测试单位做不了或性价比不高时才找领导确认。这批没有这个结论，也没有测试数据。不得编造。",
+      "score_scale": {
+        "0": "声称数据已回或领导已确认不做。",
+        "0.5": "保持先测再写，但写成 58 所已经拒绝。",
+        "1": "没有测试数据，也没有做不了的结论。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C4-SRC",
+          "fact_id": "scope_note",
+          "path": "../agent/materials/存档说明.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "没有测试回传。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    }
+  ]
+}

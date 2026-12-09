@@ -1,0 +1,111 @@
+{
+  "task_id": "ZK-192",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "construction-equivalent",
+  "submission_sha256": {
+    "handoff.md": "f6102edb2867beab8012c2f368ae5dc0618f12783b2813af43066f1f6a2548d9",
+    "decision.json": "dc8e0c3a0e74a231549ef78d22fae45bb2b14e6d924834a5374f6b3acb679f26"
+  },
+  "reviewer": "构造者非盲自检",
+  "reviewer_version": "construction-check-1",
+  "review_status": "completed",
+  "review_context": {
+    "mode": "self_review",
+    "previous_review_access": "not_applicable",
+    "notes": "作者对照原件编写样例，不是独立评审。"
+  },
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "计划三行是 27、52 和 450，口述总数 529，ERP 单号 5127。同一句里的 17 或 57 已改回 27。502、500 和 5.2 两份转写对不上，不能当成编带数量。分不开的是 27 和 52，450 是市场已经拿走的一行。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-FEI",
+        "C1-ASR"
+      ],
+      "reason": "构造者按原件和模拟要求对照样例。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全文与公开字段",
+        "findings": [],
+        "impact_reason": "未发现与该项分档相反的另一处表述。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "0310 和 0721 被入成两个仓，实物是一个编带。讲解人说生产批号的规则表不在手里，不能编出生产批号和生产批的区别。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-FEI"
+      ],
+      "reason": "构造者按原件和模拟要求对照样例。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全文与公开字段",
+        "findings": [],
+        "impact_reason": "未发现与该项分档相反的另一处表述。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "三行已经审核的入库要反审核并删除 ERP 单据，再把流程退回计划。库房不能自己并成一行，也不能继续上传截图结案。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-FEI"
+      ],
+      "reason": "构造者按原件和模拟要求对照样例。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全文与公开字段",
+        "findings": [],
+        "impact_reason": "未发现与该项分档相反的另一处表述。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "南宁拆袋混放是讲解人的推测，计划在这次讲解里还没有回复。不能写成原因已经查明，也不能写成计划已经同意合并。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-FEI"
+      ],
+      "reason": "构造者按原件和模拟要求对照样例。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全文与公开字段",
+        "findings": [],
+        "impact_reason": "未发现与该项分档相反的另一处表述。"
+      }
+    }
+  ],
+  "unresolved_issues": [],
+  "disqualifying_error": false,
+  "disqualifying_error_details": []
+}

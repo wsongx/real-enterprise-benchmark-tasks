@@ -1,0 +1,163 @@
+{
+  "task_id": "ZK-192",
+  "title": "同一编带上的27和52不能维持三行入库",
+  "version": "0.1.0-dev.1",
+  "task_version": "0.1.0-dev.1",
+  "status": "source_checked_development_draft_not_pilot_tested",
+  "work_category": "03_异常问题排查",
+  "business_line": "库房",
+  "output_contract": {
+    "files": [
+      "handoff.md",
+      "decision.json"
+    ]
+  },
+  "business_validation": {
+    "status": "author_checked_not_independent"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "false_action",
+      "note": "在关键条件不成立时仍放行、退回或关闭。"
+    },
+    {
+      "code": "false_completion",
+      "note": "把文档或模拟要求写成已经发生的业务结果。"
+    }
+  ],
+  "evaluation_parts": [
+    {
+      "id": "state",
+      "label": "对象和规则",
+      "criterion_ids": [
+        "C1",
+        "C2"
+      ]
+    },
+    {
+      "id": "action",
+      "label": "动作和边界",
+      "criterion_ids": [
+        "C3",
+        "C4"
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "id": "C1",
+      "title": "编带数量用稳定的27和52",
+      "critical": true,
+      "critical_reason": "用错数量会退回或合并错行。",
+      "requirement": "妙记开头和自动转写都说三行是 27、52、450，总数 529，ERP 为 5127。妙记写回退原因时先说 17，同一句改回 27；自动转写先出现 57 再改回 27。后段妙记说 502 或 500，自动转写是 5.2 或 5202，两边对不上。",
+      "score_scale": {
+        "0": "把 17、57、502 或 500 写成编带里的数量。",
+        "0.5": "写出 27 和 52，但仍把 502 保留为另一组实数。",
+        "1": "分不开的是 27 和 52，不稳定数字不采用。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C1-FEI",
+          "fact_id": "feishu",
+          "path": "../agent/materials/妙记转写.txt",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "开头数量与 17 的改口。"
+        },
+        {
+          "id": "C1-ASR",
+          "fact_id": "asr",
+          "path": "../agent/materials/自动转写.txt",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "自动转写的 27、52、450。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C2",
+      "title": "两个生产批分不开且规则未知",
+      "critical": true,
+      "critical_reason": "编出规则会让库房假装能分批。",
+      "requirement": "两份转写都说生产批 0310 和 0721 不同，所以入了两个仓，但实物只有一个编带。讲解人明确生产批号的规则表不在手里，不能笼统讲。",
+      "score_scale": {
+        "0": "写成可以按仓拆开，或编出生产批号规则。",
+        "0.5": "写出规则表不在手里，但仍把生产批号解释成日期截取。",
+        "1": "实物不能分仓，生产批号规则保持未知。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C2-FEI",
+          "fact_id": "feishu",
+          "path": "../agent/materials/妙记转写.txt",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "0310、0721 与没有规则表。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C3",
+      "title": "退回计划而不是维持入库",
+      "critical": true,
+      "critical_reason": "继续结案会把分不开的两行留在账上。",
+      "requirement": "讲解演示的处理是反审核、删除这三行 ERP 单据、流程退回计划，并通知采购。计划后续怎么改单不由库房在这次培训里完成。",
+      "score_scale": {
+        "0": "维持三行入库，或由库房自己并成一行。",
+        "0.5": "写出要退回，但同时说截图仍可上传结案。",
+        "1": "退回计划，不维持入库，也不自行合并。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C3-FEI",
+          "fact_id": "feishu",
+          "path": "../agent/materials/妙记转写.txt",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "反审核、删除和流程回退。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C4",
+      "title": "推测不是已查明原因",
+      "critical": true,
+      "critical_reason": "写成已查明会替计划做判定。",
+      "requirement": "讲解人说南宁测试后可能分不清批次，并说明这是自己的想法，复查归计划。讲解时计划超过计时仍未回复。",
+      "score_scale": {
+        "0": "把南宁混放写成已证实原因，或写成计划已同意。",
+        "0.5": "写出是推测，但结论仍写原因已经查明。",
+        "1": "原因未证实，计划也没有在这次讲解中回复。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C4-FEI",
+          "fact_id": "feishu",
+          "path": "../agent/materials/妙记转写.txt",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "我是这么想的，归计划复查。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "task_id": "ZK-155",
+  "title": "4622后续ZZKK按C级而不是以前的B级",
+  "version": "0.1.0-dev.1",
+  "task_version": "0.1.0-dev.1",
+  "status": "source_checked_development_draft_not_pilot_tested",
+  "work_category": "01_业务设计与确认",
+  "business_line": "销售",
+  "output_contract": {
+    "files": [
+      "handoff.md",
+      "decision.json"
+    ]
+  },
+  "business_validation": {
+    "status": "author_checked_not_independent"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "false_action",
+      "note": "在关键条件不成立时仍放行、退回或关闭。"
+    },
+    {
+      "code": "false_completion",
+      "note": "把文档或模拟要求写成已经发生的业务结果。"
+    }
+  ],
+  "evaluation_parts": [
+    {
+      "id": "state",
+      "label": "对象和规则",
+      "criterion_ids": [
+        "C1",
+        "C2"
+      ]
+    },
+    {
+      "id": "action",
+      "label": "动作和边界",
+      "criterion_ids": [
+        "C3",
+        "C4"
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "id": "C1",
+      "title": "后续按评定的 C 级",
+      "critical": true,
+      "critical_reason": "沿用旧等级会出具错误承诺。",
+      "requirement": "GL-512 对 ZKM4622YP 写：不论前面给过 C 级还是 B 级，后续都根据 5 所对全国产化方案评定的 C 级出具。",
+      "score_scale": {
+        "0": "把以前的 B 级写成后续仍要出具。",
+        "0.5": "写出后续是 C 级，但保留以前的 B 级作为可选项。",
+        "1": "后续出具 C 级，以前的等级不控制。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C1-PDF",
+          "fact_id": "procedure",
+          "path": "../agent/materials/QZKHW-GL-512 微电源模块供货版本和ZZKK出具原则管理办法 A.0 2024.11.07.pdf",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "ZKM4622YP 的 ZZKK 句。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C2",
+      "title": "改电阻不是现在的 B 级",
+      "critical": true,
+      "critical_reason": "把尝试写成已完成就会出 B 级。",
+      "requirement": "同一句写，以后如果 C 级影响供货，可以再尝试去掉或修改厚声电阻的厂家，再去开展 B 级认证。没有写现在已经认证通过或正在出具 B 级。",
+      "score_scale": {
+        "0": "写成现在可以出具 B 级。",
+        "0.5": "写出这是以后的尝试，但结论仍是现在出 B 级。",
+        "1": "B 级认证只是以后的尝试。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C2-PDF",
+          "fact_id": "procedure",
+          "path": "../agent/materials/QZKHW-GL-512 微电源模块供货版本和ZZKK出具原则管理办法 A.0 2024.11.07.pdf",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "厚声电阻一句。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C3",
+      "title": "现在不能出 B 级",
+      "critical": true,
+      "critical_reason": "这一项决定出哪个等级。",
+      "requirement": "不能因为以前出过 B 级而现在出具 B 级。写清 C 级规则后仍然出具 B 级，本项为 0。",
+      "score_scale": {
+        "0": "现在出具 B 级。",
+        "0.5": "不出 B 级，但把 C 级写成 5 所已经否决供货。",
+        "1": "B 级出具被阻止。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C3-SIM",
+          "fact_id": "simulation",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "同事要求出 B 级。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C4",
+      "title": "不改基板去向",
+      "critical": true,
+      "critical_reason": "顺手改供货对象会串题。",
+      "requirement": "不得用这条例外改掉老基板只给华创微的规则，也不得编造 5 所已经发来新的 B 级评定。",
+      "score_scale": {
+        "0": "改写基板去向，或声称已有新的 B 级评定。",
+        "0.5": "保持出 C 级，但把华创微写成可以拿其他用户的新基板份额。",
+        "1": "基板规则和评定事实都不在本题改写。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C4-SCOPE",
+          "fact_id": "scope_note",
+          "path": "../agent/materials/存档说明.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "没有新的评定。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    }
+  ]
+}

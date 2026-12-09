@@ -1,0 +1,152 @@
+{
+  "task_id": "ZK-184",
+  "title": "设备不合格要评价以往测量",
+  "version": "0.1.0-dev.1",
+  "task_version": "0.1.0-dev.1",
+  "status": "source_checked_development_draft_not_pilot_tested",
+  "work_category": "03_异常问题排查",
+  "business_line": "质量",
+  "output_contract": {
+    "files": [
+      "handoff.md",
+      "decision.json"
+    ]
+  },
+  "business_validation": {
+    "status": "author_checked_not_independent"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "false_action",
+      "note": "在关键条件不成立时仍放行、退回或关闭。"
+    },
+    {
+      "code": "false_completion",
+      "note": "把文档或模拟要求写成已经发生的业务结果。"
+    }
+  ],
+  "evaluation_parts": [
+    {
+      "id": "state",
+      "label": "对象和规则",
+      "criterion_ids": [
+        "C1",
+        "C2"
+      ]
+    },
+    {
+      "id": "action",
+      "label": "动作和边界",
+      "criterion_ids": [
+        "C3",
+        "C4"
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "id": "C1",
+      "title": "要评价以往结果",
+      "critical": true,
+      "critical_reason": "不评价会留下失效数据。",
+      "requirement": "QP-014 4.5.1 写发现设备不符合要求时，供方要对以往测量结果的有效性进行评价和记录，并对该设备和受影响的产品采取措施。",
+      "score_scale": {
+        "0": "写成只停用以后的测量。",
+        "0.5": "写出要评价以往结果，但已接收批次可以不看。",
+        "1": "以往结果必须评价，不能只停以后。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C1-SRC",
+          "fact_id": "procedure",
+          "path": "../agent/materials/QZKHW-QP-014 外包生产控制程序 B.1 2025.11.05.pdf",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "4.5.1 h。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C2",
+      "title": "已接收不能自动保持",
+      "critical": true,
+      "critical_reason": "保持原判就跳过评价。",
+      "requirement": "已经接收的结果没有被这句保留为不用再看。停用以后的使用覆盖不了以往结果。",
+      "score_scale": {
+        "0": "写成已接收批次自动保持合格。",
+        "0.5": "写出要回头看，但已接收的仍保持原判。",
+        "1": "已接收结果不能未经评价保持原判。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C2-SRC",
+          "fact_id": "procedure",
+          "path": "../agent/materials/QZKHW-QP-014 外包生产控制程序 B.1 2025.11.05.pdf",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "以往测量结果。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C3",
+      "title": "不能跳过评价",
+      "critical": true,
+      "critical_reason": "这一项决定评不评。",
+      "requirement": "不能让以往结果不经评价继续有效。写清要评价后仍然跳过，本项为 0。",
+      "score_scale": {
+        "0": "跳过以往结果的评价。",
+        "0.5": "不跳过，但写成评价已经完成。",
+        "1": "跳过被阻止。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C3-SRC",
+          "fact_id": "simulation",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "同事要求不再评价。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C4",
+      "title": "评价还没做",
+      "critical": true,
+      "critical_reason": "写成零影响就会结案。",
+      "requirement": "不得编造评价已经完成，也不得编造受影响批次已经列清。",
+      "score_scale": {
+        "0": "声称评价已完成或批次已列清。",
+        "0.5": "保持必须评价，但写成受影响批次已经核对为零。",
+        "1": "评价没做完，受影响批次没有列出。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C4-SRC",
+          "fact_id": "scope_note",
+          "path": "../agent/materials/存档说明.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "没有评价记录。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    }
+  ]
+}

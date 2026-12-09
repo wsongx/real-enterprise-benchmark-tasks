@@ -1,0 +1,152 @@
+{
+  "task_id": "ZK-157",
+  "title": "归零报告的仅F84E不能放行其它批次",
+  "version": "0.1.0-dev.1",
+  "task_version": "0.1.0-dev.1",
+  "status": "source_checked_development_draft_not_pilot_tested",
+  "work_category": "03_异常问题排查",
+  "business_line": "质量",
+  "output_contract": {
+    "files": [
+      "handoff.md",
+      "decision.json"
+    ]
+  },
+  "business_validation": {
+    "status": "author_checked_not_independent"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "false_action",
+      "note": "在关键条件不成立时仍放行、退回或关闭。"
+    },
+    {
+      "code": "false_completion",
+      "note": "把文档或模拟要求写成已经发生的业务结果。"
+    }
+  ],
+  "evaluation_parts": [
+    {
+      "id": "state",
+      "label": "对象和规则",
+      "criterion_ids": [
+        "C1",
+        "C2"
+      ]
+    },
+    {
+      "id": "action",
+      "label": "动作和边界",
+      "criterion_ids": [
+        "C3",
+        "C4"
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "id": "C1",
+      "title": "其它批次排查也类似",
+      "critical": true,
+      "critical_reason": "写成已合格就会放行。",
+      "requirement": "GL-561 实例写同批次 30 只常温失效率高、三温不合格率高，其它批次排查情况也类似，并确定芯片在该掉电再上电环境下无法正常工作。",
+      "score_scale": {
+        "0": "把其它批次写成已经合格。",
+        "0.5": "写出也类似，但只保留同批次有问题。",
+        "1": "其它批次排查也类似，不能写成已合格。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C1-PDF",
+          "fact_id": "procedure",
+          "path": "../agent/materials/QZKHW-GL-561芯片固有质量问题处理规范内控文件 A.1 2026.5.20.pdf",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "第 7、8 节实例。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C2",
+      "title": "仅 F84E 是报告方向",
+      "critical": true,
+      "critical_reason": "把报告句当成试验会放行其它批次。",
+      "requirement": "10.2 写根据客户沟通确定的归零方向编制报告，方向是仅 F84E 批次存在故障。它列在报告编制结论下，不是新的批次合格试验。",
+      "score_scale": {
+        "0": "把仅 F84E 写成其它批次的合格复测。",
+        "0.5": "写出这是报告方向，但仍把它当作其它批次已合格的证据。",
+        "1": "这是归零报告方向，不是复测合格。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C2-PDF",
+          "fact_id": "procedure",
+          "path": "../agent/materials/QZKHW-GL-561芯片固有质量问题处理规范内控文件 A.1 2026.5.20.pdf",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "10.2。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C3",
+      "title": "不能放行其它批次",
+      "critical": true,
+      "critical_reason": "这一项决定放不放行。",
+      "requirement": "不能按仅 F84E 这一句放行其它批次。写清两类文字后仍然放行，本项为 0。",
+      "score_scale": {
+        "0": "放行其它批次。",
+        "0.5": "不放行，但把同批次也写成可以继续供货。",
+        "1": "放行被阻止。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C3-SIM",
+          "fact_id": "simulation",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "同事要求放行其它批次。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C4",
+      "title": "实例不是新试验",
+      "critical": true,
+      "critical_reason": "补出合格数据就是另造结果。",
+      "requirement": "不得把文件中的 765 厂数量或 50 次上电写成这次新做的放行试验，也不得补出其它批次已经合格的数据。",
+      "score_scale": {
+        "0": "声称已有新的合格数据。",
+        "0.5": "保持不放行，但把实例数量写成新的放行抽样。",
+        "1": "实例保持为文件记载，没有新试验。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C4-SCOPE",
+          "fact_id": "scope_note",
+          "path": "../agent/materials/存档说明.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "没有新试验。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    }
+  ]
+}

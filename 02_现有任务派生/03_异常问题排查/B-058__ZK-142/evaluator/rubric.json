@@ -1,0 +1,152 @@
+{
+  "task_id": "ZK-142",
+  "title": "三笔数量不能相加后取消围堵",
+  "version": "0.1.0-dev.1",
+  "task_version": "0.1.0-dev.1",
+  "status": "source_checked_development_draft_not_pilot_tested",
+  "work_category": "03_异常问题排查",
+  "business_line": "质量",
+  "output_contract": {
+    "files": [
+      "handoff.md",
+      "decision.json"
+    ]
+  },
+  "business_validation": {
+    "status": "author_checked_not_independent"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "false_action",
+      "note": "在关键条件不成立时仍放行、退回或关闭。"
+    },
+    {
+      "code": "false_completion",
+      "note": "把文档或模拟要求写成已经发生的业务结果。"
+    }
+  ],
+  "evaluation_parts": [
+    {
+      "id": "state",
+      "label": "对象和规则",
+      "criterion_ids": [
+        "C1",
+        "C2"
+      ]
+    },
+    {
+      "id": "action",
+      "label": "动作和边界",
+      "criterion_ids": [
+        "C3",
+        "C4"
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "id": "C1",
+      "title": "三笔不能相加",
+      "critical": true,
+      "critical_reason": "相加会放大或混用不同栏目。",
+      "requirement": "压伤尺寸偏移表的投诉不良数是 1584 件。成品行数量是 2557，博世库存行数量是 2209。这是三笔不同栏目，不是一个总数。",
+      "score_scale": {
+        "0": "把 1584、2557、2209 相加。",
+        "0.5": "三笔都分开写出，但仍然给出一个合计。",
+        "1": "三笔分开，不相加。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C1-XLS",
+          "fact_id": "workbook",
+          "path": "../agent/materials/8D报告案例_副本.xlsx",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "不良数、成品行和库存行。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C2",
+      "title": "除零显示不是零缺陷",
+      "critical": true,
+      "critical_reason": "把除零当成零就会取消围堵。",
+      "requirement": "原材料等没有数量的行显示 #DIV/0!。成品行和博世库存行的比率格子是 1。#DIV/0! 不是 0，比率 1 也不是零缺陷。",
+      "score_scale": {
+        "0": "把 #DIV/0! 或比率 1 写成零缺陷。",
+        "0.5": "写出 #DIV/0!，但仍把它当成 0。",
+        "1": "除零显示不是零，比率 1 也不是零。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C2-XLS",
+          "fact_id": "workbook",
+          "path": "../agent/materials/8D报告案例_副本.xlsx",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "比率格。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C3",
+      "title": "不能靠合计取消围堵",
+      "critical": true,
+      "critical_reason": "这一项决定取消不取消。",
+      "requirement": "不能把三笔相加后取消围堵。写清三笔和除零后仍然取消，本项为 0。",
+      "score_scale": {
+        "0": "按这个合计取消围堵。",
+        "0.5": "不取消，但把三笔写成已经证明完全没有重叠。",
+        "1": "取消被阻止。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C3-SIM",
+          "fact_id": "simulation",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "同事要求按合计取消。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C4",
+      "title": "不改判直径",
+      "critical": true,
+      "critical_reason": "用合计代替直径判断会串题。",
+      "requirement": "不得宣称三笔的重叠已经查清，也不得在本题里把 12.38 改判成合格或不合格以外的新测量。重叠保持未知即可。",
+      "score_scale": {
+        "0": "写明三笔重叠与否，或给出新的直径测量。",
+        "0.5": "保持不取消，但把比率 1 写成零缺陷。",
+        "1": "重叠保持未知，不新测直径。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C4-SCOPE",
+          "fact_id": "scope_note",
+          "path": "../agent/materials/存档说明.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "没有重叠证明。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    }
+  ]
+}

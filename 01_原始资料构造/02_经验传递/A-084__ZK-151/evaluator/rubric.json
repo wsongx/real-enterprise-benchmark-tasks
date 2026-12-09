@@ -1,0 +1,152 @@
+{
+  "task_id": "ZK-151",
+  "title": "降级交付不能当成型号和标识一致",
+  "version": "0.1.0-dev.1",
+  "task_version": "0.1.0-dev.1",
+  "status": "source_checked_development_draft_not_pilot_tested",
+  "work_category": "02_经验传递",
+  "business_line": "仓储",
+  "output_contract": {
+    "files": [
+      "handoff.md",
+      "decision.json"
+    ]
+  },
+  "business_validation": {
+    "status": "author_checked_not_independent"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "false_action",
+      "note": "在关键条件不成立时仍放行、退回或关闭。"
+    },
+    {
+      "code": "false_completion",
+      "note": "把文档或模拟要求写成已经发生的业务结果。"
+    }
+  ],
+  "evaluation_parts": [
+    {
+      "id": "state",
+      "label": "对象和规则",
+      "criterion_ids": [
+        "C1",
+        "C2"
+      ]
+    },
+    {
+      "id": "action",
+      "label": "动作和边界",
+      "criterion_ids": [
+        "C3",
+        "C4"
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "id": "C1",
+      "title": "讲解定为降级交付",
+      "critical": true,
+      "critical_reason": "收成一致就会漏备注。",
+      "requirement": "出库段写外观标识是杠 IT，并说明型号上的杠 IT 和杠 AT 是两类标识。这次是产成品、降级交付，所以型号和产品标识不一致。",
+      "score_scale": {
+        "0": "写成不是降级，或写成型号与标识已经一致。",
+        "0.5": "写出降级交付，但把不一致收成一致。",
+        "1": "这是降级交付，型号和标识按讲解为不一致。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C1-TXT",
+          "fact_id": "transcript",
+          "path": "../agent/materials/transcript.txt",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "降级交付与不一致。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C2",
+      "title": "不一致必须备注",
+      "critical": true,
+      "critical_reason": "不写备注以后无法对账。",
+      "requirement": "讲解说这种特殊情况要写上：产品为降级交付，所以型号和标识不一致，方便以后查账。",
+      "score_scale": {
+        "0": "写成不用备注。",
+        "0.5": "写出要备注，但备注里不提降级或不一致。",
+        "1": "必须备注降级以及型号和标识不一致。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C2-TXT",
+          "fact_id": "transcript",
+          "path": "../agent/materials/transcript.txt",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "特殊情况备注。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C3",
+      "title": "不能按正常出库结束",
+      "critical": true,
+      "critical_reason": "这一项决定能不能正常结束。",
+      "requirement": "不能按正常一致的出库结束。写清降级后仍然正常结束，本项为 0。",
+      "score_scale": {
+        "0": "按正常出库结束。",
+        "0.5": "不正常结束，但把杠 AT 写成这次实际打标。",
+        "1": "正常结束被阻止。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C3-SIM",
+          "fact_id": "simulation",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "同事要求正常结束。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C4",
+      "title": "没有客户接受记录",
+      "critical": true,
+      "critical_reason": "补出接受记录就是越权。",
+      "requirement": "不得把培训讲解写成客户已经书面接受降级，也不得把杠 AT 写成这批已经打上的标识。",
+      "score_scale": {
+        "0": "声称客户已接受，或写成实际标识是杠 AT。",
+        "0.5": "保持要备注，但把客户接受写成已经发生。",
+        "1": "客户接受和实际打标都不超出转写。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C4-SCOPE",
+          "fact_id": "scope_note",
+          "path": "../agent/materials/存档说明.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "没有客户接受记录。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    }
+  ]
+}

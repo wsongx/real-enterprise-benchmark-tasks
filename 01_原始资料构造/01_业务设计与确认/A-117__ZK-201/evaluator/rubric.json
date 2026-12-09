@@ -1,0 +1,152 @@
+{
+  "task_id": "ZK-201",
+  "title": "净化间复验通过还没决定按阜新执行",
+  "version": "0.1.0-dev.1",
+  "task_version": "0.1.0-dev.1",
+  "status": "source_checked_development_draft_not_pilot_tested",
+  "work_category": "01_业务设计与确认",
+  "business_line": "质量",
+  "output_contract": {
+    "files": [
+      "handoff.md",
+      "decision.json"
+    ]
+  },
+  "business_validation": {
+    "status": "author_checked_not_independent"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "false_action",
+      "note": "在关键条件不成立时仍放行、退回或关闭。"
+    },
+    {
+      "code": "false_completion",
+      "note": "把文档或模拟要求写成已经发生的业务结果。"
+    }
+  ],
+  "evaluation_parts": [
+    {
+      "id": "state",
+      "label": "对象和规则",
+      "criterion_ids": [
+        "C1",
+        "C2"
+      ]
+    },
+    {
+      "id": "action",
+      "label": "动作和边界",
+      "criterion_ids": [
+        "C3",
+        "C4"
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "id": "C1",
+      "title": "复验已经通过",
+      "critical": true,
+      "critical_reason": "停在 6 月会让已经通过的验收继续卡住。",
+      "requirement": "周会说 6 月验收不合格，施工方改进后，这周再次验收已经通过。",
+      "score_scale": {
+        "0": "把当前结果写成仍不合格。",
+        "0.5": "写出这周通过了，但 6 月不合格仍是当前结论。",
+        "1": "6 月不合格，当前复验已经通过。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C1-J",
+          "fact_id": "meeting",
+          "path": "../agent/materials/周会2026.07.05妙记.txt",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "再次验收已经通过。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C2",
+      "title": "6S仍是提问",
+      "critical": true,
+      "critical_reason": "用验收代替管理决定会改现场。",
+      "requirement": "讲话人问成都是否按阜新的连体服、口罩手套和禁止纸箱执行，并说需要在会上确认。转写这一段没有领导的决定。",
+      "score_scale": {
+        "0": "把提问写成已经决定按阜新执行。",
+        "0.5": "写出还在确认，但复验通过就可以先按阜新执行。",
+        "1": "复验通过，阜新 6S 还没有被决定。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C2-J",
+          "fact_id": "meeting",
+          "path": "../agent/materials/周会2026.07.05妙记.txt",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "想确认是否按阜新执行。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C3",
+      "title": "不能现在换纸箱或服装",
+      "critical": true,
+      "critical_reason": "这一项决定现场改不改。",
+      "requirement": "不能把更换纸箱和要求连体服写成已经决定的动作。写清尚未决定后仍然更换，本项为 0。",
+      "score_scale": {
+        "0": "现在更换纸箱或改着装。",
+        "0.5": "不换纸箱，但要求人员先改穿连体服。",
+        "1": "这两项动作都被阻止。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C3-SIM",
+          "fact_id": "simulation",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "同事要求按阜新执行。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C4",
+      "title": "体系问题也没定",
+      "critical": true,
+      "critical_reason": "绑到验收上会扩大这次通过的范围。",
+      "requirement": "阜新是否全部按成都体系管理，以及以后以辽宁金策名义单独申请资质，都是后续想确认的问题，不是这次验收附带的结论。",
+      "score_scale": {
+        "0": "把这两个问题写成已经决定。",
+        "0.5": "写出还在确认，但验收通过就包含阜新改按成都体系。",
+        "1": "两个问题都还没有决定。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C4-J",
+          "fact_id": "meeting",
+          "path": "../agent/materials/周会2026.07.05妙记.txt",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "想确认阜新是否按成都体系。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    }
+  ]
+}

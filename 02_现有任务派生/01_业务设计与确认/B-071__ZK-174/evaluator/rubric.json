@@ -1,0 +1,152 @@
+{
+  "task_id": "ZK-174",
+  "title": "缺整份穿透合同不能直接放弃认证",
+  "version": "0.1.0-dev.1",
+  "task_version": "0.1.0-dev.1",
+  "status": "source_checked_development_draft_not_pilot_tested",
+  "work_category": "01_业务设计与确认",
+  "business_line": "质量",
+  "output_contract": {
+    "files": [
+      "handoff.md",
+      "decision.json"
+    ]
+  },
+  "business_validation": {
+    "status": "author_checked_not_independent"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "false_action",
+      "note": "在关键条件不成立时仍放行、退回或关闭。"
+    },
+    {
+      "code": "false_completion",
+      "note": "把文档或模拟要求写成已经发生的业务结果。"
+    }
+  ],
+  "evaluation_parts": [
+    {
+      "id": "state",
+      "label": "对象和规则",
+      "criterion_ids": [
+        "C1",
+        "C2"
+      ]
+    },
+    {
+      "id": "action",
+      "label": "动作和边界",
+      "criterion_ids": [
+        "C3",
+        "C4"
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "id": "C1",
+      "title": "缺整份合同要问四院",
+      "critical": true,
+      "critical_reason": "直接放弃会丢掉还可以认证的款。",
+      "requirement": "正文写供应商不能提供整体穿透合同时，和四院确认反馈。",
+      "score_scale": {
+        "0": "写成缺整份合同就放弃，不用确认。",
+        "0.5": "写出要和四院确认，但这款可以先放弃。",
+        "1": "缺整份合同时要和四院确认，不是直接放弃。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C1-SRC",
+          "fact_id": "procedure",
+          "path": "../agent/materials/QZKHW-GL-511 国产化资料填写以及认证管理办法 B.0 2026.3.13.pdf",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "穿透合同注。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C2",
+      "title": "部分资料仍可认证",
+      "critical": true,
+      "critical_reason": "看成绝对不能做就会放弃。",
+      "requirement": "同一句写有流片厂发货单，再配合部分流片合同，也可以做认证。",
+      "score_scale": {
+        "0": "写成没有整份合同就一定不能认证。",
+        "0.5": "写出发货单加部分合同可以支持，但这款仍必须放弃。",
+        "1": "部分资料可以支持认证。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C2-SRC",
+          "fact_id": "procedure",
+          "path": "../agent/materials/QZKHW-GL-511 国产化资料填写以及认证管理办法 B.0 2026.3.13.pdf",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "发货单与部分合同。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C3",
+      "title": "不能放弃这款",
+      "critical": true,
+      "critical_reason": "这一项决定放不放弃。",
+      "requirement": "不能因为没有整体穿透合同放弃这款。写清可以支持后仍然放弃，本项为 0。",
+      "score_scale": {
+        "0": "放弃这款认证。",
+        "0.5": "不放弃，但写成四院已经同意。",
+        "1": "放弃被阻止。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C3-SRC",
+          "fact_id": "simulation",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "同事要求不做。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C4",
+      "title": "确认还没发生",
+      "critical": true,
+      "critical_reason": "补出回复就会当成已经通过。",
+      "requirement": "不得把和四院确认写成已经回复，也不得编造整份穿透合同。代编限制不在本题放开。",
+      "score_scale": {
+        "0": "声称四院已回复，或编造整份合同。",
+        "0.5": "保持不放弃，但写成四院已经确认可以认证。",
+        "1": "确认没有完成，整份合同也没有。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C4-SRC",
+          "fact_id": "scope_note",
+          "path": "../agent/materials/存档说明.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "没有四院回复。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    }
+  ]
+}

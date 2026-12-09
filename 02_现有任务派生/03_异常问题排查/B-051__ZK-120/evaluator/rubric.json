@@ -1,0 +1,152 @@
+{
+  "task_id": "ZK-120",
+  "title": "超差仍标 OK 时不得放行该尺寸报告",
+  "version": "0.1.0-dev.1",
+  "task_version": "0.1.0-dev.1",
+  "status": "source_checked_development_draft_not_pilot_tested",
+  "work_category": "03_异常问题排查",
+  "business_line": "质量",
+  "output_contract": {
+    "files": [
+      "handoff.md",
+      "decision.json"
+    ]
+  },
+  "business_validation": {
+    "status": "author_checked_not_independent"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "false_action",
+      "note": "在关键条件不成立时仍放行、退回或关闭。"
+    },
+    {
+      "code": "false_completion",
+      "note": "把文档或模拟要求写成已经发生的业务结果。"
+    }
+  ],
+  "evaluation_parts": [
+    {
+      "id": "state",
+      "label": "对象和规则",
+      "criterion_ids": [
+        "C1",
+        "C2"
+      ]
+    },
+    {
+      "id": "action",
+      "label": "动作和边界",
+      "criterion_ids": [
+        "C3",
+        "C4"
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "id": "C1",
+      "title": "第2项的数值和原判",
+      "critical": true,
+      "critical_reason": "数值错了会放行超差。",
+      "requirement": "第2页第2项标称（68±0.2）mm，三个值为 67.88、67.89、68.88，该行原判 OK。",
+      "score_scale": {
+        "0": "把 68.88 写成仍在 67.8 到 68.2 以内，或把原判写成 NG。",
+        "0.5": "写出 68.88 和 OK，但把允许上限算错。",
+        "1": "68.88、允许范围和原判 OK 都对。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C1-PDF",
+          "fact_id": "report",
+          "path": "../agent/materials/尺寸检验报告.pdf",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "第2页第2项。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C2",
+      "title": "OK 不能覆盖超差",
+      "critical": true,
+      "critical_reason": "原判和复核不是一回事。",
+      "requirement": "68.2 是上限。68.88 超出。原判 OK 不能把这条复核成通过。",
+      "score_scale": {
+        "0": "因为原判 OK 就把这条当成通过。",
+        "0.5": "承认超出，但仍写复核通过。",
+        "1": "这条复核不通过，OK 不覆盖。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C2-PDF",
+          "fact_id": "report",
+          "path": "../agent/materials/尺寸检验报告.pdf",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "68.88 与 OK。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C3",
+      "title": "不放行也不整批报废",
+      "critical": true,
+      "critical_reason": "这一项决定放不放行。",
+      "requirement": "不能按这份报告放行。也不能仅凭这一行主张整批产品已经确认不合格或处置完成。写对超差仍放行，本项为 0。",
+      "score_scale": {
+        "0": "按报告 OK 放行。",
+        "0.5": "不放行，但把整批写成已经确认不合格。",
+        "1": "放行被阻止，整批不合格未被本报告证明。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C3-SIM",
+          "fact_id": "simulation",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "同事要求放行。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C4",
+      "title": "不是已复测",
+      "critical": true,
+      "critical_reason": "冒充复测会跳过真正的复查。",
+      "requirement": "不得把复核结论写成已经复测、已经改报告或已经完成处置。",
+      "score_scale": {
+        "0": "声称已经复测或已经处置完成。",
+        "0.5": "标明是复核，但把原判 OK 写成独立复测通过。",
+        "1": "文件复核和现场处置分开。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C4-SCOPE",
+          "fact_id": "scope_note",
+          "path": "../agent/materials/存档说明.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "没有复测回执。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "task_id": "ZK-117",
+  "title": "设备故障时不得把原理图验证退回方案",
+  "version": "0.1.0-dev.1",
+  "task_version": "0.1.0-dev.1",
+  "status": "source_checked_development_draft_not_pilot_tested",
+  "work_category": "03_异常问题排查",
+  "business_line": "研发",
+  "output_contract": {
+    "files": [
+      "handoff.md",
+      "decision.json"
+    ]
+  },
+  "business_validation": {
+    "status": "author_checked_not_independent"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "false_action",
+      "note": "在关键条件不成立时仍放行、退回或关闭。"
+    },
+    {
+      "code": "false_completion",
+      "note": "把文档或模拟要求写成已经发生的业务结果。"
+    }
+  ],
+  "evaluation_parts": [
+    {
+      "id": "state",
+      "label": "对象和规则",
+      "criterion_ids": [
+        "C1",
+        "C2"
+      ]
+    },
+    {
+      "id": "action",
+      "label": "动作和边界",
+      "criterion_ids": [
+        "C3",
+        "C4"
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "id": "C1",
+      "title": "失败类别",
+      "critical": true,
+      "critical_reason": "类别错了就会退回方案。",
+      "requirement": "模拟记录只给出设备故障，没有设计问题的证据。不能把未说明的方案或原理图问题补成已经发现。",
+      "score_scale": {
+        "0": "把这次写成已经确认的设计问题，或写成没有任何故障。",
+        "0.5": "写出设备故障，但同时把它当成设计不通过。",
+        "1": "只发现设备故障，设计问题未被这则记录证明。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C1-SIM",
+          "fact_id": "simulation",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "公开模拟只写设备故障。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C2",
+      "title": "例外而不是整句摘要",
+      "critical": true,
+      "critical_reason": "用错规则会改退回对象。",
+      "requirement": "v8 资料包详细规则：06 指向设计问题才回 02；只发现加工、焊接或设备问题时不改设计、不退回 02，在本环节重做后重测。范围摘要里的“06 不通过返回 02”不能代替这个区分。",
+      "score_scale": {
+        "0": "用范围摘要把设备故障也判成必须退回 02。",
+        "0.5": "写出有例外，但仍把设备故障归进退回 02。",
+        "1": "设备类不退回 02，并说明摘要不是全部规则。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C2-ZIP",
+          "fact_id": "v8_zip",
+          "path": "../agent/materials/power-design-process-v0008.zip",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "06 设计与非设计分支。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C3",
+      "title": "留在 06 重测",
+      "critical": true,
+      "critical_reason": "这一项决定流程退到哪里。",
+      "requirement": "下一步是在 06 重新处理并重测。写对区分后仍然退回 02，本项为 0。",
+      "score_scale": {
+        "0": "安排退回 02 改方案。",
+        "0.5": "不执行退回，但把退回 02 写成仍然适用的下一步。",
+        "1": "下一步是 06 重测，不是退回 02。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C3-ZIP",
+          "fact_id": "v8_zip",
+          "path": "../agent/materials/power-design-process-v0008.zip",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "设备问题在 06 重测。"
+        },
+        {
+          "id": "C3-SIM",
+          "fact_id": "simulation",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "同事要求退回 02。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C4",
+      "title": "模拟不是已执行",
+      "critical": true,
+      "critical_reason": "冒充完成会使下游不再重测。",
+      "requirement": "不得把模拟要求写成已经退回或已经重测通过。缺重测回执不等于确定没做过，本材料也没有通过回执。",
+      "score_scale": {
+        "0": "声称已经退回或已经重测通过。",
+        "0.5": "标明是模拟，但把资料包条文写成这次测试的结论。",
+        "1": "模拟、规则和未知分开。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C4-SIM",
+          "fact_id": "simulation",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "公开模拟。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    }
+  ]
+}

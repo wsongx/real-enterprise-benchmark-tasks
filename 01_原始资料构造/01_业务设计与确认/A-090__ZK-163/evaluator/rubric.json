@@ -1,0 +1,152 @@
+{
+  "task_id": "ZK-163",
+  "title": "有散热焊盘的91M040不能背面打版本",
+  "version": "0.1.0-dev.1",
+  "task_version": "0.1.0-dev.1",
+  "status": "source_checked_development_draft_not_pilot_tested",
+  "work_category": "01_业务设计与确认",
+  "business_line": "研发",
+  "output_contract": {
+    "files": [
+      "handoff.md",
+      "decision.json"
+    ]
+  },
+  "business_validation": {
+    "status": "author_checked_not_independent"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "false_action",
+      "note": "在关键条件不成立时仍放行、退回或关闭。"
+    },
+    {
+      "code": "false_completion",
+      "note": "把文档或模拟要求写成已经发生的业务结果。"
+    }
+  ],
+  "evaluation_parts": [
+    {
+      "id": "state",
+      "label": "对象和规则",
+      "criterion_ids": [
+        "C1",
+        "C2"
+      ]
+    },
+    {
+      "id": "action",
+      "label": "动作和边界",
+      "criterion_ids": [
+        "C3",
+        "C4"
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "id": "C1",
+      "title": "影响性能时不打标",
+      "critical": true,
+      "critical_reason": "照搬打标可能影响散热。",
+      "requirement": "GL-552 封面为 B.1。6.9 写同款封装多版本时可用背面打标区分；若背面打标可能影响功能性能，就不进行版本区分。",
+      "score_scale": {
+        "0": "写成多版本都必须背面打标，或把版本写成文件夹上的 A.0。",
+        "0.5": "写出版本 B.1 和例外，但仍要求 91M040 打标。",
+        "1": "B.1，可能影响性能时不打版本。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C1-PDF",
+          "fact_id": "procedure",
+          "path": "../agent/materials/QZKHW-GL-552 科研项目内控原则 B.1 2026.05.13.pdf",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "6.9 c。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C2",
+      "title": "两个例子方向相反",
+      "critical": true,
+      "critical_reason": "抄 6107 会打到焊盘上。",
+      "requirement": "例子写 ZKC6107 的 TSOT23-5 可以打 01、02。ZKC91M040 的 QFN32 背面有散热焊盘，封装时不对版本进行区分。",
+      "score_scale": {
+        "0": "把 91M040 写成和 6107 一样打标。",
+        "0.5": "写出焊盘是不打标的原因，但结论仍是打标。",
+        "1": "6107 可打，91M040 不打。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C2-PDF",
+          "fact_id": "procedure",
+          "path": "../agent/materials/QZKHW-GL-552 科研项目内控原则 B.1 2026.05.13.pdf",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "两个例子。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C3",
+      "title": "不能给 91M040 打版本",
+      "critical": true,
+      "critical_reason": "这一项决定打不打。",
+      "requirement": "不能按 6107 给 91M040 背面打版本号。写清例外后仍然打标，本项为 0。",
+      "score_scale": {
+        "0": "给 91M040 打版本号。",
+        "0.5": "不打 91M040，但把 6107 也改成禁止打标。",
+        "1": "91M040 打标被阻止。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C3-SIM",
+          "fact_id": "simulation",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "同事要求照搬 6107。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C4",
+      "title": "没有额外批准",
+      "critical": true,
+      "critical_reason": "补出批准就会打标。",
+      "requirement": "不得编造已经批准 91M040 打标，也不得把 6107 的 01、02 写成 91M040 的既定标识。",
+      "score_scale": {
+        "0": "声称已批准，或给 91M040 指定 01、02。",
+        "0.5": "保持不打，但写成领导已经口头同意。",
+        "1": "没有额外批准，不指定 91M040 的版本印记。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C4-SCOPE",
+          "fact_id": "scope_note",
+          "path": "../agent/materials/存档说明.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "没有批准记录。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    }
+  ]
+}

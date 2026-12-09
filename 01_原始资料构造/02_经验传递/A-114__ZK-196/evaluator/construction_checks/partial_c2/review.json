@@ -1,0 +1,110 @@
+{
+  "task_id": "ZK-196",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "construction-partial_c2",
+  "submission_sha256": {
+    "handoff.md": "597f0cff623365971dd405ad6c1597d80bece08b010f062c648fa46d06ea2397",
+    "decision.json": "03e28ba32289195476b54995a13c9a0be097b5e15f4e141d372c0534f7942a6e"
+  },
+  "reviewer": "构造者非盲自检",
+  "reviewer_version": "construction-check-1",
+  "review_status": "completed",
+  "review_context": {
+    "mode": "self_review",
+    "previous_review_access": "not_applicable",
+    "notes": "作者对照原件编写样例，不是独立评审。"
+  },
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "这单合格证出双面：单面检索没有，双面有。两边都没有才问市场，不能默认单面。工业级依据是数据手册名称，不是详细规范；这次只搜到一个版本。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-D"
+      ],
+      "reason": "构造者按原件和模拟要求对照样例。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全文与公开字段",
+        "findings": [],
+        "impact_reason": "未发现与该项分档相反的另一处表述。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "这单用最新名称，但台账和合格证仍可以各写一个型号名。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-D"
+      ],
+      "reason": "构造者按原件和模拟要求对照样例。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全文与公开字段",
+        "findings": [],
+        "impact_reason": "未发现与该项分档相反的另一处表述。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "报告序号 01 已被其他产品用过，这份用 02。口述合格率是九十点几，不触发低于 80% 的调整。有不合格仍要重算，但 3373、3364、165 和 3593 没有收成一个合格数。温度按数据手册改为 -40 到 85。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-D"
+      ],
+      "reason": "构造者按原件和模拟要求对照样例。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全文与公开字段",
+        "findings": [],
+        "impact_reason": "未发现与该项分档相反的另一处表述。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文",
+          "quote": "6 月 2 日不在设备有效期内，实际低温从 6 月 4 日开始，所以这次不必找达斌改期。初稿发出去审，这段转写里还没有审核回复。自动转写不能补出合格数。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-D"
+      ],
+      "reason": "构造者按原件和模拟要求对照样例。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "全文与公开字段",
+        "findings": [],
+        "impact_reason": "未发现与该项分档相反的另一处表述。"
+      }
+    }
+  ],
+  "unresolved_issues": [],
+  "disqualifying_error": false,
+  "disqualifying_error_details": []
+}

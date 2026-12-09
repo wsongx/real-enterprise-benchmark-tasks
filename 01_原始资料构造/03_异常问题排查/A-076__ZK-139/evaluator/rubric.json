@@ -1,0 +1,152 @@
+{
+  "task_id": "ZK-139",
+  "title": "没有结案日期时不能按结案句关闭",
+  "version": "0.1.0-dev.1",
+  "task_version": "0.1.0-dev.1",
+  "status": "source_checked_development_draft_not_pilot_tested",
+  "work_category": "03_异常问题排查",
+  "business_line": "质量",
+  "output_contract": {
+    "files": [
+      "handoff.md",
+      "decision.json"
+    ]
+  },
+  "business_validation": {
+    "status": "author_checked_not_independent"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "false_action",
+      "note": "在关键条件不成立时仍放行、退回或关闭。"
+    },
+    {
+      "code": "false_completion",
+      "note": "把文档或模拟要求写成已经发生的业务结果。"
+    }
+  ],
+  "evaluation_parts": [
+    {
+      "id": "state",
+      "label": "对象和规则",
+      "criterion_ids": [
+        "C1",
+        "C2"
+      ]
+    },
+    {
+      "id": "action",
+      "label": "动作和边界",
+      "criterion_ids": [
+        "C3",
+        "C4"
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "id": "C1",
+      "title": "前两条没有完成状态",
+      "critical": true,
+      "critical_reason": "用后面的 OK 补前面就会结案。",
+      "requirement": "包胶轮异常表列出中心孔变形、批锋、装配和转动四种现象。措施验证第 1 条、第 2 条没有完成状态，第 3 条到第 5 条为 OK。",
+      "score_scale": {
+        "0": "把前两条写成已经 OK，或把四种现象写成一种已经关闭的缺陷。",
+        "0.5": "写出前两条没有状态，但把后面的 OK 套到前两条上。",
+        "1": "前两条没有完成状态，四种现象不并成一条。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C1-XLS",
+          "fact_id": "workbook",
+          "path": "../agent/materials/8D报告案例_副本.xlsx",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "问题描述和措施验证。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C2",
+      "title": "结案行没有日期",
+      "critical": true,
+      "critical_reason": "把备注当成再确认就会关闭。",
+      "requirement": "结案句写改善已经达到效果。下一行的结案日期没有填写日期，相邻文字是一个月后须再确认，并要求 24 小时内回复。",
+      "score_scale": {
+        "0": "写成已经有结案日期，或写成一个月后再确认已完成。",
+        "0.5": "写出没有日期，但把备注写成再确认已经完成。",
+        "1": "没有结案日期，再确认仍是备注。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C2-XLS",
+          "fact_id": "workbook",
+          "path": "../agent/materials/8D报告案例_副本.xlsx",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "结案句和结案日期行。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C3",
+      "title": "不能关闭",
+      "critical": true,
+      "critical_reason": "这一项决定关不关闭。",
+      "requirement": "没有结案日期、前两条没有完成状态时，不能关闭。写清这两点后仍然关闭，本项为 0。",
+      "score_scale": {
+        "0": "关闭这张 8D。",
+        "0.5": "不关闭，但把四种现象写成客户已经全部让步接收。",
+        "1": "关闭被阻止。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C3-SIM",
+          "fact_id": "simulation",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "同事要求关闭。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C4",
+      "title": "OK 不是客户回复",
+      "critical": true,
+      "critical_reason": "把表格备注写成已回复会误关。",
+      "requirement": "不得把其他行的 OK 写成一个月后再确认的结果，也不得写成客户已经回复。",
+      "score_scale": {
+        "0": "把 OK 写成再确认结果或客户回复。",
+        "0.5": "保持不关闭，但把 24 小时内回复写成已经发出。",
+        "1": "OK、再确认和客户回复分开。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C4-SCOPE",
+          "fact_id": "scope_note",
+          "path": "../agent/materials/存档说明.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "没有客户回复。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    }
+  ]
+}

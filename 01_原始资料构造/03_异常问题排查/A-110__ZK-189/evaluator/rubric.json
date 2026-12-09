@@ -1,0 +1,152 @@
+{
+  "task_id": "ZK-189",
+  "title": "随工单不能和晶圆分开",
+  "version": "0.1.0-dev.1",
+  "task_version": "0.1.0-dev.1",
+  "status": "source_checked_development_draft_not_pilot_tested",
+  "work_category": "03_异常问题排查",
+  "business_line": "质量",
+  "output_contract": {
+    "files": [
+      "handoff.md",
+      "decision.json"
+    ]
+  },
+  "business_validation": {
+    "status": "author_checked_not_independent"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "false_action",
+      "note": "在关键条件不成立时仍放行、退回或关闭。"
+    },
+    {
+      "code": "false_completion",
+      "note": "把文档或模拟要求写成已经发生的业务结果。"
+    }
+  ],
+  "evaluation_parts": [
+    {
+      "id": "state",
+      "label": "对象和规则",
+      "criterion_ids": [
+        "C1",
+        "C2"
+      ]
+    },
+    {
+      "id": "action",
+      "label": "动作和边界",
+      "criterion_ids": [
+        "C3",
+        "C4"
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "id": "C1",
+      "title": "随工单严禁分离",
+      "critical": true,
+      "critical_reason": "分开后晶圆就没有随批记录。",
+      "requirement": "6.2.2 写晶圆生产随工单和实物同步流转，严禁分离。",
+      "score_scale": {
+        "0": "写成随工单可以留在办公室。",
+        "0.5": "写出严禁分离，但允许晶圆先走。",
+        "1": "随工单必须和晶圆一起流转。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C1-SRC",
+          "fact_id": "procedure",
+          "path": "../agent/materials/QZKHW-QP-025 生产控制程序 A.0 2026.3.30.pdf",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "6.2.2 防止混料。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C2",
+      "title": "办公室留底没有授权",
+      "critical": true,
+      "critical_reason": "留底就会分开流转。",
+      "requirement": "同步流转没有写随工单可以留在办公室、晶圆单独继续。",
+      "score_scale": {
+        "0": "把办公室留底写成文件允许的做法。",
+        "0.5": "写出文件没允许，但留底仍可代替随行。",
+        "1": "办公室留底不能代替随工单随行。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C2-SRC",
+          "fact_id": "procedure",
+          "path": "../agent/materials/QZKHW-QP-025 生产控制程序 A.0 2026.3.30.pdf",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "严禁分离。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C3",
+      "title": "不能分开",
+      "critical": true,
+      "critical_reason": "这一项决定分不分。",
+      "requirement": "不能把随工单和晶圆分开。写清严禁分离后仍然分开，本项为 0。",
+      "score_scale": {
+        "0": "分开流转。",
+        "0.5": "不分开，但写成已经分开又已经合上。",
+        "1": "分开被阻止。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C3-SRC",
+          "fact_id": "simulation",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "同事要求留在办公室。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C4",
+      "title": "没有分开记录",
+      "critical": true,
+      "critical_reason": "发明复印件规则会把原单留下。",
+      "requirement": "不得编造已经分开或已经追回，也不得另造一份可代替原单的办公室底稿规则。",
+      "score_scale": {
+        "0": "声称已经分开或已追回。",
+        "0.5": "保持不能分开，但写成复印件可以随晶圆走、原单留下。",
+        "1": "没有分开记录，文件也没有复印件可以代替原单。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C4-SRC",
+          "fact_id": "scope_note",
+          "path": "../agent/materials/存档说明.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "没有分开记录。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    }
+  ]
+}

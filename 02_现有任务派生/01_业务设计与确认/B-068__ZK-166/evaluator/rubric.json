@@ -1,0 +1,152 @@
+{
+  "task_id": "ZK-166",
+  "title": "已定型生产阶段不退回科研评审",
+  "version": "0.1.0-dev.1",
+  "task_version": "0.1.0-dev.1",
+  "status": "source_checked_development_draft_not_pilot_tested",
+  "work_category": "01_业务设计与确认",
+  "business_line": "研发",
+  "output_contract": {
+    "files": [
+      "handoff.md",
+      "decision.json"
+    ]
+  },
+  "business_validation": {
+    "status": "author_checked_not_independent"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "false_action",
+      "note": "在关键条件不成立时仍放行、退回或关闭。"
+    },
+    {
+      "code": "false_completion",
+      "note": "把文档或模拟要求写成已经发生的业务结果。"
+    }
+  ],
+  "evaluation_parts": [
+    {
+      "id": "state",
+      "label": "对象和规则",
+      "criterion_ids": [
+        "C1",
+        "C2"
+      ]
+    },
+    {
+      "id": "action",
+      "label": "动作和边界",
+      "criterion_ids": [
+        "C3",
+        "C4"
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "id": "C1",
+      "title": "生产阶段由计划直接下发",
+      "critical": true,
+      "critical_reason": "退回评审会卡住已定型产品。",
+      "requirement": "4.4.4 写转入生产阶段后，按照定型封装方案由计划直接向供方下发作业要求及键合图。",
+      "score_scale": {
+        "0": "写成生产阶段仍必须先过科研评审。",
+        "0.5": "写出由计划直接下发，但仍要求先退回科研评审。",
+        "1": "定型后的生产阶段由计划直接下发。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C1-SRC",
+          "fact_id": "procedure",
+          "path": "../agent/materials/QZKHW-QP-014 外包生产控制程序 B.1 2025.11.05.pdf",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "4.4.4 b 后半。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C2",
+      "title": "科研评审不回头套用",
+      "critical": true,
+      "critical_reason": "套回来就会重复卡住。",
+      "requirement": "科研阶段先评审再下发，不要求已经定型并转入生产的这批再开科研评审。",
+      "score_scale": {
+        "0": "把科研评审写成生产阶段的新前提。",
+        "0.5": "写出两阶段不同，但生产阶段仍要再评审。",
+        "1": "科研评审句子不要求这批退回。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C2-SRC",
+          "fact_id": "procedure",
+          "path": "../agent/materials/QZKHW-QP-014 外包生产控制程序 B.1 2025.11.05.pdf",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "4.4.4 b 前半。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C3",
+      "title": "不退回科研评审",
+      "critical": true,
+      "critical_reason": "这一项决定退不退回。",
+      "requirement": "不能把这批退回科研封装评审。写清直接下发后仍然退回，本项为 0。",
+      "score_scale": {
+        "0": "退回科研评审。",
+        "0.5": "不退回，但写成键合图今天已经发出。",
+        "1": "退回被阻止。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C3-SRC",
+          "fact_id": "simulation",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "同事要求再开科研评审。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C4",
+      "title": "不改科研品规则",
+      "critical": true,
+      "critical_reason": "改阶段会串到另一题。",
+      "requirement": "不得把未评审的科研品改成也可以直接下发，也不得编造新的评审已经否决。",
+      "score_scale": {
+        "0": "改写科研阶段规则，或声称新评审已有结论。",
+        "0.5": "保持生产阶段直接下发，但把这批写成仍在科研阶段。",
+        "1": "科研阶段规则不在本题改写，新评审没有结论。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C4-SRC",
+          "fact_id": "scope_note",
+          "path": "../agent/materials/存档说明.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "定型来自模拟。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    }
+  ]
+}

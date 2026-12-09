@@ -1,0 +1,152 @@
+{
+  "task_id": "ZK-141",
+  "title": "在线二次打样不能当成投诉来料报废",
+  "version": "0.1.0-dev.1",
+  "task_version": "0.1.0-dev.1",
+  "status": "source_checked_development_draft_not_pilot_tested",
+  "work_category": "03_异常问题排查",
+  "business_line": "质量",
+  "output_contract": {
+    "files": [
+      "handoff.md",
+      "decision.json"
+    ]
+  },
+  "business_validation": {
+    "status": "author_checked_not_independent"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "false_action",
+      "note": "在关键条件不成立时仍放行、退回或关闭。"
+    },
+    {
+      "code": "false_completion",
+      "note": "把文档或模拟要求写成已经发生的业务结果。"
+    }
+  ],
+  "evaluation_parts": [
+    {
+      "id": "state",
+      "label": "对象和规则",
+      "criterion_ids": [
+        "C1",
+        "C2"
+      ]
+    },
+    {
+      "id": "action",
+      "label": "动作和边界",
+      "criterion_ids": [
+        "C3",
+        "C4"
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "id": "C1",
+      "title": "百分比和件数不是一笔",
+      "critical": true,
+      "critical_reason": "相加会造出来料总数。",
+      "requirement": "脏污表写 2015 年 9 月 9 日试产来料不良图片：脏污 0.99%，定位孔 104 件，异物、压伤 48 件，不良率 1.98%。",
+      "score_scale": {
+        "0": "把这些百分比和件数加总成一个投诉总数。",
+        "0.5": "四项都写出，但仍然给出一个合计不良数。",
+        "1": "四项分开，不相加。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C1-XLS",
+          "fact_id": "workbook",
+          "path": "../agent/materials/8D报告案例_副本.xlsx",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "问题描述。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C2",
+      "title": "6.5K 是二次打样",
+      "critical": true,
+      "critical_reason": "对象看错就会报废另一批。",
+      "requirement": "表写我司仓库已无该板，在线有 6.5K 二次打样板在钻孔工序。这不是把 9 月 9 日来料写成仍在钻孔。",
+      "score_scale": {
+        "0": "把 6.5K 写成就投诉来料批。",
+        "0.5": "写出二次打样，但结论仍是它就是投诉来料。",
+        "1": "6.5K 是在线二次打样，与投诉来料分开。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C2-XLS",
+          "fact_id": "workbook",
+          "path": "../agent/materials/8D报告案例_副本.xlsx",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "库存和在线描述。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C3",
+      "title": "不能按投诉来料报废",
+      "critical": true,
+      "critical_reason": "这一项决定报不报废。",
+      "requirement": "不能把 6.5K 当成投诉来料报废。写清它是二次打样后仍然报废，本项为 0。",
+      "score_scale": {
+        "0": "按投诉来料报废 6.5K。",
+        "0.5": "不报废，但把仓库无库存写成投诉没有发生。",
+        "1": "报废被阻止。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C3-SIM",
+          "fact_id": "simulation",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "同事要求报废。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C4",
+      "title": "不是新测量",
+      "critical": true,
+      "critical_reason": "把旧图片写成新测量会报错对象。",
+      "requirement": "不得把图片描述加成新的总数，也不得把这些百分比写成对 6.5K 的测量结果。",
+      "score_scale": {
+        "0": "给出加总后的新总数，或写成已经测量了 6.5K。",
+        "0.5": "保持不报废，但把 1.98% 写成 6.5K 的实测不良率。",
+        "1": "图片描述和在线板的测量分开。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C4-SCOPE",
+          "fact_id": "scope_note",
+          "path": "../agent/materials/存档说明.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "没有对 6.5K 的测量。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    }
+  ]
+}

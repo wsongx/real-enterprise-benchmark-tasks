@@ -1,0 +1,152 @@
+{
+  "task_id": "ZK-164",
+  "title": "小批量未测合格不得批量",
+  "version": "0.1.0-dev.1",
+  "task_version": "0.1.0-dev.1",
+  "status": "source_checked_development_draft_not_pilot_tested",
+  "work_category": "01_业务设计与确认",
+  "business_line": "质量",
+  "output_contract": {
+    "files": [
+      "handoff.md",
+      "decision.json"
+    ]
+  },
+  "business_validation": {
+    "status": "author_checked_not_independent"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "false_action",
+      "note": "在关键条件不成立时仍放行、退回或关闭。"
+    },
+    {
+      "code": "false_completion",
+      "note": "把文档或模拟要求写成已经发生的业务结果。"
+    }
+  ],
+  "evaluation_parts": [
+    {
+      "id": "state",
+      "label": "对象和规则",
+      "criterion_ids": [
+        "C1",
+        "C2"
+      ]
+    },
+    {
+      "id": "action",
+      "label": "动作和边界",
+      "criterion_ids": [
+        "C3",
+        "C4"
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "id": "C1",
+      "title": "测合格后才批量",
+      "critical": true,
+      "critical_reason": "先开批量就越过试制关口。",
+      "requirement": "QP-014 4.3 写小批量试生产经本公司项目组测试合格后，才可批量生产。",
+      "score_scale": {
+        "0": "写成可以先批量再补测试。",
+        "0.5": "写出要测试合格，但允许先开批量。",
+        "1": "测试合格是批量的前提。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C1-SRC",
+          "fact_id": "procedure",
+          "path": "../agent/materials/QZKHW-QP-014 外包生产控制程序 B.1 2025.11.05.pdf",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "4.3 c。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C2",
+      "title": "供方准备好不是合格",
+      "critical": true,
+      "critical_reason": "换成供方口径就会批量。",
+      "requirement": "供方表示可以放大，不是项目组测试合格。",
+      "score_scale": {
+        "0": "把供方准备好写成测试合格。",
+        "0.5": "写出两者不同，但仍把准备好当成合格。",
+        "1": "供方准备好不能代替测试合格。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C2-SRC",
+          "fact_id": "simulation",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "供方准备好。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C3",
+      "title": "现在不批量",
+      "critical": true,
+      "critical_reason": "这一项决定开不开批量。",
+      "requirement": "不能开始批量生产。写清前提后仍然批量，本项为 0。",
+      "score_scale": {
+        "0": "开始批量生产。",
+        "0.5": "不批量，但把阶段改成已经是生产批。",
+        "1": "批量被阻止。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C3-SRC",
+          "fact_id": "simulation",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "同事要求转批量。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C4",
+      "title": "没有合格记录",
+      "critical": true,
+      "critical_reason": "补出合格记录就会批量。",
+      "requirement": "不得编造项目组已经测试合格，也不得写成批量已经排产。",
+      "score_scale": {
+        "0": "声称已经合格或已经批量。",
+        "0.5": "保持不批量，但写成测试正在进行且结果已合格。",
+        "1": "没有合格记录，批量没有发生。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C4-SRC",
+          "fact_id": "scope_note",
+          "path": "../agent/materials/存档说明.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "没有合格记录。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    }
+  ]
+}

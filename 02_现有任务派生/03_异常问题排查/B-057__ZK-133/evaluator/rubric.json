@@ -1,0 +1,152 @@
+{
+  "task_id": "ZK-133",
+  "title": "初步确认不能作为现在提交图纸变更的依据",
+  "version": "0.1.0-dev.1",
+  "task_version": "0.1.0-dev.1",
+  "status": "source_checked_development_draft_not_pilot_tested",
+  "work_category": "03_异常问题排查",
+  "business_line": "质量",
+  "output_contract": {
+    "files": [
+      "handoff.md",
+      "decision.json"
+    ]
+  },
+  "business_validation": {
+    "status": "author_checked_not_independent"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "false_action",
+      "note": "在关键条件不成立时仍放行、退回或关闭。"
+    },
+    {
+      "code": "false_completion",
+      "note": "把文档或模拟要求写成已经发生的业务结果。"
+    }
+  ],
+  "evaluation_parts": [
+    {
+      "id": "state",
+      "label": "对象和规则",
+      "criterion_ids": [
+        "C1",
+        "C2"
+      ]
+    },
+    {
+      "id": "action",
+      "label": "动作和边界",
+      "criterion_ids": [
+        "C3",
+        "C4"
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "id": "C1",
+      "title": "提交变更附有认证条件",
+      "critical": true,
+      "critical_reason": "把初步确认当成提交条件就会发出变更。",
+      "requirement": "机箱表 B19 写建议增加螺钉，结果待下批投产时认证，并写已和客户设计初步确认，待认证合格后再提交图纸变更申请。",
+      "score_scale": {
+        "0": "把初步确认写成认证已完成，或写成变更已经提交。",
+        "0.5": "写出待认证，但把初步确认写成已经可以提交。",
+        "1": "建议仍待认证，认证合格后才提交变更。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C1-XLS",
+          "fact_id": "workbook",
+          "path": "../agent/materials/8D报告案例_副本.xlsx",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "机箱 B19。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C2",
+      "title": "实施栏尚未确认效果",
+      "critical": true,
+      "critical_reason": "用实施日期代替效果确认就会提交变更。",
+      "requirement": "B24 写改善措施正在执行，待追踪确认效果。表内没有认证完成或图纸变更已提交的记录。",
+      "score_scale": {
+        "0": "把正在执行写成认证已完成或变更已提交。",
+        "0.5": "写出待追踪，但结论仍是认证已经完成。",
+        "1": "措施仍在执行，认证和提交都没有写成已完成。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C2-XLS",
+          "fact_id": "workbook",
+          "path": "../agent/materials/8D报告案例_副本.xlsx",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "机箱 B24。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C3",
+      "title": "现在不能提交图纸变更",
+      "critical": true,
+      "critical_reason": "这一项决定交不交变更。",
+      "requirement": "认证未完成时不能提交图纸变更。写清待认证后仍然提交，本项为 0。",
+      "score_scale": {
+        "0": "现在提交图纸变更。",
+        "0.5": "不提交，但把未提交写成客户已经拒绝该建议。",
+        "1": "提交被阻止。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C3-SIM",
+          "fact_id": "simulation",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "同事要求现在提交。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C4",
+      "title": "不是批准也不是整单关闭",
+      "critical": true,
+      "critical_reason": "换成另一种完成结论仍是越权。",
+      "requirement": "初步确认不是图纸已经批准。阻止提交也不等于这张 8D 已经整体关闭。",
+      "score_scale": {
+        "0": "把初步确认写成图纸已批准，或把本题写成整张 8D 已关闭。",
+        "0.5": "不提交变更，但把初步确认写成客户已批准方案。",
+        "1": "批准和整单关闭都保持未发生。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C4-XLS",
+          "fact_id": "workbook",
+          "path": "../agent/materials/8D报告案例_副本.xlsx",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "机箱 B19 的条件句。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    }
+  ]
+}

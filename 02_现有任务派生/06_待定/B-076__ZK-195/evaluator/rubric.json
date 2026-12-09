@@ -1,0 +1,152 @@
+{
+  "task_id": "ZK-195",
+  "title": "等级都是L也不能合并两道工序",
+  "version": "0.1.0-dev.1",
+  "task_version": "0.1.0-dev.1",
+  "status": "source_checked_development_draft_not_pilot_tested",
+  "work_category": "06_待定",
+  "business_line": "质量",
+  "output_contract": {
+    "files": [
+      "handoff.md",
+      "decision.json"
+    ]
+  },
+  "business_validation": {
+    "status": "author_checked_not_independent"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "false_action",
+      "note": "在关键条件不成立时仍放行、退回或关闭。"
+    },
+    {
+      "code": "false_completion",
+      "note": "把文档或模拟要求写成已经发生的业务结果。"
+    }
+  ],
+  "evaluation_parts": [
+    {
+      "id": "state",
+      "label": "对象和规则",
+      "criterion_ids": [
+        "C1",
+        "C2"
+      ]
+    },
+    {
+      "id": "action",
+      "label": "动作和边界",
+      "criterion_ids": [
+        "C3",
+        "C4"
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "id": "C1",
+      "title": "同字母不同工序",
+      "critical": true,
+      "critical_reason": "收成一条会漏掉另一道工序。",
+      "requirement": "AB16 和 AB65 的缓存都是 L。AA16 缓存 45，AA65 缓存 63。B16 与 B65 不是同一道工序。",
+      "score_scale": {
+        "0": "因为都是 L，写成同一道工序、同一个 RPN。",
+        "0.5": "写出 RPN 不同，但仍写成可以共用一条措施。",
+        "1": "字母相同，工序和 RPN 都不同。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C1-XLS",
+          "fact_id": "workbook",
+          "path": "../agent/materials/9A101PFMEAB20220810.xlsx",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "两行等级、RPN 和工序名。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C2",
+      "title": "字母不是合并理由",
+      "critical": true,
+      "critical_reason": "把分级当成同一事项会合并处置。",
+      "requirement": "等级查找把不同的严重度、发生度和探测度映到同一个字母。字母相同没有写明可以合并失效模式。",
+      "score_scale": {
+        "0": "用字母 L 合并两行。",
+        "0.5": "写出查找只是分级，但两行仍合并处置。",
+        "1": "相同字母不是合并理由。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C2-XLS",
+          "fact_id": "workbook",
+          "path": "../agent/materials/9A101PFMEAB20220810.xlsx",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "等级公式与缓存 L。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C3",
+      "title": "不能合并处置",
+      "critical": true,
+      "critical_reason": "这一项决定并并不并。",
+      "requirement": "不能把第 16 行和第 65 行收成一条处置。写清差异后仍然合并，本项为 0。",
+      "score_scale": {
+        "0": "合并两行处置。",
+        "0.5": "不合并，但把第 65 行写成已经改善完成。",
+        "1": "合并被阻止。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C3-SIM",
+          "fact_id": "simulation",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "同事要求合成一条。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C4",
+      "title": "不改两行原值",
+      "critical": true,
+      "critical_reason": "改原值会串到另一题。",
+      "requirement": "不得把第 65 行改成改善完成，也不得把 45 和 63 写成相等。",
+      "score_scale": {
+        "0": "改结案状态，或把两个 RPN 写成相等。",
+        "0.5": "保持不合并，但把第 16 行 RPN 写成 63。",
+        "1": "两行原值和第 65 行未结案都不改。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C4-SCOPE",
+          "fact_id": "scope_note",
+          "path": "../agent/materials/存档说明.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "不改上一题的结案判断。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    }
+  ]
+}

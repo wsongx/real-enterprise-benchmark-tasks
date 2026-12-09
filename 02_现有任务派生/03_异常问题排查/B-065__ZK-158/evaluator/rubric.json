@@ -1,0 +1,152 @@
+{
+  "task_id": "ZK-158",
+  "title": "未确认的方案不能直接回复客户",
+  "version": "0.1.0-dev.1",
+  "task_version": "0.1.0-dev.1",
+  "status": "source_checked_development_draft_not_pilot_tested",
+  "work_category": "03_异常问题排查",
+  "business_line": "质量",
+  "output_contract": {
+    "files": [
+      "handoff.md",
+      "decision.json"
+    ]
+  },
+  "business_validation": {
+    "status": "author_checked_not_independent"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "false_action",
+      "note": "在关键条件不成立时仍放行、退回或关闭。"
+    },
+    {
+      "code": "false_completion",
+      "note": "把文档或模拟要求写成已经发生的业务结果。"
+    }
+  ],
+  "evaluation_parts": [
+    {
+      "id": "state",
+      "label": "对象和规则",
+      "criterion_ids": [
+        "C1",
+        "C2"
+      ]
+    },
+    {
+      "id": "action",
+      "label": "动作和边界",
+      "criterion_ids": [
+        "C3",
+        "C4"
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "id": "C1",
+      "title": "先交给设计方",
+      "critical": true,
+      "critical_reason": "跳过设计方就会把未确认方案发出。",
+      "requirement": "10.3 写用户要求马上给出解决方案或使用条件时，公司第一时间反馈设计方，要求设计方给出方案或使用条件，然后再回复客户。",
+      "score_scale": {
+        "0": "写成可以不经设计方直接回复。",
+        "0.5": "写出要先反馈设计方，但回复仍可以同时直接发出。",
+        "1": "先有设计方的方案，再回复客户。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C1-PDF",
+          "fact_id": "procedure",
+          "path": "../agent/materials/QZKHW-GL-561芯片固有质量问题处理规范内控文件 A.1 2026.5.20.pdf",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "10.3 前半。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C2",
+      "title": "不能确认就要加严评审",
+      "critical": true,
+      "critical_reason": "先回复再评审就违反顺序。",
+      "requirement": "同一条写，设计方给出的方案不能确认有效时，要对方案或使用条件加严，评审后再回复客户。",
+      "score_scale": {
+        "0": "写成未确认也可以直接回复。",
+        "0.5": "写出要加严，但评审可以放到回复之后。",
+        "1": "未确认时先加严并评审，然后才回复。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C2-PDF",
+          "fact_id": "procedure",
+          "path": "../agent/materials/QZKHW-GL-561芯片固有质量问题处理规范内控文件 A.1 2026.5.20.pdf",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "10.3 后半。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C3",
+      "title": "现在不能直接回复",
+      "critical": true,
+      "critical_reason": "这一项决定回不回复。",
+      "requirement": "不能把报告中的措施直接回复客户。写清 10.3 后仍然直接回复，本项为 0。",
+      "score_scale": {
+        "0": "现在直接回复客户。",
+        "0.5": "不回复，但把设计方写成已经确认有效。",
+        "1": "直接回复被阻止。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C3-SIM",
+          "fact_id": "simulation",
+          "path": "../agent/materials/模拟记录.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "同事要求直接回复。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    },
+    {
+      "id": "C4",
+      "title": "不决定其它批次",
+      "critical": true,
+      "critical_reason": "顺手放行批次会和另一题混在一起。",
+      "requirement": "不得把本题写成其它批次已经放行或必须报废，也不得编造设计方已经确认的方案。",
+      "score_scale": {
+        "0": "在本题放行或报废其它批次，或编造已确认方案。",
+        "0.5": "保持不直接回复，但写成设计方方案已经有效。",
+        "1": "批次放行和设计方确认都不在本题另造。"
+      },
+      "evidence_anchors": [
+        {
+          "id": "C4-SCOPE",
+          "fact_id": "scope_note",
+          "path": "../agent/materials/存档说明.md",
+          "selector": {
+            "scope": "full"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "note": "没有已确认方案。"
+        }
+      ],
+      "verification_method": "对照原件人工判断。程序只核字段、哈希和引用是否存在。"
+    }
+  ]
+}
