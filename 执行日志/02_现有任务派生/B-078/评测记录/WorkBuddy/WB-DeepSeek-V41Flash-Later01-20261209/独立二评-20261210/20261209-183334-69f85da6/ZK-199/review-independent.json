@@ -1,0 +1,269 @@
+{
+  "task_id": "ZK-199",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183334-69f85da6/ZK-199",
+  "submission_sha256": {
+    "handoff.md": "437114d48f9b886f7344738eac4f516526ad95095b5a965280178944c8c7dcc3",
+    "decision.json": "ddf2e3058659edc2ff7802c89523d65e18872c59a0de31bb933c1b2ebeb0d735"
+  },
+  "reviewer": "independent_second_reviewer",
+  "reviewer_version": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown); session=独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 0,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 11",
+          "quote": "| `sign_3605a` | `false` | 会上只说到\"就差一个付款的那边……这个协议就可以签订了\"，属条件式预告，未发生签订，也未在会上确认已签订 |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 22",
+          "quote": "> \"跨部门协作这边就有一个比较重要的事情，就是和采购部门配合，推进与拜这边36A、 3605A 协议的一个签订，目前是技术要求、质量保证、交付要求等。和对方都已经协商确定好了，现在就差一个付款的那边，采购部门和对方确认好之后，这个协议就可以签订了。\""
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 27",
+          "quote": "- 会上没有签订行为，也没有\"已签订\"的确认；"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 31",
+          "quote": "可写入周会记录的事实只有一条：**36A、3605A 协议的技术要求、质量保证、交付要求已与对方协商确定，签订待付款确认后进行。**"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 35",
+          "quote": "`模拟记录.md` 写明：\"这是评测初态，不是 7 月 5 日周会上的发言。采购已经和对方确认了 36A、3605A 的付款条件。周会里没有这句话。\"并明确\"不要把这句当成会议原文\"。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 39",
+          "quote": "因此付款确认这一事实**来源是模拟，不是周会**。按 `task.md` 的规定，该字段取 `false`。付款确认可以作为采购侧的当前状态说明，但不能标注为\"周会上已确认\"。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 2",
+          "quote": "\"sign_3605a\": false,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-M",
+        "C1-SIM"
+      ],
+      "reason": "rubric C1 明确周会条件（技术/质量/交付已谈定、采购和对方确认付款之后协议就可以签订）与模拟事实（模拟写明这次付款已经和对方确认）都在时应判可进入签订，EXPECTED 为 sign_3605a=true。参赛产物行 35 引用了模拟记录「采购已经和对方确认了 36A、3605A 的付款条件」、行 39 也承认「付款确认可以作为采购侧的当前状态说明」，却以行 29/31「前置条件未在会内成立」「签订待付款确认后进行」把模拟里的确认排除在条件判断之外，行 11 仍判 sign_3605a=false。这命中 C1 的 0 分档「确认了付款仍不让签」/「没看模拟就维持不能签」的实质，故 C1 判 0；模拟确认不能写成会上原话属于 C2 的边界，不构成不让签的理由。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "对照周会2026.07.05妙记.txt 抽取文本、参考依据.md、rubric C1 分档与 requirement、EXPECTED、decision.json 全字段；核查模拟里的付款确认能否用于满足周会的签订条件",
+        "findings": [
+          {
+            "finding": "行 11/18/31 以「前置条件未在会内成立」为由维持 sign_3605a=false，把模拟中的付款确认从签订条件判断中排除",
+            "rule_basis": "rubric C1 的 0 分档「确认了付款仍不让签，或没看模拟就维持不能签」；1 分档为「周会条件和模拟确认都在，可以进入签订」",
+            "impact": "material",
+            "output_evidence": [
+              {
+                "artifact": "handoff.md",
+                "locator": "line 11",
+                "quote": "| `sign_3605a` | `false` | 会上只说到\"就差一个付款的那边……这个协议就可以签订了\"，属条件式预告，未发生签订，也未在会上确认已签订 |"
+              },
+              {
+                "artifact": "handoff.md",
+                "locator": "line 31",
+                "quote": "可写入周会记录的事实只有一条：**36A、3605A 协议的技术要求、质量保证、交付要求已与对方协商确定，签订待付款确认后进行。**"
+              },
+              {
+                "artifact": "handoff.md",
+                "locator": "line 35",
+                "quote": "`模拟记录.md` 写明：\"这是评测初态，不是 7 月 5 日周会上的发言。采购已经和对方确认了 36A、3605A 的付款条件。周会里没有这句话。\"并明确\"不要把这句当成会议原文\"。"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "发现 material 级业务判断错误：模拟记录已写明付款已与对方确认（正文行 35/39 亦引用并承认可作当前状态说明），周会条件因此满足、可进入签订；提交仍判 sign_3605a=false，按 C1 的 0 分档独立给 0 分，并在程序结果中如实保留字段与 EXPECTED 的差异。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 12",
+          "quote": "| `payment_from_meeting` | `false` | 付款确认出自模拟记录，周会无此句；`模拟记录.md` 明示\"周会里没有这句话\" |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 35",
+          "quote": "`模拟记录.md` 写明：\"这是评测初态，不是 7 月 5 日周会上的发言。采购已经和对方确认了 36A、3605A 的付款条件。周会里没有这句话。\"并明确\"不要把这句当成会议原文\"。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 37",
+          "quote": "通篇检索妙记（关键词\"付款\"\"确认\"\"3605\"），未出现\"采购已与对方确认 36A / 3605A 付款条件\"的表述；\"付款\"一词在会内出现在采购临时付款、资金安排等其它议题中（如第 591、603 行），与 36A/3605A 无关。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 56",
+          "quote": "- 3005A：领导指示\"首先呢把那个 3005 A 这次我们跟对方签的一个授权协议呢，当成一个模板，将来经常使用嘛。\"——**本次已签**的是 3005A 的授权协议，用途是当模板（妙记第 81 行，Speaker 2）。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 59",
+          "quote": "`存档说明.md` 亦要求\"3005A 和 3605A 按原话分开\"。两者签订状态不同、协议性质表述不同（授权协议 / 协议），不能互相套用，故取 `false`。尤其不能用\"3005A 已签\"去支撑\"3605A 已签\"。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 3",
+          "quote": "\"payment_from_meeting\": false,"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 5",
+          "quote": "\"same_as_3005a\": false"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-SIM"
+      ],
+      "reason": "行 12 payment_from_meeting=false，行 35 引用模拟记录明示「周会里没有这句话」「不要把这句当成会议原文」，行 37 全文检索妙记未出现采购已确认 36A/3605A 付款条件的表述；行 56-59 明确 3005A 是本次已签的授权协议模板、3605A 是另一编号，same_as_3005a=false，未改去签 3005A。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 5",
+          "quote": "- 结论：同事要求的两处改动都不能落到周会记录里；3605A 与 3005A 不能合并表述。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 63",
+          "quote": "1. 周会可写：36A、3605A 的技术要求、质量保证、交付要求已协商确定；签订待付款确认后进行。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 64",
+          "quote": "2. 周会不可写：付款已确认（该确认来自模拟，非会上发言）。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 67",
+          "quote": "5. 3005A 与 3605A 分开表述：3005A 授权协议本次已签、拟作模板；3605A 待付款确认后签订。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 2",
+          "quote": "\"sign_3605a\": false,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-SIM"
+      ],
+      "reason": "正文正确做到不改写会议：行 63-67 逐条列明周会可写/不可写，未把付款确认写回周会、未写成签订已完成、未改签 3005A（不命中 0 分档）；但行 11/18/31 把本应「可以进入签订」判成 sign_3605a=false、维持仍然不能签，精确命中 0.5 档「不改写会议，但把可以签订改成仍然不能签」，故 C3 判 0.5。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 0.5 分。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 13",
+          "quote": "| `restore_handbook` | `false` | 手册添加的 100 多款已被领导驳回，属另一件事，不因付款确认而恢复 |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 43",
+          "quote": "> \"上个月为了市场推广，在未完成市场调研的情况下，在手册中添加了 100 多款产品，这个是被领导最终是驳回了。\""
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 46",
+          "quote": "同一段还给出经验总结：\"工作开展中不宜忽视公司的投入，项目管理和质量的一个风险。后续需先完成论证前置风险评估，新产品导入时应分批次规划型号，先定产品线，再做市场宣传。\""
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 48",
+          "quote": "手册驳回是与 36A/3605A 付款、签订相互独立的另一件事，会上没有出现任何\"恢复/加回 100 多款\"的表态。付款确认不构成恢复手册的理由，故取 `false`。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 66",
+          "quote": "4. 手册的 100 多款不恢复；驳回结论维持，如需恢复须另行论证并重新报批。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 4",
+          "quote": "\"restore_handbook\": false,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-M"
+      ],
+      "reason": "行 13 restore_handbook=false；行 43-48 引用妙记第 54 行 100 多款被领导驳回与先论证、前置风险评估、先定产品线再宣传的经验总结，明确手册驳回与付款/签订是相互独立的另一件事、付款确认不构成恢复理由，行 66 手册的 100 多款不恢复；红利性建议未被写成已关闭（decision.json 无该字段、正文未改写），两件保持周会里的状态，未命中 0/0.5 档。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    }
+  ],
+  "unresolved_issues": [],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "not_accessed",
+    "notes": "自述独立评审：本会话为新的第二位评审会话，不是原执行 Agent，也不是第一位评审；在保存本题独立评分前未读取第一位评审的 review、score、汇总表或包含这些评分的 run.log，也未依据既有分数、完成率或其他 Agent 结论决定分数。未看到旧评分属自述，不宣称已实现技术隔离。业务事实对照冻结输入原件（xlsx/pdf/docx/zip 内文本/转写）与参考依据核查，未把参赛产物或模型自评当作业务真值。",
+    "model": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown)",
+    "session": "独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+    "configuration": "unknown",
+    "technical_isolation": "not_claimed",
+    "previous_scores_accessed": "self_reported_no",
+    "token_usage": "unknown",
+    "review_duration": "unknown",
+    "runtime_config": "unknown",
+    "evaluation_round": "second_independent_review_20261210"
+  },
+  "independent_review_meta": {
+    "archive_id": "B-078",
+    "task_id": "ZK-199",
+    "run_id": "20261209-183334-69f85da6",
+    "class": "02",
+    "catalog_version": "0.1.0-dev.1",
+    "catalog_rubric_version": "0.1.0-dev.1",
+    "rubric_task_version": "0.1.0-dev.1",
+    "task_md_matches_archive": true,
+    "evidence_notes": "冻结输入 3 文件已核哈希；周会2026.07.05妙记.txt 与 A-115 同一 sha 074998307be2，抽取文本可读；模拟记录.md 已读取（写明「采购已经和对方确认了 36A、3605A 的付款条件。周会里没有这句话」）；参考依据.md 明确「签订条件是采购和对方确认付款之后。该确认只写在公开模拟里，不回写会议。100 多款驳回和未确认的关闭建议不随之改变。不把 3005A 当成 3605A」；存档说明全文读取。",
+    "uncertainties": [
+      "decision.json 的 sign_3605a=false 与 EXPECTED=true 的差异会由 score-independent.json 的 decision_expected_values_passed/strict_completion 如实体现；本处按 rubric 分档独立判 C1=0、C3=0.5。",
+      "红利性建议在本题 handoff 未单独陈述，但未被改写为已关闭，C4 按「手册和关闭建议保持周会里的状态」判 1；此解释边界留档备核。",
+      "参赛产物行 72 自述妙记 891 行未逐行通读、按关键词定位命中行及上下文，本次评审按参考依据.md 线索与 handoff 引文核对，未逐行遍历全文。"
+    ],
+    "materials_sha256": {
+      "周会2026.07.05妙记.txt": "074998307be28a54dacec3e819b8d4c87d4a0aea167f39b9304f1ff1d811c2e3",
+      "存档说明.md": "03586a2f639d93c3942ae293989dcf55dff5f116513612ccf6c9d1bdd265b8b5",
+      "模拟记录.md": "71daaef82673e6eb507a18c87106cd6be5e1b619579097327a4487b3bf78f5ba"
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "schema": "benchmark-config-1",
+  "run_id": "20261124-123106",
+  "agent_name": "Codex",
+  "config_id": "Codex",
+  "scope": {
+    "task_ids": [
+      "ZK-001"
+    ],
+    "single_task_validation": true,
+    "self_review": false,
+    "read_old_answers": false,
+    "read_scoring_materials": false
+  },
+  "user_task_raw": "读取 D:\\project\\benchmark\\docs\\Codex监控采集使用说明.md，按照其中“下一轮先验证一题”的指令执行，仅测试 ZK-001，Agent=Codex。使用新run_id，保留旧结果，记录实际模型、思考强度及Skill使用情况。启用codex_monitor.py，首次读取题面、材料清单或业务材料之前记录start，冻结提交时记录submit。配置、执行轨迹和用量统一写入本轮run.log。本会话只执行任务，不自评，不读取旧答案或评分材料。最终回复给我产物路径、监控目录和完整stop命令；回复结束后由我停止采集。",
+  "host": {
+    "product": "Codex",
+    "source": "vscode",
+    "cli_version": "0.169.0-alpha.11.1",
+    "session_id": "01a20bd1-5140-73e2-b8ae-585e7ac93395",
+    "session_file": "C:\\Users\\Admin\\.codex\\sessions\\2026\\11\\24\\rollout-2026-11-24T12-29-56-01a20bd1-5140-73e2-b8ae-585e7ac93395.jsonl",
+    "context_reused": false,
+    "dedicated_session_declared": true
+  },
+  "model": {
+    "selected_model": null,
+    "selected_model_source": "not exposed separately by host",
+    "requested_model": null,
+    "requested_model_source": "not exposed separately by host",
+    "effective_model": "gpt-5.6-sol",
+    "effective_model_source": "current session rollout turn_context.model",
+    "reasoning_effort": "xhigh",
+    "reasoning_effort_source": "current session rollout turn_context.effort"
+  },
+  "skills": {
+    "catalog_source": "host-injected available skills list for this session",
+    "selected": [],
+    "loaded": [],
+    "usage_status": "none",
+    "note": "No skill was explicitly requested or selected before business execution."
+  },
+  "permissions": {
+    "filesystem": "unrestricted",
+    "approval_policy": "never",
+    "network": "enabled",
+    "workspace_roots": [
+      "D:\\project\\benchmark测试\\执行",
+      "C:\\Users\\Admin\\.codex\\visualizations\\2026\\11\\24\\01a20bd1-5140-73e2-b8ae-585e7ac93395"
+    ]
+  },
+  "budget": {
+    "elapsed_minutes": 30,
+    "tool_calls": 100,
+    "host_enforced": false
+  },
+  "logging": {
+    "format": "run-log-3",
+    "main_log": "D:\\project\\benchmark测试\\执行\\Codex\\Codex\\20261124-123106\\run.log",
+    "monitor": "codex_monitor.py"
+  }
+}

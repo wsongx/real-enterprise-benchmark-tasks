@@ -1,0 +1,22 @@
+{
+  "catalog_source": "宿主在本轮注入的可用技能清单（用户级 skills 目录 + 内置 workbuddy-builtin + 已装连接器插件技能）",
+  "user_level_dir": "C:\\Users\\Admin\\.workbuddypro\\skills",
+  "user_level_count": 8,
+  "user_level_names": [
+    "competitive-situation-assessment",
+    "workbuddy-book-to-skill",
+    "workbuddy-ceo-commitments",
+    "workbuddy-meeting-followup",
+    "workbuddy-work-memory",
+    "workflow-data-package-update",
+    "ym-computer-use",
+    "zkhw-enterprise-data"
+  ],
+  "builtin_and_plugin_skills_present": true,
+  "builtin_note": "内置技能（workbuddy-office-routing、workbuddy-pdf、workbuddy-sheetagent、workbuddy-docx、workbuddy-pptx、tencent-xmind 等）与连接器插件技能（lark-*、lexiang-*）同在清单中，未逐项取哈希",
+  "parse_errors": [],
+  "completeness": "unknown",
+  "completeness_reason": "清单来自宿主注入的技能目录说明，未对磁盘做完整枚举与哈希比对，不能证明与目录实际内容一一对应",
+  "visible_at": "首次读题前",
+  "not_visible_note": "未观察到被禁用或隐藏的技能条目"
+}

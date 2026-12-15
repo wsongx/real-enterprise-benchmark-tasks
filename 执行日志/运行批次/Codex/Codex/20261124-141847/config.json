@@ -1,0 +1,47 @@
+{
+  "schema": "benchmark-codex-config-1",
+  "run_id": "20261124-141847",
+  "agent_name": "Codex",
+  "config_id": "Codex",
+  "task_id": "ZK-006",
+  "task_version": "0.2.7",
+  "rubric_version": "0.2.7",
+  "session": {
+    "session_id": "01a20c33-8770-7ca2-a984-5e4427f3b76e",
+    "thread_id": "01a20c33-8770-7ca2-a984-5e4427f3b76e",
+    "turn_id": "01a20c33-890e-7c13-b4ba-4c475f5cc407",
+    "session_file": "C:\\Users\\Admin\\.codex\\sessions\\2026\\11\\24\\rollout-2026-11-24T14-17-13-01a20c33-8770-7ca2-a984-5e4427f3b76e.jsonl",
+    "dedicated_session": true,
+    "context_reused": false,
+    "host": "Codex Desktop",
+    "source": "vscode",
+    "cli_version": "0.169.0-alpha.11.1"
+  },
+  "model": {
+    "selected": "gpt-5.6-sol",
+    "requested": "gpt-5.6-sol",
+    "effective": "gpt-5.6-sol",
+    "provider": "mini_codex",
+    "reasoning_effort": "xhigh",
+    "source": "current session_meta and latest turn_context in the explicitly bound rollout"
+  },
+  "permissions": {
+    "approval_policy": "never",
+    "permission_profile": "danger-full-access",
+    "filesystem": "unrestricted",
+    "network_access": true
+  },
+  "budget": {
+    "elapsed_minutes": 30,
+    "tool_calls": 100,
+    "host_enforced": false,
+    "enforcement_note": "Protocol budget tracked by the agent; no host hard limit was observed."
+  },
+  "skills": {
+    "catalog_source": "Available skills injected into the current session context",
+    "selected": [],
+    "loaded": [],
+    "status": "No skill selected or loaded during setup; task-specific status will be updated after reading the task input."
+  },
+  "user_request": "读取 D:\\project\\benchmark\\docs\\Codex监控采集使用说明.md，按照其中“下一轮先验证一题”的指令执行，仅测试 ZK-006，Agent=Codex。使用新run_id，保留旧结果，记录实际模型、思考强度及Skill使用情况。启用codex_monitor.py，首次读取题面、材料清单或业务材料之前记录start，冻结提交时记录submit。配置、执行轨迹和用量统一写入本轮run.log。本会话只执行任务，不自评，不读取旧答案或评分材料。最终回复给我产物路径、监控目录和完整stop命令；回复结束后由我停止采集。"
+}

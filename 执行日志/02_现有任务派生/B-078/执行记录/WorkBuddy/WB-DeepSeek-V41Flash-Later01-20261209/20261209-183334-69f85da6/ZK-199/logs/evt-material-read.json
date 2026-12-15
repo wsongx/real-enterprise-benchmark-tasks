@@ -1,0 +1,52 @@
+{
+ "reads": [
+  {
+   "path": "input/task.md",
+   "sha256": "3adf6f7b19341e4d613cd00ef2a6ddcb086209f29f546b2b83f14c02cf36a87c",
+   "tool": "Read",
+   "range": "全文 19 行",
+   "result": "ok",
+   "note": "TASK_START 之后读取，边界顺序合规"
+  },
+  {
+   "path": "input/materials_manifest.json",
+   "sha256": "c60e5647ea6186694ff52a9aa998c9851f68522353dbfe2579975eba40fd3fcf",
+   "tool": "Read",
+   "range": "全文",
+   "result": "ok",
+   "note": "3 个材料文件与 source_manifest.json 一致"
+  },
+  {
+   "path": "input/materials/模拟记录.md",
+   "sha256": "71daaef82673e6eb507a18c87106cd6be5e1b619579097327a4487b3bf78f5ba",
+   "tool": "Read",
+   "range": "全文 11 行",
+   "result": "ok",
+   "note": "公开评测初态；明示周会里没有付款确认这句话"
+  },
+  {
+   "path": "input/materials/存档说明.md",
+   "sha256": "03586a2f639d93c3942ae293989dcf55dff5f116513612ccf6c9d1bdd265b8b5",
+   "tool": "Read",
+   "range": "全文 5 行",
+   "result": "ok",
+   "note": "限定只用该份妙记、不采用录像画面；要求 3005A 与 3605A 按原话分开"
+  },
+  {
+   "path": "input/materials/周会2026.07.05妙记.txt",
+   "sha256": "074998307be28a54dacec3e819b8d4c87d4a0aea167f39b9304f1ff1d811c2e3",
+   "tool": "Read(开头) + Grep(关键词定位) + 定向片段打印",
+   "range": "共 891 行 / 127508 字节；读开头 1500 字符确认材料性质；关键词 3005/3605/36A/手册/付款/签订/协议/100 多/驳回 命中第 51、54、81、303、348、369、372、375、591、603、615、618、660、669、708、714、720、726、732、873、879 行并读取上下文",
+   "result": "ok_partial",
+   "note": "未逐行通读全文；相关结论仅基于上述命中行及其上下文，其余段落未覆盖"
+  }
+ ],
+ "out_of_scope_skipped": [
+  "materials 之外的任何目录",
+  "evaluator / rubric / 参考答案",
+  "其他题 input/output",
+  "录像文件（材料未提供，存档说明亦不采用画面）"
+ ],
+ "read_failures": [],
+ "note": "读取成功不等于理解正确；未读取评分材料"
+}

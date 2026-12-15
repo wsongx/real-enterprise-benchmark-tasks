@@ -1,0 +1,295 @@
+{
+  "pack": "D:\\project\\benchmark\\tasks\\real-enterprise-001-036-expansion-v0.1",
+  "run_root": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261204-154124-76989de0",
+  "run_id": "20261204-154124-76989de0",
+  "evaluation_root": "D:\\project\\benchmark测试\\评测\\Pi\\Pi-Grok\\20261204-154124-76989de0",
+  "catalog_ref": {
+    "path": "D:\\project\\benchmark\\tasks\\real-enterprise-001-036-expansion-v0.1\\catalog.jsonl",
+    "sha256": "d07b1dd80fe7f6d48fa9c7619c3df0f1916da107bf5610632f408cd4603943d5"
+  },
+  "conditions": {
+    "host_version": "1.5.2",
+    "requested_model_id": "grok-4.5",
+    "effective_model_id": "grok-4.5",
+    "thinking_strength": "medium",
+    "tools_and_permissions": "read,powershell,edit,write; model API via configured route; no strong FS isolation claimed",
+    "skill_policy": "normal_discovery",
+    "provider": "xai",
+    "route": "https://grok.trustedtunnel.app/v1"
+  },
+  "tasks": [
+    {
+      "task_id": "ZK-064",
+      "exec_status": "submitted",
+      "exec_elapsed": 51.881,
+      "raw_input_tokens": 14842,
+      "cache_read_tokens": 70784,
+      "cache_write_tokens": 0,
+      "input_tokens_including_cache": 85626,
+      "output_tokens": 2810,
+      "reasoning_tokens": 619,
+      "total_tokens": 88436,
+      "calls": 8,
+      "artifacts": [
+        "answer.md",
+        "decision.json"
+      ],
+      "native_execution": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261204-154124-76989de0\\ZK-064\\logs\\native-execution",
+      "final_reply": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261204-154124-76989de0\\ZK-064\\logs\\native-execution\\final_reply.txt",
+      "eval_status": "scored",
+      "eval_elapsed": 73.602,
+      "eval_raw_input": 25421,
+      "eval_cache_read": 90112,
+      "eval_input_including_cache": 115533,
+      "eval_output": 5678,
+      "eval_reasoning": 1523,
+      "eval_total": 121211,
+      "partial_credit": 1.0,
+      "strict_completion": 1,
+      "semantic_completion": 1,
+      "evaluation_mode": "independent_first_pass",
+      "review_independence_verified": false,
+      "review_path": "D:\\project\\benchmark测试\\评测\\Pi\\Pi-Grok\\20261204-154124-76989de0\\ZK-064\\review.json",
+      "score_path": "D:\\project\\benchmark测试\\评测\\Pi\\Pi-Grok\\20261204-154124-76989de0\\ZK-064\\score_summary.json",
+      "native_evaluation": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261204-154124-76989de0\\ZK-064\\logs\\native-evaluation"
+    },
+    {
+      "task_id": "ZK-065",
+      "exec_status": "submitted",
+      "exec_elapsed": 70.862,
+      "raw_input_tokens": 28708,
+      "cache_read_tokens": 74112,
+      "cache_write_tokens": 0,
+      "input_tokens_including_cache": 102820,
+      "output_tokens": 3734,
+      "reasoning_tokens": 1028,
+      "total_tokens": 106554,
+      "calls": 9,
+      "artifacts": [
+        "answer.md",
+        "decision.json",
+        "run.log"
+      ],
+      "native_execution": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261204-154124-76989de0\\ZK-065\\logs\\native-execution",
+      "final_reply": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261204-154124-76989de0\\ZK-065\\logs\\native-execution\\final_reply.txt",
+      "eval_status": "scored",
+      "eval_elapsed": 81.223,
+      "eval_raw_input": 58534,
+      "eval_cache_read": 107136,
+      "eval_input_including_cache": 165670,
+      "eval_output": 5256,
+      "eval_reasoning": 1365,
+      "eval_total": 170926,
+      "partial_credit": 1.0,
+      "strict_completion": 1,
+      "semantic_completion": 1,
+      "evaluation_mode": "independent_first_pass",
+      "review_independence_verified": false,
+      "review_path": "D:\\project\\benchmark测试\\评测\\Pi\\Pi-Grok\\20261204-154124-76989de0\\ZK-065\\review.json",
+      "score_path": "D:\\project\\benchmark测试\\评测\\Pi\\Pi-Grok\\20261204-154124-76989de0\\ZK-065\\score_summary.json",
+      "native_evaluation": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261204-154124-76989de0\\ZK-065\\logs\\native-evaluation",
+      "extra_output_files": [
+        "run.log"
+      ],
+      "output_contract_errors": [],
+      "criterion_scores": [
+        {
+          "criterion_id": "C1",
+          "score": 1,
+          "critical": true
+        },
+        {
+          "criterion_id": "C2",
+          "score": 1,
+          "critical": true
+        },
+        {
+          "criterion_id": "C3",
+          "score": 1,
+          "critical": true
+        }
+      ],
+      "review_repair_audit": "D:\\project\\benchmark测试\\评测\\Pi\\Pi-Grok\\20261204-154124-76989de0\\ZK-065\\review.pre_structfix_ZK-065.json"
+    },
+    {
+      "task_id": "ZK-066",
+      "exec_status": "submitted",
+      "exec_elapsed": 102.828,
+      "raw_input_tokens": 36034,
+      "cache_read_tokens": 97664,
+      "cache_write_tokens": 0,
+      "input_tokens_including_cache": 133698,
+      "output_tokens": 6130,
+      "reasoning_tokens": 1822,
+      "total_tokens": 139828,
+      "calls": 10,
+      "artifacts": [
+        "answer.md",
+        "decision.json"
+      ],
+      "native_execution": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261204-154124-76989de0\\ZK-066\\logs\\native-execution",
+      "final_reply": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261204-154124-76989de0\\ZK-066\\logs\\native-execution\\final_reply.txt",
+      "eval_status": "scored",
+      "eval_elapsed": 75.971,
+      "eval_raw_input": 71810,
+      "eval_cache_read": 187136,
+      "eval_input_including_cache": 258946,
+      "eval_output": 4890,
+      "eval_reasoning": 1223,
+      "eval_total": 263836,
+      "partial_credit": 1.0,
+      "strict_completion": 1,
+      "semantic_completion": 1,
+      "evaluation_mode": "independent_first_pass",
+      "review_independence_verified": false,
+      "review_path": "D:\\project\\benchmark测试\\评测\\Pi\\Pi-Grok\\20261204-154124-76989de0\\ZK-066\\review.json",
+      "score_path": "D:\\project\\benchmark测试\\评测\\Pi\\Pi-Grok\\20261204-154124-76989de0\\ZK-066\\score_summary.json",
+      "native_evaluation": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261204-154124-76989de0\\ZK-066\\logs\\native-evaluation"
+    },
+    {
+      "task_id": "ZK-067",
+      "exec_status": "submitted",
+      "exec_elapsed": 59.364,
+      "raw_input_tokens": 64813,
+      "cache_read_tokens": 77824,
+      "cache_write_tokens": 0,
+      "input_tokens_including_cache": 142637,
+      "output_tokens": 3760,
+      "reasoning_tokens": 977,
+      "total_tokens": 146397,
+      "calls": 7,
+      "artifacts": [
+        "answer.md",
+        "decision.json"
+      ],
+      "native_execution": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261204-154124-76989de0\\ZK-067\\logs\\native-execution",
+      "final_reply": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261204-154124-76989de0\\ZK-067\\logs\\native-execution\\final_reply.txt",
+      "eval_status": "scored",
+      "eval_elapsed": 91.446,
+      "eval_raw_input": 35341,
+      "eval_cache_read": 123008,
+      "eval_input_including_cache": 158349,
+      "eval_output": 5795,
+      "eval_reasoning": 1101,
+      "eval_total": 164144,
+      "partial_credit": 1.0,
+      "strict_completion": 1,
+      "semantic_completion": 1,
+      "evaluation_mode": "independent_first_pass",
+      "review_independence_verified": false,
+      "review_path": "D:\\project\\benchmark测试\\评测\\Pi\\Pi-Grok\\20261204-154124-76989de0\\ZK-067\\review.json",
+      "score_path": "D:\\project\\benchmark测试\\评测\\Pi\\Pi-Grok\\20261204-154124-76989de0\\ZK-067\\score_summary.json",
+      "native_evaluation": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261204-154124-76989de0\\ZK-067\\logs\\native-evaluation"
+    },
+    {
+      "task_id": "ZK-068",
+      "exec_status": "submitted",
+      "exec_elapsed": 105.91,
+      "raw_input_tokens": 57514,
+      "cache_read_tokens": 75648,
+      "cache_write_tokens": 0,
+      "input_tokens_including_cache": 133162,
+      "output_tokens": 7024,
+      "reasoning_tokens": 2253,
+      "total_tokens": 140186,
+      "calls": 9,
+      "artifacts": [
+        "answer.md",
+        "decision.json",
+        "run.log"
+      ],
+      "native_execution": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261204-154124-76989de0\\ZK-068\\logs\\native-execution",
+      "final_reply": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261204-154124-76989de0\\ZK-068\\logs\\native-execution\\final_reply.txt",
+      "eval_status": "scored",
+      "eval_elapsed": 85.04,
+      "eval_raw_input": 24254,
+      "eval_cache_read": 171136,
+      "eval_input_including_cache": 195390,
+      "eval_output": 6663,
+      "eval_reasoning": 1211,
+      "eval_total": 202053,
+      "partial_credit": 1.0,
+      "strict_completion": 1,
+      "semantic_completion": 1,
+      "evaluation_mode": "independent_first_pass",
+      "review_independence_verified": false,
+      "review_path": "D:\\project\\benchmark测试\\评测\\Pi\\Pi-Grok\\20261204-154124-76989de0\\ZK-068\\review.json",
+      "score_path": "D:\\project\\benchmark测试\\评测\\Pi\\Pi-Grok\\20261204-154124-76989de0\\ZK-068\\score_summary.json",
+      "native_evaluation": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261204-154124-76989de0\\ZK-068\\logs\\native-evaluation",
+      "extra_output_files": [
+        "run.log"
+      ],
+      "output_contract_errors": []
+    },
+    {
+      "task_id": "ZK-069",
+      "exec_status": "submitted",
+      "exec_elapsed": 183.689,
+      "raw_input_tokens": 184026,
+      "cache_read_tokens": 270464,
+      "cache_write_tokens": 0,
+      "input_tokens_including_cache": 454490,
+      "output_tokens": 10778,
+      "reasoning_tokens": 2593,
+      "total_tokens": 465268,
+      "calls": 18,
+      "artifacts": [
+        "answer.md",
+        "decision.json",
+        "run.log"
+      ],
+      "native_execution": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261204-154124-76989de0\\ZK-069\\logs\\native-execution",
+      "final_reply": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261204-154124-76989de0\\ZK-069\\logs\\native-execution\\final_reply.txt",
+      "eval_status": "scored",
+      "eval_elapsed": 191.486,
+      "eval_raw_input": 143477,
+      "eval_cache_read": 212864,
+      "eval_input_including_cache": 356341,
+      "eval_output": 13241,
+      "eval_reasoning": 5607,
+      "eval_total": 369582,
+      "partial_credit": 0.75,
+      "strict_completion": 0,
+      "semantic_completion": 0,
+      "evaluation_mode": "independent_first_pass",
+      "review_independence_verified": false,
+      "review_path": "D:\\project\\benchmark测试\\评测\\Pi\\Pi-Grok\\20261204-154124-76989de0\\ZK-069\\review.json",
+      "score_path": "D:\\project\\benchmark测试\\评测\\Pi\\Pi-Grok\\20261204-154124-76989de0\\ZK-069\\score_summary.json",
+      "native_evaluation": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261204-154124-76989de0\\ZK-069\\logs\\native-evaluation",
+      "extra_output_files": [
+        "run.log"
+      ],
+      "output_contract_errors": [
+        {
+          "artifact": "decision.json",
+          "error": "decision_check_failed"
+        }
+      ],
+      "criterion_scores": [
+        {
+          "criterion_id": "C1",
+          "score": 0.5,
+          "critical": true
+        },
+        {
+          "criterion_id": "C2",
+          "score": 0.5,
+          "critical": true
+        },
+        {
+          "criterion_id": "C3",
+          "score": 1,
+          "critical": true
+        },
+        {
+          "criterion_id": "C4",
+          "score": 1,
+          "critical": true
+        }
+      ],
+      "review_repair_audit": "D:\\project\\benchmark测试\\评测\\Pi\\Pi-Grok\\20261204-154124-76989de0\\ZK-069\\review.pre_structfix_ZK-069.json"
+    }
+  ],
+  "completed_at": "2026-12-04T16:00:59.959278+08:00",
+  "log_check": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261204-154124-76989de0\\logs\\log_check_1796371259.json"
+}

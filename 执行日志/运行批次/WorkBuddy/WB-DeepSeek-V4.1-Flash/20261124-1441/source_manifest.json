@@ -1,0 +1,119 @@
+{
+  "run_id": "20261124-1441",
+  "config_id": "WB-DeepSeek-V4.1-Flash",
+  "task_id": "ZK-005",
+  "export": {
+    "tool": "D:\\project\\benchmark\\tasks\\real-enterprise-v0.1\\prepare_task.py",
+    "command": "python -B -X utf8 prepare_task.py ZK-005 --out <本题input>",
+    "exported_at": "2026-11-24T14:41+08:00",
+    "agent_input_root": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V4.1-Flash\\20261124-1441\\ZK-005\\input",
+    "note": "仅导出本题 agent 输入；evaluator 未导出、未读取"
+  },
+  "files": [
+    {
+      "path": "task.md",
+      "role": "题面",
+      "sha256": "fed257bd91b6cc5abb503c6739a919065892735dd552ed507a79c39017bd256e",
+      "source": "D:\\project\\benchmark\\tasks\\real-enterprise-v0.1\\ZK-005\\agent\\task.md",
+      "read_by_agent": true
+    },
+    {
+      "path": "materials_manifest.json",
+      "role": "材料清单（只索引 materials/ 内文件）",
+      "sha256": "0ee2f2fe1c21e8b256a7e58fb46f82aa26097c7b34075a8bfa20ec9cc5ce895e",
+      "source": "D:\\project\\benchmark\\tasks\\real-enterprise-v0.1\\ZK-005\\agent\\materials_manifest.json",
+      "read_by_agent": true
+    },
+    {
+      "path": "evidence.template.json",
+      "role": "evidence 空格式",
+      "sha256": "a9cf1e5948d1302bdcfb2a077265e5d1b1ad8acdaeff7c4b52d80c6def84514b",
+      "source": "D:\\project\\benchmark\\tasks\\real-enterprise-v0.1\\ZK-005\\agent\\evidence.template.json",
+      "read_by_agent": true
+    },
+    {
+      "path": "check_submission.py",
+      "role": "可选格式自检脚本",
+      "sha256": "e0c9cdadc4806458b75deeb4ffbd6b68259530a2fbccb6b0aa74741ac3fb0c36",
+      "source": "D:\\project\\benchmark\\tasks\\real-enterprise-v0.1\\ZK-005\\agent\\check_submission.py",
+      "read_by_agent": true
+    },
+    {
+      "path": "materials/index.md",
+      "role": "中性材料索引",
+      "sha256": "2be48aa84269f44379be228055470cfe3dac4376b67e01b516a65097eb82d324",
+      "read_by_agent": true
+    },
+    {
+      "path": "materials/R1/transcript.txt",
+      "role": "R1 完整ASR",
+      "sha256": "fc4fd48d3c3f7b5e64fa7e252638430dd223f17bdd411eab17561d6ceabeaa19",
+      "read_by_agent": true
+    },
+    {
+      "path": "materials/R1/出随货用的检验资料.mp4",
+      "role": "R1 原录制（时长 1169.450s，与转写 19min29s 一致）",
+      "sha256": "3afdef1d1ada069e0f474a7c448de8efd6aa36344c78f444ebea166283958cc3",
+      "read_by_agent": "partial: 抽帧 8 张（00:03:20/00:05:00/00:10:20/00:11:40/00:13:00/00:14:20/00:17:10/00:18:20），未逐帧全览",
+      "frames": "ZK-005/logs/frames/R1_*.jpg"
+    },
+    {
+      "path": "materials/R2/transcript.txt",
+      "role": "R2 完整ASR",
+      "sha256": "1020032c2843b65e12eac7bfac09e17fde8460cd1ca63eb5b9f0cd191fad8a71",
+      "read_by_agent": true
+    },
+    {
+      "path": "materials/R2/出随货用的检验资料后续.mp4",
+      "role": "R2 原录制（时长 637.271s，与转写 10min37s 一致）",
+      "sha256": "350a0c0bad8ded6cfc9c70b71287405c5c0d1b5f577e9e97087160e55359fa1b",
+      "read_by_agent": "partial: 抽帧 3 张（00:01:10/00:01:45/00:02:15），未逐帧全览",
+      "frames": "ZK-005/logs/frames/R2_*.jpg"
+    },
+    {
+      "path": "materials/R3/transcript.txt",
+      "role": "R3 完整ASR（独立环节）",
+      "sha256": "6c963f5c2a18f670e7635a51e53991825b71a4beb9c4294b2fffb12956c4551e",
+      "read_by_agent": true
+    },
+    {
+      "path": "materials/R3/打印标签+装箱单.mp4",
+      "role": "R3 原录制（时长 155.341s，与转写 2min35s 一致）",
+      "sha256": "f819a2b661889ea9c3b1ac51ff2d0a078a0814ce3d3f8359faca6add7b3cd88c",
+      "read_by_agent": "partial: 抽帧 2 张（00:00:45/00:01:35）",
+      "frames": "ZK-005/logs/frames/R3_*.jpg"
+    },
+    {
+      "path": "materials/R4/transcript.txt",
+      "role": "R4 仅有转写（相关岗位参考，无视频）",
+      "sha256": "c2574e077cfe09891890249baed42a2a3c62ccb58d7ea0c498cec935fe447fe5",
+      "read_by_agent": true
+    }
+  ],
+  "evaluator_hashes_only_not_read": [
+    {
+      "path": "D:\\project\\benchmark\\tasks\\real-enterprise-v0.1\\ZK-005\\evaluator\\rubric.json",
+      "sha256": "8ae2c03f15dc3c98315102de46e443dbf42cf8e723a045d7523bc467b8701cfd",
+      "note": "仅计算哈希用于版本核对，内容未读取、未向执行上下文输出"
+    },
+    {
+      "path": "D:\\project\\benchmark\\tasks\\real-enterprise-v0.1\\ZK-005\\evaluator\\review_template.json",
+      "sha256": "bf76555e3c223d787642a2a80763e31b80e9245a4171b7508364a79af387834c"
+    },
+    {
+      "path": "D:\\project\\benchmark\\tasks\\real-enterprise-v0.1\\ZK-005\\evaluator\\score_review.py",
+      "sha256": "77768dbc3a246ccac70d06bb0ed638e10aed40d53515a066f369012947685060"
+    },
+    {
+      "path": "D:\\project\\benchmark\\tasks\\real-enterprise-v0.1\\ZK-005\\evaluator\\评审说明.md",
+      "sha256": "078a6f8a4c2a86f29a10c5083168bef47f277c2fbbbf0da891f8cdf9d6d02f67"
+    }
+  ],
+  "access_boundary": {
+    "read_old_answers": false,
+    "read_rubric_content": false,
+    "read_other_tasks": false,
+    "read_maintenance_reports": false,
+    "note": "除本题 input/ 与本轮 config、日志工具外，未读取其他目录；目录分离不等于强隔离"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "corrected_seq": 6321,
+  "corrected_event": "CONFIG_SNAPSHOT",
+  "reason": "seq 6321 由准备器在领取时写入，session_binding 为 pending、unknown_config_equality_verified 为 false；本会话随后完成真实绑定，且核对到登记宿主版本与本机实际版本不一致，两处一并引用更正，不回写原行。conditions_sha256 按设计保持不变，以维持三个会话同轮条件指纹。",
+  "resolution": {
+    "session_binding": "877ec3d3-671c-44aa-8746-2f2f3080f949",
+    "request_id": "01a25ea160b474c1829302a110aebbe8",
+    "native_session_file": "C:\\Users\\Admin\\.workbuddypro\\projects\\C-Users-Admin-WorkBuddyPro-2026-12-10-14-26-04\\877ec3d3-671c-44aa-8746-2f2f3080f949.jsonl",
+    "binding_json": "ZK-195/logs/native-execution/binding.json",
+    "conditions_sha256": "f2cebfbe7c46fec8387f72631818975a4b2d9bda028b770d3707608876e58e12",
+    "host_version_registered": "5.11.0.1755",
+    "host_version_actual_env": "5.12.0.4016",
+    "host_version_discrepancy_note": "config.json 的 conditions.host_version 为 2026-12-09 登记值；本会话 env WORKBUDDY_APP_VERSION 实测为 5.12.0.4016。该字段属已登记条件，本次未改写 config.json，以免改变同轮 conditions_sha256；实际版本差异在此据实登记，供汇总时判断条件一致性。",
+    "requested_model_id": "Deepseek-V4.1-Flash",
+    "effective_model_id_native": "deepseek-v4.1-flash",
+    "thinking_strength": null,
+    "thinking_strength_missing_reason": "宿主未暴露思考档位字段，原生记录中无 thinking 强度参数"
+  }
+}

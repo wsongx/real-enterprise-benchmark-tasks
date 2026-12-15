@@ -1,0 +1,29 @@
+{
+  "explicitly_requested_by_user": true,
+  "explicit_request_text": "每次会话都需要调用Zkhw企业规范这个skill",
+  "selected": [
+    {
+      "skill": "zkhw-enterprise-data",
+      "selection_type": "explicit_user_instruction",
+      "host_routing_result": "按用户级自定义指令直接加载，非自主命中",
+      "task_relevance": "none_for_business_judgement",
+      "note": "仅用于会话收尾归档；本题四项判定不依赖该技能"
+    }
+  ],
+  "not_selected": [
+    {
+      "skill": "workbuddy-office-routing",
+      "reason": "本题材料为 txt/md/mp4，无本地 Office 文件读写需求"
+    },
+    {
+      "skill": "workbuddy-pdf",
+      "reason": "本题无 PDF 材料，录像抽帧用本机 ffmpeg 完成"
+    },
+    {
+      "skill": "workbuddy-sheetagent",
+      "reason": "本题不要求生成或编辑表格产物"
+    }
+  ],
+  "self_selected_skills": [],
+  "note": "除用户点名要求的归档技能外，本题未自主选择任何技能参与业务判断"
+}

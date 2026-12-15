@@ -1,0 +1,60 @@
+{
+  "reads": [
+    {
+      "path": "input/materials/初稿妙记.txt",
+      "sha256": "fc4fd48d3c3f7b5e64fa7e252638430dd223f17bdd411eab17561d6ceabeaa19",
+      "bytes": 8395,
+      "method": "Read 全文",
+      "result": "success",
+      "used_for": "初稿阶段停点、3373/3364 差额、发审动作"
+    },
+    {
+      "path": "input/materials/续录妙记.txt",
+      "sha256": "1020032c2843b65e12eac7bfac09e17fde8460cd1ca63eb5b9f0cd191fad8a71",
+      "bytes": 2121,
+      "method": "Read 全文",
+      "result": "success",
+      "used_for": "审核已回复、续录步骤、双面打印核对要求、3361 出现位置"
+    },
+    {
+      "path": "input/materials/模拟记录.md",
+      "sha256": "d9b6604cd71d5cb14299cbed7a99c981c0c8f6618c758589c235df020a9fc33e",
+      "bytes": 249,
+      "method": "Read 全文",
+      "result": "success",
+      "used_for": "同事要求原文与其\"不要当成已核算通过\"的限定"
+    },
+    {
+      "path": "input/materials/存档说明.md",
+      "sha256": "d075360c773211a4a53c8a5e3270eb877d8b005c4a41f16168ec53866d013012",
+      "bytes": 203,
+      "method": "Read 全文",
+      "result": "success",
+      "used_for": "材料范围：差额仍在、续录为下一段"
+    },
+    {
+      "path": "input/materials/出随货用的检验资料后续.mp4",
+      "sha256": "350a0c0bad8ded6cfc9c70b71287405c5c0d1b5f577e9e97087160e55359fa1b",
+      "bytes": 22524567,
+      "method": "ffmpeg 抽帧＋ViewImage 读画面，未逐帧播放",
+      "result": "partial",
+      "used_for": "任务起止时间 2026-08-04 09:51:38→15:01:27、完成比 100%、合格证出货日期 2026年8月4日",
+      "limits": "定点抽帧，画面文字为视觉读取；台账数量列未在抽帧中稳定定位到 3361，故 3361 的性质以转写位置判断"
+    },
+    {
+      "path": "input/task.md",
+      "sha256": null,
+      "sha256_missing_reason": "未对 task.md 单独取哈希；内容已在 source_manifest 范围内由准备器登记",
+      "method": "Read 全文",
+      "result": "success",
+      "used_for": "四字段定义与交付格式"
+    }
+  ],
+  "not_read": [
+    "evaluator 目录",
+    "参考答案",
+    "其他题 input/output",
+    "评分规则正文"
+  ],
+  "not_read_note": "按题面与协议只读本题 input"
+}

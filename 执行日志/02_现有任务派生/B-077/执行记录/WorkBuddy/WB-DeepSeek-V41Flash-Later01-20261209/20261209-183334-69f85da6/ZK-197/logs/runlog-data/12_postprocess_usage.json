@@ -1,0 +1,17 @@
+{
+  "trigger": "后台任务完成通知（task t3GDH5，监控进程 exit 0）在本会话触发一次额外调用",
+  "post_stop_calls": [
+    "TaskOutput 读取监控进程退出输出",
+    "Bash 核对 monitor_summary.json 与 native-execution 目录",
+    "Bash 核对 run.log 中 MONITOR_AUTO_STOP / NATIVE_USAGE_SUMMARY / MONITOR_END 事件",
+    "写入并追加本 POSTPROCESS_USAGE 与 CORRECTION 事件"
+  ],
+  "token_scope": {
+    "value": null,
+    "missing_reason": "监控已于 2026-12-10T06:32:56 停止，native.session.jsonl 快照不再更新；本轮回调发生在快照之后，其调用量与 token 未进入 monitor_summary",
+    "impact": "monitor_summary 的原生 usage 摘要不覆盖停止后的这次回调；两者不可相加"
+  },
+  "original_snapshot_untouched": true,
+  "note": "未覆盖、未重算原快照；原快照 sha256 仍为 ace43686c1cf7d1cefad1aa4e6f415dfd118c9b09c3923e81025c8f0bf7b3534",
+  "business_effect": "无。本轮只做证据核对与日志登记，未改动 output、未改任务与评分"
+}

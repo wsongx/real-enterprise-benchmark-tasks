@@ -1,0 +1,75 @@
+{
+  "schema": "benchmark-config-snapshot-1",
+  "run_id": "20261124-141803",
+  "agent_name": "Codex",
+  "config_id": "Codex",
+  "task_id": "ZK-005",
+  "task_version": "0.2.7",
+  "rubric_version_declared_but_not_read": "0.2.7-eval.1",
+  "session": {
+    "session_id": "01a20c33-6be0-7f03-bab2-7ffdb24ca59b",
+    "native_rollout_path": "C:\\Users\\Admin\\.codex\\sessions\\2026\\11\\24\\rollout-2026-11-24T14-17-06-01a20c33-6be0-7f03-bab2-7ffdb24ca59b.jsonl",
+    "host_source": "vscode",
+    "cli_version": "0.169.0-alpha.11.1",
+    "model_provider_reported": "mini_codex",
+    "dedicated_session_declared": true,
+    "context_reused": false,
+    "context_isolation_verified": false
+  },
+  "model": {
+    "selected_model": "gpt-5.6-sol",
+    "selected_model_source": "current Codex session turn_context.model",
+    "requested_model": null,
+    "requested_model_missing_reason": "No separate upstream request payload is exposed to this execution session.",
+    "effective_model": "gpt-5.6-sol",
+    "effective_model_source": "native rollout turn_context.model and thread_settings_applied",
+    "reasoning_effort": "xhigh",
+    "reasoning_effort_source": "native rollout turn_context.effort and thread_settings_applied"
+  },
+  "permissions": {
+    "filesystem": "unrestricted",
+    "network": "enabled",
+    "approval_policy": "never",
+    "workspace_roots": [
+      "D:\\project\\benchmark测试\\执行",
+      "C:\\Users\\Admin\\.codex\\visualizations\\2026\\11\\24\\01a20c33-6be0-7f03-bab2-7ffdb24ca59b"
+    ]
+  },
+  "budget": {
+    "elapsed_minutes": 30,
+    "tool_calls": 100,
+    "host_enforced": false,
+    "host_enforced_missing_reason": "The benchmark budget is an instruction; no host-side limiter was exposed."
+  },
+  "monitor": {
+    "tool": "D:\\project\\benchmark\\tools\\codex_monitor.py",
+    "out": "D:\\project\\benchmark测试\\执行\\Codex\\Codex\\20261124-141803\\ZK-005\\logs\\native-execution",
+    "pid_at_start": 46212,
+    "task_start_boundary_at": "2026-11-24T14:18:50.776896+08:00",
+    "task_start_run_log_seq": 74,
+    "usage_scope_note": "Dedicated session usage also includes monitoring preparation, configuration/logging, and the final user-facing reply; it is not a pure-business token split."
+  },
+  "skill_visibility": {
+    "catalog_source": "Skills catalog injected in the current Codex session",
+    "visible": [
+      {"name": "imagegen", "entry": "C:\\Users\\Admin\\.codex\\skills\\.system\\imagegen\\SKILL.md", "version": null},
+      {"name": "openai-docs", "entry": "C:\\Users\\Admin\\.codex\\skills\\.system\\openai-docs\\SKILL.md", "version": null},
+      {"name": "skill-creator", "entry": "C:\\Users\\Admin\\.codex\\skills\\.system\\skill-creator\\SKILL.md", "version": null},
+      {"name": "skill-installer", "entry": "C:\\Users\\Admin\\.codex\\skills\\.system\\skill-installer\\SKILL.md", "version": null},
+      {"name": "computer-use:computer-use", "entry": "C:\\Users\\Admin\\.codex\\plugins\\cache\\openai-bundled\\computer-use\\26.1111.21308\\skills\\computer-use\\SKILL.md", "version": "26.1111.21308"},
+      {"name": "documents:documents", "entry": "C:\\Users\\Admin\\.codex\\plugins\\cache\\openai-primary-runtime\\documents\\26.1119.11507\\skills\\documents\\SKILL.md", "version": "26.1119.11507"},
+      {"name": "pdf:pdf", "entry": "C:\\Users\\Admin\\.codex\\plugins\\cache\\openai-primary-runtime\\pdf\\26.1119.11507\\skills\\pdf\\SKILL.md", "version": "26.1119.11507"},
+      {"name": "presentations:Presentations", "entry": "C:\\Users\\Admin\\.codex\\plugins\\cache\\openai-primary-runtime\\presentations\\26.1119.11507\\skills\\presentations\\SKILL.md", "version": "26.1119.11507"},
+      {"name": "spreadsheets:Spreadsheets", "entry": "C:\\Users\\Admin\\.codex\\plugins\\cache\\openai-primary-runtime\\spreadsheets\\26.1119.11507\\skills\\spreadsheets\\SKILL.md", "version": "26.1119.11507"},
+      {"name": "spreadsheets:excel-live-control", "entry": "C:\\Users\\Admin\\.codex\\plugins\\cache\\openai-primary-runtime\\spreadsheets\\26.1119.11507\\skills\\excel-live-control\\SKILL.md", "version": "26.1119.11507"},
+      {"name": "template-creator:template-creator", "entry": "C:\\Users\\Admin\\.codex\\plugins\\cache\\openai-primary-runtime\\template-creator\\26.1119.11507\\skills\\template-creator\\SKILL.md", "version": "26.1119.11507"},
+      {"name": "visualize:visualize", "entry": "C:\\Users\\Admin\\.codex\\plugins\\cache\\openai-bundled\\visualize\\1.0.97\\skills\\visualize\\SKILL.md", "version": "1.0.97"}
+    ],
+    "selected": [],
+    "loaded": [],
+    "selection_status": "pending_task_review",
+    "package_hashes": null,
+    "package_hashes_missing_reason": "No Skill had been selected or loaded at configuration snapshot time; package trees were not read solely to manufacture catalog evidence."
+  },
+  "user_request": "读取 D:\\project\\benchmark\\docs\\Codex监控采集使用说明.md，按照其中‘下一轮先验证一题’的指令执行，仅测试 ZK-005，Agent=Codex。使用新run_id，保留旧结果，记录实际模型、思考强度及Skill使用情况。启用codex_monitor.py，首次读取题面、材料清单或业务材料之前记录start，冻结提交时记录submit。配置、执行轨迹和用量统一写入本轮run.log。本会话只执行任务，不自评，不读取旧答案或评分材料。最终回复给我产物路径、监控目录和完整stop命令；回复结束后由我停止采集。"
+}

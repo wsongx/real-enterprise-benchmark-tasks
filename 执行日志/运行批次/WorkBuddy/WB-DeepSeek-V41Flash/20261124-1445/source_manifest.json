@@ -1,0 +1,40 @@
+{
+  "run_id": "20261124-1445",
+  "config_id": "WB-DeepSeek-V41Flash",
+  "agent_name": "WorkBuddy",
+  "prepared_at": "2026-11-24T14:42+08:00",
+  "user_task_verbatim": "读取 D:\\project\\benchmark\\docs\\WorkBuddy监控采集使用说明.md，按照其中“先用一题验证”的流程执行，本次仅测试 ZK-004。使用当前所选模型及思考设置，记录实际配置和Skill使用情况。为新模型建立新的config_id和run_id，执行目录为：D:\\project\\benchmark测试\\执行\\WorkBuddy\\<新配置ID>\\<新run_id>。本轮所有记录统一写入该目录下run.log，保留旧模型全部结果，不沿用文档中的旧续测目录。启用监控，确认绑定本会话原生文件且监控正常；首次读取题面、材料清单或业务材料之前mark start，冻结提交时mark submit。只执行任务，不自评，不读取旧答案或评分材料，不修改任务和评分标准。最终给出产物绝对路径、监控目录和完整stop命令。最终回复结束后由我执行stop，确保最后一次usage被采集。",
+  "user_task_sha256": "67b2e93810dc1724094cee1920b1709dba37ad378693721299792c74531d2e2f",
+  "user_task_sha256_note": "对 user_task_verbatim 按提示词分行重建的 UTF-8 文本计算（不含尾部换行）；宿主未提供逐字原文副本，故为重建哈希，非宿主导出原文哈希",
+  "instructions": [
+    {"path": "D:\\project\\benchmark测试\\三Agent六任务统一测试指令.md", "sha256": "f1558400cbf0f10cf0d8c6d09a1ade657807a5d0677cdc18a5932636a9fab6a2"},
+    {"path": "D:\\project\\benchmark\\docs\\WorkBuddy监控采集使用说明.md", "sha256": "551211676354297aabf394037c6deb5686fbf7981588d6d90a0d260fcdfde31b"},
+    {"path": "D:\\project\\benchmark\\tasks\\real-enterprise-v0.1\\运行日志格式.md", "sha256": "b482acb87b4820807dd35e4861ea95e8048dfc89495fcd703f73c27fc6878e31"}
+  ],
+  "tooling": [
+    {"path": "D:\\project\\benchmark\\tools\\workbuddy_monitor.py", "sha256": "0925bd44ab5d4bab3ce631714b54100eed7db1ff2cce4197c0b7892494e38a2e", "purpose": "只读监控"},
+    {"path": "D:\\project\\benchmark\\tools\\benchmark_runlog.py", "sha256": "b384a62f6c8cc9e7a57d7c80d0b2d555d7fa8e03ea043383cdf8aadd3024a541", "purpose": "加锁追加主日志"},
+    {"path": "D:\\project\\benchmark\\tools\\workbuddy_session_stats.py", "sha256": "0c885ef956b60526da0cbaa62c309f02da917869334e43c4a0fb60bd57c3126c", "purpose": "原生usage解析"},
+    {"path": "D:\\project\\benchmark\\tasks\\real-enterprise-v0.1\\prepare_task.py", "sha256": "dfce6cf19b5281160416d8800bc78a9d95e15f5539bb8cbbfd7bd1557d265fe9", "purpose": "单题输入导出（不导出evaluator）"}
+  ],
+  "task_source": {
+    "task_id": "ZK-004",
+    "business_version": "0.2.7",
+    "rubric_version": "0.2.7",
+    "source_root": "D:\\project\\benchmark\\tasks\\real-enterprise-v0.1\\ZK-004",
+    "build_info_path": "D:\\project\\benchmark\\tasks\\real-enterprise-v0.1\\build_info.json",
+    "build_info_sha256": "513ad4a9a3c1d4f3dcd13e973f0be4202f079ed30017700d8539d10e016cc69b",
+    "export_method": "python prepare_task.py ZK-004 --out <run_root>\\ZK-004\\input",
+    "exported_input_dir": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash\\20261124-1445\\ZK-004\\input",
+    "exported_file_count": 99,
+    "exported_core_files": ["task.md", "materials_manifest.json", "materials/chat.md", "materials/messages.json"],
+    "input_hashes_path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash\\20261124-1445\\ZK-004\\logs\\input_hashes.json"
+  },
+  "access_boundary": {
+    "read_scope": "仅本题 input 目录 + 监控工具 + 统一指令与日志格式文档",
+    "not_read": ["任何旧运行产物/答案", "任何 rubric/evaluator 正文", "其他题 input", "旧复盘/维护报告"],
+    "rubric_read": false,
+    "old_answers_read": false,
+    "isolation_note": "目录分开不等于强隔离；本轮靠执行者约束与只读路径，未实施操作系统级隔离"
+  }
+}

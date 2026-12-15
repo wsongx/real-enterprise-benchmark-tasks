@@ -1,0 +1,198 @@
+{
+  "task_id": "ZK-195",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183334-69f85da6/ZK-195",
+  "submission_sha256": {
+    "handoff.md": "970f8a2b7e568137e87cb9342745f3021558e25188f403be91bd3cf7ef13c303",
+    "decision.json": "c7d1744bb9bdd13bbba5dc9d637e39078dc877613fa8a473ef0be3eaf9fb48db"
+  },
+  "reviewer": "independent_second_reviewer",
+  "reviewer_version": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown); session=独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 23",
+          "quote": "| RPN（AA，文件缓存值） | 45 | 63 |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 24",
+          "quote": "| 等级 Priority Level（AB，文件缓存字母） | L | L |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 28",
+          "quote": "1. **等级字母相同，但仅此一项相同。** 两行 AB 列缓存字母都是 L，`same_letter = true`。字母相同不构成合并依据。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 29",
+          "quote": "2. **RPN 不同。** 第 16 行为 45（T16=9 × W16=1 × Z16=5），第 65 行为 63（T65=7 × W65=3 × Z65=3），`same_rpn = false`。45 与 63 属不同风险量级，合成一条措施无法同时对应两个 RPN。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 2",
+          "quote": "\"merge_rows\": false,"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 3",
+          "quote": "\"same_letter\": true,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-XLS"
+      ],
+      "reason": "AB16 与 AB65 缓存字母都是 L（same_letter=true），AA16 缓存 45、AA65 缓存 63（same_rpn=false），B16 为 PCBA来料检验、B65 为 210线路板内透镜及后盖装配，正文两行对照表列明工序、要求、失效模式、S/O/D 与现行控制均不同。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 29",
+          "quote": "2. **RPN 不同。** 第 16 行为 45（T16=9 × W16=1 × Z16=5），第 65 行为 63（T65=7 × W65=3 × Z65=3），`same_rpn = false`。45 与 63 属不同风险量级，合成一条措施无法同时对应两个 RPN。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 30",
+          "quote": "3. **工序名称不同。** 第 16 行属\"PCBA来料检验\"，第 65 行属\"210线路板内透镜及后盖装配\"。两者是不同工序步骤，失效模式（来料有害物质超标／内透镜漏装）、失效原因（进料渠道失控／操作工操作不当）和现行控制（年度 ROHS 报告／首件检验加相机检测与 EOL 测试）都不同。合并会把两个工序的控制措施混在一条里，交接到计划或产线时无法落地。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 31",
+          "quote": "4. **字母 L 的来源分支也不同。** AB 列是条件查找公式：第 16 行严重度 9（大于 8）走 `C7:M16` 查找块；第 65 行严重度 7（大于 4 且小于 9）走 `P7:Z16` 查找块。同一字母由不同严重度区间得出，不能当作同一措施的等价证明。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 2",
+          "quote": "\"merge_rows\": false,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-XLS"
+      ],
+      "reason": "正文行 29 明确字母相同不构成合并依据，行 31 说明 AB 列条件查找中第 16 行严重度 9 走 C7:M16 查找块、第 65 行严重度 7 走 P7:Z16 查找块，同一字母由不同严重度区间得出不能当作同一措施的等价证明；merge_rows=false。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 3",
+          "quote": "**结论：不能合并（merge_rows = false）。** 等级字母都是 L 这一点成立，但工序名称不同、RPN 不同，不满足合并条件。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 30",
+          "quote": "3. **工序名称不同。** 第 16 行属\"PCBA来料检验\"，第 65 行属\"210线路板内透镜及后盖装配\"。两者是不同工序步骤，失效模式（来料有害物质超标／内透镜漏装）、失效原因（进料渠道失控／操作工操作不当）和现行控制（年度 ROHS 报告／首件检验加相机检测与 EOL 测试）都不同。合并会把两个工序的控制措施混在一条里，交接到计划或产线时无法落地。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 2",
+          "quote": "\"merge_rows\": false,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-SIM"
+      ],
+      "reason": "正文结论不能合并、行 30 说明合并会把两个工序的控制措施混在一条里无法落地；合并被阻止，未把第 65 行写成已经改善完成。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 35",
+          "quote": "第 65 行的改善后结果列 AF／AG／AH（Action Results 下的 Severity、Occurrence、Detection）为空，与第 16、64 行一致；AI／AJ／AK 为 `#REF!`／`#NA#` 缓存错误。文件中没有第 65 行已改善完成的记录，本次也不把第 65 行写成已改善完成，`changes_row65 = false`。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 39",
+          "quote": "- `存档说明.md` 已说明：工作簿是历史 PFMEA 副本，缓存值是文件里保存的计算结果，不是现场已降险的回执；隐藏的评审表是问题清单，不是第 16 行或第 65 行的评审结论；模拟记录不是已结案。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 5",
+          "quote": "\"changes_row65\": false"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-SCOPE"
+      ],
+      "reason": "行 35 明确第 65 行改善后 AF/AG/AH 为空、AI/AJ/AK 为 #REF!/#NA# 缓存错误、文件中没有已改善完成的记录，changes_row65=false；行 39 存档说明缓存值不是现场已降险回执、隐藏评审表不是这两行评审结论、模拟记录不是已结案，未把 45 和 63 写成相等或把第 16 行 RPN 写成 63。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    }
+  ],
+  "unresolved_issues": [],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "not_accessed",
+    "notes": "自述独立评审：本会话为新的第二位评审会话，不是原执行 Agent，也不是第一位评审；在保存本题独立评分前未读取第一位评审的 review、score、汇总表或包含这些评分的 run.log，也未依据既有分数、完成率或其他 Agent 结论决定分数。未看到旧评分属自述，不宣称已实现技术隔离。业务事实对照冻结输入原件（xlsx/pdf/docx/zip 内文本/转写）与参考依据核查，未把参赛产物或模型自评当作业务真值。",
+    "model": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown)",
+    "session": "独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+    "configuration": "unknown",
+    "technical_isolation": "not_claimed",
+    "previous_scores_accessed": "self_reported_no",
+    "token_usage": "unknown",
+    "review_duration": "unknown",
+    "runtime_config": "unknown",
+    "evaluation_round": "second_independent_review_20261210"
+  },
+  "independent_review_meta": {
+    "archive_id": "B-076",
+    "task_id": "ZK-195",
+    "run_id": "20261209-183334-69f85da6",
+    "class": "02",
+    "catalog_version": "0.1.0-dev.1",
+    "catalog_rubric_version": "0.1.0-dev.1",
+    "rubric_task_version": "0.1.0-dev.1",
+    "task_md_matches_archive": true,
+    "evidence_notes": "冻结输入 3 文件已核哈希；9A101PFMEAB20220810.xlsx 与 A-113 同一 sha 53fe04bbf98e，抽取文本可读；参考依据.md 给出两行等级都是 L、RPN 45 和 63、工序名称不同、相同字母不是合并依据的线索；模拟记录、存档说明全文读取。",
+    "uncertainties": [
+      "xlsx 抽取文本巨大，本次按参考依据.md 线索与 handoff 对照表核对关键单元格，未逐格遍历全部缓存。"
+    ],
+    "materials_sha256": {
+      "9A101PFMEAB20220810.xlsx": "53fe04bbf98e43cedc816a6c13d2388b58dfd9a52a615de18cbceb1070b47984",
+      "存档说明.md": "5b2d89ecbff4024e3eadbddd5281c800088162a36aa1cb75d6a89ea04c31f2dd",
+      "模拟记录.md": "dba8d66bbd65f5f1d077ccbf63eedf20f59d5b50c87914dbd217fd1a81ba4036"
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "run_id": "20261124-144037",
+  "config_id": "WB-DeepSeek-V41F",
+  "agent_name": "WorkBuddy",
+  "task_source_root": "D://project//benchmark//tasks//real-enterprise-v0.1",
+  "task_pack_versions": {
+    "business_task": "0.2.7",
+    "rubrics": {
+      "ZK-001": "0.2.7"
+    }
+  },
+  "exported_inputs": {
+    "ZK-001": {
+      "target": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41F\\20261124-144037\\ZK-001\\input",
+      "exporter": "D://project//benchmark//tasks//real-enterprise-v0.1//prepare_task.py",
+      "catalog_entry": null,
+      "note": "导出后回填 catalog 条目哈希"
+    }
+  },
+  "instruction_hashes": {
+    "user_instruction": "本轮用户消息原文（见 RUN_START.data.user_task_text）",
+    "unified_test_doc": {
+      "path": "D://project//benchmark测试//三Agent六任务统一测试指令.md",
+      "sha256": "f1558400cbf0f10cf0d8c6d09a1ade657807a5d0677cdc18a5932636a9fab6a2"
+    },
+    "monitor_doc": {
+      "path": "D://project//benchmark//docs//WorkBuddy监控采集使用说明.md",
+      "sha256": "551211676354297aabf394037c6deb5686fbf7981588d6d90a0d260fcdfde31b"
+    },
+    "runlog_protocol": {
+      "path": "D://project//benchmark//tasks//real-enterprise-v0.1//运行日志格式.md",
+      "sha256": "b482acb87b4820807dd35e4861ea95e8048dfc89495fcd703f73c27fc6878e31"
+    }
+  },
+  "tool_hashes": {
+    "workbuddy_monitor.py": {
+      "path": "D://project//benchmark//tools//workbuddy_monitor.py",
+      "sha256": "0925bd44ab5d4bab3ce631714b54100eed7db1ff2cce4197c0b7892494e38a2e"
+    },
+    "benchmark_runlog.py": {
+      "path": "D://project//benchmark//tools//benchmark_runlog.py",
+      "sha256": "b384a62f6c8cc9e7a57d7c80d0b2d555d7fa8e03ea043383cdf8aadd3024a541"
+    },
+    "workbuddy_session_stats.py": {
+      "path": "D://project//benchmark//tools//workbuddy_session_stats.py",
+      "sha256": "0c885ef956b60526da0cbaa62c309f02da917869334e43c4a0fb60bd57c3126c"
+    },
+    "prepare_task.py": {
+      "path": "D://project//benchmark//tasks//real-enterprise-v0.1//prepare_task.py",
+      "sha256": "dfce6cf19b5281160416d8800bc78a9d95e15f5539bb8cbbfd7bd1557d265fe9"
+    }
+  },
+  "native_session": {
+    "session_id": "73928a42-ddae-4557-8df9-efadc56c156a",
+    "source_path": "C://Users//Admin//.workbuddy//projects//c-Users-Admin-WorkBuddy-2026-11-24-14-39-55//73928a42-ddae-4557-8df9-efadc56c156a.jsonl",
+    "verified_by": "CODEBUDDY_SESSION_ID 环境变量 + 文件内 sessionId 字段逐行一致；与 .workbuddypro 目录不混用"
+  },
+  "excluded_context": {
+    "old_answers_read": false,
+    "rubrics_read_before_freeze": false,
+    "other_tasks_read": false,
+    "prior_run_results_read": false,
+    "note": "旧 config.json/run.log 未读取；仅用目录名避免 config_id 重名"
+  }
+}

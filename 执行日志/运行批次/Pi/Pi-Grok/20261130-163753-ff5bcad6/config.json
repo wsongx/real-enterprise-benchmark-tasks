@@ -1,0 +1,68 @@
+{
+  "format": "benchmark-run-1",
+  "created_at": "2026-11-30T08:37:53.492681+00:00",
+  "run_id": "20261130-163753-ff5bcad6",
+  "agent_name": "Pi",
+  "config_id": "Pi-Grok",
+  "conditions": {
+    "tool_call_limit_per_task": 100,
+    "host_version": "1.5.2",
+    "thinking_strength": "medium",
+    "requested_model_id": "grok-4.5",
+    "route": "https://grok.trustedtunnel.app/v1",
+    "effective_model_id": "grok-4.5",
+    "skill_policy": "normal_discovery",
+    "budget_seconds_per_task": 1800,
+    "provider": "xai",
+    "tools_and_permissions": "read,powershell,edit,write; local FS via tools; model API via configured route; no strong FS isolation claimed"
+  },
+  "conditions_sha256": "d5a4b0cb96b7ce3523f62fc88dbe08ee60d312123fe542bc76adcc83c9cfab1f",
+  "configuration_evidence": {
+    "unknown_reasons": {},
+    "evidence_refs": [
+      {
+        "field": "PI_MODEL",
+        "source": "host_metadata",
+        "value": "grok-4.5"
+      },
+      {
+        "field": "PI_PROVIDER",
+        "source": "host_metadata",
+        "value": "xai"
+      },
+      {
+        "field": "PI_REASONING_LEVEL",
+        "source": "host_metadata",
+        "value": "medium"
+      },
+      {
+        "field": "models.json.baseUrl",
+        "source": "observed_settings",
+        "value": "https://grok.trustedtunnel.app/v1"
+      },
+      {
+        "field": "packages/coding-agent/package.json.version",
+        "source": "filesystem",
+        "value": "1.5.2"
+      }
+    ],
+    "conditions": {
+      "tool_call_limit_per_task": 100,
+      "host_version": "1.5.2",
+      "thinking_strength": "medium",
+      "requested_model_id": "grok-4.5",
+      "route": "https://grok.trustedtunnel.app/v1",
+      "effective_model_id": "grok-4.5",
+      "skill_policy": "normal_discovery",
+      "budget_seconds_per_task": 1800,
+      "provider": "xai",
+      "tools_and_permissions": "read,powershell,edit,write; local FS via tools; model API via configured route; no strong FS isolation claimed"
+    }
+  },
+  "task_pack": "D:\\project\\benchmark\\tasks\\real-enterprise-v0.3",
+  "catalog_ref": {
+    "path": "D:\\project\\benchmark\\tasks\\real-enterprise-v0.3\\catalog.jsonl",
+    "sha256": "e785043c658866b350b90c3f62b0b31658e826ba577c32079c9d3e9f5f1c23cf"
+  },
+  "evaluation_root": "D:\\project\\benchmark测试\\评测\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6"
+}

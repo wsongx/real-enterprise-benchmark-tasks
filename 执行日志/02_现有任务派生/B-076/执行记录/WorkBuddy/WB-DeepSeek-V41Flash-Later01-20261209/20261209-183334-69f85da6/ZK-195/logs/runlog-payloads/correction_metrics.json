@@ -1,0 +1,23 @@
+{
+  "corrected_seq": 7323,
+  "corrected_event": "TASK_METRICS",
+  "reason": "seq 7323 由监控在自动停止时写入，其 execution.input_tokens/output_tokens 已取到最终原生汇总（66 次去重调用）。同一事件内保留的 dedicated_task_session_recorded_including_setup_logs_final_reply 子块是我在停止前按 MODEL_USAGE 暂存观察统计的 52 次调用部分视图，数值低于最终汇总，二者口径不同，引用说明而不回写原行。",
+  "resolution": {
+    "authoritative_totals": {
+      "unique_recorded_usage_calls": 66,
+      "input_tokens": 5674463,
+      "output_tokens": 31501,
+      "source": "ZK-195/logs/native-execution/monitor_summary.json，sha256 3c9ff43049d30fb9d50f8f1cab820f2198cdb4bb406422edf5b8f1975aa65343"
+    },
+    "prestop_partial_view": {
+      "unique_recorded_usage_calls": 52,
+      "input_tokens": 4064291,
+      "output_tokens": 23467,
+      "status": "superseded_partial_observation",
+      "note": "停止前统计，不含最终回复生成阶段的调用，不可与 66 次汇总相加或混用"
+    },
+    "scope_note": "两项合计均为会话级已记录调用，包含监控准备、日志写入与最终回复，不是剥离开销后的纯业务 Token；coverage 为 recorded_completions_only_not_billing_verified，session_completion_verified=false",
+    "elapsed_seconds_unchanged": 139.6440971,
+    "elapsed_note": "elapsed 仍取 TASK_START(seq 6654) 至 OUTPUT_SUBMITTED(seq 7153) 的外部标记差，不因 Token 汇总更新而改变"
+  }
+}

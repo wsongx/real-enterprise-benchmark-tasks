@@ -1,0 +1,61 @@
+{
+  "run_id": "20261124-144037",
+  "config_id": "WB-DeepSeek-V41F",
+  "agent_name": "WorkBuddy",
+  "config_label_note": "标签为本轮人为命名，仅用于目录；实际模型以 observed_model 与原生 providerData 为准",
+  "host": {
+    "product": "WorkBuddy",
+    "app_version": "5.11.3",
+    "host_kind": "workbuddy-desktop",
+    "locale": "zh-CN",
+    "session_id": "73928a42-ddae-4557-8df9-efadc56c156a",
+    "conversation_request_id_first": "01a20c484f567e78a870a309924c00a5"
+  },
+  "model": {
+    "selected_in_ui": null,
+    "selected_in_ui_source": null,
+    "selected_in_ui_missing_reason": "界面所选型号未在原生记录中单独暴露；执行上下文无法读取界面选择控件",
+    "request_model_id": "deepseek-v4.1-flash",
+    "request_model_id_source": "native providerData.requestModelId (line 6 起，全部 assistant/function_call 记录一致)",
+    "observed_model": "deepseek-v4.1-flash",
+    "observed_model_name": "DeepSeek-V4.1-Flash",
+    "observed_model_source": "native providerData.model / requestModelName",
+    "thinking_strength": null,
+    "thinking_strength_source": null,
+    "thinking_strength_missing_reason": "宿主原生 JSONL 未写入思考档位字段；原生 reasoning 块存在但不等价于档位设置，不猜测",
+    "routing_changes": null
+  },
+  "tools": {
+    "permission_mode_note": "沿用会话默认权限；本轮未修改权限、未安装技能、未切换模型",
+    "builtin_tools_injected": "见 CODEBUDDY_MCP_CONFIG.builtin_tools（宿主环境变量）",
+    "filesystem_access": "本机读写可用（读 D://project 基准材料，写本轮执行目录）",
+    "network": "internal (CODEBUDDY_INTERNET_ENVIRONMENT=internal)"
+  },
+  "skills": {
+    "user_skill_dirs": [
+      "C://Users//Admin//.workbuddy//skills//cangjie-skill",
+      "C://Users//Admin//.workbuddy//skills//kangarooking-skills"
+    ],
+    "project_skill_dir": "C://Users//Admin//WorkBuddy//2026-11-24-14-39-55//.workbuddy//skills (不存在/为空)",
+    "visible_skill_count_note": "会话可见技能含 workbuddy-builtin 插件技能与用户级技能，明细见 SKILL_CATALOG 事件",
+    "installed_during_run": false
+  },
+  "budget": {
+    "wall_seconds": 1800,
+    "tool_calls": 100,
+    "enforced_by_host": false,
+    "note": "预算为本项目要求，宿主不强制中断；超限保存已有产物并记录未完成项"
+  },
+  "task_scope": {
+    "planned_tasks": [
+      "ZK-001"
+    ],
+    "executed_tasks": [
+      "ZK-001"
+    ],
+    "note": "本轮按用户指定仅做首题验证；其余五题不在本轮"
+  },
+  "task_version": "0.2.7",
+  "rubric_version_reference_only": "0.2.7",
+  "scope_of_this_run": "单题采集验证（ZK-001），不覆盖六题"
+}

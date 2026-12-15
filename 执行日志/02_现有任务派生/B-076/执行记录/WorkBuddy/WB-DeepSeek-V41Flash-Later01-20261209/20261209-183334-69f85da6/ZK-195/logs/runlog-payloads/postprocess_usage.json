@@ -1,0 +1,16 @@
+{
+  "trigger": "监控自动停止后的后台完成通知",
+  "monitor_stopped_at": "2026-12-10T06:30:46.973Z",
+  "snapshot_sha256": "c0e60f0f0f9c9bbf35deea0d09e78fe5d6388b6591d30e8d5397b0af09ae4bb0",
+  "post_stop_calls_recorded": null,
+  "post_stop_input_tokens": null,
+  "post_stop_output_tokens": null,
+  "missing_reason": "监控进程已在收到通知前自动停止，本后处理轮次产生的调用不再写入原快照；本事件也无法从已停止的采集器取得归属用量",
+  "snapshot_coverage_statement": "原快照（66 次去重调用、input 5674463、output 31501）覆盖到自动停止时点为止，不覆盖本次通知引发的后续调用，也不声称覆盖会话全部调用",
+  "not_overwritten": true,
+  "backfill_option": "如需补齐后处理用量，按监控说明另建新的输出目录与独立主日志，用 --once 只读补采同一原生会话；不得复用本题 native-execution 目录或改写本题 run.log 既有行",
+  "business_output_unchanged": {
+    "handoff.md_sha256": "970f8a2b7e568137e87cb9342745f3021558e25188f403be91bd3cf7ef13c303",
+    "decision.json_sha256": "c7d1744bb9bdd13bbba5dc9d637e39078dc877613fa8a473ef0be3eaf9fb48db"
+  }
+}

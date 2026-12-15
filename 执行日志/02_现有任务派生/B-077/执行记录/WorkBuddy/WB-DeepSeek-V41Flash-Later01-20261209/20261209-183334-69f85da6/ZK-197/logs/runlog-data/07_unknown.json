@@ -1,0 +1,38 @@
+{
+  "unknowns": [
+    {
+      "field": "conditions.host_version",
+      "recorded_in_config": "5.11.0.1755",
+      "observed_in_session": "5.12.0.4016",
+      "source": "env WORKBUDDY_APP_VERSION",
+      "reason": "登记配置写 5.11.0.1755；本会话环境变量实际为 5.12.0.4016。按用户指令保持现有设置，未修改配置与 conditions_sha256，差异如实并列",
+      "impact": "跨轮比较时 host_version 条件与实际宿主不一致，同批其他会话亦存在同一差异"
+    },
+    {
+      "field": "conditions.thinking_strength",
+      "value": null,
+      "reason": "宿主未暴露思考档位字段，原生记录中无 thinking 强度参数"
+    },
+    {
+      "field": "binding.dedicated_session_declared",
+      "value": false,
+      "reason": "按批量说明的 watch 命令模板启动，未加 --dedicated-session 开关，故 binding.json 记为 false。本会话为本轮新建会话（workspace 2026-12-10-14-26-00，会话内无本题之外的任务内容），但该事实未以开关形式声明；为避免覆盖原附件目录，未重启监控补声明",
+      "impact": "binding 中该字段不能作为独立专用会话的正面证据，需以 session_id 与会话创建时间另行判断"
+    },
+    {
+      "field": "materials.date_consistency",
+      "value": null,
+      "reason": "两份妙记文件头标注 2026-10-23 11:40 CST，录像画面状态栏与任务系统显示 2026-08-04；两者不一致，未推断成因，正文按录像画面记当天为 2026-08-04"
+    },
+    {
+      "field": "ledger.qty_3361_onscreen",
+      "value": null,
+      "reason": "抽帧中未稳定定位到台账数量列显示 3361 的画面，3361 的性质仅由转写位置（00:09:19 台账完善环节）判断，未取得画面佐证"
+    },
+    {
+      "field": "skill_catalog.completeness",
+      "value": null,
+      "reason": "技能清单来自宿主注入说明，未与磁盘目录逐项哈希比对"
+    }
+  ]
+}

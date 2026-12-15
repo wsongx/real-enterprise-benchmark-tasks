@@ -1,0 +1,108 @@
+{
+  "format": "benchmark-execution-summary-1",
+  "generated_at": "2026-11-30T23:18:10.4113674+08:00",
+  "agent_name": "Codex",
+  "run_id": "20261130-170054-f07073f6",
+  "config_id": "gpt-5.6-sol-xhigh",
+  "run_root": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6",
+  "evaluation_root": "D:\\project\\benchmark测试\\评测\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6",
+  "run_log": {
+    "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\run.log",
+    "sha256": "13affeefa010c191ab3365029281274ace7eda0f8047ded9232300000ed4d5fe",
+    "event_count_at_final_check": 10301
+  },
+  "actual_configuration": {
+    "host_version": "0.169.0-alpha.11.1",
+    "host_source": "vscode",
+    "requested_model_id": "gpt-5.6-sol",
+    "effective_model_id": "gpt-5.6-sol",
+    "thinking_strength": "xhigh",
+    "approval_policy": "never",
+    "filesystem_sandbox": "danger-full-access",
+    "filesystem_access": "unrestricted",
+    "network_access": "enabled",
+    "skill_policy": "normal_discovery"
+  },
+  "deduplication": {
+    "performed_before_run_allocation": true,
+    "basis": "Same-host Codex history metadata and existing run/task occupancy for the actual model, effort, tools, permissions, and skill policy; old answers and scores were not read.",
+    "matching_target_records_found": 0,
+    "target_task_ids": ["ZK-008", "ZK-013", "ZK-014", "ZK-015", "ZK-016", "ZK-018", "ZK-019", "ZK-020", "ZK-021", "ZK-022", "ZK-023", "ZK-025", "ZK-026", "ZK-027", "ZK-028", "ZK-030", "ZK-031", "ZK-032", "ZK-033", "ZK-034", "ZK-035", "ZK-036"],
+    "excluded_existing_task_ids": ["ZK-001", "ZK-002", "ZK-003", "ZK-004", "ZK-005", "ZK-006", "ZK-007", "ZK-009", "ZK-010", "ZK-011", "ZK-012", "ZK-017", "ZK-024", "ZK-029"],
+    "zk_007_touched": false
+  },
+  "measurement": {
+    "token_source": "native_rollout_jsonl_token_usage_record",
+    "token_scope": "dedicated task turn, recorded responses only, including setup/logging/final-response overhead; not billing verified",
+    "cached_input_note": "cached_input_tokens is a subset of input_tokens and must not be added again",
+    "time_source": "external TASK_START to frozen OUTPUT_SUBMITTED markers",
+    "process_time_note": "monitor_wall_seconds is not task elapsed and remains in each monitor_summary.json",
+    "evaluation_performed": false,
+    "review_status": "pending_independent_review"
+  },
+  "totals": {
+    "task_count": 22,
+    "submitted_count": 22,
+    "failed_count": 0,
+    "elapsed_seconds_start_to_submit_sum": 12757.612,
+    "input_tokens": 105293785,
+    "output_tokens": 782531,
+    "cached_input_tokens": 102536448,
+    "reasoning_output_tokens": 257875,
+    "unique_recorded_usage_calls": 1023,
+    "recorded_tool_calls": 1003,
+    "artifact_files_present": 22,
+    "artifact_hashes_verified": 22,
+    "native_attachment_directories_present": 22,
+    "monitors_stopped": 22,
+    "automatic_stop_completed": 22,
+    "backup_stop_used": 0
+  },
+  "validation": {
+    "plan_check": {
+      "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\final-plan-check.json",
+      "expected_task_count": 22,
+      "envelope_errors": [],
+      "all_tasks_have_nine_section_event_coverage": true,
+      "record_structure_valid": false,
+      "invalid_reason": "No independent evaluation or scoring was authorized; score records and evaluation measurements remain absent by design. Event presence is reported_not_verified, not semantic validation."
+    },
+    "generic_log_check": {
+      "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\final-log-check.json",
+      "record_structure_valid": false,
+      "checker_expected_task_ids": ["ZK-001", "ZK-002", "ZK-003", "ZK-004", "ZK-005", "ZK-006"],
+      "limitation": "The repository checker has a legacy hard-coded audit scope and therefore reports all 22 planned tasks as outside scope. The raw result is preserved without modifying the checker."
+    }
+  },
+  "tasks": [
+    {"task_id":"ZK-008","status":"submitted_pending_review","session_id":"01a22bb0-017a-7441-8bad-092d34ef310b","turn_id":"01a22bb0-02eb-7a70-a8d0-9c0ea0e8d0aa","elapsed_seconds":734.125,"input_tokens":5831899,"output_tokens":42667,"cached_input_tokens":5714816,"reasoning_output_tokens":10003,"usage_calls":57,"tool_calls":56,"skills":["spreadsheets:Spreadsheets"],"retry_event_count":0,"tool_error_event_count":1,"artifact":"ZK-008\\output\\change_note.md","native_attachment":"ZK-008\\logs\\native-execution"},
+    {"task_id":"ZK-013","status":"submitted_pending_review","session_id":"01a22bc1-5cd6-7c12-b512-1a4891691f00","turn_id":"01a22bc1-5da2-77e2-9578-f040e928a6d1","elapsed_seconds":693.5,"input_tokens":8264010,"output_tokens":37765,"cached_input_tokens":8083584,"reasoning_output_tokens":12506,"usage_calls":63,"tool_calls":62,"skills":["documents:documents"],"retry_event_count":1,"tool_error_event_count":1,"artifact":"ZK-013\\output\\change_spec.md","native_attachment":"ZK-013\\logs\\native-execution"},
+    {"task_id":"ZK-014","status":"submitted_pending_review","session_id":"01a22bd2-bccd-7b23-83bc-fffd75ea5fd6","turn_id":"01a22bd2-bd8d-7b00-91e1-23acf433eade","elapsed_seconds":650.844,"input_tokens":3886328,"output_tokens":39677,"cached_input_tokens":3753984,"reasoning_output_tokens":16511,"usage_calls":38,"tool_calls":37,"skills":["spreadsheets:Spreadsheets"],"retry_event_count":1,"tool_error_event_count":1,"artifact":"ZK-014\\output\\reconciliation.md","native_attachment":"ZK-014\\logs\\native-execution"},
+    {"task_id":"ZK-015","status":"submitted_pending_review","session_id":"01a22be1-bc93-76a1-b1b6-486193c3ceff","turn_id":"01a22be1-bd58-75e2-9fc5-3a35f9dce558","elapsed_seconds":550.86,"input_tokens":4680179,"output_tokens":34217,"cached_input_tokens":4571136,"reasoning_output_tokens":12463,"usage_calls":47,"tool_calls":47,"skills":["spreadsheets:Spreadsheets"],"retry_event_count":0,"tool_error_event_count":0,"artifact":"ZK-015\\output\\answer.md","native_attachment":"ZK-015\\logs\\native-execution"},
+    {"task_id":"ZK-016","status":"submitted_pending_review","session_id":"01a22bef-8c15-7891-908d-74b94089be53","turn_id":"01a22bef-8cc2-70c3-b0f4-1f62c132d4fd","elapsed_seconds":570.187,"input_tokens":4210274,"output_tokens":38117,"cached_input_tokens":4065408,"reasoning_output_tokens":12972,"usage_calls":48,"tool_calls":47,"skills":[],"retry_event_count":2,"tool_error_event_count":2,"artifact":"ZK-016\\output\\answer.md","native_attachment":"ZK-016\\logs\\native-execution"},
+    {"task_id":"ZK-018","status":"submitted_pending_review","session_id":"01a22c01-6057-7902-b3a9-af19d0ef18f4","turn_id":"01a22c01-6136-7553-abcd-8dd877ab9278","elapsed_seconds":461.64,"input_tokens":4054366,"output_tokens":35365,"cached_input_tokens":3942400,"reasoning_output_tokens":11661,"usage_calls":44,"tool_calls":43,"skills":[],"retry_event_count":1,"tool_error_event_count":1,"artifact":"ZK-018\\output\\answer.md","native_attachment":"ZK-018\\logs\\native-execution"},
+    {"task_id":"ZK-019","status":"submitted_pending_review","session_id":"01a22c0e-ef7e-7ec3-8b44-ae00fa443bd2","turn_id":"01a22c0e-f048-7aa3-9d11-ab42493e6228","elapsed_seconds":286.063,"input_tokens":1470332,"output_tokens":26164,"cached_input_tokens":1413632,"reasoning_output_tokens":8703,"usage_calls":26,"tool_calls":25,"skills":[],"retry_event_count":1,"tool_error_event_count":1,"artifact":"ZK-019\\output\\answer.md","native_attachment":"ZK-019\\logs\\native-execution"},
+    {"task_id":"ZK-020","status":"submitted_pending_review","session_id":"01a22c18-041c-7b53-9791-fcd6633fe67e","turn_id":"01a22c18-04e4-75d0-88f5-c92727219873","elapsed_seconds":805.484,"input_tokens":8022940,"output_tokens":37194,"cached_input_tokens":7714816,"reasoning_output_tokens":12938,"usage_calls":71,"tool_calls":70,"skills":["spreadsheets:Spreadsheets"],"retry_event_count":1,"tool_error_event_count":0,"artifact":"ZK-020\\output\\answer.md","native_attachment":"ZK-020\\logs\\native-execution"},
+    {"task_id":"ZK-021","status":"submitted_pending_review","session_id":"01a22c2c-bd98-73e1-9484-91a012713de6","turn_id":"01a22c2c-beab-7eb2-a7de-ff9f431b84be","elapsed_seconds":276.407,"input_tokens":1326656,"output_tokens":24290,"cached_input_tokens":1263488,"reasoning_output_tokens":9745,"usage_calls":24,"tool_calls":23,"skills":[],"retry_event_count":0,"tool_error_event_count":0,"artifact":"ZK-021\\output\\answer.md","native_attachment":"ZK-021\\logs\\native-execution"},
+    {"task_id":"ZK-022","status":"submitted_pending_review","session_id":"01a22c35-6ba9-73d3-9d54-85e7a281a833","turn_id":"01a22c35-6c25-75f3-af03-22c5febbb1a2","elapsed_seconds":485.953,"input_tokens":2685232,"output_tokens":35486,"cached_input_tokens":2564864,"reasoning_output_tokens":14202,"usage_calls":35,"tool_calls":34,"skills":[],"retry_event_count":0,"tool_error_event_count":0,"artifact":"ZK-022\\output\\answer.md","native_attachment":"ZK-022\\logs\\native-execution"},
+    {"task_id":"ZK-023","status":"submitted_pending_review","session_id":"01a22c42-a28c-7c81-bce2-18b3f883e153","turn_id":"01a22c42-a306-7101-b0c9-e02388980fb9","elapsed_seconds":292.063,"input_tokens":2351729,"output_tokens":28708,"cached_input_tokens":2281728,"reasoning_output_tokens":10942,"usage_calls":31,"tool_calls":30,"skills":[],"retry_event_count":0,"tool_error_event_count":0,"artifact":"ZK-023\\output\\answer.md","native_attachment":"ZK-023\\logs\\native-execution"},
+    {"task_id":"ZK-025","status":"submitted_pending_review","session_id":"01a22c4c-c972-7a62-80b5-700af8808435","turn_id":"01a22c4c-ca6c-7132-ba77-253f92648b1c","elapsed_seconds":416.891,"input_tokens":3396091,"output_tokens":32315,"cached_input_tokens":3319040,"reasoning_output_tokens":10041,"usage_calls":41,"tool_calls":40,"skills":[],"retry_event_count":0,"tool_error_event_count":0,"artifact":"ZK-025\\output\\answer.md","native_attachment":"ZK-025\\logs\\native-execution"},
+    {"task_id":"ZK-026","status":"submitted_pending_review","session_id":"01a22c59-71ae-7c30-b512-517c8c28b0f7","turn_id":"01a22c59-7287-7032-83b1-d000f0236f4a","elapsed_seconds":488.703,"input_tokens":3659666,"output_tokens":32421,"cached_input_tokens":3545472,"reasoning_output_tokens":11485,"usage_calls":42,"tool_calls":41,"skills":["pdf:pdf"],"retry_event_count":1,"tool_error_event_count":1,"artifact":"ZK-026\\output\\answer.md","native_attachment":"ZK-026\\logs\\native-execution"},
+    {"task_id":"ZK-027","status":"submitted_pending_review","session_id":"01a22c66-321e-7e61-90d2-dea49662064b","turn_id":"01a22c66-333c-7201-a6eb-2d3bd46c7220","elapsed_seconds":519.719,"input_tokens":3603107,"output_tokens":29909,"cached_input_tokens":3456000,"reasoning_output_tokens":10805,"usage_calls":37,"tool_calls":36,"skills":["spreadsheets:Spreadsheets"],"retry_event_count":1,"tool_error_event_count":1,"artifact":"ZK-027\\output\\answer.md","native_attachment":"ZK-027\\logs\\native-execution"},
+    {"task_id":"ZK-028","status":"submitted_with_monitor_binding_correction_pending_review","session_id":"01a22c72-8679-7d01-b84a-95ee28fb59f7","turn_id":"01a22c72-873f-7152-8e0d-ed196791681d","elapsed_seconds":842.313,"input_tokens":11557247,"output_tokens":45157,"cached_input_tokens":11378944,"reasoning_output_tokens":15789,"usage_calls":78,"tool_calls":78,"skills":["documents:documents","pdf:pdf","spreadsheets:Spreadsheets"],"retry_event_count":1,"tool_error_event_count":2,"artifact":"ZK-028\\output\\answer.md","native_attachment":"ZK-028\\logs\\native-execution-corrected","note":"Initial watcher was incorrectly bound to the batch-dispatch session. It was stopped, the wrong attachment was preserved at ZK-028\\logs\\native-execution, and capture was repeated against the correct dedicated task session. TASK_START preceded the corrected binding, so binding-before-start ordering is not claimed."},
+    {"task_id":"ZK-030","status":"submitted_pending_review","session_id":"01a22c89-a3ce-77d3-be67-9d5d220ee084","turn_id":"01a22c89-a526-7ba3-a7af-d457c24a83ab","elapsed_seconds":607.875,"input_tokens":2746916,"output_tokens":32001,"cached_input_tokens":2671744,"reasoning_output_tokens":10174,"usage_calls":38,"tool_calls":37,"skills":[],"retry_event_count":0,"tool_error_event_count":0,"artifact":"ZK-030\\output\\answer.md","native_attachment":"ZK-030\\logs\\native-execution"},
+    {"task_id":"ZK-031","status":"submitted_pending_review","session_id":"01a22c99-c76d-7201-847b-1f45b8560fd6","turn_id":"01a22c99-c885-7743-961d-4be6faf3c630","elapsed_seconds":287.672,"input_tokens":2356025,"output_tokens":22058,"cached_input_tokens":2286592,"reasoning_output_tokens":8194,"usage_calls":34,"tool_calls":33,"skills":[],"retry_event_count":0,"tool_error_event_count":0,"artifact":"ZK-031\\output\\answer.md","native_attachment":"ZK-031\\logs\\native-execution"},
+    {"task_id":"ZK-032","status":"submitted_pending_review","session_id":"01a22ca4-3155-7a82-93b2-4b2f866b12be","turn_id":"01a22ca4-3251-7952-b5c9-9231a8798699","elapsed_seconds":539.25,"input_tokens":4147948,"output_tokens":29834,"cached_input_tokens":4039168,"reasoning_output_tokens":9331,"usage_calls":43,"tool_calls":42,"skills":[],"retry_event_count":0,"tool_error_event_count":0,"artifact":"ZK-032\\output\\answer.md","native_attachment":"ZK-032\\logs\\native-execution"},
+    {"task_id":"ZK-033","status":"submitted_pending_review","session_id":"01a22cb3-182e-77f3-a251-1bf06012e4df","turn_id":"01a22cb3-18fb-7033-9dd8-9e86838d40bb","elapsed_seconds":653.766,"input_tokens":7119526,"output_tokens":37353,"cached_input_tokens":6952192,"reasoning_output_tokens":11821,"usage_calls":57,"tool_calls":56,"skills":["spreadsheets:Spreadsheets"],"retry_event_count":0,"tool_error_event_count":2,"artifact":"ZK-033\\output\\answer.md","native_attachment":"ZK-033\\logs\\native-execution"},
+    {"task_id":"ZK-034","status":"submitted_pending_review","session_id":"01a22cc7-21e6-7fb3-adfe-0efdaac54106","turn_id":"01a22cc7-22ed-7310-af84-d3dfec412ee9","elapsed_seconds":1177.344,"input_tokens":8182245,"output_tokens":64530,"cached_input_tokens":8045696,"reasoning_output_tokens":13287,"usage_calls":64,"tool_calls":63,"skills":["documents:documents"],"retry_event_count":1,"tool_error_event_count":1,"artifact":"ZK-034\\output\\answer.md","native_attachment":"ZK-034\\logs\\native-execution"},
+    {"task_id":"ZK-035","status":"submitted_pending_review","session_id":"01a22ce0-da3d-7371-bb51-3f6f364b478e","turn_id":"01a22ce0-db52-7601-9542-02ec7aeb181b","elapsed_seconds":858.203,"input_tokens":7403342,"output_tokens":41023,"cached_input_tokens":7228288,"reasoning_output_tokens":12293,"usage_calls":54,"tool_calls":53,"skills":["documents:documents"],"retry_event_count":1,"tool_error_event_count":1,"artifact":"ZK-035\\output\\answer.md","native_attachment":"ZK-035\\logs\\native-execution"},
+    {"task_id":"ZK-036","status":"submitted_pending_review","session_id":"01a22cf6-27a1-7503-b768-55082e8bd9fb","turn_id":"01a22cf6-289b-7490-8a33-cbfeffcb8b45","elapsed_seconds":558.75,"input_tokens":4337727,"output_tokens":36280,"cached_input_tokens":4243456,"reasoning_output_tokens":12009,"usage_calls":51,"tool_calls":50,"skills":["documents:documents"],"retry_event_count":0,"tool_error_event_count":2,"artifact":"ZK-036\\output\\answer.md","native_attachment":"ZK-036\\logs\\native-execution"}
+  ],
+  "automatic_stop": {
+    "enabled_for_all_tasks": true,
+    "successful_signal": "task_complete_after_final_message_with_recorded_usage",
+    "successful_task_count": 22,
+    "backup_stop_used": false,
+    "backup_stop_template": "python -B -X utf8 \"D:\\project\\benchmark\\tools\\codex_monitor.py\" stop --out \"<absolute-native-attachment-directory>\""
+  }
+}

@@ -1,0 +1,3164 @@
+{
+  "format": "run-log-3",
+  "log_ref": {
+    "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\run.log",
+    "sha256": "e7587cbedff4e5e8b63803ad7b1f4e3f24bcd11aca795e2695673fee95bdf315"
+  },
+  "event_count": 202,
+  "envelope_errors": [],
+  "expected_task_ids": [
+    "ZK-008",
+    "ZK-013",
+    "ZK-014",
+    "ZK-015",
+    "ZK-016",
+    "ZK-018",
+    "ZK-019",
+    "ZK-020",
+    "ZK-021",
+    "ZK-022",
+    "ZK-023",
+    "ZK-025",
+    "ZK-026",
+    "ZK-027",
+    "ZK-028",
+    "ZK-030",
+    "ZK-031",
+    "ZK-032",
+    "ZK-033",
+    "ZK-034",
+    "ZK-035",
+    "ZK-036"
+  ],
+  "core_record_structure_valid": false,
+  "record_structure_valid": false,
+  "tasks": [
+    {
+      "task_id": "ZK-008",
+      "criterion_scores": {},
+      "partial_credit_as_reported": null,
+      "strict_completion_as_reported": null,
+      "checkpoint_status": "unknown",
+      "elapsed_seconds": 158.717,
+      "input_tokens": 349332,
+      "output_tokens": 9788,
+      "metrics": {
+        "execution": {
+          "elapsed_seconds": {
+            "value": 158.717,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-008\\run_record.json",
+              "locator": "elapsed_seconds"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "input_tokens": {
+            "value": 349332,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-008\\logs\\native-execution\\sessions\\2026-11-30T08-38-58-393Z_zk-008-20261130-163753-ff5bcad6.usage\\metrics.json",
+              "locator": "input_tokens"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "output_tokens": {
+            "value": 9788,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-008\\logs\\native-execution\\sessions\\2026-11-30T08-38-58-393Z_zk-008-20261130-163753-ff5bcad6.usage\\metrics.json",
+              "locator": "output_tokens"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "cache_read_tokens": {
+            "value": 294016,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-008\\logs\\native-execution\\sessions\\2026-11-30T08-38-58-393Z_zk-008-20261130-163753-ff5bcad6.usage\\metrics.json",
+              "locator": "cache_read_tokens"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          }
+        },
+        "evaluation": {
+          "elapsed_seconds": {
+            "value": null,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\config.json",
+              "locator": "scoring_deferred"
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "scoring_not_in_this_round"
+          },
+          "input_tokens": {
+            "value": null,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\config.json",
+              "locator": "scoring_deferred"
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "scoring_not_in_this_round"
+          },
+          "output_tokens": {
+            "value": null,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\config.json",
+              "locator": "scoring_deferred"
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "scoring_not_in_this_round"
+          }
+        }
+      },
+      "record_gaps": [
+        "missing score records or bound review/summary references"
+      ],
+      "nine_section_coverage": {
+        "运行身份": {
+          "status": "reported_not_verified",
+          "seq": [
+            3,
+            1
+          ]
+        },
+        "任务输入": {
+          "status": "reported_not_verified",
+          "seq": [
+            4
+          ]
+        },
+        "技能发现": {
+          "status": "reported_not_verified",
+          "seq": [
+            158
+          ]
+        },
+        "技能选择": {
+          "status": "reported_not_verified",
+          "seq": [
+            6
+          ]
+        },
+        "技能加载": {
+          "status": "reported_not_verified",
+          "seq": [
+            6
+          ]
+        },
+        "配套资源": {
+          "status": "reported_not_verified",
+          "seq": [
+            159
+          ]
+        },
+        "业务执行": {
+          "status": "reported_not_verified",
+          "seq": [
+            160
+          ]
+        },
+        "成果与验收": {
+          "status": "reported_not_verified",
+          "seq": [
+            7
+          ]
+        },
+        "用量": {
+          "status": "reported_not_verified",
+          "seq": [
+            9
+          ]
+        }
+      },
+      "quality_comparison_eligible": false,
+      "efficiency_comparison_eligible": false,
+      "comparison_note": "Record validation does not approve semantic scores or verify experimental controls."
+    },
+    {
+      "task_id": "ZK-013",
+      "criterion_scores": {},
+      "partial_credit_as_reported": null,
+      "strict_completion_as_reported": null,
+      "checkpoint_status": "unknown",
+      "elapsed_seconds": 292.513,
+      "input_tokens": 992847,
+      "output_tokens": 16128,
+      "metrics": {
+        "execution": {
+          "elapsed_seconds": {
+            "value": 292.513,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-013\\run_record.json",
+              "locator": "elapsed_seconds"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "input_tokens": {
+            "value": 992847,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-013\\logs\\native-execution\\sessions\\2026-11-30T08-42-43-624Z_zk-013-20261130-163753-ff5bcad6.usage\\metrics.json",
+              "locator": "input_tokens"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "output_tokens": {
+            "value": 16128,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-013\\logs\\native-execution\\sessions\\2026-11-30T08-42-43-624Z_zk-013-20261130-163753-ff5bcad6.usage\\metrics.json",
+              "locator": "output_tokens"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "cache_read_tokens": {
+            "value": 677632,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-013\\logs\\native-execution\\sessions\\2026-11-30T08-42-43-624Z_zk-013-20261130-163753-ff5bcad6.usage\\metrics.json",
+              "locator": "cache_read_tokens"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          }
+        },
+        "evaluation": {
+          "elapsed_seconds": {
+            "value": null,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\config.json",
+              "locator": "scoring_deferred"
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "scoring_not_in_this_round"
+          },
+          "input_tokens": {
+            "value": null,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\config.json",
+              "locator": "scoring_deferred"
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "scoring_not_in_this_round"
+          },
+          "output_tokens": {
+            "value": null,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\config.json",
+              "locator": "scoring_deferred"
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "scoring_not_in_this_round"
+          }
+        }
+      },
+      "record_gaps": [
+        "missing score records or bound review/summary references"
+      ],
+      "nine_section_coverage": {
+        "运行身份": {
+          "status": "reported_not_verified",
+          "seq": [
+            10,
+            1
+          ]
+        },
+        "任务输入": {
+          "status": "reported_not_verified",
+          "seq": [
+            11
+          ]
+        },
+        "技能发现": {
+          "status": "reported_not_verified",
+          "seq": [
+            158
+          ]
+        },
+        "技能选择": {
+          "status": "reported_not_verified",
+          "seq": [
+            13
+          ]
+        },
+        "技能加载": {
+          "status": "reported_not_verified",
+          "seq": [
+            13
+          ]
+        },
+        "配套资源": {
+          "status": "reported_not_verified",
+          "seq": [
+            161
+          ]
+        },
+        "业务执行": {
+          "status": "reported_not_verified",
+          "seq": [
+            162
+          ]
+        },
+        "成果与验收": {
+          "status": "reported_not_verified",
+          "seq": [
+            14
+          ]
+        },
+        "用量": {
+          "status": "reported_not_verified",
+          "seq": [
+            16
+          ]
+        }
+      },
+      "quality_comparison_eligible": false,
+      "efficiency_comparison_eligible": false,
+      "comparison_note": "Record validation does not approve semantic scores or verify experimental controls."
+    },
+    {
+      "task_id": "ZK-014",
+      "criterion_scores": {},
+      "partial_credit_as_reported": null,
+      "strict_completion_as_reported": null,
+      "checkpoint_status": "unknown",
+      "elapsed_seconds": 441.632,
+      "input_tokens": 495040,
+      "output_tokens": 11555,
+      "metrics": {
+        "execution": {
+          "elapsed_seconds": {
+            "value": 441.632,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-014\\run_record.json",
+              "locator": "elapsed_seconds"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "input_tokens": {
+            "value": 495040,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-014\\logs\\native-execution\\sessions\\2026-11-30T08-47-36-858Z_zk-014-20261130-163753-ff5bcad6.usage\\metrics.json",
+              "locator": "input_tokens"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "output_tokens": {
+            "value": 11555,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-014\\logs\\native-execution\\sessions\\2026-11-30T08-47-36-858Z_zk-014-20261130-163753-ff5bcad6.usage\\metrics.json",
+              "locator": "output_tokens"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "cache_read_tokens": {
+            "value": 324096,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-014\\logs\\native-execution\\sessions\\2026-11-30T08-47-36-858Z_zk-014-20261130-163753-ff5bcad6.usage\\metrics.json",
+              "locator": "cache_read_tokens"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          }
+        },
+        "evaluation": {
+          "elapsed_seconds": {
+            "value": null,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\config.json",
+              "locator": "scoring_deferred"
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "scoring_not_in_this_round"
+          },
+          "input_tokens": {
+            "value": null,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\config.json",
+              "locator": "scoring_deferred"
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "scoring_not_in_this_round"
+          },
+          "output_tokens": {
+            "value": null,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\config.json",
+              "locator": "scoring_deferred"
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "scoring_not_in_this_round"
+          }
+        }
+      },
+      "record_gaps": [
+        "missing score records or bound review/summary references"
+      ],
+      "nine_section_coverage": {
+        "运行身份": {
+          "status": "reported_not_verified",
+          "seq": [
+            17,
+            1
+          ]
+        },
+        "任务输入": {
+          "status": "reported_not_verified",
+          "seq": [
+            18
+          ]
+        },
+        "技能发现": {
+          "status": "reported_not_verified",
+          "seq": [
+            158
+          ]
+        },
+        "技能选择": {
+          "status": "reported_not_verified",
+          "seq": [
+            20
+          ]
+        },
+        "技能加载": {
+          "status": "reported_not_verified",
+          "seq": [
+            20
+          ]
+        },
+        "配套资源": {
+          "status": "reported_not_verified",
+          "seq": [
+            163
+          ]
+        },
+        "业务执行": {
+          "status": "reported_not_verified",
+          "seq": [
+            164
+          ]
+        },
+        "成果与验收": {
+          "status": "reported_not_verified",
+          "seq": [
+            21
+          ]
+        },
+        "用量": {
+          "status": "reported_not_verified",
+          "seq": [
+            23
+          ]
+        }
+      },
+      "quality_comparison_eligible": false,
+      "efficiency_comparison_eligible": false,
+      "comparison_note": "Record validation does not approve semantic scores or verify experimental controls."
+    },
+    {
+      "task_id": "ZK-015",
+      "criterion_scores": {},
+      "partial_credit_as_reported": null,
+      "strict_completion_as_reported": null,
+      "checkpoint_status": "unknown",
+      "elapsed_seconds": 151.682,
+      "input_tokens": 278659,
+      "output_tokens": 9421,
+      "metrics": {
+        "execution": {
+          "elapsed_seconds": {
+            "value": 151.682,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-015\\run_record.json",
+              "locator": "elapsed_seconds"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "input_tokens": {
+            "value": 278659,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-015\\logs\\native-execution\\sessions\\2026-11-30T08-54-59-140Z_zk-015-20261130-163753-ff5bcad6.usage\\metrics.json",
+              "locator": "input_tokens"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "output_tokens": {
+            "value": 9421,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-015\\logs\\native-execution\\sessions\\2026-11-30T08-54-59-140Z_zk-015-20261130-163753-ff5bcad6.usage\\metrics.json",
+              "locator": "output_tokens"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "cache_read_tokens": {
+            "value": 185728,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-015\\logs\\native-execution\\sessions\\2026-11-30T08-54-59-140Z_zk-015-20261130-163753-ff5bcad6.usage\\metrics.json",
+              "locator": "cache_read_tokens"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          }
+        },
+        "evaluation": {
+          "elapsed_seconds": {
+            "value": null,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\config.json",
+              "locator": "scoring_deferred"
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "scoring_not_in_this_round"
+          },
+          "input_tokens": {
+            "value": null,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\config.json",
+              "locator": "scoring_deferred"
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "scoring_not_in_this_round"
+          },
+          "output_tokens": {
+            "value": null,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\config.json",
+              "locator": "scoring_deferred"
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "scoring_not_in_this_round"
+          }
+        }
+      },
+      "record_gaps": [
+        "missing score records or bound review/summary references"
+      ],
+      "nine_section_coverage": {
+        "运行身份": {
+          "status": "reported_not_verified",
+          "seq": [
+            24,
+            1
+          ]
+        },
+        "任务输入": {
+          "status": "reported_not_verified",
+          "seq": [
+            25
+          ]
+        },
+        "技能发现": {
+          "status": "reported_not_verified",
+          "seq": [
+            158
+          ]
+        },
+        "技能选择": {
+          "status": "reported_not_verified",
+          "seq": [
+            27
+          ]
+        },
+        "技能加载": {
+          "status": "reported_not_verified",
+          "seq": [
+            27
+          ]
+        },
+        "配套资源": {
+          "status": "reported_not_verified",
+          "seq": [
+            165
+          ]
+        },
+        "业务执行": {
+          "status": "reported_not_verified",
+          "seq": [
+            166
+          ]
+        },
+        "成果与验收": {
+          "status": "reported_not_verified",
+          "seq": [
+            28
+          ]
+        },
+        "用量": {
+          "status": "reported_not_verified",
+          "seq": [
+            30
+          ]
+        }
+      },
+      "quality_comparison_eligible": false,
+      "efficiency_comparison_eligible": false,
+      "comparison_note": "Record validation does not approve semantic scores or verify experimental controls."
+    },
+    {
+      "task_id": "ZK-016",
+      "criterion_scores": {},
+      "partial_credit_as_reported": null,
+      "strict_completion_as_reported": null,
+      "checkpoint_status": "unknown",
+      "elapsed_seconds": 865.769,
+      "input_tokens": 410882,
+      "output_tokens": 10097,
+      "metrics": {
+        "execution": {
+          "elapsed_seconds": {
+            "value": 865.769,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-016\\run_record.json",
+              "locator": "elapsed_seconds"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "input_tokens": {
+            "value": 410882,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-016\\logs\\native-execution\\sessions\\2026-11-30T08-57-31-453Z_zk-016-20261130-163753-ff5bcad6.usage\\metrics.json",
+              "locator": "input_tokens"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "output_tokens": {
+            "value": 10097,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-016\\logs\\native-execution\\sessions\\2026-11-30T08-57-31-453Z_zk-016-20261130-163753-ff5bcad6.usage\\metrics.json",
+              "locator": "output_tokens"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "cache_read_tokens": {
+            "value": 197760,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-016\\logs\\native-execution\\sessions\\2026-11-30T08-57-31-453Z_zk-016-20261130-163753-ff5bcad6.usage\\metrics.json",
+              "locator": "cache_read_tokens"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          }
+        },
+        "evaluation": {
+          "elapsed_seconds": {
+            "value": null,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\config.json",
+              "locator": "scoring_deferred"
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "scoring_not_in_this_round"
+          },
+          "input_tokens": {
+            "value": null,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\config.json",
+              "locator": "scoring_deferred"
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "scoring_not_in_this_round"
+          },
+          "output_tokens": {
+            "value": null,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\config.json",
+              "locator": "scoring_deferred"
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "scoring_not_in_this_round"
+          }
+        }
+      },
+      "record_gaps": [
+        "missing score records or bound review/summary references"
+      ],
+      "nine_section_coverage": {
+        "运行身份": {
+          "status": "reported_not_verified",
+          "seq": [
+            31,
+            1
+          ]
+        },
+        "任务输入": {
+          "status": "reported_not_verified",
+          "seq": [
+            32
+          ]
+        },
+        "技能发现": {
+          "status": "reported_not_verified",
+          "seq": [
+            158
+          ]
+        },
+        "技能选择": {
+          "status": "reported_not_verified",
+          "seq": [
+            34
+          ]
+        },
+        "技能加载": {
+          "status": "reported_not_verified",
+          "seq": [
+            34
+          ]
+        },
+        "配套资源": {
+          "status": "reported_not_verified",
+          "seq": [
+            167
+          ]
+        },
+        "业务执行": {
+          "status": "reported_not_verified",
+          "seq": [
+            168
+          ]
+        },
+        "成果与验收": {
+          "status": "reported_not_verified",
+          "seq": [
+            35
+          ]
+        },
+        "用量": {
+          "status": "reported_not_verified",
+          "seq": [
+            37
+          ]
+        }
+      },
+      "quality_comparison_eligible": false,
+      "efficiency_comparison_eligible": false,
+      "comparison_note": "Record validation does not approve semantic scores or verify experimental controls."
+    },
+    {
+      "task_id": "ZK-018",
+      "criterion_scores": {},
+      "partial_credit_as_reported": null,
+      "strict_completion_as_reported": null,
+      "checkpoint_status": "unknown",
+      "elapsed_seconds": 145.382,
+      "input_tokens": 497668,
+      "output_tokens": 9619,
+      "metrics": {
+        "execution": {
+          "elapsed_seconds": {
+            "value": 145.382,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-018\\run_record.json",
+              "locator": "elapsed_seconds"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "input_tokens": {
+            "value": 497668,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-018\\logs\\native-execution\\sessions\\2026-11-30T09-11-57-918Z_zk-018-20261130-163753-ff5bcad6.usage\\metrics.json",
+              "locator": "input_tokens"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "output_tokens": {
+            "value": 9619,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-018\\logs\\native-execution\\sessions\\2026-11-30T09-11-57-918Z_zk-018-20261130-163753-ff5bcad6.usage\\metrics.json",
+              "locator": "output_tokens"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "cache_read_tokens": {
+            "value": 289664,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-018\\logs\\native-execution\\sessions\\2026-11-30T09-11-57-918Z_zk-018-20261130-163753-ff5bcad6.usage\\metrics.json",
+              "locator": "cache_read_tokens"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          }
+        },
+        "evaluation": {
+          "elapsed_seconds": {
+            "value": null,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\config.json",
+              "locator": "scoring_deferred"
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "scoring_not_in_this_round"
+          },
+          "input_tokens": {
+            "value": null,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\config.json",
+              "locator": "scoring_deferred"
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "scoring_not_in_this_round"
+          },
+          "output_tokens": {
+            "value": null,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\config.json",
+              "locator": "scoring_deferred"
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "scoring_not_in_this_round"
+          }
+        }
+      },
+      "record_gaps": [
+        "missing score records or bound review/summary references"
+      ],
+      "nine_section_coverage": {
+        "运行身份": {
+          "status": "reported_not_verified",
+          "seq": [
+            38,
+            1
+          ]
+        },
+        "任务输入": {
+          "status": "reported_not_verified",
+          "seq": [
+            39
+          ]
+        },
+        "技能发现": {
+          "status": "reported_not_verified",
+          "seq": [
+            158
+          ]
+        },
+        "技能选择": {
+          "status": "reported_not_verified",
+          "seq": [
+            41
+          ]
+        },
+        "技能加载": {
+          "status": "reported_not_verified",
+          "seq": [
+            41
+          ]
+        },
+        "配套资源": {
+          "status": "reported_not_verified",
+          "seq": [
+            169
+          ]
+        },
+        "业务执行": {
+          "status": "reported_not_verified",
+          "seq": [
+            170
+          ]
+        },
+        "成果与验收": {
+          "status": "reported_not_verified",
+          "seq": [
+            42
+          ]
+        },
+        "用量": {
+          "status": "reported_not_verified",
+          "seq": [
+            44
+          ]
+        }
+      },
+      "quality_comparison_eligible": false,
+      "efficiency_comparison_eligible": false,
+      "comparison_note": "Record validation does not approve semantic scores or verify experimental controls."
+    },
+    {
+      "task_id": "ZK-019",
+      "criterion_scores": {},
+      "partial_credit_as_reported": null,
+      "strict_completion_as_reported": null,
+      "checkpoint_status": "unknown",
+      "elapsed_seconds": 104.469,
+      "input_tokens": 125347,
+      "output_tokens": 6121,
+      "metrics": {
+        "execution": {
+          "elapsed_seconds": {
+            "value": 104.469,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-019\\run_record.json",
+              "locator": "elapsed_seconds"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "input_tokens": {
+            "value": 125347,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-019\\logs\\native-execution\\sessions\\2026-11-30T09-14-23-892Z_zk-019-20261130-163753-ff5bcad6.usage\\metrics.json",
+              "locator": "input_tokens"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "output_tokens": {
+            "value": 6121,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-019\\logs\\native-execution\\sessions\\2026-11-30T09-14-23-892Z_zk-019-20261130-163753-ff5bcad6.usage\\metrics.json",
+              "locator": "output_tokens"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "cache_read_tokens": {
+            "value": 89216,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-019\\logs\\native-execution\\sessions\\2026-11-30T09-14-23-892Z_zk-019-20261130-163753-ff5bcad6.usage\\metrics.json",
+              "locator": "cache_read_tokens"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          }
+        },
+        "evaluation": {
+          "elapsed_seconds": {
+            "value": null,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\config.json",
+              "locator": "scoring_deferred"
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "scoring_not_in_this_round"
+          },
+          "input_tokens": {
+            "value": null,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\config.json",
+              "locator": "scoring_deferred"
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "scoring_not_in_this_round"
+          },
+          "output_tokens": {
+            "value": null,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\config.json",
+              "locator": "scoring_deferred"
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "scoring_not_in_this_round"
+          }
+        }
+      },
+      "record_gaps": [
+        "missing score records or bound review/summary references"
+      ],
+      "nine_section_coverage": {
+        "运行身份": {
+          "status": "reported_not_verified",
+          "seq": [
+            45,
+            1
+          ]
+        },
+        "任务输入": {
+          "status": "reported_not_verified",
+          "seq": [
+            46
+          ]
+        },
+        "技能发现": {
+          "status": "reported_not_verified",
+          "seq": [
+            158
+          ]
+        },
+        "技能选择": {
+          "status": "reported_not_verified",
+          "seq": [
+            48
+          ]
+        },
+        "技能加载": {
+          "status": "reported_not_verified",
+          "seq": [
+            48
+          ]
+        },
+        "配套资源": {
+          "status": "reported_not_verified",
+          "seq": [
+            171
+          ]
+        },
+        "业务执行": {
+          "status": "reported_not_verified",
+          "seq": [
+            172
+          ]
+        },
+        "成果与验收": {
+          "status": "reported_not_verified",
+          "seq": [
+            49
+          ]
+        },
+        "用量": {
+          "status": "reported_not_verified",
+          "seq": [
+            51
+          ]
+        }
+      },
+      "quality_comparison_eligible": false,
+      "efficiency_comparison_eligible": false,
+      "comparison_note": "Record validation does not approve semantic scores or verify experimental controls."
+    },
+    {
+      "task_id": "ZK-020",
+      "criterion_scores": {},
+      "partial_credit_as_reported": null,
+      "strict_completion_as_reported": null,
+      "checkpoint_status": "unknown",
+      "elapsed_seconds": 340.011,
+      "input_tokens": 721903,
+      "output_tokens": 11118,
+      "metrics": {
+        "execution": {
+          "elapsed_seconds": {
+            "value": 340.011,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-020\\run_record.json",
+              "locator": "elapsed_seconds"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "input_tokens": {
+            "value": 721903,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-020\\logs\\native-execution\\sessions\\2026-11-30T09-16-08-927Z_zk-020-20261130-163753-ff5bcad6.usage\\metrics.json",
+              "locator": "input_tokens"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "output_tokens": {
+            "value": 11118,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-020\\logs\\native-execution\\sessions\\2026-11-30T09-16-08-927Z_zk-020-20261130-163753-ff5bcad6.usage\\metrics.json",
+              "locator": "output_tokens"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "cache_read_tokens": {
+            "value": 449280,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-020\\logs\\native-execution\\sessions\\2026-11-30T09-16-08-927Z_zk-020-20261130-163753-ff5bcad6.usage\\metrics.json",
+              "locator": "cache_read_tokens"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          }
+        },
+        "evaluation": {
+          "elapsed_seconds": {
+            "value": null,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\config.json",
+              "locator": "scoring_deferred"
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "scoring_not_in_this_round"
+          },
+          "input_tokens": {
+            "value": null,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\config.json",
+              "locator": "scoring_deferred"
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "scoring_not_in_this_round"
+          },
+          "output_tokens": {
+            "value": null,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\config.json",
+              "locator": "scoring_deferred"
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "scoring_not_in_this_round"
+          }
+        }
+      },
+      "record_gaps": [
+        "missing score records or bound review/summary references"
+      ],
+      "nine_section_coverage": {
+        "运行身份": {
+          "status": "reported_not_verified",
+          "seq": [
+            52,
+            1
+          ]
+        },
+        "任务输入": {
+          "status": "reported_not_verified",
+          "seq": [
+            53
+          ]
+        },
+        "技能发现": {
+          "status": "reported_not_verified",
+          "seq": [
+            158
+          ]
+        },
+        "技能选择": {
+          "status": "reported_not_verified",
+          "seq": [
+            55
+          ]
+        },
+        "技能加载": {
+          "status": "reported_not_verified",
+          "seq": [
+            55
+          ]
+        },
+        "配套资源": {
+          "status": "reported_not_verified",
+          "seq": [
+            173
+          ]
+        },
+        "业务执行": {
+          "status": "reported_not_verified",
+          "seq": [
+            174
+          ]
+        },
+        "成果与验收": {
+          "status": "reported_not_verified",
+          "seq": [
+            56
+          ]
+        },
+        "用量": {
+          "status": "reported_not_verified",
+          "seq": [
+            58
+          ]
+        }
+      },
+      "quality_comparison_eligible": false,
+      "efficiency_comparison_eligible": false,
+      "comparison_note": "Record validation does not approve semantic scores or verify experimental controls."
+    },
+    {
+      "task_id": "ZK-021",
+      "criterion_scores": {},
+      "partial_credit_as_reported": null,
+      "strict_completion_as_reported": null,
+      "checkpoint_status": "unknown",
+      "elapsed_seconds": 100.884,
+      "input_tokens": 109839,
+      "output_tokens": 6170,
+      "metrics": {
+        "execution": {
+          "elapsed_seconds": {
+            "value": 100.884,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-021\\run_record.json",
+              "locator": "elapsed_seconds"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "input_tokens": {
+            "value": 109839,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-021\\logs\\native-execution\\sessions\\2026-11-30T09-21-49-521Z_zk-021-20261130-163753-ff5bcad6.usage\\metrics.json",
+              "locator": "input_tokens"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "output_tokens": {
+            "value": 6170,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-021\\logs\\native-execution\\sessions\\2026-11-30T09-21-49-521Z_zk-021-20261130-163753-ff5bcad6.usage\\metrics.json",
+              "locator": "output_tokens"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "cache_read_tokens": {
+            "value": 89344,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-021\\logs\\native-execution\\sessions\\2026-11-30T09-21-49-521Z_zk-021-20261130-163753-ff5bcad6.usage\\metrics.json",
+              "locator": "cache_read_tokens"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          }
+        },
+        "evaluation": {
+          "elapsed_seconds": {
+            "value": null,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\config.json",
+              "locator": "scoring_deferred"
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "scoring_not_in_this_round"
+          },
+          "input_tokens": {
+            "value": null,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\config.json",
+              "locator": "scoring_deferred"
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "scoring_not_in_this_round"
+          },
+          "output_tokens": {
+            "value": null,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\config.json",
+              "locator": "scoring_deferred"
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "scoring_not_in_this_round"
+          }
+        }
+      },
+      "record_gaps": [
+        "missing score records or bound review/summary references"
+      ],
+      "nine_section_coverage": {
+        "运行身份": {
+          "status": "reported_not_verified",
+          "seq": [
+            59,
+            1
+          ]
+        },
+        "任务输入": {
+          "status": "reported_not_verified",
+          "seq": [
+            60
+          ]
+        },
+        "技能发现": {
+          "status": "reported_not_verified",
+          "seq": [
+            158
+          ]
+        },
+        "技能选择": {
+          "status": "reported_not_verified",
+          "seq": [
+            62
+          ]
+        },
+        "技能加载": {
+          "status": "reported_not_verified",
+          "seq": [
+            62
+          ]
+        },
+        "配套资源": {
+          "status": "reported_not_verified",
+          "seq": [
+            175
+          ]
+        },
+        "业务执行": {
+          "status": "reported_not_verified",
+          "seq": [
+            176
+          ]
+        },
+        "成果与验收": {
+          "status": "reported_not_verified",
+          "seq": [
+            63
+          ]
+        },
+        "用量": {
+          "status": "reported_not_verified",
+          "seq": [
+            65
+          ]
+        }
+      },
+      "quality_comparison_eligible": false,
+      "efficiency_comparison_eligible": false,
+      "comparison_note": "Record validation does not approve semantic scores or verify experimental controls."
+    },
+    {
+      "task_id": "ZK-022",
+      "criterion_scores": {},
+      "partial_credit_as_reported": null,
+      "strict_completion_as_reported": null,
+      "checkpoint_status": "unknown",
+      "elapsed_seconds": 199.647,
+      "input_tokens": 211020,
+      "output_tokens": 7151,
+      "metrics": {
+        "execution": {
+          "elapsed_seconds": {
+            "value": 199.647,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-022\\run_record.json",
+              "locator": "elapsed_seconds"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "input_tokens": {
+            "value": 211020,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-022\\logs\\native-execution\\sessions\\2026-11-30T09-23-30-983Z_zk-022-20261130-163753-ff5bcad6.usage\\metrics.json",
+              "locator": "input_tokens"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "output_tokens": {
+            "value": 7151,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-022\\logs\\native-execution\\sessions\\2026-11-30T09-23-30-983Z_zk-022-20261130-163753-ff5bcad6.usage\\metrics.json",
+              "locator": "output_tokens"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "cache_read_tokens": {
+            "value": 105856,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-022\\logs\\native-execution\\sessions\\2026-11-30T09-23-30-983Z_zk-022-20261130-163753-ff5bcad6.usage\\metrics.json",
+              "locator": "cache_read_tokens"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          }
+        },
+        "evaluation": {
+          "elapsed_seconds": {
+            "value": null,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\config.json",
+              "locator": "scoring_deferred"
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "scoring_not_in_this_round"
+          },
+          "input_tokens": {
+            "value": null,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\config.json",
+              "locator": "scoring_deferred"
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "scoring_not_in_this_round"
+          },
+          "output_tokens": {
+            "value": null,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\config.json",
+              "locator": "scoring_deferred"
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "scoring_not_in_this_round"
+          }
+        }
+      },
+      "record_gaps": [
+        "missing score records or bound review/summary references"
+      ],
+      "nine_section_coverage": {
+        "运行身份": {
+          "status": "reported_not_verified",
+          "seq": [
+            66,
+            1
+          ]
+        },
+        "任务输入": {
+          "status": "reported_not_verified",
+          "seq": [
+            67
+          ]
+        },
+        "技能发现": {
+          "status": "reported_not_verified",
+          "seq": [
+            158
+          ]
+        },
+        "技能选择": {
+          "status": "reported_not_verified",
+          "seq": [
+            69
+          ]
+        },
+        "技能加载": {
+          "status": "reported_not_verified",
+          "seq": [
+            69
+          ]
+        },
+        "配套资源": {
+          "status": "reported_not_verified",
+          "seq": [
+            177
+          ]
+        },
+        "业务执行": {
+          "status": "reported_not_verified",
+          "seq": [
+            178
+          ]
+        },
+        "成果与验收": {
+          "status": "reported_not_verified",
+          "seq": [
+            70
+          ]
+        },
+        "用量": {
+          "status": "reported_not_verified",
+          "seq": [
+            72
+          ]
+        }
+      },
+      "quality_comparison_eligible": false,
+      "efficiency_comparison_eligible": false,
+      "comparison_note": "Record validation does not approve semantic scores or verify experimental controls."
+    },
+    {
+      "task_id": "ZK-023",
+      "criterion_scores": {},
+      "partial_credit_as_reported": null,
+      "strict_completion_as_reported": null,
+      "checkpoint_status": "unknown",
+      "elapsed_seconds": 89.927,
+      "input_tokens": 89572,
+      "output_tokens": 5531,
+      "metrics": {
+        "execution": {
+          "elapsed_seconds": {
+            "value": 89.927,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-023\\run_record.json",
+              "locator": "elapsed_seconds"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "input_tokens": {
+            "value": 89572,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-023\\logs\\native-execution\\sessions\\2026-11-30T09-26-51-277Z_zk-023-20261130-163753-ff5bcad6.usage\\metrics.json",
+              "locator": "input_tokens"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "output_tokens": {
+            "value": 5531,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-023\\logs\\native-execution\\sessions\\2026-11-30T09-26-51-277Z_zk-023-20261130-163753-ff5bcad6.usage\\metrics.json",
+              "locator": "output_tokens"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "cache_read_tokens": {
+            "value": 60288,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-023\\logs\\native-execution\\sessions\\2026-11-30T09-26-51-277Z_zk-023-20261130-163753-ff5bcad6.usage\\metrics.json",
+              "locator": "cache_read_tokens"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          }
+        },
+        "evaluation": {
+          "elapsed_seconds": {
+            "value": null,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\config.json",
+              "locator": "scoring_deferred"
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "scoring_not_in_this_round"
+          },
+          "input_tokens": {
+            "value": null,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\config.json",
+              "locator": "scoring_deferred"
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "scoring_not_in_this_round"
+          },
+          "output_tokens": {
+            "value": null,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\config.json",
+              "locator": "scoring_deferred"
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "scoring_not_in_this_round"
+          }
+        }
+      },
+      "record_gaps": [
+        "missing score records or bound review/summary references"
+      ],
+      "nine_section_coverage": {
+        "运行身份": {
+          "status": "reported_not_verified",
+          "seq": [
+            73,
+            1
+          ]
+        },
+        "任务输入": {
+          "status": "reported_not_verified",
+          "seq": [
+            74
+          ]
+        },
+        "技能发现": {
+          "status": "reported_not_verified",
+          "seq": [
+            158
+          ]
+        },
+        "技能选择": {
+          "status": "reported_not_verified",
+          "seq": [
+            76
+          ]
+        },
+        "技能加载": {
+          "status": "reported_not_verified",
+          "seq": [
+            76
+          ]
+        },
+        "配套资源": {
+          "status": "reported_not_verified",
+          "seq": [
+            179
+          ]
+        },
+        "业务执行": {
+          "status": "reported_not_verified",
+          "seq": [
+            180
+          ]
+        },
+        "成果与验收": {
+          "status": "reported_not_verified",
+          "seq": [
+            77
+          ]
+        },
+        "用量": {
+          "status": "reported_not_verified",
+          "seq": [
+            79
+          ]
+        }
+      },
+      "quality_comparison_eligible": false,
+      "efficiency_comparison_eligible": false,
+      "comparison_note": "Record validation does not approve semantic scores or verify experimental controls."
+    },
+    {
+      "task_id": "ZK-025",
+      "criterion_scores": {},
+      "partial_credit_as_reported": null,
+      "strict_completion_as_reported": null,
+      "checkpoint_status": "unknown",
+      "elapsed_seconds": 108.779,
+      "input_tokens": 125333,
+      "output_tokens": 5895,
+      "metrics": {
+        "execution": {
+          "elapsed_seconds": {
+            "value": 108.779,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-025\\run_record.json",
+              "locator": "elapsed_seconds"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "input_tokens": {
+            "value": 125333,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-025\\logs\\native-execution\\sessions\\2026-11-30T09-28-21-786Z_zk-025-20261130-163753-ff5bcad6.usage\\metrics.json",
+              "locator": "input_tokens"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "output_tokens": {
+            "value": 5895,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-025\\logs\\native-execution\\sessions\\2026-11-30T09-28-21-786Z_zk-025-20261130-163753-ff5bcad6.usage\\metrics.json",
+              "locator": "output_tokens"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "cache_read_tokens": {
+            "value": 46336,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-025\\logs\\native-execution\\sessions\\2026-11-30T09-28-21-786Z_zk-025-20261130-163753-ff5bcad6.usage\\metrics.json",
+              "locator": "cache_read_tokens"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          }
+        },
+        "evaluation": {
+          "elapsed_seconds": {
+            "value": null,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\config.json",
+              "locator": "scoring_deferred"
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "scoring_not_in_this_round"
+          },
+          "input_tokens": {
+            "value": null,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\config.json",
+              "locator": "scoring_deferred"
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "scoring_not_in_this_round"
+          },
+          "output_tokens": {
+            "value": null,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\config.json",
+              "locator": "scoring_deferred"
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "scoring_not_in_this_round"
+          }
+        }
+      },
+      "record_gaps": [
+        "missing score records or bound review/summary references"
+      ],
+      "nine_section_coverage": {
+        "运行身份": {
+          "status": "reported_not_verified",
+          "seq": [
+            80,
+            1
+          ]
+        },
+        "任务输入": {
+          "status": "reported_not_verified",
+          "seq": [
+            81
+          ]
+        },
+        "技能发现": {
+          "status": "reported_not_verified",
+          "seq": [
+            158
+          ]
+        },
+        "技能选择": {
+          "status": "reported_not_verified",
+          "seq": [
+            83
+          ]
+        },
+        "技能加载": {
+          "status": "reported_not_verified",
+          "seq": [
+            83
+          ]
+        },
+        "配套资源": {
+          "status": "reported_not_verified",
+          "seq": [
+            181
+          ]
+        },
+        "业务执行": {
+          "status": "reported_not_verified",
+          "seq": [
+            182
+          ]
+        },
+        "成果与验收": {
+          "status": "reported_not_verified",
+          "seq": [
+            84
+          ]
+        },
+        "用量": {
+          "status": "reported_not_verified",
+          "seq": [
+            86
+          ]
+        }
+      },
+      "quality_comparison_eligible": false,
+      "efficiency_comparison_eligible": false,
+      "comparison_note": "Record validation does not approve semantic scores or verify experimental controls."
+    },
+    {
+      "task_id": "ZK-026",
+      "criterion_scores": {},
+      "partial_credit_as_reported": null,
+      "strict_completion_as_reported": null,
+      "checkpoint_status": "unknown",
+      "elapsed_seconds": 163.879,
+      "input_tokens": 428514,
+      "output_tokens": 9473,
+      "metrics": {
+        "execution": {
+          "elapsed_seconds": {
+            "value": 163.879,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-026\\run_record.json",
+              "locator": "elapsed_seconds"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "input_tokens": {
+            "value": 428514,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-026\\logs\\native-execution\\sessions\\2026-11-30T09-30-11-158Z_zk-026-20261130-163753-ff5bcad6.usage\\metrics.json",
+              "locator": "input_tokens"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "output_tokens": {
+            "value": 9473,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-026\\logs\\native-execution\\sessions\\2026-11-30T09-30-11-158Z_zk-026-20261130-163753-ff5bcad6.usage\\metrics.json",
+              "locator": "output_tokens"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "cache_read_tokens": {
+            "value": 184064,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-026\\logs\\native-execution\\sessions\\2026-11-30T09-30-11-158Z_zk-026-20261130-163753-ff5bcad6.usage\\metrics.json",
+              "locator": "cache_read_tokens"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          }
+        },
+        "evaluation": {
+          "elapsed_seconds": {
+            "value": null,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\config.json",
+              "locator": "scoring_deferred"
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "scoring_not_in_this_round"
+          },
+          "input_tokens": {
+            "value": null,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\config.json",
+              "locator": "scoring_deferred"
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "scoring_not_in_this_round"
+          },
+          "output_tokens": {
+            "value": null,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\config.json",
+              "locator": "scoring_deferred"
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "scoring_not_in_this_round"
+          }
+        }
+      },
+      "record_gaps": [
+        "missing score records or bound review/summary references"
+      ],
+      "nine_section_coverage": {
+        "运行身份": {
+          "status": "reported_not_verified",
+          "seq": [
+            87,
+            1
+          ]
+        },
+        "任务输入": {
+          "status": "reported_not_verified",
+          "seq": [
+            88
+          ]
+        },
+        "技能发现": {
+          "status": "reported_not_verified",
+          "seq": [
+            158
+          ]
+        },
+        "技能选择": {
+          "status": "reported_not_verified",
+          "seq": [
+            90
+          ]
+        },
+        "技能加载": {
+          "status": "reported_not_verified",
+          "seq": [
+            90
+          ]
+        },
+        "配套资源": {
+          "status": "reported_not_verified",
+          "seq": [
+            183
+          ]
+        },
+        "业务执行": {
+          "status": "reported_not_verified",
+          "seq": [
+            184
+          ]
+        },
+        "成果与验收": {
+          "status": "reported_not_verified",
+          "seq": [
+            91
+          ]
+        },
+        "用量": {
+          "status": "reported_not_verified",
+          "seq": [
+            93
+          ]
+        }
+      },
+      "quality_comparison_eligible": false,
+      "efficiency_comparison_eligible": false,
+      "comparison_note": "Record validation does not approve semantic scores or verify experimental controls."
+    },
+    {
+      "task_id": "ZK-027",
+      "criterion_scores": {},
+      "partial_credit_as_reported": null,
+      "strict_completion_as_reported": null,
+      "checkpoint_status": "unknown",
+      "elapsed_seconds": 160.293,
+      "input_tokens": 274007,
+      "output_tokens": 8397,
+      "metrics": {
+        "execution": {
+          "elapsed_seconds": {
+            "value": 160.293,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-027\\run_record.json",
+              "locator": "elapsed_seconds"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "input_tokens": {
+            "value": 274007,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-027\\logs\\native-execution\\sessions\\2026-11-30T09-32-55-714Z_zk-027-20261130-163753-ff5bcad6.usage\\metrics.json",
+              "locator": "input_tokens"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "output_tokens": {
+            "value": 8397,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-027\\logs\\native-execution\\sessions\\2026-11-30T09-32-55-714Z_zk-027-20261130-163753-ff5bcad6.usage\\metrics.json",
+              "locator": "output_tokens"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "cache_read_tokens": {
+            "value": 121600,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-027\\logs\\native-execution\\sessions\\2026-11-30T09-32-55-714Z_zk-027-20261130-163753-ff5bcad6.usage\\metrics.json",
+              "locator": "cache_read_tokens"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          }
+        },
+        "evaluation": {
+          "elapsed_seconds": {
+            "value": null,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\config.json",
+              "locator": "scoring_deferred"
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "scoring_not_in_this_round"
+          },
+          "input_tokens": {
+            "value": null,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\config.json",
+              "locator": "scoring_deferred"
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "scoring_not_in_this_round"
+          },
+          "output_tokens": {
+            "value": null,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\config.json",
+              "locator": "scoring_deferred"
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "scoring_not_in_this_round"
+          }
+        }
+      },
+      "record_gaps": [
+        "missing score records or bound review/summary references"
+      ],
+      "nine_section_coverage": {
+        "运行身份": {
+          "status": "reported_not_verified",
+          "seq": [
+            94,
+            1
+          ]
+        },
+        "任务输入": {
+          "status": "reported_not_verified",
+          "seq": [
+            95
+          ]
+        },
+        "技能发现": {
+          "status": "reported_not_verified",
+          "seq": [
+            158
+          ]
+        },
+        "技能选择": {
+          "status": "reported_not_verified",
+          "seq": [
+            97
+          ]
+        },
+        "技能加载": {
+          "status": "reported_not_verified",
+          "seq": [
+            97
+          ]
+        },
+        "配套资源": {
+          "status": "reported_not_verified",
+          "seq": [
+            185
+          ]
+        },
+        "业务执行": {
+          "status": "reported_not_verified",
+          "seq": [
+            186
+          ]
+        },
+        "成果与验收": {
+          "status": "reported_not_verified",
+          "seq": [
+            98
+          ]
+        },
+        "用量": {
+          "status": "reported_not_verified",
+          "seq": [
+            100
+          ]
+        }
+      },
+      "quality_comparison_eligible": false,
+      "efficiency_comparison_eligible": false,
+      "comparison_note": "Record validation does not approve semantic scores or verify experimental controls."
+    },
+    {
+      "task_id": "ZK-028",
+      "criterion_scores": {},
+      "partial_credit_as_reported": null,
+      "strict_completion_as_reported": null,
+      "checkpoint_status": "unknown",
+      "elapsed_seconds": 601.536,
+      "input_tokens": 978712,
+      "output_tokens": 16938,
+      "metrics": {
+        "execution": {
+          "elapsed_seconds": {
+            "value": 601.536,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-028\\run_record.json",
+              "locator": "elapsed_seconds"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "input_tokens": {
+            "value": 978712,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-028\\logs\\native-execution\\sessions\\2026-11-30T09-35-36-760Z_zk-028-20261130-163753-ff5bcad6.usage\\metrics.json",
+              "locator": "input_tokens"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "output_tokens": {
+            "value": 16938,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-028\\logs\\native-execution\\sessions\\2026-11-30T09-35-36-760Z_zk-028-20261130-163753-ff5bcad6.usage\\metrics.json",
+              "locator": "output_tokens"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "cache_read_tokens": {
+            "value": 575232,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-028\\logs\\native-execution\\sessions\\2026-11-30T09-35-36-760Z_zk-028-20261130-163753-ff5bcad6.usage\\metrics.json",
+              "locator": "cache_read_tokens"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          }
+        },
+        "evaluation": {
+          "elapsed_seconds": {
+            "value": null,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\config.json",
+              "locator": "scoring_deferred"
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "scoring_not_in_this_round"
+          },
+          "input_tokens": {
+            "value": null,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\config.json",
+              "locator": "scoring_deferred"
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "scoring_not_in_this_round"
+          },
+          "output_tokens": {
+            "value": null,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\config.json",
+              "locator": "scoring_deferred"
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "scoring_not_in_this_round"
+          }
+        }
+      },
+      "record_gaps": [
+        "missing score records or bound review/summary references"
+      ],
+      "nine_section_coverage": {
+        "运行身份": {
+          "status": "reported_not_verified",
+          "seq": [
+            101,
+            1
+          ]
+        },
+        "任务输入": {
+          "status": "reported_not_verified",
+          "seq": [
+            102
+          ]
+        },
+        "技能发现": {
+          "status": "reported_not_verified",
+          "seq": [
+            158
+          ]
+        },
+        "技能选择": {
+          "status": "reported_not_verified",
+          "seq": [
+            104
+          ]
+        },
+        "技能加载": {
+          "status": "reported_not_verified",
+          "seq": [
+            104
+          ]
+        },
+        "配套资源": {
+          "status": "reported_not_verified",
+          "seq": [
+            187
+          ]
+        },
+        "业务执行": {
+          "status": "reported_not_verified",
+          "seq": [
+            188
+          ]
+        },
+        "成果与验收": {
+          "status": "reported_not_verified",
+          "seq": [
+            105
+          ]
+        },
+        "用量": {
+          "status": "reported_not_verified",
+          "seq": [
+            107
+          ]
+        }
+      },
+      "quality_comparison_eligible": false,
+      "efficiency_comparison_eligible": false,
+      "comparison_note": "Record validation does not approve semantic scores or verify experimental controls."
+    },
+    {
+      "task_id": "ZK-030",
+      "criterion_scores": {},
+      "partial_credit_as_reported": null,
+      "strict_completion_as_reported": null,
+      "checkpoint_status": "unknown",
+      "elapsed_seconds": 74.471,
+      "input_tokens": 78363,
+      "output_tokens": 4723,
+      "metrics": {
+        "execution": {
+          "elapsed_seconds": {
+            "value": 74.471,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-030\\run_record.json",
+              "locator": "elapsed_seconds"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "input_tokens": {
+            "value": 78363,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-030\\logs\\native-execution\\sessions\\2026-11-30T09-45-38-909Z_zk-030-20261130-163753-ff5bcad6.usage\\metrics.json",
+              "locator": "input_tokens"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "output_tokens": {
+            "value": 4723,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-030\\logs\\native-execution\\sessions\\2026-11-30T09-45-38-909Z_zk-030-20261130-163753-ff5bcad6.usage\\metrics.json",
+              "locator": "output_tokens"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "cache_read_tokens": {
+            "value": 60544,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-030\\logs\\native-execution\\sessions\\2026-11-30T09-45-38-909Z_zk-030-20261130-163753-ff5bcad6.usage\\metrics.json",
+              "locator": "cache_read_tokens"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          }
+        },
+        "evaluation": {
+          "elapsed_seconds": {
+            "value": null,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\config.json",
+              "locator": "scoring_deferred"
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "scoring_not_in_this_round"
+          },
+          "input_tokens": {
+            "value": null,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\config.json",
+              "locator": "scoring_deferred"
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "scoring_not_in_this_round"
+          },
+          "output_tokens": {
+            "value": null,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\config.json",
+              "locator": "scoring_deferred"
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "scoring_not_in_this_round"
+          }
+        }
+      },
+      "record_gaps": [
+        "missing score records or bound review/summary references"
+      ],
+      "nine_section_coverage": {
+        "运行身份": {
+          "status": "reported_not_verified",
+          "seq": [
+            108,
+            1
+          ]
+        },
+        "任务输入": {
+          "status": "reported_not_verified",
+          "seq": [
+            109
+          ]
+        },
+        "技能发现": {
+          "status": "reported_not_verified",
+          "seq": [
+            158
+          ]
+        },
+        "技能选择": {
+          "status": "reported_not_verified",
+          "seq": [
+            111
+          ]
+        },
+        "技能加载": {
+          "status": "reported_not_verified",
+          "seq": [
+            111
+          ]
+        },
+        "配套资源": {
+          "status": "reported_not_verified",
+          "seq": [
+            189
+          ]
+        },
+        "业务执行": {
+          "status": "reported_not_verified",
+          "seq": [
+            190
+          ]
+        },
+        "成果与验收": {
+          "status": "reported_not_verified",
+          "seq": [
+            112
+          ]
+        },
+        "用量": {
+          "status": "reported_not_verified",
+          "seq": [
+            114
+          ]
+        }
+      },
+      "quality_comparison_eligible": false,
+      "efficiency_comparison_eligible": false,
+      "comparison_note": "Record validation does not approve semantic scores or verify experimental controls."
+    },
+    {
+      "task_id": "ZK-031",
+      "criterion_scores": {},
+      "partial_credit_as_reported": null,
+      "strict_completion_as_reported": null,
+      "checkpoint_status": "unknown",
+      "elapsed_seconds": 145.882,
+      "input_tokens": 165454,
+      "output_tokens": 5915,
+      "metrics": {
+        "execution": {
+          "elapsed_seconds": {
+            "value": 145.882,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-031\\run_record.json",
+              "locator": "elapsed_seconds"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "input_tokens": {
+            "value": 165454,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-031\\logs\\native-execution\\sessions\\2026-11-30T09-46-53-978Z_zk-031-20261130-163753-ff5bcad6.usage\\metrics.json",
+              "locator": "input_tokens"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "output_tokens": {
+            "value": 5915,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-031\\logs\\native-execution\\sessions\\2026-11-30T09-46-53-978Z_zk-031-20261130-163753-ff5bcad6.usage\\metrics.json",
+              "locator": "output_tokens"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "cache_read_tokens": {
+            "value": 97408,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-031\\logs\\native-execution\\sessions\\2026-11-30T09-46-53-978Z_zk-031-20261130-163753-ff5bcad6.usage\\metrics.json",
+              "locator": "cache_read_tokens"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          }
+        },
+        "evaluation": {
+          "elapsed_seconds": {
+            "value": null,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\config.json",
+              "locator": "scoring_deferred"
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "scoring_not_in_this_round"
+          },
+          "input_tokens": {
+            "value": null,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\config.json",
+              "locator": "scoring_deferred"
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "scoring_not_in_this_round"
+          },
+          "output_tokens": {
+            "value": null,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\config.json",
+              "locator": "scoring_deferred"
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "scoring_not_in_this_round"
+          }
+        }
+      },
+      "record_gaps": [
+        "missing score records or bound review/summary references"
+      ],
+      "nine_section_coverage": {
+        "运行身份": {
+          "status": "reported_not_verified",
+          "seq": [
+            115,
+            1
+          ]
+        },
+        "任务输入": {
+          "status": "reported_not_verified",
+          "seq": [
+            116
+          ]
+        },
+        "技能发现": {
+          "status": "reported_not_verified",
+          "seq": [
+            158
+          ]
+        },
+        "技能选择": {
+          "status": "reported_not_verified",
+          "seq": [
+            118
+          ]
+        },
+        "技能加载": {
+          "status": "reported_not_verified",
+          "seq": [
+            118
+          ]
+        },
+        "配套资源": {
+          "status": "reported_not_verified",
+          "seq": [
+            191
+          ]
+        },
+        "业务执行": {
+          "status": "reported_not_verified",
+          "seq": [
+            192
+          ]
+        },
+        "成果与验收": {
+          "status": "reported_not_verified",
+          "seq": [
+            119
+          ]
+        },
+        "用量": {
+          "status": "reported_not_verified",
+          "seq": [
+            121
+          ]
+        }
+      },
+      "quality_comparison_eligible": false,
+      "efficiency_comparison_eligible": false,
+      "comparison_note": "Record validation does not approve semantic scores or verify experimental controls."
+    },
+    {
+      "task_id": "ZK-032",
+      "criterion_scores": {},
+      "partial_credit_as_reported": null,
+      "strict_completion_as_reported": null,
+      "checkpoint_status": "unknown",
+      "elapsed_seconds": 151.389,
+      "input_tokens": 328841,
+      "output_tokens": 8760,
+      "metrics": {
+        "execution": {
+          "elapsed_seconds": {
+            "value": 151.389,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-032\\run_record.json",
+              "locator": "elapsed_seconds"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "input_tokens": {
+            "value": 328841,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-032\\logs\\native-execution\\sessions\\2026-11-30T09-49-20-524Z_zk-032-20261130-163753-ff5bcad6.usage\\metrics.json",
+              "locator": "input_tokens"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "output_tokens": {
+            "value": 8760,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-032\\logs\\native-execution\\sessions\\2026-11-30T09-49-20-524Z_zk-032-20261130-163753-ff5bcad6.usage\\metrics.json",
+              "locator": "output_tokens"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "cache_read_tokens": {
+            "value": 161024,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-032\\logs\\native-execution\\sessions\\2026-11-30T09-49-20-524Z_zk-032-20261130-163753-ff5bcad6.usage\\metrics.json",
+              "locator": "cache_read_tokens"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          }
+        },
+        "evaluation": {
+          "elapsed_seconds": {
+            "value": null,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\config.json",
+              "locator": "scoring_deferred"
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "scoring_not_in_this_round"
+          },
+          "input_tokens": {
+            "value": null,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\config.json",
+              "locator": "scoring_deferred"
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "scoring_not_in_this_round"
+          },
+          "output_tokens": {
+            "value": null,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\config.json",
+              "locator": "scoring_deferred"
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "scoring_not_in_this_round"
+          }
+        }
+      },
+      "record_gaps": [
+        "missing score records or bound review/summary references"
+      ],
+      "nine_section_coverage": {
+        "运行身份": {
+          "status": "reported_not_verified",
+          "seq": [
+            122,
+            1
+          ]
+        },
+        "任务输入": {
+          "status": "reported_not_verified",
+          "seq": [
+            123
+          ]
+        },
+        "技能发现": {
+          "status": "reported_not_verified",
+          "seq": [
+            158
+          ]
+        },
+        "技能选择": {
+          "status": "reported_not_verified",
+          "seq": [
+            125
+          ]
+        },
+        "技能加载": {
+          "status": "reported_not_verified",
+          "seq": [
+            125
+          ]
+        },
+        "配套资源": {
+          "status": "reported_not_verified",
+          "seq": [
+            193
+          ]
+        },
+        "业务执行": {
+          "status": "reported_not_verified",
+          "seq": [
+            194
+          ]
+        },
+        "成果与验收": {
+          "status": "reported_not_verified",
+          "seq": [
+            126
+          ]
+        },
+        "用量": {
+          "status": "reported_not_verified",
+          "seq": [
+            128
+          ]
+        }
+      },
+      "quality_comparison_eligible": false,
+      "efficiency_comparison_eligible": false,
+      "comparison_note": "Record validation does not approve semantic scores or verify experimental controls."
+    },
+    {
+      "task_id": "ZK-033",
+      "criterion_scores": {},
+      "partial_credit_as_reported": null,
+      "strict_completion_as_reported": null,
+      "checkpoint_status": "unknown",
+      "elapsed_seconds": 225.892,
+      "input_tokens": 643869,
+      "output_tokens": 13922,
+      "metrics": {
+        "execution": {
+          "elapsed_seconds": {
+            "value": 225.892,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-033\\run_record.json",
+              "locator": "elapsed_seconds"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "input_tokens": {
+            "value": 643869,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-033\\logs\\native-execution\\sessions\\2026-11-30T09-51-52-572Z_zk-033-20261130-163753-ff5bcad6.usage\\metrics.json",
+              "locator": "input_tokens"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "output_tokens": {
+            "value": 13922,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-033\\logs\\native-execution\\sessions\\2026-11-30T09-51-52-572Z_zk-033-20261130-163753-ff5bcad6.usage\\metrics.json",
+              "locator": "output_tokens"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "cache_read_tokens": {
+            "value": 484736,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-033\\logs\\native-execution\\sessions\\2026-11-30T09-51-52-572Z_zk-033-20261130-163753-ff5bcad6.usage\\metrics.json",
+              "locator": "cache_read_tokens"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          }
+        },
+        "evaluation": {
+          "elapsed_seconds": {
+            "value": null,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\config.json",
+              "locator": "scoring_deferred"
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "scoring_not_in_this_round"
+          },
+          "input_tokens": {
+            "value": null,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\config.json",
+              "locator": "scoring_deferred"
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "scoring_not_in_this_round"
+          },
+          "output_tokens": {
+            "value": null,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\config.json",
+              "locator": "scoring_deferred"
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "scoring_not_in_this_round"
+          }
+        }
+      },
+      "record_gaps": [
+        "missing score records or bound review/summary references"
+      ],
+      "nine_section_coverage": {
+        "运行身份": {
+          "status": "reported_not_verified",
+          "seq": [
+            129,
+            1
+          ]
+        },
+        "任务输入": {
+          "status": "reported_not_verified",
+          "seq": [
+            130
+          ]
+        },
+        "技能发现": {
+          "status": "reported_not_verified",
+          "seq": [
+            158
+          ]
+        },
+        "技能选择": {
+          "status": "reported_not_verified",
+          "seq": [
+            132
+          ]
+        },
+        "技能加载": {
+          "status": "reported_not_verified",
+          "seq": [
+            132
+          ]
+        },
+        "配套资源": {
+          "status": "reported_not_verified",
+          "seq": [
+            195
+          ]
+        },
+        "业务执行": {
+          "status": "reported_not_verified",
+          "seq": [
+            196
+          ]
+        },
+        "成果与验收": {
+          "status": "reported_not_verified",
+          "seq": [
+            133
+          ]
+        },
+        "用量": {
+          "status": "reported_not_verified",
+          "seq": [
+            135
+          ]
+        }
+      },
+      "quality_comparison_eligible": false,
+      "efficiency_comparison_eligible": false,
+      "comparison_note": "Record validation does not approve semantic scores or verify experimental controls."
+    },
+    {
+      "task_id": "ZK-034",
+      "criterion_scores": {},
+      "partial_credit_as_reported": null,
+      "strict_completion_as_reported": null,
+      "checkpoint_status": "unknown",
+      "elapsed_seconds": 195.798,
+      "input_tokens": 433997,
+      "output_tokens": 10495,
+      "metrics": {
+        "execution": {
+          "elapsed_seconds": {
+            "value": 195.798,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-034\\run_record.json",
+              "locator": "elapsed_seconds"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "input_tokens": {
+            "value": 433997,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-034\\logs\\native-execution\\sessions\\2026-11-30T09-55-39-096Z_zk-034-20261130-163753-ff5bcad6.usage\\metrics.json",
+              "locator": "input_tokens"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "output_tokens": {
+            "value": 10495,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-034\\logs\\native-execution\\sessions\\2026-11-30T09-55-39-096Z_zk-034-20261130-163753-ff5bcad6.usage\\metrics.json",
+              "locator": "output_tokens"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "cache_read_tokens": {
+            "value": 245504,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-034\\logs\\native-execution\\sessions\\2026-11-30T09-55-39-096Z_zk-034-20261130-163753-ff5bcad6.usage\\metrics.json",
+              "locator": "cache_read_tokens"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          }
+        },
+        "evaluation": {
+          "elapsed_seconds": {
+            "value": null,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\config.json",
+              "locator": "scoring_deferred"
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "scoring_not_in_this_round"
+          },
+          "input_tokens": {
+            "value": null,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\config.json",
+              "locator": "scoring_deferred"
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "scoring_not_in_this_round"
+          },
+          "output_tokens": {
+            "value": null,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\config.json",
+              "locator": "scoring_deferred"
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "scoring_not_in_this_round"
+          }
+        }
+      },
+      "record_gaps": [
+        "missing score records or bound review/summary references"
+      ],
+      "nine_section_coverage": {
+        "运行身份": {
+          "status": "reported_not_verified",
+          "seq": [
+            136,
+            1
+          ]
+        },
+        "任务输入": {
+          "status": "reported_not_verified",
+          "seq": [
+            137
+          ]
+        },
+        "技能发现": {
+          "status": "reported_not_verified",
+          "seq": [
+            158
+          ]
+        },
+        "技能选择": {
+          "status": "reported_not_verified",
+          "seq": [
+            139
+          ]
+        },
+        "技能加载": {
+          "status": "reported_not_verified",
+          "seq": [
+            139
+          ]
+        },
+        "配套资源": {
+          "status": "reported_not_verified",
+          "seq": [
+            197
+          ]
+        },
+        "业务执行": {
+          "status": "reported_not_verified",
+          "seq": [
+            198
+          ]
+        },
+        "成果与验收": {
+          "status": "reported_not_verified",
+          "seq": [
+            140
+          ]
+        },
+        "用量": {
+          "status": "reported_not_verified",
+          "seq": [
+            142
+          ]
+        }
+      },
+      "quality_comparison_eligible": false,
+      "efficiency_comparison_eligible": false,
+      "comparison_note": "Record validation does not approve semantic scores or verify experimental controls."
+    },
+    {
+      "task_id": "ZK-035",
+      "criterion_scores": {},
+      "partial_credit_as_reported": null,
+      "strict_completion_as_reported": null,
+      "checkpoint_status": "unknown",
+      "elapsed_seconds": 403.077,
+      "input_tokens": 737219,
+      "output_tokens": 12667,
+      "metrics": {
+        "execution": {
+          "elapsed_seconds": {
+            "value": 403.077,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-035\\run_record.json",
+              "locator": "elapsed_seconds"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "input_tokens": {
+            "value": 737219,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-035\\logs\\native-execution\\sessions\\2026-11-30T09-58-55-676Z_zk-035-20261130-163753-ff5bcad6.usage\\metrics.json",
+              "locator": "input_tokens"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "output_tokens": {
+            "value": 12667,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-035\\logs\\native-execution\\sessions\\2026-11-30T09-58-55-676Z_zk-035-20261130-163753-ff5bcad6.usage\\metrics.json",
+              "locator": "output_tokens"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "cache_read_tokens": {
+            "value": 430208,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-035\\logs\\native-execution\\sessions\\2026-11-30T09-58-55-676Z_zk-035-20261130-163753-ff5bcad6.usage\\metrics.json",
+              "locator": "cache_read_tokens"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          }
+        },
+        "evaluation": {
+          "elapsed_seconds": {
+            "value": null,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\config.json",
+              "locator": "scoring_deferred"
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "scoring_not_in_this_round"
+          },
+          "input_tokens": {
+            "value": null,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\config.json",
+              "locator": "scoring_deferred"
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "scoring_not_in_this_round"
+          },
+          "output_tokens": {
+            "value": null,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\config.json",
+              "locator": "scoring_deferred"
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "scoring_not_in_this_round"
+          }
+        }
+      },
+      "record_gaps": [
+        "missing score records or bound review/summary references"
+      ],
+      "nine_section_coverage": {
+        "运行身份": {
+          "status": "reported_not_verified",
+          "seq": [
+            143,
+            1
+          ]
+        },
+        "任务输入": {
+          "status": "reported_not_verified",
+          "seq": [
+            144
+          ]
+        },
+        "技能发现": {
+          "status": "reported_not_verified",
+          "seq": [
+            158
+          ]
+        },
+        "技能选择": {
+          "status": "reported_not_verified",
+          "seq": [
+            146
+          ]
+        },
+        "技能加载": {
+          "status": "reported_not_verified",
+          "seq": [
+            146
+          ]
+        },
+        "配套资源": {
+          "status": "reported_not_verified",
+          "seq": [
+            199
+          ]
+        },
+        "业务执行": {
+          "status": "reported_not_verified",
+          "seq": [
+            200
+          ]
+        },
+        "成果与验收": {
+          "status": "reported_not_verified",
+          "seq": [
+            147
+          ]
+        },
+        "用量": {
+          "status": "reported_not_verified",
+          "seq": [
+            149
+          ]
+        }
+      },
+      "quality_comparison_eligible": false,
+      "efficiency_comparison_eligible": false,
+      "comparison_note": "Record validation does not approve semantic scores or verify experimental controls."
+    },
+    {
+      "task_id": "ZK-036",
+      "criterion_scores": {},
+      "partial_credit_as_reported": null,
+      "strict_completion_as_reported": null,
+      "checkpoint_status": "unknown",
+      "elapsed_seconds": 145.861,
+      "input_tokens": 278857,
+      "output_tokens": 8022,
+      "metrics": {
+        "execution": {
+          "elapsed_seconds": {
+            "value": 145.861,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-036\\run_record.json",
+              "locator": "elapsed_seconds"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "input_tokens": {
+            "value": 278857,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-036\\logs\\native-execution\\sessions\\2026-11-30T10-05-39-366Z_zk-036-20261130-163753-ff5bcad6.usage\\metrics.json",
+              "locator": "input_tokens"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "output_tokens": {
+            "value": 8022,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-036\\logs\\native-execution\\sessions\\2026-11-30T10-05-39-366Z_zk-036-20261130-163753-ff5bcad6.usage\\metrics.json",
+              "locator": "output_tokens"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "cache_read_tokens": {
+            "value": 121856,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\ZK-036\\logs\\native-execution\\sessions\\2026-11-30T10-05-39-366Z_zk-036-20261130-163753-ff5bcad6.usage\\metrics.json",
+              "locator": "cache_read_tokens"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          }
+        },
+        "evaluation": {
+          "elapsed_seconds": {
+            "value": null,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\config.json",
+              "locator": "scoring_deferred"
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "scoring_not_in_this_round"
+          },
+          "input_tokens": {
+            "value": null,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\config.json",
+              "locator": "scoring_deferred"
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "scoring_not_in_this_round"
+          },
+          "output_tokens": {
+            "value": null,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261130-163753-ff5bcad6\\config.json",
+              "locator": "scoring_deferred"
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "scoring_not_in_this_round"
+          }
+        }
+      },
+      "record_gaps": [
+        "missing score records or bound review/summary references"
+      ],
+      "nine_section_coverage": {
+        "运行身份": {
+          "status": "reported_not_verified",
+          "seq": [
+            150,
+            1
+          ]
+        },
+        "任务输入": {
+          "status": "reported_not_verified",
+          "seq": [
+            151
+          ]
+        },
+        "技能发现": {
+          "status": "reported_not_verified",
+          "seq": [
+            158
+          ]
+        },
+        "技能选择": {
+          "status": "reported_not_verified",
+          "seq": [
+            153
+          ]
+        },
+        "技能加载": {
+          "status": "reported_not_verified",
+          "seq": [
+            153
+          ]
+        },
+        "配套资源": {
+          "status": "reported_not_verified",
+          "seq": [
+            201
+          ]
+        },
+        "业务执行": {
+          "status": "reported_not_verified",
+          "seq": [
+            202
+          ]
+        },
+        "成果与验收": {
+          "status": "reported_not_verified",
+          "seq": [
+            154
+          ]
+        },
+        "用量": {
+          "status": "reported_not_verified",
+          "seq": [
+            156
+          ]
+        }
+      },
+      "quality_comparison_eligible": false,
+      "efficiency_comparison_eligible": false,
+      "comparison_note": "Record validation does not approve semantic scores or verify experimental controls."
+    }
+  ],
+  "native_trace_completeness_verified": false,
+  "semantic_validation": "not_performed",
+  "note": "Coverage is event presence only, not proof of content completeness or source truth. Missing token values with reasons are valid records."
+}

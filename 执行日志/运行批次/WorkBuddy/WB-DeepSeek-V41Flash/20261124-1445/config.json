@@ -1,0 +1,73 @@
+{
+  "run_id": "20261124-1445",
+  "config_id": "WB-DeepSeek-V41Flash",
+  "agent_name": "WorkBuddy",
+  "agent_label_note": "config_id 为本轮新模型新建标签；界面型号与生效模型ID分别列出来源，不以标签代替实测值",
+  "host": {
+    "app": "WorkBuddy Desktop",
+    "version": "5.11.3",
+    "build": "ecace0f7028166695994300182295329b8b95449",
+    "version_source": {
+      "path": "C:\\Users\\Admin\\.workbuddy\\last-launch.json",
+      "field": "version/build",
+      "note": "宿主启动记录，非界面截图"
+    },
+    "os": "win32",
+    "session_id": "2db986ce-5585-40b6-ae26-2817d12a6f9e",
+    "session_id_source": "env CODEBUDDY_SESSION_ID + 原生 JSONL 首行 sessionId 双重核对",
+    "native_session_file": "C:\\Users\\Admin\\.workbuddy\\projects\\c-Users-Admin-WorkBuddy-2026-11-24-14-40-17\\2db986ce-5585-40b6-ae26-2817d12a6f9e.jsonl"
+  },
+  "model": {
+    "selected_model_ui": "DeepSeek-V4.1-Flash",
+    "selected_model_ui_source": {
+      "kind": "host_session_banner",
+      "detail": "会话所载模型标识 DeepSeek-V4.1-Flash；未另附界面截图，界面控件文字未单独取证",
+      "confidence": "host_reported"
+    },
+    "request_model_id": "deepseek-v4.1-flash",
+    "request_model_id_source": {
+      "path": "native.session.jsonl",
+      "locator": "providerData.requestModelId / providerData.model",
+      "observed_example": "line 6 assistant message: model=deepseek-v4.1-flash, requestModelName=DeepSeek-V4.1-Flash"
+    },
+    "effective_model": "deepseek-v4.1-flash",
+    "effective_model_source": {
+      "path": "native.session.jsonl",
+      "locator": "providerData.model（宿主回报实际模型）",
+      "note": "与请求ID一致；未独立核对服务端账单"
+    },
+    "thinking_setting": null,
+    "thinking_setting_missing_reason": "会话原生记录未暴露思考档位字段；本会话存在 reasoning 事件（说明有推理输出），但具体档位（如 off/low/medium/high）无法从已核实字段取得，未猜测",
+    "reasoning_events_present": true
+  },
+  "tools": {
+    "exposed": [
+      "Bash", "PowerShell", "Read", "ViewImage", "Write", "Edit", "Glob", "Grep",
+      "TaskCreate/TaskGet/TaskUpdate/TaskList", "WebFetch", "WebSearch", "Skill",
+      "Agent", "show_widget", "present_files", "AskUserQuestion", "automation_update",
+      "DeferExecuteTool/ToolSearch", "mcp__* 连接器工具"
+    ],
+    "permission_mode": "default（工具调用按权限规则放行；无 bypass 声明）",
+    "network": "WebFetch/WebSearch 可用；本轮未用于业务材料获取",
+    "budget": "30分钟/100次工具调用（按统一测试指令第5条，含技能、读取、工具、重试与日志）；宿主未强制中断，由执行者自控",
+    "budget_enforced_by_host": false
+  },
+  "skills": {
+    "visible_scope": "user-level C:\\Users\\Admin\\.workbuddy\\skills + builtin workbuddy-builtin",
+    "visible_count_approx": 100,
+    "version_known": false,
+    "version_missing_reason": "宿主 Skill 工具目录未暴露每个技能版本号与包哈希",
+    "loaded_in_this_task": [],
+    "loaded_note": "本轮 ZK-004 未调用任何 Skill 工具；未加载即未将技能正文注入请求。是否有技能被宿主隐式注入无法从已有记录判定"
+  },
+  "task_selection": ["ZK-004"],
+  "task_versions": {
+    "business_task": "0.2.7",
+    "rubric_ZK-004": "0.2.7",
+    "log_protocol": "run-log-3"
+  },
+  "execution_root": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash\\20261124-1445",
+  "dedicated_session_declared": true,
+  "context_isolation_verified": false,
+  "note": "本轮为新模型新配置新建根目录，未沿用任何旧续测目录，旧模型结果未改动"
+}

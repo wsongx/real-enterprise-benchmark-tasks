@@ -1,0 +1,58 @@
+{
+  "config_id": "WB-DeepSeek-V4.1-Flash",
+  "run_id": "20261124-1441",
+  "agent_name": "WorkBuddy",
+  "task_id": "ZK-005",
+  "phase": "execution",
+  "task_version": "0.2.7",
+  "rubric_version": "0.2.7-eval.1",
+  "run_log_format": "run-log-3",
+  "is_new_config": true,
+  "supersedes_note": "旧配置 WB-Hunyuan(实测 hy4)、WB-DeepSeek(20261123-115529) 的结果均保留在各自目录，本轮不续用其 run 根、不覆盖其 run.log",
+  "model": {
+    "ui_selected_model": null,
+    "ui_selected_note": "用户在工作台界面选择模型；界面型号未写入原生会话记录，未推断",
+    "host_reported_model_id": "deepseek-v4.1-flash",
+    "host_reported_model_id_source": "本会话原生 JSONL 中宿主记录的 model 字段（只读解析，未改写）",
+    "requested_model_id": null,
+    "provider": null,
+    "thinking_level": null,
+    "thinking_level_note": "思考强度/档位未出现在原生记录，按未知处理，不猜测",
+    "host_version": null,
+    "context_window_used": null
+  },
+  "session": {
+    "session_id": "869ba2dc-dd42-41ce-af0c-0e21821524fc",
+    "session_id_source": "运行器注入的 CODEBUDDY_SESSION_ID 环境变量，并与原生文件名互相验证",
+    "native_session_file": "C:\\Users\\Admin\\.workbuddy\\projects\\c-Users-Admin-WorkBuddy-2026-11-24-14-40-24\\869ba2dc-dd42-41ce-af0c-0e21821524fc.jsonl",
+    "workspace": "C:\\Users\\Admin\\WorkBuddy\\2026-11-24-14-40-24",
+    "dedicated_session_declared": true,
+    "context_isolation_verified": false,
+    "context_isolation_note": "本会话仅用于 ZK-005 执行阶段；未读其他题材料、旧答案或评分材料。isolated 为运行器声明+操作证据，非技术隔离证明"
+  },
+  "tools": {
+    "shell": "bash (Git Bash) + PowerShell 可用",
+    "ffmpeg": "可用（ffmpeg/ffprobe 9.0.2）用于视频抽帧取证",
+    "python": "可用",
+    "network_external_systems": "未使用；任务禁止外部系统与真实群聊写入",
+    "tool_call_count_observed": null
+  },
+  "skills": {
+    "skills_loaded": [],
+    "skills_used": false,
+    "visibility_note": "宿主向本会话暴露了可用 Skill 清单（含办公/表格/文档类技能）；本轮交付物为 .md + .json，未加载任何 Skill",
+    "skill_dirs_checked": false,
+    "provenance_note": "未加载 Skill 仅表示未调用 Skill 工具，不等于技能目录当时不可见；路由选择不可从文件存在性证明"
+  },
+  "budget": {
+    "suggested_minutes": 30,
+    "suggested_tool_calls": 100,
+    "host_enforced": false,
+    "note": "题面标注为评测建议预算，宿主未强制；实际耗时以 mark start/submit 为准"
+  },
+  "boundaries": {
+    "start_mark_before_first_task_read": true,
+    "start_mark_seq": 50,
+    "note": "监控启动与 binding 核实、input 导出均早于 start；task.md/materials 的首次读取发生在 TASK_START 之后"
+  }
+}

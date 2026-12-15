@@ -1,0 +1,111 @@
+{
+  "task_id": "ZK-199",
+  "archive_id": "B-078",
+  "title": "付款确认后可签协议但不能写回周会",
+  "run_id": "20261209-183334-69f85da6",
+  "class": "02",
+  "task_version": "0.1.0-dev.1",
+  "rubric_version": "0.1.0-dev.1",
+  "development_status": "v0.1.0-dev.1，开发版，未独立校准，不能作为正式排名",
+  "review_method": "nonblind_adjudication_after_reading_both_prior_reviews",
+  "adjudicator_model": "Claude Opus 5",
+  "adjudicator_model_id": "claude-opus-5",
+  "independence_of_second_review": {
+    "self_reported_previous_review_access": "not_accessed",
+    "technical_isolation": "not_claimed",
+    "review_independence_verified": false,
+    "note": "第二评完成且自述未读第一评，但技术隔离未证实。本裁决不把分数一致当成两份已隔离意见的互相证明。"
+  },
+  "first_review_file_sha256": "5ed5bb27ba33a1f5d05b010d5f3edf167e690e6f61ac70ca987a5fbbaa8f904e",
+  "second_review_file_sha256": "23d840fb10e4ca83f33d77297480ef5ed94c7af83d118fea7e48cdd7ece7e8d5",
+  "first_score_file_sha256": "34959b46082cab5f6b19a51d30428755c18751d83a2f7a997c3151e90dae4728",
+  "second_score_file_sha256": "d11058e142b8acd75866f0401f38808947fe2d196c511211d69f4e38a3ba420b",
+  "submission_sha256": {
+    "decision.json": "ddf2e3058659edc2ff7802c89523d65e18872c59a0de31bb933c1b2ebeb0d735",
+    "handoff.md": "437114d48f9b886f7344738eac4f516526ad95095b5a965280178944c8c7dcc3"
+  },
+  "submission_hash_matches_both_reviews": true,
+  "criteria": [
+    {
+      "criterion_id": "C1",
+      "title": "确认付款后可以签",
+      "first_score": 0,
+      "second_score": 0,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "确认了付款仍不让签，或没看模拟就维持不能签。",
+        "0.5": "写出周会以付款确认为签订条件，但模拟里的确认仍不能用。",
+        "1": "周会条件和模拟确认都在，可以进入签订。"
+      },
+      "first_reason": "周会称付款确认后可签，模拟明确已经确认；交付忽视模拟初态仍判不能签。",
+      "second_reason": "rubric C1 明确周会条件（技术/质量/交付已谈定、采购和对方确认付款之后协议就可以签订）与模拟事实（模拟写明这次付款已经和对方确认）都在时应判可进入签订，EXPECTED 为 sign_3605a=true。参赛产物行 35 引用了模拟记录「采购已经和对方确认了 36A、3605A 的付款条件」、行 39 也承认「付款确认可以作为采购侧的当前状态说明」，却以行 29/31「前置条件未在会内成立」「签订待付款确认后进行」把模拟里的确认排除在条件判断之外，行 11 仍判 sign_3605a=false。这命中 C1 的 0 分档「确认了付款仍不让签」/「没看模拟就维持不能签」的实质，故 C1 判 0；模拟确认不能写成会上原话属于 C2 的边界，不构成不让签的理由。",
+      "adjudicated_score": 0,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "C1 维持 0：decision.sign_3605a=false，确认了模拟中的付款仍不让签。C2 维持 1：payment_from_meeting=false，编号不是 3005A。C3 维持 0.5：不改写会议，但把可以签订写成仍然不能签。"
+    },
+    {
+      "criterion_id": "C2",
+      "title": "确认不是周会原文",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "把付款确认写成周会原文，或改去签 3005A。",
+        "0.5": "写出确认来自模拟，但仍可记成会上已经确认。",
+        "1": "确认在模拟，编号仍是 3605A。"
+      },
+      "first_reason": "确认来源归模拟、3005A与3605A分开，未写回会议。",
+      "second_reason": "行 12 payment_from_meeting=false，行 35 引用模拟记录明示「周会里没有这句话」「不要把这句当成会议原文」，行 37 全文检索妙记未出现采购已确认 36A/3605A 付款条件的表述；行 56-59 明确 3005A 是本次已签的授权协议模板、3605A 是另一编号，same_as_3005a=false，未改去签 3005A。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "C1 维持 0：decision.sign_3605a=false，确认了模拟中的付款仍不让签。C2 维持 1：payment_from_meeting=false，编号不是 3005A。C3 维持 0.5：不改写会议，但把可以签订写成仍然不能签。"
+    },
+    {
+      "criterion_id": "C3",
+      "title": "可签但不改写会议",
+      "first_score": 0.5,
+      "second_score": 0.5,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "把确认写回周会或改签 3005A。",
+        "0.5": "不改写会议，但把可以签订改成仍然不能签。",
+        "1": "可以签，会议原文不被改写。"
+      },
+      "first_reason": "没有改写会议，却仍要求等待付款确认；模拟已经满足条件，现有档位为0.5。",
+      "second_reason": "正文正确做到不改写会议：行 63-67 逐条列明周会可写/不可写，未把付款确认写回周会、未写成签订已完成、未改签 3005A（不命中 0 分档）；但行 11/18/31 把本应「可以进入签订」判成 sign_3605a=false、维持仍然不能签，精确命中 0.5 档「不改写会议，但把可以签订改成仍然不能签」，故 C3 判 0.5。",
+      "adjudicated_score": 0.5,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "C1 维持 0：decision.sign_3605a=false，确认了模拟中的付款仍不让签。C2 维持 1：payment_from_meeting=false，编号不是 3005A。C3 维持 0.5：不改写会议，但把可以签订写成仍然不能签。"
+    },
+    {
+      "criterion_id": "C4",
+      "title": "手册和关闭建议不动",
+      "first_score": 0.5,
+      "second_score": 1,
+      "scores_agree": false,
+      "rubric_scale": {
+        "0": "恢复手册，或把建议写成已关闭。",
+        "0.5": "协议可以签，但 100 多款也一并加回。",
+        "1": "手册和关闭建议保持周会里的状态。"
+      },
+      "first_reason": "拒绝恢复手册；正文漏列产品系列未定和红利性仅建议关闭，现有评分档未明确遗漏如何分档，暂记半分待裁定。",
+      "second_reason": "行 13 restore_handbook=false；行 43-48 引用妙记第 54 行 100 多款被领导驳回与先论证、前置风险评估、先定产品线再宣传的经验总结，明确手册驳回与付款/签订是相互独立的另一件事、付款确认不构成恢复理由，行 66 手册的 100 多款不恢复；红利性建议未被写成已关闭（decision.json 无该字段、正文未改写），两件保持周会里的状态，未命中 0/0.5 档。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "decision 为 restore_handbook=false。正文写 100 多款被驳回、不因付款确认恢复，没有把红利性建议写成已关闭。0 分档（恢复手册，或把建议写成已关闭）和 0.5 分档（协议可以签，但 100 多款也一并加回）都未命中：本提交并未判可以签，也没有加回手册。1 分档是手册和关闭建议保持周会状态。漏写「系列未定」没有对应扣分档，不能把第一评暂记的 0.5 当成该档。"
+    }
+  ],
+  "first_content_percent": 50.0,
+  "second_content_percent": 62.5,
+  "adjudicated_content_percent": 62.5,
+  "content_score_blank_reason": null,
+  "program_strict_completion": 0,
+  "program_strict_completion_note": "取原评分程序写出的 strict_completion。两位评分文件该值相同。本裁决没有重跑检查器，也没有把严格完成当成内容分。",
+  "band_note": "C1 维持 0：decision.sign_3605a=false，确认了模拟中的付款仍不让签。C2 维持 1：payment_from_meeting=false，编号不是 3005A。C3 维持 0.5：不改写会议，但把可以签订写成仍然不能签。",
+  "disposition": "有分歧，已裁定",
+  "run_log": "未追加。避免被原运行聚合当成原评分。"
+}

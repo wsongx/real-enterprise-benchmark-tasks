@@ -1,0 +1,19 @@
+{
+ "trigger": "监控停止后的后台完成通知引发的核对调用（TaskOutput 读取、summary 读取、事件追加与结构复查）",
+ "phase_after_stop": true,
+ "original_snapshot_preserved": true,
+ "snapshot_ref": {
+  "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183334-69f85da6\\ZK-199\\logs\\native-execution\\monitor_summary.json",
+  "sha256": null
+ },
+ "snapshot_sha256_missing_reason": "未单独取哈希；原文件未修改",
+ "recorded_snapshot_totals": {
+  "input_tokens": 6117014,
+  "output_tokens": 35826,
+  "unique_recorded_usage_calls": 62
+ },
+ "included_in_snapshot": false,
+ "scope": "postprocess_not_task_execution",
+ "missing_reason": "后处理调用发生在监控停止之后，未被原快照覆盖；其用量未单独计量",
+ "note": "后处理开销不计入逐题执行 Token；原快照不覆盖后续全部调用，也不据此推断漏采业务调用"
+}

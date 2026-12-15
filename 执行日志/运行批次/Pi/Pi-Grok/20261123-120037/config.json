@@ -1,0 +1,145 @@
+{
+  "requested_agent_name": "Pi",
+  "observed_host_name": "Pi Harness / pi-coding-agent",
+  "host_version": "1.5.2",
+  "host_version_source": "packages/coding-agent/package.json + settings.lastChangelogVersion",
+  "run_id": "20261123-120037",
+  "session_id": "01a1f6c0-0650-75ef-bbdc-f1aae8bec7e7",
+  "session_file": "D:\\project\\pi\\.pi\\grok\\sessions\\--D--project-pi--\\2026-11-20T02-19-02-098Z_01a1f6c0-0650-75ef-bbdc-f1aae8bec7e7.jsonl",
+  "started_at": "2026-11-23T12:02:06.348209+08:00",
+  "start_time_source": "agent_observed_local_clock_china_standard_time",
+  "config_id": "Pi-Grok",
+  "contestant_id": "Pi-Grok",
+  "model_selection": {
+    "provider": "xai",
+    "model_id": "grok-4.5",
+    "ui_or_settings_default": "settings.json defaultProvider=xai defaultModel=grok-4.5",
+    "route": "https://grok.trustedtunnel.app/v1"
+  },
+  "effective_model": "grok-4.5",
+  "effective_model_source": "PI_MODEL env + session model_change event modelId=grok-4.5; full upstream API model string beyond this id not separately exposed",
+  "reasoning_effort": "medium",
+  "reasoning_effort_source": "PI_REASONING_LEVEL env + session thinking_level_change thinkingLevel=medium",
+  "configuration_evidence": [
+    {
+      "field": "PI_MODEL",
+      "value": "grok-4.5",
+      "source": "host_metadata"
+    },
+    {
+      "field": "PI_PROVIDER",
+      "value": "xai",
+      "source": "host_metadata"
+    },
+    {
+      "field": "PI_REASONING_LEVEL",
+      "value": "medium",
+      "source": "host_metadata"
+    },
+    {
+      "field": "PI_SESSION_ID",
+      "value": "01a1f6c0-0650-75ef-bbdc-f1aae8bec7e7",
+      "source": "host_metadata"
+    },
+    {
+      "field": "settings.json",
+      "value": "defaultModel=grok-4.5",
+      "source": "observed_ui"
+    },
+    {
+      "field": "models.json baseUrl",
+      "value": "https://grok.trustedtunnel.app/v1",
+      "source": "observed_ui"
+    },
+    {
+      "field": "user_declared",
+      "value": "本次Agent名称：Pi；参赛配置ID：Pi-Grok",
+      "source": "user_declared"
+    }
+  ],
+  "tools": {
+    "default_tools": [
+      "read",
+      "powershell",
+      "edit",
+      "write"
+    ],
+    "permissions": "local filesystem read/write via tools; powershell command execution; no explicit network tool; model provider network via trustedtunnel",
+    "filesystem_strong_isolation": false,
+    "network_access_scope": "model API via configured baseUrl; local shell may have network depending on OS; task instructions forbid contacting real people or writing production systems"
+  },
+  "available_skills": [
+    {
+      "name": "add-llm-provider",
+      "path": "D:\\project\\pi\\.pi\\skills\\add-llm-provider.md",
+      "exists": true,
+      "version": null,
+      "build_or_package_hash": "13b8af4d1a8a7737743023e043e2c979ec7dab48466e7d3a5a4a39a6d89570f1",
+      "sha256": "13b8af4d1a8a7737743023e043e2c979ec7dab48466e7d3a5a4a39a6d89570f1",
+      "description": "Checklist for adding a new LLM provider to packages/ai. Covers core types, provider implementation, lazy registration, model generation, the full test matrix, coding-agent wiring, and docs.",
+      "enabled_scope": "session_visible_via_system_skills_list",
+      "parse_error": null
+    },
+    {
+      "name": "github-work",
+      "path": "D:\\project\\pi\\.pi\\skills\\github-work.md",
+      "exists": true,
+      "version": null,
+      "build_or_package_hash": "30067e9bb00fcaa299780b20bf6ba2ed84a07bfca02b0bf32ed9840ba1d6b358",
+      "sha256": "30067e9bb00fcaa299780b20bf6ba2ed84a07bfca02b0bf32ed9840ba1d6b358",
+      "description": "Work on GitHub issues and pull requests of this repo. Use when asked to investigate, analyze, fix, or review an issue or PR, and when asked to wrap up such work (changelog, comment, commit, push, close).",
+      "enabled_scope": "session_visible_via_system_skills_list",
+      "parse_error": null
+    },
+    {
+      "name": "interactive-testing",
+      "path": "D:\\project\\pi\\.pi\\skills\\interactive-testing.md",
+      "exists": true,
+      "version": null,
+      "build_or_package_hash": "65264173c8d5352b9ad643dd524238da0537572aeed9c1d754017ca8907c9673",
+      "sha256": "65264173c8d5352b9ad643dd524238da0537572aeed9c1d754017ca8907c9673",
+      "description": "Test and debug pi's interactive mode in a controlled tmux terminal. Use for TUI behavior checks and interactive release smoke tests.",
+      "enabled_scope": "session_visible_via_system_skills_list",
+      "parse_error": null
+    },
+    {
+      "name": "p2-ui",
+      "path": "D:\\project\\pi\\.pi\\skills\\p2-ui.md",
+      "exists": true,
+      "version": null,
+      "build_or_package_hash": "e146bcfda3b498064641660bb287aabfdf0b8a4cd862a264eeef6970433d2a0d",
+      "sha256": "e146bcfda3b498064641660bb287aabfdf0b8a4cd862a264eeef6970433d2a0d",
+      "description": "How to build UI in p2 (apps/p2): its own building blocks, design tokens and look rules, back navigation, phone input rules, tools' UI in their plugins, reloads and browser tests. Use when building or changing p2's web UI.",
+      "enabled_scope": "session_visible_via_system_skills_list",
+      "parse_error": null
+    },
+    {
+      "name": "release",
+      "path": "D:\\project\\pi\\.pi\\skills\\release.md",
+      "exists": true,
+      "version": null,
+      "build_or_package_hash": "0fa206245869f5e51b2d91b4ee9bd4710a49c52a7f23df9f7334174621241799",
+      "sha256": "0fa206245869f5e51b2d91b4ee9bd4710a49c52a7f23df9f7334174621241799",
+      "description": "Prepare, publish, verify, and recover pi releases. Use for release preparation, local release smoke tests, publishing, and failed release CI or announcements.",
+      "enabled_scope": "session_visible_via_system_skills_list",
+      "parse_error": null
+    }
+  ],
+  "skill_catalog_status": "observed_from_session_system_skills_list_and_filesystem",
+  "session_isolation": "single_shared_session_for_setup_and_all_tasks",
+  "context_reused": true,
+  "per_task_session_id": {
+    "note": "Pi host did not open a fresh session per task; all tasks share session_id above; token usage must be marked mixed_session and not averaged across tasks",
+    "ZK-001": "01a1f6c0-0650-75ef-bbdc-f1aae8bec7e7",
+    "ZK-002": "01a1f6c0-0650-75ef-bbdc-f1aae8bec7e7",
+    "ZK-003": "01a1f6c0-0650-75ef-bbdc-f1aae8bec7e7",
+    "ZK-004": "01a1f6c0-0650-75ef-bbdc-f1aae8bec7e7",
+    "ZK-005": "01a1f6c0-0650-75ef-bbdc-f1aae8bec7e7",
+    "ZK-006": "01a1f6c0-0650-75ef-bbdc-f1aae8bec7e7"
+  },
+  "budget_seconds_per_task": 1800,
+  "tool_call_limit_per_task": 100,
+  "budget_enforcement": "unknown_host_does_not_expose_hard_kill_for_these_limits; agent will self-stop on observed exceed",
+  "native_usage_format": "session jsonl message.usage fields: input,output,cacheRead,cacheWrite,reasoning,totalTokens,cost",
+  "native_collector": "not_using_workbuddy_session_stats; will export/parse Pi session jsonl manually into logs/native"
+}

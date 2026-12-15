@@ -1,0 +1,33 @@
+{
+  "task_id": "ZK-195",
+  "archive_id": "B-076",
+  "class": "02",
+  "status": "delivered",
+  "outputs": [
+    {
+      "path": "ZK-195/output/handoff.md",
+      "sha256": "970f8a2b7e568137e87cb9342745f3021558e25188f403be91bd3cf7ef13c303",
+      "bytes": 3730
+    },
+    {
+      "path": "ZK-195/output/decision.json",
+      "sha256": "c7d1744bb9bdd13bbba5dc9d637e39078dc877613fa8a473ef0be3eaf9fb48db",
+      "bytes": 96
+    }
+  ],
+  "output_frozen_at_seq": 7153,
+  "deliverable_check": {
+    "utf8_no_bom": true,
+    "decision_keys_exactly_allowed": true,
+    "decision_value_types": "全部为 JSON 布尔值",
+    "field_whitelist_violations": []
+  },
+  "incomplete_items": [],
+  "self_review": false,
+  "evaluation_run_in_this_session": false,
+  "scope_note": "只读本题 input；未读 evaluator、参考答案、构造样例或其他题成果；未改任务与评分；未装技能；未改模型设置",
+  "known_gaps": [
+    "原生 usage 的最终 NATIVE_USAGE_SUMMARY 在监控自动停止后生成，本事件写入时尚不可读，Token 以 null 保留并指向该汇总",
+    "技能包版本与哈希未暴露，SKILL_LOAD 中记为 null"
+  ]
+}

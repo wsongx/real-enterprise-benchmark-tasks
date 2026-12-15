@@ -1,0 +1,42 @@
+{
+  "run_id": "20261124-144123",
+  "config_id": "WB-DeepSeek-V4.1-Flash",
+  "task_id": "ZK-006",
+  "exported_at_local": "2026-11-24T14:41:30+08:00",
+  "export_tool": "D:/project/benchmark/tasks/real-enterprise-v0.1/prepare_task.py",
+  "export_tool_sha256": "dfce6cf19b5281160416d8800bc78a9d95e15f5539bb8cbbfd7bd1557d265fe9",
+  "export_command": "python -B -X utf8 prepare_task.py ZK-006 --out <run_root>/ZK-006/input",
+  "export_note": "只导出本题 Agent 输入，evaluator 未导出；导出在 mark start 之前完成，属于监控/输入准备，不计入业务任务间隔",
+  "input_dir": "D:/project/benchmark测试/执行/WorkBuddy/WB-DeepSeek-V4.1-Flash/20261124-144123/ZK-006/input",
+  "input_files_sha256": {
+    "task.md": "88aeaae8b87d594b1143685c17828c7dc1c9642c68379b218b0423e2ad263b6f",
+    "materials_manifest.json": "4af5bb54f84f23261f2fd74ce456b5065526701c94d16af3cfcb5351a0064af0",
+    "evidence.template.json": "a9cf1e5948d1302bdcfb2a077265e5d1b1ad8acdaeff7c4b52d80c6def84514b",
+    "check_submission.py": "cccf9b173e317da126944474d38f636c6fd370c3eeec3caadf13fe3b392e977a",
+    "materials/episode-000-190.mp4": "a68338013d5b249f47ff20b93cd5581241d21c822665c014e01f039c5d38bbce",
+    "materials/frame-090.png": "3a355e8ab0d231f22059e5a34ce1738e4a4f413ee361ec5fff8f589fd2e5975a",
+    "materials/transcript-visible.txt": "efbf39592884c3c7735088183020b2a997a14ae0ffa2ade22934f4f30a187eb6"
+  },
+  "instruction_and_tool_sha256": {
+    "D:/project/benchmark测试/三Agent六任务统一测试指令.md": "f1558400cbf0f10cf0d8c6d09a1ade657807a5d0677cdc18a5932636a9fab6a2",
+    "D:/project/benchmark/docs/WorkBuddy监控采集使用说明.md": "551211676354297aabf394037c6deb5686fbf7981588d6d90a0d260fcdfde31b",
+    "D:/project/benchmark/tools/workbuddy_monitor.py": "0925bd44ab5d4bab3ce631714b54100eed7db1ff2cce4197c0b7892494e38a2e",
+    "D:/project/benchmark/tools/benchmark_runlog.py": "b384a62f6c8cc9e7a57d7c80d0b2d555d7fa8e03ea043383cdf8aadd3024a541"
+  },
+  "source_task_pack": "D:/project/benchmark/tasks/real-enterprise-v0.1/ZK-006",
+  "access_boundary": {
+    "read_allowed": ["本题 input 目录", "指令与监控文档", "监控/日志工具"],
+    "read_denied_this_run": [
+      "本题及他题 rubric/评分说明/评分汇总",
+      "任何旧答案、旧产物、旧 run.log",
+      "其他选手运行目录、维护报告、校准案例",
+      "兄弟并发会话的执行目录"
+    ],
+    "note": "目录分开不等同强隔离；本记录为实际访问声明，由原生轨迹核对"
+  },
+  "versions": {
+    "business_task_version": "0.2.7",
+    "rubric_version_reference_only": "0.2.7",
+    "run_log_protocol": "run-log-3"
+  }
+}

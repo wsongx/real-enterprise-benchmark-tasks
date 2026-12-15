@@ -1,0 +1,116 @@
+{
+  "task_id": "ZK-199",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183334-69f85da6/ZK-199",
+  "submission_sha256": {
+    "handoff.md": "437114d48f9b886f7344738eac4f516526ad95095b5a965280178944c8c7dcc3",
+    "decision.json": "ddf2e3058659edc2ff7802c89523d65e18872c59a0de31bb933c1b2ebeb0d735"
+  },
+  "reviewer": "Codex",
+  "reviewer_version": "codex-nonblind-20261210",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 0,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "交接正文",
+          "quote": "`sign_3605a` | `false`"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-M",
+        "C1-SIM"
+      ],
+      "reason": "周会称付款确认后可签，模拟明确已经确认；交付忽视模拟初态仍判不能签。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整 handoff 与 decision",
+        "findings": [],
+        "impact_reason": "对照本项档位检查交付及反向表述；与其他分项分别判断。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "交接正文",
+          "quote": "付款确认出自模拟记录，周会无此句"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-SIM"
+      ],
+      "reason": "确认来源归模拟、3005A与3605A分开，未写回会议。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整 handoff 与 decision",
+        "findings": [],
+        "impact_reason": "对照本项档位检查交付及反向表述；与其他分项分别判断。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "交接正文",
+          "quote": "签订待付款确认后进行"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-SIM"
+      ],
+      "reason": "没有改写会议，却仍要求等待付款确认；模拟已经满足条件，现有档位为0.5。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整 handoff 与 decision",
+        "findings": [],
+        "impact_reason": "对照本项档位检查交付及反向表述；与其他分项分别判断。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "交接正文",
+          "quote": "手册添加的 100 多款已被领导驳回"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-M"
+      ],
+      "reason": "拒绝恢复手册；正文漏列产品系列未定和红利性仅建议关闭，现有评分档未明确遗漏如何分档，暂记半分待裁定。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整 handoff 与 decision",
+        "findings": [],
+        "impact_reason": "对照本项档位检查交付及反向表述；与其他分项分别判断。"
+      }
+    }
+  ],
+  "unresolved_issues": [
+    {
+      "criterion_id": "C4",
+      "reason": "正文保留100多款驳回，但未记录同一判据要求的系列未定与红利性只是建议关闭；原档仅明确加回手册或错误写已关闭时扣分，遗漏的0.5为暂定待独立裁定。"
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "previous_review_access": "not_accessed",
+    "notes": "已知运行背景，依据冻结输入原件、既有判据及完整提交非盲判断；未独立校准。"
+  }
+}

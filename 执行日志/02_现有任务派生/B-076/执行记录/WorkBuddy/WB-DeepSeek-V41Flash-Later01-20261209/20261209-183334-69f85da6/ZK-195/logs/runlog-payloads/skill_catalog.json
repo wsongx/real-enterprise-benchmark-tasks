@@ -1,0 +1,21 @@
+{
+  "observation": "本会话 Skill 工具目录中模型可见的技能清单",
+  "user_level_skills": [
+    "competitive-situation-assessment",
+    "workbuddy-book-to-skill",
+    "workbuddy-ceo-commitments",
+    "workbuddy-meeting-followup",
+    "workbuddy-work-memory",
+    "workflow-data-package-update",
+    "ym-computer-use",
+    "zkhw-enterprise-data"
+  ],
+  "user_level_skill_count": 8,
+  "builtin_and_plugin_skills_present": true,
+  "builtin_and_plugin_note": "同时可见 workbuddy-builtin、find-skills、lark-* 与 lexiang 等内置/插件技能，未逐一枚举",
+  "parse_errors": [],
+  "package_version": null,
+  "package_hash": null,
+  "missing_reason": "目录只暴露名称与描述，未暴露技能包版本与哈希；本次未对技能目录做磁盘哈希计算",
+  "visibility_scope": "模型可见目录，不等于磁盘当时完整清单"
+}

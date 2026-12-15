@@ -1,0 +1,72 @@
+{
+  "run_id": "20261124-144123",
+  "config_id": "WB-DeepSeek-V4.1-Flash",
+  "agent_name": "WorkBuddy",
+  "config_label_note": "config_id 为本轮人为命名，仅用于目录聚合；实际模型以 request_model_id/observed_model 与原生 providerData 为准。同型号今日另有兄弟并发会话各自建立的根（WB-DeepSeek-V41F/20261124-144037 跑ZK-001、WB-DeepSeek-V4.1-Flash/20261124-144039 跑ZK-002），本 run 根只含 ZK-006，不读取也不覆盖其内容。",
+  "created_at_local": "2026-11-24T14:41:00+08:00",
+  "host": {
+    "product": "WorkBuddy",
+    "app_version": "5.11.3",
+    "app_version_source": "CODEBUDDY_CUSTOM_HEADERS=X-Client-Version: 5.11.3（宿主环境变量）",
+    "host_kind": "workbuddy-desktop",
+    "locale": "zh-CN",
+    "session_id": "ddba2d16-6de2-425f-ba7c-9071ff4ff32a",
+    "session_id_source": "CODEBUDDY_SESSION_ID 环境变量；与原生 JSONL 每行 sessionId 一致",
+    "root_conversation_request_id": "01a20c48eab37a2998caddf96b435388",
+    "conversation_request_id_source": "CODEBUDDY_ROOT_REQUEST_ID / CODEBUDDY_CONVERSATION_REQUEST_ID",
+    "native_session_file": "C:/Users/Admin/.workbuddy/projects/c-Users-Admin-WorkBuddy-2026-11-24-14-40-31/ddba2d16-6de2-425f-ba7c-9071ff4ff32a.jsonl",
+    "native_session_file_source": "按 CODEBUDDY_SESSION_ID 在 .workbuddy/projects 下定位并核对行内 sessionId；未按“最新文件”推断",
+    "other_state_dir_present": "本机另有 .workbuddypro 目录，未使用，避免错绑"
+  },
+  "model": {
+    "selected_in_ui": null,
+    "selected_in_ui_source": null,
+    "selected_in_ui_missing_reason": "界面所选型号/思考档未在原生记录中单独暴露，执行上下文无法读取界面控件，不猜测",
+    "request_model_id": "deepseek-v4.1-flash",
+    "request_model_id_source": "原生 JSONL providerData.requestModelId（assistant/function_call 记录一致）；CODEBUDDY_CURRENT_MODEL_ID=deepseek-v4.1-flash 同值",
+    "observed_model": "deepseek-v4.1-flash",
+    "observed_model_name": "DeepSeek-V4.1-Flash",
+    "observed_model_source": "原生 providerData.model",
+    "thinking_strength": null,
+    "thinking_strength_source": null,
+    "thinking_strength_missing_reason": "宿主原生 JSONL 未写入思考档位字段；仅见 reasoning 内容块，不等价于档位设置，保留未知",
+    "routing_changes": null,
+    "user_instruction": "保持当前所选模型与思考设置，未切换模型、未改档位"
+  },
+  "tools": {
+    "permission_mode_note": "沿用会话默认权限；本轮未改权限、未安装技能、未修改题目或评分",
+    "builtin_tools_injected": "见 CODEBUDDY_MCP_CONFIG.builtin_tools（宿主环境变量）",
+    "filesystem_access": "本机读写可用（读 D:/project/benchmark 指令与本题 input，写本轮执行目录）",
+    "network": "internal (CODEBUDDY_INTERNET_ENVIRONMENT=internal)"
+  },
+  "skills": {
+    "user_skill_dirs": [
+      "C:/Users/Admin/.workbuddy/skills/cangjie-skill",
+      "C:/Users/Admin/.workbuddy/skills/kangarooking-skills"
+    ],
+    "project_skill_dir": "C:/Users/Admin/WorkBuddy/2026-11-24-14-40-31/.workbuddy/skills（本轮未见该目录，视为不存在）",
+    "visible_skill_count_note": "会话可见技能含 workbuddy-builtin 插件技能与用户级技能，明细见 SKILL_CATALOG 事件；可见≠已加载，实际加载以原生 Skill 工具调用为准",
+    "installed_during_run": false,
+    "actual_loaded": "按原生记录另记（见 run.log SKILL 相关事件）；未加载任何携带题目答案的技能"
+  },
+  "budget": {
+    "wall_seconds": 1800,
+    "tool_calls": 100,
+    "enforced_by_host": false,
+    "note": "预算为本项目要求，宿主不强制中断；超限保存已有产物并记录未完成项"
+  },
+  "task_scope": {
+    "planned_tasks": ["ZK-006"],
+    "executed_tasks": ["ZK-006"],
+    "note": "按用户指定本轮仅 ZK-006 单题验证；其余五题不在本轮，不读其材料或旧结果"
+  },
+  "task_version": "0.2.7",
+  "rubric_version_reference_only": "0.2.7",
+  "rubric_not_read": "本轮执行不读取任何 rubric/评分材料，也未读取旧答案",
+  "boundaries": {
+    "start_mark": "首次打开 ZK-006 task.md/材料清单/业务材料之前 mark start",
+    "submit_mark": "冻结 ZK-006 output 时 mark submit",
+    "usage_scope_note": "本会话为本题专用会话，但 usage 仍包含指令阅读、监控准备、写日志与最终答复，非剥离采集开销后的纯业务用量"
+  },
+  "scope_of_this_run": "单题采集验证（ZK-006），不覆盖六题"
+}

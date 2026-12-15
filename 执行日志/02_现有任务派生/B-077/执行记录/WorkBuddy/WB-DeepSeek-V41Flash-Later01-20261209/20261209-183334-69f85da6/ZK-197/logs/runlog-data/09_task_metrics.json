@@ -1,0 +1,35 @@
+{
+  "execution": {
+    "elapsed_seconds": {
+      "value": 200.18,
+      "source": {"path": "run.log", "locator": "seq 7285 OUTPUT_SUBMITTED.elapsed_seconds（TASK_START seq 6586 → 冻结提交）"},
+      "scope": "task_execution",
+      "missing_reason": null
+    },
+    "input_tokens": {
+      "value": null,
+      "source": {"path": "logs/native-execution/native.session.jsonl", "locator": "逐次调用 usage 已由监控写入 MODEL_USAGE 事件（seq 6400 起）"},
+      "scope": "task_execution",
+      "missing_reason": "本会话为执行＋归档＋日志共用会话，逐次调用的 input 累计包含准备、监控与日志写入开销，无法在不臆断的前提下切出仅属业务执行的输入 Token；逐次数值已按调用保留，汇总待监控 stop 后写入 NATIVE_USAGE_SUMMARY"
+    },
+    "output_tokens": {
+      "value": null,
+      "source": {"path": "logs/native-execution/native.session.jsonl", "locator": "逐次调用 usage 已由监控写入 MODEL_USAGE 事件"},
+      "scope": "task_execution",
+      "missing_reason": "同上：会话级输出包含准备、日志与最终回复，未剥离；不把混合会话总量填入逐题指标"
+    }
+  },
+  "evaluation": {
+    "elapsed_seconds": {"value": null, "source": null, "scope": "task_evaluation", "missing_reason": "本题未进入评审阶段"},
+    "input_tokens": {"value": null, "source": null, "scope": "task_evaluation", "missing_reason": "本题未进入评审阶段"},
+    "output_tokens": {"value": null, "source": null, "scope": "task_evaluation", "missing_reason": "本题未进入评审阶段"}
+  },
+  "tool_calls_observed": {
+    "value": 31,
+    "source": {"path": "run.log", "locator": "本题 TASK_START 之后、OUTPUT_SUBMITTED 之前的工具调用事件"},
+    "scope": "task_execution",
+    "note": "计数含准备核对、监控启动、抽帧、日志写入等采集开销，非纯业务调用数；以监控 TOOL_RESULT 事件为准，本值为概数"
+  },
+  "measurement_note": "计时范围：首次任务操作（mark start）至产物冻结（mark submit），包含材料读取、录像抽帧、技能加载与日志写入。写入本事件时（提交后、最终回复前）会话级原生快照为 47 条 assistant usage 记录、input 合计 3078761（含 cache_read 3010816）、output 合计 18652，该组数字为**会话级、含准备与日志开销、且不含最终回复**的观察值，不等同纯业务 Token；监控 stop 后生成的 monitor_summary.json / NATIVE_USAGE_SUMMARY 为最终原生摘要。",
+  "cost": {"value": null, "missing_reason": "未取得计费单价"}
+}

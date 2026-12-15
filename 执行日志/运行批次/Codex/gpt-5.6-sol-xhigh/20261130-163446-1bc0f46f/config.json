@@ -1,0 +1,71 @@
+{
+  "format": "benchmark-run-1",
+  "created_at": "2026-11-30T08:34:46.697693+00:00",
+  "run_id": "20261130-163446-1bc0f46f",
+  "agent_name": "Codex",
+  "config_id": "gpt-5.6-sol-xhigh",
+  "conditions": {
+    "host_version": "0.169.0-alpha.11.1",
+    "requested_model_id": "gpt-5.6-sol",
+    "effective_model_id": "gpt-5.6-sol",
+    "thinking_strength": "xhigh",
+    "tools_and_permissions": {
+      "approval_policy": "never",
+      "filesystem_sandbox": "danger-full-access",
+      "filesystem_access": "unrestricted",
+      "network_access": "enabled",
+      "host_source": "vscode"
+    },
+    "skill_policy": "normal_discovery"
+  },
+  "conditions_sha256": "fdf04947ae3a6f08fede7581180b040d67226d769f518f0b6c5749743b7df2d6",
+  "configuration_evidence": {
+    "conditions": {
+      "host_version": "0.169.0-alpha.11.1",
+      "requested_model_id": "gpt-5.6-sol",
+      "effective_model_id": "gpt-5.6-sol",
+      "thinking_strength": "xhigh",
+      "tools_and_permissions": {
+        "approval_policy": "never",
+        "filesystem_sandbox": "danger-full-access",
+        "filesystem_access": "unrestricted",
+        "network_access": "enabled",
+        "host_source": "vscode"
+      },
+      "skill_policy": "normal_discovery"
+    },
+    "unknown_reasons": {},
+    "evidence_refs": [
+      {
+        "path": "C:\\Users\\Admin\\.codex\\sessions\\2026\\11\\30\\rollout-2026-11-30T16-31-50-01a22b94-ef8f-76b0-b292-faf9872ad247.jsonl",
+        "locator": "session_meta and turn_context for turn 01a22b94-f19c-73e2-af5a-0257bcd55bfa",
+        "supports": [
+          "host_version",
+          "requested_model_id",
+          "effective_model_id",
+          "thinking_strength",
+          "approval_policy",
+          "filesystem_sandbox",
+          "host_source"
+        ]
+      },
+      {
+        "source": "current Codex execution environment",
+        "supports": [
+          "filesystem_access",
+          "network_access",
+          "skill_policy"
+        ]
+      }
+    ],
+    "session_id": "01a22b94-ef8f-76b0-b292-faf9872ad247",
+    "turn_id": "01a22b94-f19c-73e2-af5a-0257bcd55bfa",
+    "measurement_note": "This dedicated benchmark turn also includes historical deduplication, monitor setup, run logging, and the final reply; native usage is not a pure read-to-submit business-only measure."
+  },
+  "task_pack": "D:\\project\\benchmark\\tasks\\real-enterprise-v0.3",
+  "catalog_ref": {
+    "path": "D:\\project\\benchmark\\tasks\\real-enterprise-v0.3\\catalog.jsonl",
+    "sha256": "e785043c658866b350b90c3f62b0b31658e826ba577c32079c9d3e9f5f1c23cf"
+  },
+  "evaluation_root": "D:\\project\\benchmark测试\\评测\\Codex\\gpt-5.6-sol-xhigh\\20261130-163446-1bc0f46f"
+}

@@ -1,0 +1,48 @@
+{
+  "schema": "benchmark-source-manifest-1",
+  "run_id": "20261124-123106",
+  "task_id": "ZK-001",
+  "task_version": "0.2.7",
+  "export": {
+    "tool": "D:\\project\\benchmark\\tasks\\real-enterprise-v0.1\\prepare_task.py",
+    "tool_sha256": "dfce6cf19b5281160416d8800bc78a9d95e15f5539bb8cbbfd7bd1557d265fe9",
+    "output_root": "D:\\project\\benchmark测试\\执行\\Codex\\Codex\\20261124-123106\\ZK-001\\input",
+    "file_count": 10,
+    "aggregate_manifest_algorithm": "sha256(UTF-8 join of sorted relative_path=sha256 lines)",
+    "aggregate_manifest_sha256": "3c326b4753b00fbb5a34a87bb8117c3683d6869fe1438572f78befea6e88570e",
+    "exported_before_task_start": true,
+    "contents_exposed_to_agent_before_start": false
+  },
+  "instructions_and_tools": [
+    {
+      "path": "D:\\project\\benchmark\\docs\\Codex监控采集使用说明.md",
+      "sha256": "1ba4365ce38af54240fe10227c938b18a3206cdfbbc70f68a7b704085962d4e9"
+    },
+    {
+      "path": "D:\\project\\benchmark测试\\三Agent六任务统一测试指令.md",
+      "sha256": "f1558400cbf0f10cf0d8c6d09a1ade657807a5d0677cdc18a5932636a9fab6a2"
+    },
+    {
+      "path": "D:\\project\\benchmark\\tasks\\real-enterprise-v0.1\\运行日志格式.md",
+      "sha256": "b482acb87b4820807dd35e4861ea95e8048dfc89495fcd703f73c27fc6878e31"
+    },
+    {
+      "path": "D:\\project\\benchmark\\tools\\codex_monitor.py",
+      "sha256": "cef06316bf36fede5ee5643b79bdfcf59e3f4ae4e41f69d1f15c05c616e5314b"
+    },
+    {
+      "path": "D:\\project\\benchmark\\tools\\codex_session_stats.py",
+      "sha256": "6f3498bed0e807d80faf8198800f4d1760e4f09a669daa5af6330f6a13a8f98d"
+    },
+    {
+      "path": "D:\\project\\benchmark\\tools\\benchmark_runlog.py",
+      "sha256": "b384a62f6c8cc9e7a57d7c80d0b2d555d7fa8e03ea043383cdf8aadd3024a541"
+    }
+  ],
+  "excluded": {
+    "old_answers": true,
+    "old_scores": true,
+    "evaluator_materials": true,
+    "other_task_inputs": true
+  }
+}

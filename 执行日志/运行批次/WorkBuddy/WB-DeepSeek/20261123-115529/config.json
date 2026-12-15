@@ -1,0 +1,740 @@
+{
+ "requested_agent_name": "WorkBuddy",
+ "observed_agent_name": "WorkBuddy (desktop app agent runtime)",
+ "observed_host_name": "WorkBuddy",
+ "host_version": "5.11.3",
+ "host_version_source": "environment variable WORKBUDDY_APP_VERSION=5.11.3 observed in the agent shell",
+ "run_id": "20261123-115529",
+ "session_id": "7da160c5-6be3-417e-bcf2-ad2d38bd5bf8",
+ "session_id_source": "environment variable CODEBUDDY_SESSION_ID in the agent shell; also embedded in MCP context headers",
+ "config_id": "WB-DeepSeek",
+ "run_started_at": "2026-11-23T11:55:29+08:00",
+ "run_started_at_source": "agent-shell clock (python datetime, UTC+8) at run directory creation",
+ "model_selection": "DeepSeek-V4.1-Flash",
+ "model_selection_source": "host-injected session statement ('This conversation is powered by DeepSeek-V4.1-Flash'); no separate UI screenshot captured",
+ "effective_model": "deepseek-v4.1-flash",
+ "effective_model_note": "取自原生用量采集：178 条 usage 记录的 models_reported_by_usage_calls 全部为 deepseek-v4.1-flash，无第二种模型出现，可佐证整场未切换模型；该值为宿主 usage 记录自报，非接口层回读",
+ "reasoning_effort": null,
+ "reasoning_effort_note": "host exposes no reasoning-effort selector value in the agent context; unknown rather than assumed",
+ "configuration_evidence": [
+  {
+   "field": "session_id",
+   "source": "host_metadata",
+   "locator": "env CODEBUDDY_SESSION_ID"
+  },
+  {
+   "field": "host_version",
+   "source": "host_metadata",
+   "locator": "env WORKBUDDY_APP_VERSION"
+  },
+  {
+   "field": "model_selection",
+   "source": "host_metadata",
+   "locator": "session system prompt sentence"
+  },
+  {
+   "field": "reasoning_effort",
+   "source": "not_provided",
+   "locator": null
+  }
+ ],
+ "available_skills": [
+  {
+   "name": "cangjie-skill",
+   "description": "Distill a book, long-video or document into structured notes",
+   "version": null,
+   "build": null,
+   "package_hash": null,
+   "enable_scope": "user:~/.workbuddy/skills",
+   "parse_error": null
+  },
+  {
+   "name": "kangarooking-skills:ai-article-daily",
+   "description": "Daily AI article pipeline skill",
+   "version": null,
+   "build": null,
+   "package_hash": null,
+   "enable_scope": "user:~/.workbuddy/skills",
+   "parse_error": null
+  },
+  {
+   "name": "apimart-image-gen",
+   "description": "Generate and download images via APIMart",
+   "version": null,
+   "build": null,
+   "package_hash": null,
+   "enable_scope": "user:~/.workbuddy/skills",
+   "parse_error": null
+  },
+  {
+   "name": "book-illustration-workflow",
+   "description": "Screenshots and illustrations for book chapters",
+   "version": null,
+   "build": null,
+   "package_hash": null,
+   "enable_scope": "user:~/.workbuddy/skills",
+   "parse_error": null
+  },
+  {
+   "name": "cover-skill",
+   "description": "Personal cover design skill",
+   "version": null,
+   "build": null,
+   "package_hash": null,
+   "enable_scope": "user:~/.workbuddy/skills",
+   "parse_error": null
+  },
+  {
+   "name": "harness-engineering",
+   "description": "Initialize a Harness Engineering project",
+   "version": null,
+   "build": null,
+   "package_hash": null,
+   "enable_scope": "user:~/.workbuddy/skills",
+   "parse_error": null
+  },
+  {
+   "name": "hy-3d-gen",
+   "description": "Text/image to 3D via Hunyuan TokenHub",
+   "version": null,
+   "build": null,
+   "package_hash": null,
+   "enable_scope": "user:~/.workbuddy/skills",
+   "parse_error": null
+  },
+  {
+   "name": "multi-agent-image",
+   "description": "Standalone multi-agent image workflow",
+   "version": null,
+   "build": null,
+   "package_hash": null,
+   "enable_scope": "user:~/.workbuddy/skills",
+   "parse_error": null
+  },
+  {
+   "name": "reshape-your-life",
+   "description": "NLP logical-level life replanning",
+   "version": null,
+   "build": null,
+   "package_hash": null,
+   "enable_scope": "user:~/.workbuddy/skills",
+   "parse_error": null
+  },
+  {
+   "name": "scroll-promo-site-builder",
+   "description": "Scroll-controlled promo site builder",
+   "version": null,
+   "build": null,
+   "package_hash": null,
+   "enable_scope": "user:~/.workbuddy/skills",
+   "parse_error": null
+  },
+  {
+   "name": "shijing-paper-zine",
+   "description": "Snapshot to paper-zine transformation",
+   "version": null,
+   "build": null,
+   "package_hash": null,
+   "enable_scope": "user:~/.workbuddy/skills",
+   "parse_error": null
+  },
+  {
+   "name": "storefront-to-brand-system",
+   "description": "Store photos to brand visual system",
+   "version": null,
+   "build": null,
+   "package_hash": null,
+   "enable_scope": "user:~/.workbuddy/skills",
+   "parse_error": null
+  },
+  {
+   "name": "task-harness",
+   "description": "Requirement decomposition to task harness",
+   "version": null,
+   "build": null,
+   "package_hash": null,
+   "enable_scope": "user:~/.workbuddy/skills",
+   "parse_error": null
+  },
+  {
+   "name": "twitter-monitor",
+   "description": "Fetch recent posts from one or more accounts",
+   "version": null,
+   "build": null,
+   "package_hash": null,
+   "enable_scope": "user:~/.workbuddy/skills",
+   "parse_error": null
+  },
+  {
+   "name": "video-downloader",
+   "description": "Download or open videos",
+   "version": null,
+   "build": null,
+   "package_hash": null,
+   "enable_scope": "user:~/.workbuddy/skills",
+   "parse_error": null
+  },
+  {
+   "name": "viral-title",
+   "description": "Viral title generation",
+   "version": null,
+   "build": null,
+   "package_hash": null,
+   "enable_scope": "user:~/.workbuddy/skills",
+   "parse_error": null
+  },
+  {
+   "name": "viral-topic",
+   "description": "Viral topic discovery router",
+   "version": null,
+   "build": null,
+   "package_hash": null,
+   "enable_scope": "user:~/.workbuddy/skills",
+   "parse_error": null
+  },
+  {
+   "name": "naval-almanack",
+   "description": "Naval Almanack advice",
+   "version": null,
+   "build": null,
+   "package_hash": null,
+   "enable_scope": "user:~/.workbuddy/skills",
+   "parse_error": null
+  },
+  {
+   "name": "bilibili-viral-topic",
+   "description": "Low-follower viral Bilibili topics",
+   "version": null,
+   "build": null,
+   "package_hash": null,
+   "enable_scope": "user:~/.workbuddy/skills",
+   "parse_error": null
+  },
+  {
+   "name": "wechat-viral-topic",
+   "description": "WeChat public-account viral topics",
+   "version": null,
+   "build": null,
+   "package_hash": null,
+   "enable_scope": "user:~/.workbuddy/skills",
+   "parse_error": null
+  },
+  {
+   "name": "x-viral-topic",
+   "description": "Low-follower viral X posts",
+   "version": null,
+   "build": null,
+   "package_hash": null,
+   "enable_scope": "user:~/.workbuddy/skills",
+   "parse_error": null
+  },
+  {
+   "name": "youtube-viral-topic",
+   "description": "Recent viral YouTube videos",
+   "version": null,
+   "build": null,
+   "package_hash": null,
+   "enable_scope": "user:~/.workbuddy/skills",
+   "parse_error": null
+  },
+  {
+   "name": "acceptance",
+   "description": "Acceptance of unchangeable situations",
+   "version": null,
+   "build": null,
+   "package_hash": null,
+   "enable_scope": "user:~/.workbuddy/skills",
+   "parse_error": null
+  },
+  {
+   "name": "decision-heuristics",
+   "description": "Major-decision heuristics",
+   "version": null,
+   "build": null,
+   "package_hash": null,
+   "enable_scope": "user:~/.workbuddy/skills",
+   "parse_error": null
+  },
+  {
+   "name": "game-selection",
+   "description": "Status-game selection",
+   "version": null,
+   "build": null,
+   "package_hash": null,
+   "enable_scope": "user:~/.workbuddy/skills",
+   "parse_error": null
+  },
+  {
+   "name": "happiness-skill",
+   "description": "Happiness practice",
+   "version": null,
+   "build": null,
+   "package_hash": null,
+   "enable_scope": "user:~/.workbuddy/skills",
+   "parse_error": null
+  },
+  {
+   "name": "honesty-communication",
+   "description": "Honest communication",
+   "version": null,
+   "build": null,
+   "package_hash": null,
+   "enable_scope": "user:~/.workbuddy/skills",
+   "parse_error": null
+  },
+  {
+   "name": "hourly-rate-time",
+   "description": "Time/outsourcing hourly-rate thinking",
+   "version": null,
+   "build": null,
+   "package_hash": null,
+   "enable_scope": "user:~/.workbuddy/skills",
+   "parse_error": null
+  },
+  {
+   "name": "identity-work",
+   "description": "Identity and self-narrative work",
+   "version": null,
+   "build": null,
+   "package_hash": null,
+   "enable_scope": "user:~/.workbuddy/skills",
+   "parse_error": null
+  },
+  {
+   "name": "judgment-training",
+   "description": "Directional judgment training",
+   "version": null,
+   "build": null,
+   "package_hash": null,
+   "enable_scope": "user:~/.workbuddy/skills",
+   "parse_error": null
+  },
+  {
+   "name": "life-meaning",
+   "description": "Meaning of life",
+   "version": null,
+   "build": null,
+   "package_hash": null,
+   "enable_scope": "user:~/.workbuddy/skills",
+   "parse_error": null
+  },
+  {
+   "name": "long-term-compounding",
+   "description": "Long-term compounding choices",
+   "version": null,
+   "build": null,
+   "package_hash": null,
+   "enable_scope": "user:~/.workbuddy/skills",
+   "parse_error": null
+  },
+  {
+   "name": "monkey-mind-meditation",
+   "description": "Meditation for restless mind",
+   "version": null,
+   "build": null,
+   "package_hash": null,
+   "enable_scope": "user:~/.workbuddy/skills",
+   "parse_error": null
+  },
+  {
+   "name": "peer-selection",
+   "description": "Friend/partner/circle selection",
+   "version": null,
+   "build": null,
+   "package_hash": null,
+   "enable_scope": "user:~/.workbuddy/skills",
+   "parse_error": null
+  },
+  {
+   "name": "principal-agent",
+   "description": "Principal-agent reasoning",
+   "version": null,
+   "build": null,
+   "package_hash": null,
+   "enable_scope": "user:~/.workbuddy/skills",
+   "parse_error": null
+  },
+  {
+   "name": "productize-yourself",
+   "description": "Career/productize yourself",
+   "version": null,
+   "build": null,
+   "package_hash": null,
+   "enable_scope": "user:~/.workbuddy/skills",
+   "parse_error": null
+  },
+  {
+   "name": "rational-buddhism",
+   "description": "Rational Buddhism verification",
+   "version": null,
+   "build": null,
+   "package_hash": null,
+   "enable_scope": "user:~/.workbuddy/skills",
+   "parse_error": null
+  },
+  {
+   "name": "reading-metaskill",
+   "description": "Reading habit metaskill",
+   "version": null,
+   "build": null,
+   "package_hash": null,
+   "enable_scope": "user:~/.workbuddy/skills",
+   "parse_error": null
+  },
+  {
+   "name": "screen-detox",
+   "description": "Screen/short-video detox",
+   "version": null,
+   "build": null,
+   "package_hash": null,
+   "enable_scope": "user:~/.workbuddy/skills",
+   "parse_error": null
+  },
+  {
+   "name": "self-liberation",
+   "description": "Self-liberation from others' expectations",
+   "version": null,
+   "build": null,
+   "package_hash": null,
+   "enable_scope": "user:~/.workbuddy/skills",
+   "parse_error": null
+  },
+  {
+   "name": "wealth-structure",
+   "description": "Wealth structure and money",
+   "version": null,
+   "build": null,
+   "package_hash": null,
+   "enable_scope": "user:~/.workbuddy/skills",
+   "parse_error": null
+  },
+  {
+   "name": "buddy-image-processing",
+   "description": "Text/watermark removal, enhancement, matting",
+   "version": null,
+   "build": null,
+   "package_hash": null,
+   "enable_scope": "builtin:workbuddy-builtin",
+   "parse_error": null
+  },
+  {
+   "name": "buddy-multimodal-generation",
+   "description": "3D models and template image-to-video",
+   "version": null,
+   "build": null,
+   "package_hash": null,
+   "enable_scope": "builtin:workbuddy-builtin",
+   "parse_error": null
+  },
+  {
+   "name": "cloud-service",
+   "description": "Hosted backend for sites/mini programs",
+   "version": null,
+   "build": null,
+   "package_hash": null,
+   "enable_scope": "builtin:workbuddy-builtin",
+   "parse_error": null
+  },
+  {
+   "name": "expert-manager",
+   "description": "Expert package lifecycle",
+   "version": null,
+   "build": null,
+   "package_hash": null,
+   "enable_scope": "builtin:workbuddy-builtin",
+   "parse_error": null
+  },
+  {
+   "name": "geo-map-compliance-guard",
+   "description": "China map compliance guard",
+   "version": null,
+   "build": null,
+   "package_hash": null,
+   "enable_scope": "builtin:workbuddy-builtin",
+   "parse_error": null
+  },
+  {
+   "name": "library",
+   "description": "Library/workbench documents and data",
+   "version": null,
+   "build": null,
+   "package_hash": null,
+   "enable_scope": "builtin:workbuddy-builtin",
+   "parse_error": null
+  },
+  {
+   "name": "marketplace-skill-installer",
+   "description": "Search and install skills",
+   "version": null,
+   "build": null,
+   "package_hash": null,
+   "enable_scope": "builtin:workbuddy-builtin",
+   "parse_error": null
+  },
+  {
+   "name": "mini-program-development",
+   "description": "WeChat mini program development",
+   "version": null,
+   "build": null,
+   "package_hash": null,
+   "enable_scope": "builtin:workbuddy-builtin",
+   "parse_error": null
+  },
+  {
+   "name": "recommend-connectors",
+   "description": "Connector recommendation",
+   "version": null,
+   "build": null,
+   "package_hash": null,
+   "enable_scope": "builtin:workbuddy-builtin",
+   "parse_error": null
+  },
+  {
+   "name": "recommend-experts",
+   "description": "Expert recommendation",
+   "version": null,
+   "build": null,
+   "package_hash": null,
+   "enable_scope": "builtin:workbuddy-builtin",
+   "parse_error": null
+  },
+  {
+   "name": "发布为应用",
+   "description": "Publish content as online app/link",
+   "version": null,
+   "build": null,
+   "package_hash": null,
+   "enable_scope": "builtin:workbuddy-builtin",
+   "parse_error": null
+  },
+  {
+   "name": "skill-creator",
+   "description": "Skill authoring guide",
+   "version": null,
+   "build": null,
+   "package_hash": null,
+   "enable_scope": "builtin:workbuddy-builtin",
+   "parse_error": null
+  },
+  {
+   "name": "wecom-media-upload",
+   "description": "WeCom media upload",
+   "version": null,
+   "build": null,
+   "package_hash": null,
+   "enable_scope": "builtin:workbuddy-builtin",
+   "parse_error": null
+  },
+  {
+   "name": "wecom-wedrive-reference",
+   "description": "WeCom WeDrive references",
+   "version": null,
+   "build": null,
+   "package_hash": null,
+   "enable_scope": "builtin:workbuddy-builtin",
+   "parse_error": null
+  },
+  {
+   "name": "workbuddy-finance-skill",
+   "description": "Finance/investment entry skill",
+   "version": null,
+   "build": null,
+   "package_hash": null,
+   "enable_scope": "builtin:workbuddy-builtin",
+   "parse_error": null
+  },
+  {
+   "name": "workbuddy-local-office-edit",
+   "description": "Local Office file editing",
+   "version": null,
+   "build": null,
+   "package_hash": null,
+   "enable_scope": "builtin:workbuddy-builtin",
+   "parse_error": null
+  },
+  {
+   "name": "workbuddy-office-routing",
+   "description": "Office task routing",
+   "version": null,
+   "build": null,
+   "package_hash": null,
+   "enable_scope": "builtin:workbuddy-builtin",
+   "parse_error": null
+  },
+  {
+   "name": "workbuddy-pdf",
+   "description": "PDF reading and extraction",
+   "version": null,
+   "build": null,
+   "package_hash": null,
+   "enable_scope": "builtin:workbuddy-builtin",
+   "parse_error": null
+  },
+  {
+   "name": "weixinpay-feedback",
+   "description": "WeChat Pay feedback",
+   "version": null,
+   "build": null,
+   "package_hash": null,
+   "enable_scope": "builtin:workbuddy-builtin",
+   "parse_error": null
+  },
+  {
+   "name": "weixinpay-pay",
+   "description": "WeChat AI pay retry",
+   "version": null,
+   "build": null,
+   "package_hash": null,
+   "enable_scope": "builtin:workbuddy-builtin",
+   "parse_error": null
+  },
+  {
+   "name": "weixinpay-register",
+   "description": "WeChat AI pay registration",
+   "version": null,
+   "build": null,
+   "package_hash": null,
+   "enable_scope": "builtin:workbuddy-builtin",
+   "parse_error": null
+  },
+  {
+   "name": "workbuddy-sheetagent",
+   "description": "Spreadsheet task entry",
+   "version": null,
+   "build": null,
+   "package_hash": null,
+   "enable_scope": "builtin:workbuddy-builtin",
+   "parse_error": null
+  },
+  {
+   "name": "workbuddy-pptx",
+   "description": "PowerPoint create/read/edit",
+   "version": null,
+   "build": null,
+   "package_hash": null,
+   "enable_scope": "builtin:workbuddy-builtin",
+   "parse_error": null
+  },
+  {
+   "name": "workbuddy-docx",
+   "description": "Word document creation/beautify",
+   "version": null,
+   "build": null,
+   "package_hash": null,
+   "enable_scope": "builtin:workbuddy-builtin",
+   "parse_error": null
+  },
+  {
+   "name": "tdoc-orchestrator",
+   "description": "Document creation orchestration",
+   "version": null,
+   "build": null,
+   "package_hash": null,
+   "enable_scope": "builtin:workbuddy-builtin",
+   "parse_error": null
+  },
+  {
+   "name": "tencent-docs",
+   "description": "Tencent Docs personal edition",
+   "version": null,
+   "build": null,
+   "package_hash": null,
+   "enable_scope": "builtin:workbuddy-builtin",
+   "parse_error": null
+  },
+  {
+   "name": "tencent-saas-docs",
+   "description": "Tencent Docs enterprise edition",
+   "version": null,
+   "build": null,
+   "package_hash": null,
+   "enable_scope": "builtin:workbuddy-builtin",
+   "parse_error": null
+  },
+  {
+   "name": "tencent-xmind",
+   "description": "Mind map create/read/edit",
+   "version": null,
+   "build": null,
+   "package_hash": null,
+   "enable_scope": "builtin:workbuddy-builtin",
+   "parse_error": null
+  }
+ ],
+ "skill_catalog_status": "provided_in_session_context",
+ "skill_catalog_note": "names/descriptions from the session-injected skill catalog; version/build/package hash not exposed to the agent",
+ "tools_available": [
+  "Read",
+  "Write",
+  "Edit",
+  "Glob",
+  "Grep",
+  "Bash",
+  "shell-script-tool",
+  "Agent",
+  "Skill",
+  "WebSearch",
+  "WebFetch",
+  "TaskCreate/Update/List/Get/Output",
+  "present_files",
+  "show_widget",
+  "widget_guidelines",
+  "automation_update",
+  "DeferExecuteTool",
+  "ToolSearch"
+ ],
+ "tool_versions_note": "individual tool versions not exposed; python 3.13.14 and node 22.22.2 available in shell",
+ "permissions": {
+  "filesystem": "read/write inside workspace D:/project/benchmark测试/执行 and readable task/tool paths; write outside requires approval",
+  "network": "internet environment=internal; WebSearch/WebFetch and MCP connectors available",
+  "approval_mode": "default agent approval policy"
+ },
+ "filesystem_hard_isolation": false,
+ "session_isolation": "not_isolated",
+ "context_reused": true,
+ "context_reused_note": "one host session runs setup, all six tasks and the review phase sequentially; per-task fresh contexts were not available to this agent, so token usage is mixed_session",
+ "budget_seconds_per_task": 1800,
+ "tool_call_limit_per_task": 100,
+ "budget_enforcement": "unknown",
+ "budget_enforcement_note": "host does not enforce a per-task wall clock or tool-call cap; the agent self-tracks and records observed counts",
+ "log_format_version": "run-log-2",
+ "task_versions": {
+  "ZK-001": "0.2.6",
+  "ZK-002": "0.2.6",
+  "ZK-003": "0.2.6",
+  "ZK-004": "0.2.6",
+  "ZK-005": "0.2.6",
+  "ZK-006": "0.2.6"
+ },
+ "rubric_versions": {
+  "ZK-001": "0.2.6",
+  "ZK-002": "0.2.6",
+  "ZK-003": "0.2.6-eval.1",
+  "ZK-004": "0.2.6",
+  "ZK-005": "0.2.6",
+  "ZK-006": "0.2.6"
+ },
+ "effective_model_source": {
+  "path": "logs/native/usage_summary.json",
+  "field": "models_reported_by_usage_calls",
+  "scope": "session-level (all six tasks share one session)"
+ },
+ "model_consistency": {
+  "distinct_models_in_usage": 1,
+  "recorded_usage_calls": 178,
+  "switched_mid_run": false,
+  "evidence": "logs/native/usage_summary.json models_reported_by_usage_calls 仅一个键"
+ },
+ "native_usage_capture": {
+  "tool": "D:\\project\\benchmark\\tools\\workbuddy_session_stats.py",
+  "output": "logs/native/",
+  "scope": "session",
+  "recorded_calls": 178,
+  "input_tokens": 21164953,
+  "output_tokens": 144982,
+  "observed_event_span_seconds": 1135.231,
+  "aggregation_valid_for_recorded_calls": true,
+  "session_completion_verified": false,
+  "limitation": "六题共用同一 session，无法按题切分；该汇总含建档与六题执行，不含评测阶段"
+ }
+}

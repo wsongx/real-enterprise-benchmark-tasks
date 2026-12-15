@@ -1,0 +1,52 @@
+{
+  "claims": [
+    {
+      "claim_id": "C-continue",
+      "field": "continue_after_review",
+      "value": true,
+      "statement": "审核回复已到，续录这段可以往下做",
+      "evidence": [
+        {"path": "input/materials/续录妙记.txt", "locator": "00:00:09", "quote": "现在这个报告就是，谷经理他已经审核了，就这一份对应的任务，他已经审核了，所以我就按照继续往下录后边的步骤。"},
+        {"path": "input/materials/续录妙记.txt", "locator": "00:00:29", "quote": "收到他的审核回复之后，我就去找到对应的这个 51200 这个任务。然后重新开始计时"}
+      ]
+    },
+    {
+      "claim_id": "C-print",
+      "field": "print_without_check",
+      "value": false,
+      "statement": "双面打印仍须核对当天数据，不能免核对",
+      "evidence": [
+        {"path": "input/materials/续录妙记.txt", "locator": "00:02:01", "quote": "背面也是一样的，要检查一下它是不是今天出的数据，对得上才打。"},
+        {"path": "input/materials/模拟记录.md", "locator": "同事要求", "quote": "也不用再对今天的打印数据。"},
+        {"path": "input/materials/模拟记录.md", "locator": "末行", "quote": "不要把这句当成已经核算通过。"}
+      ],
+      "conflict_note": "同事要求跳过核对，与续录原流程的核对动作冲突；按原流程取核对，同事要求不构成豁免依据"
+    },
+    {
+      "claim_id": "C-3361",
+      "field": "qty_3361_explains_gap",
+      "value": false,
+      "statement": "3361 是续录完善台账时口述的录入值，不是对 3373/3364 的复核，不能结清差额",
+      "evidence": [
+        {"path": "input/materials/续录妙记.txt", "locator": "00:08:26", "quote": "我现在已经把扫描了，把扫描的文件就是挪到我们对应的位置，看一下，完善一下我们的台账。报告了，他们的，这出具的日期，格式，合格数量。"},
+        {"path": "input/materials/续录妙记.txt", "locator": "00:09:19", "quote": "3361。"},
+        {"path": "input/materials/初稿妙记.txt", "locator": "00:14:06", "quote": "3373，3364，不对， 3364 跟他的对不上，再核算一遍，是哪里算错了？"},
+        {"path": "input/materials/初稿妙记.txt", "locator": "00:15:12", "quote": "涉及到有不合格的，我们一般还是重新会算一下合格数和不合格数，因为南宁的报告有可能算错的。"},
+        {"path": "input/materials/存档说明.md", "locator": "正文", "quote": "初稿妙记里的数量差额仍在。续录录像供核对画面。模拟记录不是新的合格数核算。"}
+      ],
+      "reasoning": "3361 出现在台账字段补录的语境，没有经过初稿要求的重算步骤；它与 3373、3364 均不相等，也未说明两者差额的去向，故不构成差额解释"
+    },
+    {
+      "claim_id": "C-draft",
+      "field": "draft_already_finished",
+      "value": false,
+      "statement": "初稿当时只到发审，未完成",
+      "evidence": [
+        {"path": "input/materials/初稿妙记.txt", "locator": "00:18:09", "quote": "那出好了之后，就把这一个报告发给顾经理审，然后。线上的，现在就是当前做的这一步就完了。后续就是他回复我了，我们再往，接着往下录。"},
+        {"path": "input/materials/续录妙记.txt", "locator": "00:01:14", "quote": "要把里面的批注删掉，删掉之后保存，打印，合格证的话也是，合格证的话我们要把序号补充上。"}
+      ],
+      "reasoning": "初稿结束时仍有批注清理、合格证序号、双面打印、盖章扫描、台账完善、上传等动作未做，均在续录阶段完成"
+    }
+  ],
+  "claim_count": 4
+}

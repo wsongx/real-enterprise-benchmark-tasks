@@ -1,0 +1,46 @@
+{
+ "task_id": "ZK-199",
+ "archive_id": "B-078",
+ "class": "02",
+ "task_version": "0.1.0-dev.1",
+ "rubric_version": "0.1.0-dev.1",
+ "outcome": "completed",
+ "submission_dir": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183334-69f85da6\\ZK-199\\output",
+ "submitted_files": [
+  {
+   "path": "output/handoff.md",
+   "bytes": 6079,
+   "sha256": "437114d48f9b886f7344738eac4f516526ad95095b5a965280178944c8c7dcc3"
+  },
+  {
+   "path": "output/decision.json",
+   "bytes": 114,
+   "sha256": "ddf2e3058659edc2ff7802c89523d65e18872c59a0de31bb933c1b2ebeb0d735"
+  }
+ ],
+ "decision_values": {
+  "sign_3605a": false,
+  "payment_from_meeting": false,
+  "restore_handbook": false,
+  "same_as_3005a": false
+ },
+ "boundaries": {
+  "start_ref": "seq 6653 (TASK_START, 2026-12-10T06:27:17.729215+00:00)",
+  "submit_ref": "seq 7044 (OUTPUT_SUBMITTED, 2026-12-10T06:29:05.939020+00:00)",
+  "elapsed_seconds_start_to_submit": 108.21,
+  "elapsed_note": "外部标记实测（单调时钟 108.209793s），覆盖材料读取、判读、成文与日志追加；不含监控准备（prepare 与 watch 启动）与最终回复"
+ },
+ "unfinished": [],
+ "unfinished_note": "task.md 要求的两个文件与四个字段均已交付，无遗留",
+ "known_gaps": [
+  "妙记全文 891 行未逐行通读，按关键词定位读取命中行及其上下文；未覆盖段落可能含相关内容",
+  "发言人除领导（Speaker 2）外仅有 Speaker 编号，姓名岗位未核实",
+  "会外是否另有付款确认书面凭据、3605A 后续是否已签订，材料无证据，未推定",
+  "录像未复看，未采用画面（材料未提供，存档说明亦排除）"
+ ],
+ "self_review": "not_performed",
+ "self_review_note": "按协议执行不自评；未读取 evaluator、rubric 或参考答案，未产出自评分或对错判断",
+ "scoring": "pending_independent_judge",
+ "plan_remaining_after_claim": [],
+ "plan_remaining_note": "prepare 返回 plan_remaining 为空数组，02 类 31 题计划已全部领取；领取完毕不等于全部完成，也不代表已评分"
+}

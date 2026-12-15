@@ -1,0 +1,58 @@
+{
+  "schema": "benchmark-source-manifest-1",
+  "run_id": "20261124-141847",
+  "task_id": "ZK-006",
+  "task_input": {
+    "root": "D:\\project\\benchmark测试\\执行\\Codex\\Codex\\20261124-141847\\ZK-006\\input",
+    "exported_by": "D:\\project\\benchmark\\tasks\\real-enterprise-v0.1\\prepare_task.py",
+    "opened_before_start": false,
+    "files": [
+      {"relative_path":"check_submission.py","size":2953,"sha256":"CCCF9B173E317DA126944474D38F636C6FD370C3EEEC3CAADF13FE3B392E977A"},
+      {"relative_path":"evidence.template.json","size":144,"sha256":"A9CF1E5948D1302BDCFB2A077265E5D1B1AD8ACDAEFF7C4B52D80C6DEF84514B"},
+      {"relative_path":"materials_manifest.json","size":957,"sha256":"4AF5BB54F84F23261F2FD74CE456B5065526701C94D16AF3CFCB5351A0064AF0"},
+      {"relative_path":"materials\\episode-000-190.mp4","size":6676244,"sha256":"A68338013D5B249F47FF20B93CD5581241D21C822665C014E01F039C5D38BBCE"},
+      {"relative_path":"materials\\frame-090.png","size":865112,"sha256":"3A355E8AB0D231F22059E5A34CE1738E4A4F413EE361EC5FFF8F589FD2E5975A"},
+      {"relative_path":"materials\\transcript-visible.txt","size":1725,"sha256":"EFBF39592884C3C7735088183020B2A997A14AE0FFA2ADE22934F4F30A187EB6"},
+      {"relative_path":"task.md","size":6474,"sha256":"88AEAAE8B87D594B1143685C17828C7DC1C9642C68379B218B0423E2AD263B6F"}
+    ]
+  },
+  "instructions": [
+    {
+      "path": "D:\\project\\benchmark测试\\三Agent六任务统一测试指令.md",
+      "sha256": "F1558400CBF0F10CF0D8C6D09A1ADE657807A5D0677CDC18A5932636A9FAB6A2"
+    },
+    {
+      "path": "D:\\project\\benchmark\\docs\\Codex监控采集使用说明.md",
+      "sha256": "A3D52C786408C96C772E385B4EA1A12110B2F27ABB4509EA8455AF57C70F2EA3"
+    },
+    {
+      "path": "D:\\project\\benchmark\\tasks\\real-enterprise-v0.1\\运行日志格式.md",
+      "sha256": "B482ACB87B4820807DD35E4861EA95E8048DFC89495FCD703F73C27FC6878E31"
+    }
+  ],
+  "tools": [
+    {
+      "path": "D:\\project\\benchmark\\tasks\\real-enterprise-v0.1\\prepare_task.py",
+      "sha256": "DFCE6CF19B5281160416D8800BC78A9D95E15F5539BB8CBBFD7BD1557D265FE9"
+    },
+    {
+      "path": "D:\\project\\benchmark\\tools\\codex_monitor.py",
+      "sha256": "CEF06316BF36FEDE5EE5643B79BDFCF59E3F4AE4E41F69D1F15C05C616E5314B"
+    },
+    {
+      "path": "D:\\project\\benchmark\\tools\\codex_session_stats.py",
+      "sha256": "6F3498BED0E807D80FAF8198800F4D1760E4F09A669DAA5AF6330F6A13A8F98D"
+    },
+    {
+      "path": "D:\\project\\benchmark\\tools\\benchmark_runlog.py",
+      "sha256": "B384A62F6C8CC9E7A57D7C80D0B2D555D7FA8E03EA043383CDF8AADD3024A541"
+    }
+  ],
+  "exclusions": [
+    "old answers",
+    "rubric or evaluator content",
+    "prior scores",
+    "other task inputs",
+    "maintenance assessment reports"
+  ]
+}

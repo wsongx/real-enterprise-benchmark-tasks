@@ -1,0 +1,10 @@
+{
+ "corrects_seq": 7029,
+ "correction_type": "boundary_disclosure",
+ "what": "MATERIAL_READ(seq 7029) 的边界说明需补一条：在 TASK_START(seq 6653, 2026-12-10T06:27:17.729215+00:00) 之前，为确认 prepare 返回的路径真实存在，曾对本题目录执行过 ls 与 ls -R input，看到了 task.md、materials_manifest.json 及 materials 下三个文件名与字节数。",
+ "content_read_before_start": false,
+ "basis": "未打开任何文件内容；task.md、materials_manifest.json、模拟记录.md、存档说明.md、周会妙记.txt 的内容读取全部发生在 TASK_START 之后",
+ "effect_on_elapsed": "elapsed_seconds_start_to_submit=108.21 覆盖内容读取至冻结提交；不含 TASK_START 前的目录列举与监控准备",
+ "effect_on_conclusion": "none",
+ "note": "据实补记，不追造原始时间；原 TASK_START 时间戳不改"
+}

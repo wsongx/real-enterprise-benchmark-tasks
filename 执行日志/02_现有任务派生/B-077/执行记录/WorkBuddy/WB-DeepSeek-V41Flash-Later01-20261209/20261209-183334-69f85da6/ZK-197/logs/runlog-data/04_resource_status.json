@@ -1,0 +1,33 @@
+{
+  "resources": [
+    {
+      "resource": "外部规程/模板（作业指导书、合格证模板）",
+      "status": "not_available",
+      "meaning": "本题未提供规程或模板原件；合格证与台账模板只在录像画面中出现，不可下载核对",
+      "effect": "不据此推断模板字段，只按题面与转写描述处理"
+    },
+    {
+      "resource": "录像抽帧（核对画面用）",
+      "tool": "ffmpeg 9.0.2-full_build (Gyan.FFmpeg)",
+      "source_video": "input/materials/出随货用的检验资料后续.mp4",
+      "duration_seconds": 637.27,
+      "frames_extracted": [
+        "logs/frames/t70s.jpg",
+        "logs/frames/t125s.jpg",
+        "logs/frames/t145s.jpg",
+        "logs/frames/t300s.jpg",
+        "logs/frames/t505s.jpg",
+        "logs/frames/t555s.jpg",
+        "logs/frames/t570s.jpg",
+        "logs/frames/t600s.jpg",
+        "logs/frames/crop_ledger_125.jpg",
+        "logs/frames/crop_note_125.jpg",
+        "logs/frames/crop_row4565.jpg",
+        "logs/frames/crop_header.jpg"
+      ],
+      "status": "partial",
+      "limits": "定点抽帧＋局部裁剪，非逐帧全覆盖；画面文字经视觉读取，未做 OCR 复核；部分裁剪因关键帧定位偏差落到空行，未用于结论",
+      "used_for": "核对任务实际起止时间、完成比、合格证出货日期"
+    }
+  ]
+}

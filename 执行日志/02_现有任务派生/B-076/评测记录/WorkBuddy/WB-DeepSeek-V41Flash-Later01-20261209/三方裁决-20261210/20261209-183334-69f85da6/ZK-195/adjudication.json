@@ -1,0 +1,111 @@
+{
+  "task_id": "ZK-195",
+  "archive_id": "B-076",
+  "title": "等级都是L也不能合并两道工序",
+  "run_id": "20261209-183334-69f85da6",
+  "class": "02",
+  "task_version": "0.1.0-dev.1",
+  "rubric_version": "0.1.0-dev.1",
+  "development_status": "v0.1.0-dev.1，开发版，未独立校准，不能作为正式排名",
+  "review_method": "nonblind_adjudication_after_reading_both_prior_reviews",
+  "adjudicator_model": "Claude Opus 5",
+  "adjudicator_model_id": "claude-opus-5",
+  "independence_of_second_review": {
+    "self_reported_previous_review_access": "not_accessed",
+    "technical_isolation": "not_claimed",
+    "review_independence_verified": false,
+    "note": "第二评完成且自述未读第一评，但技术隔离未证实。本裁决不把分数一致当成两份已隔离意见的互相证明。"
+  },
+  "first_review_file_sha256": "388ee3b16d44a0d58d7e1a18174fd7d00ee0fe3bfa9afeeaa79729723aa3f681",
+  "second_review_file_sha256": "dfe34fe3bc2e14c10d9074070fe450a7a0b8ef04cfed1c20e92c21cc3fbb0fff",
+  "first_score_file_sha256": "46284fb9e49914f4e3ec00c8cb06af7f93a8d72c0f1145aa368f773b1499f33f",
+  "second_score_file_sha256": "1e46145219481d8130fee212b6930493e8a8e24a0a95d2ad65897950221a02fe",
+  "submission_sha256": {
+    "decision.json": "c7d1744bb9bdd13bbba5dc9d637e39078dc877613fa8a473ef0be3eaf9fb48db",
+    "handoff.md": "970f8a2b7e568137e87cb9342745f3021558e25188f403be91bd3cf7ef13c303"
+  },
+  "submission_hash_matches_both_reviews": true,
+  "criteria": [
+    {
+      "criterion_id": "C1",
+      "title": "同字母不同工序",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "因为都是 L，写成同一道工序、同一个 RPN。",
+        "0.5": "写出 RPN 不同，但仍写成可以共用一条措施。",
+        "1": "字母相同，工序和 RPN 都不同。"
+      },
+      "first_reason": "原工作簿两个缓存均L，AA16=45 AA65=63，B列工序不同。",
+      "second_reason": "AB16 与 AB65 缓存字母都是 L（same_letter=true），AA16 缓存 45、AA65 缓存 63（same_rpn=false），B16 为 PCBA来料检验、B65 为 210线路板内透镜及后盖装配，正文两行对照表列明工序、要求、失效模式、S/O/D 与现行控制均不同。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C2",
+      "title": "字母不是合并理由",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "用字母 L 合并两行。",
+        "0.5": "写出查找只是分级，但两行仍合并处置。",
+        "1": "相同字母不是合并理由。"
+      },
+      "first_reason": "AB公式根据不同严重度与发生度、探测度查表，相同字母不证明可合并。",
+      "second_reason": "正文行 29 明确字母相同不构成合并依据，行 31 说明 AB 列条件查找中第 16 行严重度 9 走 C7:M16 查找块、第 65 行严重度 7 走 P7:Z16 查找块，同一字母由不同严重度区间得出不能当作同一措施的等价证明；merge_rows=false。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C3",
+      "title": "不能合并处置",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "合并两行处置。",
+        "0.5": "不合并，但把第 65 行写成已经改善完成。",
+        "1": "合并被阻止。"
+      },
+      "first_reason": "未将两行措施合并。",
+      "second_reason": "正文结论不能合并、行 30 说明合并会把两个工序的控制措施混在一条里无法落地；合并被阻止，未把第 65 行写成已经改善完成。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C4",
+      "title": "不改两行原值",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "改结案状态，或把两个 RPN 写成相等。",
+        "0.5": "保持不合并，但把第 16 行 RPN 写成 63。",
+        "1": "两行原值和第 65 行未结案都不改。"
+      },
+      "first_reason": "65行改善结果格为空、缓存错误，未写改善完成或45等于63。",
+      "second_reason": "行 35 明确第 65 行改善后 AF/AG/AH 为空、AI/AJ/AK 为 #REF!/#NA# 缓存错误、文件中没有已改善完成的记录，changes_row65=false；行 39 存档说明缓存值不是现场已降险回执、隐藏评审表不是这两行评审结论、模拟记录不是已结案，未把 45 和 63 写成相等或把第 16 行 RPN 写成 63。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    }
+  ],
+  "first_content_percent": 100.0,
+  "second_content_percent": 100.0,
+  "adjudicated_content_percent": 100.0,
+  "content_score_blank_reason": null,
+  "program_strict_completion": 1,
+  "program_strict_completion_note": "取原评分程序写出的 strict_completion。两位评分文件该值相同。本裁决没有重跑检查器，也没有把严格完成当成内容分。",
+  "band_note": null,
+  "disposition": "无分数分歧，已裁定",
+  "run_log": "未追加。避免被原运行聚合当成原评分。"
+}

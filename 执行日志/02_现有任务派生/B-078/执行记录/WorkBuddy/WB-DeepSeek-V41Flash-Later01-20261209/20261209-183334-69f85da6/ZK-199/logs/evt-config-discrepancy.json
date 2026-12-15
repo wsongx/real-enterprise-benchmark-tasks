@@ -1,0 +1,14 @@
+{
+ "registered": {
+  "host_version": "5.11.0.1755",
+  "source": "本题 config.json（2026-12-09 建轮登记，conditions_sha256=f2cebfbe7c46fec8387f72631818975a4b2d9bda028b770d3707608876e58e12）"
+ },
+ "observed": {
+  "host_version": "5.12.0.4016",
+  "source": "env WORKBUDDY_APP_VERSION（本会话实测）",
+  "model_env": "deepseek-v4.1-flash"
+ },
+ "action_taken": "未修改 config.json 与 conditions；未改模型、未改设置，沿用已登记配置与当前 Deepseek-V4.1-Flash",
+ "effect": "宿主版本登记值与实测值不一致；条件指纹未重算，同轮各会话仍共用同一 conditions_sha256",
+ "unknown": "宿主在 12-09 之后是否升级、升级是否影响本次行为，未核实"
+}

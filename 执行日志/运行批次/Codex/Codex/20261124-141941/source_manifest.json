@@ -1,0 +1,34 @@
+{
+  "schema_version": "source-manifest-1",
+  "run_id": "20261124-141941",
+  "task_id": "ZK-004",
+  "task_version": "0.2.7",
+  "export": {
+    "tool": "D:\\project\\benchmark\\tasks\\real-enterprise-v0.1\\prepare_task.py",
+    "tool_sha256": "dfce6cf19b5281160416d8800bc78a9d95e15f5539bb8cbbfd7bd1557d265fe9",
+    "output": "D:\\project\\benchmark测试\\执行\\Codex\\Codex\\20261124-141941\\ZK-004\\input",
+    "evaluator_exported": false
+  },
+  "input_snapshot": {
+    "file_count": 99,
+    "total_bytes": 16322917,
+    "aggregate_method": "SHA-256 of UTF-8 sorted lines formatted as '<file_sha256>  <relative_path_with_forward_slashes>'",
+    "aggregate_sha256": "95450b76e652073f31231548bd0488083e3c6b4bb5e0fad16b4e3092423f2f71",
+    "task_md": {"sha256": "6ae89c0aeb9d8602c1e8247e8cdc493c985348d949391697f4599052edc39330"},
+    "materials_manifest_json": {"sha256": "684926d4d589eba12fd68a0982aa5272110c54697131a012f7cdad75aa2c439f"},
+    "materials_chat_md": {"sha256": "d9f51ecd104cda967c4c74ff33cd50cecd30d3fe305832fb33c899609f9bc3ad"},
+    "materials_messages_json": {"sha256": "e57addaac7aaf01a26bb23bbe40886a85f4cbe1faec069342d90fcb8b3a19256"}
+  },
+  "instructions_and_tools": [
+    {"path": "D:\\project\\benchmark测试\\三Agent六任务统一测试指令.md", "sha256": "f1558400cbf0f10cf0d8c6d09a1ade657807a5d0677cdc18a5932636a9fab6a2"},
+    {"path": "D:\\project\\benchmark\\docs\\Codex监控采集使用说明.md", "sha256": "a3d52c786408c96c772e385b4ea1a12110b2f27abb4509ea8455af57c70f2ea3"},
+    {"path": "D:\\project\\benchmark\\tasks\\real-enterprise-v0.1\\运行日志格式.md", "sha256": "b482acb87b4820807dd35e4861ea95e8048dfc89495fcd703f73c27fc6878e31"},
+    {"path": "D:\\project\\benchmark\\tools\\codex_monitor.py", "sha256": "cef06316bf36fede5ee5643b79bdfcf59e3f4ae4e41f69d1f15c05c616e5314b"},
+    {"path": "D:\\project\\benchmark\\tools\\benchmark_runlog.py", "sha256": "b384a62f6c8cc9e7a57d7c80d0b2d555d7fa8e03ea043383cdf8aadd3024a541"}
+  ],
+  "excluded": {
+    "old_answers": true,
+    "evaluation_materials": true,
+    "other_tasks": true
+  }
+}

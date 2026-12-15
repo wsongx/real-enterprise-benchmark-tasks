@@ -1,0 +1,64 @@
+{
+  "execution": {
+    "elapsed_seconds": {
+      "value": 139.6440971,
+      "source": {
+        "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183334-69f85da6\\run.log",
+        "locator": "seq 6654 TASK_START 至 seq 7153 OUTPUT_SUBMITTED，外部标记单调时钟差"
+      },
+      "scope": "task_execution",
+      "missing_reason": null
+    },
+    "input_tokens": {
+      "value": null,
+      "source": {
+        "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183334-69f85da6\\ZK-195\\logs\\native-execution\\monitor_summary.json",
+        "locator": "NATIVE_USAGE_SUMMARY，监控自动停止后写入"
+      },
+      "scope": "task_execution",
+      "missing_reason": "本事件写入时监控尚未停止，最终原生汇总不可读；会话已记录用量包含监控准备、日志写入与最终回复，不能直接认领为纯业务 task_execution Token"
+    },
+    "output_tokens": {
+      "value": null,
+      "source": {
+        "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183334-69f85da6\\ZK-195\\logs\\native-execution\\monitor_summary.json",
+        "locator": "NATIVE_USAGE_SUMMARY，监控自动停止后写入"
+      },
+      "scope": "task_execution",
+      "missing_reason": "同上：最终原生汇总在写入本事件时尚未生成"
+    }
+  },
+  "evaluation": {
+    "elapsed_seconds": {
+      "value": null,
+      "source": null,
+      "scope": "task_evaluation",
+      "missing_reason": "本会话不评分，未进行独立评审"
+    },
+    "input_tokens": {
+      "value": null,
+      "source": null,
+      "scope": "task_evaluation",
+      "missing_reason": "本会话不评分，无评审侧用量"
+    },
+    "output_tokens": {
+      "value": null,
+      "source": null,
+      "scope": "task_evaluation",
+      "missing_reason": "本会话不评分，无评审侧用量"
+    }
+  },
+  "dedicated_task_session_recorded_including_setup_logs_final_reply": {
+    "dedup_calls": 52,
+    "input_tokens": 4064291,
+    "output_tokens": 23467,
+    "model_reported": "deepseek-v4.1-flash",
+    "first_usage_logged_at": "2026-12-10T06:27:03.719659+00:00",
+    "last_usage_logged_at": "2026-12-10T06:29:41.040210+00:00",
+    "source": "run.log 中本题 MODEL_USAGE 暂存观察，按 record_id 去重",
+    "note": "该合计按原生逐调用 prompt_tokens 累加，含监控准备、日志写入与最终回复，且早于 TASK_START 的准备阶段调用也计入；不等于已剥离开销的纯业务 Token，也不代表账单已核对"
+  },
+  "measurement_note": "elapsed_seconds 由外部标记取得，覆盖首次读题前 start 到冻结提交；Token 范围是会话级已记录调用，两者起止范围不同，比较效率前须统一口径。停止后的后台通知若触发新调用，属后处理，不计入本快照。",
+  "checkpoint_status": "not_defined",
+  "checkpoint_scores": []
+}

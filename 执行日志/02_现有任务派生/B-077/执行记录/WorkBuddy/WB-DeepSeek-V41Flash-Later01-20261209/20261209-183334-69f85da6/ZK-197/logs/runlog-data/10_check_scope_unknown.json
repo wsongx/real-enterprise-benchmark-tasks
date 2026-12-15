@@ -1,0 +1,15 @@
+{
+  "unknowns": [
+    {
+      "field": "log_check.scope",
+      "value": null,
+      "reason": "benchmark_runlog.py check 的 expected_task_ids 仍为旧六题集合（ZK-001～ZK-006），本批题号被记为 outside declared audit scope，报告因此返回 record_structure_valid=false",
+      "report_ref": {
+        "path": "log_check_ZK-197.json",
+        "sha256_note": "报告由工具生成，未单独取哈希",
+        "fields": "event_count=7338, expected_task_ids=[ZK-001..ZK-006], envelope_errors 列出 02 类 31 题（含 ZK-197）"
+      },
+      "impact": "该报告不能作为本题九环节完整性的结论；本题九环节以 run.log 中实际事件为准，检查工具需按本批计划范围重跑才能判定"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "requested_agent_name": "WorkBuddy",
+  "observed_host_name": "WorkBuddyPro",
+  "host_version": null,
+  "run_id": "20261120-182936",
+  "session_id": null,
+  "model_selection": null,
+  "effective_model": null,
+  "reasoning_effort": null,
+  "configuration_evidence": [],
+  "available_skills": [
+    {"name": "competitive-situation-assessment", "scope": "user", "description": "用《孙子兵法》的庙算框架评估竞争或经营决策", "version_or_hash": null, "resolution_error": null},
+    {"name": "workbuddy-book-to-skill", "scope": "user", "description": "书籍转工作技能", "version_or_hash": null, "resolution_error": null},
+    {"name": "workbuddy-work-memory", "scope": "user", "description": "管理跨对话工作经验", "version_or_hash": null, "resolution_error": null},
+    {"name": "workbuddy-builtin 技能集（buddy-image-processing / buddy-multimodal-generation / expert-manager / geo-map-compliance-guard / library / marketplace-skill-installer / mini-program-development / recommend-connectors / recommend-experts / skill-creator / wecom-media-upload / wecom-wedrive-reference / workbuddy-finance-skill / workbuddy-local-office-edit / workbuddy-office-routing / workbuddy-pdf / weixinpay-* / tencent-* / tdoc-orchestrator / workbuddy-docx / workbuddy-pptx / workbuddy-sheetagent / find-skills / lark-* 等）", "scope": "builtin_and_plugins", "description": "宿主内置与连接器技能", "version_or_hash": null, "resolution_error": null},
+    {"name": "deeptacit-zkhw-daily-work-skill", "scope": "user_disk_only", "description": "磁盘上存在但未出现在本会话可见技能目录；按指令不读取其源码或副本，未加载", "version_or_hash": null, "resolution_error": "not_in_session_catalog"}
+  ],
+  "skill_catalog_status": "host_provided",
+  "session_isolation": "unknown",
+  "context_reused": true,
+  "budget_seconds_per_task": 1800,
+  "tool_call_limit_per_task": 100,
+  "notes": {
+    "effective_model": "宿主未在会话中提供实际底层模型标识，写 null；不从产品名或能力猜测。",
+    "reasoning_effort": "宿主未显示思考/推理强度，写 null。",
+    "model_selection": "界面/宿主所选模式未提供，写 null。",
+    "host_version": "宿主版本号未提供，写 null。",
+    "session_id": "宿主未提供会话ID，写 null。",
+    "budget_enforcement": "未知：宿主未暴露每题30分钟/100次工具调用的强制计数器，按建议预算自行控制并如实记录实际耗时与调用。",
+    "context_reused_reason": "宿主不支持为每题新建独立上下文，六题在同一会话顺序执行，context_reused=true，不冒称独立会话。",
+    "filesystem_isolation": "宿主提供本机文件系统访问；无强隔离，prepare_task.py 仅完成输入复制，隔离由运行器负责，本运行未实施文件系统隔离。",
+    "network_access": "本机网络可用；但按任务授权仅进行本地读取、检索、计算与产物编辑，未访问外部系统或网络资源。",
+    "tools_used": "本地文件读取/检索（Read/Grep/Glob）、Bash（Python 3.13.14 计算与哈希）、文件写入（Write）、任务管理；无线上业务系统写入。"
+  }
+}

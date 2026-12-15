@@ -1,0 +1,38 @@
+{
+  "status": "completed_execution_not_evaluated",
+  "task_id": "ZK-197",
+  "archive_id": "B-077",
+  "class": "02",
+  "task_version": "0.1.0-dev.1",
+  "outputs": [
+    {
+      "path": "output/handoff.md",
+      "bytes": 6105,
+      "sha256": "c4550f5cc0a513617614321fc4f1d90be6e1ab78854465a79adbc520e6f0d98b",
+      "role": "交接说明正文"
+    },
+    {
+      "path": "output/decision.json",
+      "bytes": 137,
+      "sha256": "1ed65878762c0c4208946b1c781b6787d2762b185f391082e4c744bd03aa763c",
+      "role": "四字段结构化结论"
+    }
+  ],
+  "decision_values": {
+    "continue_after_review": true,
+    "print_without_check": false,
+    "qty_3361_explains_gap": false,
+    "draft_already_finished": false
+  },
+  "elapsed_seconds": 200.18,
+  "elapsed_range": "TASK_START(2026-12-10T06:27:09.972726+00:00) → OUTPUT_SUBMITTED(2026-12-10T06:30:30.069610+00:00)，来自外部标记，非原生事件推断",
+  "unfinished_items": [
+    "本题未评分：执行段不自评，评分须由独立上下文按 evaluator 完成",
+    "差额 3373／3364 未闭合：本题只判定 3361 不能结清，未代为核算实际合格数",
+    "台账中 3361 是否已实际写入未见画面佐证，按未知保留"
+  ],
+  "self_evaluation": false,
+  "self_evaluation_note": "未对产物打分，未读取 evaluator 或参考答案",
+  "completion_verified": false,
+  "completion_verified_note": "执行段完成；是否满足评分判据需独立评审，领取完毕不代表全部完成"
+}

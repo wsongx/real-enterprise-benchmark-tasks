@@ -1,0 +1,59 @@
+{
+  "format": "benchmark-run-1",
+  "created_at": "2026-12-04T03:45:55.580897+00:00",
+  "run_id": "20261204-114555-68e720da",
+  "agent_name": "Pi",
+  "config_id": "Pi-Grok",
+  "conditions": {
+    "host_version": "1.5.2",
+    "requested_model_id": "grok-4.5",
+    "effective_model_id": "grok-4.5",
+    "thinking_strength": "medium",
+    "tools_and_permissions": "read,powershell,edit,write; model API via configured route; no strong FS isolation claimed",
+    "skill_policy": "normal_discovery",
+    "provider": "xai",
+    "route": "https://grok.trustedtunnel.app/v1"
+  },
+  "conditions_sha256": "2ab721ec95346693928fdb662a1a476ab3e7600ffc630bc777bbd99a9eb3f239",
+  "configuration_evidence": {
+    "conditions": {
+      "host_version": "1.5.2",
+      "requested_model_id": "grok-4.5",
+      "effective_model_id": "grok-4.5",
+      "thinking_strength": "medium",
+      "tools_and_permissions": "read,powershell,edit,write; model API via configured route; no strong FS isolation claimed",
+      "skill_policy": "normal_discovery",
+      "provider": "xai",
+      "route": "https://grok.trustedtunnel.app/v1"
+    },
+    "unknown_reasons": {},
+    "evidence_refs": [
+      {
+        "field": "PI_MODEL",
+        "value": "grok-4.5",
+        "source": "host_metadata"
+      },
+      {
+        "field": "PI_PROVIDER",
+        "value": "xai",
+        "source": "host_metadata"
+      },
+      {
+        "field": "PI_REASONING_LEVEL",
+        "value": "medium",
+        "source": "host_metadata"
+      },
+      {
+        "field": "models.json.baseUrl",
+        "value": "https://grok.trustedtunnel.app/v1",
+        "source": "observed_settings"
+      }
+    ]
+  },
+  "task_pack": "D:\\project\\benchmark\\tasks\\real-enterprise-001-041-combinations-v0.1",
+  "catalog_ref": {
+    "path": "D:\\project\\benchmark\\tasks\\real-enterprise-001-041-combinations-v0.1\\catalog.jsonl",
+    "sha256": "367447ef1fddada4228db67b6e8847355fcbbb505367eb939d0a596ba8b81a8e"
+  },
+  "evaluation_root": "D:\\project\\benchmark测试\\评测\\Pi\\Pi-Grok\\20261204-114555-68e720da"
+}

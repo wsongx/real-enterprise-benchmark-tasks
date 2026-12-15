@@ -1,0 +1,34 @@
+{
+  "schema": "benchmark-config-snapshot-v1",
+  "run_id": "20261127-180328",
+  "config_id": "Codex",
+  "agent_name": "Codex",
+  "host": "Codex Desktop",
+  "session_id": "01a21c74-c420-78b3-b188-ed724ba83924",
+  "native_rollout": "C:\\Users\\Admin\\.codex\\sessions\\2026\\11\\27\\rollout-2026-11-27T18-02-24-01a21c74-c420-78b3-b188-ed724ba83924.jsonl",
+  "model": {
+    "selected": "gpt-5.6-sol",
+    "requested": "gpt-5.6-sol",
+    "effective": "gpt-5.6-sol",
+    "source": "native rollout latest turn_context.model and collaboration_mode.settings.model"
+  },
+  "reasoning_effort": {
+    "selected": "xhigh",
+    "effective": "xhigh",
+    "source": "native rollout latest turn_context.effort and collaboration_mode.settings.reasoning_effort"
+  },
+  "cli_version": "0.169.0-alpha.11.1",
+  "originator": "Codex Desktop",
+  "native_source": "vscode",
+  "model_provider": "mini_codex",
+  "approval_policy": "never",
+  "permission_profile": "danger-full-access",
+  "collaboration_mode": "default",
+  "multi_agent_version": "v2",
+  "subagents_used": false,
+  "budget": {
+    "value": null,
+    "missing_reason": "用户未提供独立任务预算；宿主未暴露本题费用预算。"
+  },
+  "measurement_note": "原生会话 usage 将覆盖监控准备、日志、业务执行及最终回复；真实任务耗时仅从 mark start 至 mark submit。"
+}

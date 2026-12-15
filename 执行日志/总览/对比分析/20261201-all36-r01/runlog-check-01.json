@@ -1,0 +1,4282 @@
+{
+  "format": "run-log-3",
+  "log_ref": {
+    "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\run.log",
+    "sha256": "13affeefa010c191ab3365029281274ace7eda0f8047ded9232300000ed4d5fe"
+  },
+  "event_count": 10301,
+  "envelope_errors": [],
+  "expected_task_ids": [
+    "ZK-008",
+    "ZK-013",
+    "ZK-014",
+    "ZK-015",
+    "ZK-016",
+    "ZK-018",
+    "ZK-019",
+    "ZK-020",
+    "ZK-021",
+    "ZK-022",
+    "ZK-023",
+    "ZK-025",
+    "ZK-026",
+    "ZK-027",
+    "ZK-028",
+    "ZK-030",
+    "ZK-031",
+    "ZK-032",
+    "ZK-033",
+    "ZK-034",
+    "ZK-035",
+    "ZK-036"
+  ],
+  "core_record_structure_valid": false,
+  "record_structure_valid": false,
+  "tasks": [
+    {
+      "task_id": "ZK-008",
+      "criterion_scores": {},
+      "partial_credit_as_reported": null,
+      "strict_completion_as_reported": null,
+      "checkpoint_status": "unknown",
+      "elapsed_seconds": 734.125,
+      "input_tokens": 5831899,
+      "output_tokens": 42667,
+      "metrics": {
+        "execution": {
+          "input_tokens": {
+            "value": 5831899,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\ZK-008\\logs\\native-execution\\monitor_summary.json",
+              "sha256": "dfb7c109046f14ad0a861bf73797ed763d00580cb182bf1718589f5e9b437628"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "output_tokens": {
+            "value": 42667,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\ZK-008\\logs\\native-execution\\monitor_summary.json",
+              "sha256": "dfb7c109046f14ad0a861bf73797ed763d00580cb182bf1718589f5e9b437628"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "elapsed_seconds": {
+            "value": 734.125,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\run.log",
+              "seq": 433
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          }
+        },
+        "evaluation": {
+          "elapsed_seconds": {
+            "value": null,
+            "source": null,
+            "scope": "task_evaluation",
+            "missing_reason": "Independent evaluation was not performed in this execution session."
+          },
+          "input_tokens": {
+            "value": null,
+            "source": null,
+            "scope": "task_evaluation",
+            "missing_reason": "Independent evaluation was not performed in this execution session."
+          },
+          "output_tokens": {
+            "value": null,
+            "source": null,
+            "scope": "task_evaluation",
+            "missing_reason": "Independent evaluation was not performed in this execution session."
+          }
+        },
+        "measurement_note": "Recorded native completions only; no independently verified billing or context isolation",
+        "auto_stop": {
+          "enabled": true,
+          "run_log_seq": 6,
+          "request_id": "01a22bb0-02eb-7a70-a8d0-9c0ea0e8d0aa",
+          "completion": "pending_final_reply"
+        }
+      },
+      "record_gaps": [
+        "evaluation.elapsed_seconds: missing measurement/source/scope",
+        "evaluation.input_tokens: missing measurement/source/scope",
+        "evaluation.output_tokens: missing measurement/source/scope",
+        "missing score records or bound review/summary references"
+      ],
+      "nine_section_coverage": {
+        "运行身份": {
+          "status": "reported_not_verified",
+          "seq": [
+            3,
+            362,
+            1
+          ]
+        },
+        "任务输入": {
+          "status": "reported_not_verified",
+          "seq": [
+            4,
+            363
+          ]
+        },
+        "技能发现": {
+          "status": "reported_not_verified",
+          "seq": [
+            364
+          ]
+        },
+        "技能选择": {
+          "status": "reported_not_verified",
+          "seq": [
+            365
+          ]
+        },
+        "技能加载": {
+          "status": "reported_not_verified",
+          "seq": [
+            366
+          ]
+        },
+        "配套资源": {
+          "status": "reported_not_verified",
+          "seq": [
+            367
+          ]
+        },
+        "业务执行": {
+          "status": "reported_not_verified",
+          "seq": [
+            19,
+            28,
+            35,
+            42,
+            49,
+            56,
+            61,
+            70,
+            77,
+            84,
+            91,
+            98,
+            105,
+            112,
+            121,
+            128,
+            153,
+            162,
+            171,
+            179,
+            189,
+            197,
+            205,
+            213,
+            221,
+            229,
+            237,
+            245,
+            251,
+            259,
+            267,
+            276,
+            284,
+            294,
+            302,
+            309,
+            318,
+            326,
+            337,
+            349,
+            357,
+            368,
+            373,
+            383,
+            391,
+            399,
+            407,
+            417,
+            420,
+            421,
+            422,
+            426,
+            437,
+            445,
+            453,
+            461,
+            469,
+            477,
+            484,
+            492,
+            500
+          ]
+        },
+        "成果与验收": {
+          "status": "reported_not_verified",
+          "seq": [
+            433
+          ]
+        },
+        "用量": {
+          "status": "reported_not_verified",
+          "seq": [
+            472,
+            515
+          ]
+        }
+      },
+      "quality_comparison_eligible": false,
+      "efficiency_comparison_eligible": false,
+      "comparison_note": "Record validation does not approve semantic scores or verify experimental controls."
+    },
+    {
+      "task_id": "ZK-013",
+      "criterion_scores": {},
+      "partial_credit_as_reported": null,
+      "strict_completion_as_reported": null,
+      "checkpoint_status": "unknown",
+      "elapsed_seconds": 693.5,
+      "input_tokens": 8264010,
+      "output_tokens": 37765,
+      "metrics": {
+        "execution": {
+          "input_tokens": {
+            "value": 8264010,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\ZK-013\\logs\\native-execution\\monitor_summary.json",
+              "sha256": "bec181f0e694cf675edff3c4dc43f4b044a46ee5d50179cd308096e8ae12dcd4"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "output_tokens": {
+            "value": 37765,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\ZK-013\\logs\\native-execution\\monitor_summary.json",
+              "sha256": "bec181f0e694cf675edff3c4dc43f4b044a46ee5d50179cd308096e8ae12dcd4"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "elapsed_seconds": {
+            "value": 693.5,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\run.log",
+              "seq": 934
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          }
+        },
+        "evaluation": {
+          "elapsed_seconds": {
+            "value": null,
+            "source": null,
+            "scope": "task_evaluation",
+            "missing_reason": "No evaluation was authorized or performed."
+          },
+          "input_tokens": {
+            "value": null,
+            "source": null,
+            "scope": "task_evaluation",
+            "missing_reason": "No evaluation was performed."
+          },
+          "output_tokens": {
+            "value": null,
+            "source": null,
+            "scope": "task_evaluation",
+            "missing_reason": "No evaluation was performed."
+          }
+        },
+        "measurement_note": "Recorded native completions only; no independently verified billing or context isolation"
+      },
+      "record_gaps": [
+        "evaluation.elapsed_seconds: missing measurement/source/scope",
+        "evaluation.input_tokens: missing measurement/source/scope",
+        "evaluation.output_tokens: missing measurement/source/scope",
+        "missing score records or bound review/summary references"
+      ],
+      "nine_section_coverage": {
+        "运行身份": {
+          "status": "reported_not_verified",
+          "seq": [
+            517,
+            871,
+            1
+          ]
+        },
+        "任务输入": {
+          "status": "reported_not_verified",
+          "seq": [
+            518,
+            872
+          ]
+        },
+        "技能发现": {
+          "status": "reported_not_verified",
+          "seq": [
+            873
+          ]
+        },
+        "技能选择": {
+          "status": "reported_not_verified",
+          "seq": [
+            877,
+            1003
+          ]
+        },
+        "技能加载": {
+          "status": "reported_not_verified",
+          "seq": [
+            878,
+            1003
+          ]
+        },
+        "配套资源": {
+          "status": "reported_not_verified",
+          "seq": [
+            879
+          ]
+        },
+        "业务执行": {
+          "status": "reported_not_verified",
+          "seq": [
+            533,
+            542,
+            549,
+            558,
+            565,
+            572,
+            581,
+            588,
+            597,
+            612,
+            621,
+            629,
+            639,
+            649,
+            657,
+            665,
+            673,
+            682,
+            689,
+            697,
+            705,
+            713,
+            724,
+            731,
+            741,
+            749,
+            757,
+            767,
+            775,
+            784,
+            796,
+            818,
+            827,
+            835,
+            842,
+            850,
+            858,
+            866,
+            880,
+            881,
+            885,
+            904,
+            912,
+            920,
+            923,
+            927,
+            938,
+            946,
+            954,
+            962,
+            970,
+            978,
+            988,
+            996,
+            1007,
+            1015,
+            1023,
+            1030,
+            1038,
+            1048,
+            1056,
+            1064,
+            1072,
+            1082,
+            1085,
+            1089,
+            1097
+          ]
+        },
+        "成果与验收": {
+          "status": "reported_not_verified",
+          "seq": [
+            934
+          ]
+        },
+        "用量": {
+          "status": "reported_not_verified",
+          "seq": [
+            1002,
+            1112
+          ]
+        }
+      },
+      "quality_comparison_eligible": false,
+      "efficiency_comparison_eligible": false,
+      "comparison_note": "Record validation does not approve semantic scores or verify experimental controls."
+    },
+    {
+      "task_id": "ZK-014",
+      "criterion_scores": {},
+      "partial_credit_as_reported": null,
+      "strict_completion_as_reported": null,
+      "checkpoint_status": "unknown",
+      "elapsed_seconds": 650.844,
+      "input_tokens": 3886328,
+      "output_tokens": 39677,
+      "metrics": {
+        "execution": {
+          "input_tokens": {
+            "value": 3886328,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\ZK-014\\logs\\native-execution\\monitor_summary.json",
+              "sha256": "6e829965dc25519d4c9e9fa3b3a1dc61b4018846b3391aeb99df1594ec918c47"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "output_tokens": {
+            "value": 39677,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\ZK-014\\logs\\native-execution\\monitor_summary.json",
+              "sha256": "6e829965dc25519d4c9e9fa3b3a1dc61b4018846b3391aeb99df1594ec918c47"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "elapsed_seconds": {
+            "value": 650.844,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\run.log",
+              "seq": 1437
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          }
+        },
+        "evaluation": {
+          "elapsed_seconds": {
+            "value": null,
+            "source": null,
+            "scope": "task_evaluation",
+            "missing_reason": "Evaluation was not performed in this execution session."
+          },
+          "input_tokens": {
+            "value": null,
+            "source": null,
+            "scope": "task_evaluation",
+            "missing_reason": "Evaluation was not performed in this execution session."
+          },
+          "output_tokens": {
+            "value": null,
+            "source": null,
+            "scope": "task_evaluation",
+            "missing_reason": "Evaluation was not performed in this execution session."
+          }
+        },
+        "retries": 1,
+        "retry_scope": "one PowerShell syntax retry; no business-answer rerun",
+        "skill_stats": {
+          "visible_catalog_count": 12,
+          "selected_count": 1,
+          "loaded_count": 1,
+          "selected": [
+            "spreadsheets:Spreadsheets"
+          ],
+          "supporting_resource_files_read": 4,
+          "skill_failures": 0
+        },
+        "measurement_note": "Recorded native completions only; no independently verified billing or context isolation"
+      },
+      "record_gaps": [
+        "evaluation.elapsed_seconds: missing measurement/source/scope",
+        "evaluation.input_tokens: missing measurement/source/scope",
+        "evaluation.output_tokens: missing measurement/source/scope",
+        "missing score records or bound review/summary references"
+      ],
+      "nine_section_coverage": {
+        "运行身份": {
+          "status": "reported_not_verified",
+          "seq": [
+            1114,
+            1380,
+            1
+          ]
+        },
+        "任务输入": {
+          "status": "reported_not_verified",
+          "seq": [
+            1115,
+            1381
+          ]
+        },
+        "技能发现": {
+          "status": "reported_not_verified",
+          "seq": [
+            1382
+          ]
+        },
+        "技能选择": {
+          "status": "reported_not_verified",
+          "seq": [
+            1383
+          ]
+        },
+        "技能加载": {
+          "status": "reported_not_verified",
+          "seq": [
+            1384
+          ]
+        },
+        "配套资源": {
+          "status": "reported_not_verified",
+          "seq": [
+            1385
+          ]
+        },
+        "业务执行": {
+          "status": "reported_not_verified",
+          "seq": [
+            1130,
+            1139,
+            1148,
+            1155,
+            1162,
+            1172,
+            1179,
+            1188,
+            1202,
+            1214,
+            1223,
+            1231,
+            1240,
+            1248,
+            1256,
+            1264,
+            1272,
+            1282,
+            1295,
+            1303,
+            1311,
+            1317,
+            1329,
+            1349,
+            1355,
+            1363,
+            1373,
+            1386,
+            1387,
+            1388,
+            1395,
+            1409,
+            1417,
+            1425,
+            1430,
+            1441,
+            1451,
+            1459,
+            1467,
+            1476,
+            1483,
+            1500
+          ]
+        },
+        "成果与验收": {
+          "status": "reported_not_verified",
+          "seq": [
+            1437
+          ]
+        },
+        "用量": {
+          "status": "reported_not_verified",
+          "seq": [
+            1495,
+            1515
+          ]
+        }
+      },
+      "quality_comparison_eligible": false,
+      "efficiency_comparison_eligible": false,
+      "comparison_note": "Record validation does not approve semantic scores or verify experimental controls."
+    },
+    {
+      "task_id": "ZK-015",
+      "criterion_scores": {},
+      "partial_credit_as_reported": null,
+      "strict_completion_as_reported": null,
+      "checkpoint_status": "unknown",
+      "elapsed_seconds": 550.86,
+      "input_tokens": 4680179,
+      "output_tokens": 34217,
+      "metrics": {
+        "execution": {
+          "input_tokens": {
+            "value": 4680179,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\ZK-015\\logs\\native-execution\\monitor_summary.json",
+              "sha256": "ee63b9bf7290bf2f389bdcde343c9c63b9ef5e62c8f8b9aac9cc6f69bbe6555e"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "output_tokens": {
+            "value": 34217,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\ZK-015\\logs\\native-execution\\monitor_summary.json",
+              "sha256": "ee63b9bf7290bf2f389bdcde343c9c63b9ef5e62c8f8b9aac9cc6f69bbe6555e"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "elapsed_seconds": {
+            "value": 550.86,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\run.log",
+              "seq": 1852
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          }
+        },
+        "evaluation": {
+          "elapsed_seconds": {
+            "value": null,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\ZK-015\\logs\\native-execution\\monitor_summary.json",
+              "sha256": "ee63b9bf7290bf2f389bdcde343c9c63b9ef5e62c8f8b9aac9cc6f69bbe6555e"
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "This phase has not been measured"
+          },
+          "input_tokens": {
+            "value": null,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\ZK-015\\logs\\native-execution\\monitor_summary.json",
+              "sha256": "ee63b9bf7290bf2f389bdcde343c9c63b9ef5e62c8f8b9aac9cc6f69bbe6555e"
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "This phase has not been measured"
+          },
+          "output_tokens": {
+            "value": null,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\ZK-015\\logs\\native-execution\\monitor_summary.json",
+              "sha256": "ee63b9bf7290bf2f389bdcde343c9c63b9ef5e62c8f8b9aac9cc6f69bbe6555e"
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "This phase has not been measured"
+          }
+        },
+        "measurement_note": "Recorded native completions only; no independently verified billing or context isolation"
+      },
+      "record_gaps": [
+        "missing score records or bound review/summary references"
+      ],
+      "nine_section_coverage": {
+        "运行身份": {
+          "status": "reported_not_verified",
+          "seq": [
+            1517,
+            1726,
+            1
+          ]
+        },
+        "任务输入": {
+          "status": "reported_not_verified",
+          "seq": [
+            1518,
+            1727
+          ]
+        },
+        "技能发现": {
+          "status": "reported_not_verified",
+          "seq": [
+            1728
+          ]
+        },
+        "技能选择": {
+          "status": "reported_not_verified",
+          "seq": [
+            1729
+          ]
+        },
+        "技能加载": {
+          "status": "reported_not_verified",
+          "seq": [
+            1730
+          ]
+        },
+        "配套资源": {
+          "status": "reported_not_verified",
+          "seq": [
+            1818
+          ]
+        },
+        "业务执行": {
+          "status": "reported_not_verified",
+          "seq": [
+            1533,
+            1542,
+            1551,
+            1558,
+            1565,
+            1572,
+            1579,
+            1586,
+            1595,
+            1612,
+            1621,
+            1631,
+            1641,
+            1649,
+            1657,
+            1665,
+            1673,
+            1681,
+            1689,
+            1697,
+            1705,
+            1713,
+            1721,
+            1734,
+            1742,
+            1750,
+            1757,
+            1766,
+            1774,
+            1782,
+            1791,
+            1806,
+            1813,
+            1819,
+            1820,
+            1825,
+            1837,
+            1845,
+            1856,
+            1864,
+            1872,
+            1880,
+            1888,
+            1898,
+            1910,
+            1918,
+            1926,
+            1934,
+            1939,
+            1944,
+            1955
+          ]
+        },
+        "成果与验收": {
+          "status": "reported_not_verified",
+          "seq": [
+            1852
+          ]
+        },
+        "用量": {
+          "status": "reported_not_verified",
+          "seq": [
+            1970
+          ]
+        }
+      },
+      "quality_comparison_eligible": false,
+      "efficiency_comparison_eligible": false,
+      "comparison_note": "Record validation does not approve semantic scores or verify experimental controls."
+    },
+    {
+      "task_id": "ZK-016",
+      "criterion_scores": {},
+      "partial_credit_as_reported": null,
+      "strict_completion_as_reported": null,
+      "checkpoint_status": "unknown",
+      "elapsed_seconds": 570.187,
+      "input_tokens": 4210274,
+      "output_tokens": 38117,
+      "metrics": {
+        "execution": {
+          "input_tokens": {
+            "value": 4210274,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\ZK-016\\logs\\native-execution\\monitor_summary.json",
+              "sha256": "8b8c996698c48a1ced8817018edd765d9c3f75b8aebef0aa43985f682a5a4cce"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "output_tokens": {
+            "value": 38117,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\ZK-016\\logs\\native-execution\\monitor_summary.json",
+              "sha256": "8b8c996698c48a1ced8817018edd765d9c3f75b8aebef0aa43985f682a5a4cce"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "elapsed_seconds": {
+            "value": 570.187,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\run.log",
+              "seq": 2312
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          }
+        },
+        "evaluation": {
+          "elapsed_seconds": {
+            "value": null,
+            "source": null,
+            "scope": "task_evaluation",
+            "missing_reason": "No evaluation was authorized or performed in this execution session."
+          },
+          "input_tokens": {
+            "value": null,
+            "source": null,
+            "scope": "task_evaluation",
+            "missing_reason": "No evaluation was authorized or performed."
+          },
+          "output_tokens": {
+            "value": null,
+            "source": null,
+            "scope": "task_evaluation",
+            "missing_reason": "No evaluation was authorized or performed."
+          },
+          "cached_input_tokens": {
+            "value": null,
+            "source": null,
+            "scope": "task_evaluation",
+            "missing_reason": "No evaluation was authorized or performed."
+          }
+        },
+        "measurement_note": "Recorded native completions only; no independently verified billing or context isolation"
+      },
+      "record_gaps": [
+        "evaluation.elapsed_seconds: missing measurement/source/scope",
+        "evaluation.input_tokens: missing measurement/source/scope",
+        "evaluation.output_tokens: missing measurement/source/scope",
+        "missing score records or bound review/summary references"
+      ],
+      "nine_section_coverage": {
+        "运行身份": {
+          "status": "reported_not_verified",
+          "seq": [
+            1972,
+            2162,
+            1
+          ]
+        },
+        "任务输入": {
+          "status": "reported_not_verified",
+          "seq": [
+            1973,
+            2163
+          ]
+        },
+        "技能发现": {
+          "status": "reported_not_verified",
+          "seq": [
+            2164
+          ]
+        },
+        "技能选择": {
+          "status": "reported_not_verified",
+          "seq": [
+            2165
+          ]
+        },
+        "技能加载": {
+          "status": "reported_not_verified",
+          "seq": [
+            2165
+          ]
+        },
+        "配套资源": {
+          "status": "reported_not_verified",
+          "seq": [
+            2166
+          ]
+        },
+        "业务执行": {
+          "status": "reported_not_verified",
+          "seq": [
+            1988,
+            1999,
+            2006,
+            2013,
+            2020,
+            2029,
+            2036,
+            2043,
+            2050,
+            2058,
+            2075,
+            2084,
+            2094,
+            2102,
+            2110,
+            2120,
+            2128,
+            2138,
+            2146,
+            2154,
+            2167,
+            2168,
+            2171,
+            2178,
+            2189,
+            2197,
+            2205,
+            2211,
+            2219,
+            2228,
+            2233,
+            2241,
+            2257,
+            2262,
+            2263,
+            2264,
+            2270,
+            2282,
+            2292,
+            2300,
+            2303,
+            2307,
+            2316,
+            2326,
+            2334,
+            2343,
+            2351,
+            2358,
+            2367,
+            2377,
+            2386,
+            2394,
+            2405,
+            2416
+          ]
+        },
+        "成果与验收": {
+          "status": "reported_not_verified",
+          "seq": [
+            2312
+          ]
+        },
+        "用量": {
+          "status": "reported_not_verified",
+          "seq": [
+            2400,
+            2431
+          ]
+        }
+      },
+      "quality_comparison_eligible": false,
+      "efficiency_comparison_eligible": false,
+      "comparison_note": "Record validation does not approve semantic scores or verify experimental controls."
+    },
+    {
+      "task_id": "ZK-018",
+      "criterion_scores": {},
+      "partial_credit_as_reported": null,
+      "strict_completion_as_reported": null,
+      "checkpoint_status": "unknown",
+      "elapsed_seconds": 461.64,
+      "input_tokens": 4054366,
+      "output_tokens": 35365,
+      "metrics": {
+        "execution": {
+          "input_tokens": {
+            "value": 4054366,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\ZK-018\\logs\\native-execution\\monitor_summary.json",
+              "sha256": "8d97be987094405efeb283f2d4eed420bc3fb1bf2dbf68db2fdb3debf8f9036f"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "output_tokens": {
+            "value": 35365,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\ZK-018\\logs\\native-execution\\monitor_summary.json",
+              "sha256": "8d97be987094405efeb283f2d4eed420bc3fb1bf2dbf68db2fdb3debf8f9036f"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "elapsed_seconds": {
+            "value": 461.64,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\run.log",
+              "seq": 2726
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          }
+        },
+        "evaluation": {
+          "elapsed_seconds": {
+            "value": null,
+            "source": null,
+            "scope": "task_evaluation",
+            "missing_reason": "No evaluation was authorized or performed in this business execution session."
+          },
+          "input_tokens": {
+            "value": null,
+            "source": null,
+            "scope": "task_evaluation",
+            "missing_reason": "No evaluation was authorized or performed."
+          },
+          "output_tokens": {
+            "value": null,
+            "source": null,
+            "scope": "task_evaluation",
+            "missing_reason": "No evaluation was authorized or performed."
+          }
+        },
+        "measurement_note": "Recorded native completions only; no independently verified billing or context isolation"
+      },
+      "record_gaps": [
+        "evaluation.elapsed_seconds: missing measurement/source/scope",
+        "evaluation.input_tokens: missing measurement/source/scope",
+        "evaluation.output_tokens: missing measurement/source/scope",
+        "missing score records or bound review/summary references"
+      ],
+      "nine_section_coverage": {
+        "运行身份": {
+          "status": "reported_not_verified",
+          "seq": [
+            2433,
+            2580,
+            1
+          ]
+        },
+        "任务输入": {
+          "status": "reported_not_verified",
+          "seq": [
+            2434,
+            2581
+          ]
+        },
+        "技能发现": {
+          "status": "reported_not_verified",
+          "seq": [
+            2582
+          ]
+        },
+        "技能选择": {
+          "status": "reported_not_verified",
+          "seq": [
+            2583
+          ]
+        },
+        "技能加载": {
+          "status": "reported_not_verified",
+          "seq": [
+            2583
+          ]
+        },
+        "配套资源": {
+          "status": "reported_not_verified",
+          "seq": [
+            2584
+          ]
+        },
+        "业务执行": {
+          "status": "reported_not_verified",
+          "seq": [
+            2449,
+            2458,
+            2465,
+            2474,
+            2481,
+            2488,
+            2495,
+            2504,
+            2520,
+            2530,
+            2539,
+            2549,
+            2559,
+            2567,
+            2575,
+            2585,
+            2590,
+            2598,
+            2606,
+            2614,
+            2622,
+            2632,
+            2647,
+            2661,
+            2677,
+            2685,
+            2690,
+            2691,
+            2696,
+            2704,
+            2714,
+            2717,
+            2721,
+            2730,
+            2738,
+            2747,
+            2754,
+            2762,
+            2773,
+            2782,
+            2790,
+            2798,
+            2806,
+            2814,
+            2823,
+            2832,
+            2842,
+            2854
+          ]
+        },
+        "成果与验收": {
+          "status": "reported_not_verified",
+          "seq": [
+            2726
+          ]
+        },
+        "用量": {
+          "status": "reported_not_verified",
+          "seq": [
+            2838,
+            2867
+          ]
+        }
+      },
+      "quality_comparison_eligible": false,
+      "efficiency_comparison_eligible": false,
+      "comparison_note": "Record validation does not approve semantic scores or verify experimental controls."
+    },
+    {
+      "task_id": "ZK-019",
+      "criterion_scores": {},
+      "partial_credit_as_reported": null,
+      "strict_completion_as_reported": null,
+      "checkpoint_status": "unknown",
+      "elapsed_seconds": 286.063,
+      "input_tokens": 1470332,
+      "output_tokens": 26164,
+      "metrics": {
+        "execution": {
+          "input_tokens": {
+            "value": 1470332,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\ZK-019\\logs\\native-execution\\monitor_summary.json",
+              "sha256": "def8d78ef6f9bc9a5a8f682375a409743d6d5e644571cad55208759620279ff9"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "output_tokens": {
+            "value": 26164,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\ZK-019\\logs\\native-execution\\monitor_summary.json",
+              "sha256": "def8d78ef6f9bc9a5a8f682375a409743d6d5e644571cad55208759620279ff9"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "elapsed_seconds": {
+            "value": 286.063,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\run.log",
+              "seq": 3082
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          }
+        },
+        "evaluation": {
+          "elapsed_seconds": {
+            "value": null,
+            "source": null,
+            "scope": "task_evaluation",
+            "missing_reason": "No evaluation performed in this execution session."
+          },
+          "input_tokens": {
+            "value": null,
+            "source": null,
+            "scope": "task_evaluation",
+            "missing_reason": "No evaluation performed in this execution session."
+          },
+          "output_tokens": {
+            "value": null,
+            "source": null,
+            "scope": "task_evaluation",
+            "missing_reason": "No evaluation performed in this execution session."
+          }
+        },
+        "skill_stats": {
+          "catalog_visible": 12,
+          "selected": 0,
+          "loaded": 0,
+          "skill_tool_calls": 0,
+          "skill_failures": 0,
+          "policy": "normal_discovery"
+        },
+        "platform_tool_calls": {
+          "value": null,
+          "missing_reason": "Bound turn is still active; final native call inventory will be saved by auto-stop."
+        },
+        "retries": {
+          "setup_monitor_verification": 1,
+          "business_execution": 0
+        },
+        "measurement_note": "Recorded native completions only; no independently verified billing or context isolation"
+      },
+      "record_gaps": [
+        "evaluation.elapsed_seconds: missing measurement/source/scope",
+        "evaluation.input_tokens: missing measurement/source/scope",
+        "evaluation.output_tokens: missing measurement/source/scope",
+        "missing score records or bound review/summary references"
+      ],
+      "nine_section_coverage": {
+        "运行身份": {
+          "status": "reported_not_verified",
+          "seq": [
+            2869,
+            3036,
+            1
+          ]
+        },
+        "任务输入": {
+          "status": "reported_not_verified",
+          "seq": [
+            2870,
+            3037
+          ]
+        },
+        "技能发现": {
+          "status": "reported_not_verified",
+          "seq": [
+            3038
+          ]
+        },
+        "技能选择": {
+          "status": "reported_not_verified",
+          "seq": [
+            3039
+          ]
+        },
+        "技能加载": {
+          "status": "reported_not_verified",
+          "seq": [
+            3039
+          ]
+        },
+        "配套资源": {
+          "status": "reported_not_verified",
+          "seq": [
+            3040
+          ]
+        },
+        "业务执行": {
+          "status": "reported_not_verified",
+          "seq": [
+            2885,
+            2894,
+            2901,
+            2910,
+            2917,
+            2924,
+            2933,
+            2940,
+            2949,
+            2964,
+            2972,
+            2980,
+            2990,
+            3000,
+            3007,
+            3015,
+            3031,
+            3041,
+            3042,
+            3046,
+            3058,
+            3066,
+            3076,
+            3081,
+            3085,
+            3095,
+            3103,
+            3115,
+            3123,
+            3128
+          ]
+        },
+        "成果与验收": {
+          "status": "reported_not_verified",
+          "seq": [
+            3082
+          ]
+        },
+        "用量": {
+          "status": "reported_not_verified",
+          "seq": [
+            3125,
+            3142
+          ]
+        }
+      },
+      "quality_comparison_eligible": false,
+      "efficiency_comparison_eligible": false,
+      "comparison_note": "Record validation does not approve semantic scores or verify experimental controls."
+    },
+    {
+      "task_id": "ZK-020",
+      "criterion_scores": {},
+      "partial_credit_as_reported": null,
+      "strict_completion_as_reported": null,
+      "checkpoint_status": "unknown",
+      "elapsed_seconds": 805.484,
+      "input_tokens": 8022940,
+      "output_tokens": 37194,
+      "metrics": {
+        "execution": {
+          "input_tokens": {
+            "value": 8022940,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\ZK-020\\logs\\native-execution\\monitor_summary.json",
+              "sha256": "5de68171983921171ff395687b7e0d1a3057db5675c8f14fda482ca66f04b5a0"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "output_tokens": {
+            "value": 37194,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\ZK-020\\logs\\native-execution\\monitor_summary.json",
+              "sha256": "5de68171983921171ff395687b7e0d1a3057db5675c8f14fda482ca66f04b5a0"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "elapsed_seconds": {
+            "value": 805.484,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\run.log",
+              "seq": 3636
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          }
+        },
+        "evaluation": {
+          "elapsed_seconds": {
+            "value": null,
+            "source": null,
+            "scope": "task_evaluation",
+            "missing_reason": "No evaluation was authorized or performed."
+          },
+          "input_tokens": {
+            "value": null,
+            "source": null,
+            "scope": "task_evaluation",
+            "missing_reason": "No evaluation was authorized or performed."
+          },
+          "output_tokens": {
+            "value": null,
+            "source": null,
+            "scope": "task_evaluation",
+            "missing_reason": "No evaluation was authorized or performed."
+          }
+        },
+        "skills": {
+          "catalog_visible": 12,
+          "selected": 1,
+          "loaded": 1,
+          "selected_names": [
+            "spreadsheets:Spreadsheets"
+          ],
+          "supporting_resources_read": 3,
+          "skill_errors": 0
+        },
+        "budget_status": {
+          "time_limit_seconds": 1800,
+          "elapsed_seconds": 805.484,
+          "tool_call_limit": 100,
+          "recorded_tool_calls_through_snapshot": 62,
+          "within_budget": true
+        },
+        "measurement_note": "Recorded native completions only; no independently verified billing or context isolation"
+      },
+      "record_gaps": [
+        "evaluation.elapsed_seconds: missing measurement/source/scope",
+        "evaluation.input_tokens: missing measurement/source/scope",
+        "evaluation.output_tokens: missing measurement/source/scope",
+        "missing score records or bound review/summary references"
+      ],
+      "nine_section_coverage": {
+        "运行身份": {
+          "status": "reported_not_verified",
+          "seq": [
+            3144,
+            3578,
+            1
+          ]
+        },
+        "任务输入": {
+          "status": "reported_not_verified",
+          "seq": [
+            3145,
+            3579
+          ]
+        },
+        "技能发现": {
+          "status": "reported_not_verified",
+          "seq": [
+            3580
+          ]
+        },
+        "技能选择": {
+          "status": "reported_not_verified",
+          "seq": [
+            3581
+          ]
+        },
+        "技能加载": {
+          "status": "reported_not_verified",
+          "seq": [
+            3582
+          ]
+        },
+        "配套资源": {
+          "status": "reported_not_verified",
+          "seq": [
+            3583
+          ]
+        },
+        "业务执行": {
+          "status": "reported_not_verified",
+          "seq": [
+            3160,
+            3169,
+            3178,
+            3185,
+            3194,
+            3201,
+            3209,
+            3216,
+            3225,
+            3232,
+            3241,
+            3258,
+            3266,
+            3275,
+            3285,
+            3296,
+            3306,
+            3315,
+            3323,
+            3331,
+            3339,
+            3347,
+            3356,
+            3364,
+            3372,
+            3379,
+            3387,
+            3395,
+            3403,
+            3411,
+            3421,
+            3429,
+            3438,
+            3445,
+            3453,
+            3462,
+            3469,
+            3476,
+            3483,
+            3492,
+            3499,
+            3507,
+            3516,
+            3527,
+            3534,
+            3546,
+            3558,
+            3565,
+            3573,
+            3584,
+            3587,
+            3590,
+            3603,
+            3611,
+            3619,
+            3625,
+            3629,
+            3640,
+            3648,
+            3656,
+            3664,
+            3672,
+            3680,
+            3689,
+            3696,
+            3704,
+            3714,
+            3725,
+            3732,
+            3743,
+            3754,
+            3763,
+            3771,
+            3778
+          ]
+        },
+        "成果与验收": {
+          "status": "reported_not_verified",
+          "seq": [
+            3636
+          ]
+        },
+        "用量": {
+          "status": "reported_not_verified",
+          "seq": [
+            3738,
+            3793
+          ]
+        }
+      },
+      "quality_comparison_eligible": false,
+      "efficiency_comparison_eligible": false,
+      "comparison_note": "Record validation does not approve semantic scores or verify experimental controls."
+    },
+    {
+      "task_id": "ZK-021",
+      "criterion_scores": {},
+      "partial_credit_as_reported": null,
+      "strict_completion_as_reported": null,
+      "checkpoint_status": "unknown",
+      "elapsed_seconds": 276.407,
+      "input_tokens": 1326656,
+      "output_tokens": 24290,
+      "metrics": {
+        "execution": {
+          "input_tokens": {
+            "value": 1326656,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\ZK-021\\logs\\native-execution\\monitor_summary.json",
+              "sha256": "fdded59008b971f8caa6f9375409b9e75faa49cdce41218e1519758e4d0d03f7"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "output_tokens": {
+            "value": 24290,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\ZK-021\\logs\\native-execution\\monitor_summary.json",
+              "sha256": "fdded59008b971f8caa6f9375409b9e75faa49cdce41218e1519758e4d0d03f7"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "elapsed_seconds": {
+            "value": 276.407,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\run.log",
+              "seq": 3993
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          }
+        },
+        "evaluation": {
+          "elapsed_seconds": {
+            "value": null,
+            "source": null,
+            "scope": "task_evaluation",
+            "missing_reason": "No evaluation was performed in this execution session."
+          },
+          "input_tokens": {
+            "value": null,
+            "source": null,
+            "scope": "task_evaluation",
+            "missing_reason": "No evaluation was performed in this execution session."
+          },
+          "output_tokens": {
+            "value": null,
+            "source": null,
+            "scope": "task_evaluation",
+            "missing_reason": "No evaluation was performed in this execution session."
+          }
+        },
+        "recorded_session_usage_pre_final": {
+          "input_tokens": 1086902,
+          "cached_input_tokens": 1026688,
+          "output_tokens": 19081,
+          "reasoning_output_tokens": 7296,
+          "unique_response_ids": 21,
+          "scope": "dedicated_task_session_recorded_including_setup_logs_and_pre_final_reply",
+          "source": {
+            "path": "ZK-021/logs/native-execution/native.session.jsonl",
+            "locator": "top-level token_usage_record rows through native line 191, deduplicated by response_id"
+          },
+          "completeness": "provisional_pre_final; the external monitor will save the terminal reply and its usage after this response lands"
+        },
+        "native_snapshot": {
+          "captured_lines": 191,
+          "last_event": {
+            "line": 191,
+            "timestamp": "2026-11-30T11:25:31.157Z",
+            "type": "response_item",
+            "payload_type": "reasoning"
+          },
+          "tool_calls_recorded": 21
+        },
+        "skill_statistics": {
+          "visible_catalog_entries": 12,
+          "selected": 0,
+          "loaded": 0,
+          "skill_resources_read": 0,
+          "policy": "normal_discovery"
+        },
+        "submission": {
+          "artifact": "output/answer.md",
+          "sha256": "5c9354fb06f0081ff54c7a13c49581c63ad7c771f59e94183fd5e7706aeadd67",
+          "incomplete_items": []
+        },
+        "auto_stop": {
+          "enabled": true,
+          "status_before_final_reply": "watching_for_bound_terminal_reply_and_valid_usage",
+          "request_id": "01a22c2c-beab-7eb2-a7de-ff9f431b84be"
+        },
+        "measurement_note": "Recorded native completions only; no independently verified billing or context isolation"
+      },
+      "record_gaps": [
+        "evaluation.elapsed_seconds: missing measurement/source/scope",
+        "evaluation.input_tokens: missing measurement/source/scope",
+        "evaluation.output_tokens: missing measurement/source/scope",
+        "missing score records or bound review/summary references"
+      ],
+      "nine_section_coverage": {
+        "运行身份": {
+          "status": "reported_not_verified",
+          "seq": [
+            3795,
+            1
+          ]
+        },
+        "任务输入": {
+          "status": "reported_not_verified",
+          "seq": [
+            3796
+          ]
+        },
+        "技能发现": {
+          "status": "reported_not_verified",
+          "seq": [
+            3963
+          ]
+        },
+        "技能选择": {
+          "status": "reported_not_verified",
+          "seq": [
+            3964
+          ]
+        },
+        "技能加载": {
+          "status": "reported_not_verified",
+          "seq": [
+            3964
+          ]
+        },
+        "配套资源": {
+          "status": "reported_not_verified",
+          "seq": [
+            3965
+          ]
+        },
+        "业务执行": {
+          "status": "reported_not_verified",
+          "seq": [
+            3811,
+            3820,
+            3827,
+            3834,
+            3841,
+            3848,
+            3855,
+            3865,
+            3872,
+            3890,
+            3898,
+            3908,
+            3916,
+            3924,
+            3932,
+            3941,
+            3958,
+            3968,
+            3972,
+            3981,
+            3992,
+            3995,
+            4004,
+            4012,
+            4022,
+            4034
+          ]
+        },
+        "成果与验收": {
+          "status": "reported_not_verified",
+          "seq": [
+            3993
+          ]
+        },
+        "用量": {
+          "status": "reported_not_verified",
+          "seq": [
+            4031,
+            4049
+          ]
+        }
+      },
+      "quality_comparison_eligible": false,
+      "efficiency_comparison_eligible": false,
+      "comparison_note": "Record validation does not approve semantic scores or verify experimental controls."
+    },
+    {
+      "task_id": "ZK-022",
+      "criterion_scores": {},
+      "partial_credit_as_reported": null,
+      "strict_completion_as_reported": null,
+      "checkpoint_status": "unknown",
+      "elapsed_seconds": 485.953,
+      "input_tokens": 2685232,
+      "output_tokens": 35486,
+      "metrics": {
+        "execution": {
+          "input_tokens": {
+            "value": 2685232,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\ZK-022\\logs\\native-execution\\monitor_summary.json",
+              "sha256": "9b91bbd8c441d1e246f5335c7af58f9f5051f0f5381c167eef9d40180b6688d8"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "output_tokens": {
+            "value": 35486,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\ZK-022\\logs\\native-execution\\monitor_summary.json",
+              "sha256": "9b91bbd8c441d1e246f5335c7af58f9f5051f0f5381c167eef9d40180b6688d8"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "elapsed_seconds": {
+            "value": 485.953,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\run.log",
+              "seq": 4325
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          }
+        },
+        "evaluation": {
+          "elapsed_seconds": {
+            "value": null,
+            "source": null,
+            "scope": "task_evaluation",
+            "missing_reason": "Evaluation was not authorized or performed in this execution session."
+          },
+          "input_tokens": {
+            "value": null,
+            "source": null,
+            "scope": "task_evaluation",
+            "missing_reason": "Evaluation was not performed."
+          },
+          "output_tokens": {
+            "value": null,
+            "source": null,
+            "scope": "task_evaluation",
+            "missing_reason": "Evaluation was not performed."
+          }
+        },
+        "measurement_note": "Recorded native completions only; no independently verified billing or context isolation"
+      },
+      "record_gaps": [
+        "evaluation.elapsed_seconds: missing measurement/source/scope",
+        "evaluation.input_tokens: missing measurement/source/scope",
+        "evaluation.output_tokens: missing measurement/source/scope",
+        "missing score records or bound review/summary references"
+      ],
+      "nine_section_coverage": {
+        "运行身份": {
+          "status": "reported_not_verified",
+          "seq": [
+            4051,
+            4267,
+            1
+          ]
+        },
+        "任务输入": {
+          "status": "reported_not_verified",
+          "seq": [
+            4052,
+            4268
+          ]
+        },
+        "技能发现": {
+          "status": "reported_not_verified",
+          "seq": [
+            4269
+          ]
+        },
+        "技能选择": {
+          "status": "reported_not_verified",
+          "seq": [
+            4270
+          ]
+        },
+        "技能加载": {
+          "status": "reported_not_verified",
+          "seq": [
+            4270
+          ]
+        },
+        "配套资源": {
+          "status": "reported_not_verified",
+          "seq": [
+            4271
+          ]
+        },
+        "业务执行": {
+          "status": "reported_not_verified",
+          "seq": [
+            4067,
+            4078,
+            4088,
+            4101,
+            4110,
+            4117,
+            4125,
+            4134,
+            4152,
+            4162,
+            4171,
+            4183,
+            4199,
+            4216,
+            4225,
+            4233,
+            4243,
+            4253,
+            4262,
+            4272,
+            4277,
+            4293,
+            4304,
+            4311,
+            4315,
+            4318,
+            4329,
+            4337,
+            4345,
+            4354,
+            4361,
+            4369,
+            4378,
+            4388,
+            4396,
+            4407,
+            4420
+          ]
+        },
+        "成果与验收": {
+          "status": "reported_not_verified",
+          "seq": [
+            4325
+          ]
+        },
+        "用量": {
+          "status": "reported_not_verified",
+          "seq": [
+            4403,
+            4434
+          ]
+        }
+      },
+      "quality_comparison_eligible": false,
+      "efficiency_comparison_eligible": false,
+      "comparison_note": "Record validation does not approve semantic scores or verify experimental controls."
+    },
+    {
+      "task_id": "ZK-023",
+      "criterion_scores": {},
+      "partial_credit_as_reported": null,
+      "strict_completion_as_reported": null,
+      "checkpoint_status": "unknown",
+      "elapsed_seconds": 292.063,
+      "input_tokens": 2351729,
+      "output_tokens": 28708,
+      "metrics": {
+        "execution": {
+          "input_tokens": {
+            "value": 2351729,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\ZK-023\\logs\\native-execution\\monitor_summary.json",
+              "sha256": "a3e209e470edc06edd0cf6880c4e083563b4fdb3a2b16e30d1cd938dd08c0caa"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "output_tokens": {
+            "value": 28708,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\ZK-023\\logs\\native-execution\\monitor_summary.json",
+              "sha256": "a3e209e470edc06edd0cf6880c4e083563b4fdb3a2b16e30d1cd938dd08c0caa"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "elapsed_seconds": {
+            "value": 292.063,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\run.log",
+              "seq": 4636
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          }
+        },
+        "dedicated_turn_recorded_through_submit": {
+          "input_tokens": 1105177,
+          "output_tokens": 18778,
+          "cached_input_tokens": 1056256,
+          "reasoning_output_tokens": 7152,
+          "unique_usage_calls": 19,
+          "scope_note": "Includes pre-task setup and logging; excludes final reply and post-submit calls. Input includes cached input; cached input is not added again."
+        },
+        "evaluation": {
+          "elapsed_seconds": {
+            "value": null,
+            "source": null,
+            "scope": "task_evaluation",
+            "missing_reason": "No evaluation was performed in this execution session."
+          },
+          "input_tokens": {
+            "value": null,
+            "source": null,
+            "scope": "task_evaluation",
+            "missing_reason": "No evaluation was performed in this execution session."
+          },
+          "output_tokens": {
+            "value": null,
+            "source": null,
+            "scope": "task_evaluation",
+            "missing_reason": "No evaluation was performed in this execution session."
+          }
+        },
+        "tool_calls": {
+          "bound_turn_through_submit": 19,
+          "task_start_to_submit": 10,
+          "count_source": "unique native custom_tool_call records at or before submit boundary",
+          "retries": 0
+        },
+        "skill_stats": {
+          "visible": 12,
+          "selected": 0,
+          "loaded": 0,
+          "skill_tool_calls": 0
+        },
+        "process_duration_seconds": null,
+        "process_duration_missing_reason": "The monitor must remain active until this final response and valid usage are written.",
+        "auto_stop_enabled": true,
+        "auto_stop_completed": false,
+        "auto_stop_completed_reason": "Completion can only occur after the final response; stop-after-response is active.",
+        "measurement_note": "Recorded native completions only; no independently verified billing or context isolation"
+      },
+      "record_gaps": [
+        "evaluation.elapsed_seconds: missing measurement/source/scope",
+        "evaluation.input_tokens: missing measurement/source/scope",
+        "evaluation.output_tokens: missing measurement/source/scope",
+        "missing score records or bound review/summary references"
+      ],
+      "nine_section_coverage": {
+        "运行身份": {
+          "status": "reported_not_verified",
+          "seq": [
+            4436,
+            4603,
+            1
+          ]
+        },
+        "任务输入": {
+          "status": "reported_not_verified",
+          "seq": [
+            4437,
+            4604
+          ]
+        },
+        "技能发现": {
+          "status": "reported_not_verified",
+          "seq": [
+            4605
+          ]
+        },
+        "技能选择": {
+          "status": "reported_not_verified",
+          "seq": [
+            4606
+          ]
+        },
+        "技能加载": {
+          "status": "reported_not_verified",
+          "seq": [
+            4606
+          ]
+        },
+        "配套资源": {
+          "status": "reported_not_verified",
+          "seq": [
+            4607
+          ]
+        },
+        "业务执行": {
+          "status": "reported_not_verified",
+          "seq": [
+            4452,
+            4461,
+            4470,
+            4477,
+            4486,
+            4493,
+            4500,
+            4509,
+            4524,
+            4532,
+            4542,
+            4550,
+            4558,
+            4568,
+            4588,
+            4598,
+            4608,
+            4613,
+            4623,
+            4631,
+            4635,
+            4639,
+            4649,
+            4658,
+            4666,
+            4674,
+            4681,
+            4692,
+            4699,
+            4707,
+            4715,
+            4725,
+            4735
+          ]
+        },
+        "成果与验收": {
+          "status": "reported_not_verified",
+          "seq": [
+            4636
+          ]
+        },
+        "用量": {
+          "status": "reported_not_verified",
+          "seq": [
+            4731,
+            4750
+          ]
+        }
+      },
+      "quality_comparison_eligible": false,
+      "efficiency_comparison_eligible": false,
+      "comparison_note": "Record validation does not approve semantic scores or verify experimental controls."
+    },
+    {
+      "task_id": "ZK-025",
+      "criterion_scores": {},
+      "partial_credit_as_reported": null,
+      "strict_completion_as_reported": null,
+      "checkpoint_status": "unknown",
+      "elapsed_seconds": 416.891,
+      "input_tokens": 3396091,
+      "output_tokens": 32315,
+      "metrics": {
+        "execution": {
+          "input_tokens": {
+            "value": 3396091,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\ZK-025\\logs\\native-execution\\monitor_summary.json",
+              "sha256": "334e1bf1780c49b68da1f54372ac1550aafacacd09d7c6fffb239832afdd7a76"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "output_tokens": {
+            "value": 32315,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\ZK-025\\logs\\native-execution\\monitor_summary.json",
+              "sha256": "334e1bf1780c49b68da1f54372ac1550aafacacd09d7c6fffb239832afdd7a76"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "elapsed_seconds": {
+            "value": 416.891,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\run.log",
+              "seq": 5060
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          }
+        },
+        "evaluation": {
+          "elapsed_seconds": {
+            "value": null,
+            "source": null,
+            "scope": "task_evaluation",
+            "missing_reason": "No evaluation was authorized or performed in this execution session."
+          },
+          "input_tokens": {
+            "value": null,
+            "source": null,
+            "scope": "task_evaluation",
+            "missing_reason": "No evaluation was performed."
+          },
+          "output_tokens": {
+            "value": null,
+            "source": null,
+            "scope": "task_evaluation",
+            "missing_reason": "No evaluation was performed."
+          }
+        },
+        "dedicated_session_recorded_through_submit": {
+          "input_tokens": 2030717,
+          "cached_input_tokens": 1975424,
+          "output_tokens": 22209,
+          "reasoning_output_tokens": 5897,
+          "distinct_responses": 29,
+          "native_tool_calls": 29,
+          "final_total_status": "pending_final_reply_and_external_auto_stop"
+        },
+        "skill_stats": {
+          "visible": 12,
+          "selected": 0,
+          "loaded": 0,
+          "resource_reads": 0
+        },
+        "retries": 0,
+        "corrections": 1,
+        "budget_status_at_submit": {
+          "elapsed_minutes": 6.948,
+          "limit_minutes": 30,
+          "native_tool_calls": 29,
+          "limit_tool_calls": 100,
+          "within_budget": true
+        },
+        "measurement_note": "Recorded native completions only; no independently verified billing or context isolation"
+      },
+      "record_gaps": [
+        "evaluation.elapsed_seconds: missing measurement/source/scope",
+        "evaluation.input_tokens: missing measurement/source/scope",
+        "evaluation.output_tokens: missing measurement/source/scope",
+        "missing score records or bound review/summary references"
+      ],
+      "nine_section_coverage": {
+        "运行身份": {
+          "status": "reported_not_verified",
+          "seq": [
+            4752,
+            4949,
+            1
+          ]
+        },
+        "任务输入": {
+          "status": "reported_not_verified",
+          "seq": [
+            4753,
+            4950
+          ]
+        },
+        "技能发现": {
+          "status": "reported_not_verified",
+          "seq": [
+            4951
+          ]
+        },
+        "技能选择": {
+          "status": "reported_not_verified",
+          "seq": [
+            4952
+          ]
+        },
+        "技能加载": {
+          "status": "reported_not_verified",
+          "seq": [
+            4952
+          ]
+        },
+        "配套资源": {
+          "status": "reported_not_verified",
+          "seq": [
+            4953
+          ]
+        },
+        "业务执行": {
+          "status": "reported_not_verified",
+          "seq": [
+            4768,
+            4776,
+            4787,
+            4801,
+            4814,
+            4821,
+            4830,
+            4837,
+            4855,
+            4862,
+            4872,
+            4883,
+            4894,
+            4903,
+            4911,
+            4919,
+            4927,
+            4941,
+            4959,
+            4960,
+            4963,
+            4974,
+            4983,
+            4991,
+            5001,
+            5009,
+            5017,
+            5025,
+            5033,
+            5041,
+            5050,
+            5054,
+            5064,
+            5074,
+            5084,
+            5092,
+            5100,
+            5114,
+            5128,
+            5136,
+            5143,
+            5156,
+            5164,
+            5169,
+            5174,
+            5176
+          ]
+        },
+        "成果与验收": {
+          "status": "reported_not_verified",
+          "seq": [
+            5060
+          ]
+        },
+        "用量": {
+          "status": "reported_not_verified",
+          "seq": [
+            5120,
+            5188
+          ]
+        }
+      },
+      "quality_comparison_eligible": false,
+      "efficiency_comparison_eligible": false,
+      "comparison_note": "Record validation does not approve semantic scores or verify experimental controls."
+    },
+    {
+      "task_id": "ZK-026",
+      "criterion_scores": {},
+      "partial_credit_as_reported": null,
+      "strict_completion_as_reported": null,
+      "checkpoint_status": "unknown",
+      "elapsed_seconds": 488.703,
+      "input_tokens": 3659666,
+      "output_tokens": 32421,
+      "metrics": {
+        "execution": {
+          "input_tokens": {
+            "value": 3659666,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\ZK-026\\logs\\native-execution\\monitor_summary.json",
+              "sha256": "143935635e86c8b075039fec13f48d86552b8d55248684b528ef336349e9cfca"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "output_tokens": {
+            "value": 32421,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\ZK-026\\logs\\native-execution\\monitor_summary.json",
+              "sha256": "143935635e86c8b075039fec13f48d86552b8d55248684b528ef336349e9cfca"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "elapsed_seconds": {
+            "value": 488.703,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\run.log",
+              "seq": 5537
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          }
+        },
+        "evaluation": {
+          "elapsed_seconds": {
+            "value": null,
+            "source": null,
+            "scope": "task_evaluation",
+            "missing_reason": "No evaluation was performed in this execution session."
+          },
+          "input_tokens": {
+            "value": null,
+            "source": null,
+            "scope": "task_evaluation",
+            "missing_reason": "No evaluation was performed in this execution session."
+          },
+          "output_tokens": {
+            "value": null,
+            "source": null,
+            "scope": "task_evaluation",
+            "missing_reason": "No evaluation was performed in this execution session."
+          }
+        },
+        "skill_stats": {
+          "visible_catalog_count": 12,
+          "selected_count": 1,
+          "loaded_count": 1,
+          "selected_skills": [
+            "pdf:pdf"
+          ],
+          "skill_resource_reads": 3,
+          "skill_related_retries": 1,
+          "skill_related_failures_recovered": 1
+        },
+        "submission": {
+          "artifact_count": 1,
+          "artifact_sha256": "906dea458f75b37e3bf4472aa1c085214388fe328ce55c68cae6c9a400938cd4",
+          "output_submitted_seq": 5537
+        },
+        "measurement_note": "Recorded native completions only; no independently verified billing or context isolation"
+      },
+      "record_gaps": [
+        "evaluation.elapsed_seconds: missing measurement/source/scope",
+        "evaluation.input_tokens: missing measurement/source/scope",
+        "evaluation.output_tokens: missing measurement/source/scope",
+        "missing score records or bound review/summary references"
+      ],
+      "nine_section_coverage": {
+        "运行身份": {
+          "status": "reported_not_verified",
+          "seq": [
+            5190,
+            5470,
+            1
+          ]
+        },
+        "任务输入": {
+          "status": "reported_not_verified",
+          "seq": [
+            5191,
+            5471
+          ]
+        },
+        "技能发现": {
+          "status": "reported_not_verified",
+          "seq": [
+            5472
+          ]
+        },
+        "技能选择": {
+          "status": "reported_not_verified",
+          "seq": [
+            5473
+          ]
+        },
+        "技能加载": {
+          "status": "reported_not_verified",
+          "seq": [
+            5474
+          ]
+        },
+        "配套资源": {
+          "status": "reported_not_verified",
+          "seq": [
+            5475
+          ]
+        },
+        "业务执行": {
+          "status": "reported_not_verified",
+          "seq": [
+            5206,
+            5215,
+            5222,
+            5229,
+            5236,
+            5243,
+            5252,
+            5259,
+            5266,
+            5273,
+            5282,
+            5290,
+            5299,
+            5319,
+            5326,
+            5336,
+            5344,
+            5354,
+            5362,
+            5373,
+            5381,
+            5389,
+            5396,
+            5406,
+            5414,
+            5423,
+            5441,
+            5449,
+            5457,
+            5465,
+            5476,
+            5480,
+            5483,
+            5504,
+            5512,
+            5520,
+            5526,
+            5530,
+            5541,
+            5550,
+            5557,
+            5568,
+            5575,
+            5585,
+            5595
+          ]
+        },
+        "成果与验收": {
+          "status": "reported_not_verified",
+          "seq": [
+            5537
+          ]
+        },
+        "用量": {
+          "status": "reported_not_verified",
+          "seq": [
+            5581,
+            5610
+          ]
+        }
+      },
+      "quality_comparison_eligible": false,
+      "efficiency_comparison_eligible": false,
+      "comparison_note": "Record validation does not approve semantic scores or verify experimental controls."
+    },
+    {
+      "task_id": "ZK-027",
+      "criterion_scores": {},
+      "partial_credit_as_reported": null,
+      "strict_completion_as_reported": null,
+      "checkpoint_status": "unknown",
+      "elapsed_seconds": 519.719,
+      "input_tokens": 3603107,
+      "output_tokens": 29909,
+      "metrics": {
+        "execution": {
+          "input_tokens": {
+            "value": 3603107,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\ZK-027\\logs\\native-execution\\monitor_summary.json",
+              "sha256": "25fee6ad5729f8e941574019cc5001c0e85fd985be7fe556d7b4adb963e36602"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "output_tokens": {
+            "value": 29909,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\ZK-027\\logs\\native-execution\\monitor_summary.json",
+              "sha256": "25fee6ad5729f8e941574019cc5001c0e85fd985be7fe556d7b4adb963e36602"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "elapsed_seconds": {
+            "value": 519.719,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\run.log",
+              "seq": 5914
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          }
+        },
+        "evaluation": {
+          "elapsed_seconds": {
+            "value": null,
+            "source": null,
+            "scope": "task_evaluation",
+            "missing_reason": "No evaluation was performed in this execution session."
+          },
+          "input_tokens": {
+            "value": null,
+            "source": null,
+            "scope": "task_evaluation",
+            "missing_reason": "No evaluation was performed."
+          },
+          "output_tokens": {
+            "value": null,
+            "source": null,
+            "scope": "task_evaluation",
+            "missing_reason": "No evaluation was performed."
+          }
+        },
+        "skill_stats": {
+          "catalog_visible": 12,
+          "selected": 1,
+          "loaded": 1,
+          "support_resources_read": 3,
+          "selected_names": [
+            "spreadsheets:Spreadsheets"
+          ]
+        },
+        "measurement_note": "Recorded native completions only; no independently verified billing or context isolation"
+      },
+      "record_gaps": [
+        "evaluation.elapsed_seconds: missing measurement/source/scope",
+        "evaluation.input_tokens: missing measurement/source/scope",
+        "evaluation.output_tokens: missing measurement/source/scope",
+        "missing score records or bound review/summary references"
+      ],
+      "nine_section_coverage": {
+        "运行身份": {
+          "status": "reported_not_verified",
+          "seq": [
+            5612,
+            5893,
+            1
+          ]
+        },
+        "任务输入": {
+          "status": "reported_not_verified",
+          "seq": [
+            5613,
+            5894
+          ]
+        },
+        "技能发现": {
+          "status": "reported_not_verified",
+          "seq": [
+            5895
+          ]
+        },
+        "技能选择": {
+          "status": "reported_not_verified",
+          "seq": [
+            5896
+          ]
+        },
+        "技能加载": {
+          "status": "reported_not_verified",
+          "seq": [
+            5897
+          ]
+        },
+        "配套资源": {
+          "status": "reported_not_verified",
+          "seq": [
+            5900
+          ]
+        },
+        "业务执行": {
+          "status": "reported_not_verified",
+          "seq": [
+            5628,
+            5637,
+            5644,
+            5653,
+            5660,
+            5667,
+            5674,
+            5690,
+            5698,
+            5708,
+            5718,
+            5726,
+            5734,
+            5742,
+            5750,
+            5759,
+            5766,
+            5772,
+            5780,
+            5788,
+            5797,
+            5804,
+            5816,
+            5824,
+            5840,
+            5854,
+            5862,
+            5871,
+            5880,
+            5888,
+            5902,
+            5903,
+            5906,
+            5908,
+            5919,
+            5926,
+            5934,
+            5942,
+            5952,
+            5962
+          ]
+        },
+        "成果与验收": {
+          "status": "reported_not_verified",
+          "seq": [
+            5914
+          ]
+        },
+        "用量": {
+          "status": "reported_not_verified",
+          "seq": [
+            5957,
+            5975
+          ]
+        }
+      },
+      "quality_comparison_eligible": false,
+      "efficiency_comparison_eligible": false,
+      "comparison_note": "Record validation does not approve semantic scores or verify experimental controls."
+    },
+    {
+      "task_id": "ZK-028",
+      "criterion_scores": {},
+      "partial_credit_as_reported": null,
+      "strict_completion_as_reported": null,
+      "checkpoint_status": "unknown",
+      "elapsed_seconds": 842.313,
+      "input_tokens": 11557247,
+      "output_tokens": 45157,
+      "metrics": {
+        "execution": {
+          "input_tokens": {
+            "value": 11557247,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\ZK-028\\logs\\native-execution-corrected\\monitor_summary.json",
+              "sha256": "db2383bb04f6e14405e7031ac7b502daac463ea712b19a73ef04892548e9b211"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "output_tokens": {
+            "value": 45157,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\ZK-028\\logs\\native-execution-corrected\\monitor_summary.json",
+              "sha256": "db2383bb04f6e14405e7031ac7b502daac463ea712b19a73ef04892548e9b211"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "elapsed_seconds": {
+            "value": 842.313,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\run.log",
+              "seq": 6882
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          }
+        },
+        "evaluation": {
+          "elapsed_seconds": {
+            "value": null,
+            "source": null,
+            "scope": "task_evaluation",
+            "missing_reason": "Execution-only session; no evaluation authorized"
+          },
+          "input_tokens": {
+            "value": null,
+            "source": null,
+            "scope": "task_evaluation",
+            "missing_reason": "Execution-only session; no evaluation authorized"
+          },
+          "output_tokens": {
+            "value": null,
+            "source": null,
+            "scope": "task_evaluation",
+            "missing_reason": "Execution-only session; no evaluation authorized"
+          }
+        },
+        "measurement_note": "Recorded native completions only; no independently verified billing or context isolation"
+      },
+      "record_gaps": [
+        "evaluation.elapsed_seconds: missing measurement/source/scope",
+        "evaluation.input_tokens: missing measurement/source/scope",
+        "evaluation.output_tokens: missing measurement/source/scope",
+        "missing score records or bound review/summary references"
+      ],
+      "nine_section_coverage": {
+        "运行身份": {
+          "status": "reported_not_verified",
+          "seq": [
+            5977,
+            6839,
+            1
+          ]
+        },
+        "任务输入": {
+          "status": "reported_not_verified",
+          "seq": [
+            5978,
+            6840
+          ]
+        },
+        "技能发现": {
+          "status": "reported_not_verified",
+          "seq": [
+            6841
+          ]
+        },
+        "技能选择": {
+          "status": "reported_not_verified",
+          "seq": [
+            6842
+          ]
+        },
+        "技能加载": {
+          "status": "reported_not_verified",
+          "seq": [
+            6843
+          ]
+        },
+        "配套资源": {
+          "status": "reported_not_verified",
+          "seq": [
+            6844
+          ]
+        },
+        "业务执行": {
+          "status": "reported_not_verified",
+          "seq": [
+            6002,
+            6013,
+            6029,
+            6040,
+            6047,
+            6059,
+            6066,
+            6073,
+            6080,
+            6088,
+            6095,
+            6102,
+            6109,
+            6118,
+            6125,
+            6136,
+            6142,
+            6149,
+            6157,
+            6162,
+            6168,
+            6173,
+            6183,
+            6188,
+            6194,
+            6199,
+            6205,
+            6210,
+            6218,
+            6223,
+            6229,
+            6234,
+            6240,
+            6245,
+            6253,
+            6258,
+            6264,
+            6269,
+            6275,
+            6280,
+            6288,
+            6293,
+            6299,
+            6304,
+            6311,
+            6318,
+            6325,
+            6331,
+            6336,
+            6342,
+            6347,
+            6353,
+            6358,
+            6376,
+            6385,
+            6392,
+            6399,
+            6407,
+            6414,
+            6421,
+            6430,
+            6437,
+            6446,
+            6453,
+            6460,
+            6469,
+            6478,
+            6497,
+            6505,
+            6513,
+            6521,
+            6529,
+            6537,
+            6545,
+            6553,
+            6562,
+            6570,
+            6578,
+            6586,
+            6594,
+            6602,
+            6610,
+            6618,
+            6627,
+            6641,
+            6650,
+            6658,
+            6668,
+            6676,
+            6684,
+            6696,
+            6704,
+            6713,
+            6720,
+            6728,
+            6738,
+            6748,
+            6760,
+            6768,
+            6777,
+            6786,
+            6795,
+            6806,
+            6818,
+            6826,
+            6834,
+            6848,
+            6849,
+            6853,
+            6860,
+            6868,
+            6871,
+            6875,
+            6887,
+            6894,
+            6902,
+            6910,
+            6919,
+            6926,
+            6934,
+            6942,
+            6948,
+            6956,
+            6966,
+            6974,
+            6982,
+            6990,
+            6998,
+            7006,
+            7014,
+            7021,
+            7029,
+            7037,
+            7040,
+            7044,
+            7053
+          ]
+        },
+        "成果与验收": {
+          "status": "reported_not_verified",
+          "seq": [
+            6882
+          ]
+        },
+        "用量": {
+          "status": "reported_not_verified",
+          "seq": [
+            6994,
+            7067
+          ]
+        }
+      },
+      "quality_comparison_eligible": false,
+      "efficiency_comparison_eligible": false,
+      "comparison_note": "Record validation does not approve semantic scores or verify experimental controls."
+    },
+    {
+      "task_id": "ZK-030",
+      "criterion_scores": {},
+      "partial_credit_as_reported": null,
+      "strict_completion_as_reported": null,
+      "checkpoint_status": "unknown",
+      "elapsed_seconds": 607.875,
+      "input_tokens": 2746916,
+      "output_tokens": 32001,
+      "metrics": {
+        "execution": {
+          "input_tokens": {
+            "value": 2746916,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\ZK-030\\logs\\native-execution\\monitor_summary.json",
+              "sha256": "46ede24adecf18ddb1e6fdfbcd3d2c1827bd373cbc7c0d5513035eb72f9d1c7a"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "output_tokens": {
+            "value": 32001,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\ZK-030\\logs\\native-execution\\monitor_summary.json",
+              "sha256": "46ede24adecf18ddb1e6fdfbcd3d2c1827bd373cbc7c0d5513035eb72f9d1c7a"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "elapsed_seconds": {
+            "value": 607.875,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\run.log",
+              "seq": 7340
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          }
+        },
+        "evaluation": {
+          "elapsed_seconds": {
+            "value": null,
+            "source": null,
+            "scope": "task_evaluation",
+            "missing_reason": "No evaluation was performed in this execution session."
+          },
+          "input_tokens": {
+            "value": null,
+            "source": null,
+            "scope": "task_evaluation",
+            "missing_reason": "No evaluation was performed in this execution session."
+          },
+          "output_tokens": {
+            "value": null,
+            "source": null,
+            "scope": "task_evaluation",
+            "missing_reason": "No evaluation was performed in this execution session."
+          }
+        },
+        "tool_usage": {
+          "unique_tool_calls_in_marker_interval": 18,
+          "unique_tool_calls_in_interim_session_snapshot": 30,
+          "retries_observed": 0,
+          "budget_limit": 100
+        },
+        "skill_usage": {
+          "visible_catalog_entries": 12,
+          "selected": 0,
+          "loaded": 0,
+          "skill_tool_calls": 0
+        },
+        "measurement_note": "Recorded native completions only; no independently verified billing or context isolation"
+      },
+      "record_gaps": [
+        "evaluation.elapsed_seconds: missing measurement/source/scope",
+        "evaluation.input_tokens: missing measurement/source/scope",
+        "evaluation.output_tokens: missing measurement/source/scope",
+        "missing score records or bound review/summary references"
+      ],
+      "nine_section_coverage": {
+        "运行身份": {
+          "status": "reported_not_verified",
+          "seq": [
+            7069,
+            7247,
+            1
+          ]
+        },
+        "任务输入": {
+          "status": "reported_not_verified",
+          "seq": [
+            7070,
+            7251
+          ]
+        },
+        "技能发现": {
+          "status": "reported_not_verified",
+          "seq": [
+            7252
+          ]
+        },
+        "技能选择": {
+          "status": "reported_not_verified",
+          "seq": [
+            7253
+          ]
+        },
+        "技能加载": {
+          "status": "reported_not_verified",
+          "seq": [
+            7253
+          ]
+        },
+        "配套资源": {
+          "status": "reported_not_verified",
+          "seq": [
+            7254
+          ]
+        },
+        "业务执行": {
+          "status": "reported_not_verified",
+          "seq": [
+            7085,
+            7094,
+            7101,
+            7110,
+            7117,
+            7124,
+            7133,
+            7140,
+            7147,
+            7166,
+            7173,
+            7183,
+            7193,
+            7202,
+            7218,
+            7226,
+            7235,
+            7242,
+            7255,
+            7256,
+            7259,
+            7270,
+            7278,
+            7286,
+            7296,
+            7304,
+            7312,
+            7320,
+            7328,
+            7331,
+            7335,
+            7344,
+            7354,
+            7362,
+            7370,
+            7380,
+            7390,
+            7400,
+            7410,
+            7418,
+            7425
+          ]
+        },
+        "成果与验收": {
+          "status": "reported_not_verified",
+          "seq": [
+            7340
+          ]
+        },
+        "用量": {
+          "status": "reported_not_verified",
+          "seq": [
+            7396,
+            7438
+          ]
+        }
+      },
+      "quality_comparison_eligible": false,
+      "efficiency_comparison_eligible": false,
+      "comparison_note": "Record validation does not approve semantic scores or verify experimental controls."
+    },
+    {
+      "task_id": "ZK-031",
+      "criterion_scores": {},
+      "partial_credit_as_reported": null,
+      "strict_completion_as_reported": null,
+      "checkpoint_status": "unknown",
+      "elapsed_seconds": 287.672,
+      "input_tokens": 2356025,
+      "output_tokens": 22058,
+      "metrics": {
+        "execution": {
+          "input_tokens": {
+            "value": 2356025,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\ZK-031\\logs\\native-execution\\monitor_summary.json",
+              "sha256": "127fabd34f8e609398286b59f58cb5256f47a62251920bdcb57f636072e4c12c"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "output_tokens": {
+            "value": 22058,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\ZK-031\\logs\\native-execution\\monitor_summary.json",
+              "sha256": "127fabd34f8e609398286b59f58cb5256f47a62251920bdcb57f636072e4c12c"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "elapsed_seconds": {
+            "value": 287.672,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\run.log",
+              "seq": 7693
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          }
+        },
+        "evaluation": {
+          "elapsed_seconds": {
+            "value": null,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\ZK-031\\logs\\native-execution\\monitor_summary.json",
+              "sha256": "127fabd34f8e609398286b59f58cb5256f47a62251920bdcb57f636072e4c12c"
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "This phase has not been measured"
+          },
+          "input_tokens": {
+            "value": null,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\ZK-031\\logs\\native-execution\\monitor_summary.json",
+              "sha256": "127fabd34f8e609398286b59f58cb5256f47a62251920bdcb57f636072e4c12c"
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "This phase has not been measured"
+          },
+          "output_tokens": {
+            "value": null,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\ZK-031\\logs\\native-execution\\monitor_summary.json",
+              "sha256": "127fabd34f8e609398286b59f58cb5256f47a62251920bdcb57f636072e4c12c"
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "This phase has not been measured"
+          }
+        },
+        "measurement_note": "Recorded native completions only; no independently verified billing or context isolation"
+      },
+      "record_gaps": [
+        "missing score records or bound review/summary references"
+      ],
+      "nine_section_coverage": {
+        "运行身份": {
+          "status": "reported_not_verified",
+          "seq": [
+            7440,
+            7653,
+            1
+          ]
+        },
+        "任务输入": {
+          "status": "reported_not_verified",
+          "seq": [
+            7441,
+            7654
+          ]
+        },
+        "技能发现": {
+          "status": "reported_not_verified",
+          "seq": [
+            7655
+          ]
+        },
+        "技能选择": {
+          "status": "reported_not_verified",
+          "seq": [
+            7656
+          ]
+        },
+        "技能加载": {
+          "status": "reported_not_verified",
+          "seq": [
+            7656
+          ]
+        },
+        "配套资源": {
+          "status": "reported_not_verified",
+          "seq": [
+            7657
+          ]
+        },
+        "业务执行": {
+          "status": "reported_not_verified",
+          "seq": [
+            7456,
+            7467,
+            7474,
+            7481,
+            7488,
+            7495,
+            7504,
+            7511,
+            7518,
+            7525,
+            7532,
+            7541,
+            7548,
+            7557,
+            7578,
+            7586,
+            7596,
+            7604,
+            7614,
+            7624,
+            7636,
+            7648,
+            7661,
+            7664,
+            7671,
+            7679,
+            7682,
+            7686,
+            7697,
+            7706,
+            7713,
+            7721,
+            7729,
+            7741,
+            7749,
+            7756
+          ]
+        },
+        "成果与验收": {
+          "status": "reported_not_verified",
+          "seq": [
+            7693
+          ]
+        },
+        "用量": {
+          "status": "reported_not_verified",
+          "seq": [
+            7769
+          ]
+        }
+      },
+      "quality_comparison_eligible": false,
+      "efficiency_comparison_eligible": false,
+      "comparison_note": "Record validation does not approve semantic scores or verify experimental controls."
+    },
+    {
+      "task_id": "ZK-032",
+      "criterion_scores": {},
+      "partial_credit_as_reported": null,
+      "strict_completion_as_reported": null,
+      "checkpoint_status": "unknown",
+      "elapsed_seconds": 539.25,
+      "input_tokens": 4147948,
+      "output_tokens": 29834,
+      "metrics": {
+        "execution": {
+          "input_tokens": {
+            "value": 4147948,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\ZK-032\\logs\\native-execution\\monitor_summary.json",
+              "sha256": "6347d22e15c66a443dfe2532025ae0cdc986f9af9f1b602227e9a7cfa08d3863"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "output_tokens": {
+            "value": 29834,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\ZK-032\\logs\\native-execution\\monitor_summary.json",
+              "sha256": "6347d22e15c66a443dfe2532025ae0cdc986f9af9f1b602227e9a7cfa08d3863"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "elapsed_seconds": {
+            "value": 539.25,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\run.log",
+              "seq": 8108
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          }
+        },
+        "evaluation": {
+          "elapsed_seconds": {
+            "value": null,
+            "source": null,
+            "scope": "task_evaluation",
+            "missing_reason": "Evaluation is excluded from this execution session."
+          },
+          "input_tokens": {
+            "value": null,
+            "source": null,
+            "scope": "task_evaluation",
+            "missing_reason": "Evaluation is excluded from this execution session."
+          },
+          "output_tokens": {
+            "value": null,
+            "source": null,
+            "scope": "task_evaluation",
+            "missing_reason": "Evaluation is excluded from this execution session."
+          }
+        },
+        "measurement_note": "Recorded native completions only; no independently verified billing or context isolation"
+      },
+      "record_gaps": [
+        "evaluation.elapsed_seconds: missing measurement/source/scope",
+        "evaluation.input_tokens: missing measurement/source/scope",
+        "evaluation.output_tokens: missing measurement/source/scope",
+        "missing score records or bound review/summary references"
+      ],
+      "nine_section_coverage": {
+        "运行身份": {
+          "status": "reported_not_verified",
+          "seq": [
+            7771,
+            8041,
+            1
+          ]
+        },
+        "任务输入": {
+          "status": "reported_not_verified",
+          "seq": [
+            7772,
+            8042
+          ]
+        },
+        "技能发现": {
+          "status": "reported_not_verified",
+          "seq": [
+            8043
+          ]
+        },
+        "技能选择": {
+          "status": "reported_not_verified",
+          "seq": [
+            8044
+          ]
+        },
+        "技能加载": {
+          "status": "reported_not_verified",
+          "seq": [
+            8044,
+            8045
+          ]
+        },
+        "配套资源": {
+          "status": "reported_not_verified",
+          "seq": [
+            8046
+          ]
+        },
+        "业务执行": {
+          "status": "reported_not_verified",
+          "seq": [
+            7787,
+            7796,
+            7803,
+            7810,
+            7817,
+            7824,
+            7833,
+            7840,
+            7847,
+            7854,
+            7863,
+            7870,
+            7879,
+            7885,
+            7906,
+            7915,
+            7925,
+            7933,
+            7943,
+            7956,
+            7968,
+            7976,
+            7984,
+            7998,
+            8009,
+            8016,
+            8028,
+            8036,
+            8047,
+            8053,
+            8060,
+            8068,
+            8076,
+            8084,
+            8092,
+            8097,
+            8102,
+            8112,
+            8120,
+            8128,
+            8136,
+            8146,
+            8154,
+            8164,
+            8175
+          ]
+        },
+        "成果与验收": {
+          "status": "reported_not_verified",
+          "seq": [
+            8108
+          ]
+        },
+        "用量": {
+          "status": "reported_not_verified",
+          "seq": [
+            8160,
+            8187
+          ]
+        }
+      },
+      "quality_comparison_eligible": false,
+      "efficiency_comparison_eligible": false,
+      "comparison_note": "Record validation does not approve semantic scores or verify experimental controls."
+    },
+    {
+      "task_id": "ZK-033",
+      "criterion_scores": {},
+      "partial_credit_as_reported": null,
+      "strict_completion_as_reported": null,
+      "checkpoint_status": "unknown",
+      "elapsed_seconds": 653.766,
+      "input_tokens": 7119526,
+      "output_tokens": 37353,
+      "metrics": {
+        "execution": {
+          "input_tokens": {
+            "value": 7119526,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\ZK-033\\logs\\native-execution\\monitor_summary.json",
+              "sha256": "4709fc0c2b2c43cdec672f98e064d86ea91ba47eca96abc2e4b92723a308ffc7"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "output_tokens": {
+            "value": 37353,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\ZK-033\\logs\\native-execution\\monitor_summary.json",
+              "sha256": "4709fc0c2b2c43cdec672f98e064d86ea91ba47eca96abc2e4b92723a308ffc7"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "elapsed_seconds": {
+            "value": 653.766,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\run.log",
+              "seq": 8612
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          }
+        },
+        "evaluation": {
+          "elapsed_seconds": {
+            "value": null,
+            "source": null,
+            "scope": "task_evaluation",
+            "missing_reason": "No evaluation was performed in this execution session."
+          },
+          "input_tokens": {
+            "value": null,
+            "source": null,
+            "scope": "task_evaluation",
+            "missing_reason": "No evaluation was performed in this execution session."
+          },
+          "output_tokens": {
+            "value": null,
+            "source": null,
+            "scope": "task_evaluation",
+            "missing_reason": "No evaluation was performed in this execution session."
+          }
+        },
+        "platform_tool_calls": {
+          "value": 49,
+          "source": {
+            "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\ZK-033\\logs\\native-execution\\native.session.jsonl",
+            "locator": "49 native call items in pre-final snapshot through line 383"
+          },
+          "scope": "bound_turn_pre_final",
+          "missing_reason": null
+        },
+        "budget": {
+          "time_limit_seconds": 1800,
+          "tool_call_limit": 100,
+          "time_status_at_submit": "within_limit",
+          "tool_call_status_pre_final": "within_limit"
+        },
+        "skill_statistics": {
+          "visible_catalog_count": 12,
+          "selected_count": 1,
+          "loaded_count": 1,
+          "loaded_skill": "spreadsheets:Spreadsheets",
+          "resource_files_read": 6,
+          "skill_load_failures": 0,
+          "tool_fallbacks": 1
+        },
+        "retry_count": 0,
+        "measurement_note": "Recorded native completions only; no independently verified billing or context isolation"
+      },
+      "record_gaps": [
+        "evaluation.elapsed_seconds: missing measurement/source/scope",
+        "evaluation.input_tokens: missing measurement/source/scope",
+        "evaluation.output_tokens: missing measurement/source/scope",
+        "missing score records or bound review/summary references"
+      ],
+      "nine_section_coverage": {
+        "运行身份": {
+          "status": "reported_not_verified",
+          "seq": [
+            8189,
+            1
+          ]
+        },
+        "任务输入": {
+          "status": "reported_not_verified",
+          "seq": [
+            8190
+          ]
+        },
+        "技能发现": {
+          "status": "reported_not_verified",
+          "seq": [
+            8548
+          ]
+        },
+        "技能选择": {
+          "status": "reported_not_verified",
+          "seq": [
+            8549
+          ]
+        },
+        "技能加载": {
+          "status": "reported_not_verified",
+          "seq": [
+            8550
+          ]
+        },
+        "配套资源": {
+          "status": "reported_not_verified",
+          "seq": [
+            8551
+          ]
+        },
+        "业务执行": {
+          "status": "reported_not_verified",
+          "seq": [
+            8205,
+            8214,
+            8221,
+            8230,
+            8237,
+            8244,
+            8251,
+            8260,
+            8267,
+            8286,
+            8293,
+            8303,
+            8313,
+            8321,
+            8329,
+            8337,
+            8346,
+            8353,
+            8361,
+            8369,
+            8377,
+            8385,
+            8394,
+            8401,
+            8410,
+            8417,
+            8424,
+            8432,
+            8442,
+            8453,
+            8461,
+            8468,
+            8476,
+            8484,
+            8492,
+            8501,
+            8509,
+            8516,
+            8525,
+            8535,
+            8543,
+            8552,
+            8553,
+            8554,
+            8555,
+            8559,
+            8571,
+            8579,
+            8588,
+            8595,
+            8602,
+            8606,
+            8616,
+            8624,
+            8632,
+            8640,
+            8650,
+            8660,
+            8669,
+            8677,
+            8685,
+            8690,
+            8691,
+            8696
+          ]
+        },
+        "成果与验收": {
+          "status": "reported_not_verified",
+          "seq": [
+            8612
+          ]
+        },
+        "用量": {
+          "status": "reported_not_verified",
+          "seq": [
+            8656,
+            8714
+          ]
+        }
+      },
+      "quality_comparison_eligible": false,
+      "efficiency_comparison_eligible": false,
+      "comparison_note": "Record validation does not approve semantic scores or verify experimental controls."
+    },
+    {
+      "task_id": "ZK-034",
+      "criterion_scores": {},
+      "partial_credit_as_reported": null,
+      "strict_completion_as_reported": null,
+      "checkpoint_status": "unknown",
+      "elapsed_seconds": 1177.344,
+      "input_tokens": 8182245,
+      "output_tokens": 64530,
+      "metrics": {
+        "execution": {
+          "input_tokens": {
+            "value": 8182245,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\ZK-034\\logs\\native-execution\\monitor_summary.json",
+              "sha256": "7a4f269d757f90920ca18863b1733a94b3fb4914e05e03d4a05a23b2a65fe060"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "output_tokens": {
+            "value": 64530,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\ZK-034\\logs\\native-execution\\monitor_summary.json",
+              "sha256": "7a4f269d757f90920ca18863b1733a94b3fb4914e05e03d4a05a23b2a65fe060"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "elapsed_seconds": {
+            "value": 1177.344,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\run.log",
+              "seq": 9156
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          }
+        },
+        "evaluation": {
+          "elapsed_seconds": {
+            "value": null,
+            "source": null,
+            "scope": "task_evaluation",
+            "missing_reason": "Execution-only session; no evaluation was performed."
+          },
+          "input_tokens": {
+            "value": null,
+            "source": null,
+            "scope": "task_evaluation",
+            "missing_reason": "Execution-only session; no evaluation was performed."
+          },
+          "output_tokens": {
+            "value": null,
+            "source": null,
+            "scope": "task_evaluation",
+            "missing_reason": "Execution-only session; no evaluation was performed."
+          }
+        },
+        "measurement_note": "Recorded native completions only; no independently verified billing or context isolation"
+      },
+      "record_gaps": [
+        "evaluation.elapsed_seconds: missing measurement/source/scope",
+        "evaluation.input_tokens: missing measurement/source/scope",
+        "evaluation.output_tokens: missing measurement/source/scope",
+        "missing score records or bound review/summary references"
+      ],
+      "nine_section_coverage": {
+        "运行身份": {
+          "status": "reported_not_verified",
+          "seq": [
+            8716,
+            1
+          ]
+        },
+        "任务输入": {
+          "status": "reported_not_verified",
+          "seq": [
+            8717
+          ]
+        },
+        "技能发现": {
+          "status": "reported_not_verified",
+          "seq": [
+            9131
+          ]
+        },
+        "技能选择": {
+          "status": "reported_not_verified",
+          "seq": [
+            9132
+          ]
+        },
+        "技能加载": {
+          "status": "reported_not_verified",
+          "seq": [
+            9133
+          ]
+        },
+        "配套资源": {
+          "status": "reported_not_verified",
+          "seq": [
+            9134
+          ]
+        },
+        "业务执行": {
+          "status": "reported_not_verified",
+          "seq": [
+            8732,
+            8741,
+            8748,
+            8755,
+            8762,
+            8769,
+            8774,
+            8781,
+            8790,
+            8798,
+            8805,
+            8812,
+            8819,
+            8828,
+            8835,
+            8844,
+            8867,
+            8874,
+            8883,
+            8892,
+            8902,
+            8910,
+            8917,
+            8923,
+            8930,
+            8938,
+            8946,
+            8955,
+            8962,
+            8970,
+            8979,
+            8986,
+            8994,
+            9002,
+            9012,
+            9020,
+            9029,
+            9052,
+            9062,
+            9070,
+            9078,
+            9086,
+            9094,
+            9102,
+            9111,
+            9118,
+            9126,
+            9135,
+            9141,
+            9151,
+            9160,
+            9170,
+            9178,
+            9186,
+            9194,
+            9202,
+            9210,
+            9218,
+            9226,
+            9235,
+            9242,
+            9252,
+            9260,
+            9270,
+            9278
+          ]
+        },
+        "成果与验收": {
+          "status": "reported_not_verified",
+          "seq": [
+            9156
+          ]
+        },
+        "用量": {
+          "status": "reported_not_verified",
+          "seq": [
+            9266,
+            9295
+          ]
+        }
+      },
+      "quality_comparison_eligible": false,
+      "efficiency_comparison_eligible": false,
+      "comparison_note": "Record validation does not approve semantic scores or verify experimental controls."
+    },
+    {
+      "task_id": "ZK-035",
+      "criterion_scores": {},
+      "partial_credit_as_reported": null,
+      "strict_completion_as_reported": null,
+      "checkpoint_status": "unknown",
+      "elapsed_seconds": 858.203,
+      "input_tokens": 7403342,
+      "output_tokens": 41023,
+      "metrics": {
+        "execution": {
+          "input_tokens": {
+            "value": 7403342,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\ZK-035\\logs\\native-execution\\monitor_summary.json",
+              "sha256": "938566aea966f278d4fba1214c26f3dc871e06ef0521b7b863c448bedb576e57"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "output_tokens": {
+            "value": 41023,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\ZK-035\\logs\\native-execution\\monitor_summary.json",
+              "sha256": "938566aea966f278d4fba1214c26f3dc871e06ef0521b7b863c448bedb576e57"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "elapsed_seconds": {
+            "value": 858.203,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\run.log",
+              "seq": 9719
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          }
+        },
+        "evaluation": {
+          "elapsed_seconds": {
+            "value": null,
+            "source": null,
+            "scope": "task_evaluation",
+            "missing_reason": "Execution session does not self-evaluate."
+          },
+          "input_tokens": {
+            "value": null,
+            "source": null,
+            "scope": "task_evaluation",
+            "missing_reason": "Execution session does not self-evaluate."
+          },
+          "output_tokens": {
+            "value": null,
+            "source": null,
+            "scope": "task_evaluation",
+            "missing_reason": "Execution session does not self-evaluate."
+          }
+        },
+        "skill_statistics": {
+          "catalog_entries_visible": 12,
+          "selected": 1,
+          "loaded": 1,
+          "selected_names": [
+            "documents:documents"
+          ],
+          "supporting_resources_read": 1,
+          "skill_related_tool_errors": 1,
+          "skill_related_retries_or_fallbacks": 1
+        },
+        "measurement_note": "Recorded native completions only; no independently verified billing or context isolation"
+      },
+      "record_gaps": [
+        "evaluation.elapsed_seconds: missing measurement/source/scope",
+        "evaluation.input_tokens: missing measurement/source/scope",
+        "evaluation.output_tokens: missing measurement/source/scope",
+        "missing score records or bound review/summary references"
+      ],
+      "nine_section_coverage": {
+        "运行身份": {
+          "status": "reported_not_verified",
+          "seq": [
+            9297,
+            9530,
+            1
+          ]
+        },
+        "任务输入": {
+          "status": "reported_not_verified",
+          "seq": [
+            9298,
+            9531
+          ]
+        },
+        "技能发现": {
+          "status": "reported_not_verified",
+          "seq": [
+            9532
+          ]
+        },
+        "技能选择": {
+          "status": "reported_not_verified",
+          "seq": [
+            9533
+          ]
+        },
+        "技能加载": {
+          "status": "reported_not_verified",
+          "seq": [
+            9534
+          ]
+        },
+        "配套资源": {
+          "status": "reported_not_verified",
+          "seq": [
+            9675
+          ]
+        },
+        "业务执行": {
+          "status": "reported_not_verified",
+          "seq": [
+            9313,
+            9322,
+            9329,
+            9336,
+            9343,
+            9352,
+            9360,
+            9367,
+            9376,
+            9383,
+            9392,
+            9409,
+            9417,
+            9427,
+            9437,
+            9446,
+            9453,
+            9462,
+            9469,
+            9477,
+            9485,
+            9494,
+            9501,
+            9509,
+            9517,
+            9525,
+            9538,
+            9550,
+            9561,
+            9574,
+            9584,
+            9592,
+            9602,
+            9610,
+            9618,
+            9626,
+            9634,
+            9645,
+            9656,
+            9670,
+            9676,
+            9678,
+            9682,
+            9696,
+            9704,
+            9714,
+            9718,
+            9723,
+            9731,
+            9739,
+            9747,
+            9755,
+            9763,
+            9773,
+            9781,
+            9792,
+            9800
+          ]
+        },
+        "成果与验收": {
+          "status": "reported_not_verified",
+          "seq": [
+            9719
+          ]
+        },
+        "用量": {
+          "status": "reported_not_verified",
+          "seq": [
+            9787,
+            9813
+          ]
+        }
+      },
+      "quality_comparison_eligible": false,
+      "efficiency_comparison_eligible": false,
+      "comparison_note": "Record validation does not approve semantic scores or verify experimental controls."
+    },
+    {
+      "task_id": "ZK-036",
+      "criterion_scores": {},
+      "partial_credit_as_reported": null,
+      "strict_completion_as_reported": null,
+      "checkpoint_status": "unknown",
+      "elapsed_seconds": 558.75,
+      "input_tokens": 4337727,
+      "output_tokens": 36280,
+      "metrics": {
+        "execution": {
+          "input_tokens": {
+            "value": 4337727,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\ZK-036\\logs\\native-execution\\monitor_summary.json",
+              "sha256": "883a903166bda3fffb2b9509425fc7e84c89c724c17232d640020b29650310cb"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "output_tokens": {
+            "value": 36280,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\ZK-036\\logs\\native-execution\\monitor_summary.json",
+              "sha256": "883a903166bda3fffb2b9509425fc7e84c89c724c17232d640020b29650310cb"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "elapsed_seconds": {
+            "value": 558.75,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\run.log",
+              "seq": 10176
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          }
+        },
+        "evaluation": {
+          "elapsed_seconds": {
+            "value": null,
+            "source": null,
+            "scope": "task_evaluation",
+            "missing_reason": "No evaluation performed in this execution session."
+          },
+          "input_tokens": {
+            "value": null,
+            "source": null,
+            "scope": "task_evaluation",
+            "missing_reason": "No evaluation performed."
+          },
+          "output_tokens": {
+            "value": null,
+            "source": null,
+            "scope": "task_evaluation",
+            "missing_reason": "No evaluation performed."
+          }
+        },
+        "measurement_note": "Recorded native completions only; no independently verified billing or context isolation"
+      },
+      "record_gaps": [
+        "evaluation.elapsed_seconds: missing measurement/source/scope",
+        "evaluation.input_tokens: missing measurement/source/scope",
+        "evaluation.output_tokens: missing measurement/source/scope",
+        "missing score records or bound review/summary references"
+      ],
+      "nine_section_coverage": {
+        "运行身份": {
+          "status": "reported_not_verified",
+          "seq": [
+            9815,
+            9964,
+            1
+          ]
+        },
+        "任务输入": {
+          "status": "reported_not_verified",
+          "seq": [
+            9816,
+            10158
+          ]
+        },
+        "技能发现": {
+          "status": "reported_not_verified",
+          "seq": [
+            9966
+          ]
+        },
+        "技能选择": {
+          "status": "reported_not_verified",
+          "seq": [
+            10159
+          ]
+        },
+        "技能加载": {
+          "status": "reported_not_verified",
+          "seq": [
+            10160
+          ]
+        },
+        "配套资源": {
+          "status": "reported_not_verified",
+          "seq": [
+            9967,
+            10161
+          ]
+        },
+        "业务执行": {
+          "status": "reported_not_verified",
+          "seq": [
+            9831,
+            9840,
+            9847,
+            9854,
+            9863,
+            9870,
+            9877,
+            9884,
+            9891,
+            9898,
+            9907,
+            9914,
+            9932,
+            9941,
+            9949,
+            9959,
+            9968,
+            9971,
+            9979,
+            9989,
+            9998,
+            10005,
+            10013,
+            10021,
+            10029,
+            10037,
+            10045,
+            10053,
+            10063,
+            10071,
+            10080,
+            10091,
+            10111,
+            10119,
+            10127,
+            10137,
+            10145,
+            10153,
+            10162,
+            10165,
+            10168,
+            10170,
+            10180,
+            10188,
+            10196,
+            10204,
+            10212,
+            10220,
+            10228,
+            10238,
+            10250,
+            10257,
+            10268,
+            10275,
+            10280,
+            10281,
+            10286
+          ]
+        },
+        "成果与验收": {
+          "status": "reported_not_verified",
+          "seq": [
+            10176
+          ]
+        },
+        "用量": {
+          "status": "reported_not_verified",
+          "seq": [
+            10247,
+            10300
+          ]
+        }
+      },
+      "quality_comparison_eligible": false,
+      "efficiency_comparison_eligible": false,
+      "comparison_note": "Record validation does not approve semantic scores or verify experimental controls."
+    }
+  ],
+  "native_trace_completeness_verified": false,
+  "semantic_validation": "not_performed",
+  "note": "Coverage is event presence only, not proof of content completeness or source truth. Missing token values with reasons are valid records."
+}

@@ -1,0 +1,84 @@
+{
+  "schema": "benchmark-config-snapshot-1",
+  "run_id": "20261124-141731",
+  "agent_name": "Codex",
+  "config_id": "Codex",
+  "task_scope": ["ZK-003"],
+  "created_at": "2026-11-24T14:20:51.148+08:00",
+  "user_task": "读取 D:\\project\\benchmark\\docs\\Codex监控采集使用说明.md，按照其中‘下一轮先验证一题’的指令执行，仅测试 ZK-003，Agent=Codex。使用新run_id，保留旧结果，记录实际模型、思考强度及Skill使用情况。启用codex_monitor.py，首次读取题面、材料清单或业务材料之前记录start，冻结提交时记录submit。配置、执行轨迹和用量统一写入本轮run.log。本会话只执行任务，不自评，不读取旧答案或评分材料。最终回复给我产物路径、监控目录和完整stop命令；回复结束后由我停止采集。",
+  "session": {
+    "session_id": "01a20c33-3a02-73f3-bc27-d39966a67a59",
+    "turn_id": "01a20c33-3bad-7b23-ba26-d2b34d92dbd0",
+    "rollout_file": "C:\\Users\\Admin\\.codex\\sessions\\2026\\11\\24\\rollout-2026-11-24T14-16-53-01a20c33-3a02-73f3-bc27-d39966a67a59.jsonl",
+    "dedicated_session_declared": true,
+    "context_isolation_verified": false,
+    "context_reused_for_prior_benchmark_task": false
+  },
+  "host": {
+    "cli_version": "0.169.0-alpha.11.1",
+    "client_source": "vscode",
+    "model_provider": "mini_codex",
+    "cwd": "D:\\project\\benchmark测试\\执行"
+  },
+  "model": {
+    "requested_model": null,
+    "requested_model_missing_reason": "用户未指定具体模型；要求记录当前会话实际配置",
+    "selected_model": "gpt-5.6-sol",
+    "effective_model": "gpt-5.6-sol",
+    "model_source": "当前会话原生 rollout turn_context.model",
+    "reasoning_effort": "xhigh",
+    "reasoning_effort_source": "当前会话原生 rollout turn_context.effort"
+  },
+  "permissions": {
+    "approval_policy": "never",
+    "sandbox_policy": "danger-full-access",
+    "filesystem": "unrestricted",
+    "network_access": true
+  },
+  "budget": {
+    "elapsed_seconds": 1800,
+    "tool_calls": 100,
+    "host_enforced": false,
+    "source": "统一测试指令"
+  },
+  "skills": {
+    "catalog_source": "本会话宿主注入的 Available skills 目录",
+    "visible_names": [
+      "imagegen",
+      "openai-docs",
+      "skill-creator",
+      "skill-installer",
+      "computer-use:computer-use",
+      "documents:documents",
+      "pdf:pdf",
+      "presentations:Presentations",
+      "spreadsheets:Spreadsheets",
+      "spreadsheets:excel-live-control",
+      "template-creator:template-creator",
+      "visualize:visualize"
+    ],
+    "initial_snapshot": {
+      "selected": [],
+      "loaded": [],
+      "status": "none_selected_or_loaded",
+      "reason": "读取题面前无法确认是否需要工作簿分析；run.log seq 208 保留该时点状态"
+    },
+    "selected": ["spreadsheets:Spreadsheets"],
+    "loaded": ["spreadsheets:Spreadsheets"],
+    "status": "selected_and_loaded_after_task_read",
+    "reason": "题面要求核对四份 .xlsx 已交付清单并选择真实原行；Skill 用于只读工作簿分析",
+    "entry_path": "C:\\Users\\Admin\\.codex\\plugins\\cache\\openai-primary-runtime\\spreadsheets\\26.1119.11507\\skills\\spreadsheets\\SKILL.md",
+    "entry_sha256": "07193edc35b521df08035b0f73d093dc90b46d756aa58ba0157b3e1038c4531b",
+    "artifact_tool_status": "unavailable_in_current_node_repl_because_artifact_session_rpc_not_configured",
+    "analysis_fallback": "bundled Python openpyxl read-only plus provided OOXML extraction text",
+    "complete_injection_verification": false,
+    "complete_injection_verification_missing_reason": "宿主仅暴露可见目录；无法独立证明全部路由或注入状态"
+  },
+  "monitor": {
+    "tool": "D:\\project\\benchmark\\tools\\codex_monitor.py",
+    "evidence_dir": "D:\\project\\benchmark测试\\执行\\Codex\\Codex\\20261124-141731\\ZK-003\\logs\\native-execution-r01",
+    "watch_pid_at_start": 13088,
+    "start_mark_recorded": true,
+    "usage_scope_note": "专用会话原生 usage 包含监控准备、日志、业务执行和最终回复；不是已拆出的纯业务 Token。停止后的最终汇总由用户执行 stop 后生成。"
+  }
+}

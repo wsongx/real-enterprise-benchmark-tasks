@@ -1,0 +1,10 @@
+{
+  "corrects_seq": 7334,
+  "field": "TASK_METRICS.measurement_note 中的会话级观察值",
+  "original": "写入 TASK_METRICS 时（提交后、最终回复前）会话级快照：47 条 assistant usage 记录、input 3078761、output 18652",
+  "correction": "该组数字是写入时刻的中间快照，不是本题最终用量。监控在最终回复落盘后自动停止，最终原生摘要为 96 次唯一调用、input 8786170、output 44844（monitor_summary.json，sha256 ace43686c1cf7d1cefad1aa4e6f415dfd118c9b09c3923e81025c8f0bf7b3534）",
+  "basis": "logs/native-execution/monitor_summary.json；run.log seq 7446 NATIVE_USAGE_SUMMARY",
+  "why_not_edit": "原 TASK_METRICS 行按协议不回写，保留为写入时刻的局部观察；本事件不改动原行",
+  "scope_note": "两组数字都含准备、监控、日志写入与最终回复开销，均不是剥离后的纯业务 Token；口径不同不可直接比较，比较时统一取 monitor_summary",
+  "billing_note": "coverage=recorded_completions_only_not_billing_verified，session_completion_verified=false，未经账单核对"
+}

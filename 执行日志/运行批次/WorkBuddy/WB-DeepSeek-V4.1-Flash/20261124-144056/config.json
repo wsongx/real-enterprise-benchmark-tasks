@@ -1,0 +1,73 @@
+{
+  "config_id": "WB-DeepSeek-V4.1-Flash",
+  "agent_name": "WorkBuddy",
+  "host": {
+    "product": "WorkBuddy",
+    "app_version": "5.11.3",
+    "host_kind": "workbuddy-desktop"
+  },
+  "model": {
+    "ui_selected_model": {
+      "value": null,
+      "source": "not_exposed",
+      "missing_reason": "界面所选型号未在宿主原生记录中暴露，无法读取下拉选择值"
+    },
+    "request_model": {
+      "value": "deepseek-v4.1-flash",
+      "source": "native_jsonl_providerData.requestModelId",
+      "locator": "session jsonl assistant/function_call providerData"
+    },
+    "effective_model_name": {
+      "value": "DeepSeek-V4.1-Flash",
+      "source": "native_jsonl_providerData.requestModelName"
+    },
+    "thinking_level": {
+      "value": null,
+      "source": "not_exposed",
+      "missing_reason": "宿主原生记录未出现思考档位/effort字段；仅有 reasoning 文本，不能据此推定档位"
+    }
+  },
+  "session": {
+    "session_id": "e3e88467-23c8-4d67-b281-5d8dae67dee8",
+    "conversation_request_id": "01a20c4897d47f2bbeedb7b2c77e06b2",
+    "native_file": "C:\\Users\\Admin\\.workbuddy\\projects\\c-Users-Admin-WorkBuddy-2026-11-24-14-40-10\\e3e88467-23c8-4d67-b281-5d8dae67dee8.jsonl",
+    "native_file_identity_verified": {
+      "sessionId_in_file": "e3e88467-23c8-4d67-b281-5d8dae67dee8",
+      "verified_at": "2026-11-24T14:41:16+08:00"
+    }
+  },
+  "skill_state": {
+    "visible_dirs": [
+      "C:\\Users\\Admin\\.workbuddy\\skills",
+      "C:\\Users\\Admin\\.workbuddy\\plugins\\cache\\workbuddy-builtin"
+    ],
+    "loaded_this_task": [],
+    "note": "目录可见不等于当时路由命中；本轮实际加载情况见 SKILL_STATUS"
+  },
+  "tools_and_permissions": {
+    "shell": "bash (win32, Git Bash)",
+    "secondary_shell": "available",
+    "file_tools": [
+      "Read",
+      "Write",
+      "Edit",
+      "Glob",
+      "Grep"
+    ],
+    "network": "WebSearch/WebFetch available, not used",
+    "budget": {
+      "wall_clock_minutes": 30,
+      "tool_calls": 100,
+      "host_enforced": false,
+      "note": "宿主未强制，由执行者自行控制"
+    }
+  },
+  "run": {
+    "run_id": "20261124-144056",
+    "execution_root": "D:/project/benchmark测试/执行/WorkBuddy/WB-DeepSeek-V4.1-Flash/20261124-144056",
+    "phase_scope": "ZK-003 only (单题采集验证)",
+    "context_reused": false,
+    "note": "新会话独立业务执行；本轮仅一题，单个会话请求可归属本题"
+  },
+  "recorded_at": "2026-11-24T14:41:16+08:00"
+}

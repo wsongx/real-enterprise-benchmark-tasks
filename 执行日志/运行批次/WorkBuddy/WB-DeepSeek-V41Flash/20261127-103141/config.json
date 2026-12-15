@@ -1,0 +1,79 @@
+{
+  "format": "run-config-1",
+  "run_id": "20261127-103141",
+  "config_id": "WB-DeepSeek-V41Flash",
+  "config_label_note": "config_id 是本轮实验条件标签，沿用 2026-11-24 同族标签；标签不等于宿主实际模型 ID。",
+  "agent_name": "WorkBuddy",
+  "created_at": "2026-11-27T10:31:41+08:00",
+  "run_root": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash\\20261127-103141",
+  "planned_task_ids": ["ZK-007", "ZK-009", "ZK-010", "ZK-011", "ZK-012", "ZK-017", "ZK-024", "ZK-029"],
+  "executed_in_this_session": ["ZK-007"],
+  "host": {
+    "product": "WorkBuddy",
+    "version": "5.11.0.1755",
+    "build": "7ba857670bbd606d70a2d1f54f08e678229d0caf",
+    "version_source": "C:\\Users\\Admin\\.workbuddypro\\last-launch.json"
+  },
+  "session": {
+    "session_id": "d8374c40-acf5-4454-8327-69771b7a9051",
+    "session_id_source": "CODEBUDDY_SESSION_ID 环境变量 + 原生 JSONL session-meta 核对一致",
+    "native_file": "C:\\Users\\Admin\\.workbuddypro\\projects\\c-Users-Admin-WorkBuddyPro-2026-11-27-10-30-58\\d8374c40-acf5-4454-8327-69771b7a9051.jsonl",
+    "workspace": "C:/Users/Admin/WorkBuddyPro/2026-11-27-10-30-58",
+    "dedicated_session": true
+  },
+  "model": {
+    "selected_model_label": "DeepSeek-V4.1-Flash",
+    "selected_model_source": "宿主会话声明（系统提示中的模型说明），非原生记录",
+    "request_model_id": null,
+    "request_model_id_missing_reason": "会话开始时原生 JSONL 尚无 assistant 调用，未暴露请求模型 ID；待监控采集后由 NATIVE_EVENT 补记",
+    "effective_model_id": null,
+    "effective_model_id_missing_reason": "原生记录未在会话开始阶段暴露生效模型 ID",
+    "thinking_strength": null,
+    "thinking_strength_missing_reason": "宿主界面未在原生记录中暴露思考档位，未估算"
+  },
+  "tools_and_permissions": {
+    "approval_mode": "宿主默认（未在原生记录暴露具体模式）",
+    "approval_mode_missing_reason": "未取得可验证的权限模式字段",
+    "builtin_tools_exposed": [
+      "Read", "Write", "Edit", "Glob", "Grep", "Bash", "PowerShell",
+      "TaskCreate", "TaskGet", "TaskUpdate", "TaskList", "TaskStop", "TaskOutput",
+      "Skill", "Agent", "WebSearch", "WebFetch", "present_files", "show_widget",
+      "widget_guidelines", "automation_update", "AskUserQuestion", "ToolSearch",
+      "DeferExecuteTool", "A2A*"
+    ],
+    "mcp_connectors_connected": ["feishu"],
+    "note": "工具清单取自本会话实际暴露的工具定义，不等于全部权限均已授权。"
+  },
+  "skill_visibility": {
+    "user_level_dir": "C:\\Users\\Admin\\.workbuddypro\\skills",
+    "user_level_entries": [
+      "competitive-situation-assessment", "workbuddy-book-to-skill", "workbuddy-ceo-commitments",
+      "workbuddy-meeting-followup", "workbuddy-work-memory", "workflow-data-package-update",
+      "ym-computer-use", "deeptacit-zkhw-daily-work-skill"
+    ],
+    "builtin_dir": "workbuddy-builtin（随宿主内置，会话内可见清单见 SKILL_CATALOG 事件）",
+    "plugin_dirs": [
+      "C:\\Users\\Admin\\.workbuddypro\\plugins\\cache\\workbuddy-connector-plugins-official\\feishu",
+      "C:\\Users\\Admin\\.workbuddypro\\plugins\\cache\\codebuddy-plugins-official\\find-skills"
+    ],
+    "visibility_note": "目录清单为操作时磁盘快照，目录可见不等于被路由选中或正文注入模型。"
+  },
+  "budget": {
+    "wall_clock_minutes_per_task": 30,
+    "tool_calls_per_task": 100,
+    "host_enforced": null,
+    "host_enforced_missing_reason": "宿主未暴露强制预算开关；预算为执行者自律上限，到限保留已有成果"
+  },
+  "input_isolation": {
+    "declared": "业务访问范围仅本题 input；运行配置与采集说明为操作所需资料",
+    "mount_level_isolation": false,
+    "note": "无挂载级隔离，目录分开不等于强隔离；如实说明。"
+  },
+  "protocol": {
+    "run_log": "D:\\project\\benchmark\\tasks\\real-enterprise-v0.1\\运行日志格式.md",
+    "format": "run-log-3",
+    "task_set": "real-enterprise-v0.3",
+    "task_set_version": "0.3.0-dev.2",
+    "task_version_zk007": "0.3.0-dev.1"
+  }
+}

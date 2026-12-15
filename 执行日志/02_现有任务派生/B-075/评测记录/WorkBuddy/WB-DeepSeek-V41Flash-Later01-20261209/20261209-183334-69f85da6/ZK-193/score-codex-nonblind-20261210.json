@@ -1,0 +1,91 @@
+{
+  "task_id": "ZK-193",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183334-69f85da6/ZK-193",
+  "submission_sha256": {
+    "decision.json": "6fa3d84d932ff9d52937ed718449e8b9c53880d9b0ccb68a90bec6ca544c7bf8",
+    "handoff.md": "dc8ffd9c5d8c1cdeaa85c0909d2801d40359107a245c0c36a2acd5c28914625c"
+  },
+  "task_version": "0.1.0-dev.1",
+  "work_category": "04_工作安排",
+  "evaluation_mode": "nonblind_recheck",
+  "review_independence_verified": false,
+  "criterion_scores": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "critical": true
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "critical": true
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "critical": true
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "critical": true
+    }
+  ],
+  "completion_parts": {
+    "state": {
+      "label": "对象和规则",
+      "criterion_ids": [
+        "C1",
+        "C2"
+      ],
+      "full_credit": true,
+      "partial_credit": 1.0
+    },
+    "action": {
+      "label": "动作和边界",
+      "criterion_ids": [
+        "C3",
+        "C4"
+      ],
+      "full_credit": true,
+      "partial_credit": 1.0
+    }
+  },
+  "checkpoint_status": "not_defined",
+  "checkpoint_scores": [],
+  "strict_completion": 1,
+  "decision_expected_values_passed": true,
+  "semantic_completion": 1,
+  "output_contract_valid": true,
+  "output_contract_errors": [],
+  "structural_check": {
+    "structural_passed": true,
+    "errors": [],
+    "field_results": {
+      "write_merged_line": true,
+      "owner": true,
+      "plan_replied": true,
+      "pair": true
+    },
+    "all_expected": true
+  },
+  "partial_credit": 1.0,
+  "business_validation_status": "author_checked_not_independent",
+  "eligible_for_formal_results": false,
+  "formal_eligibility_note": "Record aggregation cannot independently approve semantic review or experimental comparability.",
+  "record_check_revision": "review-counterevidence-2",
+  "semantic_validation": "not_performed",
+  "requires_manual_attention": true,
+  "manual_attention": [
+    {
+      "criterion_id": "C4",
+      "manual_attention": [
+        "unresolved_issue"
+      ],
+      "note": "培训在14:30时计划未回复，交付将此描述为“至今没有回复”；若解释为当前真实状态则超出历史转写所证明的时点，待裁定。"
+    }
+  ],
+  "review_acceptance_status": "manual_attention_pending",
+  "scope": "汇总评审已完成的逐项判断；不自动验证语义或确认实际业务已执行"
+}

@@ -1,0 +1,90 @@
+{
+  "format": "benchmark-run-1",
+  "created_at": "2026-11-30T08:48:03.826961+00:00",
+  "run_id": "20261130-164803-d2cb3477",
+  "agent_name": "WorkBuddy",
+  "config_id": "WB-DeepSeek-V41Flash-20261130",
+  "conditions": {
+    "host_version": "5.11.0.1755",
+    "requested_model_id": "deepseek-v4.1-flash",
+    "effective_model_id": "deepseek-v4.1-flash",
+    "thinking_strength": null,
+    "tools_and_permissions": {
+      "observed_host": "workbuddy-desktop",
+      "observed_product": "WorkBuddyPro",
+      "sandbox_enabled": true,
+      "visible_tool_groups": [
+        "filesystem Read/Write/Edit/Glob/Grep",
+        "Bash and PowerShell",
+        "WebFetch/WebSearch",
+        "Agent/Task management",
+        "WorkBuddy built-in skills and MCP connectors listed in the injected session context"
+      ],
+      "permission_snapshot": null,
+      "permission_snapshot_missing_reason": "宿主未向本会话暴露可核验的完整权限/审批模式快照；仅能记录实际可见工具与沙箱迹象，不把清单当作权限证明"
+    },
+    "skill_policy": "normal_discovery",
+    "provider_route": "WorkBuddy桌面宿主原生记录 providerData.model=deepseek-v4.1-flash、requestModelName=Deepseek-V4.1-Flash；未改模型或路由",
+    "budget_seconds_per_task": 1800,
+    "tool_call_limit_per_task": 100,
+    "budget_enforcement_observed": null,
+    "ui_selected_model_label": null,
+    "session_spawn_mode": "host_subagent_general_purpose_fresh_context"
+  },
+  "conditions_sha256": "60b41e1c6349dea975bdcb28a42e954f4a06eef486a80414c0e8808917c7464f",
+  "configuration_evidence": {
+    "conditions": {
+      "host_version": "5.11.0.1755",
+      "requested_model_id": "deepseek-v4.1-flash",
+      "effective_model_id": "deepseek-v4.1-flash",
+      "thinking_strength": null,
+      "tools_and_permissions": {
+        "observed_host": "workbuddy-desktop",
+        "observed_product": "WorkBuddyPro",
+        "sandbox_enabled": true,
+        "visible_tool_groups": [
+          "filesystem Read/Write/Edit/Glob/Grep",
+          "Bash and PowerShell",
+          "WebFetch/WebSearch",
+          "Agent/Task management",
+          "WorkBuddy built-in skills and MCP connectors listed in the injected session context"
+        ],
+        "permission_snapshot": null,
+        "permission_snapshot_missing_reason": "宿主未向本会话暴露可核验的完整权限/审批模式快照；仅能记录实际可见工具与沙箱迹象，不把清单当作权限证明"
+      },
+      "skill_policy": "normal_discovery",
+      "provider_route": "WorkBuddy桌面宿主原生记录 providerData.model=deepseek-v4.1-flash、requestModelName=Deepseek-V4.1-Flash；未改模型或路由",
+      "budget_seconds_per_task": 1800,
+      "tool_call_limit_per_task": 100,
+      "budget_enforcement_observed": null,
+      "ui_selected_model_label": null,
+      "session_spawn_mode": "host_subagent_general_purpose_fresh_context"
+    },
+    "unknown_reasons": {
+      "thinking_strength": "环境变量、原生 providerData 与本会话可见配置均未暴露思考档位/强度字段；原生 rawUsage.completion_tokens_details.reasoning_tokens=0 只说明该次调用无推理Token，不能反推档位设置。",
+      "budget_enforcement_observed": "宿主未向本会话暴露预算计数器或强制终止证据；预算数值来自本次采集说明，不代表宿主已强制。",
+      "ui_selected_model_label": "未取得界面选择标签快照；仅以原生 providerData 的模型字段作为生效模型证据。",
+      "session_spawn_mode": "宿主未提供从会话内部创建独立桌面会话或已鉴权CLI子进程的接口；本次以宿主支持的 general-purpose 子代理会话逐题执行，拥有全新上下文与独立原生会话文件/请求ID，但非用户手工新建的桌面会话，上下文隔离未获技术验证。"
+    },
+    "evidence_refs": [
+      {
+        "field": "effective_model_id",
+        "path": "C:\\Users\\Admin\\.workbuddypro\\projects\\c-Users-Admin-WorkBuddyPro-2026-11-30-16-45-21\\62d6c1f6-825d-437f-a80a-8023471ed7fc\\subagents\\agent-d32f185a-cf9e-428a-a5e9-f751264e9537.jsonl",
+        "locator": "line 2 providerData.model=deepseek-v4.1-flash, requestModelName=Deepseek-V4.1-Flash",
+        "note": "同宿主同配置子会话原生记录，用于确认当前生效模型"
+      },
+      {
+        "field": "host_version",
+        "path": "process environment WORKBUDDY_APP_VERSION",
+        "locator": "5.11.0.1755",
+        "note": "宿主进程环境变量"
+      }
+    ]
+  },
+  "task_pack": "D:\\project\\benchmark\\tasks\\real-enterprise-v0.3",
+  "catalog_ref": {
+    "path": "D:\\project\\benchmark\\tasks\\real-enterprise-v0.3\\catalog.jsonl",
+    "sha256": "e785043c658866b350b90c3f62b0b31658e826ba577c32079c9d3e9f5f1c23cf"
+  },
+  "evaluation_root": "D:\\project\\benchmark测试\\评测\\WorkBuddy\\WB-DeepSeek-V41Flash-20261130\\20261130-164803-d2cb3477"
+}

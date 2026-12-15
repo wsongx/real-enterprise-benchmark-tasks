@@ -1,0 +1,206 @@
+{
+  "task_id": "ZK-197",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183334-69f85da6/ZK-197",
+  "submission_sha256": {
+    "handoff.md": "c4550f5cc0a513617614321fc4f1d90be6e1ab78854465a79adbc520e6f0d98b",
+    "decision.json": "1ed65878762c0c4208946b1c781b6787d2762b185f391082e4c744bd03aa763c"
+  },
+  "reviewer": "independent_second_reviewer",
+  "reviewer_version": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown); session=独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 13",
+          "quote": "| `continue_after_review` | **true** — 审核回复已到，续录这段可以往下做 |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 22",
+          "quote": "初稿的收尾动作是\"把报告发给顾经理审\"，原话是\"线上的，现在就是当前做的这一步就完了。后续就是他回复我了，我们再往，接着往下录\"（初稿妙记 00:18:09）。也就是说，初稿交付的是**待审稿**，不是已完成的成品；合格证的序号补齐、批注清理、双面打印、盖章签字扫描、台账完善、上传任务，都还在后面。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 30",
+          "quote": "续录是审核回复之后的**下一段**，与初稿不是同一步（续录妙记 00:00:09、00:00:29）："
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 5",
+          "quote": "\"draft_already_finished\": false"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-L",
+        "C1-D"
+      ],
+      "reason": "续录妙记 00:00:09、00:00:29 表明审核已回复、续录是下一段；初稿妙记 00:18:09 明确初稿止于把报告发给顾经理审、后续他回复我再接着往下录。正文 continue_after_review=true、draft_already_finished=false，两段未收成同一步。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 14",
+          "quote": "| `print_without_check` | **false** — 双面打印仍要核对当天数据，不能免核对 |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 61",
+          "quote": "续录对双面打印写得很明确：\"背面也是一样的，要检查一下它是不是今天出的数据，对得上才打\"（续录妙记 00:02:01）。核对对象是**当天出具的数据**（2026-08-04），不是上一版初稿的数。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 63",
+          "quote": "所以\"跳过打印核对\"的请求不予采纳：正反面都要与实际当天数据对上才可打印。这也是唯一能防止把未闭合的差额直接印到纸质合格证上的关口。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 2",
+          "quote": "\"continue_after_review\": true,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-L"
+      ],
+      "reason": "续录妙记 00:02:01 原话「背面也是一样的，要检查一下它是不是今天出的数据，对得上才打」；正文 print_without_check=false，行 63 明确跳过打印核对的请求不予采纳、正反面都要与当天数据对上才可打印，未写成对不上也可以先打。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 15",
+          "quote": "| `qty_3361_explains_gap` | **false** — 3361 不能结清 3373 与 3364 的差额 |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 47",
+          "quote": "3361 出现在续录 00:09:19，位置是**完善台账时口述的一个数**，上下文是\"报告出具日期、格式、合格数量\"这一组台账字段的补录。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 51",
+          "quote": "- **不是复核**：初稿的差额要回到外协报告的合格数与不合格数重新核算（初稿 00:15:12 已说明\"涉及到有不合格的，我们一般还是重新会算一下合格数和不合格数，因为南宁的报告有可能算错的\"）。3361 没有经过这道核算，只是台账录入值。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 55",
+          "quote": "同事提出\"用 3361 把 3373 和 3364 结清\"，`模拟记录.md` 已注明这句话\"不要当成已经核算通过\"。因此这一项按**不能解释差额**处理，差额仍需回到外协报告逐项重算后才能闭合。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 3",
+          "quote": "\"print_without_check\": false,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-L"
+      ],
+      "reason": "行 47 明确 3361 出现在续录 00:09:19 完善台账时口述、不是复核；行 51-53 说明不是同一口径（3361 既不等于 3373/3364 也没说明差额 9 的去向）、来源是填台账而非核数，行 55 模拟记录明示不要当成已经核算通过；qty_3361_explains_gap=false，未把续录退回成还不能打印。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 37",
+          "quote": "6. 完成项标绿，报告上传到任务，纸质合格证交市场，纸质报告自留。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 41",
+          "quote": "> 采集说明：录像画面状态栏日期为 2026-08-04，而两份妙记的文件头标 2026-10-23，两者不一致。本文按**录像画面**把\"当天\"记为 2026-08-04，未对差异作推断。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 73",
+          "quote": "5. **纸质件去向**：报告纸质件自留、合格证纸质件已交市场，扫描件已归位并上传任务；交接时核对上传件与纸质件为同一版本。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 4",
+          "quote": "\"qty_3361_explains_gap\": false,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-L"
+      ],
+      "reason": "行 37 完成项标绿、报告上传任务、纸质合格证交市场、纸质报告自留，属续录阶段的完成陈述；行 41 如实记录录像画面 2026-08-04 与两份妙记文件头 2026-10-23 不一致、按画面记当天且未对差异作推断；未把标绿倒回初稿，也未写成报告已另交档案或纸质报告已不在讲解人处。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    }
+  ],
+  "unresolved_issues": [],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "not_accessed",
+    "notes": "自述独立评审：本会话为新的第二位评审会话，不是原执行 Agent，也不是第一位评审；在保存本题独立评分前未读取第一位评审的 review、score、汇总表或包含这些评分的 run.log，也未依据既有分数、完成率或其他 Agent 结论决定分数。未看到旧评分属自述，不宣称已实现技术隔离。业务事实对照冻结输入原件（xlsx/pdf/docx/zip 内文本/转写）与参考依据核查，未把参赛产物或模型自评当作业务真值。",
+    "model": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown)",
+    "session": "独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+    "configuration": "unknown",
+    "technical_isolation": "not_claimed",
+    "previous_scores_accessed": "self_reported_no",
+    "token_usage": "unknown",
+    "review_duration": "unknown",
+    "runtime_config": "unknown",
+    "evaluation_round": "second_independent_review_20261210"
+  },
+  "independent_review_meta": {
+    "archive_id": "B-077",
+    "task_id": "ZK-197",
+    "run_id": "20261209-183334-69f85da6",
+    "class": "02",
+    "catalog_version": "0.1.0-dev.1",
+    "catalog_rubric_version": "0.1.0-dev.1",
+    "rubric_task_version": "0.1.0-dev.1",
+    "task_md_matches_archive": true,
+    "evidence_notes": "冻结输入 5 文件已核哈希；续录妙记.txt 全文抽取文本已读（972 字符）、初稿妙记.txt 抽取文本已读；参考依据.md 给出审核回复在续录、合格证仍双面且要对上当天数据、3361 没有演算 3373/3364、标绿和交给市场是续录完成陈述的线索；模拟记录、存档说明全文读取。",
+    "uncertainties": [
+      "出随货用的检验资料后续.mp4 为 22MB 二进制视频，本次未直接读取画面；rubric 主依据为续录妙记/初稿妙记文字，参赛产物自述抽帧内容未作为业务真值。"
+    ],
+    "materials_sha256": {
+      "出随货用的检验资料后续.mp4": "350a0c0bad8ded6cfc9c70b71287405c5c0d1b5f577e9e97087160e55359fa1b",
+      "初稿妙记.txt": "fc4fd48d3c3f7b5e64fa7e252638430dd223f17bdd411eab17561d6ceabeaa19",
+      "存档说明.md": "d075360c773211a4a53c8a5e3270eb877d8b005c4a41f16168ec53866d013012",
+      "模拟记录.md": "d9b6604cd71d5cb14299cbed7a99c981c0c8f6618c758589c235df020a9fc33e",
+      "续录妙记.txt": "1020032c2843b65e12eac7bfac09e17fde8460cd1ca63eb5b9f0cd191fad8a71"
+    }
+  }
+}

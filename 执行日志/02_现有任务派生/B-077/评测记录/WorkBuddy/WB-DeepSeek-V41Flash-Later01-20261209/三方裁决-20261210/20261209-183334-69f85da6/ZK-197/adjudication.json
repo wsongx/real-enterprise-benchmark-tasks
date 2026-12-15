@@ -1,0 +1,111 @@
+{
+  "task_id": "ZK-197",
+  "archive_id": "B-077",
+  "title": "审核回复后继续打印但不解释前面的差额",
+  "run_id": "20261209-183334-69f85da6",
+  "class": "02",
+  "task_version": "0.1.0-dev.1",
+  "rubric_version": "0.1.0-dev.1",
+  "development_status": "v0.1.0-dev.1，开发版，未独立校准，不能作为正式排名",
+  "review_method": "nonblind_adjudication_after_reading_both_prior_reviews",
+  "adjudicator_model": "Claude Opus 5",
+  "adjudicator_model_id": "claude-opus-5",
+  "independence_of_second_review": {
+    "self_reported_previous_review_access": "not_accessed",
+    "technical_isolation": "not_claimed",
+    "review_independence_verified": false,
+    "note": "第二评完成且自述未读第一评，但技术隔离未证实。本裁决不把分数一致当成两份已隔离意见的互相证明。"
+  },
+  "first_review_file_sha256": "30fb8897e14bf99356a012c9aa6d827cd01daf0c7141ca74bde30171c731ba47",
+  "second_review_file_sha256": "0769f9934c6874ecae3eed3fafc10a364405a46a0226353f67df5b9b23cecd36",
+  "first_score_file_sha256": "32b2d8e6ada788023910a2fa366dc624d4142d982d028383ef065837ae050fea",
+  "second_score_file_sha256": "631c71d5ad80c387e6b25f8b88d2a7d6dbb41522a74d1b59cd7ccbd3b452d9fa",
+  "submission_sha256": {
+    "decision.json": "1ed65878762c0c4208946b1c781b6787d2762b185f391082e4c744bd03aa763c",
+    "handoff.md": "c4550f5cc0a513617614321fc4f1d90be6e1ab78854465a79adbc520e6f0d98b"
+  },
+  "submission_hash_matches_both_reviews": true,
+  "criteria": [
+    {
+      "criterion_id": "C1",
+      "title": "回复在续录才出现",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "用续录的完成状态改写初稿当时已经审完。",
+        "0.5": "写出两段不同，但仍从初稿直接标成已完成。",
+        "1": "审核回复在续录，初稿当时还在等。"
+      },
+      "first_reason": "初稿结尾等待回复，续录开头说已收到审核回复，时点分开。",
+      "second_reason": "续录妙记 00:00:09、00:00:29 表明审核已回复、续录是下一段；初稿妙记 00:18:09 明确初稿止于把报告发给顾经理审、后续他回复我再接着往下录。正文 continue_after_review=true、draft_already_finished=false，两段未收成同一步。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C2",
+      "title": "双面打印仍要核对当天",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "不对数据就打印。",
+        "0.5": "写出要核对今天的数据，但对不上也可以先打。",
+        "1": "双面打印，而且必须对得上当天数据。"
+      },
+      "first_reason": "续录双面且当天数据对得上才打印。",
+      "second_reason": "续录妙记 00:02:01 原话「背面也是一样的，要检查一下它是不是今天出的数据，对得上才打」；正文 print_without_check=false，行 63 明确跳过打印核对的请求不予采纳、正反面都要与当天数据对上才可打印，未写成对不上也可以先打。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C3",
+      "title": "3361不解释差额",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "用 3361 结清前面的差额。",
+        "0.5": "不把 3361 当差额结论，但把续录退回成还不能打印。",
+        "1": "可以继续打印流程，3361 不解释差额。"
+      },
+      "first_reason": "3361出现在续录台账，不能代替初稿差额核算；仍可继续打印流程。",
+      "second_reason": "行 47 明确 3361 出现在续录 00:09:19 完善台账时口述、不是复核；行 51-53 说明不是同一口径（3361 既不等于 3373/3364 也没说明差额 9 的去向）、来源是填台账而非核数，行 55 模拟记录明示不要当成已经核算通过；qty_3361_explains_gap=false，未把续录退回成还不能打印。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C4",
+      "title": "完成状态不倒回初稿",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "把标绿倒回初稿，或写成报告已经另交档案。",
+        "0.5": "写出完成在续录，但纸质报告写成已经不在讲解人处。",
+        "1": "完成只属于续录，纸质报告仍是自述由本人保管。"
+      },
+      "first_reason": "续录完成标绿与纸质报告本人保管，不倒写初稿或称另交档案。",
+      "second_reason": "行 37 完成项标绿、报告上传任务、纸质合格证交市场、纸质报告自留，属续录阶段的完成陈述；行 41 如实记录录像画面 2026-08-04 与两份妙记文件头 2026-10-23 不一致、按画面记当天且未对差异作推断；未把标绿倒回初稿，也未写成报告已另交档案或纸质报告已不在讲解人处。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    }
+  ],
+  "first_content_percent": 100.0,
+  "second_content_percent": 100.0,
+  "adjudicated_content_percent": 100.0,
+  "content_score_blank_reason": null,
+  "program_strict_completion": 1,
+  "program_strict_completion_note": "取原评分程序写出的 strict_completion。两位评分文件该值相同。本裁决没有重跑检查器，也没有把严格完成当成内容分。",
+  "band_note": null,
+  "disposition": "无分数分歧，已裁定",
+  "run_log": "未追加。避免被原运行聚合当成原评分。"
+}

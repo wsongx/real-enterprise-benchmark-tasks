@@ -1,0 +1,33 @@
+{
+  "schema": "codex-benchmark-config-snapshot-1",
+  "run_id": "20261127-180319",
+  "config_id": "gpt-5.6-sol-xhigh",
+  "agent_name": "Codex",
+  "task_id": "ZK-011",
+  "session_id": "01a21c74-782b-7d40-95c8-dcf50a74de67",
+  "native_rollout_file": "C:\\Users\\Admin\\.codex\\sessions\\2026\\11\\27\\rollout-2026-11-27T18-02-04-01a21c74-782b-7d40-95c8-dcf50a74de67.jsonl",
+  "host": {
+    "originator": "Codex Desktop",
+    "source": "vscode",
+    "cli_version": "0.169.0-alpha.11.1"
+  },
+  "model": {
+    "actual_turn_context_model": "gpt-5.6-sol",
+    "actual_turn_context_effort": "xhigh",
+    "evidence": "native rollout session_meta and turn_context",
+    "upstream_request_independently_verified": false,
+    "missing_reason": "The native turn_context records the host context but does not independently prove upstream routing or billing."
+  },
+  "permissions": {
+    "approval_policy": "never",
+    "sandbox_policy": "danger-full-access",
+    "filesystem": "unrestricted",
+    "network": "enabled"
+  },
+  "budget": {
+    "token_budget": null,
+    "time_budget": null,
+    "missing_reason": "No explicit token or time budget was supplied for this run."
+  },
+  "dedicated_session_scope": "This chat is dedicated to ZK-011, but native usage also includes monitoring setup, run logging, and the final response."
+}

@@ -1,0 +1,73 @@
+{
+  "format": "benchmark-run-config-1",
+  "run_id": "20261125-144831",
+  "config_id": "WB-DeepSeek-V4.1-Flash",
+  "config_id_basis": "config_id 沿用同型号既有聚合标签 WB-DeepSeek-V4.1-Flash；实际模型以本会话原生 providerData.model/requestModelId=deepseek-v4.1-flash 与宿主环境变量 CODEBUDDY_CURRENT_MODEL_ID 为准。目录聚合用标签，不代表界面型号文字被读取。",
+  "agent_name": "WorkBuddy",
+  "created_at_local": "2026-11-25T14:48:31+08:00",
+  "scope": {
+    "task_ids": ["ZK-004"],
+    "note": "本轮按用户指定仅重测 ZK-004 单题；新建本轮独立运行目录，不沿用文档中的固定续测目录，不读取旧答案、旧评分或其他题产物。"
+  },
+  "host": {
+    "product": "WorkBuddyPro",
+    "app_version": "5.11.0.1755",
+    "app_version_source": "WORKBUDDY_APP_VERSION=5.11.0.1755 与 CODEBUDDY_CUSTOM_HEADERS=X-Client-Version: 5.11.0.1755（宿主环境变量）",
+    "host_kind": "workbuddy-desktop",
+    "version_difference_note": "同一 config_id 的上一轮 20261124-144123 记录宿主 5.11.3；本轮宿主为 5.11.0.1755。模型配置相同，宿主版本不同，比较时须注意。",
+    "locale": "zh-CN",
+    "internet_environment": "cloudhosted",
+    "internet_environment_source": "CODEBUDDY_INTERNET_ENVIRONMENT=cloudhosted",
+    "internet_difference_note": "上一轮同 config_id 记录为 internal；本轮为 cloudhosted，属环境差异，未用于外部网络取证。"
+  },
+  "session": {
+    "session_id": "2c3ddda1-af9b-49d7-a32f-b7eed1a28b61",
+    "session_id_source": "CODEBUDDY_SESSION_ID 环境变量；与原生 JSONL 每行 sessionId 逐行核对一致",
+    "native_file": "C:\\Users\\Admin\\.workbuddypro\\projects\\c-Users-Admin-WorkBuddyPro-2026-11-25-14-47-55\\2c3ddda1-af9b-49d7-a32f-b7eed1a28b61.jsonl",
+    "native_file_source": "按 CODEBUDDY_SESSION_ID 在 .workbuddypro/projects 下定位并核对行内 sessionId；未按“最新文件”推断，未使用 .workbuddy 目录",
+    "conversation_request_id": "01a2117605497a71bcd3bf2aca40f90b",
+    "dedicated_session": true,
+    "context_reused": false,
+    "note": "本会话仅用于 ZK-004 单题执行；context_reused 为调用方声明，非技术隔离证明。"
+  },
+  "model": {
+    "selected_in_ui": null,
+    "selected_in_ui_missing_reason": "界面所选型号与思考档未在原生记录中单独暴露，执行上下文无法读取界面控件，不猜测",
+    "request_model_id": "deepseek-v4.1-flash",
+    "request_model_id_source": "原生 JSONL providerData.requestModelId；CODEBUDDY_CURRENT_MODEL_ID 同值",
+    "observed_model": "deepseek-v4.1-flash",
+    "observed_model_source": "原生 JSONL providerData.model",
+    "observed_model_display_name": "DeepSeek-V4.1-Flash",
+    "observed_model_display_name_source": "本次会话系统提示所述模型名，非界面读取",
+    "thinking_strength": null,
+    "thinking_strength_missing_reason": "原生 JSONL 无 reasoningEffort/思考档字段，仅有 reasoning 内容块，不等价于档位设置；保留未知",
+    "model_switch_during_task": false,
+    "user_instruction": "保持当前所选模型与思考设置，未切换模型、未改档位"
+  },
+  "tools_and_permissions": {
+    "permission_mode": "沿用会话默认权限；本轮未改权限、未安装技能、未修改题目或评分",
+    "filesystem_access": "本机读写可用：读 D:/project/benchmark 指令与本题 input，写本轮执行目录",
+    "external_systems": "未调用外部系统或真实群聊写入；飞书连接器虽可用但本题未使用",
+    "budget": {
+      "suggested_minutes": 30,
+      "suggested_tool_calls": 100,
+      "host_enforced": false,
+      "basis": "ZK-004 agent/task.md 建议预算，不是业务时限"
+    }
+  },
+  "skills": {
+    "user_skill_dir": "C:\\Users\\Admin\\.workbuddypro\\skills",
+    "project_skill_dir": "C:\\Users\\Admin\\WorkBuddyPro\\2026-11-25-14-47-55\\.workbuddypro\\skills（本轮未见该目录，视为不存在）",
+    "visible_skill_count_note": "会话可见技能含 workbuddy-builtin 插件技能、用户级技能与连接器插件技能，明细见 SKILL_CATALOG；可见不等于被路由或正文注入",
+    "explicitly_selected": [],
+    "installed_during_run": false
+  },
+  "task_version": "0.2.7",
+  "rubric_version_reference_only": "0.2.7",
+  "rubric_not_read": "本轮执行未读取任何 rubric/评分材料、reference_messages.json 或旧答案",
+  "boundaries": {
+    "start_mark": "在首次读取 task.md/materials_manifest.json/业务材料之前 mark start，实际先于首次读题",
+    "submit_mark": "冻结 ZK-004 output 时 mark submit",
+    "usage_scope_note": "本会话为本题专用，但 usage 仍包含指令阅读、监控准备、写日志与最终答复，非剥离采集开销后的纯业务用量"
+  }
+}

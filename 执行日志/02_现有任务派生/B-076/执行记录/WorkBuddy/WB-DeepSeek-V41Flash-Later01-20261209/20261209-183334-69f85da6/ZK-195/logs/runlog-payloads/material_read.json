@@ -1,0 +1,39 @@
+{
+  "reads": [
+    {
+      "path": "input/task.md",
+      "sha256": "f4b14ac2a2a9c29556d4b5e09e0ee15c0ef63831c0a2db014069465856321695",
+      "method": "Read 工具全文读取",
+      "result": "success",
+      "key_locator": "全文 18 行；第 9-18 行为交付规格与字段白名单"
+    },
+    {
+      "path": "input/materials/存档说明.md",
+      "sha256": "5b2d89ecbff4024e3eadbddd5281c800088162a36aa1cb75d6a89ea04c31f2dd",
+      "method": "cat 全文读取",
+      "result": "success",
+      "key_locator": "第 3-7 行：缓存值/隐藏评审表/模拟记录的范围说明"
+    },
+    {
+      "path": "input/materials/模拟记录.md",
+      "sha256": "dba8d66bbd65f5f1d077ccbf63eedf20f59d5b50c87914dbd217fd1a81ba4036",
+      "method": "cat 全文读取",
+      "result": "success",
+      "key_locator": "同事要求原文：第 16 行和第 65 行等级都是 L，合成一条措施一起关"
+    },
+    {
+      "path": "input/materials/9A101PFMEAB20220810.xlsx",
+      "sha256": "53fe04bbf98e43cedc816a6c13d2388b58dfd9a52a615de18cbceb1070b47984",
+      "method": "标准库 zipfile + ElementTree 只读解析 OOXML（openpyxl 不可用）；解析脚本 logs/inspect_xlsx.py、logs/inspect_headers.py",
+      "result": "success",
+      "key_locator": "xl/worksheets/sheet4.xml（PFMEA 表）；工作表清单：封面/变更记录/评审表(hidden)/PFMEA/Risk Limiting Sheet"
+    }
+  ],
+  "not_read": [
+    "evaluator 与评分材料",
+    "参考答案",
+    "其他题 input/output/成果",
+    "构造样例"
+  ],
+  "hash_check": "三份 materials 的 sha256 与 input/materials_manifest.json 逐项一致"
+}

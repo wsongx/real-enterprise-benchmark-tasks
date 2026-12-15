@@ -1,0 +1,25 @@
+{
+ "trigger": "监控进程自动停止后的完成通知（task K125ej completed）",
+ "auto_stop_signal": "completed_assistant_message_with_usage",
+ "auto_stop_source_line": 214,
+ "submit_seq": 7044,
+ "final_business_reply_captured": true,
+ "final_reply_note": "第 214 行即本轮最终业务答复，位于 submit(seq 7044) 之后、停止之前，已进入快照",
+ "usage_captured": true,
+ "summary_ref": {
+  "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183334-69f85da6\\ZK-199\\logs\\native-execution\\monitor_summary.json",
+  "sha256": null
+ },
+ "summary_sha256_missing_reason": "本次未对 monitor_summary.json 单独取哈希；内容见同目录文件",
+ "monitor_end_seq": 7330,
+ "native_usage_summary_seq": 7328,
+ "task_metrics_seq": 7329,
+ "observed_request_ids": [
+  "01a25ea16e8d748399fad401956b2cf9"
+ ],
+ "task_attribution_accepted": true,
+ "session_completion_verified": false,
+ "finding": "自动停止按 submit + 终止回复 + usage 三条件触发，绑定请求唯一；停止标记不证明宿主/账单已完整落盘",
+ "original_snapshot_preserved": true,
+ "note": "未覆盖 monitor_summary.json 与 native.session.jsonl；后续若有追加另存新捕获"
+}

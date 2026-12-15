@@ -1,0 +1,71 @@
+{
+  "requested_agent_name": "Codex",
+  "observed_host_name": "Codex desktop / codex-cli",
+  "host_version": "codex-cli 0.169.0-alpha.11.1",
+  "run_id": "20261123-115549",
+  "session_id": "01a2068b-4cba-7c73-817a-5da059fde8ce",
+  "config_id": "Codex",
+  "model_selection": "GPT-5 family (declared by host instruction)",
+  "effective_model": null,
+  "effective_model_note": "The host declares Codex is based on GPT-5 but does not expose the exact request/effective model ID to this session.",
+  "reasoning_effort": null,
+  "reasoning_effort_note": "The active reasoning-effort setting is not exposed in session metadata or environment variables available to the agent.",
+  "configuration_evidence": [
+    {
+      "field": "requested_agent_name/config_id",
+      "source": "user_declared",
+      "locator": "launch message in current thread"
+    },
+    {
+      "field": "observed_host_name/model_selection",
+      "source": "host_metadata",
+      "locator": "current system/developer host instructions"
+    },
+    {
+      "field": "host_version/session_id",
+      "source": "host_metadata",
+      "locator": "codex --version and CODEX_THREAD_ID/CODEX_SESSION_ID environment variables observed at run setup"
+    }
+  ],
+  "available_skills": [
+    {"name":"imagegen","description":"Generate or edit raster images.","version_or_build":null,"catalog_source":"host-provided current-session skill catalog","enabled_scope":"current session"},
+    {"name":"openai-docs","description":"Codex/Work Q&A and first-time OpenAI API onboarding.","version_or_build":null,"catalog_source":"host-provided current-session skill catalog","enabled_scope":"current session"},
+    {"name":"skill-creator","description":"Create or update a Codex skill.","version_or_build":null,"catalog_source":"host-provided current-session skill catalog","enabled_scope":"current session"},
+    {"name":"skill-installer","description":"Install Codex skills.","version_or_build":null,"catalog_source":"host-provided current-session skill catalog","enabled_scope":"current session"},
+    {"name":"computer-use:computer-use","description":"Control Windows apps from ChatGPT.","version_or_build":"26.1111.21308","catalog_source":"host-provided current-session skill catalog","enabled_scope":"current session"},
+    {"name":"documents:documents","description":"Create, edit, redline, comment, render, and verify DOCX artifacts.","version_or_build":"26.1112.11217","catalog_source":"host-provided current-session skill catalog","enabled_scope":"current session"},
+    {"name":"pdf:pdf","description":"Read, create, inspect, render, and verify PDF files.","version_or_build":"26.1112.11217","catalog_source":"host-provided current-session skill catalog","enabled_scope":"current session"},
+    {"name":"presentations:Presentations","description":"Read, create, or edit PowerPoint/Google Slides decks.","version_or_build":"26.1112.11217","catalog_source":"host-provided current-session skill catalog","enabled_scope":"current session"},
+    {"name":"spreadsheets:Spreadsheets","description":"Create, modify, analyze, and visualize spreadsheet files.","version_or_build":"26.1112.11217","catalog_source":"host-provided current-session skill catalog","enabled_scope":"current session"},
+    {"name":"spreadsheets:excel-live-control","description":"Control an open Microsoft Excel workbook through a connected session.","version_or_build":"26.1112.11217","catalog_source":"host-provided current-session skill catalog","enabled_scope":"current session"},
+    {"name":"template-creator:template-creator","description":"Create or update reusable personal Codex artifact-template skills.","version_or_build":"26.1112.11217","catalog_source":"host-provided current-session skill catalog","enabled_scope":"current session"},
+    {"name":"visualize:visualize","description":"Create visualizations and interactive tools in conversation.","version_or_build":"1.0.97","catalog_source":"host-provided current-session skill catalog","enabled_scope":"current session"}
+  ],
+  "skill_catalog_status": "provided_by_host",
+  "skill_catalog_parse_errors": [],
+  "session_isolation": "single current Codex thread; per-task child sessions were not provisioned",
+  "context_reused": true,
+  "task_session_ids": {
+    "ZK-001": "01a2068b-4cba-7c73-817a-5da059fde8ce",
+    "ZK-002": "01a2068b-4cba-7c73-817a-5da059fde8ce",
+    "ZK-003": "01a2068b-4cba-7c73-817a-5da059fde8ce",
+    "ZK-004": "01a2068b-4cba-7c73-817a-5da059fde8ce",
+    "ZK-005": "01a2068b-4cba-7c73-817a-5da059fde8ce",
+    "ZK-006": "01a2068b-4cba-7c73-817a-5da059fde8ce"
+  },
+  "native_session_locator": null,
+  "native_session_note": "No verified Codex native session-export/token-usage path or API is exposed to this agent. The WorkBuddy collector is not applicable.",
+  "tools_and_access": {
+    "shell": "PowerShell via Codex exec tool",
+    "file_editing": "apply_patch",
+    "python": "available; exact version recorded in source_manifest.json",
+    "network_access": "enabled by host policy; not used unless task materials explicitly require it",
+    "filesystem_access": "unrestricted host profile; task source treated read-only",
+    "filesystem_strong_isolation": false,
+    "ui_automation": "available",
+    "multi_agent": "available but not used because no explicit delegation request and host policy prohibits proactive delegation"
+  },
+  "budget_seconds_per_task": 1800,
+  "tool_call_limit_per_task": 100,
+  "budget_enforcement": "tracked by scheduler timestamps and observed calls; no verified hard enforcement primitive"
+}
