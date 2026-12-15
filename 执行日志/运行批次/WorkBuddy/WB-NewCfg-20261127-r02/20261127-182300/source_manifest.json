@@ -1,0 +1,52 @@
+{
+  "snapshot_type": "run_root_operational_sources",
+  "config_id": "WB-NewCfg-20261127-r02",
+  "run_id": "20261127-182300",
+  "recorded_at": "2026-11-27T18:24:10.895823+08:00",
+  "note": "仅记录运行协议、采集说明与工具来源；未读取构建台账、参考依据、其它任务正文、evaluator、旧答案或评分",
+  "operational_sources": [
+    {
+      "path": "D:/project/benchmark/docs/WorkBuddy新增八题执行说明.md",
+      "sha256": "2859a23beb44fab84f09a94f4ee10c4a29aa9285a5d2805a0d80c682b927c1a4",
+      "bytes": 8165,
+      "role": "本轮执行说明"
+    },
+    {
+      "path": "D:/project/benchmark/docs/WorkBuddy监控采集使用说明.md",
+      "sha256": "e2a02a2b808293092f11cda73660e00d34ff712d108be34dd54125f3b42829ac",
+      "bytes": 12355,
+      "role": "监控采集与停止流程"
+    },
+    {
+      "path": "D:/project/benchmark/tasks/real-enterprise-v0.1/运行日志格式.md",
+      "sha256": "7e3fe00078630599e453671061ef0b8affcd5e231bd0895258d3ae3c3cb6596e",
+      "bytes": 13718,
+      "role": "run-log-3 九环节运行协议"
+    },
+    {
+      "path": "D:/project/benchmark/tasks/real-enterprise-v0.3/prepare_task.py",
+      "sha256": "1cd6fbad94f5ab75fb9fa2c55e09f32be99e00c129f88b18fc1c285161ca4699",
+      "bytes": 1386,
+      "role": "单题输入导出工具（仅运行，未读取 evaluator）"
+    },
+    {
+      "path": "D:/project/benchmark/tools/workbuddy_monitor.py",
+      "sha256": "1a5dba6c80ad7a2771029e94637299b5291650e92ca6d29bd7fc1efde2023d26",
+      "bytes": 19371,
+      "role": "原生会话监控与边界标记"
+    },
+    {
+      "path": "D:/project/benchmark/tools/benchmark_runlog.py",
+      "sha256": "033b9d371f9b0882e373fa2ec74a4d5c38dfc5926bb6c1a24bec41ec3a9382a7",
+      "bytes": 18974,
+      "role": "加锁主日志追加"
+    },
+    {
+      "path": "D:/project/benchmark/tools/workbuddy_session_stats.py",
+      "sha256": "0c885ef956b60526da0cbaa62c309f02da917869334e43c4a0fb60bd57c3126c",
+      "bytes": 9695,
+      "role": "监控器复用的原生 usage 解析器（未单独运行）"
+    }
+  ],
+  "excluded_by_instruction": ["构建台账", "参考依据", "其它任务正文", "evaluator / rubric", "旧答案与其它题产物", "评分文件", "旧六题统一测试指令"]
+}

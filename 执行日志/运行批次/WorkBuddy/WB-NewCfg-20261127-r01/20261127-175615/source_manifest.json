@@ -1,0 +1,24 @@
+{
+  "snapshot_type": "root_input_source_snapshot",
+  "run_id": "20261127-175615",
+  "config_id": "WB-NewCfg-20261127-r01",
+  "note": "根快照不覆盖；只记录输入来源与运行协议，不含本题 input 文件清单（该清单由本题 INPUT_SNAPSHOT 在 mark start 之后记录）",
+  "task_collection_path": "D:\\project\\benchmark\\tasks\\real-enterprise-v0.3",
+  "collection_version": "0.3.0-dev.2",
+  "per_task_version_note": "执行说明第7行：007/009/010/011/012 单题版本为 0.3.0-dev.1，017/024/029 为 0.3.0-dev.2；按本题实际输入记录，不将集合版本强写成全部单题版本。本题实际版本待读取 input 后核对",
+  "export_tool": "D:\\project\\benchmark\\tasks\\real-enterprise-v0.3\\prepare_task.py",
+  "export_command": "python -B -X utf8 D:\\project\\benchmark\\tasks\\real-enterprise-v0.3\\prepare_task.py ZK-009 --out <运行根>\\ZK-009\\input",
+  "export_only": true,
+  "not_read": ["构建台账", "参考依据", "其他任务正文", "evaluator", "旧答案", "评分"],
+  "protocol_docs": [
+    "D:\\project\\benchmark\\docs\\WorkBuddy新增八题执行说明.md",
+    "D:\\project\\benchmark\\docs\\WorkBuddy监控采集使用说明.md",
+    "D:\\project\\benchmark\\tasks\\real-enterprise-v0.1\\运行日志格式.md"
+  ],
+  "monitor_tool": "D:\\project\\benchmark\\tools\\workbuddy_monitor.py",
+  "runlog_tool": "D:\\project\\benchmark\\tools\\benchmark_runlog.py",
+  "session_stats_tool": "D:\\project\\benchmark\\tools\\workbuddy_session_stats.py",
+  "native_session_file": "C:\\Users\\Admin\\.workbuddypro\\projects\\c-Users-Admin-WorkBuddyPro-2026-11-27-17-53-48\\3632da31-5109-4598-b600-407f0d5bc2ef.jsonl",
+  "product_config_evidence_path": "C:\\Users\\Admin\\AppData\\Local\\Temp\\workbuddy-product-spill-Vqr6H0\\acc-product-config-v3.json",
+  "product_config_evidence_note": "仅用于说明思考档位未暴露；该文件是临时产品配置，含模型能力定义，不作为当前用户选择证据"
+}

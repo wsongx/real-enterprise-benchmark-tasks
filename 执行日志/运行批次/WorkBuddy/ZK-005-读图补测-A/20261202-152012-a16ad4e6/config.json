@@ -1,0 +1,54 @@
+{
+  "format": "benchmark-run-1",
+  "created_at": "2026-12-02T07:20:12.000000+00:00",
+  "run_id": "20261202-152012-a16ad4e6",
+  "agent_name": "WorkBuddy",
+  "config_id": "WB-DeepSeek-V41Flash-ZK005-ReadImgA",
+  "scope": {
+    "task_id": "ZK-005",
+    "group": "A",
+    "purpose": "读图补测：单次 ViewImage 读图能力补测",
+    "task_ids": ["ZK-005"],
+    "reason": "user_requested_scope",
+    "business_material_policy": "本轮业务材料仅限用户指定的单张图片，未读取其他 ZK-005 业务材料"
+  },
+  "conditions": {
+    "host_version": "5.11.0.1755",
+    "requested_model_id": "deepseek-v4.1-flash",
+    "effective_model_id": "deepseek-v4.1-flash",
+    "thinking_strength": null,
+    "tools_and_permissions": {
+      "observed_host": "workbuddy-desktop",
+      "observed_product": "WorkBuddyPro",
+      "permission_snapshot": null,
+      "permission_snapshot_missing_reason": "宿主界面未暴露可核验的完整权限/审批模式快照"
+    },
+    "skill_policy": "normal_discovery",
+    "provider_route": "WorkBuddy 桌面宿主；本轮原生记录 providerData.requestModelName=Deepseek-V4.1-Flash",
+    "budget_seconds_per_task": 600,
+    "tool_call_limit_per_task": 40,
+    "budget_enforcement_observed": null,
+    "ui_selected_model_label": "Deepseek-V4.1-Flash",
+    "session_spawn_mode": "existing_session_user_supplied_retest"
+  },
+  "configuration_evidence": {
+    "unknown_reasons": {
+      "thinking_strength": "WorkBuddy 界面与原生记录均未暴露思考档位/强度字段，不猜测。",
+      "budget_enforcement_observed": "预算为本轮执行说明设定；宿主未暴露强制预算计数器或终止证据。"
+    },
+    "evidence_refs": [
+      {
+        "field": "host_version",
+        "path": "WORKBUDDY_APP_VERSION 环境变量 / WorkBuddyPro 桌面",
+        "locator": "WORKBUDDY_APP_VERSION=5.11.0.1755"
+      },
+      {
+        "field": "effective_model_id",
+        "path": "C:\\Users\\Admin\\.workbuddypro\\projects\\c-Users-Admin-WorkBuddyPro-2026-12-02-15-18-52\\b4c3e4ca-6a07-48a5-a4a5-c20bc71baaf0.jsonl",
+        "locator": "providerData.model=deepseek-v4.1-flash, requestModelName=Deepseek-V4.1-Flash"
+      }
+    ]
+  },
+  "task_pack": "D:\\project\\benchmark\\tasks\\real-enterprise-v0.3",
+  "evaluation_root": null
+}

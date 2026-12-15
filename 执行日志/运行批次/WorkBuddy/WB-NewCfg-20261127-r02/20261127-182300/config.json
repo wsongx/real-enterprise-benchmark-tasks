@@ -1,0 +1,76 @@
+{
+  "snapshot_type": "run_root_first_task_config",
+  "format": "benchmark-config-snapshot-1",
+  "config_id": "WB-NewCfg-20261127-r02",
+  "config_id_basis": "切换模型后的新配置轮次；按用户要求根据当前模型配置创建全新 config_id 与自动生成的 run_id，不复用 WB-DeepSeek-V41Flash/20261127-103141 或任何既有轮次目录",
+  "config_label_note": "中性轮次标签，不代表也不冒充宿主实际模型ID；未从任何旧目录名称推断当前模型",
+  "run_id": "20261127-182300",
+  "run_id_generated_by": "宿主本机 datetime.now().strftime('%Y%m%d-%H%M%S')，非硬编码、非沿用旧目录名",
+  "recorded_at": "2026-11-27T18:24:10.895823+08:00",
+  "run_root": "D:/project/benchmark测试/执行/WorkBuddy/WB-NewCfg-20261127-r02/20261127-182300",
+  "previous_run_root_preserved": "D:/project/benchmark测试/执行/WorkBuddy/WB-DeepSeek-V41Flash/20261127-103141",
+  "previous_run_root_untouched": true,
+  "agent_name": "WorkBuddy",
+  "session": {
+    "session_id": "26e5297f-5786-4300-9e5d-455228ee63dc",
+    "session_id_sources": [
+      "env:CODEBUDDY_SESSION_ID",
+      "env:CLAUDE_SESSION_ID",
+      "native jsonl: sessionId 与 _meta.baggage.codebuddy.session_id",
+      "env:CODEBUDDY_CONVERSATION_REQUEST_ID = 01a21c82d63370f9ab88ecb3f4e8904b 与原生 conversationRequestId 一致"
+    ],
+    "conversation_request_id": "01a21c82d63370f9ab88ecb3f4e8904b",
+    "native_session_file": "C:/Users/Admin/.workbuddypro/projects/c-Users-Admin-WorkBuddyPro-2026-11-27-18-17-38/26e5297f-5786-4300-9e5d-455228ee63dc.jsonl",
+    "native_file_verified_by": "按 session ID 精确匹配文件名及文件内 sessionId；.workbuddy 目录下无同 session 文件；未使用“最新文件”或其它会话代替",
+    "cwd": "C:/Users/Admin/WorkBuddyPro/2026-11-27-18-17-38"
+  },
+  "actual_model_configuration": {
+    "host_reported_model_id": "hy4",
+    "host_reported_model_name": "Hy4",
+    "host_reported_sources": [
+      "env:CODEBUDDY_CURRENT_MODEL_ID = hy4",
+      "native jsonl providerData.model / requestModelId = hy4，requestModelName = Hy4（本会话全部已记录行一致）",
+      "sdk conversation log: modelId = hy4"
+    ],
+    "platform_session_declaration": "claude-opus-6",
+    "platform_declaration_source": "本会话系统上下文声明“This conversation is powered by claude-opus-6”",
+    "conflict_note": "宿主/原生记录报告 hy4，平台会话声明 claude-opus-6，两者不一致。未取得可独立判定实际推理模型或界面所选型号的第三方证据；因此并列记录两者、不择一冒充、不从旧目录名推断",
+    "ui_selected_model": null,
+    "ui_selected_model_missing_reason": "环境变量、settings.json、原生会话记录与 SDK 会话日志均未暴露界面所选型号；用户明确禁止由旧目录名称推断当前模型",
+    "thinking_level": null,
+    "thinking_level_missing_reason": "原生记录、环境变量、settings.json 与 SDK 会话日志均未出现 thinking / reasoning / effort / budget_tokens 等思考档字段；未取得可核实的思考强度设置，保持用户当前设置不变、未作改动",
+    "requested_vs_effective_model_note": "原生 requestModelId 与宿主 model 均为 hy4；平台声明另有 claude-opus-6；请求模型与生效推理模型的对应关系不可核实"
+  },
+  "host": {
+    "product_name": "WorkBuddyPro",
+    "version": "5.11.0.1755",
+    "version_source": "env:WORKBUDDY_APP_VERSION",
+    "host_kind": "workbuddy-desktop",
+    "host_kind_source": "env:CODEBUDDY_HOST",
+    "working_mode_observed": "craft",
+    "working_mode_source": "sdk conversation log: mode=craft",
+    "working_mode_note": "仅为日志观察，不等同于思考强度或思考档位"
+  },
+  "planned_task_ids": ["ZK-010"],
+  "planned_scope_note": "本轮仅执行 ZK-010；用户明确授权重新测试；不自动连跑其它题，不以成功提交数反推计划范围",
+  "user_instruction_verbatim": "读取 D:\\project\\benchmark\\docs\\WorkBuddy新增八题执行说明.md，按文档执行并启用监控。\n本次是切换模型后的新一轮测试，仅执行 ZK-010，明确授权重新测试。\n保持当前选定的模型和思考设置，核实并记录实际配置；不得沿用旧目录名称推断当前模型。无法取得的配置字段写未知及原因。\n根据当前模型配置创建新的 config_id，自动生成新 run_id，在以下位置创建新运行根：\nD:\\project\\benchmark测试\\执行\\WorkBuddy\\<新config_id>\\<新run_id>\n不使用原 WB-DeepSeek-V41Flash\\20261127-103141 目录，保留全部旧产物和日志，不删除、移动或覆盖。\n为本题导出独立 input，绑定本会话真实 session ID 和原生文件启用监控。\n首次读取题面或材料前 mark start，冻结 output 时 mark submit。\n完整记录九环节，统一追加到新运行根唯一 run.log，原生轨迹作为附件保存。\n本会话只执行任务，不自评，不读取旧答案、其他题产物或评分，不因答错自行重跑。\n最终回复：实际模型和思考设置、新运行根、产物、run.log、监控目录，以及完整 PowerShell stop 命令。",
+  "budget": {
+    "per_task_minutes": 30,
+    "per_task_tool_calls": 100,
+    "source": "WorkBuddy新增八题执行说明.md 第54行",
+    "host_enforced": null,
+    "host_enforced_missing_reason": "未观察到宿主强制计时或调用次数上限，仅按说明登记为计划预算"
+  },
+  "tool_permissions": {
+    "observed_capabilities": ["本地文件读写", "Bash/PowerShell 命令执行", "Web 检索与抓取", "技能发现与加载", "任务管理", "结果展示"],
+    "complete_permission_set": null,
+    "complete_permission_set_missing_reason": "宿主未暴露完整权限清单与挂载级隔离状态，无法枚举"
+  },
+  "isolation": {
+    "per_task_directories": true,
+    "mount_level_isolation": null,
+    "mount_level_isolation_missing_reason": "执行说明明确“无挂载级隔离时如实说明，目录分开不等于强隔离”；本轮未提供挂载级隔离证据",
+    "context_isolation_verified": false
+  },
+  "unknown_fields": ["ui_selected_model", "thinking_level", "host_enforced", "complete_permission_set", "mount_level_isolation", "effective_inference_model_due_to_source_conflict"]
+}

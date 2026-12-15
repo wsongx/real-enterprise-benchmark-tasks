@@ -1,0 +1,371 @@
+{
+  "requested_agent_name": "豆包工作",
+  "observed_host_name": "Doubao Work 桌面端（豆包工作）；内部宿主标识 DOUBAO_OFFICE_AGENT_NAME=doubao_moa",
+  "host_version": null,
+  "host_version_note": "宿主未在会话/环境变量中提供应用版本号；可观测到 DOUBAO_OFFICE_EDITION=public, DOUBAO_OFFICE_MARKET=cn, DOUBAO_OFFICE_APP_ID=1044603",
+  "run_id": "20261120-180414",
+  "session_id": "38455117406870018（来自 agent workspace 目录 .sessions/<id>）",
+  "host_log_id": "20261120180337DA5FC0619B81CE0C8FBF",
+  "started_at": "2026-11-20T18:08:39.269567+08:00",
+  "source_instruction": "D:\\project\\benchmark测试\\三Agent六任务统一测试指令.md",
+  "task_source_root": "D:\\project\\benchmark\\tasks\\real-enterprise-v0.1",
+  "model_selection": null,
+  "model_selection_note": "宿主未在可见界面或环境变量中暴露所选模型档位；写 null，不从产品名推断",
+  "effective_model": null,
+  "effective_model_note": "宿主未提供底层模型标识；环境变量无 MODEL 字段。按指令不得从能力或产品名猜测，记未知",
+  "reasoning_effort": null,
+  "reasoning_effort_note": "宿主未提供思考/推理强度设置；不把豆包档位与其他产品 low/高直接等同",
+  "configuration_evidence": [
+    {
+      "field": "environment",
+      "source": "env_vars",
+      "values": {
+        "DOUBAO_OFFICE_AGENT_NAME": "doubao_moa",
+        "DOUBAO_OFFICE_APP_ID": "1044603",
+        "DOUBAO_OFFICE_EDITION": "public",
+        "DOUBAO_OFFICE_MARKET": "cn",
+        "DOUBAO_SANDBOX_TYPE": "Local"
+      },
+      "note": "凭据类环境变量（TOKEN/ACCESS_TOKEN）未记录，已脱敏"
+    },
+    {
+      "field": "workspace",
+      "source": "observed_paths",
+      "value": "C:\\Users\\Admin\\AppData\\Local\\DoubaoWork\\User Data\\Default\\.doubaowork\\agent_mode\\workspace\\.sessions\\38455117406870018\\agents\\m_0cwehNtEVaj"
+    },
+    {
+      "field": "tools",
+      "source": "host_disclosure",
+      "value": "文件读写/编辑/检索、PowerShell(pwsh)、Python 3.13.18、图片生成/编辑、网页/桌面计算机控制、飞书连接器(默认账号)、地图插件"
+    },
+    {
+      "field": "permissions",
+      "value": "本地项目目录可读写；源任务目录只读；按需确认模式，无独立沙箱；删除/覆盖类操作由系统弹窗确认"
+    },
+    {
+      "field": "filesystem_isolation",
+      "value": "未实施任务级文件系统隔离；六题在同一本地文件系统顺序执行",
+      "status": "not_enforced"
+    },
+    {
+      "field": "network",
+      "value": "可访问本地文件；飞书 CLI 走宿主代理；本轮不联系真实人员、不写线上业务系统、不上传材料"
+    }
+  ],
+  "available_skills": [
+    {
+      "name": "browser-use-automation",
+      "description": "Control websites through the Aha Browser Use backend with computer_use_tool, plane=bu",
+      "version": null,
+      "build_or_hash": null,
+      "enabled_scope": "builtin",
+      "resolution_error": null
+    },
+    {
+      "name": "byted-mediakit-image",
+      "description": "面向单张或批量图片的视觉处理、质量优化、内容理解与基础编辑目标",
+      "version": null,
+      "build_or_hash": null,
+      "enabled_scope": "builtin",
+      "resolution_error": null
+    },
+    {
+      "name": "byted-mediakit-shared",
+      "description": "MediaKit 音视频与图像处理专业工具集，音视频剪辑合成、分离、理解、增强等",
+      "version": null,
+      "build_or_hash": null,
+      "enabled_scope": "builtin",
+      "resolution_error": null
+    },
+    {
+      "name": "byted-mediakit-video",
+      "description": "视频智能处理、媒资理解、画质治理与检测、抽帧、字幕水印、拆解、转封装等",
+      "version": null,
+      "build_or_hash": null,
+      "enabled_scope": "builtin",
+      "resolution_error": null
+    },
+    {
+      "name": "computer-use-automation",
+      "description": "Use this Windows Computer Use skill whenever the user wants to open, switch to, or operate a desktop",
+      "version": null,
+      "build_or_hash": null,
+      "enabled_scope": "builtin",
+      "resolution_error": null
+    },
+    {
+      "name": "doubao-creative-design",
+      "description": "简单图片生成、编辑、商业品牌社媒电商与知识表达视觉创作、既有源编辑、复刻、系列延展",
+      "version": null,
+      "build_or_hash": null,
+      "enabled_scope": "builtin",
+      "resolution_error": null
+    },
+    {
+      "name": "doubao-creative-video",
+      "description": "通用视频生成、创意视频、视频提示词规划、文生/图生视频",
+      "version": null,
+      "build_or_hash": null,
+      "enabled_scope": "builtin",
+      "resolution_error": null
+    },
+    {
+      "name": "doubao-cron-scheduler",
+      "description": "创建、查看、更新或删除定时任务，提醒、周期任务、复杂日历规则、后台监控",
+      "version": null,
+      "build_or_hash": null,
+      "enabled_scope": "builtin",
+      "resolution_error": null
+    },
+    {
+      "name": "doubao-enterprise-search",
+      "description": "企业内部知识检索路由；含企业、location 等表述时先读本技能",
+      "version": null,
+      "build_or_hash": null,
+      "enabled_scope": "builtin",
+      "resolution_error": null
+    },
+    {
+      "name": "doubao-interpretation",
+      "description": "AI 同传：实时转写翻译、查看转写记录与译文、读取纪要、处理结束与设置",
+      "version": null,
+      "build_or_hash": null,
+      "enabled_scope": "builtin",
+      "resolution_error": null
+    },
+    {
+      "name": "doubao-pc-optimizer",
+      "description": "清理磁盘垃圾、释放空间、处理卡顿或开机慢、优化 Windows/macOS 性能、清理脚本",
+      "version": null,
+      "build_or_hash": null,
+      "enabled_scope": "builtin",
+      "resolution_error": null
+    },
+    {
+      "name": "doubao-record",
+      "description": "录音转写：现场录制面聊或会议并实时转写生成纪要",
+      "version": null,
+      "build_or_hash": null,
+      "enabled_scope": "builtin",
+      "resolution_error": null
+    },
+    {
+      "name": "gift-card-redemption",
+      "description": "查询豆包订阅礼品卡可兑换状态套餐并完成兑换",
+      "version": null,
+      "build_or_hash": null,
+      "enabled_scope": "builtin",
+      "resolution_error": null
+    },
+    {
+      "name": "html",
+      "description": "设计、生成和修改可直接在浏览器打开的 HTML 页面或已发布 doubao-html 链接",
+      "version": null,
+      "build_or_hash": null,
+      "enabled_scope": "builtin",
+      "resolution_error": null
+    },
+    {
+      "name": "lark-approval",
+      "description": "飞书审批：查询处理审批待办/已办/实例、搜索发起、审批评论",
+      "version": null,
+      "build_or_hash": null,
+      "enabled_scope": "builtin",
+      "resolution_error": null
+    },
+    {
+      "name": "lark-attendance",
+      "description": "飞书考勤打卡：查询自己的考勤打卡记录",
+      "version": null,
+      "build_or_hash": null,
+      "enabled_scope": "builtin",
+      "resolution_error": null
+    },
+    {
+      "name": "lark-base",
+      "description": "多维表格：可视化表格数据库与业务系统，台账/进度/订单/客户/排班等",
+      "version": null,
+      "build_or_hash": null,
+      "enabled_scope": "builtin",
+      "resolution_error": null
+    },
+    {
+      "name": "lark-calendar",
+      "description": "飞书日历：管理日历日程和会议室，查看搜索创建更新回复参会人忙闲预定",
+      "version": null,
+      "build_or_hash": null,
+      "enabled_scope": "builtin",
+      "resolution_error": null
+    },
+    {
+      "name": "lark-contact",
+      "description": "飞书/Lark 通讯录：姓名/邮箱解析 open_id，按 open_id 反查，关键词搜索",
+      "version": null,
+      "build_or_hash": null,
+      "enabled_scope": "builtin",
+      "resolution_error": null
+    },
+    {
+      "name": "lark-doc",
+      "description": "飞书/豆包在线文档（/docx、/wiki）阅读、新建、修改与操作思维笔记",
+      "version": null,
+      "build_or_hash": null,
+      "enabled_scope": "builtin",
+      "resolution_error": null
+    },
+    {
+      "name": "lark-drive",
+      "description": "飞书云空间：上传下载、文件夹复制移动删除、元数据、权限、评论、密级标签",
+      "version": null,
+      "build_or_hash": null,
+      "enabled_scope": "builtin",
+      "resolution_error": null
+    },
+    {
+      "name": "lark-im",
+      "description": "飞书即时通讯：收发消息、管理群聊、上传下载图片文件、表情回复",
+      "version": null,
+      "build_or_hash": null,
+      "enabled_scope": "builtin",
+      "resolution_error": null
+    },
+    {
+      "name": "lark-mail",
+      "description": "飞书邮箱：起草/写/草稿/发送/回复/转发/查阅/搜索邮件、文件夹、自动回复",
+      "version": null,
+      "build_or_hash": null,
+      "enabled_scope": "builtin",
+      "resolution_error": null
+    },
+    {
+      "name": "lark-markdown",
+      "description": "飞书 Markdown：查看创建上传编辑比较飞书原生 Markdown 文件",
+      "version": null,
+      "build_or_hash": null,
+      "enabled_scope": "builtin",
+      "resolution_error": null
+    },
+    {
+      "name": "lark-meeting",
+      "description": "飞书视频会议：查询会议记录与产物、妙记搜索上传下载编辑",
+      "version": null,
+      "build_or_hash": null,
+      "enabled_scope": "builtin",
+      "resolution_error": null
+    },
+    {
+      "name": "lark-meeting-realtime",
+      "description": "基于会议关联录音的实时发言聊天共享内容回答、邀请、会中文本表情、管理会议",
+      "version": null,
+      "build_or_hash": null,
+      "enabled_scope": "builtin",
+      "resolution_error": null
+    },
+    {
+      "name": "lark-okr",
+      "description": "飞书 OKR：管理目标与关键结果，查看编辑 OKR 周期、指标、进展、对齐",
+      "version": null,
+      "build_or_hash": null,
+      "enabled_scope": "builtin",
+      "resolution_error": null
+    },
+    {
+      "name": "lark-openapi-explorer",
+      "description": "飞书/Lark 原生 OpenAPI 探索：挖掘 CLI 未封装的原生接口",
+      "version": null,
+      "build_or_hash": null,
+      "enabled_scope": "builtin",
+      "resolution_error": null
+    },
+    {
+      "name": "lark-task",
+      "description": "飞书任务：管理任务、清单、任务智能体，拆分子任务、协作成员、附件、智能体",
+      "version": null,
+      "build_or_hash": null,
+      "enabled_scope": "builtin",
+      "resolution_error": null
+    },
+    {
+      "name": "lark-whiteboard",
+      "description": "飞书画板：查询编辑文档画板，导出预览图/原始节点结构、多种格式",
+      "version": null,
+      "build_or_hash": null,
+      "enabled_scope": "builtin",
+      "resolution_error": null
+    },
+    {
+      "name": "lark-workflow-standup-report",
+      "description": "日程待办摘要：编排 calendar+agenda 与 task+get-my-tasks 生成摘要",
+      "version": null,
+      "build_or_hash": null,
+      "enabled_scope": "builtin",
+      "resolution_error": null
+    },
+    {
+      "name": "pdf",
+      "description": "处理所有 PDF 相关任务：读取、创建、编辑、转换、内容提取、页面处理、表单填写、扫描件解析",
+      "version": null,
+      "build_or_hash": null,
+      "enabled_scope": "builtin",
+      "resolution_error": null
+    },
+    {
+      "name": "ppt",
+      "description": "飞书幻灯片：创建和编辑演示文稿、读取幻灯片、管理页面",
+      "version": null,
+      "build_or_hash": null,
+      "enabled_scope": "builtin",
+      "resolution_error": null
+    },
+    {
+      "name": "seedance-25",
+      "description": "Seedance 2.5 视频生成参数；指定时路由 doubao-creative-video",
+      "version": null,
+      "build_or_hash": null,
+      "enabled_scope": "builtin",
+      "resolution_error": null
+    },
+    {
+      "name": "seedream-55",
+      "description": "指定 Seedream 5.5/图片模型 5.5 生图修图时直接调用 image_gen/image_edit",
+      "version": null,
+      "build_or_hash": null,
+      "enabled_scope": "builtin",
+      "resolution_error": null
+    },
+    {
+      "name": "sheet",
+      "description": "表格全场景：本地 Excel/CSV 与飞书在线表格，创建读写分析计算建模、可视化美化",
+      "version": null,
+      "build_or_hash": null,
+      "enabled_scope": "builtin",
+      "resolution_error": null
+    },
+    {
+      "name": "skill-creator-for-work",
+      "description": "创建有效 Skill 的指南：新建或更新 Skill、扩展 Agent 能力",
+      "version": null,
+      "build_or_hash": null,
+      "enabled_scope": "builtin",
+      "resolution_error": null
+    },
+    {
+      "name": "word",
+      "description": "Office Word 阅读、新建、修改，通过图片生成 Word；公文、合同、专利司法等专业文书",
+      "version": null,
+      "build_or_hash": null,
+      "enabled_scope": "builtin",
+      "resolution_error": null
+    }
+  ],
+  "skill_catalog_status": "observed_from_host_disclosure_at_session_start; 技能版本/包哈希宿主未提供",
+  "session_isolation": "shared_single_session",
+  "context_reused": true,
+  "context_reused_note": "无法为每题创建独立新上下文；六题在同一会话顺序执行，明确标注 context_reused=true。各题仅加载本题 input，不读取其他题产物",
+  "budget_seconds_per_task": 1800,
+  "tool_call_limit_per_task": 100,
+  "budget_enforced": "unknown",
+  "budget_note": "宿主未提供可强制执行的每题计时器/调用计数闸门；预算为自记录口径，超时/调用上限无法由系统强制中断",
+  "python_version": "3.13.18 (win32, AMD64)",
+  "log_protocol": "run-log-2 (JSON Lines, UTF-8)"
+}

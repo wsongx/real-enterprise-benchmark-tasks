@@ -1,0 +1,72 @@
+{
+  "config_id": "WB-NewCfg-20261127-r01",
+  "run_id": "20261127-175615",
+  "agent_name": "WorkBuddy",
+  "config_kind": "new_configuration_test",
+  "config_label_note": "本次新建的配置标签，不与任何既有配置目录复用；标签不冒充宿主实际模型ID",
+  "new_run_root": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-NewCfg-20261127-r01\\20261127-175615",
+  "old_runs_preserved": true,
+  "old_run_root_reused": false,
+  "old_answers_or_scores_read": false,
+  "actual_model": {
+    "reported_model_id": "hy4",
+    "requested_model_id": "hy4",
+    "request_model_name": "Hy4",
+    "evidence": [
+      "env:CODEBUDDY_CURRENT_MODEL_ID=hy4",
+      "native providerData.model=hy4 (36 records)",
+      "native providerData.requestModelId=hy4 (36 records)",
+      "native providerData.requestModelName=Hy4 (36 records)"
+    ],
+    "ui_selected_label": null,
+    "ui_selected_missing_reason": "宿主未暴露界面所选型号的可核实标识；仅登记原生记录与环境变量报告的模型ID"
+  },
+  "thinking_setting": {
+    "value": null,
+    "user_declared": "使用当前选定的新模型和思考设置",
+    "missing_reason": "宿主环境变量与本会话原生记录均未暴露思考强度档位值；产品配置 acc-product-config-v3.json 中 hy4 条目的 reasoning.effort=high / summary=auto 属于模型能力定义，不是用户当前实际选定档位，不冒充。无法取得，记为 null。",
+    "observed_related": {
+      "CODEBUDDY_REASONING_ONLY_END_TURN": "1",
+      "product_config_hy4_reasoning": {"effort": "high", "summary": "auto", "supportsReasoning": true, "nature": "模型能力定义，非当前选择证据"},
+      "native_reasoning_events": "原生记录存在宿主暴露的 reasoning 文本片段，不代表档位设置"
+    }
+  },
+  "host": {
+    "product": "WorkBuddyPro",
+    "app_version": "5.11.0.1755",
+    "host_tag": "workbuddy-desktop",
+    "session_meta_version": "2.176.0",
+    "version_note": "app_version 来自 WORKBUDDY_APP_VERSION，session_meta_version 来自会话元数据 version，两者来源不同，均如实登记"
+  },
+  "session": {
+    "session_id": "3632da31-5109-4598-b600-407f0d5bc2ef",
+    "conversation_request_id": "01a21c6ce70a7940bd3577a9839a9e45",
+    "native_session_file": "C:\\Users\\Admin\\.workbuddypro\\projects\\c-Users-Admin-WorkBuddyPro-2026-11-27-17-53-48\\3632da31-5109-4598-b600-407f0d5bc2ef.jsonl",
+    "dedicated_session_declared": true,
+    "context_isolation_verified": false
+  },
+  "planned_task_scope": ["ZK-009"],
+  "planned_task_scope_note": "用户本次明确只执行 ZK-009 且指定新配置/新根；执行说明中的八题列表属于另一轮计划，不作为本轮统计范围，不自动连跑或重跑其他题",
+  "budget": {
+    "per_task_minutes": 30,
+    "per_task_tool_calls": 100,
+    "budget_source": "执行说明第6条沿用；读取、Skill、工具、重试和日志均计入",
+    "host_enforced": null,
+    "host_enforced_missing_reason": "宿主是否强制限制未暴露"
+  },
+  "tools_and_permissions": {
+    "observed": "本地文件读写、命令行执行、技能加载、可视化、联网检索等工具在本会话可用（来源：宿主注入的工具清单）",
+    "permission_boundary": null,
+    "permission_boundary_missing_reason": "完整工具权限边界与沙箱范围未由宿主结构化暴露；无挂载级隔离证据",
+    "isolation_note": "目录分开不等于强隔离，本次如实说明"
+  },
+  "skill_visibility": {
+    "source": "宿主在会话上下文中注入的可用技能清单（当时可见，非事后磁盘清单）",
+    "user_level_dir": "C:\\Users\\Admin\\.workbuddypro\\skills",
+    "builtin_dir_env": "CODEBUDDY_BUILTIN_SKILLS_DIR",
+    "connector_skill_dir": "C:\\Users\\Admin\\.workbuddypro\\plugins\\cache\\workbuddy-connector-plugins-official\\feishu",
+    "package_hashes": null,
+    "package_hashes_missing_reason": "技能包版本与哈希未由宿主暴露"
+  },
+  "unknown_fields": ["界面所选型号", "思考强度档位值", "工具权限边界", "技能包版本与哈希", "纯业务Token拆分", "宿主是否强制预算"]
+}
