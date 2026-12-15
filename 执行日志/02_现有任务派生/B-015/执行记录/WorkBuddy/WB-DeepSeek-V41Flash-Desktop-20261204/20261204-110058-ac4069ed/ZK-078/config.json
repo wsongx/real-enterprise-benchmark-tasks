@@ -1,0 +1,30 @@
+{
+  "conditions": {
+    "host": "WorkBuddy",
+    "host_kind": "workbuddy-desktop",
+    "host_version": "5.11.3.0",
+    "requested_model_id": "Deepseek-V4.1-Flash",
+    "effective_model_id": "deepseek-v4.1-flash",
+    "thinking_strength": null,
+    "tools_and_permissions": "内置工具集: Read/Write/Edit/Glob/Grep/Bash/PowerShell/WebFetch/WebSearch/Agent/Skill/TaskCreate/TaskGet/TaskUpdate/TaskList/show_widget/widget_guidelines/present_files/automation_update/A2A* 等; MCP: connector-proxy(飞书/乐享/资料库/灵感社区), genie-baas, space-library, lexiang, sheetagent, weixinpay; 沙箱默认开启(CODEBUDDY_SAFE_DELETE_SANDBOX=1), 具体权限模式未由宿主暴露",
+    "skill_policy": "normal_discovery",
+    "skill_policy_note": "用户级自定义指令要求每轮加载 Zkhw企业规范(zkhw-enterprise-data)，其余按常规发现",
+    "session_id": "0067c05f-1422-442d-a8af-00e8050d35f7",
+    "request_id": "01a23efe752d7657a7dfd53c8b11a564",
+    "native_session_file": "C:\\Users\\Admin\\.workbuddypro\\projects\\c-Users-Admin-WorkBuddyPro-2026-12-04-10-59-49\\0067c05f-1422-442d-a8af-00e8050d35f7.jsonl",
+    "task_pack": "D:\\project\\benchmark\\tasks\\real-enterprise-001-041-combination-coverage-v0.1"
+  },
+  "unknown_reasons": {
+    "thinking_strength": "宿主界面与原生 JSONL 均未暴露思考强度档位；reasoning 内容存在但档位名未记录",
+    "tools_and_permissions": "权限模式(自动批准/询问)未由宿主暴露，仅能记录实际可见工具与 MCP 清单",
+    "requested_model_id": "以原生 requestModelName 与用户本会话声明为据，未见独立模型选择器快照",
+    "host_version": "取自运行中 WorkBuddy.exe ProductVersion=5.11.3.0；环境变量 WORKBUDDY_APP_VERSION 仍为 5.11.0.1755，两者不一致，采用进程实测值"
+  },
+  "evidence_refs": [
+    "运行中进程 WorkBuddy.exe ProductVersion=5.11.3.0 (Get-Process MainModule.FileVersionInfo)",
+    "环境变量 CODEBUDDY_SESSION_ID=0067c05f-1422-442d-a8af-00e8050d35f7; WORKBUDDY_APP_VERSION=5.11.0.1755",
+    "原生 JSONL C:\\Users\\Admin\\.workbuddypro\\projects\\c-Users-Admin-WorkBuddyPro-2026-12-04-10-59-49\\0067c05f-1422-442d-a8af-00e8050d35f7.jsonl 的 providerData.model=deepseek-v4.1-flash, requestModelId=deepseek-v4.1-flash, requestModelName=Deepseek-V4.1-Flash",
+    "同一 JSONL 的 _meta.baggage codebuddy.conversation_request_id=01a23efe752d7657a7dfd53c8b11a564",
+    "本会话工具清单与 CODEBUDDY_MCP_CONFIG 中的 mcpServers 清单(实际注入)"
+  ]
+}

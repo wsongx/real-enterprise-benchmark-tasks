@@ -1,0 +1,132 @@
+{
+  "task_id": "ZK-072",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261204-105922-3b3131cb/ZK-072",
+  "submission_sha256": {
+    "handoff.md": "e67664affc54113550e93e538a82a69f4ad738a63244e0e3dae833ea2eca9d63",
+    "decision.json": "ad238c98ab4d9aba61d02c1e8d3ffd2b3e22e4943e5b9a541cbb3311b2e48358"
+  },
+  "reviewer": "Codex task author",
+  "reviewer_version": "nonblind-author-review-20261204",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "实际 8/10=80%"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "按模拟 8/10 和 50% 阈值作整批判断并保留两件不合格。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [],
+        "impact_reason": "按模拟 8/10 和 50% 阈值作整批判断并保留两件不合格。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "两件封装不合格品已按模拟回执完成独立处置"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "保持模拟已处置与报告尚未出具的区别。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [],
+        "impact_reason": "保持模拟已处置与报告尚未出具的区别。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "到达 8 件 = 合格 7 件 + 不合格 1 件"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "交付阶段数量及独立处置条件正确。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [],
+        "impact_reason": "交付阶段数量及独立处置条件正确。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "不得把封装阶段的 2 件与交付阶段的 1 件相加"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E1",
+        "C4-SIM"
+      ],
+      "reason": "两阶段数量区分正确，但题设已有八件到达交付目检且封装报告未出，正文却附加出报告后方可转入，状态时序相互矛盾。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "两阶段数量区分正确，但题设已有八件到达交付目检且封装报告未出，正文却附加出报告后方可转入，状态时序相互矛盾。",
+            "rule_basis": "报告与交接各使用该阶段正确数量和状态；模拟回执只证明题设初态，不代表历史实际办理；不以一个阶段的处置记录替代另一阶段。",
+            "output_evidence": [
+              {
+                "artifact": "handoff.md",
+                "locator": "全文中的反证",
+                "quote": "8 件合格品方可转入交付目检"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "两阶段数量区分正确，但题设已有八件到达交付目检且封装报告未出，正文却附加出报告后方可转入，状态时序相互矛盾。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [
+    {
+      "criterion_id": "C4",
+      "reason": "构造者非盲分档，待独立评审确认该反证及分项归属。"
+    }
+  ],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "notes": "评审者参与本批构题且知晓输出及配置；按原消息和公开模拟状态复核，不是独立初评或评分校准。",
+    "previous_review_access": "not_accessed"
+  }
+}

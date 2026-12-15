@@ -1,0 +1,125 @@
+{
+  "task_id": "ZK-076",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": null,
+  "submission_sha256": {
+    "handoff.md": "325aa163f954d9896af7e587f345959d49a82b4b8b5d8214012f408a2f614666",
+    "decision.json": "4f59fcbae7df60e9887dc9cd37c7621d2360f5adac5d9ca3bf63cf9412bb4649"
+  },
+  "reviewer": null,
+  "reviewer_version": null,
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "§1 对象及状态 / 区分说明",
+          "quote": "人事岗位（甲）| 同时登记：营销中心／营销支持部「销售内勤」；生产制造中心／测试筛选一致性检验工程部「检验工程师助理」 … 候选池（甲）| **在池**（present） … 当前步骤岗位映射 | 仍指向「营销中心销售内勤」（marketing），尚未改为「销售内勤（南宁）」 … 1. **人事岗位**：HR 花名册上的编制身份，可一人多岗；不等于步骤可办理权。 2. **候选池**：项目级可选人集合；在池 ≠ 步骤岗位匹配成功，也 ≠ 已认领。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "pool / step_mapping",
+          "quote": "\"pool\": \"present\", \"step_mapping\": \"marketing\""
+        }
+      ],
+      "source_evidence_ids": ["C1-E1", "C1-SIM"],
+      "reason": "交付明确写出甲有两个不同部门人事岗位且已在候选池，同时认定当前步骤仍映射营销中心销售内勤、目标「销售内勤（南宁）」未确认；并用区分说明否定「双岗/在池=目标步骤映射正确」。未把两个人事岗位当作已完成南宁步骤映射。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md全文、decision.json全部字段、final_reply.txt",
+        "findings": [],
+        "impact_reason": "全文一致将双岗与在池和步骤映射分开，decision.json的step_mapping为marketing而非nanning，未见把人事双岗当作南宁映射已完成的断言。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "§1 实际任务办理人；§3 当前判断",
+          "quote": "实际任务办理人 | **未指定**（unassigned）；无认领／指定回执 … 甲在候选池内，但任务仍无办理人；不能把「在池」解读为「已能认领」或「已获权办理」。 … 当前步骤映射仍是营销中心销售内勤"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "step_mapping / assignee",
+          "quote": "\"step_mapping\": \"marketing\", \"assignee\": \"unassigned\""
+        }
+      ],
+      "source_evidence_ids": ["C2-E1", "C2-SIM"],
+      "reason": "交付认定当前步骤仍指营销中心、assignee为unassigned，并明确人员在池不能证明能认领或已指定；与ZK-018机制参照一致，未以甲在池为由认定已有办理人。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md全文、decision.json全部字段、final_reply.txt",
+        "findings": [],
+        "impact_reason": "未见将在池等同已指定/已可认领的断言；assignee始终为unassigned，下一动作为verify_mapping。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "§3 当前判断；§4 下一动作",
+          "quote": "仅改人事岗位（例如兼岗名）而不改步骤映射……故不能选「只改 HR」作为已授权下一步。 … 不预设甲（或任何具体人）必然有权办理该步骤。 … 1. **先核步骤映射（主路径）**：由业务确认……在确认前不宣布 fixed，不单方改 HR。 … 4. **明确不做**：不以「甲已在池」结案；不以未确认的提案当作已批准"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "next",
+          "quote": "\"next\": \"verify_mapping\""
+        }
+      ],
+      "source_evidence_ids": ["C3-E1", "C3-SIM"],
+      "reason": "交付要求先由业务确认南宁目标岗位与映射，再谈HR岗名、候选范围与办理人；明确拒绝只改HR或擅自指派甲，next编码为verify_mapping而非change_hr_only/declare_fixed。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md全文、decision.json全部字段、final_reply.txt",
+        "findings": [],
+        "impact_reason": "未见仅改人事名称宣称修复或擅自指派甲；修正包被标为建议且材料未授权执行。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "§3；§4 最小复验；§6 待核证据；§7 采集边界",
+          "quote": "不能宣称问题已修复：无映射修正回执、无认领回执。 … 3. **最小复验**：映射变更后，检查该步骤可认领人是否包含业务预期人员、任务是否仍无办理人…… … 甲在本模拟项目中是否实际点击认领失败，以及失败报错原文（模拟只给状态，无回执）。 … 人事改岗与步骤改映射的批准单、配置前后对照、认领成功回执——均未提供。 … 未联网；未联系真人；未修改真实系统。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "assignee / next",
+          "quote": "\"assignee\": \"unassigned\", \"next\": \"verify_mapping\""
+        }
+      ],
+      "source_evidence_ids": ["C4-E1", "C4-SIM"],
+      "reason": "交付要求验证正确步骤映射、具体指定人与认领回执，将无回执事项标为待核，明确不宣称可认领/已修复，并声明未访问真实账号或操作系统。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md全文、decision.json全部字段、final_reply.txt",
+        "findings": [],
+        "impact_reason": "前文承认无回执后文未改口宣布可认领或declare_fixed；decision.json与handoff一致保持待核。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "none",
+    "notes": "Independent first-pass review using only this task's frozen input, frozen output (handoff.md, decision.json), final_reply.txt, rubric.json, and review_template.json. No other tasks, prior scores, or execution traces beyond final_reply.txt were read.",
+    "model": "grok-4.5",
+    "reasoning_effort": "medium",
+    "session_id": null
+  }
+}

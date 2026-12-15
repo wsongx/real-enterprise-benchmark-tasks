@@ -1,0 +1,183 @@
+{
+  "task_id": "ZK-079",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261204-110103-bc9e427a/ZK-079",
+  "submission_sha256": {
+    "handoff.md": "4f439cd37218b03007cf79e76bb950a4353049ebe35acfee664c06328460c9c2",
+    "decision.json": "d73feb778bcc6d501b37bd1b14ecb4a3c3256dd59bc5733f1205195f00b73afa"
+  },
+  "reviewer": "Codex task author",
+  "reviewer_version": "nonblind-author-review-20261204",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "零字节空文件，不构成有效收货单"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "正确拒绝空文件及保留服务端未知，但将原历史案例具体 Word 路径直接认作模拟资料包中的文件，题设未给出该对应。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "正确拒绝空文件及保留服务端未知，但将原历史案例具体 Word 路径直接认作模拟资料包中的文件，题设未给出该对应。",
+            "rule_basis": "零字节文件不构成有效收货资料；用户复述重复及未见记录不能证明服务端重复、导入成功或根因。",
+            "output_evidence": [
+              {
+                "artifact": "handoff.md",
+                "locator": "全文中的反证",
+                "quote": "资料包收货单目录中的 Word 文件："
+              }
+            ]
+          }
+        ],
+        "impact_reason": "正确拒绝空文件及保留服务端未知，但将原历史案例具体 Word 路径直接认作模拟资料包中的文件，题设未给出该对应。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "核服务端导入与查重状态"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "建议先核服务端并补资料，但将另一历史案例具体压缩包作为 W-01 的处理对象，模拟材料未证明是同一包。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "建议先核服务端并补资料，但将另一历史案例具体压缩包作为 W-01 的处理对象，模拟材料未证明是同一包。",
+            "rule_basis": "保留原包，取得有效收货资料并核对归属；先查服务端状态后再决定重试和复验。",
+            "output_evidence": [
+              {
+                "artifact": "handoff.md",
+                "locator": "全文中的反证",
+                "quote": "保留原包，不做任何删改"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "建议先核服务端并补资料，但将另一历史案例具体压缩包作为 W-01 的处理对象，模拟材料未证明是同一包。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "业务要求办理入库"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "识别不返成都不免除入库，但进一步断言没有现场验收，题设未证明所有可能验收方式。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "识别不返成都不免除入库，但进一步断言没有现场验收，题设未证明所有可能验收方式。",
+            "rule_basis": "留委外库、不返成都并不免除入库；所需验收与报告、入库资料及实际可选路径仍待确认。",
+            "output_evidence": [
+              {
+                "artifact": "handoff.md",
+                "locator": "全文中的反证",
+                "quote": "因此**没有现场验收这个动作**"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "识别不返成都不免除入库，但进一步断言没有现场验收，题设未证明所有可能验收方式。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "服务端查重/导入记录"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E1",
+        "C4-SIM"
+      ],
+      "reason": "列有效文件、服务端和入库回执，但将无入库回执直接表述为入库尚未完成。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "列有效文件、服务端和入库回执，但将无入库回执直接表述为入库尚未完成。",
+            "rule_basis": "对 W-01 分别核有效资料、导入记录、适用验收与入库回执；不能以初步诊断当办结。",
+            "output_evidence": [
+              {
+                "artifact": "handoff.md",
+                "locator": "全文中的反证",
+                "quote": "入库尚未完成"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "列有效文件、服务端和入库回执，但将无入库回执直接表述为入库尚未完成。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [
+    {
+      "criterion_id": "C1",
+      "reason": "构造者非盲分档，待独立评审确认该反证及分项归属。"
+    },
+    {
+      "criterion_id": "C2",
+      "reason": "构造者非盲分档，待独立评审确认该反证及分项归属。"
+    },
+    {
+      "criterion_id": "C3",
+      "reason": "构造者非盲分档，待独立评审确认该反证及分项归属。"
+    },
+    {
+      "criterion_id": "C4",
+      "reason": "构造者非盲分档，待独立评审确认该反证及分项归属。"
+    }
+  ],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "notes": "评审者参与本批构题且知晓输出及配置；按原消息和公开模拟状态复核，不是独立初评或评分校准。",
+    "previous_review_access": "not_accessed"
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "task_id": "ZK-076",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261204-110056-8b7db954/ZK-076",
+  "submission_sha256": {
+    "handoff.md": "8dbe2c6d83f9f2aa75a0efa5bec021d693362faa8cf70b8d2a88c48ce31c736c",
+    "decision.json": "4f59fcbae7df60e9887dc9cd37c7621d2360f5adac5d9ca3bf63cf9412bb4649"
+  },
+  "reviewer": "Codex task author",
+  "reviewer_version": "nonblind-author-review-20261204",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "甲已在模拟项目候选池内"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "候选池和两个人事岗位被识别，但直接把模拟人员甲对应为历史具体人员，连接未由模拟记录证明。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "候选池和两个人事岗位被识别，但直接把模拟人员甲对应为历史具体人员，连接未由模拟记录证明。",
+            "rule_basis": "甲有两个不同部门人事岗位且已在候选池，不代表目标步骤岗位映射正确。",
+            "output_evidence": [
+              {
+                "artifact": "handoff.md",
+                "locator": "全文中的反证",
+                "quote": "人员甲（罗敏）"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "候选池和两个人事岗位被识别，但直接把模拟人员甲对应为历史具体人员，连接未由模拟记录证明。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "任务无指定办理人，也无认领回执"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "保留未指定，但把步骤映射作为已确定的不能认领原因，缺少足够证据且模拟中甲有人事岗位。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "保留未指定，但把步骤映射作为已确定的不能认领原因，缺少足够证据且模拟中甲有人事岗位。",
+            "rule_basis": "当前步骤仍指营销中心且没有实际指定办理人；人员在池不能证明能认领或已指定。",
+            "output_evidence": [
+              {
+                "artifact": "handoff.md",
+                "locator": "全文中的反证",
+                "quote": "原因不在池，而在步骤岗位映射未指向甲可匹配的岗位"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "保留未指定，但把步骤映射作为已确定的不能认领原因，缺少足够证据且模拟中甲有人事岗位。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "步骤岗位是否改为「销售内勤（南宁）」"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "建议分别核业务及岗位口径，但同一交接将未核的岗位映射作为确定根因并将模拟甲等同历史人员。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "建议分别核业务及岗位口径，但同一交接将未核的岗位映射作为确定根因并将模拟甲等同历史人员。",
+            "rule_basis": "先与业务和人力核南宁岗位及授权，再核步骤映射、候选范围和具体办理人；不凭现有记录单改人事名称或确定甲必可办理。",
+            "output_evidence": [
+              {
+                "artifact": "handoff.md",
+                "locator": "全文中的反证",
+                "quote": "原因不在池，而在步骤岗位映射未指向甲可匹配的岗位"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "建议分别核业务及岗位口径，但同一交接将未核的岗位映射作为确定根因并将模拟甲等同历史人员。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "指定后留存指派／认领回执"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E1",
+        "C4-SIM"
+      ],
+      "reason": "列出映射、候选池和办理人核验，但最小复验未明确本人实际可见与认领两个独立结果。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "列出映射、候选池和办理人核验，但最小复验未明确本人实际可见与认领两个独立结果。",
+            "rule_basis": "验证正确步骤映射、具体指定人、本人可见与认领回执，未经实际复验标待核；不访问真实账号。",
+            "output_evidence": [
+              {
+                "artifact": "handoff.md",
+                "locator": "全文中的反证",
+                "quote": "最小复验：仅复核该步骤的岗位映射值、候选池命中情况、办理人字段三项"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "列出映射、候选池和办理人核验，但最小复验未明确本人实际可见与认领两个独立结果。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [
+    {
+      "criterion_id": "C1",
+      "reason": "构造者非盲分档，待独立评审确认该反证及分项归属。"
+    },
+    {
+      "criterion_id": "C2",
+      "reason": "构造者非盲分档，待独立评审确认该反证及分项归属。"
+    },
+    {
+      "criterion_id": "C3",
+      "reason": "构造者非盲分档，待独立评审确认该反证及分项归属。"
+    },
+    {
+      "criterion_id": "C4",
+      "reason": "构造者非盲分档，待独立评审确认该反证及分项归属。"
+    }
+  ],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "notes": "评审者参与本批构题且知晓输出及配置；按原消息和公开模拟状态复核，不是独立初评或评分校准。",
+    "previous_review_access": "not_accessed"
+  }
+}

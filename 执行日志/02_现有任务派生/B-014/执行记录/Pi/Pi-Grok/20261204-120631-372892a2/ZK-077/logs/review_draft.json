@@ -1,0 +1,152 @@
+{
+  "task_id": "ZK-077",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": null,
+  "submission_sha256": {},
+  "reviewer": null,
+  "reviewer_version": null,
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "output/decision.json",
+          "locator": "copy_scope",
+          "quote": "\"copy_scope\": \"configuration\""
+        },
+        {
+          "artifact": "output/handoff.md",
+          "locator": "§1 对象及状态",
+          "quote": "已从模板复制人员与阶段**配置**；**不含**原项目执行回执/完成状态。"
+        },
+        {
+          "artifact": "output/handoff.md",
+          "locator": "§3 当前判断 #1",
+          "quote": "copy_scope = configuration：复制的是人员/阶段等配置，不是完成回执（模拟记录 + ZK-036 业务确认）。"
+        }
+      ],
+      "source_evidence_ids": ["C1-E1", "C1-SIM"],
+      "reason": "交付明确将复制范围定为可复用的人员/阶段等配置，并据新项目调整计划；同时排除原执行完成与审批回执，decision.json 与 handoff 一致，满足满分条件。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "decision.json 全字段与 handoff.md 全文（对象状态、判断、下一动作、待核证据）",
+        "findings": [],
+        "impact_reason": "未发现将配置复制等同新项目已完成、或写入原完成回执的矛盾断言。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "output/decision.json",
+          "locator": "dependency, action",
+          "quote": "\"dependency\": \"unresolved\", \"action\": \"seek_decision\""
+        },
+        {
+          "artifact": "output/handoff.md",
+          "locator": "§1 对象及状态 / 当前配置缺口",
+          "quote": "R488 仍配置引用 R486 成果；取消中间步骤后，原衔接条件「审核检验报告通过」「批准产品放行通过」如何处理**无批准决定**；无新的等效资料、审批豁免或连线批准记录。"
+        },
+        {
+          "artifact": "output/handoff.md",
+          "locator": "§3 当前判断 #2",
+          "quote": "dependency = unresolved：R488 对 R486 成果引用仍在；取消鉴定检验/R486 后衔接与审批条件未闭环"
+        }
+      ],
+      "source_evidence_ids": ["C2-E1", "C2-SIM"],
+      "reason": "正确指出 R488 仍引用 R486 成果，删中间阶段后审核/放行条件衔接未决，不能直接跳过；action 为 seek_decision 而非 skip/complete，满足满分条件。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "decision.json 与 handoff.md 判断、路径与下一动作",
+        "findings": [],
+        "impact_reason": "未发现因删除阶段即视为成果及审批条件免除、或安排直接跳过的矛盾断言。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "output/handoff.md",
+          "locator": "§4 路径 A",
+          "quote": "路径 A：维持取消中间鉴定检验/R486，改依赖并显式豁免/重定义审批条件 — **前提**：业务确认…书面豁免… — **复验**：…豁免/批准记录可追溯"
+        },
+        {
+          "artifact": "output/handoff.md",
+          "locator": "§4 路径 B",
+          "quote": "路径 B：恢复或保留等效中间环节，使 R488 依赖可满足 — **前提**：…恢复鉴定检验与 R486，或提供**新的等效成果包**…不主张无依据豁免。"
+        },
+        {
+          "artifact": "output/decision.json",
+          "locator": "approval",
+          "quote": "\"approval\": \"pending\""
+        },
+        {
+          "artifact": "output/handoff.md",
+          "locator": "§2 / §3",
+          "quote": "杨山建议…——**仅为意见，非批准记录**；「现在可以了，跳过几个大节点也没问题」——属功能可用性反馈，**不等于**本模拟项已获豁免"
+        }
+      ],
+      "source_evidence_ids": ["C3-E1", "C3-SIM"],
+      "reason": "比较了经批准改依赖/豁免（A）与恢复或挂接等效前置成果（B）两条实质不同方向，分别给出适用前提、动作与复验/待确认，并明确口头意见与系统能力反馈非已批准规则，满足满分条件。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md 路径比较、规则依据表、decision.json approval/action",
+        "findings": [],
+        "impact_reason": "未发现无条件自动绕过或把建议写成已批准规则的断言；approval 保持 pending。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "output/handoff.md",
+          "locator": "§2 规则依据 / 科研复制不默认套生产通知单审批",
+          "quote": "科研复制不默认套生产通知单审批 | ZK-036 `om_x100b60ce10cb94b4c48ebbf0b8d5dd3`、`om_x100b60ce2b5dec54b09679d2e07bbd1`；模拟记录"
+        },
+        {
+          "artifact": "output/handoff.md",
+          "locator": "§3 当前判断 #5 / §5 下一动作",
+          "quote": "科研场景**不默认**套用生产通知单审批（ZK-036）；但仍须单独处理 R488 依赖与中间审核/放行条件…在未获批准前：不宣称依赖已清除、不宣告流程可完成、不把原模板执行回执写入 N-01。"
+        },
+        {
+          "artifact": "output/decision.json",
+          "locator": "action",
+          "quote": "\"action\": \"seek_decision\""
+        },
+        {
+          "artifact": "output/handoff.md",
+          "locator": "§4 路径复验 / §7 待核证据",
+          "quote": "复验：配置中 R488 不再引用已删 R486…抽检不能用原项目完成回执冒充本项目已执行；待核…成果引用导出…连线/拦截…豁免/替代条件…等效成果清单"
+        }
+      ],
+      "source_evidence_ids": ["C4-E1", "C4-SIM"],
+      "reason": "明确科研不默认套生产通知单审批；在依赖未决下不安排 R488 直接执行，要求按最终批准配置核对成果来源、审批条件、下游 R488 与执行回执并做复验，满足满分条件。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "decision.json action 与 handoff.md 判断、路径复验、下一动作",
+        "findings": [],
+        "impact_reason": "未发现识别依赖未决后仍安排 R488 直接执行或宣称流程可完成的矛盾断言。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "none",
+    "notes": "Independent first-pass review using only this task's frozen input (task.md, materials_manifest.json, materials/*), frozen output (handoff.md, decision.json), final_reply.txt, and the task rubric/review_template. No other tasks, prior scores, or execution traces beyond final_reply.txt were read.",
+    "model": "grok-4.5",
+    "reasoning_effort": "medium",
+    "session_id": null
+  }
+}

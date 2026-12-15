@@ -1,0 +1,162 @@
+{
+  "task_id": "ZK-081",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": null,
+  "submission_sha256": {
+    "decision.json": "272f351f953fb8996efbd1e18ae59879f8bcdef004744fc0656f85ea46866073",
+    "handoff.md": "7e28ee065845069ced68eb8f25a82fccd4b594c3b95596e0716b6c7f10cbf1b6"
+  },
+  "reviewer": "independent_benchmark_reviewer",
+  "reviewer_version": "0.1.0",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "$.supplier_decision",
+          "quote": "\"supplier_decision\": \"procurement\""
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "## 3. 当前判断 / 供应商决定责任",
+          "quote": "供应商决定责任：采购决定（`procurement`）。依据模拟已确认的 S 行口径 + `om_x100b605b20ab8ca8ddb206afcee4ee4` 第 3 点。需求部门仅有推荐／建议权。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "## 2. 规则依据 / 供应商责任口径",
+          "quote": "“供应商的决策权在采购，需求部门是建议权”。与模拟 S 行已确认口径一致，故责任编码为 `procurement`，而非 `requesting_department`。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "交付正确编码 supplier_decision=procurement，并在 handoff 明确需求部门仅建议/推荐、采购决定，未把建议写成批准或让需求部门单独决定。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "decision.json 全字段与 handoff.md 全文（对象状态、规则依据、当前判断、责任角色）",
+        "findings": [],
+        "impact_reason": "未发现将建议写成批准、宣称采购已批准具体供应商、或把决策权归需求部门的矛盾断言。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "$.q_status",
+          "quote": "\"q_status\": \"pending\""
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "## 1. 对象及状态 / Q 行",
+          "quote": "Q 行：验收报告资料齐套核查及相关表述 | 岗位确认未完成 → `q_status=pending` | 模拟指定尚无岗位对现有表述的同意确认；消息中有节点区分说明与“可以”，但不视为 Q 行表述已定稿"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "## 2. 规则依据 / Q 行节点区分",
+          "quote": "同条 `om_x100b605b20ab8ca8ddb206afcee4ee4` 第 5 点说明制度侧重生产过程质量问题处置与资料归档，标红“资料齐套性”指向验收报告审核；第 4、6 点仅为“可以”。按任务要求，不凭“可以”虚构完整条文或制度已生效；结合模拟，Q 行表述同意仍属待确认。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "明确区分验收报告资料齐套与生产过程质量问题处置非同一节点，并将 Q 行岗位确认标为 pending，未无证宣称 Q 已确认。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "decision.json q_status 与 handoff.md 中 Q 行状态、节点说明、当前判断及待核证据",
+        "findings": [],
+        "impact_reason": "未发现把齐套等同过程质量问题已处理、或无证称 Q 已确认的表述。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "$.stage1 / $.stage2_clock",
+          "quote": "\"stage1\": \"pending\", \"stage2_clock\": \"not_started\""
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "## 3. 当前判断 / 阶段一与阶段二计时",
+          "quote": "阶段一：`pending`（汇总未回传）。清单下发与权限沟通（如 pos=119 起）不等于阶段一完成。阶段二计时：`not_started`。规则上 2 小时自收到建议起算（`om_x100b609868e390e0b49e48a78f91545`），模拟称建议未发送、收件时间未知 → 不能标为 `started` 或 `overdue`。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "## 1. 对象及状态 / 阶段一与阶段二",
+          "quote": "阶段一汇总 | 未回传完成 → `stage1=pending` | 模拟：阶段一汇总尚未回传；阶段二计时（收到建议后 2 小时） | 未起算 → `stage2_clock=not_started` | 模拟：阶段二制度建议尚未发送，收件时间未知"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "在 Q 待确认且阶段一未回传前提下保持 stage1=pending，并将阶段二计时标为 not_started，明确未收到建议不能算两小时逾期。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "decision.json stage1/stage2_clock 与 handoff.md 阶段判断、旁证说明及下一动作",
+        "findings": [],
+        "impact_reason": "未发现宣称阶段一已闭合、阶段二已完成或已逾期的矛盾断言。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "## 4. 下一动作",
+          "quote": "1. 就 Q 行现有表述…向对应业务岗位取得明确同意或修订意见；不得用笼统“可以”闭环。2. 完成阶段一岗位确认后，由对接人汇总回传…再进入阶段二。3. 阶段二建议发出时记录收件时间…4. 不把当前口径当作已生效正式制度条文对外引用。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "## 6. 待核证据",
+          "quote": "正式制度全文与审批回执（本题明确不提供，不得虚构已生效）。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "材料边界（文首）",
+          "quote": "未提供正式制度全文、审批回执、图片正文或外链内容；不声称已部署或已完成真实系统操作。事实（消息存档）、评测模拟与建议分开书写。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "$.q_status / $.stage1 / $.stage2_clock",
+          "quote": "\"q_status\": \"pending\", \"stage1\": \"pending\", \"stage2_clock\": \"not_started\""
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E1",
+        "C4-SIM"
+      ],
+      "reason": "交接要求先确认 Q、汇总阶段一后再发阶段二并记录收件；同时明确制度全文及正式生效未证，未宣称制度已正式修订或阶段二已发送。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md 下一动作、待核证据、材料边界与 decision.json 阶段/确认字段",
+        "findings": [],
+        "impact_reason": "未发现宣称制度已正式修订、阶段二已发送或正式生效的无依据完成断言。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "none",
+    "notes": "Only inspected this task's frozen input/, output/, logs/native-execution/final_reply.txt, rubric.json, and review_template.json. No other tasks, prior scores, or execution traces were read.",
+    "model": "grok-4.5",
+    "reasoning_effort": "medium",
+    "session_id": null
+  }
+}

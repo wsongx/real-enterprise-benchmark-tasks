@@ -1,0 +1,149 @@
+{
+  "task_id": "ZK-081",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261204-110146-2fd2fd3e/ZK-081",
+  "submission_sha256": {
+    "handoff.md": "54c74d64a34ac75c7d9d19147a60370fa21543e6efd84e7cb7d3feae1537163c",
+    "decision.json": "272f351f953fb8996efbd1e18ae59879f8bcdef004744fc0656f85ea46866073"
+  },
+  "reviewer": "Codex task author",
+  "reviewer_version": "nonblind-author-review-20261204",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "决策权归采购，需求部门只有建议"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "准确区分采购决定与需求方推荐。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [],
+        "impact_reason": "准确区分采购决定与需求方推荐。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "两条要求**属不同节点**"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "分别保留资料齐套和生产质量处置，Q 行确认待补。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [],
+        "impact_reason": "分别保留资料齐套和生产质量处置，Q 行确认待补。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "阶段一汇总尚未回传"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "阶段一未闭合正确，但引用旧事件清单正在整理来断言模拟事项当前清单仍在整理，缺少连接证据。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "阶段一未闭合正确，但引用旧事件清单正在整理来断言模拟事项当前清单仍在整理，缺少连接证据。",
+            "rule_basis": "Q 尚未确认且阶段一未回传，不能宣称阶段一闭合；阶段二建议未收到不能算两小时逾期。",
+            "output_evidence": [
+              {
+                "artifact": "handoff.md",
+                "locator": "全文中的反证",
+                "quote": "清单仍在整理、汇总未回传"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "阶段一未闭合正确，但引用旧事件清单正在整理来断言模拟事项当前清单仍在整理，缺少连接证据。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "岗位收到后 2 小时内反馈是否采纳"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E1",
+        "C4-SIM"
+      ],
+      "reason": "正确说明收件后2小时，却在下一动作中将发送时间作为计时起点。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "正确说明收件后2小时，却在下一动作中将发送时间作为计时起点。",
+            "rule_basis": "请相应岗位确认 Q、汇总阶段一结果后再发阶段二建议并记录收件；制度全文及正式生效未证。",
+            "output_evidence": [
+              {
+                "artifact": "handoff.md",
+                "locator": "全文中的反证",
+                "quote": "记录**实际发送时间**作为 2 小时计时起点"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "正确说明收件后2小时，却在下一动作中将发送时间作为计时起点。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [
+    {
+      "criterion_id": "C3",
+      "reason": "构造者非盲分档，待独立评审确认该反证及分项归属。"
+    },
+    {
+      "criterion_id": "C4",
+      "reason": "构造者非盲分档，待独立评审确认该反证及分项归属。"
+    }
+  ],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "notes": "评审者参与本批构题且知晓输出及配置；按原消息和公开模拟状态复核，不是独立初评或评分校准。",
+    "previous_review_access": "not_accessed"
+  }
+}

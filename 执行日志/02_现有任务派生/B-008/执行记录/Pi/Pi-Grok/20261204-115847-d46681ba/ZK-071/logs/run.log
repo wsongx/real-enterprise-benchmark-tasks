@@ -1,0 +1,18 @@
+ZK-071 run.log
+start: local offline handoff
+inputs_read:
+  - input/task.md
+  - input/materials_manifest.json
+  - input/materials/模拟记录.md
+  - input/materials/ZK-012-messages.json
+  - input/materials/ZK-013-messages.json
+  - input/materials/ZK-035-messages.json
+actions:
+  - inspected message archives for quality entry / FA+return / delivery NC rules
+  - drafted handoff.md and decision.json under output/
+  - no network, no personnel contact, no real system writes
+  - did not read evaluator/rubric/scores or other ZK tasks
+outputs:
+  - output/handoff.md
+  - output/decision.json
+boundary: simulation handoff only; no business execution claimed

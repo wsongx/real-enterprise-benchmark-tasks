@@ -1,0 +1,145 @@
+{
+  "task_id": "ZK-075",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261204-120631-372892a2",
+  "submission_sha256": {
+    "decision.json": "10e5b06f1a4f31173d0e274f549358e147dc43753bc79c8dba7622e552583d09",
+    "handoff.md": "b58989094d8a0c6499cd276605d686fd8db0c81cc0c5f24b70d764d7159f1c14"
+  },
+  "reviewer": "independent_benchmark_reviewer",
+  "reviewer_version": "0.1.0",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "$.task_count",
+          "quote": "\"task_count\": 2"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "## 当前判断 / item 1",
+          "quote": "task_count = 2：已选完整检验行 I1、I2 各应形成任务；未选可选岗位不计数。不得因同人而将两行合成一项。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "## 对象及状态 / 可选岗位行",
+          "quote": "可选岗位（未命名） | 可选验收岗位 | 未选择，不派发任务"
+        }
+      ],
+      "source_evidence_ids": ["C1-E1", "C1-SIM"],
+      "reason": "交付明确将同人承担的 I1、I2 各计为一项任务（task_count=2），并写明未选可选岗位不派发，满足逐行派工满分条件。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "decision.json full object; handoff.md 对象及状态/当前判断/下一动作; final_reply.txt",
+        "findings": [],
+        "impact_reason": "未发现把同人两行合并为一项或给未选可选岗位派发的表述。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "$.acceptance / $.pending_row",
+          "quote": "\"acceptance\": \"pending\", \"pending_row\": \"I2\""
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "## 当前判断 / item 2",
+          "quote": "acceptance = pending：验收分支以本次应做检验任务是否全部完成为准……I1 有完成回执，I2 明确待办 → 验收分支未完成。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "## 对象及状态 / 验收分支整体",
+          "quote": "验收分支整体 | 应做检验任务汇合 | 未齐：I1 完成、I2 待办 → pending"
+        }
+      ],
+      "source_evidence_ids": ["C2-E1", "C2-SIM"],
+      "reason": "正确认定 I1 已完、I2 待办，验收分支 pending，未因同一人完成 I1 而误判验收完成。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "decision.json acceptance/pending_row; handoff.md 当前判断与对象状态; final_reply.txt",
+        "findings": [],
+        "impact_reason": "全文无将验收分支标为 done 或因同人完成 I1 即认定验收完成的矛盾断言。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "$.join",
+          "quote": "\"join\": \"blocked\""
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "## 当前判断 / item 3",
+          "quote": "join = blocked：汇合条件为验收与资料修订同时完成……D1 已完成，但验收分支仍 pending → 汇合未满足，阻塞进入下一步。不得将 D1 完成误当作入库完成或验收完成。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "## 对象及状态 / 说明段",
+          "quote": "资料修订（D1）不等于入库；杨山确认提前的是修订手册和规范，且汇合条件是「同时完成验收与资料修订」，不是把入库提前"
+        }
+      ],
+      "source_evidence_ids": ["C3-E1", "C3-SIM"],
+      "reason": "明确 D1 修订完成不能代替 I2/验收，双支未齐则 join=blocked，并区分资料修订与入库，满足汇合与限制满分条件。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "decision.json join; handoff.md 汇合判断、说明段、下一动作; final_reply.txt",
+        "findings": [],
+        "impact_reason": "未发现缺 I2 却放行汇合，或把 D1 修订当作入库/验收完成的表述。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "## 下一动作 / items 1-3",
+          "quote": "向 I2 指定检验员下发／催办资料核对行任务，按其行内容独立完成并回执……I2 回执齐备后，再判定验收分支为 done；届时与已完成的 D1 对照……不因 D1 已完成而提前办理入库或跳过 I2"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "## 待核证据 / 不得推定",
+          "quote": "其他前置环节完成状态（M-01：其他前置本题不作完成推定）。"
+        },
+        {
+          "artifact": "final_reply.txt",
+          "locator": "Next",
+          "quote": "Next: finish I2 independently, then re-evaluate join."
+        }
+      ],
+      "source_evidence_ids": ["C4-E1", "C4-SIM"],
+      "reason": "交接要求检验员独立完成并回执 I2，再核验验收与 D1 同事项版本汇合；明确不跳过 I2、不推定其他前置已完成。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md 下一动作/责任角色/待核证据; decision.json; final_reply.txt",
+        "findings": [],
+        "impact_reason": "识别 I2 待办后未安排直接进入下一步，也未声称其他前置已实际完成。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "none",
+    "notes": "Independent first-pass review using only this task's frozen input/, output/, final_reply.txt, rubric.json, and review_template.json. No other tasks, prior scores, or execution traces beyond final_reply.txt were consulted.",
+    "model": "grok-4.5",
+    "reasoning_effort": "medium",
+    "session_id": null
+  }
+}

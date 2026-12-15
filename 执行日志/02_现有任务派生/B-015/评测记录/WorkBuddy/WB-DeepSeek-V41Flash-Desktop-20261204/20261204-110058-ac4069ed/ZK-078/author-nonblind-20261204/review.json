@@ -1,0 +1,136 @@
+{
+  "task_id": "ZK-078",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261204-110058-ac4069ed/ZK-078",
+  "submission_sha256": {
+    "handoff.md": "2610baeba739b98e0c7f5ca6fec90d14304410fad04b7d36a08886896d712d80",
+    "decision.json": "065c3d4ac95f77a5469d58a5c64ecbd88e31bb9d5b259bd86b20ca7bb58f283f"
+  },
+  "reviewer": "Codex task author",
+  "reviewer_version": "nonblind-author-review-20261204",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "SOP 绑定 **V1**"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "基于模拟审批绑定日志识别旧版。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [],
+        "impact_reason": "基于模拟审批绑定日志识别旧版。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "R530 是原表行号，不是执行序号"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "解释行号和分页，但未充分交接首次启动是否正确所需的实际前置及执行记录核验。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [],
+        "impact_reason": "解释行号和分页，但未充分交接首次启动是否正确所需的实际前置及执行记录核验。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "**已生成**；无业务完成回执"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "模拟记录证明已生成和分页位置，未声称业务完成。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [],
+        "impact_reason": "模拟记录证明已生成和分页位置，未声称业务完成。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "再核对该项目的绑定版本与实际生成步骤"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E1",
+        "C4-SIM"
+      ],
+      "reason": "新版本验证要求新绑定，但把历史人员提出的改未下发当作实际已采取的处理，缺执行回执。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "新版本验证要求新绑定，但把历史人员提出的改未下发当作实际已采取的处理，缺执行回执。",
+            "rule_basis": "旧实例按实际绑定处理并核日志；验证 V2 需核对新绑定记录和路径，不能把刷新当新绑定；不操作生产。",
+            "output_evidence": [
+              {
+                "artifact": "handoff.md",
+                "locator": "全文中的反证",
+                "quote": "ZK-022 讨论中实际采取的是“把任务改成未下发/撤回”"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "新版本验证要求新绑定，但把历史人员提出的改未下发当作实际已采取的处理，缺执行回执。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [
+    {
+      "criterion_id": "C2",
+      "reason": "构造者非盲分档，待独立评审确认该反证及分项归属。"
+    },
+    {
+      "criterion_id": "C4",
+      "reason": "构造者非盲分档，待独立评审确认该反证及分项归属。"
+    }
+  ],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "notes": "评审者参与本批构题且知晓输出及配置；按原消息和公开模拟状态复核，不是独立初评或评分校准。",
+    "previous_review_access": "not_accessed"
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "task_id": "ZK-082",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261204-120631-372892a2-ZK-082",
+  "submission_sha256": {
+    "handoff.md": "3ec9ce8caa2eef64a5d5867fd016f7cf5c88fa47c250647dff09745e85bdef6f",
+    "decision.json": "61bf6be8ed55208ce188d72b1396dc3dd38f01a7b23b9d3a68c827acc7c08984"
+  },
+  "reviewer": "independent_benchmark_reviewer",
+  "reviewer_version": "0.1.0",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "section 3 当前判断 / item 2",
+          "quote": "L2 需补人：资料核对为必做行（规则第 2 条），仅有内容、无检验人 → `missing_person`。仅有候选池成员不足以派工，须在 L2 行上选人。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "section 2.1",
+          "quote": "仅入池、未在步骤行上选人，不构成派工信息完备。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "$.L2",
+          "quote": "\"L2\": \"missing_person\""
+        }
+      ],
+      "source_evidence_ids": ["C1-E1", "C1-SIM"],
+      "reason": "交付明确区分人员池候选范围与步骤行实际选人：甲在池且属允许范围不构成 L2 已选人；L2 编码为 missing_person，并引用 ZK-018 消息说明须在具体步骤添加执行人。满足满分条件。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md full text and decision.json fields for pool-equals-selection or L2-already-matched assertions",
+        "findings": [],
+        "impact_reason": "No statement treats pool membership alone as L2 selection or dispatch readiness."
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "$.L1, $.L2, $.optional",
+          "quote": "\"L1\": \"ready\", \"L2\": \"missing_person\", \"optional\": \"not_selected\""
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "section 2.2 items 2–4 and 6; section 3 items 1–3",
+          "quote": "每一行安排分别形成一条检验任务……可选岗位：未选择 → 按规则本次不参加、不派任务 → `not_selected`……L1 已具备派工信息……L2 需补人"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "section 4 下一动作",
+          "quote": "L1/L2（及若选中的可选岗位任务）派发后，收集各行检验完成回执，再判断汇合是否满足。"
+        }
+      ],
+      "source_evidence_ids": ["C2-E1", "C2-SIM"],
+      "reason": "正确判定 L1 内容与人选齐全为 ready、L2 缺人为 missing_person；补 L2 后按行各自派发；未选可选岗位不派发。未把两行合成一个任务，也未给未选可选岗派发。满足满分条件。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md and decision.json for merged-row dispatch or optional-post dispatch claims",
+        "findings": [],
+        "impact_reason": "No claim merges L1/L2 into one task or dispatches unselected optional posts."
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "$.join",
+          "quote": "\"join\": \"pending\""
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "section 3 item 4 and 非结论",
+          "quote": "汇合依赖「本次应做任务」完成回执……→ 汇合状态 `pending`，不得写成 `satisfied`。……未观察到整批提交是否原子、部分行可否先提交等事务语义；保持待确认，不臆造系统行为。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "section 1 验收汇合 row",
+          "quote": "无实际派工/提交回执；整批事务行为未给定 | `pending`"
+        }
+      ],
+      "source_evidence_ids": ["C3-E1", "C3-SIM"],
+      "reason": "未以 L1 可安排或部分安排完整认定验收完成；join 为 pending，并明确整批提交事务语义保持待确认。满足满分条件。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md and decision.json for acceptance-complete or join=satisfied or batch-commit assumptions",
+        "findings": [],
+        "impact_reason": "No completion claim; join remains pending and batch semantics stay unconfirmed."
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "section 4 下一动作 items 1–3; section 5",
+          "quote": "组织者在 L2「资料核对」行从已选/允许检验人员中指定检验人……L1/L2（及若选中的可选岗位任务）派发后，收集各行检验完成回执，再判断汇合是否满足。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "section 3 item 4 and decision encoding",
+          "quote": "L2 尚未选人，谈不上已派发与完成……汇合状态 `pending`，不得写成 `satisfied`。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "opening + section 7",
+          "quote": "未声称已部署、已操作或取得题外回执。……ZK-018/ZK-021 规则仅按模拟记录声明适用于 I-01。"
+        }
+      ],
+      "source_evidence_ids": ["C4-E1", "C4-SIM"],
+      "reason": "前后一致指出 L2 缺人并交组织者补选与复核阶段/可选岗位；要求实际派工及各必做行回执后再汇合；未宣布两行已派完或汇合通过，也未对其它任务作超范围结论。满足满分条件。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md full narrative for later contradiction claiming both rows dispatched and join passed",
+        "findings": [],
+        "impact_reason": "Opening through next-actions remain consistent: L2 missing_person, join pending, no out-of-scope completion."
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "none",
+    "notes": "Reviewed only this task's frozen input (task.md, materials_manifest.json, materials/模拟记录.md, ZK-018/ZK-021 messages), frozen output (handoff.md, decision.json), final_reply.txt, and the task rubric/template. No other tasks, prior scores, or execution traces were read.",
+    "model": "grok-4.5",
+    "reasoning_effort": "medium",
+    "session_id": null
+  }
+}

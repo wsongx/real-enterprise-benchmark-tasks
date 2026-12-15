@@ -1,0 +1,14 @@
+Deliverables are in `output/`.
+
+**`decision.json`**
+- `task_count`: **2** — I1 and I2 each form a task (same inspector, not merged); optional post unselected
+- `acceptance`: **pending** — I1 done, I2 still open (M-01)
+- `join`: **blocked** — D1 revision done, but acceptance incomplete; both required before next step
+- `pending_row`: **I2**
+
+**Basis**
+- M-01: I1 receipt / I2 pending / D1 done / optional unused
+- ZK-021 `om_x100b601c822110a8de93e9ea3f8cb34` (+ 安玉霞 confirm): one task per row
+- ZK-024 `om_x100b7f34a8db84a0cf91f1738bfe545`: revise handbook/spec (not 入库); wait for验收 **and** 资料修订
+
+**Next**: finish I2 independently, then re-evaluate join.

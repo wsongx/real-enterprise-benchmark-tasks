@@ -1,0 +1,9 @@
+Task ZK-079 complete. Deliverables are under `output/`.
+
+**`decision.json`**
+- `document`: `empty` — 收货单目录 Word 为零字节（模拟记录 + `om_x100b7fba1d94d0acdf2fc9d5ece0414`）
+- `server`: `unknown` — 仅有用户「重复」提示，无服务端查重/导入实据
+- `inbound`: `required_pending` — 「入库得入」，不返成都不能免入库；无回执
+- `next`: `verify_and_repair` — 保留原包、补齐有效收货单、核后台后再入库
+
+**`handoff.md`** covers objects/status, rules, judgment, next steps, roles, and pending evidence, with message IDs and `模拟记录.md` citations.

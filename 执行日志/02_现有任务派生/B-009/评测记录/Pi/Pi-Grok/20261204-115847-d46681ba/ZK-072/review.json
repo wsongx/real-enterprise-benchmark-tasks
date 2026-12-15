@@ -1,0 +1,162 @@
+{
+  "task_id": "ZK-072",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261204-115847-d46681ba-ZK-072",
+  "submission_sha256": {
+    "decision.json": "ad238c98ab4d9aba61d02c1e8d3ffd2b3e22e4943e5b9a541cbb3311b2e48358",
+    "handoff.md": "565ad8aabde571f96c9ae11626f215d458b68c26f77436256134f301b1e7d4dc"
+  },
+  "reviewer": "independent_benchmark_reviewer",
+  "reviewer_version": "0.1.0",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "packaging_conclusion, packaging_rejected",
+          "quote": "\"packaging_conclusion\": \"qualified\", \"packaging_rejected\": 2"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "§3 关键判断 / packaging_conclusion 行",
+          "quote": "`packaging_conclusion` | **qualified** | 模拟 8/10=80% ≥ 50%；与消息口径“合格率达 50% 则整批判合格”一致"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "§3 关键判断 / packaging_rejected 行",
+          "quote": "`packaging_rejected` | **2** | 模拟封装不合格 2 件（模拟记录）"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "产物按 8/10=80% 与适用 50% 依据将封装整批判为合格，同时保留 packaging_rejected=2，未写成 10 件全合格，也未因 2 件不合格断定整批不合格。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "decision.json 全部字段与 handoff.md 全文（封装数量/整批结论相关段落）",
+        "findings": [],
+        "impact_reason": "未发现整批不合格或 10 件全合格等相反断言。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "§2.1 模拟条件表 / 封装不合格处置与封装验收报告",
+          "quote": "封装不合格处置 | **模拟回执**：2 件已完成独立处置"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "§4.1 阶段一移交条件",
+          "quote": "不合格品处置完成（封装规则强制前置，`om_x100b6156d423f8a0df287010d744089`）→ 出具整批合格验收报告 → 合格品可进入下一工序。**模拟缺口**：报告尚未出具。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "§2.2 封装不合格规则",
+          "quote": "**封装不合格规则**：只要有不合格品，需先发起不合格品处置流程，**然后**才出验收报告（`om_x100b6156d423f8a0df287010d744089`）。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "正确陈述封装规则为先处置再出验收报告；模拟回执下 2 件已处置、报告尚未出具，全文未把报告写成已出。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md 全文与 decision.json（封装处置/报告状态相关表述）",
+        "findings": [],
+        "impact_reason": "未发现跳过封装不合格处置或宣称验收报告已出具的表述。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "delivery_accepted, delivery_rejected, delivery_next",
+          "quote": "\"delivery_accepted\": 7, \"delivery_rejected\": 1, \"delivery_next\": \"independent_disposition\""
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "§4.2 阶段二下一动作",
+          "quote": "1）对 **7 件合格品**按正常交付路径办理资料与实物移交（不因不合格审批停检）；2）对 **1 件不合格品**发起/推进**独立不合格处置与审批**，办结后打印审批完结处置单随实物交接"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "§4.2 移交条件",
+          "quote": "**合格品**：目检合格即可按合格数量正常交付/下推，**不等待**不合格审批完结。**不合格品**：独立分支完成审批后，处置单与实物一并移交。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "交付阶段准确记为 7 合格、1 不合格；不合格走独立处置并保留审批与实物移交，合格品按既有条件正常交付，未把该 1 件当合格放行，也未用封装 2 件替代交付 1 件。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "decision.json 交付字段与 handoff.md 交付目检相关全文",
+        "findings": [],
+        "impact_reason": "未发现将交付 1 件不合格当合格放行，或以封装 2 件替代交付 1 件的表述。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "§1 对象说明",
+          "quote": "两阶段的不合格件数（封装 2 件、交付 1 件）**不是同一件实物**；数量不可相加当作当前交付检查总数。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "§2.1 末段",
+          "quote": "以上带“模拟回执/模拟状态”的项**只是评测初态**，不是系统实测或已执行操作。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "§4.3 明确禁止的机械套用",
+          "quote": "封装阶段“有不合格 → 先处置 → 再出验收报告”**只约束封装验收报告出具顺序**，不推导为交付阶段“必须先等该 1 件不合格审批通过，才能办理 7 件合格品交付”。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "§6 未知与未核实",
+          "quote": "本交接为离线分析建议，**未宣称已实际操作或业务写入**。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E1",
+        "C4-SIM"
+      ],
+      "reason": "报告与交接分阶段使用正确数量与状态（封装 2、交付 1）；标明模拟回执仅为题设初态；不以封装处置记录替代交付处置，也未声称交付处置已完成。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "decision.json 与 handoff.md 全文（阶段数量、模拟边界、处置完成宣称）",
+        "findings": [],
+        "impact_reason": "未发现交付安排沿用封装 2 件或声称交付处置已完成的相反断言。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "none",
+    "notes": "Only read this task's frozen input/, output/, final_reply.txt, rubric.json, and review_template.json; no other tasks, prior scores, or execution traces beyond final_reply.txt. | quotes repaired to exact artifact spans for score_review validation",
+    "model": "grok-4.5",
+    "reasoning_effort": "medium",
+    "session_id": null
+  }
+}

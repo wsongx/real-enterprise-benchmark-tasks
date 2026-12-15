@@ -1,0 +1,256 @@
+{
+  "format": "run-log-3",
+  "log_ref": {
+    "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Desktop-20261204\\20261204-102750-ed184e85\\run.log",
+    "sha256": "45c5465e4e3f0d09e77c0d942adc75e3c13cf4233ac929370d22393a445f2e7a"
+  },
+  "event_count": 355,
+  "envelope_errors": [],
+  "expected_task_ids": [
+    "ZK-070"
+  ],
+  "core_record_structure_valid": false,
+  "record_structure_valid": false,
+  "tasks": [
+    {
+      "task_id": "ZK-070",
+      "criterion_scores": {},
+      "partial_credit_as_reported": null,
+      "strict_completion_as_reported": null,
+      "checkpoint_status": "unknown",
+      "elapsed_seconds": 390.788681,
+      "input_tokens": null,
+      "output_tokens": null,
+      "metrics": {
+        "execution": {
+          "elapsed_seconds": {
+            "value": 390.788681,
+            "source": {
+              "path": "D:/project/benchmark测试/执行/WorkBuddy/WB-DeepSeek-V41Flash-Desktop-20261204/20261204-102750-ed184e85\\run.log",
+              "locator": "TASK_START(seq255)至OUTPUT_SUBMITTED(seq343,monitor mark)事件时间"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "input_tokens": {
+            "value": null,
+            "source": {
+              "path": null,
+              "locator": null
+            },
+            "scope": "task_execution",
+            "missing_reason": "会话级原生usage由监控器在自动停止时写入NATIVE_USAGE_SUMMARY；专用会话含准备/日志/最终回复开销，不能拆出纯业务输入Token，逐题值暂留null待汇入"
+          },
+          "output_tokens": {
+            "value": null,
+            "source": {
+              "path": null,
+              "locator": null
+            },
+            "scope": "task_execution",
+            "missing_reason": "同上，未拆分纯业务输出Token"
+          }
+        },
+        "evaluation": {
+          "elapsed_seconds": {
+            "value": null,
+            "source": {
+              "path": null,
+              "locator": null
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "独立评审尚未进行"
+          },
+          "input_tokens": {
+            "value": null,
+            "source": {
+              "path": null,
+              "locator": null
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "评审未开始"
+          },
+          "output_tokens": {
+            "value": null,
+            "source": {
+              "path": null,
+              "locator": null
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "评审未开始"
+          }
+        },
+        "measurement_note": "执行耗时=首次读题前TASK_START到冻结OUTPUT_SUBMITTED(外部mark)。会话级usage包含监控准备、日志写入与最终回复，范围不同于读题至提交；统一口径见measurement_note",
+        "budget": {
+          "tool_calls_limit": 100,
+          "minutes_limit": 30,
+          "enforced_by_host": null,
+          "unknown_reason": "宿主是否强制预算未暴露；本轮平台工具调用次数由监控器原生索引统计",
+          "platform_tool_calls_observed": "见run.log NATIVE_EVENT/TOOL_RESULT计数"
+        }
+      },
+      "record_gaps": [
+        "missing score records or bound review/summary references"
+      ],
+      "nine_section_coverage": {
+        "运行身份": {
+          "status": "reported_not_verified",
+          "seq": [
+            3,
+            1
+          ]
+        },
+        "任务输入": {
+          "status": "reported_not_verified",
+          "seq": [
+            4
+          ]
+        },
+        "技能发现": {
+          "status": "reported_not_verified",
+          "seq": [
+            328
+          ]
+        },
+        "技能选择": {
+          "status": "reported_not_verified",
+          "seq": [
+            329
+          ]
+        },
+        "技能加载": {
+          "status": "reported_not_verified",
+          "seq": [
+            330
+          ]
+        },
+        "配套资源": {
+          "status": "reported_not_verified",
+          "seq": [
+            331
+          ]
+        },
+        "业务执行": {
+          "status": "reported_not_verified",
+          "seq": [
+            11,
+            12,
+            16,
+            17,
+            21,
+            22,
+            25,
+            29,
+            30,
+            34,
+            35,
+            37,
+            40,
+            43,
+            46,
+            50,
+            51,
+            54,
+            57,
+            59,
+            62,
+            64,
+            67,
+            70,
+            72,
+            74,
+            77,
+            80,
+            83,
+            86,
+            88,
+            90,
+            126,
+            127,
+            131,
+            132,
+            136,
+            137,
+            140,
+            144,
+            145,
+            149,
+            150,
+            152,
+            155,
+            158,
+            161,
+            165,
+            166,
+            169,
+            172,
+            174,
+            177,
+            179,
+            182,
+            185,
+            187,
+            189,
+            192,
+            195,
+            198,
+            201,
+            203,
+            205,
+            208,
+            211,
+            214,
+            217,
+            220,
+            254,
+            258,
+            263,
+            264,
+            269,
+            271,
+            275,
+            278,
+            282,
+            286,
+            290,
+            295,
+            296,
+            301,
+            305,
+            306,
+            310,
+            314,
+            318,
+            325,
+            326,
+            332,
+            335,
+            340,
+            345,
+            350,
+            353
+          ]
+        },
+        "成果与验收": {
+          "status": "reported_not_verified",
+          "seq": [
+            342,
+            343
+          ]
+        },
+        "用量": {
+          "status": "reported_not_verified",
+          "seq": [
+            355
+          ]
+        }
+      },
+      "quality_comparison_eligible": false,
+      "efficiency_comparison_eligible": false,
+      "comparison_note": "Record validation does not approve semantic scores or verify experimental controls."
+    }
+  ],
+  "native_trace_completeness_verified": false,
+  "semantic_validation": "not_performed",
+  "note": "Coverage is event presence only, not proof of content completeness or source truth. Missing token values with reasons are valid records."
+}

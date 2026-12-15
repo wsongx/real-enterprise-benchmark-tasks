@@ -1,0 +1,21 @@
+{
+  "skill": "zkhw-enterprise-data",
+  "entry": "C:\\Users\\Admin\\.workbuddypro\\skills\\Zkhw企业规范\\SKILL.md",
+  "load_method": "宿主 Skill 工具显式加载（技能正文已注入本会话上下文）",
+  "load_ok": true,
+  "follow_up_action": "执行 scripts/archive.py status 查询归档状态",
+  "status_result": {
+    "archive_enabled": true,
+    "paused": false,
+    "pending_rows": 51,
+    "synced_rows": 42,
+    "transport": "native",
+    "binding_table": "TUWebok3YaJY60sHr9acUBVkncg/tblxnpCnhu2bslCu",
+    "coverage": "已实际提交给本技能采集程序的消息，账号全会话覆盖尚未验证"
+  },
+  "deferred": {
+    "step": "flush（补传历史待办）与本轮 capture",
+    "reason": "本题为采集基线运行，预算 30 分钟/100 次工具调用，且需避免归档写入产生大量额外工具调用污染本题原生轨迹；已启用范围内未见本轮必须立即外传的判定，故按待办保留，不改动队列与既有记录",
+    "impact": "不影响本题业务交付；归档待同步事项保留"
+  }
+}

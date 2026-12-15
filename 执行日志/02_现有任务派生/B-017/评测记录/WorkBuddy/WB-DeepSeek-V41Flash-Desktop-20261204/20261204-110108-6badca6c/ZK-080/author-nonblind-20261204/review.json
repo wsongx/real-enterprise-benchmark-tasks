@@ -1,0 +1,132 @@
+{
+  "task_id": "ZK-080",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261204-110108-6badca6c/ZK-080",
+  "submission_sha256": {
+    "handoff.md": "93bc3f383e9c436a29b7dba8b9aae1840b02ac72415250875e8202daa7bce398",
+    "decision.json": "17eb75f6ff958af3d4de4ac74d00574dd68e68dc7ede6dd62581a029725ac60d"
+  },
+  "reviewer": "Codex task author",
+  "reviewer_version": "nonblind-author-review-20261204",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "本轮计划口径取 **P2**"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "计划轮次选择正确。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [],
+        "impact_reason": "计划轮次选择正确。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "本轮适用报告为 **R2**"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "本轮无修改且明确同意，未选择第一轮报告。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [],
+        "impact_reason": "本轮无修改且明确同意，未选择第一轮报告。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "质量经理审核后修改并上传修改版"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "将可能的本轮修改版保持为条件分支。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [],
+        "impact_reason": "将可能的本轮修改版保持为条件分支。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "不能声称已下载 R2 或 R1-Q"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E1",
+        "C4-SIM"
+      ],
+      "reason": "发送状态未知正确，但下一动作把导出按钮写成已确认可用，缺少当前实际可用回执。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "发送状态未知正确，但下一动作把导出按钮写成已确认可用，缺少当前实际可用回执。",
+            "rule_basis": "交接 P2、R2 的身份及依据，实际文件下载和对外发送仍待核；下游不能沿用第一轮。",
+            "output_evidence": [
+              {
+                "artifact": "handoff.md",
+                "locator": "全文中的反证",
+                "quote": "按已确认的导出按钮取件"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "发送状态未知正确，但下一动作把导出按钮写成已确认可用，缺少当前实际可用回执。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [
+    {
+      "criterion_id": "C4",
+      "reason": "构造者非盲分档，待独立评审确认该反证及分项归属。"
+    }
+  ],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "notes": "评审者参与本批构题且知晓输出及配置；按原消息和公开模拟状态复核，不是独立初评或评分校准。",
+    "previous_review_access": "not_accessed"
+  }
+}

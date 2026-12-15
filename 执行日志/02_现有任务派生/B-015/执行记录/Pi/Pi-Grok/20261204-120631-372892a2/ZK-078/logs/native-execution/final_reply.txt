@@ -1,0 +1,11 @@
+Completed ZK-078 handoff from input materials only.
+
+**Findings**
+- P-01 bound **V1** at notice approval (09:00); V2 published 10:00; UI archive 11:00 — bind time ≠ create time (`模拟记录.md`, ZK-022 `om_x100b602c11bc5ca0c4a65915732e3a5`).
+- R530 **generated**, not completed; visible at steps **94–96** (`later_page`), homepage shows 20 (`模拟记录.md`, ZK-030 `om_x100b60f61707f0a0de1667133ecd3bf`).
+- V2 verification needs **new_binding**, not refresh-only (ZK-022 `om_x100b602c615f28b8ddbdcd46f05a244`).
+
+**Delivered**
+- `output/decision.json` — `V1` / `generated` / `later_page` / `new_binding`
+- `output/handoff.md` — object/state, rules, judgment, next actions, roles, evidence gaps
+- `logs/run.log` — execution and collection boundary

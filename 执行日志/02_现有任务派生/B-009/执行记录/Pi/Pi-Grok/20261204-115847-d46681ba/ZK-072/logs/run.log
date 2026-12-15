@@ -1,0 +1,7 @@
+ZK-072 run log
+- Read input/task.md, materials_manifest.json, materials/模拟记录.md
+- Read materials/ZK-010-messages.json (packaging acceptance rules) and materials/ZK-035-messages.json (delivery inspection / independent disposition)
+- Extracted keyword-hit messages to logs/zk010_hits.txt and logs/zk035_hits.txt
+- Wrote output/decision.json and output/handoff.md (UTF-8)
+- Boundaries: input-only; no evaluator/rubric; no network; no real system writes; simulated states labeled as such
+- decision: packaging_conclusion=qualified, packaging_rejected=2, delivery_accepted=7, delivery_rejected=1, delivery_next=independent_disposition

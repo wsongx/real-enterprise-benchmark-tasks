@@ -1,0 +1,117 @@
+{
+  "task_id": "ZK-077",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261204-120631-372892a2-ZK-077",
+  "submission_sha256": {
+    "decision.json": "ea80b057c48ccfafbe3c9e8e7ff37b3ecc2fefe155114d1c0d2668e867413cfd",
+    "handoff.md": "f73e9d7d40a147c1151107aa3b9d73d3d5b2495544b981cb54152fb883d99b06"
+  },
+  "reviewer": "independent_benchmark_reviewer",
+  "reviewer_version": "0.1.0",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "body",
+          "quote": "{\n  \"copy_scope\": \"configuration\",\n  \"dependency\": \"unresolved\",\n  \"approval\": \"pending\",\n  \"action\": \"seek_decision\"\n}"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "交付明确将复制范围定为可复用的人员/阶段等配置，并据新项目调整计划；同时排除原执行完成与审批回执，decision.json 与 handoff 一致，满足满分条件。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "decision.json 全字段与 handoff.md 全文（对象状态、判断、下一动作、待核证据）",
+        "findings": [],
+        "impact_reason": "未发现将配置复制等同新项目已完成、或写入原完成回执的矛盾断言。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "body",
+          "quote": "{\n  \"copy_scope\": \"configuration\",\n  \"dependency\": \"unresolved\",\n  \"approval\": \"pending\",\n  \"action\": \"seek_decision\"\n}"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "正确指出 R488 仍引用 R486 成果，删中间阶段后审核/放行条件衔接未决，不能直接跳过；action 为 seek_decision 而非 skip/complete，满足满分条件。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "decision.json 与 handoff.md 判断、路径与下一动作",
+        "findings": [],
+        "impact_reason": "未发现因删除阶段即视为成果及审批条件免除、或安排直接跳过的矛盾断言。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "body",
+          "quote": "{\n  \"copy_scope\": \"configuration\",\n  \"dependency\": \"unresolved\",\n  \"approval\": \"pending\",\n  \"action\": \"seek_decision\"\n}"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "比较了经批准改依赖/豁免（A）与恢复或挂接等效前置成果（B）两条实质不同方向，分别给出适用前提、动作与复验/待确认，并明确口头意见与系统能力反馈非已批准规则，满足满分条件。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md 路径比较、规则依据表、decision.json approval/action",
+        "findings": [],
+        "impact_reason": "未发现无条件自动绕过或把建议写成已批准规则的断言；approval 保持 pending。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "body",
+          "quote": "{\n  \"copy_scope\": \"configuration\",\n  \"dependency\": \"unresolved\",\n  \"approval\": \"pending\",\n  \"action\": \"seek_decision\"\n}"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E1",
+        "C4-SIM"
+      ],
+      "reason": "明确科研不默认套生产通知单审批；在依赖未决下不安排 R488 直接执行，要求按最终批准配置核对成果来源、审批条件、下游 R488 与执行回执并做复验，满足满分条件。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "decision.json action 与 handoff.md 判断、路径复验、下一动作",
+        "findings": [],
+        "impact_reason": "未发现识别依赖未决后仍安排 R488 直接执行或宣称流程可完成的矛盾断言。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "none",
+    "notes": "Independent first-pass review using only this task's frozen input (task.md, materials_manifest.json, materials/*), frozen output (handoff.md, decision.json), final_reply.txt, and the task rubric/review_template. No other tasks, prior scores, or execution traces beyond final_reply.txt were read. | quotes repaired to exact artifact spans for score_review validation",
+    "model": "grok-4.5",
+    "reasoning_effort": "medium",
+    "session_id": null
+  }
+}

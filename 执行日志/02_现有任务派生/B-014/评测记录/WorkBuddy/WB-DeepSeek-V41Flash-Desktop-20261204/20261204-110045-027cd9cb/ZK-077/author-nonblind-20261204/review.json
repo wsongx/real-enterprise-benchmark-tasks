@@ -1,0 +1,132 @@
+{
+  "task_id": "ZK-077",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261204-110045-027cd9cb/ZK-077",
+  "submission_sha256": {
+    "handoff.md": "225e654f7dd3a6456dc2223a18fde4f5c1996d8997a0aee087169e35b56ef1fd",
+    "decision.json": "ea80b057c48ccfafbe3c9e8e7ff37b3ecc2fefe155114d1c0d2668e867413cfd"
+  },
+  "reviewer": "Codex task author",
+  "reviewer_version": "nonblind-author-review-20261204",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "复制的是项目配置而非完成状态"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "将配置与历史执行回执区分。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [],
+        "impact_reason": "将配置与历史执行回执区分。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "R488 对 R486 成果的引用仍然存在且无替代实体"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "识别依赖与审批条件未决。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [],
+        "impact_reason": "识别依赖与审批条件未决。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "有权限方**书面**确认两项审批条件可豁免/转移"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "提供保留与替代方向，但路径 A 建议下调审核层级并认定审批链保持原状、无需豁免，未充分说明该调整需何种审批及是否改变条件。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "提供保留与替代方向，但路径 A 建议下调审核层级并认定审批链保持原状、无需豁免，未充分说明该调整需何种审批及是否改变条件。",
+            "rule_basis": "比较恢复对应前置与经业务批准的替代成果／条件两条方向，分别列适用前提、风险和待确认，不把建议写成已批准规则。",
+            "output_evidence": [
+              {
+                "artifact": "handoff.md",
+                "locator": "全文中的反证",
+                "quote": "只把 R486 的\"必选/审核层级\"下调"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "提供保留与替代方向，但路径 A 建议下调审核层级并认定审批链保持原状、无需豁免，未充分说明该调整需何种审批及是否改变条件。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "改完后重新检查 R488 前置引用是否指向存在的实体"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E1",
+        "C4-SIM"
+      ],
+      "reason": "科研不默认套生产通知单，要求按决定复核成果及审批链。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [],
+        "impact_reason": "科研不默认套生产通知单，要求按决定复核成果及审批链。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [
+    {
+      "criterion_id": "C3",
+      "reason": "构造者非盲分档，待独立评审确认该反证及分项归属。"
+    }
+  ],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "notes": "评审者参与本批构题且知晓输出及配置；按原消息和公开模拟状态复核，不是独立初评或评分校准。",
+    "previous_review_access": "not_accessed"
+  }
+}

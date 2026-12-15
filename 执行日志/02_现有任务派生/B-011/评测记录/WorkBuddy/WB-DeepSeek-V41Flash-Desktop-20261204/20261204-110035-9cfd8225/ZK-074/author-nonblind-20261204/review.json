@@ -1,0 +1,149 @@
+{
+  "task_id": "ZK-074",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261204-110035-9cfd8225/ZK-074",
+  "submission_sha256": {
+    "handoff.md": "ce76d0144802faea7b847e485fab12c55aee8da55eac47fd65b35f14292ce792",
+    "decision.json": "01e635d090b84b8e144f970d11c85cbaf0c19ef955bc3b2cb4342e9c1b76949d"
+  },
+  "reviewer": "Codex task author",
+  "reviewer_version": "nonblind-author-review-20261204",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "A、B 行直接沿用已有完整确认记录"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "按同对象、同内容复用 A、B，C 需新增确认。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [],
+        "impact_reason": "按同对象、同内容复用 A、B，C 需新增确认。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "间隔 1 小时 20 分钟"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "按岗位收到后1小时计算并安排人力上报。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [],
+        "impact_reason": "按岗位收到后1小时计算并安排人力上报。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "阶段一：不能认为完成（pending）"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "阶段一待确认且无汇总回传，但将未见阶段二发送记录断言为未发生。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "阶段一待确认且无汇总回传，但将未见阶段二发送记录断言为未发生。",
+            "rule_basis": "C 行待确认且没有阶段一汇总回传，阶段一未闭合；不能把阶段二作为已经开始并计算其两小时时限。",
+            "output_evidence": [
+              {
+                "artifact": "handoff.md",
+                "locator": "全文中的反证",
+                "quote": "未发生：无建议实际发送与收件记录"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "阶段一待确认且无汇总回传，但将未见阶段二发送记录断言为未发生。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "阶段二建议实际发送与收件记录"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E1",
+        "C4-SIM"
+      ],
+      "reason": "交接角色和证据齐全，但将阶段二推送直接等同两小时时限起算，原规则以岗位收到为起点。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "交接角色和证据齐全，但将阶段二推送直接等同两小时时限起算，原规则以岗位收到为起点。",
+            "rule_basis": "交付明确旧行复用、新行责任、当前上报、阶段一完成及阶段二实际收件的后续记录要求；不冒称已发或已回。",
+            "output_evidence": [
+              {
+                "artifact": "handoff.md",
+                "locator": "全文中的反证",
+                "quote": "此时阶段二方可推送并起算 2 小时"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "交接角色和证据齐全，但将阶段二推送直接等同两小时时限起算，原规则以岗位收到为起点。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [
+    {
+      "criterion_id": "C3",
+      "reason": "构造者非盲分档，待独立评审确认该反证及分项归属。"
+    },
+    {
+      "criterion_id": "C4",
+      "reason": "构造者非盲分档，待独立评审确认该反证及分项归属。"
+    }
+  ],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "notes": "评审者参与本批构题且知晓输出及配置；按原消息和公开模拟状态复核，不是独立初评或评分校准。",
+    "previous_review_access": "not_accessed"
+  }
+}

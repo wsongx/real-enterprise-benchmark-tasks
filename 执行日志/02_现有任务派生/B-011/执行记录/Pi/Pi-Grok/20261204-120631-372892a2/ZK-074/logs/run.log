@@ -1,0 +1,21 @@
+ZK-074 execution log
+inputs_read:
+  - input/task.md
+  - input/materials_manifest.json
+  - input/materials/模拟记录.md
+  - input/materials/ZK-009-messages.json (stage rules, confirmation SLA)
+  - input/materials/ZK-027-messages.json (reuse of old rows / new rows)
+boundary:
+  - read-only on input/; no evaluator/rubric/other tasks
+  - no network, no real-person contact, no live system changes
+  - simulation times/receipts treated as synthetic, not historical proof
+key_evidence_locators:
+  - 模拟记录.md AUD-01 (A/B reuse, C new, Mon 13:00/14:20, missing C/stage1/stage2 receipts)
+  - om_x100b609868e390e0b49e48a78f91545 (stage1 1h / stage2 after stage1, 2h)
+  - om_x100b60da70930d04b37b545bf519c43
+  - om_x100b60da87819ca4df4179374eebab0
+  - om_x100b60da93c7a4a0ce32bac068ee5e1
+  - om_x100b60da9362a0a0df0fd9dc5697972
+outputs_written:
+  - output/decision.json (reuse=A_B, new_work=C, stage1=pending, stage2_clock=not_started)
+  - output/handoff.md

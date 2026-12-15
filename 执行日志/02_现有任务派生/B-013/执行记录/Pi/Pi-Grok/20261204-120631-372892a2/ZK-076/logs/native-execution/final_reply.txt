@@ -1,0 +1,11 @@
+Completed ZK-076. Deliverables:
+
+**`output/decision.json`**
+- `pool`: `present` — 甲已在模拟项目候选池（H-01）
+- `step_mapping`: `marketing` — 步骤仍指向营销中心销售内勤，未改为南宁
+- `assignee`: `unassigned` — 无实际指定办理人／认领回执
+- `next`: `verify_mapping` — 目标「销售内勤（南宁）」待业务确认，不能宣称已修复，也不能只改 HR
+
+**`output/handoff.md`** — 区分人事岗位／候选池／步骤岗位／办理人；引用 H-01 与 ZK-040／ZK-018 消息 ID；事实、模拟、建议分开；列出下一动作、责任角色与待核未知。
+
+**`logs/run.log`** — 采集边界与执行记录。

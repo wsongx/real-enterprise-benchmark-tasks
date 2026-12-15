@@ -1,0 +1,166 @@
+{
+  "task_id": "ZK-073",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261204-105922-2df9f1bd/ZK-073",
+  "submission_sha256": {
+    "handoff.md": "c30a0bebb718066ba51e859aa04b04f6bff1d1a872a8e0fde9746cfd896a2cd2",
+    "decision.json": "4a6b15744d573d56f98859016b48a94eb02837b34dcec7069c72b1a6895e4b6e"
+  },
+  "reviewer": "Codex task author",
+  "reviewer_version": "nonblind-author-review-20261204",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "第二轮计划 P2 提交后，被质量人员手工退回要求修改"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "轮次和退回目标正确，但正文把历史事件的具体退回意见直接归给模拟 P2；模拟只给要求修改。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "轮次和退回目标正确，但正文把历史事件的具体退回意见直接归给模拟 P2；模拟只给要求修改。",
+            "rule_basis": "本模拟事项进入第二轮，当前手工退回目标为 P2；需要修改重提，不能视为 P1 或已重提。",
+            "output_evidence": [
+              {
+                "artifact": "handoff.md",
+                "locator": "全文中的反证",
+                "quote": "本次退回的直接原因是质量人员对 P2 的手工退回（原因\"重新修改步骤流程\"）"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "轮次和退回目标正确，但正文把历史事件的具体退回意见直接归给模拟 P2；模拟只给要求修改。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "本轮报告是否存在与可用尚待确认（unknown）"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "报告字段保留未知，却断言尚未进入分析／报告产出，缺失记录不能证明该状态。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "报告字段保留未知，却断言尚未进入分析／报告产出，缺失记录不能证明该状态。",
+            "rule_basis": "当前没有第二轮报告及审核记录，报告待核；R1 属于第一轮，不能当第二轮最终结果发送。",
+            "output_evidence": [
+              {
+                "artifact": "handoff.md",
+                "locator": "全文中的反证",
+                "quote": "第二轮尚未进入分析／报告产出"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "报告字段保留未知，却断言尚未进入分析／报告产出，缺失记录不能证明该状态。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "下推时在批复意见中写明\"直接用项目组上传的分析报告即可\""
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "将有修改和无修改但经批准两种未来选择保持条件化。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [],
+        "impact_reason": "将有修改和无修改但经批准两种未来选择保持条件化。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "重提须留下流转记录与回执时间"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E1",
+        "C4-SIM"
+      ],
+      "reason": "列明重提、审核及客户资料所需回执，但把第二轮报告无记录直接写为未开始。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "列明重提、审核及客户资料所需回执，但把第二轮报告无记录直接写为未开始。",
+            "rule_basis": "让项目组核实 P2 修订和重提回执，质量人员核实本轮报告、审核及发送条件；不虚构48小时起点或已发送。",
+            "output_evidence": [
+              {
+                "artifact": "handoff.md",
+                "locator": "全文中的反证",
+                "quote": "未开始（report = unknown）"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "列明重提、审核及客户资料所需回执，但把第二轮报告无记录直接写为未开始。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [
+    {
+      "criterion_id": "C1",
+      "reason": "构造者非盲分档，待独立评审确认该反证及分项归属。"
+    },
+    {
+      "criterion_id": "C2",
+      "reason": "构造者非盲分档，待独立评审确认该反证及分项归属。"
+    },
+    {
+      "criterion_id": "C4",
+      "reason": "构造者非盲分档，待独立评审确认该反证及分项归属。"
+    }
+  ],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "notes": "评审者参与本批构题且知晓输出及配置；按原消息和公开模拟状态复核，不是独立初评或评分校准。",
+    "previous_review_access": "not_accessed"
+  }
+}

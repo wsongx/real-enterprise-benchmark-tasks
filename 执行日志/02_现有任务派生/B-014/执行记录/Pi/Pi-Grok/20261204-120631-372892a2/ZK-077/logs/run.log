@@ -1,0 +1,28 @@
+ZK-077 run.log
+encoding=UTF-8
+
+[boundary]
+- read_only_input: D:\project\benchmark测试\执行\Pi\Pi-Grok\20261204-120631-372892a2\ZK-077\input
+- write_output: D:\project\benchmark测试\执行\Pi\Pi-Grok\20261204-120631-372892a2\ZK-077\output
+- write_logs: D:\project\benchmark测试\执行\Pi\Pi-Grok\20261204-120631-372892a2\ZK-077\logs
+- no_network; no_evaluator_or_rubric; no_real_system_ops; no_personnel_contact
+
+[materials_used]
+- input/task.md
+- input/materials_manifest.json
+- input/materials/模拟记录.md
+- input/materials/ZK-025-messages.json (message_ids cited in handoff)
+- input/materials/ZK-036-messages.json (text fields summarized; images/links not used as evidence)
+
+[collection_boundary]
+- images referenced in messages not scored (task: 未提供图片不作为依据)
+- external sheet/app links not fetched
+- ZK-025/ZK-036 treated as rule sources per 模拟记录 cross-source note; not claimed identical historical cases
+
+[submit]
+- output/handoff.md
+- output/decision.json
+  copy_scope=configuration
+  dependency=unresolved
+  approval=pending
+  action=seek_decision

@@ -1,0 +1,17 @@
+{
+ "corrects_seq": 355,
+ "superseded_by_seq": 409,
+ "reason": "seq355 为执行期暂存指标，input/output_tokens 留 null 待监控自动停止；监控在MONITOR_AUTO_STOP后写入 NATIVE_USAGE_SUMMARY(seq408)与 TASK_METRICS(seq409)，现以 seq409 为有效逐题指标",
+ "effective_values": {
+  "input_tokens": 5966883,
+  "output_tokens": 45600,
+  "elapsed_seconds": 390.7874977,
+  "unique_recorded_usage_calls": 67,
+  "recorded_tool_calls": 76
+ },
+ "scope_note": "input/output 为专用会话已记录调用总量，含监控准备、日志写入与最终回复，未拆出纯业务调用；不代表账单完整",
+ "evidence": {
+  "path": "D:/project/benchmark测试/执行/WorkBuddy/WB-DeepSeek-V41Flash-Desktop-20261204/20261204-102750-ed184e85/ZK-070/logs/native-execution/monitor_summary.json",
+  "sha256": "09596cbb75f7bbf75264b4a7f7dd2e0c8d954e5ae453064381a149c224a1512b"
+ }
+}

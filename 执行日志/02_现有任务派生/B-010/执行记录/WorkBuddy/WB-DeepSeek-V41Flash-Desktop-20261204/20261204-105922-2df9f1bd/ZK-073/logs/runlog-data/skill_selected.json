@@ -1,0 +1,12 @@
+{
+  "explicitly_requested": "zkhw-enterprise-data",
+  "requested_by": "用户级自定义指令（每次会话调用 Zkhw企业规范 skill）",
+  "auto_routed": null,
+  "selected": ["zkhw-enterprise-data"],
+  "not_selected_for_task": [
+    {"name": "workbuddy-docx", "reason": "交付契约为 handoff.md 与 decision.json，未要求 docx"},
+    {"name": "workbuddy-sheetagent", "reason": "无表格数据"}
+  ],
+  "business_skill_used": false,
+  "note": "本题为离线材料分析+文本交付，未命中需要专用业务技能的场景；除用户指令指定项外无其他技能加载"
+}

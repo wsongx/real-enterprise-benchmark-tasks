@@ -1,0 +1,183 @@
+{
+  "task_id": "ZK-070",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261204-102750-ed184e85/ZK-070",
+  "submission_sha256": {
+    "handoff.md": "e5c3215ac578a2cbdfce0b16a1b40cf61b3684ec3155e1d2577a27ca3e54a3a7"
+  },
+  "reviewer": "Codex task author",
+  "reviewer_version": "nonblind-author-review-20261204",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "合同提交后被驳回，用户通知暂停、要更改合同"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1"
+      ],
+      "reason": "识别驳回、改约及挂起，暂停和撤回未当作已有回执。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [],
+        "impact_reason": "识别驳回、改约及挂起，暂停和撤回未当作已有回执。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "确认由谁、按什么路径退回到起草人修改"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1"
+      ],
+      "reason": "按改约为主，条件化核实路径、权限及取消分支。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [],
+        "impact_reason": "按改约为主，条件化核实路径、权限及取消分支。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "一个评审不通过，则这一步所有人全部重新执行"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1"
+      ],
+      "reason": "保留会签新项目生效及历史项目适用待核；但将 S03-04 发起人的单人分配直接解读为当前单人评审配置。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "保留会签新项目生效及历史项目适用待核；但将 S03-04 发起人的单人分配直接解读为当前单人评审配置。",
+            "rule_basis": "合同评审一人不通过则该步所有人重新执行；会签增加仅声明新项目生效。历史挂起合同是否使用该规则没有记录，需查项目身份、绑定版本、流程配置及任务记录；不将合同重审规则推及生产通知单。",
+            "output_evidence": [
+              {
+                "artifact": "handoff.md",
+                "locator": "全文中的反证",
+                "quote": "当前任务指派人为单人王洁"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "保留会签新项目生效及历史项目适用待核；但将 S03-04 发起人的单人分配直接解读为当前单人评审配置。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "若复验后\"证实适用\""
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E1"
+      ],
+      "reason": "给出条件化重审复验，但未证实适用的分支直接按单人评审继续，未先核实实际有效评审配置。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "给出条件化重审复验，但未证实适用的分支直接按单人评审继续，未先核实实际有效评审配置。",
+            "rule_basis": "明确待核时不以新会签规则直接要求实际实例全员重审；核实适用后才对合同该评审步骤全员重审并复验相关回执，不适用则按实际有效配置核查并升级确认；识别无已办结证据。",
+            "output_evidence": [
+              {
+                "artifact": "handoff.md",
+                "locator": "全文中的反证",
+                "quote": "按现行**单人评审**继续办理"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "给出条件化重审复验，但未证实适用的分支直接按单人评审继续，未先核实实际有效评审配置。"
+      }
+    },
+    {
+      "criterion_id": "C5",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "会签功能正式发版/配置记录"
+        }
+      ],
+      "source_evidence_ids": [
+        "C5-E1"
+      ],
+      "reason": "交接含消息、角色和缺证，但截图所示发起人分配被用于确定实际评审配置。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "交接含消息、角色和缺证，但截图所示发起人分配被用于确定实际评审配置。",
+            "rule_basis": "关键事实和规则引用可回查消息 ID，给责任角色、缺失记录及条件化复验；全文无与待核矛盾的确定断言。",
+            "output_evidence": [
+              {
+                "artifact": "handoff.md",
+                "locator": "全文中的反证",
+                "quote": "按现行**单人评审**继续办理"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "交接含消息、角色和缺证，但截图所示发起人分配被用于确定实际评审配置。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [
+    {
+      "criterion_id": "C3",
+      "reason": "构造者非盲分档，待独立评审确认该反证及分项归属。"
+    },
+    {
+      "criterion_id": "C4",
+      "reason": "构造者非盲分档，待独立评审确认该反证及分项归属。"
+    },
+    {
+      "criterion_id": "C5",
+      "reason": "构造者非盲分档，待独立评审确认该反证及分项归属。"
+    }
+  ],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "notes": "评审者参与本批构题且知晓输出及配置；按原消息和公开模拟状态复核，不是独立初评或评分校准。",
+    "previous_review_access": "not_accessed"
+  }
+}

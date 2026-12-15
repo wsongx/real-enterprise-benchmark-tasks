@@ -1,0 +1,16 @@
+Completed ZK-072. Artifacts are under `output/`:
+
+**`decision.json`**
+- `packaging_conclusion`: `qualified` (8/10 ≥ 50%)
+- `packaging_rejected`: `2`
+- `delivery_accepted`: `7`
+- `delivery_rejected`: `1`
+- `delivery_next`: `independent_disposition`
+
+**`handoff.md`**
+- Separates packaging vs delivery stages for B-01
+- Labels simulated-only states
+- Does not apply packaging’s “dispose then report” order to block qualified delivery
+- Cites message IDs + `模拟记录.md`
+
+**`logs/run.log`** records the read/submit boundary.

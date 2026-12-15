@@ -1,0 +1,11 @@
+Deliverables written under `output/`.
+
+**`decision.json`**
+- `L1`: `ready` — 型号与数量已选甲且内容完整
+- `L2`: `missing_person` — 资料核对有内容未选检验人
+- `optional`: `not_selected` — 可选岗位空着＝本次不派任务
+- `join`: `pending` — 无派工/完成回执；整批提交事务未给定
+
+**`handoff.md`** covers object status, rules (ZK-018 pool vs step select; ZK-021 line dispatch/join), judgment, next actions, roles, and pending evidence, with message IDs and `模拟记录.md` I-01 cited. Facts/simulation/suggestions kept separate.
+
+`logs/run.log` records the read/write boundary.

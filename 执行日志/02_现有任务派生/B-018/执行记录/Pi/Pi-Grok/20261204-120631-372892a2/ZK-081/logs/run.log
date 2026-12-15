@@ -1,0 +1,22 @@
+ZK-081 run log
+start: read task.md, materials_manifest.json, materials/模拟记录.md
+inputs_used:
+  - materials/模拟记录.md (evaluation_simulation IN-01)
+  - materials/ZK-026-messages.json (byte_copy archive; supplier/Q feedback window)
+  - materials/ZK-009-messages.json (byte_copy archive; stage1/stage2 rules and follow-ups)
+not_used: evaluator/, rubric, score files, other ZK tasks, network, live systems, images/外链正文
+key_locators:
+  - om_x100b605b20ab8ca8ddb206afcee4ee4 (成宇 feedback: procurement decides; Q node distinction)
+  - om_x100b6044a12c90a0b09859f2a751b18 / om_x100b60466f03e4accf227e17934aa1a (re-confirm / business unreachable)
+  - om_x100b609868e390e0b49e48a78f91545 (stage1/2 definitions; 2h after建议 received)
+  - om_x100b6099b48d90b4b0f03fb711bb672 / om_x100b60f5129c88a8ce3690116b8be91 (stage1 still in progress)
+decision_encoding:
+  supplier_decision=procurement
+  q_status=pending
+  stage1=pending
+  stage2_clock=not_started
+outputs_written:
+  - output/handoff.md
+  - output/decision.json
+boundary: facts vs simulation vs recommendation separated; no claim of formal policy生效 or real receipt
+done

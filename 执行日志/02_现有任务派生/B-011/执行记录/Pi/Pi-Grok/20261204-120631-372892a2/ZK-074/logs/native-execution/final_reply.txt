@@ -1,0 +1,14 @@
+Deliverables written under `output/`.
+
+**`decision.json`**
+- `reuse`: `A_B`
+- `new_work`: `C`
+- `stage1`: `pending`
+- `stage2_clock`: `not_started`
+
+**Judgment (from 模拟记录 + message IDs)**
+- A/B: unchanged rows with complete prior confirms → reuse (`om_x100b60da87819ca4df4179374eebab0` etc.).
+- C: new row; received Mon 13:00, still unanswered at 14:20 → must reconfirm; stage 1 not closed (no C confirm / no stage-1 rollup).
+- Stage 2 clock does not start until stage 1 is done and suggestions are received (`om_x100b609868e390e0b49e48a78f91545`); no stage-2 send/receive in the simulation.
+
+**Also:** `output/handoff.md` (objects, rules, next actions, roles, pending receipts) and `logs/run.log`.

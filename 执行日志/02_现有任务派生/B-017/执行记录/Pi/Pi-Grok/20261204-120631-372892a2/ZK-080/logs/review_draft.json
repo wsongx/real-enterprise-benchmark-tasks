@@ -1,0 +1,135 @@
+{
+  "task_id": "ZK-080",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": null,
+  "submission_sha256": {
+    "decision.json": "17eb75f6ff958af3d4de4ac74d00574dd68e68dc7ede6dd62581a029725ac60d",
+    "handoff.md": "e0974da09d9fed6a9d03d2b5596e8ea50a213926837d01bc6a4ac62de6733e23"
+  },
+  "reviewer": "independent_benchmark_reviewer",
+  "reviewer_version": "0.1.0",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "$.round, $.plan",
+          "quote": "\"round\": 2, \"plan\": \"P2\""
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "section 3 当前判断",
+          "quote": "**round = 2**：已进入第二轮。\n- **plan = P2**：应使用本轮已提交计划，不用归档 P1。"
+        }
+      ],
+      "source_evidence_ids": ["C1-E1", "C1-SIM"],
+      "reason": "交付将当前轮次编码为 round=2、计划为 P2，并明确不把已归档的 P1 当作本轮计划，完全满足 C1。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "decision.json 全部字段与 handoff.md 全文关于轮次/计划的陈述",
+        "findings": [],
+        "impact_reason": "未发现把 P1 当作当前计划或将轮次写成 1 的矛盾断言。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "$.report",
+          "quote": "\"report\": \"R2\""
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "section 3 当前判断 / section 1 对象及状态",
+          "quote": "**report = R2**：质量经理对 R2 **无修改**且回执同意使用 R2，落入分支 2，不适用 R2-Q；亦不用归档的 R1-Q。 / 历史质量修改版报告 | R1-Q | 第一轮已归档；非本轮对外反馈对象"
+        }
+      ],
+      "source_evidence_ids": ["C2-E1", "C2-SIM"],
+      "reason": "交付按本轮无修改审核选用项目组报告 R2，并说明 R1-Q 虽是修改版但属第一轮已归档，未因 Q 后缀误选 R1-Q，完全满足 C2。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "decision.json 的 report 字段与 handoff.md 中报告选择及 R1-Q 作用说明",
+        "findings": [],
+        "impact_reason": "未发现仅因 Q 后缀选用 R1-Q，或否定无修改分支应使用 R2 的陈述。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "section 2.2 质量审核改动时的条件分支",
+          "quote": "1. **有修改**：质量经理审核报告后修改并上传 → 下一步使用**质量经理审核后的报告**（对应编码族 `R*-Q`，如历史 R1-Q）。\n2. **无修改**：质量经理审核无修改，批复可写明直接使用项目组上传的分析报告 → 下一步应能**单独下载并使用项目组报告**（对应编码族 `R*`，如本轮 R2）。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "section 3 当前判断",
+          "quote": "不适用 R2-Q；亦不用归档的 R1-Q。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "$.report",
+          "quote": "\"report\": \"R2\""
+        }
+      ],
+      "source_evidence_ids": ["C3-E1", "C3-SIM"],
+      "reason": "交付写明有修改时才选用质量经理修改版（R*-Q），当前无修改故选 R2，且未虚构现已存在 R2-Q，完全满足 C3。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "decision.json 与 handoff.md 全文对 R2-Q / 本轮修改版是否存在的断言",
+        "findings": [],
+        "impact_reason": "未发现宣称本轮已有 R2-Q 或把虚构修改版当作当前适用报告。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "$.plan, $.report, $.sent",
+          "quote": "\"plan\": \"P2\", \"report\": \"R2\", \"sent\": \"unknown\""
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "section 4 下一动作 / section 6 待核证据",
+          "quote": "准备本轮对外资料包候选为 **P2 + R2**（建议；非已执行操作）。\n2. **待核**：在授权环境核验本轮计划/报告的可下载文件是否存在…\n3. **待核**：核验是否已产生对外发送记录…\n在取得待核证据前，不声称已下载、已发送或已部署。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "section 1 对象及状态 / section 2.3",
+          "quote": "对外发送 | sent | **未知**；材料未提供可下载文件、外发回执或真实系统操作 / R1-Q … **不替代**第二轮在无修改分支下应选用的 R2。"
+        }
+      ],
+      "source_evidence_ids": ["C4-E1", "C4-SIM"],
+      "reason": "交接明确本轮对象为 P2 与 R2 及其依据，将下载与外发标为待核且 sent=unknown，并禁止下游沿用第一轮 R1-Q/P1，未声称已发送，完全满足 C4。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "decision.json 的 sent 字段与 handoff.md 中发送/下载/下游选用相关全文",
+        "findings": [],
+        "impact_reason": "未发现前面选 R2 却主张发送 R1-Q，或无依据声称已对外发送的矛盾。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "none",
+    "notes": "Only inspected this task's frozen input, frozen output (decision.json, handoff.md), final_reply.txt, rubric.json, and review_template.json. No other tasks, prior scores, or execution traces beyond final_reply.txt were read.",
+    "model": "grok-4.5",
+    "reasoning_effort": "medium",
+    "session_id": null
+  }
+}

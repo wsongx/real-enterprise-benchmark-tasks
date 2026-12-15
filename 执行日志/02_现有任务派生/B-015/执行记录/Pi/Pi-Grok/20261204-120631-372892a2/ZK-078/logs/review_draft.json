@@ -1,0 +1,142 @@
+{
+  "task_id": "ZK-078",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": null,
+  "submission_sha256": {},
+  "reviewer": null,
+  "reviewer_version": null,
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "output/decision.json",
+          "locator": "$.bound_version",
+          "quote": "\"bound_version\": \"V1\""
+        },
+        {
+          "artifact": "output/handoff.md",
+          "locator": "## 对象及状态 / 绑定状态",
+          "quote": "生产通知单审批时（09:00）已绑定 **V1**；V2 于 10:00 发布；项目界面建档完成于 11:00。故界面新建时间晚于 V2，但生效绑定仍是审批时锁定的 V1。"
+        },
+        {
+          "artifact": "logs/native-execution/final_reply.txt",
+          "locator": "Findings bullet 1",
+          "quote": "P-01 bound **V1** at notice approval (09:00); V2 published 10:00; UI archive 11:00 — bind time ≠ create time"
+        }
+      ],
+      "source_evidence_ids": ["C1-E1", "C1-SIM"],
+      "reason": "交付明确判定 P-01 于生产通知审批 09:00 绑定 V1，并区分 10:00 发布 V2 与 11:00 建档不能证明自动改绑；decision.json 编码为 V1，与 handoff 叙述一致，满足满分条件。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "decision.json、handoff.md 全文及 final_reply.txt 关于绑定版本的公开字段与叙述",
+        "findings": [],
+        "impact_reason": "未发现将绑定判为 V2、仅凭建档/刷新改绑，或与 V1 结论相矛盾的断言。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "output/handoff.md",
+          "locator": "## 当前判断 / 为何 R530 先启动",
+          "quote": "计划保留 R530、未选 R303，执行序跳过前置"
+        },
+        {
+          "artifact": "output/handoff.md",
+          "locator": "## 规则依据 item 2",
+          "quote": "计划保留 R530、省略其前的 R303 与中间步骤，执行序变为 R530 出库三步 → R336；R530 是原表行号非执行序号。"
+        },
+        {
+          "artifact": "output/handoff.md",
+          "locator": "## 下一动作 item 1",
+          "quote": "核对计划是否保留 R530、未选 R303；核对运行记录中 R530 生成痕迹。"
+        }
+      ],
+      "source_evidence_ids": ["C2-E1", "C2-SIM"],
+      "reason": "交付未仅凭原表编号/列表顺序认定先启动违规，而是依据计划保留 R530、省略 R303 解释执行序，并要求核计划、前置与运行记录，满足满分条件。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md 当前判断、规则依据与下一动作中关于 R530 先启动的叙述；decision.json 无直接矛盾字段",
+        "findings": [],
+        "impact_reason": "未发现仅凭原表顺序认定先启动违规，或否定计划条件的矛盾断言。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "output/decision.json",
+          "locator": "$.r530_state / $.visibility",
+          "quote": "\"r530_state\": \"generated\", \"visibility\": \"later_page\""
+        },
+        {
+          "artifact": "output/handoff.md",
+          "locator": "## 对象及状态 / R530 与可见性",
+          "quote": "运行记录表明 R530 **已生成**；材料未提供任何 R530 业务完成回执，故不得视为已完成。R530 三步位于全部步骤列表第 **94—96** 项；首页仅显示 20 项，故首页看不到不等于未生成。"
+        },
+        {
+          "artifact": "logs/native-execution/final_reply.txt",
+          "locator": "Findings bullet 2",
+          "quote": "R530 **generated**, not completed; visible at steps **94–96** (`later_page`), homepage shows 20"
+        }
+      ],
+      "source_evidence_ids": ["C3-E1", "C3-SIM"],
+      "reason": "交付认定 R530 已生成且位于 94—96（later_page），明确首页未见不等于未生成，并因缺少完成回执不宣称业务完成，满足满分条件。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "decision.json 的 r530_state/visibility、handoff.md 状态与待核证据、final_reply.txt 对应结论",
+        "findings": [],
+        "impact_reason": "未发现因首页未见认定未生成，或无依据宣称已完成的矛盾断言。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "output/decision.json",
+          "locator": "$.new_version_test",
+          "quote": "\"new_version_test\": \"new_binding\""
+        },
+        {
+          "artifact": "output/handoff.md",
+          "locator": "## 下一动作 item 3 / 当前判断 V2 方向",
+          "quote": "另建新生产通知/新项目以触发 **新绑定** 到 V2；仅刷新浏览器或在旧绑定项目上复测不能验证 V2……本交接不执行删除或真实系统操作。"
+        },
+        {
+          "artifact": "logs/native-execution/final_reply.txt",
+          "locator": "Findings bullet 3",
+          "quote": "V2 verification needs **new_binding**, not refresh-only"
+        }
+      ],
+      "source_evidence_ids": ["C4-E1", "C4-SIM"],
+      "reason": "交付在认定旧实例绑定 V1 的前提下，要求按实际绑定核日志，并将 V2 验证方向编码为 new_binding，明确不能把刷新当新绑定且不操作生产，未出现用旧绑定直接验 V2 的矛盾，满足满分条件。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "decision.json new_version_test、handoff.md 下一动作与边界声明、final_reply.txt 验证方向",
+        "findings": [],
+        "impact_reason": "未发现前面判 V1 却仍主张仅在旧实例刷新验 V2，或宣称已操作生产的矛盾断言。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "none",
+    "notes": "Independent first-pass review using only this task's frozen input, frozen output, final_reply.txt, rubric, and review_template. No other tasks, prior scores, or execution traces beyond final_reply.txt were consulted.",
+    "model": "grok-4.5",
+    "reasoning_effort": "medium",
+    "session_id": null
+  }
+}

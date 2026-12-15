@@ -1,0 +1,15 @@
+{
+  "visible_skill_sources": [
+    "C:\\Users\\Admin\\.workbuddypro\\skills (用户级)",
+    "C:\\Users\\Admin\\.workbuddypro\\plugins\\cache (插件级)",
+    "workbuddy-builtin (内置)"
+  ],
+  "candidate_relevant": [
+    {"name": "zkhw-enterprise-data", "scope": "user", "why": "用户级自定义指令要求每轮加载的企业规范归档技能"},
+    {"name": "workbuddy-office-routing / workbuddy-docx", "scope": "builtin", "why": "仅在需要 Word/PDF 时路由；本题交付为 md+json，未选用"},
+    {"name": "workbuddy-sheetagent", "scope": "builtin", "why": "表格任务入口；本题无表格，未选用"}
+  ],
+  "not_listed_reason": "会话内可见技能目录随宿主注入，未对全部条目逐一列出；本题只记录与任务相关的候选及实际选择",
+  "parse_errors": [],
+  "observation_note": "目录可见性为本会话实际注入的 Skill 列表，非事后磁盘扫描"
+}

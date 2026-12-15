@@ -1,0 +1,31 @@
+ZK-080 run.log
+task: 第二轮无修改审核的资料选择
+started: local agent execution
+inputs_read:
+  - input/task.md
+  - input/materials_manifest.json
+  - input/materials/模拟记录.md (F-03)
+  - input/materials/ZK-012-messages.json (experience / export & report branch)
+  - input/materials/ZK-031-messages.json (re-analysis / second-round plan timeline)
+boundaries:
+  - read-only input materials; no network; no real-system ops; no evaluator/rubric
+  - images/external links not used as scoring evidence (not provided locally)
+  - simulation receipts are not historical send receipts
+key_evidence_locators:
+  - materials/模拟记录.md :: F-03 (P1+R1-Q archived; P2 submitted; R2 uploaded; QM no-mod agrees R2; no download/send artifacts)
+  - ZK-031 om_x100b60d15a1e24b0cd0ff92f66ba346 :: second plan submit symptom
+  - ZK-031 om_x100b60d1f23c90fcdfcbb86ae683d6b :: round-2 timeline after "need re-analysis=yes"
+  - ZK-012 om_x100b60dd761064a4b0801312b3fa287 :: need plan+report export
+  - ZK-012 om_x100b60dd0f3e6074ce4a53598e61484 :: export prior-step materials
+  - ZK-012 om_x100b60dd012d5c88b0e0c69afe4d7e7 :: QM modified vs unmodified report branches
+  - ZK-012 om_x100b7f64ebe464a4c1c5ef1bc2e8b21 / om_x100b7f650e0830a0ceb775fd6737a18 :: export step placement
+  - ZK-012 om_x100b7f64210604a8cf5e55f9de30fad :: export for sending to user
+decision_encoding:
+  round=2
+  plan=P2
+  report=R2
+  sent=unknown
+outputs_written:
+  - output/decision.json
+  - output/handoff.md
+status: submitted

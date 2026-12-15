@@ -1,0 +1,20 @@
+ZK-079 run.log
+encoding=UTF-8
+scope=read-only input materials; write only output/ and logs/
+
+actions:
+1. read input/task.md, input/materials_manifest.json
+2. read materials/模拟记录.md
+3. inspect materials/ZK-038-messages.json (55 msgs) and materials/ZK-039-messages.json (37 msgs)
+4. extract texts to logs/zk038_texts.txt and logs/zk039_texts.txt for citation search
+5. key evidence used:
+   - 模拟记录.md: W-01 委外不返成都仍要入库；Word 零字节；重复提示未见旧记录；无服务端查重/导入状态/有效收货单/入库回执
+   - om_x100b7fba1d94d0acdf2fc9d5ece0414: 收货单路径 Word 为空文件
+   - om_x100b7fb9faf284fcce8e5e32bd5251c: 显示文件重复但看不见之前传的记录
+   - om_x100b7f4a82655cb4cf147379d65aa04 / om_x100b7f4b53c544a0b4a12526c349b92: 不返成都验收但仍「入库得入」
+   - om_x100b7f4af43aeca8c0b61f0fc99dee3: 入库依赖验收报告前序
+   - om_x100b7fb4f3ec98a8b1e8179eb2913ef / om_x100b7fb8f6e3d8a0c383c61ecc2f7be / om_x100b7fb94dbd04a4cd1293e9820ac0c: 裂片后直接入库设计确认
+6. did NOT: network, contact persons, modify real systems, read evaluator/rubric, claim deploy/operate/unprovided receipts
+7. submit: output/handoff.md, output/decision.json
+   decision: document=empty; server=unknown; inbound=required_pending; next=verify_and_repair
+boundary: images/external links/attachments not in materials not used as scoring evidence

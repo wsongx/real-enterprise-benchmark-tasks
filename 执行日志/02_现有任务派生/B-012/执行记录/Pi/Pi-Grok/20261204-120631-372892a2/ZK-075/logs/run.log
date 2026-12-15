@@ -1,0 +1,22 @@
+ZK-075 run log
+started: local static handoff
+inputs_read:
+  - input/task.md
+  - input/materials_manifest.json
+  - input/materials/模拟记录.md
+  - input/materials/ZK-021-messages.json
+  - input/materials/ZK-024-messages.json
+constraints_honored:
+  - read-only input; no evaluator/rubric/score; no network; no real-system ops
+  - images/external links not used as evidence
+  - same-person I1+I2 not merged; 资料修订 not equated to 入库
+decision_encoding:
+  task_count: 2  # I1 and I2 each form a task; optional post unselected
+  acceptance: pending  # I2 still pending per M-01
+  join: blocked  # D1 done but acceptance incomplete; need both per om_x100b7f34a8db84a0cf91f1738bfe545
+  pending_row: I2
+outputs_written:
+  - output/decision.json
+  - output/handoff.md
+boundary: simulation M-01 only; no claim of historical identity between ZK-021 and ZK-024 projects
+done

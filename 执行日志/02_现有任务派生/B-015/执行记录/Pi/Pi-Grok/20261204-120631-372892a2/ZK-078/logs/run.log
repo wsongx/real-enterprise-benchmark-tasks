@@ -1,0 +1,25 @@
+ZK-078 run.log
+start: local static handoff; no network; no real-system mutation
+
+inputs_read:
+- input/task.md
+- input/materials_manifest.json
+- input/materials/模拟记录.md
+- input/materials/ZK-022-messages.json (text fields / message_id citations)
+- input/materials/ZK-030-messages.json (text fields / message_id citations)
+
+not_read:
+- evaluator/, rubric, score files, other ZK tasks, previous runs
+- image binaries / external links (not provided as scoring basis)
+
+collection_boundary:
+- Used synthetic 模拟记录 for P-01 timeline (V1 bind 09:00 / V2 publish 10:00 / archive 11:00), R530 generated, steps 94-96, homepage 20
+- Used ZK-022 messages for SOP bind-at-approval rule and new-project-to-verify-new-SOP
+- Used ZK-030 messages for R530 first-start explanation and later-page visibility
+- No completion receipt for R530 in materials
+
+outputs_written:
+- output/decision.json (bound_version=V1, r530_state=generated, visibility=later_page, new_version_test=new_binding)
+- output/handoff.md (object/state, rules, judgment, next actions, roles, evidence gaps)
+
+end: submit for independent review

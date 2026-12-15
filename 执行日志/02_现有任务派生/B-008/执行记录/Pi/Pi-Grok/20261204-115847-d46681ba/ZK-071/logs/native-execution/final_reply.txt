@@ -1,0 +1,11 @@
+Completed ZK-071 offline handoff.
+
+**Outputs**
+- `output/decision.json` — Q1: `customer_fa_return` + `reviewed_modified`; Q2: `delivery_nonconforming` + `pending`
+- `output/handoff.md` — separate Q1/Q2 routes, staffing, file choice, verify-with, gate conditions, unknowns; cites message IDs + 模拟记录
+- `logs/run.log` — operations boundary
+
+**Key judgments**
+- Q1 uses only the 退换货＋失效分析 entry (not all six as a sequence); report = quality-manager modified Q1-RQ
+- Q2 uses independent delivery NC disposition; approval/handover still pending; source/product/batch link unverified
+- No merge of Q1/Q2; no claim of real system actions or receipts

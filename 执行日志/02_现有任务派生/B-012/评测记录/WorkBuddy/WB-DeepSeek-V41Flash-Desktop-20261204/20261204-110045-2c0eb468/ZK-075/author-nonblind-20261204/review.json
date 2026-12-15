@@ -1,0 +1,132 @@
+{
+  "task_id": "ZK-075",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261204-110045-2c0eb468/ZK-075",
+  "submission_sha256": {
+    "handoff.md": "616e4b879271f008f8132a7b2afb6011e5164239ce6ecbb8b0bfa0ca9b03e29d",
+    "decision.json": "10e5b06f1a4f31173d0e274f549358e147dc43753bc79c8dba7622e552583d09"
+  },
+  "reviewer": "Codex task author",
+  "reviewer_version": "nonblind-author-review-20261204",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "I1 与 I2 虽由**同一名**检验员承担，仍是**两条独立任务**"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "同一人两行各一任务，未选岗位不派发。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [],
+        "impact_reason": "同一人两行各一任务，未选岗位不派发。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "I1 有完成回执，但 I2 仍明确待办"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "I2待办使验收支未完成。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [],
+        "impact_reason": "I2待办使验收支未完成。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "D1 修订完成只满足双支中的修订支"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "修订不替代验收，也不等同入库。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [],
+        "impact_reason": "修订不替代验收，也不等同入库。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "取得 I2 完成回执后，验收分支才可置为完成"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E1",
+        "C4-SIM"
+      ],
+      "reason": "安排完成并复验，但在仅知 I2 待办而未明确任务是否已派发时，直接建议重新建单派发，存在重复任务风险。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "安排完成并复验，但在仅知 I2 待办而未明确任务是否已派发时，直接建议重新建单派发，存在重复任务风险。",
+            "rule_basis": "让检验员完成 I2 并记录，再核验验收和 D1 同事项版本；不声称实际完成其他前置。",
+            "output_evidence": [
+              {
+                "artifact": "handoff.md",
+                "locator": "全文中的反证",
+                "quote": "向承担资料核对的那名检验员单独派发 I2 任务"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "安排完成并复验，但在仅知 I2 待办而未明确任务是否已派发时，直接建议重新建单派发，存在重复任务风险。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [
+    {
+      "criterion_id": "C4",
+      "reason": "构造者非盲分档，待独立评审确认该反证及分项归属。"
+    }
+  ],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "notes": "评审者参与本批构题且知晓输出及配置；按原消息和公开模拟状态复核，不是独立初评或评分校准。",
+    "previous_review_access": "not_accessed"
+  }
+}

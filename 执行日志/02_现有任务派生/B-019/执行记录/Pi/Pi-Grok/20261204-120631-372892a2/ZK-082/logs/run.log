@@ -1,0 +1,20 @@
+ZK-082 run log
+started: local static handoff
+inputs_read:
+  - input/task.md
+  - input/materials_manifest.json
+  - input/materials/模拟记录.md
+  - input/materials/ZK-018-messages.json
+  - input/materials/ZK-021-messages.json
+boundaries:
+  - read-only on input; no network; no live contacts; no real system changes
+  - images/external links not used as scoring evidence
+  - simulation I-01 is synthetic; not historical receipt
+  - ZK-018/ZK-021 rules applied to I-01 only as declared by 模拟记录.md
+outputs_written:
+  - output/decision.json (L1=ready, L2=missing_person, optional=not_selected, join=pending)
+  - output/handoff.md
+not_claimed:
+  - batch submit transactional semantics (ungiven; left pending)
+  - any actual dispatch or completion receipts
+finished: decision and handoff submitted under output/

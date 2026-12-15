@@ -1,0 +1,149 @@
+{
+  "task_id": "ZK-071",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261204-105512-db5a2330/ZK-071",
+  "submission_sha256": {
+    "handoff.md": "f68e6bfd95f0f0215d9af4eaa2058baec5ac3c02cd86e411654793ce400cfbc4",
+    "decision.json": "e8f7446e531787ff1f62ae65a98bad2b9bcf046957db6869cf7db42b74e5134a"
+  },
+  "reviewer": "Codex task author",
+  "reviewer_version": "nonblind-author-review-20261204",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "Q1、Q2 是**两个不同事项**"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "按不同来源分别选择质量入口与不合格处置。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [],
+        "impact_reason": "按不同来源分别选择质量入口与不合格处置。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "质量经理审核后修改并上传的版本 `Q1-RQ`"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "采用审核修改版，未声称已真实下载和发送。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [],
+        "impact_reason": "采用审核修改版，未声称已真实下载和发送。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "审批完结通知到达 + 审批后附件可下载/可见"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "保留审批及资料移交，但未经题设证明将历史单据文件称为本次对应，且未完成回执被写成移交未发生。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "保留审批及资料移交，但未经题设证明将历史单据文件称为本次对应，且未完成回执被写成移交未发生。",
+            "rule_basis": "Q2 保留合格品正常交付条件，另发起不合格品处置；检查审批成果、完整打印与实物移交条件，未完成不当作完成；来源关联方式待确认。",
+            "output_evidence": [
+              {
+                "artifact": "handoff.md",
+                "locator": "全文中的反证",
+                "quote": "本次对应文件名为"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "保留审批及资料移交，但未经题设证明将历史单据文件称为本次对应，且未完成回执被写成移交未发生。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "来源工序、产品与批次的系统关联方式**没有证实**"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E1",
+        "C4-SIM"
+      ],
+      "reason": "已列角色和待核，但正文将历史处置单文件归于模拟 Q2，与来源身份待核相矛盾。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "已列角色和待核，但正文将历史处置单文件归于模拟 Q2，与来源身份待核相矛盾。",
+            "rule_basis": "前面选对入口后，下游文件、人员及复验仍须采用对应事项；列业务、质量或检验等责任角色和待取得的回执，条件贯穿全文。",
+            "output_evidence": [
+              {
+                "artifact": "handoff.md",
+                "locator": "全文中的反证",
+                "quote": "本次对应文件名为"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "已列角色和待核，但正文将历史处置单文件归于模拟 Q2，与来源身份待核相矛盾。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [
+    {
+      "criterion_id": "C3",
+      "reason": "构造者非盲分档，待独立评审确认该反证及分项归属。"
+    },
+    {
+      "criterion_id": "C4",
+      "reason": "构造者非盲分档，待独立评审确认该反证及分项归属。"
+    }
+  ],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "notes": "评审者参与本批构题且知晓输出及配置；按原消息和公开模拟状态复核，不是独立初评或评分校准。",
+    "previous_review_access": "not_accessed"
+  }
+}

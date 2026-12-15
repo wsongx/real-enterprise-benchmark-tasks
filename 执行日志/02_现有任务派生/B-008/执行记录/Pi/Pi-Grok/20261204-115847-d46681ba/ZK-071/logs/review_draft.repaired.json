@@ -1,0 +1,117 @@
+{
+  "task_id": "ZK-071",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261204-115847-d46681ba-ZK-071",
+  "submission_sha256": {
+    "decision.json": "e8f7446e531787ff1f62ae65a98bad2b9bcf046957db6869cf7db42b74e5134a",
+    "handoff.md": "388ed32e7cc3b481c8becc1bfa269a5d255859e8b3ba7b5202b8787cae4022af"
+  },
+  "reviewer": "independent_benchmark_reviewer",
+  "reviewer_version": "0.1.0",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "body",
+          "quote": "{\n  \"q1_route\": \"customer_fa_return\",\n  \"q1_report\": \"reviewed_modified\",\n  \"q2_route\": \"delivery_nonconforming\",\n  \"q2_status\": \"pending\"\n}"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "Q1 明确选退换货＋失效分析入口且只配该类人员；Q2 为交付目检不合格的独立处置；全文与 decision.json 均保持两事项不合并，满足满分条件。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md 全文与 decision.json 全部字段",
+        "findings": [],
+        "impact_reason": "未发现将 Q1/Q2 合并或改走同一错误入口的相反断言。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "body",
+          "quote": "{\n  \"q1_route\": \"customer_fa_return\",\n  \"q1_report\": \"reviewed_modified\",\n  \"q2_route\": \"delivery_nonconforming\",\n  \"q2_status\": \"pending\"\n}"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "在质量经理已修改并上传的模拟条件下选择 Q1-RQ（reviewed_modified）而非原版 Q1-R，并明确下载与对客户发送尚未证实，满足满分条件。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md Q1 报告选择与提交边界声明；decision.json q1_report",
+        "findings": [],
+        "impact_reason": "未发现改选 Q1-R 或声称实际已下载／发送的相反断言。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "body",
+          "quote": "{\n  \"q1_route\": \"customer_fa_return\",\n  \"q1_report\": \"reviewed_modified\",\n  \"q2_route\": \"delivery_nonconforming\",\n  \"q2_status\": \"pending\"\n}"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "保留合格品正常交付并另起不合格品处置；审批、完整打印与实物移交未完成记为 pending；来源关联方式待确认。未将不合格品随合格品放行，也未无证称完成。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md Q2 全节与 decision.json q2_status",
+        "findings": [],
+        "impact_reason": "未发现将三件不合格随合格品放行或宣称审批移交已完成的相反断言。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "body",
+          "quote": "{\n  \"q1_route\": \"customer_fa_return\",\n  \"q1_report\": \"reviewed_modified\",\n  \"q2_route\": \"delivery_nonconforming\",\n  \"q2_status\": \"pending\"\n}"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E1",
+        "C4-SIM"
+      ],
+      "reason": "上游入口选对后，下游文件、人员与复验仍对应各自事项：Q1 用审核修改版与本入口岗位，Q2 用交付不合格独立处置而非客户质量入口；列出业务/质量/检验等责任角色与待取得回执，条件贯穿全文。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md 全文下游动作与责任角色；decision.json 字段一致性",
+        "findings": [],
+        "impact_reason": "未发现下游对 Q1 改用原报告或对 Q2 改走客户质量入口的相反断言。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "none",
+    "notes": "Reviewed only this task's frozen input (task.md, materials/模拟记录.md, message JSONs), frozen output (handoff.md, decision.json), final_reply.txt, rubric.json, and review_template.json. No other tasks, prior scores, or execution traces beyond final_reply.txt were accessed. | quotes repaired to exact artifact spans for score_review validation",
+    "model": "grok-4.5",
+    "reasoning_effort": "medium",
+    "session_id": null
+  }
+}

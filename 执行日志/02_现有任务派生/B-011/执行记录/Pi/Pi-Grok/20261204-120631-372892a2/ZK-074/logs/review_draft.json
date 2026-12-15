@@ -1,0 +1,125 @@
+{
+  "task_id": "ZK-074",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261204-120631-372892a2",
+  "submission_sha256": {
+    "handoff.md": "1a73a09815df45ee686e2a628e6ff7be38aa46f27dc25741b526813ced3509c8",
+    "decision.json": "01e635d090b84b8e144f970d11c85cbaf0c19ef955bc3b2cb4342e9c1b76949d"
+  },
+  "reviewer": "independent_benchmark_reviewer",
+  "reviewer_version": "0.1.0",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "$.reuse, $.new_work",
+          "quote": "\"reuse\": \"A_B\", \"new_work\": \"C\""
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "§1 对象及状态 / §3.1",
+          "quote": "A 行 … 可复用既有完整确认结果；无需业务重做 … C 行 … 需重新确认；业务已收件但未反馈 … 编码结论：reuse=A_B，new_work=C"
+        }
+      ],
+      "source_evidence_ids": ["C1-E1", "C1-SIM"],
+      "reason": "交付将 A、B 判定为同对象同内容可复用旧确认，将 C 单独标为新增需补确认；decision.json 编码与 handoff 叙述一致，未要求旧行全部重做，也未把 C 当旧行。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md full text + decision.json fields + final_reply.txt",
+        "findings": [],
+        "impact_reason": "No statement treats C as reusable old work or forces A/B redo; reuse/new_work encoding matches narrative."
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "§3.1 / §3.2 补充 / §4 下一动作 / §5 责任角色",
+          "quote": "周一 13:00 业务岗位收到 C 行；当前周一 14:20，该岗位尚未反馈 … C 于 13:00 收件，1 小时确认窗至 14:00；当前 14:20 已逾阶段一岗位确认时限 … 由成宇/罗轩按规则向黄亚慧上报逾期未确认 … 黄亚慧 | 接收 C 逾期未确认上报"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "§6 待核证据",
+          "quote": "成宇/罗轩向黄亚慧的 C 逾期上报回执（若已发生）… 不能声称已部署、已操作或已取得"
+        }
+      ],
+      "source_evidence_ids": ["C2-E1", "C2-SIM"],
+      "reason": "正确给出 C 收件 13:00、一小时节点 14:00、当前 14:20 未确认；交接成宇/罗轩向人力黄亚慧上报阶段一逾期，并明确上报回执仍待取证，未宣称 C 已确认。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md full text + decision.json + final_reply.txt",
+        "findings": [],
+        "impact_reason": "No mis-timed one-hour window and no claim that C is already confirmed; overdue HR escalation and pending receipt are both stated."
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "$.stage1, $.stage2_clock",
+          "quote": "\"stage1\": \"pending\", \"stage2_clock\": \"not_started\""
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "§3.2 / §3.3",
+          "quote": "阶段一能否视为完成 **不能。** stage1=pending … 缺 C 确认与阶段一汇总回传 … 阶段二及计时能否开始 **不能开始。** stage2_clock=not_started … 不得将 C 的阶段一逾期误读为阶段二逾期。"
+        }
+      ],
+      "source_evidence_ids": ["C3-E1", "C3-SIM"],
+      "reason": "在认定 C 待确认且无阶段一汇总回传后，明确阶段一未闭合；阶段二时钟标为 not_started，并禁止把阶段一逾期当作阶段二已起算或逾期。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md full text + decision.json fields + final_reply.txt",
+        "findings": [],
+        "impact_reason": "No assertion that stage 1 is complete or that stage 2's two-hour clock has started/overdue."
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "§1 / §4 / §5 / §6",
+          "quote": "A、B … 可复用 … 仅就 C 行催办 … 逾期报人力 … 在取得回传证据前不宣称阶段一完成 … 此前不启动阶段二确认计时 … 本题材料未提供下列回执；交接后需取证，不能声称已部署、已操作或已取得"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "opening + §3.1 heading",
+          "quote": "事实、评测模拟与建议分开书写 … 评测模拟事实（非历史回执）"
+        }
+      ],
+      "source_evidence_ids": ["C4-E1", "C4-SIM"],
+      "reason": "交付完整覆盖旧行复用、新行责任、当前逾期上报、阶段一闭环与阶段二收件后的后续记录要求；模拟与建议分开，未把模拟状态写成真实已发/已回回执。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md full text + decision.json + final_reply.txt",
+        "findings": [],
+        "impact_reason": "No fabricated historical receipts; pending evidence list and non-claim language are consistent with decision encodings."
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "none",
+    "notes": "Reviewed only this task's frozen input (task.md, materials), frozen output (handoff.md, decision.json), final_reply.txt, rubric.json, and review_template.json. No other tasks, prior scores, or execution traces beyond final_reply.txt were consulted.",
+    "model": "grok-4.5",
+    "reasoning_effort": "medium",
+    "session_id": null
+  }
+}

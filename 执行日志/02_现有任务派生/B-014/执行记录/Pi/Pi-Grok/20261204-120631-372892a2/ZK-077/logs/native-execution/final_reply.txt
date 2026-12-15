@@ -1,0 +1,12 @@
+Completed ZK-077. Artifacts:
+
+**`output/decision.json`**
+- `copy_scope`: `configuration` — copy staff/stage config only, not completion receipts  
+- `dependency`: `unresolved` — R488 still cites R486; intermediate audit/release conditions uncleared  
+- `approval`: `pending` — no exemption / equivalent materials / link approval  
+- `action`: `seek_decision` — need a path decision before skip or complete  
+
+**`output/handoff.md`**  
+Objects/status, rule citations (`om_x100b609e952d7100c0ff71dbce06b5e`, ZK-036 copy-scope msgs, `模拟记录.md`), judgment, two paths (A: cancel mid-stage + explicit waiver/rewire; B: keep/restore equivalent mid deliverables), next actions, roles, evidence checklist.
+
+**`logs/run.log`** — read/write boundary and materials used.

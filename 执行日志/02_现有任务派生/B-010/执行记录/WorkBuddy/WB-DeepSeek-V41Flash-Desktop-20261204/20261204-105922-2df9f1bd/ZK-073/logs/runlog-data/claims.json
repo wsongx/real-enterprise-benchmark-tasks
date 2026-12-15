@@ -1,0 +1,35 @@
+{
+  "claims": [
+    {
+      "claim_id": "CL-01",
+      "statement": "当前处于第二轮，退回目标是第二轮“制定分析工作计划”，计划状态为待修改重提",
+      "basis": ["materials/模拟记录.md", "om_x100b60d1f23c90fcdfcbb86ae683d6b"],
+      "encoding": {"round": 2, "plan": "P2-rework"}
+    },
+    {
+      "claim_id": "CL-02",
+      "statement": "第二轮报告是否存在、审核是否完成、是否有修改版均无记录；R1 为第一轮报告，不可替代本轮成果",
+      "basis": ["materials/模拟记录.md", "om_x100b60dd012d5c88b0e0c69afe4d7e7"],
+      "encoding": {"report": "unknown"}
+    },
+    {
+      "claim_id": "CL-03",
+      "statement": "下一步是核实 P2 是否已按退回意见修订并重提；未核实前不进入报告选择与客户发送",
+      "basis": ["materials/模拟记录.md", "om_x100b60d1f23c90fcdfcbb86ae683d6b", "om_x100b60d19e2a8488cfd4d5c88ef5c5f"],
+      "encoding": {"next_action": "verify_rework"}
+    },
+    {
+      "claim_id": "CL-04",
+      "statement": "质量审核有修改时采用质量经理修改后上传的版本，无修改时单独下载项目组上传的报告；两情形均在 P2 重提并完成分析审核后才适用",
+      "basis": ["om_x100b60dd012d5c88b0e0c69afe4d7e7", "om_x100b7f64ebe464a4c1c5ef1bc2e8b21"],
+      "encoding": {"report_options": ["R2-Q", "R2"]}
+    },
+    {
+      "claim_id": "CL-05",
+      "statement": "归档中“09:30—09:38 已重新提交并推进到审核报告”属原记录时间线，按模拟初态不作为 F-02 现状，不写成已重提",
+      "basis": ["om_x100b60d1f23c90fcdfcbb86ae683d6b", "materials/模拟记录.md"],
+      "encoding": {"status_claim": "not_occurred"}
+    }
+  ],
+  "self_scoring": "未执行，按题意交独立评审"
+}

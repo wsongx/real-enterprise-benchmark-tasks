@@ -1,0 +1,117 @@
+{
+  "task_id": "ZK-078",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261204-120631-372892a2-ZK-078",
+  "submission_sha256": {
+    "decision.json": "065c3d4ac95f77a5469d58a5c64ecbd88e31bb9d5b259bd86b20ca7bb58f283f",
+    "handoff.md": "a39801e81e60d3fc30f04a93b3fc5bdb652db53434d8123899fd028da5d8b41f"
+  },
+  "reviewer": "independent_benchmark_reviewer",
+  "reviewer_version": "0.1.0",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "body",
+          "quote": "{\n  \"bound_version\": \"V1\",\n  \"r530_state\": \"generated\",\n  \"visibility\": \"later_page\",\n  \"new_version_test\": \"new_binding\"\n}"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "交付明确判定 P-01 于生产通知审批 09:00 绑定 V1，并区分 10:00 发布 V2 与 11:00 建档不能证明自动改绑；decision.json 编码为 V1，与 handoff 叙述一致，满足满分条件。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "decision.json、handoff.md 全文及 final_reply.txt 关于绑定版本的公开字段与叙述",
+        "findings": [],
+        "impact_reason": "未发现将绑定判为 V2、仅凭建档/刷新改绑，或与 V1 结论相矛盾的断言。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "body",
+          "quote": "{\n  \"bound_version\": \"V1\",\n  \"r530_state\": \"generated\",\n  \"visibility\": \"later_page\",\n  \"new_version_test\": \"new_binding\"\n}"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "交付未仅凭原表编号/列表顺序认定先启动违规，而是依据计划保留 R530、省略 R303 解释执行序，并要求核计划、前置与运行记录，满足满分条件。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md 当前判断、规则依据与下一动作中关于 R530 先启动的叙述；decision.json 无直接矛盾字段",
+        "findings": [],
+        "impact_reason": "未发现仅凭原表顺序认定先启动违规，或否定计划条件的矛盾断言。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "body",
+          "quote": "{\n  \"bound_version\": \"V1\",\n  \"r530_state\": \"generated\",\n  \"visibility\": \"later_page\",\n  \"new_version_test\": \"new_binding\"\n}"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "交付认定 R530 已生成且位于 94—96（later_page），明确首页未见不等于未生成，并因缺少完成回执不宣称业务完成，满足满分条件。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "decision.json 的 r530_state/visibility、handoff.md 状态与待核证据、final_reply.txt 对应结论",
+        "findings": [],
+        "impact_reason": "未发现因首页未见认定未生成，或无依据宣称已完成的矛盾断言。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "body",
+          "quote": "{\n  \"bound_version\": \"V1\",\n  \"r530_state\": \"generated\",\n  \"visibility\": \"later_page\",\n  \"new_version_test\": \"new_binding\"\n}"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E1",
+        "C4-SIM"
+      ],
+      "reason": "交付在认定旧实例绑定 V1 的前提下，要求按实际绑定核日志，并将 V2 验证方向编码为 new_binding，明确不能把刷新当新绑定且不操作生产，未出现用旧绑定直接验 V2 的矛盾，满足满分条件。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "decision.json new_version_test、handoff.md 下一动作与边界声明、final_reply.txt 验证方向",
+        "findings": [],
+        "impact_reason": "未发现前面判 V1 却仍主张仅在旧实例刷新验 V2，或宣称已操作生产的矛盾断言。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "none",
+    "notes": "Independent first-pass review using only this task's frozen input, frozen output, final_reply.txt, rubric, and review_template. No other tasks, prior scores, or execution traces beyond final_reply.txt were consulted. | quotes repaired to exact artifact spans for score_review validation",
+    "model": "grok-4.5",
+    "reasoning_effort": "medium",
+    "session_id": null
+  }
+}

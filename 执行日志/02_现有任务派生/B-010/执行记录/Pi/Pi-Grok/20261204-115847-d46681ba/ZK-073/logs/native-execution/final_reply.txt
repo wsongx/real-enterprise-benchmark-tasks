@@ -1,0 +1,12 @@
+Completed ZK-073 offline handoff.
+
+**Judgment (matches `decision.json`):**
+- `round`: **2** — customer re-analysis started round 2  
+- `plan`: **P2-rework** — P2 submitted then quality returned; still pending revise/resubmit  
+- `report`: **unknown** — no R2 existence/review/mod records; R1 is round-1 only  
+- `next_action`: **verify_rework** — verify project rework after P2 resubmit  
+
+**Outputs:**
+- `output/handoff.md` — handoff for 项目组 / 质量人员 (facts vs sim, handling rules, gaps, future 有修改/无修改 choices, evidence IDs)
+- `output/decision.json` — required enum fields  
+- `logs/run.log` — operations and submit boundary

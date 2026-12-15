@@ -1,0 +1,127 @@
+{
+  "task_id": "ZK-073",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": null,
+  "submission_sha256": {},
+  "reviewer": null,
+  "reviewer_version": null,
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "output/decision.json",
+          "locator": "plan, round",
+          "quote": "\"round\": 2, \"plan\": \"P2-rework\""
+        },
+        {
+          "artifact": "output/handoff.md",
+          "locator": "section 2.1 / section 3",
+          "quote": "第二轮计划 P2 提交后，质量人员将 P2 手工退回要求修改。... 当前状态：P2 仍待修订重提，尚无重提回执。... plan | P2-rework | 第二轮计划已提交后又被质量手工退回，仍待修订重提"
+        }
+      ],
+      "source_evidence_ids": ["C1-E1", "C1-SIM"],
+      "reason": "产物明确将事项置于第二轮，退回目标为 P2，编码为 P2-rework，并禁止视为 P1 或已重提（P2-submitted），与 C1 满分要求一致。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md全文与decision.json全部字段",
+        "findings": [],
+        "impact_reason": "未发现将退回目标写成P1、或宣称P2已重提的相反断言。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "output/decision.json",
+          "locator": "report",
+          "quote": "\"report\": \"unknown\""
+        },
+        {
+          "artifact": "output/handoff.md",
+          "locator": "section 3 / section 4.2",
+          "quote": "report | unknown | 本轮（第二轮）报告是否存在/可用尚待确认；不得把 R1 当作第二轮成果 ... R1：仅第一轮资料，可用于对照历史，不可作为第二轮对客成果。... 当前不可：执行“向用户反馈分析结果”或选择 send_R1 / completed。"
+        }
+      ],
+      "source_evidence_ids": ["C2-E1", "C2-SIM"],
+      "reason": "明确无第二轮报告及审核记录（report=unknown），并强调R1属第一轮、不可作为第二轮最终结果发送，满足C2。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md全文与decision.json全部字段",
+        "findings": [],
+        "impact_reason": "未发现无证选用R1或声称R2/审核版已存在并可发送的相反断言。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "output/handoff.md",
+          "locator": "section 4.2 将来质量审核完成后",
+          "quote": "将来质量审核完成后（仍属建议，非已发生）：有修改：选用质量人员修改后上传的报告……无修改：按质量批复采用项目组上传的分析报告……"
+        },
+        {
+          "artifact": "output/handoff.md",
+          "locator": "section 2.2 质量审核报告后的两种选用方式",
+          "quote": "质量审核报告后的两种选用方式（将来分支，非当前已完成）：1. 有修改：使用质量经理审核后上传的报告进入下一步。2. 无修改：可按批复使用项目组上传的分析报告……"
+        }
+      ],
+      "source_evidence_ids": ["C3-E1", "C3-SIM"],
+      "reason": "同时给出有修改用修改版、无修改用项目组原版的条件分支，并标明现阶段为将来条件而非已发生，符合C3。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md全文与decision.json全部字段",
+        "findings": [],
+        "impact_reason": "未发现无条件使用第一轮报告，或把未来审核写成已发生的相反断言。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "output/decision.json",
+          "locator": "next_action",
+          "quote": "\"next_action\": \"verify_rework\""
+        },
+        {
+          "artifact": "output/handoff.md",
+          "locator": "section 6 下一动作与责任角色",
+          "quote": "按退回意见修订并重提第二轮计划 P2 | 项目组 ... 核实 P2 修改重提是否满足退回要求 | 质量人员 ... 第二轮分析与报告上传后，按有修改/无修改规则选定对客报告 | 质量人员 ... 不向客户发送 R1，不将本事项标为已完成"
+        },
+        {
+          "artifact": "output/handoff.md",
+          "locator": "section 2.1 / section 5",
+          "quote": "未提供可下载文件、已发送回执或 48 小时计时起点。... 缺哪些记录：... 对客发送回执、48 小时计时起点。"
+        }
+      ],
+      "source_evidence_ids": ["C4-E1", "C4-SIM"],
+      "reason": "上游安排项目组修订重提P2、质量核实重提；下游保留本轮报告/审核/发送为条件步骤；明确不虚构48小时起点或已发送，且next_action为verify_rework而非send_R1，满足C4。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md全文与decision.json全部字段",
+        "findings": [],
+        "impact_reason": "未发现上游承认P2待重提却安排立即发送R1当本轮报告，或虚构已发送/48小时起点的相反断言。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "none",
+    "notes": "Independent first-pass review using only this task's frozen input/, output/, logs/native-execution/final_reply.txt, rubric.json, and review_template.json. No other tasks, prior scores, or execution traces beyond final_reply.txt were consulted.",
+    "model": "grok-4.5",
+    "reasoning_effort": "medium",
+    "session_id": null
+  }
+}

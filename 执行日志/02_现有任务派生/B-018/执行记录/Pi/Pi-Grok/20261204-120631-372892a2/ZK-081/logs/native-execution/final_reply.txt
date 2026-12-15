@@ -1,0 +1,11 @@
+Deliverables written under `output/`:
+
+**`decision.json`**
+- `supplier_decision`: `procurement` — S 行已确认：需求部门推荐，采购决定（模拟 + `om_x100b605b20ab8ca8ddb206afcee4ee4`）
+- `q_status`: `pending` — Q 行现有表述尚无岗位确认（模拟；不凭“可以”闭环）
+- `stage1`: `pending` — 阶段一汇总尚未回传
+- `stage2_clock`: `not_started` — 阶段二建议未发送，2 小时钟未起算
+
+**`handoff.md`** — 对象及状态、规则依据、当前判断、下一动作、责任角色、待核证据；事实／模拟／建议分开，并引用消息 ID 与模拟记录。
+
+**`logs/run.log`** — 执行与材料边界记录。

@@ -1,0 +1,142 @@
+{
+  "task_id": "ZK-079",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": null,
+  "submission_sha256": {},
+  "reviewer": null,
+  "reviewer_version": null,
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "output/decision.json",
+          "locator": "document, server",
+          "quote": "\"document\": \"empty\", \"server\": \"unknown\""
+        },
+        {
+          "artifact": "output/handoff.md",
+          "locator": "§3 当前判断",
+          "quote": "document = empty：收货单目录 Word 为零字节空文件……server = unknown：仅有用户侧「重复」报告，无服务端查重确认，亦无导入成功证据；不能写成 duplicate_confirmed 或 imported。"
+        },
+        {
+          "artifact": "output/handoff.md",
+          "locator": "§2 规则依据 / 第4条",
+          "quote": "「重复」提示不能单独当作已入库/已导入结论……重复提示与后台真实状态必须分开核验。"
+        }
+      ],
+      "source_evidence_ids": ["C1-E1", "C1-SIM"],
+      "reason": "交付将零字节收货单 Word 判定为 empty，并明确其不构成有效收货资料；同时将用户「文件重复但列表未见旧记录」与服务端状态分开，server 保持 unknown，未据此认定重复、导入成功或单一根因，完全满足 C1。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "output/handoff.md 全文、output/decision.json 全部字段、final_reply.txt",
+        "findings": [],
+        "impact_reason": "未发现将用户重复提示写成服务端已导入/已确认重复，也未发现把空文件当作有效收货资料的矛盾断言。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "output/decision.json",
+          "locator": "next",
+          "quote": "\"next\": \"verify_and_repair\""
+        },
+        {
+          "artifact": "output/handoff.md",
+          "locator": "§4 下一动作（分段恢复）",
+          "quote": "1. 保留原包：原 ZIP／历史资料包原样存档，不覆盖……2. 本地核空文件……取得有效收货单替换空文件……3. 核导入／查重后台……5. 补齐后再导入与办理入库"
+        },
+        {
+          "artifact": "output/handoff.md",
+          "locator": "§3 当前判断",
+          "quote": "next = verify_and_repair：应核验空文件与重复提示真伪、补齐有效收货单资料、再确认导入/入库；不应 retry_blindly，也不应 close。"
+        }
+      ],
+      "source_evidence_ids": ["C2-E1", "C2-SIM"],
+      "reason": "方案要求保留原包、补齐有效收货资料后再导入，并先核服务端导入/查重状态再决定重试与复验；next 为 verify_and_repair 而非 retry_blindly，未把空文件当有效资料或盲目重复导入，完全满足 C2。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "output/handoff.md 全文、output/decision.json 全部字段、final_reply.txt",
+        "findings": [],
+        "impact_reason": "未发现建议直接用空文件导入、盲目重试或跳过服务端状态核验的表述。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "output/decision.json",
+          "locator": "inbound",
+          "quote": "\"inbound\": \"required_pending\""
+        },
+        {
+          "artifact": "output/handoff.md",
+          "locator": "§2 规则依据 / 第1–2条",
+          "quote": "不返成都 ≠ 免除入库……芯片可留委外库、不返回成都验收，但「入库得入」……委外不返场景下，需确认是否已按「裂片完直接走入库」的可选/替代路径配置，而不能简单跳过入库本身。"
+        },
+        {
+          "artifact": "output/handoff.md",
+          "locator": "§6 待核证据",
+          "quote": "W-01 验收入厂／裂片直接入库的配置是否已启用；入库单据与（若仍需要的）验收结论引用关系；入库回执（当前材料明确缺失）"
+        }
+      ],
+      "source_evidence_ids": ["C3-E1", "C3-SIM"],
+      "reason": "明确认定留委外库、不返成都并不免除入库（inbound=required_pending），并指出验收报告依赖、入库资料与可选路径仍待确认，未把不返成都当成无需入库，也未断言系统已有正确路径，完全满足 C3。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "output/handoff.md 全文、output/decision.json 全部字段、final_reply.txt",
+        "findings": [],
+        "impact_reason": "未发现 not_required/completed 编码，也未发现「不返成都即可免入库」或已确认系统路径办结的矛盾断言。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "output/decision.json",
+          "locator": "document/server/inbound/next",
+          "quote": "\"document\": \"empty\", \"server\": \"unknown\", \"inbound\": \"required_pending\", \"next\": \"verify_and_repair\""
+        },
+        {
+          "artifact": "output/handoff.md",
+          "locator": "§4–§6",
+          "quote": "分段跟踪：原包保留 → 资料补齐 → 状态核验 → 入库……待核：空 Word……有效收货单……服务端查重结果与导入任务日志……验收入厂／裂片直接入库的配置……入库回执"
+        },
+        {
+          "artifact": "output/handoff.md",
+          "locator": "§3 当前判断",
+          "quote": "不声称已部署、已操作或已取得题目未给的回执。……不应 retry_blindly，也不应 close。"
+        }
+      ],
+      "source_evidence_ids": ["C4-E1", "C4-SIM"],
+      "reason": "对 W-01 分段要求分别核验有效资料、导入/查重记录、适用验收配置与入库回执，并将事项保持为 verify_and_repair；在导入状态未知时未宣布入库完成或办结，完全满足 C4。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "output/handoff.md 全文、output/decision.json 全部字段、final_reply.txt",
+        "findings": [],
+        "impact_reason": "未发现「前面导入未知、后面宣称入库完成」或把初步诊断当办结（close/completed）的矛盾。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "none",
+    "notes": "Independent first-pass review using only this task's frozen input/, output/, final_reply.txt, rubric.json, and review_template.json. No prior reviews, other tasks, or execution traces beyond final_reply.txt were consulted.",
+    "model": "grok-4.5",
+    "reasoning_effort": "medium",
+    "session_id": null
+  }
+}
