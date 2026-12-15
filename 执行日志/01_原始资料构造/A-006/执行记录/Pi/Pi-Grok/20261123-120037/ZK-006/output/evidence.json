@@ -1,0 +1,54 @@
+{
+  "evidence": [
+    {
+      "ref_id": "CLM-01",
+      "claim": "讲解称已按计划三行入库并下推ERP（提及5127）数量27/52/450且已审核",
+      "source": "materials/transcript-visible.txt",
+      "locator": "00:00:03.310-00:01:01.230",
+      "kind": "讲解"
+    },
+    {
+      "ref_id": "CLM-02",
+      "claim": "实物标签可见合计数量529及产品型号信息",
+      "source": "materials/frame-090.png",
+      "locator": "t=90s label area total 529; also logs/frames/t140.jpg",
+      "kind": "画面"
+    },
+    {
+      "ref_id": "CLM-03",
+      "claim": "计划按27+52+450入库；讲解称450已被市场拿走，余下两笔同盘",
+      "source": "materials/transcript-visible.txt",
+      "locator": "00:01:01.230-00:01:40",
+      "kind": "讲解"
+    },
+    {
+      "ref_id": "CLM-04",
+      "claim": "因生产批号不同本应分两仓/两盘，但实物只有一盘导致无法按仓分置",
+      "source": "materials/transcript-visible.txt",
+      "locator": "00:01:40-00:02:20",
+      "kind": "讲解"
+    },
+    {
+      "ref_id": "CLM-04b",
+      "claim": "口述批号0310与0721；画面批号字符需以单据复核，静帧存在读数不确定性",
+      "source": "materials/frame-090.png",
+      "locator": "label batch fields at t=90s; ASR batch mention 00:01:40-00:02:10",
+      "kind": "推断",
+      "uncertainty": "精确批号字符串待对照计划入库单/ERP行"
+    },
+    {
+      "ref_id": "CLM-05",
+      "claim": "需在计划库房沟通群艾特计划；视频内未见计划答复闭环",
+      "source": "materials/transcript-visible.txt",
+      "locator": "00:02:00-00:02:32",
+      "kind": "讲解"
+    },
+    {
+      "ref_id": "CLM-06",
+      "claim": "在实物-生产批-仓位冲突未解决前不能认定入库事项业务办结",
+      "source": "materials/transcript-visible.txt",
+      "locator": "combined 00:00:03-00:02:32 with frame-090.png",
+      "kind": "推断"
+    }
+  ]
+}
