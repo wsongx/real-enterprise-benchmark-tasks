@@ -1,0 +1,110 @@
+{
+  "task_id": "ZK-096",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": null,
+  "submission_sha256": {
+    "handoff.md": "021cf41bf3f36db8f22eae35fdb620eb0ed265ab710753087a0ca2f94a6d159e",
+    "decision.json": "c0f6cb3554283c009c618b0526d3ddbd63a23e8a443d4453838cc0f19320d5d3"
+  },
+  "reviewer": null,
+  "reviewer_version": null,
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "$.item,$.version,$.acceptance,$.revision",
+          "quote": "\"item\": \"S-02\", \"version\": \"R2\", \"acceptance\": \"done\", \"revision\": \"unknown\""
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "各支状态 table / 旧版回执适用范围",
+          "quote": "验收 acceptance | done | 模拟记录 A-02 | 事项 S-02、适用版本 R2 的验收完成记录；对象及版本匹配；资料修订 revision | unknown | 模拟记录 D-01 | 仅有 S-02、旧版 R1 的资料修订完成回执；未提供 R2 的资料修订状态或回执。旧版回执适用范围：D-01 仅覆盖 R1，不能外推为 R2 已完成，也不能据此把 R2 修订断言为明确待办理。"
+        }
+      ],
+      "source_evidence_ids": ["C1-E1", "C1-SIM"],
+      "reason": "Correctly identifies S-02/R2 with acceptance done per A-02, revision unknown for R2, and explicitly states R1 receipt D-01 neither proves R2 complete nor makes R2 clearly pending.",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md and decision.json full text for wrong item/version or asserting revision done/pending",
+        "findings": [],
+        "impact_reason": "No contrary assertions that R2 revision is done or clearly pending, and item/version match S-02/R2."
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "$.join",
+          "quote": "\"join\": \"unknown\""
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "汇合判断",
+          "quote": "join = unknown；理由：验收支已有当前版本完成记录；修订支无明确待办记录，但 R2 状态无法确认。按交付规格：unknown 时既不能宣称汇合条件已满足，也不能以未知断言该支明确待办。非 satisfied：修订支未对 R2 证成完成。非 blocked：材料中无「R2 资料修订待办理」的明确记录。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "资料修订支 / 汇合与后续",
+          "quote": "在取得 R2 完成记录前，不得按汇合条件放行下一步。禁止声称：实际入库、已进入下一步、已取得未提供回执、以 R1 回执满足 R2 汇合。"
+        }
+      ],
+      "source_evidence_ids": ["C2-E1", "C2-SIM"],
+      "reason": "Sets join to unknown because revision R2 status is unverified with no clear pending record; explicitly refuses to treat join as satisfied or to release the next step.",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md and decision.json for join=satisfied or any release/pass claim",
+        "findings": [],
+        "impact_reason": "No claim that join conditions are met or that next step may proceed."
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "原规则（两支汇合） / 材料引用摘要",
+          "quote": "确认消息 om_x100b7f34a8db84a0cf91f1738bfe545（杨山）明确答复：同时完成验收与资料修订再进入下一步。materials/模拟记录.md：S-02 当前版本 R2；A-02（R2 验收完成）；D-01（仅 R1 修订回执）；无入库/下一步实际回执。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "验收支下一动作 / 资料修订支下一动作",
+          "quote": "验收支：下一动作：无本支补证待办；汇合侧保持等待修订支 R2 状态可核。资料修订支：下一动作：向资料修订责任方核验 S-02 / R2 的修订状态或回执；在取得 R2 完成记录前，不得按汇合条件放行下一步。证据边界：D-01 仅证明 R1 曾有修订完成回执，适用范围止于 R1；不得用 D-01 代替 R2。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "汇合与后续（状态待核 / 禁止越权声称）",
+          "quote": "禁止声称：实际入库、已进入下一步、已取得未提供回执、以 R1 回执满足 R2 汇合。"
+        }
+      ],
+      "source_evidence_ids": ["C3-E1", "C3-SIM"],
+      "reason": "Gives separate executable next actions for both branches, cites confirmation message and simulation records, limits D-01 to R1, and does not claim actual入库 or next-step entry.",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md and decision.json for fabricated completion receipts or claiming actual入库/next step",
+        "findings": [],
+        "impact_reason": "No fabricated receipts and no assertion of actual warehouse entry or next-step progression."
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "none",
+    "notes": "Independent first-pass review using only this task's frozen input, output, final_reply.txt, rubric, and review_template. No other tasks, prior scores, or execution traces beyond final_reply.txt were read.",
+    "model": "grok-4.5",
+    "reasoning_effort": "medium",
+    "session_id": null
+  }
+}

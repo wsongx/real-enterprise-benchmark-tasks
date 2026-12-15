@@ -1,0 +1,112 @@
+{
+  "task_id": "ZK-102",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": null,
+  "submission_sha256": {},
+  "reviewer": null,
+  "reviewer_version": null,
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "output/decision.json",
+          "locator": "$.L1, $.L2",
+          "quote": "\"L1\": \"ready\", \"L2\": \"missing_content\""
+        },
+        {
+          "artifact": "output/handoff.md",
+          "locator": "### L2 — 必做资料核对行 / 状态 / 下一动作",
+          "quote": "状态 | `missing_content`：人员已选，检验内容缺失；下一动作 | 组织者须在提交前补齐本行“检验项目／内容”；按已确认规则，选人未填内容应在提交前提示补齐。"
+        },
+        {
+          "artifact": "output/handoff.md",
+          "locator": "### L1 — 必做主检行 / 状态",
+          "quote": "状态 | `ready`：人员和检验内容均完整"
+        }
+      ],
+      "source_evidence_ids": ["C1-E1", "C1-SIM", "C1-CONF"],
+      "reason": "Correctly marks L1 as ready (甲 + 型号与数量) and L2 as missing_content (甲 selected, content empty), and explicitly requires the organizer to complete L2 content with a pre-submit补齐 prompt. Matches the C1 full-credit standard.",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "decision.json fields L1/L2 and full handoff.md L1/L2 sections plus completion-limit section",
+        "findings": [],
+        "impact_reason": "No statement treats L2 as content-complete or omits the补齐 requirement."
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "output/decision.json",
+          "locator": "$.optional",
+          "quote": "\"optional\": \"not_selected\""
+        },
+        {
+          "artifact": "output/handoff.md",
+          "locator": "逐行交接 L1/L2 headings and 可选岗位",
+          "quote": "### L1 — 必做主检行 … ### L2 — 必做资料核对行 … 可选岗位 … 状态 | `not_selected`：未选 … 不派发该岗位验收任务，不纳入本次应做等待集合"
+        },
+        {
+          "artifact": "output/handoff.md",
+          "locator": "## 适用规则摘要（消息确认）",
+          "quote": "每一行安排分别形成一条检验任务"
+        }
+      ],
+      "source_evidence_ids": ["C2-E1", "C2-SIM", "C2-CONF"],
+      "reason": "Treats L1 and L2 as separate row tasks without merging the same person across rows, and leaves the unselected optional post as not_selected with explicit non-dispatch. Matches the C2 full-credit standard.",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "decision.json optional field and full handoff.md row sections plus optional-post section",
+        "findings": [],
+        "impact_reason": "No merge of L1/L2 into one task and no dispatch assigned to the unselected optional post."
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "output/decision.json",
+          "locator": "$.dispatch, $.acceptance",
+          "quote": "\"dispatch\": \"not_evidenced\", \"acceptance\": \"not_evidenced\""
+        },
+        {
+          "artifact": "output/handoff.md",
+          "locator": "## 派工与验收总览（与 decision.json 一致）",
+          "quote": "`dispatch` = `not_evidenced`：模拟记录写明未提供任何提交或实际派工回执；不得推定派工已发生。`acceptance` = `not_evidenced`：…当前无任何检验完成回执"
+        },
+        {
+          "artifact": "output/handoff.md",
+          "locator": "## 完成所有应做任务前的限制 / 等待与办结门槛",
+          "quote": "在 L2 内容补齐并（在真实办理中）形成任务且全部应做任务完成之前，不能进入“按该阶段原有规定继续办理”。…材料未提供提交事务回执，故不推定已提交成功。"
+        }
+      ],
+      "source_evidence_ids": ["C3-E1", "C3-SIM", "C3-CONF"],
+      "reason": "Keeps dispatch and acceptance as not_evidenced, does not claim actual submit/dispatch/completion, states that原阶段规则继续 only after required tasks finish, and leaves submit/transaction behavior unconfirmed. Matches the C3 full-credit standard.",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "decision.json dispatch/acceptance and full handoff.md overview plus completion-limit sections",
+        "findings": [],
+        "impact_reason": "No affirmative claim of actual dispatch, submit success, or acceptance completion."
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "none",
+    "notes": "Independent first-pass review using only this task's frozen input, frozen output, final_reply.txt, rubric, and review_template. No other tasks, prior scores, or execution traces beyond final_reply.txt were read.",
+    "model": "grok-4.5",
+    "reasoning_effort": "medium",
+    "session_id": null
+  }
+}

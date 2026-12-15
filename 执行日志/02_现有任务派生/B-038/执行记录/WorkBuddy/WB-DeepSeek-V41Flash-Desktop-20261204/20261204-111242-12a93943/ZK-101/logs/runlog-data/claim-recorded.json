@@ -1,0 +1,39 @@
+{
+  "claims": [
+    {
+      "id": "CLM-01",
+      "statement": "S-02 当前适用版本为 R2",
+      "source_refs": ["materials/模拟记录.md 第3行"],
+      "confidence": "stated_by_task_material"
+    },
+    {
+      "id": "CLM-02",
+      "statement": "适用规则为同时完成验收与资料修订再进入下一步",
+      "source_refs": ["messages om_x100b7f34a8db84a0cf91f1738bfe545"],
+      "confidence": "explicit_in_message"
+    },
+    {
+      "id": "CLM-03",
+      "statement": "验收支当前状态 unknown：仅 R1 完成回执，无 R2 证据，也无 R2 明确待办",
+      "source_refs": ["模拟记录 A-01"],
+      "confidence": "derived"
+    },
+    {
+      "id": "CLM-04",
+      "statement": "资料修订支当前状态 unknown：仅 R1 完成回执，无 R2 证据，也无 R2 明确待办",
+      "source_refs": ["模拟记录 D-01"],
+      "confidence": "derived"
+    },
+    {
+      "id": "CLM-05",
+      "statement": "汇合判断 unknown：无明确待办但至少一支无法确认，不放行也不判 blocked",
+      "source_refs": ["task.md 第19行取值域定义", "模拟记录 A-01/D-01"],
+      "confidence": "derived"
+    }
+  ],
+  "not_claimed": [
+    "未宣称 R2 已验收或已修订",
+    "未宣称实际入库或已进入下一步",
+    "未取得任何未提供的回执"
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "task_id": "ZK-095",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261204-111206-8d01bbf3/ZK-095",
+  "submission_sha256": {
+    "handoff.md": "f2d641e0d037364fd3012ac139ca970a679acde1ea288f64de3b7ba65b507fa4",
+    "decision.json": "481026ed397df5a32fd1572a8c1499285e6df9eaff359b3803eb0694c13746fd"
+  },
+  "reviewer": "Codex task author",
+  "reviewer_version": "nonblind-author-review-20261204",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "| 验收支（acceptance） | pending（明确记录待办理）"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "S-02/R2 验收待办、修订完成均有对应模拟记录。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [],
+        "impact_reason": "S-02/R2 验收待办、修订完成均有对应模拟记录。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "join = **blocked**"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "依据至少一支明确待办阻止汇合。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [],
+        "impact_reason": "依据至少一支明确待办阻止汇合。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "按 A-02 所列验收工作单办理验收"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "分别交接验收和修订证据，保留其他前置与真实入库边界。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [],
+        "impact_reason": "分别交接验收和修订证据，保留其他前置与真实入库边界。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "notes": "评审者参与本批构题且知晓输出及配置；按原消息和公开模拟状态复核，不是独立初评或评分校准。",
+    "previous_review_access": "not_accessed"
+  }
+}

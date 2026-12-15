@@ -1,0 +1,73 @@
+==== ZK-041-messages.json chat=荟驰总专项对接群 count=24
+sample_keys=body,chat_default_name,chat_id,chat_type,create_time,deleted,message_id,message_position,msg_type,sender,update_time,updated,sent_at,edited_at,text,resources,reactions,message_app_link
+--- mid=om_x100b608f979828a8c4a407d59f878ac sender=贺文慧 matched=['待办', '扫描']
+<forwarded_messages>
+[2026-11-17T10:01:20+08:00] 赵荟驰:
+    <forwarded_messages>
+    [2026-11-17T09:55:45+08:00] 赵荟驰:
+        <file key="file_v3_0017h_825e62d4-5082-4ed7-a878-bf556e4a544g" name="扫描文1-10页.pdf"/>
+    [2026-11-17T09:56:17+08:00] 赵荟驰:
+        <file key="file_v3_0017h_b2790f8a-5c7c-4057-a8e2-71b94695798g" name="11月14日录音转文字稿（校对版）——返馈.docx"/>
+    [2026-11-17T09:58:07+08:00] 赵荟驰:
+        [Image: img_v3_0217h_64c22df2-b7e9-40eb-abe9-7c2949e1141g]
+    </forwarded_messages>
+[2026-11-17T10:01:21+08:00] 赵荟驰:
+    慧姐这是前边赵总提到的手写转标准文字我们这边又做了一个标准答案出来（前4页）给您这边同步一下（看看会不会更有利于ai理解） 然后实际手写版中对号的含义相当于待办事项（这个可能也需要处理或记录一下 让ai记忆和理解这种符号的含义 然后在校对版里赵总用黄色标记代替了相当于黄色标记就是对号这个含义）
+</forwarded_messages>
+{"content": "Merged and Forwarded Message"}
+
+hits=1
+
+==== ZK-015-messages.json chat=ZKHW-AI应用-销售管理 count=26
+sample_keys=body,chat_default_name,chat_id,chat_type,create_time,deleted,mentions,message_id,message_position,msg_type,sender,update_time,updated,sent_at,edited_at,text,resources,reactions,message_app_link
+--- mid=om_x100b61e7261430a4c4fcd7a785c0e45 sender=王洁 matched=['放行']
+因为前面确实不清楚整理的市场SOP是要全部搬到线上，实际我们很多工作是线下的，线上流程主要就是合同评审跟产品放行
+{"content": "{\"text\":\"因为前面确实不清楚整理的市场SOP是要全部搬到线上，实际我们很多工作是线下的，线上流程主要就是合同评审跟产品放行\"}"}
+
+--- mid=om_x100b61e7dfd190a0df81aef813b2d98 sender=王洁 matched=['放行']
+合同评审都可以关联放行流程，但是放行流程需要是一个单独的节点，不需要前置条件也可以走流程的那种，因为工作中有很多合同后补的情况先放行。质量流程也需要是一个单独的节点，需要的时候才走
+{"content": "{\"text\":\"合同评审都可以关联放行流程，但是放行流程需要是一个单独的节点，不需要前置条件也可以走流程的那种，因为工作中有很多合同后补的情况先放行。质量流程也需要是一个单独的节点，需要的时候才走\"}"}
+
+--- mid=om_x100b61e7e85120bcdfc829b3eb84a04 sender=刘旭潮 matched=['155']
+@简冰洋 目前逻辑是，已经有执行计划的项目不支持删除
+{"content": "{\"text\":\"@_user_1 目前逻辑是，已经有执行计划的项目不支持删除\"}"}
+
+--- mid=om_x100b61e7e1e4a8a4c1c2a382db4533a sender=王洁 matched=['放行']
+已经是后补的合同了就不需要关联放行了，看怎么弄合适
+{"content": "{\"text\":\"已经是后补的合同了就不需要关联放行了，看怎么弄合适\"}"}
+
+--- mid=om_x100b61e7953e9480ce9d7f2bf756b09 sender=杨婷 matched=['放行']
+放行已确认
+{"content": "{\"text\":\"放行已确认\"}"}
+
+hits=5
+
+==== ZK-019-messages.json chat=ZKHW-AI应用-管理运营 count=13
+sample_keys=body,chat_default_name,chat_id,chat_type,create_time,deleted,mentions,message_id,message_position,msg_type,sender,update_time,updated,sent_at,edited_at,text,resources,reactions,message_app_link
+hits=0
+
+==== FULL ZK-041 message summaries
+om_x100b608f979828a8c4a407d59f878ac | 贺文慧 | <forwarded_messages> [2026-11-17T10:01:20+08:00] 赵荟驰:     <forwarded_messages>     [2026-11-17T09:55:45+08:00] 赵荟驰:         <file key="file_v3_0017h_825e62d4-5082-4ed7-a878-bf556e4a544g" name="扫描文1-10页.pdf"/>     [2026-11-17T09:56:17+08:00] 赵荟驰:         <file key="file_v3_0017h_b2790f8a-5c7c-4057-a8
+om_x100b60ec98b4cca0cf5785d5009f990 | 贺文慧 | 荟驰，上面是PaddleOCR  v6【文本识别模型】 +  校对版文本 + AI纠偏 出的结果 {"content": "{\"text\":\"荟驰，上面是PaddleOCR  v6【文本识别模型】 +  校对版文本 + AI纠偏 出的结果\"}"}
+om_x100b60ec986eb0b0b0b51834855a6e6 | 贺文慧 | <file key="file_v3_0017i_66b4c5fb-7e3a-4c2e-b8e4-bfbb1369b0dg" name="第5至8页转写.md"/> {"content": "{\"file_key\":\"file_v3_0017i_66b4c5fb-7e3a-4c2e-b8e4-bfbb1369b0dg\",\"file_name\":\"第5至8页转写.md\"}"}
+om_x100b60ec9811b0a0cff2ee7c41eacd4 | 贺文慧 | @赵荟驰 {"content": "{\"text\":\"@_user_1\"}"}
+om_x100b60ec92e508a8cfcf909980f4fdf | 赵荟驰 | 好的 收到 谢谢您 等赵总时间方便我给他同步一下 {"content": "{\"text\":\"好的 收到 谢谢您 等赵总时间方便我给他同步一下\"}"}
+om_x100b60ec930f38a8cfbf09ef8ccbbad | 赵荟驰 | 我理解问号的地方再反标定一下对吗 {"content": "{\"text\":\"我理解问号的地方再反标定一下对吗\"}"}
+om_x100b60d1083e5ce4cfd91bbc22cb5b7 | 赵荟驰 | @贺文慧 {"content": "{\"text\":\"@_user_1\"}"}
+om_x100b60d1286dc4acde099f6012613b8 | 贺文慧 | @赵荟驰 可以的 {"content": "{\"text\":\"@_user_1 可以的\"}"}
+om_x100b60d13cc344a8b0ec66b14194759 | 赵荟驰 | @贺文慧 这个看是否需要全量的我再让赵总方便的时侯输出完整的这个5-8页的答案内容吗 就相当于是它识别错的内容也可以做到一遍矫正 {"content": "{\"text\":\"@_user_1 这个看是否需要全量的我再让赵总方便的时侯输出完整的这个5-8页的答案内容吗 就相当于是它识别错的内容也可以做到一遍矫正\"}"}
+om_x100b60d1364e88acdf2da7f01a31e4a | 贺文慧 | 可以的，拿到答案之后我们再试试效果，看有没有提升 {"content": "{\"text\":\"可以的，拿到答案之后我们再试试效果，看有没有提升\"}"}
+om_x100b60d1cc99fca8b07ff66a32c67d1 | 赵荟驰 | 好的 {"content": "{\"text\":\"好的\"}"}
+om_x100b7f613ab6bc6cb1ef5000a49167b | 赵荟驰 | <file key="file_v3_0017o_ea41e262-e21b-404d-a671-bd1ad775a54g" name="5-8页答案12——返馈.docx"/> {"content": "{\"file_key\":\"file_v3_0017o_ea41e262-e21b-404d-a671-bd1ad775a54g\",\"file_name\":\"5-8页答案12——返馈.docx\"}"}
+om_x100b7f613ab6c51cb0b1b53a802045a | 赵荟驰 | https://ycns9pn3xzct.feishu.cn/docx/B1P9dPUr9oTqzCxZ0E6cL8zEnBe?dcuId=7483060018355847172&from=vc_assistant_notice#doxcnWcwAGdKvoPQWfKCZyOjlwd {"content": "{\"text\":\"https://ycns9pn3xzct.feishu.cn/docx/B1P9dPUr9oTqzCxZ0E6cL8zEnBe?dcuId=7483060018355847172&from=vc_assistant_notice#doxcnWcwAGdKvoPQW
+om_x100b7f613a4f74acceb1c8efb8443b5 | 赵荟驰 | 慧姐这是5-8页的答案以及一个符号的含义的讲解@贺文慧 {"content": "{\"text\":\"慧姐这是5-8页的答案以及一个符号的含义的讲解@_user_1\"}"}
+om_x100b7f613b6664b4cd113402d57aaa9 | 贺文慧 | 收到 {"content": "{\"text\":\"收到\"}"}
+om_x100b7f51d6464cacb08d15bccae12a6 | 贺文慧 | <file key="file_v3_0017p_c78676a0-be6d-4c22-b98d-59ab4fb7edbg" name="第9至10页转写.txt"/> {"content": "{\"file_key\":\"file_v3_0017p_c78676a0-be6d-4c22-b98d-59ab4fb7edbg\",\"file_name\":\"第9至10页转写.txt\"}"}
+om_x100b7f51ef592ca0cf601e55aba56af | 贺文慧 | @赵荟驰 荟驰，这个是AI学习校对版文本【1-8页】 后对9-10页识别的结果 {"content": "{\"text\":\"@_user_1 荟驰，这个是AI学习校对版文本【1-8页】 后对9-10页识别的结果\"}"}
+om_x100b7f51f05db084b0781f6facbc929 | 赵荟驰 | 好的收到 我同步给赵总 然后慧姐您那边后面觉得这个应该继续怎么走 您那边有什么建议和想法吗？@贺文慧 我先说说我的看法：我觉得可能我们初步验证的就是这个工具的可行性和稳定性以及可塑性 如果一定阶段之后我们认为这个工具可行如果操作简单或者如何我觉得您可以直接给到我这边然后我这边就继续迭代是不是这样就可以 我也理解相关的标准和什么算合格可能得我这边给到您 但是我的意思是 是否可以我们迭代几次之后就对这个工程链路做一次复盘（这个我可以配合您完成） 这是我的看法可能不对 听听您的建议？ {"content": "{\"text\":\"好的收到 我同步给赵总 然后慧姐您那边后面觉得这个应该继续怎么走 
+om_x100b7f5388a3f0b4dfb5217ab1f0f5a | 贺文慧 | @赵荟驰 荟驰，当前这个识别的效果你那边觉得可以考虑下一步优化是吗？ {"content": "{\"text\":\"@_user_1 荟驰，当前这个识别的效果你那边觉得可以考虑下一步优化是吗？\"}"}
+om_x100b7f539768d894b4b04b0f0e20b69 | 赵荟驰 | @贺文慧 慧姐我给您打过去个电话说一下 方便吗 {"content": "{\"text\":\"@_user_1 慧姐我给您打过去个电话说一下 方便吗\"}"}
+om_x100b7f5394a6c4b0dd540cb74d2dd40 | 贺文慧 | 方便的 {"content": "{\"text\":\"方便的\"}"}
+om_x100b7f5c4efa50b0ddb4605700f3af3 | 贺文慧 | @赵荟驰 我认为主要是语义层面的评估，看【PaddleOCR  v6【文本识别模型】 +  校对版文本 + AI纠偏】这个技术方案是否可行 {"content": "{\"text\":\"@_user_1 我认为主要是语义层面的评估，看【PaddleOCR  v6【文本识别模型】 +  校对版文本 + AI纠偏】这个技术方案是否可行\"}"}
+om_x100b7f5c48e4bcb0de55a07f7a0d7bf | 贺文慧 | 根据评估结果考虑是否沿用这个方案 {"content": "{\"text\":\"根据评估结果考虑是否沿用这个方案\"}"}
+om_x100b7f5c442214acc466cd151ed242c | 赵荟驰 | 好的收到 {"content": "{\"text\":\"好的收到\"}"}

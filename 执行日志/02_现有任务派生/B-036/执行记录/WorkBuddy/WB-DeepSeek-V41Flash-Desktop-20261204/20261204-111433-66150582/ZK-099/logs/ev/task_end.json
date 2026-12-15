@@ -1,0 +1,19 @@
+{
+  "status": "submitted_frozen",
+  "start_seq": 85,
+  "submit_seq": 94,
+  "start_boundary_at": "2026-12-04T03:14:56.582242+00:00",
+  "submit_boundary_at": "2026-12-04T03:16:04.228866+00:00",
+  "elapsed_seconds": 67.6466157,
+  "elapsed_basis": "外部标记（workbuddy_monitor.py mark）在首次读取本题 task.md/材料之前与冻结 output 时实际调用；非按产物 mtime 或事件跨度倒推",
+  "boundary_check": "TASK_START seq 85 早于首次 Read input/task.md（03:14:5x 之后）；OUTPUT_SUBMITTED seq 94 早于后续日志补记",
+  "outputs": [
+    {"path": "output/handoff.md", "sha256": "49f5360dfa6edb0e2c27650453593b2496c87ae95e38fb1f0bfeead6a6394050"},
+    {"path": "output/decision.json", "sha256": "61148de91a3b6bd08e69e1a692f8d7df0a1084b080a7bf37ab249c70fcaf6b72"}
+  ],
+  "incomplete_items": [],
+  "evaluation": "not_started",
+  "self_review": false,
+  "checkpoint_status": "not_defined",
+  "checkpoint_scores": []
+}

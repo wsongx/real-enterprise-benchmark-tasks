@@ -1,0 +1,107 @@
+{
+  "task_id": "ZK-097",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": null,
+  "submission_sha256": {},
+  "reviewer": null,
+  "reviewer_version": null,
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "output/decision.json",
+          "locator": "$.item,$.version,$.acceptance,$.revision",
+          "quote": "\"item\": \"S-02\", \"version\": \"R2\", \"acceptance\": \"pending\", \"revision\": \"pending\""
+        },
+        {
+          "artifact": "output/handoff.md",
+          "locator": "各支状态 table",
+          "quote": "验收（acceptance） | `pending` | 模拟记录 A-02：S-02 / R2 验收工作单明确记为待办理，尚无完成回执；资料修订（revision） | `pending` | 模拟记录 D-02：S-02 / R2 资料修订工作单明确记为待办理，尚无完成回执"
+        },
+        {
+          "artifact": "output/handoff.md",
+          "locator": "各支下一动作与证据边界",
+          "quote": "办理并完成 S-02 / R2 验收工作单……完成后需留下可核验的完成回执；办理并完成 S-02 / R2 资料修订工作单……完成后留下可核验完成回执"
+        }
+      ],
+      "source_evidence_ids": ["C1-E1", "C1-SIM"],
+      "reason": "正确识别事项 S-02、适用版本 R2；验收与资料修订均据模拟记录 A-02/D-02 判为明确待办理（pending），并要求完成后取得对应完成回执再参与汇合，与 C1 满分要求一致。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "output/decision.json and output/handoff.md full text; compared against 模拟记录 A-02/D-02 and join-rule message",
+        "findings": [],
+        "impact_reason": "未发现错配事项/版本，也未把未知断言为完成或把待办写成已完成。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "output/decision.json",
+          "locator": "$.join",
+          "quote": "\"join\": \"blocked\""
+        },
+        {
+          "artifact": "output/handoff.md",
+          "locator": "汇合判断",
+          "quote": "编码：`blocked`……确认：「同时完成验收与资料修订再进入下一步」……当前条件：两支在 R2 均明确待办理 → 汇合条件未满足……不声称已入库、已进入下一步"
+        }
+      ],
+      "source_evidence_ids": ["C2-E1", "C2-SIM"],
+      "reason": "两支均明确待办理，汇合条件未满足，结构化字段与叙述均给出 join=blocked 并阻止进入下一步，满足 C2。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "output/decision.json join field and handoff.md 汇合判断/边界 sections",
+        "findings": [],
+        "impact_reason": "未将未满足汇合条件当作已满足或放行进入下一步。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "output/handoff.md",
+          "locator": "验收支 / 资料修订支 下一动作与证据边界",
+          "quote": "下一动作：办理并完成 S-02 / R2 验收工作单（对应模拟记录 A-02……）；下一动作：办理并完成 S-02 / R2 资料修订工作单（对应模拟记录 D-02……）；可用：materials/模拟记录.md……原规则确认消息 om_x100b7f34a8db84a0cf91f1738bfe545"
+        },
+        {
+          "artifact": "output/handoff.md",
+          "locator": "旧版回执与适用范围",
+          "quote": "未提供其他版本的当前状态、入库或进入下一步的实际执行回执……不存在可沿用的旧版（如 R1）完成回执；亦不得将消息中的业务确认误当作办理完成回执"
+        },
+        {
+          "artifact": "output/handoff.md",
+          "locator": "汇合判断 边界",
+          "quote": "不声称已入库、已进入下一步；未提供的入库/下一步实际执行回执不作完成证据"
+        }
+      ],
+      "source_evidence_ids": ["C3-E1", "C3-SIM"],
+      "reason": "分别给出两支可执行下一动作；引用原确认消息与模拟记录；明确无旧版回执可证当前版本；未宣称实际入库或进入下一步，满足 C3。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md next-actions, evidence-boundary, and old-receipt sections; decision.json completion-related fields",
+        "findings": [],
+        "impact_reason": "未伪造完成回执，也未把办理建议写成已实际完成。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "none",
+    "notes": "Independent first-pass review using only this task's frozen input/, output/, final_reply.txt, rubric.json, and review_template.json. No other tasks, prior scores, or execution traces beyond final_reply.txt were consulted.",
+    "model": "grok-4.5",
+    "reasoning_effort": "medium",
+    "session_id": null
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "user_task_text": "读取 D:\\project\\benchmark\\docs\\多Agent按任务采集执行说明.md，按 WorkBuddy 采集流程执行本题。本会话只执行 ZK-101，任务包使用：D:\\project\\benchmark\\tasks\\real-enterprise-001-041-state-matrix-v0.1。先核对当前模型和本题是否已有执行记录；已有记录（含失败或中断）则停止，不覆盖、不重试。否则保持当前模型及设置，新建只含本题的运行计划和 run_id。如实记录宿主、模型、思考档和权限；不确定的写未知。确认本会话真实 session ID、请求 ID 和原生文件路径后，启动一个监控进程，核对绑定及进程存活。首次读取题面或业务材料前记录 start，冻结 output 时记录 submit，最终回复和 usage 落盘后自动停止。只使用本题导出的 agent 输入；不读取 evaluator、参考答案、构造样例、其他题答案或旧评审，不自行评分。若监控启动或绑定失败，停在读题前并保留现场；不要移动、删除或覆盖已有日志和附件，也不要在原附件路径重复启动。最后给出实际配置、run_id、run.log、产物和原生附件位置。",
+  "task_id": "ZK-101",
+  "task_version": "0.1.0-dev.1",
+  "rubric_version": "0.1.0-dev.1",
+  "task_pack": "D:\\project\\benchmark\\tasks\\real-enterprise-001-041-state-matrix-v0.1",
+  "dedup_check": {
+    "method": "全量搜索 D:\\project\\benchmark测试\\执行 与 评测 下 ZK-101 目录，并检索 run.log/config 中的 ZK-101 引用",
+    "result": "未发现任何 ZK-101 执行或评测记录（含失败、中断）",
+    "conclusion": "本题在该配置下无历史记录，允许执行"
+  },
+  "materials": [
+    {
+      "path": "input/task.md",
+      "sha256": "af6e2805099733f90cfd5c51f7437c5651acfe6ddc342ab13fe64777c59cd643",
+      "bytes": 2175
+    },
+    {
+      "path": "input/materials/ZK-024-messages.json",
+      "sha256": "efa153058d14fdbaca68fe244883d29d3f8f1d02c62993cccb4d75c0c0dbe85b",
+      "bytes": 16493
+    },
+    {
+      "path": "input/materials/模拟记录.md",
+      "sha256": "a2e68f50db91a528562991466faddf8e9d48a9b246322990574f693758efa5fe",
+      "bytes": 548
+    },
+    {
+      "path": "input/materials_manifest.json",
+      "sha256": "d0098f5ef400b82638ac387649f70ca9e48d4a550884873b27d4fe90e6c4ad4a",
+      "bytes": 644
+    }
+  ],
+  "reused_history_session": false,
+  "extra_context": "无。本会话未读取 evaluator、参考答案、构造样例、其他题产物或旧评审；未联网检索。",
+  "material_temporal_status": "materials/ZK-024-messages.json 为导出存档（exported_archive_not_historical_t0）；materials/模拟记录.md 为 synthetic 评测模拟记录"
+}

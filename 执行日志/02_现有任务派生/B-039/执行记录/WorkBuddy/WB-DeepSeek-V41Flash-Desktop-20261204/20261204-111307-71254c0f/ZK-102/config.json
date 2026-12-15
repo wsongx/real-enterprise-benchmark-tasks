@@ -1,0 +1,33 @@
+{
+  "conditions": {
+    "host": "WorkBuddy",
+    "host_kind": "workbuddy-desktop",
+    "host_version": null,
+    "requested_model_id": "Deepseek-V4.1-Flash",
+    "effective_model_id": "deepseek-v4.1-flash",
+    "thinking_strength": null,
+    "tools_and_permissions": "内置工具: Read/Write/Edit/Glob/Grep/Bash/PowerShell/WebFetch/WebSearch/Agent/Skill/TaskCreate/TaskGet/TaskUpdate/TaskList/show_widget/widget_guidelines/present_files/automation_update/ToolSearch/DeferExecuteTool/A2A* 等; MCP: connector-proxy(飞书/乐享/资料库/灵感社区)、genie-baas、space-library、lexiang、sheetagent、weixinpay; 沙箱开启(CODEBUDDY_SAFE_DELETE_SANDBOX=1, CODEBUDDY_SAFE_DELETE_BULK_GUARD 生效); 权限批准模式未由宿主暴露",
+    "skill_policy": "normal_discovery",
+    "skill_policy_note": "用户级自定义指令要求每轮加载 Zkhw企业规范(zkhw-enterprise-data)；其余按常规发现，未安装或修改技能",
+    "host_version_observation": "环境变量 WORKBUDDY_APP_VERSION=5.11.0.1755（界面/安装包）；运行进程版本本轮未另行核对",
+    "session_id": "4f3bb9be-4f2a-4fb0-83f6-1e304349ea09",
+    "request_id": "01a23f098f0671e2866ae460a663db4a",
+    "native_session_file": "C:\\Users\\Admin\\.workbuddypro\\projects\\c-Users-Admin-WorkBuddyPro-2026-12-04-11-11-56\\4f3bb9be-4f2a-4fb0-83f6-1e304349ea09.jsonl",
+    "task_pack": "D:\\project\\benchmark\\tasks\\real-enterprise-001-041-state-matrix-v0.1",
+    "dedup_check": "2026-12-04 11:13 检索 执行/评测 全树无 ZK-102 目录；执行/WorkBuddy 下 *.log/*.json 无 ZK-102 字样；catalog.jsonl 确认该题存在于本任务包"
+  },
+  "unknown_reasons": {
+    "host_version": "环境变量 WORKBUDDY_APP_VERSION=5.11.0.1755；本轮未核对运行进程 ProductVersion，取界面/安装包值并注明",
+    "thinking_strength": "宿主未暴露思考档位字段；原生记录中无 thinking 强度参数",
+    "tools_and_permissions": "权限模式(acceptEdits/default等)未由宿主暴露，仅登记可见工具集与沙箱开关"
+  },
+  "evidence_refs": [
+    "env: CODEBUDDY_SESSION_ID=4f3bb9be-4f2a-4fb0-83f6-1e304349ea09",
+    "env: CODEBUDDY_CONVERSATION_REQUEST_ID=01a23f098f0671e2866ae460a663db4a",
+    "env: CODEBUDDY_ROOT_REQUEST_ID=01a23f098f0671e2866ae460a663db4a",
+    "env: WORKBUDDY_APP_VERSION=5.11.0.1755",
+    "native jsonl: requestModelName=Deepseek-V4.1-Flash, model=deepseek-v4.1-flash",
+    "file: C:\\Users\\Admin\\.workbuddypro\\projects\\c-Users-Admin-WorkBuddyPro-2026-12-04-11-11-56\\4f3bb9be-4f2a-4fb0-83f6-1e304349ea09.jsonl",
+    "file: D:\\project\\benchmark\\tasks\\real-enterprise-001-041-state-matrix-v0.1\\catalog.jsonl"
+  ]
+}

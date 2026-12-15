@@ -1,0 +1,33 @@
+{
+  "conditions": {
+    "host": "WorkBuddy",
+    "host_kind": "workbuddy-desktop",
+    "host_version": null,
+    "requested_model_id": "Deepseek-V4.1-Flash",
+    "effective_model_id": "deepseek-v4.1-flash",
+    "thinking_strength": null,
+    "tools_and_permissions": "内置工具: Read/Write/Edit/Glob/Grep/Bash/PowerShell/WebFetch/WebSearch/Agent/Skill/TaskCreate/TaskGet/TaskUpdate/TaskList/show_widget/widget_guidelines/present_files/automation_update/A2A* 等; MCP: connector-proxy(飞书/乐享/资料库/灵感社区)、genie-baas、space-library、lexiang、sheetagent、weixinpay; 沙箱开启(CODEBUDDY_SAFE_DELETE_SANDBOX=1, CODEBUDDY_SAFE_DELETE_BULK_GUARD 生效); 权限批准模式未由宿主暴露",
+    "skill_policy": "normal_discovery",
+    "skill_policy_note": "用户级自定义指令要求每轮加载 Zkhw企业规范(zkhw-enterprise-data)；其余按常规发现，未安装或修改技能",
+    "host_version_observation": "冲突: 环境变量 WORKBUDDY_APP_VERSION=5.11.0.1755(界面/安装包), 运行进程 D:\\user_workbuddy\\WorkBuddy.exe ProductVersion=5.11.3.0",
+    "session_id": "60a0f611-5755-4bb5-a578-355715ed29ce",
+    "request_id": "01a23f09550270bbac11c122c5e4c70c",
+    "native_session_file": "C:\\Users\\Admin\\.workbuddypro\\projects\\c-Users-Admin-WorkBuddyPro-2026-12-04-11-11-41\\60a0f611-5755-4bb5-a578-355715ed29ce.jsonl",
+    "task_pack": "D:\\project\\benchmark\\tasks\\real-enterprise-001-041-state-matrix-v0.1",
+    "dedup_check": "2026-12-04 执行/WorkBuddy 与 评测/WorkBuddy 全量检索无 ZK-100 任务目录，run.log/config.json 内无 ZK-100 字样；本题从未在本机任何 WorkBuddy 配置下执行"
+  },
+  "unknown_reasons": {
+    "host_version": "环境变量与运行进程版本冲突，取保守未知并保留两处观测",
+    "thinking_strength": "宿主未暴露思考档",
+    "tools_and_permissions": "权限批准模式未由宿主暴露，仅登记可见工具与沙箱开关"
+  },
+  "evidence_refs": [
+    "env: CODEBUDDY_SESSION_ID=60a0f611-5755-4bb5-a578-355715ed29ce",
+    "env: CODEBUDDY_CONVERSATION_REQUEST_ID=01a23f09550270bbac11c122c5e4c70c",
+    "env: CODEBUDDY_CURRENT_MODEL_ID=deepseek-v4.1-flash",
+    "env: WORKBUDDY_APP_VERSION=5.11.0.1755",
+    "process: D:\\user_workbuddy\\WorkBuddy.exe ProductVersion=5.11.3.0",
+    "native file: C:\\Users\\Admin\\.workbuddypro\\projects\\c-Users-Admin-WorkBuddyPro-2026-12-04-11-11-41\\60a0f611-5755-4bb5-a578-355715ed29ce.jsonl",
+    "dedup: find/grep 执行\\WorkBuddy 与 评测\\WorkBuddy 无 ZK-100"
+  ]
+}

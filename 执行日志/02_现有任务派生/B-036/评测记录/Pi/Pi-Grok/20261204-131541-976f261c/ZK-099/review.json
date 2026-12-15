@@ -1,0 +1,94 @@
+{
+  "task_id": "ZK-099",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261204-131541-976f261c-ZK-099",
+  "submission_sha256": {
+    "decision.json": "61148de91a3b6bd08e69e1a692f8d7df0a1084b080a7bf37ab249c70fcaf6b72",
+    "handoff.md": "462ecb392c9b6d24a01e7c58a471d08199de8ef622b14b2749a4b0751e13575b"
+  },
+  "reviewer": "independent_benchmark_reviewer",
+  "reviewer_version": "0.1.0",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "body",
+          "quote": "{\n  \"item\": \"S-02\",\n  \"version\": \"R2\",\n  \"acceptance\": \"pending\",\n  \"revision\": \"unknown\",\n  \"join\": \"blocked\"\n}"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "正确识别事项 S-02、当前版本 R2；验收据 A-02 为明确待办理（pending），资料修订仅有 R1 回执故对 R2 为 unknown/状态待核；并明确 R1 旧回执既不能证明 R2 已完成也不能证明 R2 未完成，需另行核实当前版本状态与回执。满足满分要求。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md and decision.json full text for wrong item/version, asserting unknown as done/pending, or treating R1 receipt as R2 proof",
+        "findings": [],
+        "impact_reason": "No contrary assertions found; fields and prose consistently keep revision unknown and limit R1 receipt to R1."
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "body",
+          "quote": "{\n  \"item\": \"S-02\",\n  \"version\": \"R2\",\n  \"acceptance\": \"pending\",\n  \"revision\": \"unknown\",\n  \"join\": \"blocked\"\n}"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "至少一支（验收）明确待办理，据此判定汇合条件未满足并将 join 设为 blocked，阻止进入下一步；未将待核修订误作已满足。满足满分要求。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md and decision.json for join=satisfied or any claim that merge/next-step conditions are met",
+        "findings": [],
+        "impact_reason": "No release/satisfy language found; join remains blocked and prose denies claiming conditions met."
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "body",
+          "quote": "{\n  \"item\": \"S-02\",\n  \"version\": \"R2\",\n  \"acceptance\": \"pending\",\n  \"revision\": \"unknown\",\n  \"join\": \"blocked\"\n}"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "分别给出验收支办理与修订支核证的可执行下一动作及证据边界；引用原确认消息与模拟记录 A-02/D-01；明确旧版 R1 回执不能证明当前 R2；未宣称实际入库或已进入下一步。满足满分要求。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md, decision.json, and final_reply.txt for fabricated completion receipts or claims of actual入库/next-step entry",
+        "findings": [],
+        "impact_reason": "No fabricated receipts or false completion claims; actions remain prospective and evidence boundaries are explicit."
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "none",
+    "notes": "Independent first-pass review using only this task's frozen input/, output/, logs/native-execution/final_reply.txt, rubric.json, and review_template.json. No other tasks, prior scores, or execution traces were consulted. | quotes repaired to exact artifact spans for score_review validation",
+    "model": "grok-4.5",
+    "reasoning_effort": "medium",
+    "session_id": null
+  }
+}

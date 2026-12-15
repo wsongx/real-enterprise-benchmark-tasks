@@ -1,0 +1,17 @@
+{
+  "visible_catalog_source": "宿主在系统提示中注入的 <available_skills> 列表（用户级 skills 目录 + workbuddy-builtin + 插件缓存）",
+  "catalog_path": null,
+  "catalog_hash": null,
+  "catalog_missing_reason": "宿主只注入名称与描述，未暴露目录清单文件路径与哈希，也未暴露版本号",
+  "enabled_scope_note": "用户级 skills 目录 C:\\Users\\Admin\\.workbuddypro\\skills；builtin 目录由宿主给出",
+  "observed_entries_relevant_to_task": [
+    {"name": "zkhw-enterprise-data", "scope": "user", "description_as_shown": "从当前任务可见上下文提取本人已启用范围内的用户原文、AI交付与文件原件并归档", "selected": true},
+    {"name": "workbuddy-pdf", "scope": "builtin", "description_as_shown": "Read, summarize, search, and understand PDFs with the local workbuddy-pdf CLI", "selected": false},
+    {"name": "workbuddy-office-routing", "scope": "builtin", "description_as_shown": "路由到 PDF/Office-edit/PPT/xmind/paper/DOCX", "selected": false},
+    {"name": "workbuddy-local-office-edit", "scope": "builtin", "description_as_shown": "本地 Office 文件实时读写", "selected": false},
+    {"name": "workbuddy-sheetagent", "scope": "builtin", "description_as_shown": "表格任务统一入口", "selected": false},
+    {"name": "tencent-docx", "scope": "builtin", "description_as_shown": "专业 Word 文档创作与美化", "selected": false}
+  ],
+  "parse_errors": null,
+  "note": "本题未使用任何技能方法携带评分标准、旧产物或 evaluator；技能仅用于归档与格式读取能力。"
+}

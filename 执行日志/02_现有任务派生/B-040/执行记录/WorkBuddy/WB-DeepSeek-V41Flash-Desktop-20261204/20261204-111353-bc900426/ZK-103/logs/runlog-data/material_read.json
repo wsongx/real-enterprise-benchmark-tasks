@@ -1,0 +1,43 @@
+{
+  "reads": [
+    {
+      "path": "input/task.md",
+      "sha256": "b13fd3c665cea92e96d01fc6c082860106e5361267179550afc367815f13074a",
+      "bytes": 1811,
+      "read_via": "Read 工具全文",
+      "result": "success",
+      "used_for": "交付契约、decision.json 字段与允许值"
+    },
+    {
+      "path": "input/materials_manifest.json",
+      "sha256": "fce05a8e88082fb528e4db180fe75d6270344cf73dc0eaebf4fe2397765aa417",
+      "bytes": 641,
+      "read_via": "Bash cat 全文",
+      "result": "success",
+      "used_for": "材料来源与 temporal_status（byte_copy/exported_archive_not_historical_t0、evaluation_simulation/synthetic）"
+    },
+    {
+      "path": "input/materials/模拟记录.md",
+      "sha256": "956c5407ca5ff7dcc77888af44a5f61852aeb98b3906f38fdde477f043883c53",
+      "bytes": 550,
+      "read_via": "Read 工具全文",
+      "result": "success",
+      "used_for": "P5 建/发版/审批时点、绑定 V2、V2 获准配置、T1/T2 状态"
+    },
+    {
+      "path": "input/materials/ZK-022-messages.json",
+      "sha256": "d05e69d64e8105e907c4b31cc69c56a0de2fc23b99f6b746b45e9d22744494dc",
+      "bytes": 53858,
+      "read_via": "python json 解析，逐条打印 message_id/sender/create_time/text；关键条全文核对",
+      "result": "success",
+      "record_count": 38,
+      "snapshot_mode": "selected_windows_from_2026-11-24_archive",
+      "used_for": "绑定机制佐证（om_x100b602c11bc5ca0c4a65915732e3a5）与反证（om_x100b6022adec7488ce3fe8cd7b24aa2 等）"
+    }
+  ],
+  "not_read": [
+    "evaluator/、rubric、任务卡、参考答案、构造样例、其他题产物、旧评审——按题面与本轮规则均未读取",
+    "图片 img_v3_* 未提供原件，未作依据"
+  ],
+  "extra_context_from_history": "无；本会话未复用任何历史会话上下文，未做 conversation_search"
+}

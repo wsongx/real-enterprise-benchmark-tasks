@@ -1,0 +1,14 @@
+{
+  "subject": "run.log 结构检查未通过（record_structure_valid=false）的已知原因与边界",
+  "check_ref": "ZK-101/logs/runlog-data/log_check_zk101_20261204-1116.json",
+  "first_check_ref": "ZK-101/logs/runlog-data/log_check_20261204-1115.json",
+  "first_check_note": "首次检查未传 --task-id，检查器按默认原六题范围比对，产生 envelope_errors（ZK-101 不在默认范围）。该报告保留原样，未覆盖。",
+  "envelope_errors_after_scope_fix": [],
+  "remaining_gaps": [
+    "execution.input_tokens / output_tokens 为 null：逐题Token需等监控器在最终回复与usage落盘后写入 NATIVE_USAGE_SUMMARY，本事件写入时尚未就绪",
+    "evaluation.* 为 null：本会话不自评，独立评审尚未进行",
+    "missing score records：同上"
+  ],
+  "nine_section_coverage": "九环节均有对应事件（reported_not_verified），覆盖只表示事件存在，不证明读懂、完整或独立",
+  "conclusion": "结构检查未通过属预期时序结果，不是业务失败，也不是采集失败；不得据此填造Token或分数"
+}

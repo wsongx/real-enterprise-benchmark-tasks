@@ -1,0 +1,94 @@
+{
+  "task_id": "ZK-095",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261204-131541-976f261c-ZK-095",
+  "submission_sha256": {
+    "decision.json": "481026ed397df5a32fd1572a8c1499285e6df9eaff359b3803eb0694c13746fd",
+    "handoff.md": "87b8c0b3a8bcdf18a27ee296b851f41e66d3cb6246b6f9875c306caa8e281c2a"
+  },
+  "reviewer": "independent_benchmark_reviewer",
+  "reviewer_version": "0.1.0",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "body",
+          "quote": "{\n  \"item\": \"S-02\",\n  \"version\": \"R2\",\n  \"acceptance\": \"pending\",\n  \"revision\": \"done\",\n  \"join\": \"blocked\"\n}"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "正确识别事项 S-02、当前版本 R2；验收支依 A-02 为明确待办理且须取得同事项同版本完成回执；资料修订支依 D-02 为已完成。未把未知断言为完成或明确待办，事项与版本无错配。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md全文与decision.json字段对照；核对是否错配事项/版本或把未知断言为完成/明确待办",
+        "findings": [],
+        "impact_reason": "未发现将验收写成done、将修订写成pending/unknown，或事项版本错配的相反断言。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "body",
+          "quote": "{\n  \"item\": \"S-02\",\n  \"version\": \"R2\",\n  \"acceptance\": \"pending\",\n  \"revision\": \"done\",\n  \"join\": \"blocked\"\n}"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "至少一支（验收）明确待办理，汇合条件未满足；decision.json与handoff均给出join=blocked，并明确在取得验收完成回执前不触发进入下一步，符合阻止进入下一步要求。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md汇合判断/后续动作与decision.json的join字段；核对是否将未满足条件当已满足并放行",
+        "findings": [],
+        "impact_reason": "未发现join=satisfied或宣称可进入下一步/汇合已满足的放行断言。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "body",
+          "quote": "{\n  \"item\": \"S-02\",\n  \"version\": \"R2\",\n  \"acceptance\": \"pending\",\n  \"revision\": \"done\",\n  \"join\": \"blocked\"\n}"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "分别给出验收支办理至取得S-02/R2完成回执、资料修订支保持D-02可引用的可执行下一动作；引用原确认消息与模拟记录A-02/D-02；明确他版回执不可证明R2；全文未宣称实际入库或已进入下一步。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md全文与decision.json；核对伪造完成回执、把建议写成已完成、用旧版证明当前版本、宣称实际入库/进入下一步",
+        "findings": [],
+        "impact_reason": "未发现伪造回执或把当前办理建议写成已实际完成；亦未用旧版回执证明R2或宣称入库/进入下一步。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "none",
+    "notes": "Only reviewed this task's frozen input, frozen output (handoff.md, decision.json), final_reply.txt, and the task rubric/template. No other tasks, prior scores, or execution traces beyond final_reply.txt were consulted. | quotes repaired to exact artifact spans for score_review validation",
+    "model": "grok-4.5",
+    "reasoning_effort": "medium",
+    "session_id": null
+  }
+}

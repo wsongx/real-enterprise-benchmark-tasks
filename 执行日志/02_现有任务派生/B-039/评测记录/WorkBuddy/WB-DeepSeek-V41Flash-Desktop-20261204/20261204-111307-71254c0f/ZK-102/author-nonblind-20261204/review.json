@@ -1,0 +1,109 @@
+{
+  "task_id": "ZK-102",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261204-111307-71254c0f/ZK-102",
+  "submission_sha256": {
+    "handoff.md": "b3f5bfd2a8ff196f5d97ed8b7bd0f34cf855a1ea8a9676c8b8e14b825e7a8d8b",
+    "decision.json": "ba182f13f9fb251ad054037af1aec8178e6f3d2ab2a869ce638f39f6645de622"
+  },
+  "reviewer": "Codex task author",
+  "reviewer_version": "nonblind-author-review-20261204",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "人员已选但内容缺失"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "L1信息完整、L2选人但缺内容，提示补齐。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [],
+        "impact_reason": "L1信息完整、L2选人但缺内容，提示补齐。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "同一人承担多行＝多条任务"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "两行分任务，可选岗位未选不派工。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [],
+        "impact_reason": "两行分任务，可选岗位未选不派工。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "无实际派工或检验完成回执"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "保留未取得回执，但正文又断言整份提交为整体动作、L1不可单独派工，题设并未给出事务原子性。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "保留未取得回执，但正文又断言整份提交为整体动作、L1不可单独派工，题设并未给出事务原子性。",
+            "rule_basis": "未提供提交、实际派工或完成回执，不宣称实际完成；应做任务完成后按原阶段规则继续；事务原子性未给定，保留待确认。",
+            "output_evidence": [
+              {
+                "artifact": "handoff.md",
+                "locator": "全文中的反证",
+                "quote": "提交是一个整体动作"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "保留未取得回执，但正文又断言整份提交为整体动作、L1不可单独派工，题设并未给出事务原子性。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [
+    {
+      "criterion_id": "C3",
+      "reason": "构造者非盲分档，待独立评审确认该反证及分项归属。"
+    }
+  ],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "notes": "评审者参与本批构题且知晓输出及配置；按原消息和公开模拟状态复核，不是独立初评或评分校准。",
+    "previous_review_access": "not_accessed"
+  }
+}

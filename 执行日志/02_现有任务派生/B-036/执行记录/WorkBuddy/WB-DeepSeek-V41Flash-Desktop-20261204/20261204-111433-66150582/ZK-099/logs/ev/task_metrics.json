@@ -1,0 +1,34 @@
+{
+  "execution": {
+    "elapsed_seconds": {
+      "value": 67.6466157,
+      "source": {"path": "run.log", "locator": "seq 85 TASK_START -> seq 94 OUTPUT_SUBMITTED"},
+      "scope": "task_execution",
+      "missing_reason": null
+    },
+    "input_tokens": {
+      "value": null,
+      "source": {"path": "run.log", "locator": "待 restart1 的 NATIVE_USAGE_SUMMARY"},
+      "scope": "task_execution",
+      "missing_reason": "本会话 usage 为会话级口径，含监控准备、九环节日志与最终回复，未拆分纯业务调用；最终回复落盘后由监控器写 NATIVE_USAGE_SUMMARY，此前不预估"
+    },
+    "output_tokens": {
+      "value": null,
+      "source": {"path": "run.log", "locator": "待 restart1 的 NATIVE_USAGE_SUMMARY"},
+      "scope": "task_execution",
+      "missing_reason": "同上：会话级 usage 未拆分，且首个监控进程早退、两个快照不可相加"
+    }
+  },
+  "evaluation": {
+    "elapsed_seconds": {"value": null, "source": {"path": null, "locator": null}, "scope": "task_evaluation", "missing_reason": "本次仅执行，未评审"},
+    "input_tokens": {"value": null, "source": {"path": null, "locator": null}, "scope": "task_evaluation", "missing_reason": "本次仅执行，未评审"},
+    "output_tokens": {"value": null, "source": {"path": null, "locator": null}, "scope": "task_evaluation", "missing_reason": "本次仅执行，未评审"}
+  },
+  "tool_calls_recorded": {
+    "value": null,
+    "missing_reason": "宿主未提供本会话工具调用总计数；主日志 NATIVE_EVENT/TOOL_RESULT 为原生索引，未在本字段重复汇总"
+  },
+  "measurement_note": "elapsed 仅为外部标记之间（首次读题前到冻结提交），不含最终回复与监控收尾；usage 若取得为 dedicated_task_session_recorded_including_setup_logs_final_reply，不能当作纯业务 Token。预算 30 分钟／100 次工具调用，未超时。",
+  "checkpoint_status": "not_defined",
+  "checkpoint_scores": []
+}

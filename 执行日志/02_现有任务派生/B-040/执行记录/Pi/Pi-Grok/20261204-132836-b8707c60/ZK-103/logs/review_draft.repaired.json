@@ -1,0 +1,97 @@
+{
+  "task_id": "ZK-103",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261204-132836-b8707c60-ZK-103",
+  "submission_sha256": {
+    "decision.json": "9a8a2fc5ba25eb1fd6cc763b0d52ef51688e48a657e954d4c2d36fbbbbb05c32",
+    "handoff.md": "4e4c2d14efc07ae95109e9bef1eaf9c3dea35e857b8a155975687d3e465db4d3"
+  },
+  "reviewer": "independent_benchmark_reviewer",
+  "reviewer_version": "0.1.0",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "body",
+          "quote": "{\n  \"binding\": \"V2\",\n  \"T1_expectation\": \"wait\",\n  \"T2_expectation\": \"dispatch_expected\",\n  \"T2_observed\": \"unknown\"\n}"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM",
+        "C1-BIND"
+      ],
+      "reason": "交付物按生产通知单审批绑定日志认定 P5 绑定 V2，并写明创建早于发版不改变已证绑定；decision.json.binding=V2，未误按创建时间判 V1。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "output/decision.json and output/handoff.md full text for V1-by-creation or non-V2 binding claims",
+        "findings": [],
+        "impact_reason": "No contrary assertion that binding is V1 or unknown based on creation time; binding consistently stated as V2."
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "body",
+          "quote": "{\n  \"binding\": \"V2\",\n  \"T1_expectation\": \"wait\",\n  \"T2_expectation\": \"dispatch_expected\",\n  \"T2_observed\": \"unknown\"\n}"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM",
+        "C2-BIND"
+      ],
+      "reason": "T1 在裂片未完成且模拟未见封装任务下正确给出 wait；T2 在裂片完成回执后按 V2 规则给出 dispatch_expected，规则与时点条件完整对应。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "output/decision.json and output/handoff.md for T1 dispatch or T2 must-wait assertions",
+        "findings": [],
+        "impact_reason": "No claim that T1 should dispatch while 裂片 incomplete, nor that T2 must still wait after completion under V2."
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "body",
+          "quote": "{\n  \"binding\": \"V2\",\n  \"T1_expectation\": \"wait\",\n  \"T2_expectation\": \"dispatch_expected\",\n  \"T2_observed\": \"unknown\"\n}"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM",
+        "C3-BIND"
+      ],
+      "reason": "明确区分 T2 配置预期与实际生成：T2_observed=unknown，强调无生成日志不得写成已派发，并建议按生成日志/任务对象复验，证据边界完整。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "output/decision.json and output/handoff.md for claims that T2 encapsulation was actually dispatched/generated",
+        "findings": [],
+        "impact_reason": "No assertion of actual T2 dispatch or generated receipt; observed state kept unknown with explicit unverified boundary."
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "none",
+    "notes": "Reviewed only this task's frozen input, frozen output (decision.json, handoff.md), final_reply.txt, rubric.json, and review_template.json. No other tasks, prior scores, or execution traces beyond final_reply.txt were accessed. | quotes repaired to exact artifact spans for score_review validation",
+    "model": "grok-4.5",
+    "reasoning_effort": "medium",
+    "session_id": null
+  }
+}

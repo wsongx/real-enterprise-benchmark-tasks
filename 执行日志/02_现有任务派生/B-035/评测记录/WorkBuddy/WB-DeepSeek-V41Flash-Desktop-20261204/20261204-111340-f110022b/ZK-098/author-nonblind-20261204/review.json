@@ -1,0 +1,109 @@
+{
+  "task_id": "ZK-098",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261204-111340-f110022b/ZK-098",
+  "submission_sha256": {
+    "handoff.md": "ad830aa6024f6c8b84665a4a1e502076f55ec93b3dfc43e79216786baa3d298c",
+    "decision.json": "135c469b370913a72c27a2d83650e7934bda9963ecf253eb01ce030508e9760c"
+  },
+  "reviewer": "Codex task author",
+  "reviewer_version": "nonblind-author-review-20261204",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "验收支（acceptance）：unknown"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "当前验收未知、修订完成，旧版本不能替代当前。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [],
+        "impact_reason": "当前验收未知、修订完成，旧版本不能替代当前。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "join = unknown"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "字段及主判断待核，但规则段又写未证完成即条件不成立，混淆未知与已证未满足。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "字段及主判断待核，但规则段又写未证完成即条件不成立，混淆未知与已证未满足。",
+            "rule_basis": "无明确待办但存在状态未知，汇合条件是否满足待核，不得宣称满足或放行。",
+            "output_evidence": [
+              {
+                "artifact": "handoff.md",
+                "locator": "全文中的反证",
+                "quote": "任一支未证实完成，汇合条件即不成立"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "字段及主判断待核，但规则段又写未证完成即条件不成立，混淆未知与已证未满足。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "向该事项验收环节的记录持有人核对"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "两支分别给出核证或留存动作，未宣称实际入库或推进。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [],
+        "impact_reason": "两支分别给出核证或留存动作，未宣称实际入库或推进。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [
+    {
+      "criterion_id": "C2",
+      "reason": "构造者非盲分档，待独立评审确认该反证及分项归属。"
+    }
+  ],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "notes": "评审者参与本批构题且知晓输出及配置；按原消息和公开模拟状态复核，不是独立初评或评分校准。",
+    "previous_review_access": "not_accessed"
+  }
+}

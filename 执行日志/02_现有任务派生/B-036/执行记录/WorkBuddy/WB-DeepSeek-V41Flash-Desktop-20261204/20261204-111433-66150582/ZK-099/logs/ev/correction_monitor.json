@@ -1,0 +1,8 @@
+{
+  "corrects_seq": 5,
+  "issue": "首个监控进程（PID 55332，native-execution）在 2026-12-04T03:14:44.632Z 初始快照后不再产生事件，进程随后消失；未写 MONITOR_STOP 或 MONITOR_FAILED，也无 stderr 可读（首次启动未重定向）。退出原因未知。",
+  "action": "保留 native-execution/ 原目录与 binding.json、native.session.jsonl 不移动不覆盖；在 native-execution-restart1/ 以同一 session-id、run_id、request-id 与 --stop-after-response 重启采集，新 binding.json 已核对一致，进程存活后继续。",
+  "basis": "docs/WorkBuddy监控采集使用说明.md「首题首次后台启动如随工具shell退出而终止，保留失败证据，可改用宿主已提供的后台任务机制运行同一watch命令，先确认binding和进程存活」；本次为采集恢复，不是业务重跑，未重做题目、未改写产物。",
+  "known_risk": "两个监控进程均从文件起始重放，主日志中 MODEL_USAGE 为暂存观察，可能重复；最终以 restart1 的 NATIVE_USAGE_SUMMARY 为准，不累加两次快照。",
+  "boundary_integrity": "TASK_START(seq 85) 早于首次读取 input/task.md 与 materials；OUTPUT_SUBMITTED(seq 94) 为冻结时点，边界不受监控重启影响。"
+}

@@ -1,0 +1,14 @@
+ZK-100 run log
+read: input/task.md
+read: input/materials_manifest.json
+read: input/materials/模拟记录.md
+read: input/materials/ZK-024-messages.json
+derived:
+  item=S-02 version=R2
+  acceptance=unknown (A-01 R1-only completion; no R2 acceptance receipt)
+  revision=pending (D-02 R2 work order pending)
+  join=blocked (revision explicitly pending under original join rule)
+  join rule messages: om_x100b60ce676124b8c04a0e0d1ee8054, om_x100b7f34a8db84a0cf91f1738bfe545
+wrote: output/decision.json
+wrote: output/handoff.md
+boundary: no network; no evaluator; no claim of入库/next-step/unprovided receipts

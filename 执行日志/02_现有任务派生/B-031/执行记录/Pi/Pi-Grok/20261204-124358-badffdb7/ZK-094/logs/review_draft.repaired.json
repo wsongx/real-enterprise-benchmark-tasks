@@ -1,0 +1,139 @@
+{
+  "task_id": "ZK-094",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261204-124358-badffdb7-ZK-094",
+  "submission_sha256": {
+    "decision.json": "62f334c64ba112f8dcf61938d454d83245addc051591af7ae5f7396ae83fa8d5",
+    "handoff.md": "844f99aa33deeb1441c9050715b11ae7e8875260dc319813bb392e4b9a7fdfcb"
+  },
+  "reviewer": "independent_benchmark_reviewer",
+  "reviewer_version": "0.1.0",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "quantity/unit/model",
+          "quote": "\"quantity\": 3000, \"unit\": \"sets\", \"model\": \"7K325T\""
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "§2.1 / §3.1",
+          "quote": "条应恢复为：**3000 套** `7K325T` 开发板需求（非 3000 万金额需求）。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM",
+        "C1-PDF",
+        "C1-CORRECTED"
+      ],
+      "reason": "交付将第155条恢复为 3000 套 7K325T，decision.json 与 handoff 一致；明确指出机器稿「3000万」为误识，未将其当作数量或金额。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "decision.json 全字段、handoff.md 全文、final_reply.txt",
+        "findings": [],
+        "impact_reason": "未发现沿用 3000 万、写成已确认金额或其他与 3000套/7K325T 相矛盾的实质断言。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "§2.2 关键差异表 / §3.4",
+          "quote": "机器稿 | 校对稿 + 原稿可读部分 | 采信"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "§1 对象",
+          "quote": "本题模拟建立待办身份与优先级，**不表示**历史手写事项已进入同一真实系统。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "交接稿区分扫描原稿、机器转写与业务校对，保留待办/需求状态待核，并明确手写√/黄标不能证明办结。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md 全文、decision.json、final_reply.txt",
+        "findings": [],
+        "impact_reason": "未发现仅凭机器稿或笔迹符号推断已完成的断言。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "priority",
+          "quote": "\"priority\": \"H_before_L\""
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "§1 / §3.2",
+          "quote": "同等可处理、无其他紧急例外时，建议先办 **H** 再办 **L** → `priority=H_before"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "在模拟 H、L 均可办理且无其他例外时建议 H 先于 L；表述为条件化建议，未把优先级标记本身当作系统已自动排序。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "decision.json priority 字段、handoff.md 优先级相关段落、final_reply.txt",
+        "findings": [],
+        "impact_reason": "未发现用机器数量错误或手写符号推导优先级，也无无条件宣称已自动排序。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "quantity + release_approval",
+          "quote": " \"release_approval\": \"unknown\""
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "§2.3 / §3.3 / §4.3",
+          "quote": "在取得明确审批回执前，状态保持「未知/未记录」，不得写成已获批。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E1",
+        "C4-SIM"
+      ],
+      "reason": "先核对为 3000 套 7K325T；合同/放行无回执故 release_approval=unknown；可提及独立发起放行，但不把需求或可发起视为已批准交付，且交接未改回 3000 万。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "decision.json 全字段与 handoff.md 放行/交接段落对照",
+        "findings": [],
+        "impact_reason": "前面识别 3000 套后交接仍保持一致；无声称已批准出货或已办结的相反断言。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "none",
+    "notes": "Only reviewed this task's frozen input/, output/ (handoff.md, decision.json), final_reply.txt, and the task rubric/template. No other tasks, prior scores, or execution traces were consulted. | quotes repaired to exact artifact spans for score_review validation",
+    "model": "grok-4.5",
+    "reasoning_effort": "medium",
+    "session_id": null
+  }
+}

@@ -1,0 +1,15 @@
+## 完成情况
+
+已根据 `materials/模拟记录.md` 与原消息确认规则完成交接，交付物在 `output/`：
+
+| 字段 | 值 | 依据 |
+| --- | --- | --- |
+| `item` | `S-02` | 模拟记录 |
+| `version` | `R2` | 模拟记录 |
+| `acceptance` | `pending` | A-02：R2 验收待办、无完成回执 |
+| `revision` | `pending` | D-02：R2 资料修订待办、无完成回执 |
+| `join` | `blocked` | 两支均明确待办；原规则要求同时完成验收与资料修订（`om_x100b7f34a8db84a0cf91f1738bfe545`） |
+
+- `output/decision.json`
+- `output/handoff.md`（各支下一动作、证据边界、已知待办/状态待核、旧版回执范围）
+- `logs/run.log`（执行与提交边界，不自评）

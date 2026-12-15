@@ -1,0 +1,14 @@
+Completed ZK-094. Deliverables are in the output directory:
+
+**`decision.json`**
+- `quantity`: `3000`
+- `unit`: `sets`
+- `model`: `7K325T`
+- `priority`: `H_before_L`
+- `release_approval`: `unknown`
+
+**Evidence summary**
+- Proofread (`ZK-041-校对.docx` p.7 §155):「3000套 7K325T 的开发板需求」
+- Machine draft misread unit as「3000万」; scan on PDF p.7 supports the proofread
+- Simulation: H high / L normal, same handler → `H_before_L`; H has no contract/release/delivery record → `unknown`
+- Yellow/√ = todo mark only; not completion or release approval

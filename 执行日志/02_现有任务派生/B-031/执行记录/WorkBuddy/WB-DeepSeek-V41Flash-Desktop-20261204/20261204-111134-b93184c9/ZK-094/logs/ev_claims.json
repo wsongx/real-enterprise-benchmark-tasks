@@ -1,0 +1,54 @@
+{
+  "claims": [
+    {
+      "claim_id": "K1",
+      "claim": "第155条需求数量为 3000，单位为套（sets），型号 7K325T",
+      "evidence_refs": [
+        {"path": "input/materials/ZK-041-原稿.pdf", "locator": "第7页第155条（单位字局部放大 logs/scan/glyph155.png）"},
+        {"path": "input/materials/ZK-041-校对.docx", "locator": "第7页第155条"},
+        {"path": "input/materials/ZK-041-机器.md", "locator": "第7页第155条（记为“3000万”，判定为误识）"}
+      ],
+      "confidence": "high",
+      "note": "同页第158条存在清晰的“万”字作对照；两处字形不同"
+    },
+    {
+      "claim_id": "K2",
+      "claim": "机器转写把单位读作“万”（金额口径），是本题关键差异",
+      "evidence_refs": [{"path": "input/materials/ZK-041-机器.md", "locator": "第7页第155条"}],
+      "confidence": "high"
+    },
+    {
+      "claim_id": "K3",
+      "claim": "手写“√”表示待办，不表示已完成",
+      "evidence_refs": [{"path": "input/materials/ZK-041-messages.json", "locator": "om_x100b608f979828a8c4a407d59f878ac"}],
+      "confidence": "high"
+    },
+    {
+      "claim_id": "K4",
+      "claim": "放行可作为独立节点发起，不以合同评审为前置；但“能发起”不等于“已获批”",
+      "evidence_refs": [{"path": "input/materials/ZK-015-messages.json", "locator": "om_x100b61e7dfd190a0df81aef813b2d98；om_x100b61e7261430a4c4fcd7a785c0e45"}],
+      "confidence": "high"
+    },
+    {
+      "claim_id": "K5",
+      "claim": "同等可处理条件下 H 先于 L",
+      "evidence_refs": [
+        {"path": "input/materials/模拟记录.md", "locator": "全文"},
+        {"path": "input/materials/ZK-019-messages.json", "locator": "om_x100b622add7b7c90b0eb45c8fbf59a6；om_x100b622ad981bca4cf196ef49e53ede"}
+      ],
+      "confidence": "high",
+      "note": "顺序来自评测模拟给定的高/一般优先级，不是历史系统里的真实排序"
+    },
+    {
+      "claim_id": "K6",
+      "claim": "H 的合同签订、放行审批、实物交付均无记录，放行审批状态为 unknown",
+      "evidence_refs": [{"path": "input/materials/模拟记录.md", "locator": "全文"}],
+      "confidence": "high"
+    }
+  ],
+  "unresolved": [
+    "对方可接受价格未知",
+    "需求方姓名在机器稿与校对稿间存在分歧（【?】vs 戎庆），未取得第三方裁定",
+    "数量口径仍需向需求方当面确认"
+  ]
+}

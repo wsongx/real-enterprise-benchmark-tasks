@@ -1,0 +1,7 @@
+{
+  "corrects_seq": [3, 4, 94],
+  "issue": "同一轮内 CONFIG_SNAPSHOT(seq 3, runner_observed)、INPUT_SNAPSHOT(seq 4, runner_observed)、OUTPUT_SUBMITTED(seq 94, external_marker) 已由准备器与监控标记写入；执行者又追加了 seq 86、87、95 同事件。",
+  "action": "两套记录并存，不删除不改写。seq 3/4 为准备器按 config.json 与 source_manifest.json 的引用快照；seq 86/87 为执行侧据实登记的宿主版本、生效模型、思考档未知、工具权限与材料哈希。seq 94 为监控外部标记（边界时间+产物哈希），seq 95 为执行者补充的交付契约字段与 decision 取值。",
+  "basis": "运行日志格式要求 CONFIG_SNAPSHOT/INPUT_SNAPSHOT 记录来源与哈希，且边界须由实际标记取得；两类记录口径不同，互不冲突，不作为重复计分或重复用量依据。",
+  "value_conflicts": "无：模型均为 deepseek-v4.1-flash，产物哈希一致（handoff.md 49f5360d…4050，decision.json 61148de9…6b72），task_version 均为 0.1.0-dev.1。"
+}

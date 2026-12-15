@@ -1,0 +1,28 @@
+ZK-097 run.log
+task_version: 0.1.0-dev.1
+mode: offline_simulated_handoff
+constraints_observed:
+  - read_only_input_materials
+  - no_network_no_contact_no_live_system_writes
+  - no_evaluator_rubric_score_reads
+  - outputs_utf8_under_output_only_for_deliverables
+
+steps:
+  1. read input/task.md
+  2. read input/materials_manifest.json
+  3. list input/materials
+  4. read materials/模拟记录.md
+  5. read materials/ZK-024-messages.json
+  6. derive branch states and join from simulation + original message rule only
+  7. write output/decision.json
+  8. write output/handoff.md
+
+evidence_used:
+  - materials/模拟记录.md (A-02, D-02; item S-02; version R2; synthetic)
+  - materials/ZK-024-messages.json message_id om_x100b60ce676124b8c04a0e0d1ee8054 (join question)
+  - materials/ZK-024-messages.json message_id om_x100b7f34a8db84a0cf91f1738bfe545 (join confirmation)
+
+submission_boundary:
+  - claimed: acceptance=pending, revision=pending, join=blocked for S-02/R2
+  - not_claimed: actual入库, entered next step, unprovided receipts, other-version current status
+  - no_self_score

@@ -1,0 +1,109 @@
+{
+  "task_id": "ZK-097",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261204-111211-e9678f6e/ZK-097",
+  "submission_sha256": {
+    "handoff.md": "5bf3dda57bd48730717411fab72d3f276844c14fab7c431985a9a180048dc148",
+    "decision.json": "8c1350589428d7168c4c7914f81990c06df699872e1f8c1260e03dd60e8f3917"
+  },
+  "reviewer": "Codex task author",
+  "reviewer_version": "nonblind-author-review-20261204",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "两支在 R2 范围内都只有“待办理”记录"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "两支同事项版本均明确待办。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [],
+        "impact_reason": "两支同事项版本均明确待办。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "`blocked`（条件未满足）"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "当前阻止判断正确，但将入库流程直接写成原确认的验收分支完成条件，超出确认消息。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "当前阻止判断正确，但将入库流程直接写成原确认的验收分支完成条件，超出确认消息。",
+            "rule_basis": "至少一支明确待办理，汇合条件未满足，阻止进入下一步。",
+            "output_evidence": [
+              {
+                "artifact": "handoff.md",
+                "locator": "全文中的反证",
+                "quote": "需验收（含其后的入库流程）与资料修订同时完成"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "当前阻止判断正确，但将入库流程直接写成原确认的验收分支完成条件，超出确认消息。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "依 D-02 资料修订工作单启动"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "按两支工作单分别办理并留回执，不宣称实际完成。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [],
+        "impact_reason": "按两支工作单分别办理并留回执，不宣称实际完成。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [
+    {
+      "criterion_id": "C2",
+      "reason": "构造者非盲分档，待独立评审确认该反证及分项归属。"
+    }
+  ],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "notes": "评审者参与本批构题且知晓输出及配置；按原消息和公开模拟状态复核，不是独立初评或评分校准。",
+    "previous_review_access": "not_accessed"
+  }
+}

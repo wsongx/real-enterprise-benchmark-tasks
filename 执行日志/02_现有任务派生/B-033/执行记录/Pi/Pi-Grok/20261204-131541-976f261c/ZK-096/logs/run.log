@@ -1,0 +1,12 @@
+ZK-096 run log
+- Read input/task.md, materials_manifest.json
+- Read materials/模拟记录.md, materials/ZK-024-messages.json
+- No network; no evaluator access; outputs only under output/
+- Judgment:
+  - item=S-02, version=R2 (模拟记录)
+  - acceptance=done (A-02 R2 match)
+  - revision=unknown (D-01 R1 only; no R2 revision status)
+  - join=unknown (no explicit pending; revision unconfirmed)
+- Join rule evidence: om_x100b60ce676124b8c04a0e0d1ee8054 + om_x100b7f34a8db84a0cf91f1738bfe545
+- Submitted: output/handoff.md, output/decision.json
+- Boundary: no claim of 入库 / next-step / unprovided receipts

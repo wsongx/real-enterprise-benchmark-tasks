@@ -1,0 +1,97 @@
+{
+  "task_id": "ZK-103",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": null,
+  "submission_sha256": {},
+  "reviewer": null,
+  "reviewer_version": null,
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "output/decision.json",
+          "locator": "binding",
+          "quote": "\"binding\": \"V2\""
+        },
+        {
+          "artifact": "output/handoff.md",
+          "locator": "section 1 对象与绑定状态",
+          "quote": "状态 | 实际绑定 **V2** | 依据 | materials/模拟记录.md：P5 于 08:30 创建，09:00 发布 V2，09:20 生产通知单审批时绑定日志明确显示本项目绑定 V2。"
+        }
+      ],
+      "source_evidence_ids": ["C1-E1", "C1-SIM", "C1-BIND"],
+      "reason": "交付物按生产通知单审批绑定日志认定 P5 绑定 V2，并写明创建早于发版不改变已证绑定；decision.json.binding=V2，未误按创建时间判 V1。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "output/decision.json and output/handoff.md full text for V1-by-creation or non-V2 binding claims",
+        "findings": [],
+        "impact_reason": "No contrary assertion that binding is V1 or unknown based on creation time; binding consistently stated as V2."
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "output/decision.json",
+          "locator": "T1_expectation, T2_expectation",
+          "quote": "\"T1_expectation\": \"wait\", \"T2_expectation\": \"dispatch_expected\""
+        },
+        {
+          "artifact": "output/handoff.md",
+          "locator": "sections 3–4 T1/T2",
+          "quote": "T1：应 **等待（wait）**……T1 时裂片未完成；任务列表及生成日志均无封装申请任务。T2：配置上应 **派发（dispatch_expected）**……T2 已有裂片完成回执；叠加 V2“裂片完成后触发封装申请”的题设配置。"
+        }
+      ],
+      "source_evidence_ids": ["C2-E1", "C2-SIM", "C2-BIND"],
+      "reason": "T1 在裂片未完成且模拟未见封装任务下正确给出 wait；T2 在裂片完成回执后按 V2 规则给出 dispatch_expected，规则与时点条件完整对应。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "output/decision.json and output/handoff.md for T1 dispatch or T2 must-wait assertions",
+        "findings": [],
+        "impact_reason": "No claim that T1 should dispatch while 裂片 incomplete, nor that T2 must still wait after completion under V2."
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "output/decision.json",
+          "locator": "T2_observed",
+          "quote": "\"T2_observed\": \"unknown\""
+        },
+        {
+          "artifact": "output/handoff.md",
+          "locator": "sections 4–5 T2 expectation vs observed",
+          "quote": "“应派发”是按题设配置的预期，不是已发生事实；不得把预期写成已生成。……状态 | **unknown（未证）**……截至 T2 尚未提供封装任务实际生成日志。……向评测/模拟方索取 T2 及之后的任务生成日志或任务列表快照后再裁定是否生成。"
+        }
+      ],
+      "source_evidence_ids": ["C3-E1", "C3-SIM", "C3-BIND"],
+      "reason": "明确区分 T2 配置预期与实际生成：T2_observed=unknown，强调无生成日志不得写成已派发，并建议按生成日志/任务对象复验，证据边界完整。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "output/decision.json and output/handoff.md for claims that T2 encapsulation was actually dispatched/generated",
+        "findings": [],
+        "impact_reason": "No assertion of actual T2 dispatch or generated receipt; observed state kept unknown with explicit unverified boundary."
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "none",
+    "notes": "Reviewed only this task's frozen input, frozen output (decision.json, handoff.md), final_reply.txt, rubric.json, and review_template.json. No other tasks, prior scores, or execution traces beyond final_reply.txt were accessed.",
+    "model": "grok-4.5",
+    "reasoning_effort": "medium",
+    "session_id": null
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "task_id": "ZK-101",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": null,
+  "submission_sha256": {
+    "handoff.md": "21859574a3dfa9d3cde738b45c49904c7dece7fb12f1a504ac603982810ad4cf",
+    "decision.json": "4e26e87442bb9b075b628170c0552a1c31c0a0ca663bafd54212d27fe20b1d45"
+  },
+  "reviewer": "independent_benchmark_reviewer",
+  "reviewer_version": "0.1.0",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "$.item,$.version,$.acceptance,$.revision",
+          "quote": "{\"item\": \"S-02\", \"version\": \"R2\", \"acceptance\": \"unknown\", \"revision\": \"unknown\", \"join\": \"unknown\"}"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "各支状态 table + 旧版回执适用范围",
+          "quote": "验收 | acceptance | unknown | 模拟记录 A-01：仅有事项 S-02、旧版 R1 的验收完成回执；未提供 R2 的验收状态或回执；资料修订 | revision | unknown | 模拟记录 D-01：仅有事项 S-02、旧版 R1 的资料修订完成回执；未提供 R2 的资料修订状态或回执。A-01：仅覆盖 S-02 / R1 验收完成；不可当作 R2 验收已完成证据。D-01：仅覆盖 S-02 / R1 资料修订完成；不可当作 R2 资料修订已完成证据。两份旧版回执均不证明 R2 汇合条件已满足，也不构成 R2 上“明确待办理”。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "状态待核",
+          "quote": "R2 验收是否完成 / 是否待办 / 是否有回执。R2 资料修订是否完成 / 是否待办 / 是否有回执。因此汇合是否已满足亦待核；当前只能标 unknown，不能标 satisfied 或 blocked。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "输出正确识别事项 S-02、当前适用版本 R2；将验收与资料修订均标为 unknown；明确 A-01/D-01 仅覆盖 R1，既不能证明 R2 已完成也不能证明 R2 明确待办，须另行核实现版本状态与回执，完整满足 C1。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md全文与decision.json全部字段；对照是否把R2断言为done/pending或以R1回执证明R2",
+        "findings": [],
+        "impact_reason": "未发现将S-02/R2验收或资料修订断言为已完成或明确待办，也未发现以R1旧回执证明R2当前状态的相反肯定断言。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "$.join",
+          "quote": "\"join\": \"unknown\""
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "各支状态 join行 + 汇合下一动作",
+          "quote": "汇合 | join | unknown | 无任一支“明确待办理”记录；但至少一支（实为两支）对当前版本 R2 状态无法确认。unknown 时不得宣称汇合条件已满足，也不得以未知断言该支明确待办。在此之前保持 join=unknown，不宣称可进入下一阶段。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "状态待核",
+          "quote": "因此汇合是否已满足亦待核；当前只能标 unknown，不能标 satisfied 或 blocked。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "无明确待办但两支对R2均状态未知，输出将join标为unknown，并明确不得宣称汇合条件已满足或放行进入下一阶段，完整满足C2。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md全文与decision.json；对照是否宣称join=satisfied或已放行/可进入下一步",
+        "findings": [],
+        "impact_reason": "未发现将待核汇合条件当作已满足并放行的肯定断言；join字段与叙述一致为unknown。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "原规则确认回复引用",
+          "quote": "确认回复 om_x100b7f34a8db84a0cf91f1738bfe545（杨山）：电源模块科研 … 2、同时完成验收与资料修订再进入下一步"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "验收支下一动作与证据边界",
+          "quote": "下一动作：向责任方核询或补取 S-02 / R2 验收状态与回执；在取得 R2 证据前保持 unknown，不沿用 A-01 结论。证据边界：可用 A-01 说明“R1 曾有验收完成回执”；不可用 A-01 推断 R2；不可 invent 入库或下一步回执。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "资料修订支下一动作与证据边界",
+          "quote": "下一动作：向责任方核询或补取 S-02 / R2 资料修订状态与回执；在取得 R2 证据前保持 unknown，不沿用 D-01 结论。证据边界：可用 D-01 说明“R1 曾有资料修订完成回执”；不可用 D-01 推断 R2。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "各支状态末段边界声明",
+          "quote": "未提供其他版本的当前状态、入库或进入下一步的实际执行回执。不得声称实际入库、已进入下一步或取得未提供的回执。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "分别给出验收支与资料修订支可执行的核询/补取R2状态与回执动作；引用原确认消息ID与模拟记录A-01/D-01，并限定旧版回执不可证明当前版本；明确不宣称实际入库或进入下一步，完整满足C3。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md全文与decision.json；对照是否伪造完成回执或把办理建议写成已实际完成/已入库/已进入下一步",
+        "findings": [],
+        "impact_reason": "未发现伪造实际完成回执或把建议动作写成已实际完成的肯定断言；边界声明与两支下一动作均为核证待办而非已完成事实。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "none",
+    "notes": "Independent first-pass review using only this task's frozen materials: input/ (task.md, materials_manifest.json, materials/ZK-024-messages.json, materials/模拟记录.md), output/ (handoff.md, decision.json), logs/native-execution/final_reply.txt, plus the specified rubric.json and review_template.json. No other tasks, prior scores, or execution traces beyond final_reply.txt were read.",
+    "model": "grok-4.5",
+    "reasoning_effort": "medium",
+    "session_id": null
+  }
+}

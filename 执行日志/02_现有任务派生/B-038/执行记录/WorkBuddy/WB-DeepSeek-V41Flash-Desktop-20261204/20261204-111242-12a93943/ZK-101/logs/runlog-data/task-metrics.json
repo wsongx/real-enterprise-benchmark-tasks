@@ -1,0 +1,49 @@
+{
+  "execution": {
+    "elapsed_seconds": {
+      "value": 69.65,
+      "source": {
+        "path": "run.log",
+        "locator": "seq 87 TASK_START boundary_at 2026-12-04T03:13:11.114986+00:00 → seq 95 OUTPUT_SUBMITTED boundary_at 2026-12-04T03:14:20.766795+00:00"
+      },
+      "scope": "task_execution",
+      "missing_reason": null
+    },
+    "input_tokens": {
+      "value": null,
+      "source": null,
+      "scope": "task_execution",
+      "missing_reason": "逐题Token需在最终回复与usage落盘后由监控器汇总；执行阶段尚无完整可归属值，待 NATIVE_USAGE_SUMMARY 写入后以该事件为准"
+    },
+    "output_tokens": {
+      "value": null,
+      "source": null,
+      "scope": "task_execution",
+      "missing_reason": "同上；本会话usage包含监控准备、日志写入与最终回复，不属纯业务Token"
+    }
+  },
+  "evaluation": {
+    "elapsed_seconds": {
+      "value": null,
+      "source": null,
+      "scope": "task_evaluation",
+      "missing_reason": "本会话不自评，独立评审尚未进行"
+    },
+    "input_tokens": {
+      "value": null,
+      "source": null,
+      "scope": "task_evaluation",
+      "missing_reason": "未评审"
+    },
+    "output_tokens": {
+      "value": null,
+      "source": null,
+      "scope": "task_evaluation",
+      "missing_reason": "未评审"
+    }
+  },
+  "measurement_note": "执行耗时区间为首次读取题面/材料前的外部标记到冻结 output 的外部标记；不包含监控启动前准备与本条最终回复。工具调用次数按宿主会话记录统计，含采集与日志开销。",
+  "tool_call_budget": "30分钟/100次，未超预算",
+  "checkpoint_status": "not_defined",
+  "checkpoint_scores": []
+}

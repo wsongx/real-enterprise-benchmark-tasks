@@ -1,0 +1,25 @@
+ZK-093 execution log
+input: D:\project\benchmark测试\执行\Pi\Pi-Grok\20261204-124358-badffdb7\ZK-093\input
+output: D:\project\benchmark测试\执行\Pi\Pi-Grok\20261204-124358-badffdb7\ZK-093\output
+manifest_files_used:
+  - materials/模拟记录.md
+  - materials/ZK-002-messages.json
+  - materials/ZK-014-messages.json
+  - materials/ZK-014-反馈.xlsx
+  - materials/ZK-020-messages.json
+  - materials/ZK-020-生产回归.xlsx
+not_in_manifest: no video/transcript files; no network; no evaluator/rubric reads
+evidence_focus:
+  - feedback workbook sheet 待老师确认 original rows 139/140/145 (esp. 140)
+  - regression workbook R04 S-0073 / S-0073-WAREHOUSE / S-0073-OFFLINE / S-0074
+  - ZK-002 messages om_x100b6237ddd200acdde78100823fde9, om_x100b62304da7cca4cfb936293869082
+  - simulation item Q (offline path unapproved)
+decision_submitted:
+  feedback=conditional
+  vendor_inspection=unknown
+  warehouse_output=ledger_and_erp
+  offline_path=needs_decision
+deliverables:
+  - output/handoff.md
+  - output/decision.json
+boundary: offline evidence only; no real system ops; no invented execution receipts

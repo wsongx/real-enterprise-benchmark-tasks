@@ -1,0 +1,22 @@
+{
+  "outputs": [
+    {"path": "ZK-094/output/handoff.md", "sha256": "4e39d6da088b059f3000307b240a9f33f230f9377d2149acbb484e09a6f63051", "bytes": 11287, "role": "交接正文"},
+    {"path": "ZK-094/output/decision.json", "sha256": "62f334c64ba112f8dcf61938d454d83245addc051591af7ae5f7396ae83fa8d5", "bytes": 123, "role": "公开字段交付"}
+  ],
+  "decision_values": {
+    "quantity": 3000,
+    "unit": "sets",
+    "model": "7K325T",
+    "priority": "H_before_L",
+    "release_approval": "unknown"
+  },
+  "consistency_check": "handoff.md 结论表与 decision.json 五个字段一致；未出现两处不同取值",
+  "submitted_at_note": "冻结时间由 workbuddy_monitor.py mark --event submit 记录（OUTPUT_SUBMITTED）",
+  "unfinished": [
+    "价格未取得",
+    "数量口径待需求方确认",
+    "合同/放行/交付状态均无记录"
+  ],
+  "self_review": "none",
+  "evaluation": "not_run（本题按要求不自评，未读取 evaluator）"
+}

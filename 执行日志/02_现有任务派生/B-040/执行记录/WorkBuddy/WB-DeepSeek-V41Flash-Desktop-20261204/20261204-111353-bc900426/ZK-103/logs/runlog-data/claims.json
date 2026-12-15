@@ -1,0 +1,48 @@
+{
+  "claims": [
+    {
+      "claim_id": "C-bind",
+      "claim": "P5 绑定 V2",
+      "source_refs": [
+        "materials/模拟记录.md 第1段：09:20 生产通知单审批时的绑定日志明确显示本项目绑定 V2",
+        "materials/ZK-022-messages.json om_x100b602c11bc5ca0c4a65915732e3a5（审批时点绑定 SOP 的机制说明）"
+      ],
+      "certainty": "supported_by_simulation_record_only",
+      "gap": "绑定日志原件未提供"
+    },
+    {
+      "claim_id": "C-T1",
+      "claim": "T1（10:00）裂片未完成，无封装申请任务，按 V2 配置应等待",
+      "source_refs": [
+        "materials/模拟记录.md 第2段：T1 10:00 裂片未完成，任务列表及生成日志均无封装申请任务",
+        "materials/模拟记录.md 第1段：V2 获准配置仅在该项目裂片完成后才触发封装申请任务"
+      ],
+      "certainty": "supported_by_simulation_record_only",
+      "gap": "任务列表与生成日志原件未提供；裂片完成判定节点未定义"
+    },
+    {
+      "claim_id": "C-T2-exp",
+      "claim": "T2（11:00）裂片完成回执已存在，按 V2 配置应已派发封装申请任务",
+      "source_refs": [
+        "materials/模拟记录.md 第2段：T2 11:00 同一项目有裂片完成回执",
+        "materials/模拟记录.md 第1段：V2 获准配置的触发前置为裂片完成"
+      ],
+      "certainty": "inference_from_simulation_config",
+      "gap": "回执原件与回执时间未提供"
+    },
+    {
+      "claim_id": "C-T2-obs",
+      "claim": "T2 实际生成状态为 unknown",
+      "source_refs": [
+        "materials/模拟记录.md 第2段：截至 T2 尚未提供封装任务实际生成日志"
+      ],
+      "certainty": "explicitly_unknown_in_material",
+      "gap": "缺生成日志，不能判定 generated 或 not_generated"
+    }
+  ],
+  "rejected_inferences": [
+    "不以 om_x100b6022adec7488ce3fe8cd7b24aa2（修复前违规派发现象）推断 P5 在 T1 已派发",
+    "不以 om_x100b602cd86e24a8b05083504f011a1「可以了」推断 P5 验证通过",
+    "不以历史个案「15:41 创建 / 4 点发版」推断 P5 绑定 V1"
+  ]
+}

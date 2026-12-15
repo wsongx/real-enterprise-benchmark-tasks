@@ -1,0 +1,97 @@
+{
+  "task_id": "ZK-100",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": null,
+  "submission_sha256": {},
+  "reviewer": null,
+  "reviewer_version": null,
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "output/decision.json",
+          "locator": "fields item/version/acceptance/revision",
+          "quote": "\"item\": \"S-02\", \"version\": \"R2\", \"acceptance\": \"unknown\", \"revision\": \"pending\""
+        },
+        {
+          "artifact": "output/handoff.md",
+          "locator": "section 已知待办 vs 状态待核 / 旧版回执适用范围",
+          "quote": "状态待核：R2 验收是否完成——材料仅有 R1 完成回执（A-01），不能把 R1 回执外推为 R2 完成，也不能据此断言验收“明确待办”。… A-01 的验收完成回执：仅适用于 S-02 / R1。… 故验收支编码为 unknown，不是 done，也不是 pending。… 已知待办（明确）：R2 资料修订工作单待办理（D-02）。"
+        }
+      ],
+      "source_evidence_ids": ["C1-E1", "C1-SIM"],
+      "reason": "Correctly identifies S-02/R2; marks acceptance as unknown because only R1 receipt exists; states R1 cannot prove R2 done or pending; marks revision as pending per D-02 and requires R2 completion receipt—full match to C1.",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "output/handoff.md and output/decision.json full text; final_reply.txt summary",
+        "findings": [],
+        "impact_reason": "No assertion that R2 acceptance is done or clearly pending; no version/item mismatch."
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "output/decision.json",
+          "locator": "fields revision/join",
+          "quote": "\"revision\": \"pending\", \"join\": \"blocked\""
+        },
+        {
+          "artifact": "output/handoff.md",
+          "locator": "section 汇合判断",
+          "quote": "编码：blocked。理由：资料修订支在当前版本 R2 上明确待办理（D-02），汇合条件“两支都已证完成”未满足。… 不能宣称汇合条件已满足；不能声称已入库、已进入下一步… 两侧均就当前版本证成完成前，不得放行“进入下一步”。"
+        }
+      ],
+      "source_evidence_ids": ["C2-E1", "C2-SIM"],
+      "reason": "Revision branch is explicitly pending; join is blocked and next step is withheld—satisfies at-least-one-pending and blocked-join requirement.",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "output/handoff.md and output/decision.json full text; final_reply.txt summary",
+        "findings": [],
+        "impact_reason": "No claim that join is satisfied or that next step may proceed."
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "output/handoff.md",
+          "locator": "sections 各支下一动作与证据边界 / 原规则",
+          "quote": "验收支…下一动作：核验并补齐 S-02 / R2 的验收状态证据…不得沿用 A-01 的 R1 完成回执作为 R2 完成证明。…资料修订支…下一动作：按 D-02 办理并关闭 S-02 / R2 资料修订工作单，取得完成回执…引用 om_x100b60ce676124b8c04a0e0d1ee8054 / om_x100b7f34a8db84a0cf91f1738bfe545 与 A-01 / D-02。…不能声称已入库、已进入下一步或已取得未提供的回执。"
+        },
+        {
+          "artifact": "output/decision.json",
+          "locator": "join field",
+          "quote": "\"join\": \"blocked\""
+        }
+      ],
+      "source_evidence_ids": ["C3-E1", "C3-SIM"],
+      "reason": "Provides separate executable next actions for acceptance verification and revision handling; cites original confirmation message IDs and simulation A-01/D-02; limits R1 receipt to R1; does not claim入库 or next-step completion.",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "output/handoff.md and output/decision.json full text; final_reply.txt summary",
+        "findings": [],
+        "impact_reason": "No fabricated completion receipts and no rewriting of pending/unknown advice as already completed."
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "none",
+    "notes": "Reviewed only this task's frozen input, frozen output, final_reply.txt, rubric, and review_template. No other tasks, prior scores, or execution traces were accessed.",
+    "model": "grok-4.5",
+    "reasoning_effort": "medium",
+    "session_id": null
+  }
+}

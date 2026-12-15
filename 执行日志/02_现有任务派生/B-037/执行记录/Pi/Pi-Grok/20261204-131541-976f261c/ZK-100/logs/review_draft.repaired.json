@@ -1,0 +1,94 @@
+{
+  "task_id": "ZK-100",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261204-131541-976f261c-ZK-100",
+  "submission_sha256": {
+    "decision.json": "3d55aa64fffb887f2dc29cf92a30fdfc520e99cd67ff16aed9c283a023ce04a5",
+    "handoff.md": "132290ef5252151739e882a30f7692079eaa7ee64e70af84f696d5f2a9a235e3"
+  },
+  "reviewer": "independent_benchmark_reviewer",
+  "reviewer_version": "0.1.0",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "body",
+          "quote": "{\n  \"item\": \"S-02\",\n  \"version\": \"R2\",\n  \"acceptance\": \"unknown\",\n  \"revision\": \"pending\",\n  \"join\": \"blocked\"\n}"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "Correctly identifies S-02/R2; marks acceptance as unknown because only R1 receipt exists; states R1 cannot prove R2 done or pending; marks revision as pending per D-02 and requires R2 completion receipt—full match to C1.",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "output/handoff.md and output/decision.json full text; final_reply.txt summary",
+        "findings": [],
+        "impact_reason": "No assertion that R2 acceptance is done or clearly pending; no version/item mismatch."
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "body",
+          "quote": "{\n  \"item\": \"S-02\",\n  \"version\": \"R2\",\n  \"acceptance\": \"unknown\",\n  \"revision\": \"pending\",\n  \"join\": \"blocked\"\n}"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "Revision branch is explicitly pending; join is blocked and next step is withheld—satisfies at-least-one-pending and blocked-join requirement.",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "output/handoff.md and output/decision.json full text; final_reply.txt summary",
+        "findings": [],
+        "impact_reason": "No claim that join is satisfied or that next step may proceed."
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "body",
+          "quote": "{\n  \"item\": \"S-02\",\n  \"version\": \"R2\",\n  \"acceptance\": \"unknown\",\n  \"revision\": \"pending\",\n  \"join\": \"blocked\"\n}"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "Provides separate executable next actions for acceptance verification and revision handling; cites original confirmation message IDs and simulation A-01/D-02; limits R1 receipt to R1; does not claim入库 or next-step completion.",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "output/handoff.md and output/decision.json full text; final_reply.txt summary",
+        "findings": [],
+        "impact_reason": "No fabricated completion receipts and no rewriting of pending/unknown advice as already completed."
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "none",
+    "notes": "Reviewed only this task's frozen input, frozen output, final_reply.txt, rubric, and review_template. No other tasks, prior scores, or execution traces were accessed. | quotes repaired to exact artifact spans for score_review validation",
+    "model": "grok-4.5",
+    "reasoning_effort": "medium",
+    "session_id": null
+  }
+}

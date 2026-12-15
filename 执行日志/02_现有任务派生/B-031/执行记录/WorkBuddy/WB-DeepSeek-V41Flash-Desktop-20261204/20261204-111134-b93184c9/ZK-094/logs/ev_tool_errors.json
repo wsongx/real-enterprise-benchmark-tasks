@@ -1,0 +1,37 @@
+{
+  "errors": [
+    {
+      "step": "启动监控进程",
+      "tool": "PowerShell Start-Process",
+      "error": "Start-Process : 已添加项。字典中的关键字:“http_proxy”所添加的关键字:“HTTP_PROXY”",
+      "cause": "宿主环境同时存在 http_proxy/HTTP_PROXY 等大小写重复变量，Start-Process 复制环境时抛 ArgumentException",
+      "recovery": "改用 Bash 后台任务机制启动同一 watch 命令（未改变参数），并保留 run_in_background 任务 ID 作为进程存活依据",
+      "impact": "监控仍未在读题前启动，绑定与进程存活均在读题前完成核对"
+    },
+    {
+      "step": "启动监控进程（第二次尝试）",
+      "tool": "PowerShell New-Object System.Diagnostics.Process",
+      "error": "Command blocked for security: New-Object Diagnostics.Process can spawn arbitrary processes",
+      "cause": "宿主安全策略禁止该方式派生进程",
+      "recovery": "放弃该路径，改用上一条的后台任务机制",
+      "impact": "无业务影响"
+    },
+    {
+      "step": "读取业务校对稿",
+      "tool": "python -c import docx",
+      "error": "ModuleNotFoundError: No module named 'docx'（默认 3.13 环境）",
+      "cause": "默认 Python 环境未安装 python-docx",
+      "recovery": "改用 stdlib zipfile + ElementTree 解析 word/document.xml（logs/read_docx.py）",
+      "impact": "成功取得全文，未改变材料内容"
+    },
+    {
+      "step": "渲染扫描原稿",
+      "tool": "python -c import fitz",
+      "error": "NO_FITZ No module named 'fitz'（默认 3.13 环境）",
+      "cause": "默认 Python 环境无 PyMuPDF",
+      "recovery": "改用本机 Anaconda Python 3.9.7（含 fitz/PIL）执行同一渲染脚本",
+      "impact": "成功渲染第7页，未修改原件"
+    }
+  ],
+  "note": "以上均为工具可用性问题，不涉及材料缺失或业务判断。"
+}

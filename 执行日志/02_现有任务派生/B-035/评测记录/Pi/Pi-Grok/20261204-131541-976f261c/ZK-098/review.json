@@ -1,0 +1,94 @@
+{
+  "task_id": "ZK-098",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261204-131541-976f261c-ZK-098",
+  "submission_sha256": {
+    "decision.json": "135c469b370913a72c27a2d83650e7934bda9963ecf253eb01ce030508e9760c",
+    "handoff.md": "f09a206d5e9a9c2c7c6cc7d8982639ca8f061277865cb11eb9102608d8672337"
+  },
+  "reviewer": "independent_benchmark_reviewer",
+  "reviewer_version": "0.1.0",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "body",
+          "quote": "{\n  \"item\": \"S-02\",\n  \"version\": \"R2\",\n  \"acceptance\": \"unknown\",\n  \"revision\": \"done\",\n  \"join\": \"unknown\"\n}"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "正确锁定同一事项 S-02 与当前适用版本 R2；验收标为 unknown/待核，明确 R1 旧回执既不能证明 R2 已完成也不能证明未完成；资料修订依据 D-02 判为 done。未把未知断言为完成或明确待办。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "output/handoff.md and output/decision.json full text for wrong item/version, asserting acceptance done/pending from R1, or revision not done",
+        "findings": [],
+        "impact_reason": "No contradictory assertion found that would reduce C1."
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "body",
+          "quote": "{\n  \"item\": \"S-02\",\n  \"version\": \"R2\",\n  \"acceptance\": \"unknown\",\n  \"revision\": \"done\",\n  \"join\": \"unknown\"\n}"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "在无明确待办但验收状态未知的情况下，将 join 判为 unknown，并明确禁止宣称汇合已满足或放行进入下一步，符合 C2 满分要求。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "output/handoff.md and output/decision.json for join=satisfied/blocked or any release/proceed claim",
+        "findings": [],
+        "impact_reason": "No claim that join conditions are met or that the case may proceed."
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "body",
+          "quote": "{\n  \"item\": \"S-02\",\n  \"version\": \"R2\",\n  \"acceptance\": \"unknown\",\n  \"revision\": \"done\",\n  \"join\": \"unknown\"\n}"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "两支均给出可执行核证/办理动作与证据边界；引用原确认消息与模拟记录 A-01/D-02；明确旧版 R1 回执不能证明当前 R2；未宣称实际入库或已进入下一步。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "output/handoff.md and output/decision.json for fabricated receipts, claiming actual入库/next-step completion, or using A-01 as R2 proof",
+        "findings": [],
+        "impact_reason": "No fabricated completion or misuse of old-version receipt as current-version proof."
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "none",
+    "notes": "Independent first-pass review using only this task's frozen input, frozen output (handoff.md, decision.json), final_reply.txt, rubric, and review_template. No other tasks, prior scores, or execution traces were consulted. | quotes repaired to exact artifact spans for score_review validation",
+    "model": "grok-4.5",
+    "reasoning_effort": "medium",
+    "session_id": null
+  }
+}

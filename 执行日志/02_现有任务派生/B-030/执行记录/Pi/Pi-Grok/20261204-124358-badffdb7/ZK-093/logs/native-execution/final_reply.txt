@@ -1,0 +1,9 @@
+Completed ZK-093. Deliverables are under `output/`.
+
+**`decision.json`**
+- `feedback`: `conditional` — 阜新可拍照留存，58所不能回传；不得视为全体外协已完成
+- `vendor_inspection`: `unknown` — 真空包装破损/挤压是否纳入发货前检查，原表行140等 J 列仍空
+- `warehouse_output`: `ledger_and_erp` — 线上库管核台账 + ERP 出库截图（ZK-002 定义）
+- `offline_path`: `needs_decision` — 回归仍挂 `S-0073-OFFLINE`；模拟记录 Q 称直发衔接未批准，不可擅自跳过
+
+**`handoff.md`** 区分两类核验：线上库管资料 vs 外协直发实物责任，并列出待裁决项与消息/表格依据。`logs/run.log` 记录了执行边界。

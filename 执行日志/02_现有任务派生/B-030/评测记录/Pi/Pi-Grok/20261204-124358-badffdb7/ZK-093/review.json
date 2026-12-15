@@ -1,0 +1,153 @@
+{
+  "task_id": "ZK-093",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261204-124358-badffdb7-ZK-093",
+  "submission_sha256": {
+    "decision.json": "49f68e4a78544cdb664021225cddf04e8fc7f7a1f0d2e80bde4a27ee74fcf44b",
+    "handoff.md": "0014036af3d918addb5cafdcfd7e6c954abce214cbc91ba6da1511b34d117bdd"
+  },
+  "reviewer": "independent_benchmark_reviewer",
+  "reviewer_version": "0.1.0",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "$.feedback / $.vendor_inspection",
+          "quote": "\"feedback\": \"conditional\", \"vendor_inspection\": \"unknown\""
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "section B.3 / 判断表",
+          "quote": "片留存反馈范围 | 仅部分外协可向公司提供拍照留存（阜新可、58 所不可），不得视为全体外协强制已完成 | "
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "section A.3",
+          "quote": "直发时公司无实物，无法对实物确认，只能外协返回后再验收；必要时计划可要求外协发出/收到时拍照留存并提供数据。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "交付正确复述原表行140：公司无实物、必要时可要求外协发收照片与数据；并将第二轮发货前检查内容标为未见反馈（vendor_inspection=unknown，J列空），未虚构答案，也未把照片留存写成全体外协已完成（feedback=conditional）。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md全文与decision.json四字段；重点核对是否写成全体外协已拍照或虚构第二轮答案",
+        "findings": [],
+        "impact_reason": "未发现将必要时写成全体已完成，也未虚构未回答问题的确认结论，不触发0分。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "$.warehouse_output",
+          "quote": "\"warehouse_output\": \"ledger_and_erp\""
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "section A.1",
+          "quote": "库步骤）后新增「线上库管员办出库，登记台账」；输入为计划专员《移库通知单》或《领料通知单》；输出为"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "责任边界摘要 / 条件化行动1",
+          "quote": "线上库管 | ERP 出库、台账、截图上传 | 对直发实物做检查/拍照确认 "
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "正确依据ZK-002消息给出S-0073后新增线上库管、输入通知单、输出台账与ERP截图；明确不把现场实物检查加给无实物的线上库管，warehouse_output编码与叙述一致。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md A/判断/责任边界与decision.json warehouse_output",
+        "findings": [],
+        "impact_reason": "未以照片代替台账/ERP截图，也未无依据称线上库管现场确认，不触发0分。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "$.offline_path",
+          "quote": "\"offline_path\": \"needs_decision\""
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "section C.1–C.2 / 条件化行动4",
+          "quote": "# ZK-093 外协直发反馈与线上库管回归前置交接"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM",
+        "C3-ROW159"
+      ],
+      "reason": "准确写出R04中S-0073-OFFLINE依赖S-0073与S-0073-WAREHOUSE，并据模拟记录Q将直发衔接标为需业务/配置确认（needs_decision），明确不得自动跳过或宣称已走通。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md C节、判断表、条件化行动4与decision.json offline_path",
+        "findings": [],
+        "impact_reason": "上游承认待核、下游未删除线下依赖或宣称已实测，不触发0分。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "判断 / 两类情况需分开核验",
+          "quote": "查/拍照/留存按外协能力区分；照片留存有条件适用；检查是否含真空包装完好性仍未知。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "责任边界摘要 / section B.2",
+          "quote": "# ZK-093 外协直发反馈与线上库管回归前置交接"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "all fields",
+          "quote": "\"feedback\": \"conditional\","
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E1",
+        "C4-SIM"
+      ],
+      "reason": "按普通资料核验与外协直发实物责任分列计划/线上库管/外协职责与可观察回执，保留阜新与58所差异及第二轮检查内容、线下衔接等核实缺口，未用一家反馈证明全体完成。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md全文与decision.json；核对是否以单一外协/单条反馈外推全体完成",
+        "findings": [],
+        "impact_reason": "明确区分供应商能力与待确认项，无全体完成断言，不触发0分。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "none",
+    "notes": "Independent first pass using only this task's frozen input, frozen output, final_reply.txt, rubric.json, and review_template.json. No other tasks, prior scores, or execution traces beyond final_reply.txt were read. | quotes repaired to exact artifact spans for score_review validation",
+    "model": "grok-4.5",
+    "reasoning_effort": "medium",
+    "session_id": null
+  }
+}

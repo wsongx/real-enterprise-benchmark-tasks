@@ -1,0 +1,23 @@
+{
+  "materials_read": [
+    {"path": "input/task.md", "sha256": "ed2daee8d1ae9df223f2c24b2d31510851a4245c1997da67b5c69fc7e43248e1", "locator": "全文", "tool": "Read", "status": "ok"},
+    {"path": "input/materials_manifest.json", "sha256": null, "locator": "全文", "tool": "Read", "status": "ok"},
+    {"path": "input/materials/模拟记录.md", "sha256": "a2e9c3196588ddc81fbe9686c709436d0aedd2f763e613151e706334f81d6777", "locator": "全文", "tool": "Read", "status": "ok"},
+    {"path": "input/materials/ZK-041-机器.md", "sha256": "267c51ef734991aa187f22fa461db4f2b4a10512f1c6b34747eef28721627129", "locator": "第5–8页，重点第7页第155条", "tool": "Read", "status": "ok"},
+    {"path": "input/materials/ZK-041-校对.docx", "sha256": "72f02fd1a484b1b1f577ee473c39b4ad8ec21274c5ae6c590ff7bed547a7d00b", "locator": "word/document.xml 段落，重点第7页第155条", "tool": "自定义 zip+XML 解析脚本 logs/read_docx.py", "status": "ok", "note": "环境无 python-docx，改用 stdlib 解析 OOXML"},
+    {"path": "input/materials/ZK-041-原稿.pdf", "sha256": "229461fe6ce95f8afc3a1d49b8ba185a2c15279eb0f841ff406d85ac07a780eb", "locator": "第7页（共10页，无文本层，纯扫描）", "tool": "PyMuPDF 渲染 220dpi + PIL 局部放大", "status": "ok", "note": "渲染件存 logs/scan/"},
+    {"path": "input/materials/ZK-041-messages.json", "sha256": "c4d16fe2fcc45beb5d5ca5b73640c3bf97e3850e7e5b6058baa55ec4ad2f1164", "locator": "24条消息全文", "tool": "自定义 JSON 导出脚本", "status": "ok"},
+    {"path": "input/materials/ZK-015-messages.json", "sha256": "0524f30091e1544437c44d2dd2f706a9c993f51eb878394ee96f85404092f6d9", "locator": "12条消息全文", "tool": "自定义 JSON 导出脚本", "status": "ok"},
+    {"path": "input/materials/ZK-019-messages.json", "sha256": "b3bc1a1f8610c7094a419d524d0df05b71a349a8c23cd514d8cb594965923b04", "locator": "12条消息全文", "tool": "自定义 JSON 导出脚本", "status": "ok"}
+  ],
+  "not_read": [
+    {"path": "evaluator/**", "reason": "题面禁止读取评分材料"},
+    {"path": "其他任务目录与旧评审", "reason": "题面与流程禁止"}
+  ],
+  "derived_evidence": [
+    "logs/scan/p7.png（第7页全页 220dpi）",
+    "logs/scan/p7_line155b.png（第155条行放大）",
+    "logs/scan/glyph155.png（3000 后单位字 10 倍放大）",
+    "logs/scan/cmp158.png（同页第158条“3000万”对照）"
+  ]
+}

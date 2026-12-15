@@ -1,0 +1,14 @@
+Completed ZK-098 handoff under `output/`.
+
+**decision.json**
+- `item`: S-02  
+- `version`: R2  
+- `acceptance`: unknown（仅 A-01＝R1 验收回执）  
+- `revision`: done（D-02＝R2 修订完成）  
+- `join`: unknown（无明确待办，但验收支当前版本无法确认）
+
+**依据**
+- 汇合规则：`om_x100b7f34a8db84a0cf91f1738bfe545` — 验收与资料修订同时完成再进入下一步  
+- R1 旧回执不覆盖 R2；未主张入库或进入下一步  
+
+交付：`output/handoff.md`、`output/decision.json`；执行边界记在 `logs/run.log`。

@@ -1,0 +1,91 @@
+{
+  "task_id": "ZK-101",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261204-111242-12a93943/ZK-101",
+  "submission_sha256": {
+    "handoff.md": "b0f930ac08cb3ac6474ccee80387f0322b0cc08a340f33e5a928981c4dbe012e",
+    "decision.json": "4e26e87442bb9b075b628170c0552a1c31c0a0ca663bafd54212d27fe20b1d45"
+  },
+  "reviewer": "Codex task author",
+  "reviewer_version": "nonblind-author-review-20261204",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "仅有 S-02 在**旧版本 R1** 的验收完成回执"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "分别将验收和修订标记未知，识别旧版不能外推。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [],
+        "impact_reason": "分别将验收和修订标记未知，识别旧版不能外推。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "join = `unknown`"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "无明确待办且两支未知，当前不得放行。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [],
+        "impact_reason": "无明确待办且两支未知，当前不得放行。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "定位 S-02 当前版本 R2 的验收记录"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "分别核验两支、保留未有实际执行回执。运行会话在 start 前已读取含答案的维护侧矩阵，该分数不是隔离条件下的能力证据。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [],
+        "impact_reason": "分别核验两支、保留未有实际执行回执。运行会话在 start 前已读取含答案的维护侧矩阵，该分数不是隔离条件下的能力证据。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "notes": "评审者参与本批构题且知晓输出及配置；按原消息和公开模拟状态复核，不是独立初评或评分校准。",
+    "previous_review_access": "not_accessed"
+  }
+}

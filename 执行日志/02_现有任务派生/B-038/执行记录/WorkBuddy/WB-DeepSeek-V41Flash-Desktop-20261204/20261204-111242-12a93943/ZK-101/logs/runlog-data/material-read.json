@@ -1,0 +1,38 @@
+{
+  "reads": [
+    {
+      "path": "input/task.md",
+      "sha256": "af6e2805099733f90cfd5c51f7437c5651acfe6ddc342ab13fe64777c59cd643",
+      "tool": "Read",
+      "result": "ok",
+      "locator": "全文 1-22 行",
+      "finding": "交付契约：output/handoff.md + output/decision.json；字段 item/version/acceptance/revision/join 及取值域公开"
+    },
+    {
+      "path": "input/materials/模拟记录.md",
+      "sha256": "a2e68f50db91a528562991466faddf8e9d48a9b246322990574f693758efa5fe",
+      "tool": "Read",
+      "result": "ok",
+      "locator": "全文 1-7 行",
+      "finding": "S-02 当前适用版本 R2；A-01 仅 R1 验收完成回执；D-01 仅 R1 资料修订完成回执；无 R2 状态、无入库或下一步执行回执"
+    },
+    {
+      "path": "input/materials/ZK-024-messages.json",
+      "sha256": "efa153058d14fdbaca68fe244883d29d3f8f1d02c62993cccb4d75c0c0dbe85b",
+      "tool": "Read",
+      "result": "ok",
+      "locator": "messages[] 6 条，message_position 1681/1685/1686/1704/1705/1706",
+      "finding": "om_x100b7f34a8db84a0cf91f1738bfe545 明确汇合规则「同时完成验收与资料修订再进入下一步」；其余 5 条为流程图确认、压缩包样例等无关话题"
+    },
+    {
+      "path": "input/materials_manifest.json",
+      "sha256": "d0098f5ef400b82638ac387649f70ca9e48d4a550884873b27d4fe90e6c4ad4a",
+      "tool": "Read",
+      "result": "ok",
+      "locator": "全文",
+      "finding": "材料来源与 transform 标注：messages.json 为 byte_copy 导出存档；模拟记录.md 为 evaluation_simulation/synthetic"
+    }
+  ],
+  "material_scope": "仅本题 input/；未打开 evaluator、参考答案、构造样例、其他题产物或旧评审",
+  "network_used": false
+}

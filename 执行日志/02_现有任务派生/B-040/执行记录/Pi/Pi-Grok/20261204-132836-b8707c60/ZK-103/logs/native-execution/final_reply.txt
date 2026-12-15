@@ -1,0 +1,12 @@
+Completed ZK-103. Deliverables are in the output directory:
+
+**`decision.json`**
+- `binding`: `V2` — P5 binding log at 09:20 production-notice approval
+- `T1_expectation`: `wait` — V2 requires 裂片 complete; T1 not complete
+- `T2_expectation`: `dispatch_expected` — T2 has 裂片 completion receipt under V2 rules
+- `T2_observed`: `unknown` — no encapsulation task generation log provided as of T2
+
+**`handoff.md`**
+- Checklist covering binding, V2 serial rule, T1/T2 expectation vs observation, unproven boundaries
+- Evidence from `模拟记录.md` and message IDs in `ZK-022-messages.json`
+- Structured fields aligned with the prose

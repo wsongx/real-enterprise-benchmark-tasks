@@ -1,0 +1,17 @@
+Completed ZK-102 handoff from `materials/模拟记录.md` (I-02) and confirmed ZK-021 rules in the message archive.
+
+**Outputs**
+- `output/decision.json`
+- `output/handoff.md`
+- `logs/run.log`
+
+**Fields**
+| Field | Value | Basis |
+| --- | --- | --- |
+| L1 | `ready` | 甲 + “型号与数量” complete |
+| L2 | `missing_content` | 甲 selected, content empty |
+| optional | `not_selected` | optional post unused |
+| dispatch | `not_evidenced` | no dispatch receipt |
+| acceptance | `not_evidenced` | no completion receipt; L2 still blocks closing required work |
+
+Evidence locators used: `materials/模拟记录.md`; messages `om_x100b601c822110a8de93e9ea3f8cb34`, `om_x100b601ca8f568a0b074a3a58e77cf9`, `om_x100b601ca5c500accf45b5cfe52298b`. No assumed submit/dispatch/completion.

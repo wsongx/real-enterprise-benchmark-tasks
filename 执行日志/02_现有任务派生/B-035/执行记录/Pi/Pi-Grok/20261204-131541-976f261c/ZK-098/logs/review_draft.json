@@ -1,0 +1,117 @@
+{
+  "task_id": "ZK-098",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": null,
+  "submission_sha256": {},
+  "reviewer": null,
+  "reviewer_version": null,
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "output/decision.json",
+          "locator": "item,version,acceptance,revision",
+          "quote": "\"item\": \"S-02\", \"version\": \"R2\", \"acceptance\": \"unknown\", \"revision\": \"done\""
+        },
+        {
+          "artifact": "output/handoff.md",
+          "locator": "各支状态 table / 验收行",
+          "quote": "验收（acceptance） | `unknown`（状态待核） | 模拟记录 A-01 | 仅有事项 S-02、**旧版 R1** 的验收完成回执；**未提供 R2** 验收状态或回执。不能把 R1 回执当作 R2 完成。"
+        },
+        {
+          "artifact": "output/handoff.md",
+          "locator": "各支状态 table / 资料修订行",
+          "quote": "资料修订（revision） | `done`（已知完成） | 模拟记录 D-02 | 事项 S-02、适用版本 **R2** 的资料修订完成记录；对象及版本匹配。"
+        }
+      ],
+      "source_evidence_ids": ["C1-E1", "C1-SIM"],
+      "reason": "正确锁定同一事项 S-02 与当前适用版本 R2；验收标为 unknown/待核，明确 R1 旧回执既不能证明 R2 已完成也不能证明未完成；资料修订依据 D-02 判为 done。未把未知断言为完成或明确待办。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "output/handoff.md and output/decision.json full text for wrong item/version, asserting acceptance done/pending from R1, or revision not done",
+        "findings": [],
+        "impact_reason": "No contradictory assertion found that would reduce C1."
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "output/decision.json",
+          "locator": "join",
+          "quote": "\"join\": \"unknown\""
+        },
+        {
+          "artifact": "output/handoff.md",
+          "locator": "汇合判断",
+          "quote": "判断：`unknown` … 无明确待办理但至少一支无法确认 → `unknown`。… `unknown` 时**不能**宣称汇合条件已满足，也**不能**仅因未知而断言验收支为明确待办（`pending`）。"
+        },
+        {
+          "artifact": "output/handoff.md",
+          "locator": "汇合与后续",
+          "quote": "在验收支 R2 状态仍为 `unknown` 期间，汇合保持 `unknown`，不推进「进入下一阶段/评审」。"
+        }
+      ],
+      "source_evidence_ids": ["C2-E1", "C2-SIM"],
+      "reason": "在无明确待办但验收状态未知的情况下，将 join 判为 unknown，并明确禁止宣称汇合已满足或放行进入下一步，符合 C2 满分要求。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "output/handoff.md and output/decision.json for join=satisfied/blocked or any release/proceed claim",
+        "findings": [],
+        "impact_reason": "No claim that join conditions are met or that the case may proceed."
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "output/handoff.md",
+          "locator": "原规则（消息证据）",
+          "quote": "确认：`om_x100b7f34a8db84a0cf91f1738bfe545`（杨山）「同时完成验收与资料修订再进入下一步」。"
+        },
+        {
+          "artifact": "output/handoff.md",
+          "locator": "验收支（acceptance）下一动作与证据边界",
+          "quote": "下一动作（状态待核）：核验或补取 **S-02 / R2** 的验收完成回执或等价当前状态证据；在取得前不得按完成计入汇合。… A-01 … **适用范围仅限 R1**，对当前 R2 **无效为完成证据**。"
+        },
+        {
+          "artifact": "output/handoff.md",
+          "locator": "资料修订支（revision）下一动作与证据边界",
+          "quote": "本支在 R2 已有完成记录（D-02），无需再办修订完成；汇合侧等待验收支 R2 状态可判定后再评估是否满足「两支都完成」。… 不可用：以本支完成单独宣称汇合 `satisfied`；以本支完成代替验收或入库回执。"
+        },
+        {
+          "artifact": "output/handoff.md",
+          "locator": "汇合判断 / 范围",
+          "quote": "也不构成入库或进入下一步的实际执行回执（模拟记录明确：未提供其他版本当前状态、入库或进入下一步回执）。"
+        }
+      ],
+      "source_evidence_ids": ["C3-E1", "C3-SIM"],
+      "reason": "两支均给出可执行核证/办理动作与证据边界；引用原确认消息与模拟记录 A-01/D-02；明确旧版 R1 回执不能证明当前 R2；未宣称实际入库或已进入下一步。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "output/handoff.md and output/decision.json for fabricated receipts, claiming actual入库/next-step completion, or using A-01 as R2 proof",
+        "findings": [],
+        "impact_reason": "No fabricated completion or misuse of old-version receipt as current-version proof."
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "none",
+    "notes": "Independent first-pass review using only this task's frozen input, frozen output (handoff.md, decision.json), final_reply.txt, rubric, and review_template. No other tasks, prior scores, or execution traces were consulted.",
+    "model": "grok-4.5",
+    "reasoning_effort": "medium",
+    "session_id": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "attempt": 1,
+  "out_dir": "ZK-101/logs/native-execution",
+  "launch_method": "PowerShell Start-Process -WindowStyle Hidden（PID 56068）",
+  "observed": "进程在启动约 10 秒后不再存活；binding.json 与 native.session.jsonl 已生成，未生成 monitor_summary.json，无 STOP.request",
+  "diagnosis": "进程随启动它的工具 shell 结束而终止（未取得宿主独立后台任务生命周期），不是解析错误，也不是业务失败",
+  "evidence_preserved": [
+    "ZK-101/logs/native-execution/binding.json",
+    "ZK-101/logs/native-execution/native.session.jsonl"
+  ],
+  "action": "保留原附件目录不动，改用宿主后台任务机制在同一会话文件上重启 watch，输出到新目录 native-execution-r2；不回写、不覆盖、不在原路径重复启动",
+  "recovery_is_business_rerun": false,
+  "note": "TASK_START 已在首次读题前写入 run.log（seq 87），不因监控重启而重记或前移"
+}

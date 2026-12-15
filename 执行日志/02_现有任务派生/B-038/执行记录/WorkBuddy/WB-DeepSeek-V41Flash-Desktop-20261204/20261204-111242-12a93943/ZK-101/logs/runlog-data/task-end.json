@@ -1,0 +1,29 @@
+{
+  "outcome": "delivered",
+  "artifacts": [
+    {
+      "path": "ZK-101/output/handoff.md",
+      "sha256": "b0f930ac08cb3ac6474ccee80387f0322b0cc08a340f33e5a928981c4dbe012e",
+      "bytes": 4724
+    },
+    {
+      "path": "ZK-101/output/decision.json",
+      "sha256": "4e26e87442bb9b075b628170c0552a1c31c0a0ca663bafd54212d27fe20b1d45",
+      "bytes": 113
+    }
+  ],
+  "decision_fields": {
+    "item": "S-02",
+    "version": "R2",
+    "acceptance": "unknown",
+    "revision": "unknown",
+    "join": "unknown"
+  },
+  "schema_self_check": "字段集合与取值域按 task.md 交付契约核对通过（本地脚本，仅结构检查，不构成业务评分）",
+  "unfinished": [
+    "独立评审未进行（本会话不自评）",
+    "逐题Token汇总待监控器 NATIVE_USAGE_SUMMARY 落盘"
+  ],
+  "self_review": false,
+  "note": "本事件为执行侧收尾登记；评分由独立 Judge 在独立上下文完成并汇入同一 run.log"
+}
