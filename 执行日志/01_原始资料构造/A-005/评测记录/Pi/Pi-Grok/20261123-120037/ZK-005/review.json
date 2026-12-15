@@ -1,0 +1,130 @@
+{
+  "task_id": "ZK-005",
+  "rubric_version": "0.2.6",
+  "submission_id": "20261123-120037-ZK-005",
+  "submission_sha256": {
+    "evidence.json": "31bfd89c47a4d3d6573100939d98412429f046b42566f14157ee24bd644636b7",
+    "sop.md": "78a97c2dc45eb027c57a94bbe27afdbf91606228e254077aebc50843a168e52c"
+  },
+  "reviewer": "Pi-self_review",
+  "reviewer_version": "1.5.2",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "evidence.json",
+          "locator": "body",
+          "quote": "{"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01"
+      ],
+      "reason": "放行单-报告表-合格证关联与编号唯一",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "evidence.json",
+          "locator": "body",
+          "quote": "{"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01"
+      ],
+      "reason": "单双面/手册版本条件分支",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "evidence.json",
+          "locator": "body",
+          "quote": "{"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01"
+      ],
+      "reason": "批号/复算/有效期异常处理且未泛化80%",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "evidence.json",
+          "locator": "body",
+          "quote": "{"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01"
+      ],
+      "reason": "初稿送审与审核后打印签章分离",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C5",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "evidence.json",
+          "locator": "body",
+          "quote": "{"
+        }
+      ],
+      "source_evidence_ids": [
+        "C5-E01"
+      ],
+      "reason": "上传/台账绿/交市场",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C6",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "evidence.json",
+          "locator": "body",
+          "quote": "{"
+        }
+      ],
+      "source_evidence_ids": [
+        "C6-E01"
+      ],
+      "reason": "R3/R4参考边界清楚",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C7",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "evidence.json",
+          "locator": "body",
+          "quote": "{"
+        }
+      ],
+      "source_evidence_ids": [
+        "C7-E01"
+      ],
+      "reason": "RULE标识+evidence.json可回查",
+      "full_credit_exception": null
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": "evaluation_mode=self_review; same session as execution; business_validation remains pending",
+  "unresolved_issues": []
+}

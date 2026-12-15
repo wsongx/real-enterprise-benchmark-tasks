@@ -1,0 +1,25 @@
+{
+  "config": "Codex",
+  "task": "ZK-005",
+  "recheck_of": "review.json",
+  "recheck_file": "recheck.json",
+  "initial_summary_sha256": "cec4b56fd6c3d28b1f4703bc4ac32f89b164739bf27ef79254a33699b4ebee28",
+  "recheck_summary_sha256": "3d0ad446f384007e1c1c27833e9f86dc3b6536a6894b738b039bd9bc4d059c86",
+  "initial_review_sha256": "459340d2f9c5594b12788a3c2fb4617b29880039a23178891e4172a8abd734d0",
+  "recheck_review_sha256": "6c0c9ddfd3eed7fbd957fb2bec3549ec382d68dbe1accfc5681f8d995501924b",
+  "changed_criteria": [
+    {
+      "criterion_id": "C7",
+      "from": 1,
+      "to": 0.5
+    }
+  ],
+  "basis": {
+    "C7": "复核依据为 rubric C7 的 required_elements「重要字段保留原含义与所属工序」与 0.5 档原文；对照画面回查：报告表头「检验环境 温度 24℃~26℃ / 相对湿度 33%RH~38%RH」与「检验项目 1 常温 T=25℃ / 2 高温 T=85℃ / 3 低温 T=-40℃」为两级不同字段。"
+  },
+  "rule": "初评记录保持原样不覆盖；复核仅针对经 rubric 原文核对后确认判断有误的判据。旧分不是目标值，改判理由引用 rubric 原文与产物/材料原文。",
+  "initial_partial_credit": 1.0,
+  "recheck_partial_credit": 0.9285714285714286,
+  "initial_strict_completion": 1,
+  "recheck_strict_completion": 0
+}

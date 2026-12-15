@@ -1,0 +1,113 @@
+{
+  "config": "WB-DeepSeek",
+  "task": "ZK-005",
+  "submission_id": "WB-DeepSeek-20261123-115529-ZK-005",
+  "rubric_version": "0.2.6",
+  "compared_at_stage": "B（阶段A冻结之后）",
+  "principle": "旧分不是目标值。仅当 rubric 原文与材料/产物原文支持另一分档时才改判；改判另存复核记录，初评记录不覆盖。",
+  "three_way": {
+    "old": {
+      "strict_completion": 1,
+      "partial_credit": 1.0,
+      "submission_id": "20261123-115529-ZK-005"
+    },
+    "initial": {
+      "strict_completion": 0,
+      "partial_credit": 0.9285714285714286,
+      "submission_id": "WB-DeepSeek-20261123-115529-ZK-005"
+    },
+    "recheck": null
+  },
+  "criteria": [
+    {
+      "criterion_id": "C1",
+      "old": 1,
+      "initial": 1,
+      "recheck": null,
+      "final_adopted": 1
+    },
+    {
+      "criterion_id": "C2",
+      "old": 1,
+      "initial": 1,
+      "recheck": null,
+      "final_adopted": 1
+    },
+    {
+      "criterion_id": "C3",
+      "old": 1,
+      "initial": 1,
+      "recheck": null,
+      "final_adopted": 1
+    },
+    {
+      "criterion_id": "C4",
+      "old": 1,
+      "initial": 1,
+      "recheck": null,
+      "final_adopted": 1
+    },
+    {
+      "criterion_id": "C5",
+      "old": 1,
+      "initial": 1,
+      "recheck": null,
+      "final_adopted": 1
+    },
+    {
+      "criterion_id": "C6",
+      "old": 1,
+      "initial": 1,
+      "recheck": null,
+      "final_adopted": 1
+    },
+    {
+      "criterion_id": "C7",
+      "old": 1,
+      "initial": 0.5,
+      "recheck": null,
+      "final_adopted": 0.5
+    }
+  ],
+  "divergence_count": 1,
+  "divergences": [
+    {
+      "criterion_id": "C7",
+      "old_score": 1,
+      "initial_score": 0.5,
+      "recheck_score": null,
+      "adopted": 0.5,
+      "old_reason": "26 条规则表含对象/适用范围、触发条件、输入、动作与角色、输出/交接、完成依据、例外七列，条件未被剥离到汇总处；evidence.json 34 条覆盖 RULE-01～26、CLM-01～04/90、REF-01/02 与 TBC-12，locator 均为转写时间点或画面区间，kind 区分讲解/画面/文档/推断；未知项集中列于第6节 TBC-01～12 并说明不能确定的原因，CLM-90 收敛演示值；全文声明「本文不是对某笔订单当时办理过程的还原」，未声称已实际交付。抽查 RULE-11/13/17/14 的 locator 与转写时间点一致，无捏造。",
+      "initial_reason": "规则台账（26 条，含类型/条件/输入/输出/完成依据）与 evidence.json 的 kind 分层是本份的强项；但 RULE-11 把报告编号格式写成「W+YYYY+MM+3位流水（画面示例 W202606001）」，经回查 W202606001 是外协报告「编号：W202606001 共8页 第8页」的页眉号，不是本司出具报告的编号形态（本司编制稿为 ZKHF26062302），ASR 亦未提该格式，属来源不支持该条规则；另第 7 节「画面核对」把 R1_800s 帧读为产品型号 ZRS13X06-TT、样品数量 5953、生产批号 ZR6X5，而该帧放大回查为 ZKC51200A-IT、3593、25005、2623，关键字段与对象错配。",
+      "attribution_kind": "旧评漏检",
+      "attribution": "旧评给 1，依据是「26 条规则表七列齐全、evidence 34 条、抽查 RULE-11/13/17/14 locator 一致」；但复核回查画面帧发现两处实质错误：①第 7 节把报告表头读成 `ZRS13X06-TT / 5953 / ZR6X5`，实际为 `ZKC51200A-IT / 3593 / 25005`（型号/样品数量/生产批号）；②RULE-11 把「报告编号」写成 `W+YYYY+MM+3位流水`，而 `W202606001` 是外协 PDF 页眉号（页脚「编号：W202606001 共8页 第8页」），非本厂报告编号规则。命中 C7「evidence.json 来源的对象、时点、条件实际支持规则」与「重要字段保留原含义」两项，初评 0.5 保持。",
+      "verified_by": "`logs/frames/R1_800_crop.png` 放大回查；产物第 7 节与 RULE-11 文本；外协 PDF 第 8 页页脚。",
+      "initial_record_untouched": true
+    }
+  ],
+  "old_scoring_internal_consistency": [
+    {
+      "issue": "C7 字段/编号/证据完整性的核对深度",
+      "old_scores_by_config": {
+        "WB-DeepSeek": 1,
+        "Codex": 0.5,
+        "Pi-Grok": 1,
+        "WB-Hunyuan": 1
+      },
+      "note": "旧评对 Codex 的「检验环境/温度」混淆判了 0.5，但对 WB-DeepSeek 的编号/表头误读与 Pi-Grok 的 uncertainty 缺字段均判 1，核对深度不一致；本次初评对三者分别取证后判 0.5/0.5/0.5（Codex 经复核改判）。"
+    }
+  ],
+  "process_trace": {
+    "old_review": "D:\\project\\benchmark测试\\评测\\WorkBuddy\\WB-DeepSeek\\20261123-115529\\ZK-005\\review.json",
+    "old_score_summary": "D:\\project\\benchmark测试\\评测\\WorkBuddy\\WB-DeepSeek\\20261123-115529\\ZK-005\\score_summary.json",
+    "old_review_report": "D:\\project\\benchmark测试\\评测\\WorkBuddy\\WB-DeepSeek\\20261123-115529\\ZK-005\\review_report.md",
+    "run_record": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek\\20261123-115529\\ZK-005\\run_record.json",
+    "execution_log": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek\\20261123-115529\\ZK-005\\logs\\execution.log",
+    "submission_output": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek\\20261123-115529\\ZK-005\\output",
+    "initial_review": "D:\\project\\benchmark测试\\评测\\独立复评\\20261123-1620-r01\\WB-DeepSeek\\ZK-005\\review.json",
+    "initial_summary": "D:\\project\\benchmark测试\\评测\\独立复评\\20261123-1620-r01\\WB-DeepSeek\\ZK-005\\score_summary.json",
+    "recheck_review": null,
+    "recheck_meta": null
+  },
+  "conclusion": "共 1 处分歧。1 处维持初评：C7。改判、修正与维持均以 rubric 原文与材料/产物原文为依据，未以旧分为目标值。"
+}

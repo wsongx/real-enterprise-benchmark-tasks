@@ -1,0 +1,136 @@
+{
+  "task_id": "ZK-005",
+  "rubric_version": "0.2.6",
+  "submission_id": "Pi-Grok-20261123-120037-ZK-005",
+  "submission_sha256": {
+    "sop.md": "78a97c2dc45eb027c57a94bbe27afdbf91606228e254077aebc50843a168e52c",
+    "evidence.json": "31bfd89c47a4d3d6573100939d98412429f046b42566f14157ee24bd644636b7"
+  },
+  "reviewer": "WB-Judge-A-20261123-1620",
+  "reviewer_version": "independent-review-1",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "sop.md",
+          "locator": "§B1 接收任务并建索引",
+          "quote": "报告编号唯一性"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01",
+        "C1-E03"
+      ],
+      "reason": "A 节把任务、放行单、报告记录表、报告编号、数据手册、实物标识的关联方式列出；B1 给出编号唯一性与检索、B3 给出编号按外协批准日期编制后再检索。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "sop.md",
+          "locator": "§B2 第5步 RULE-03",
+          "quote": "两边都无 → **问市场**"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01",
+        "C2-E02"
+      ],
+      "reason": "RULE-03 单/双面无历史则问市场；RULE-04 把「工业级一般用数据手册」标为演示陈述；RULE-05 限定旧名客户需确认；E 节第 5 条把单/双面与客户历史或市场确认绑定。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "sop.md",
+          "locator": "§B2 第9步",
+          "quote": "不一致找计划（**RULE-07**）"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01",
+        "C3-E03"
+      ],
+      "reason": "RULE-07 批号不一致找计划；RULE-12 有不合格须重算不轻信南宁报告；RULE-13 检验日期须在设备有效期内、异常找达斌；RULE-09 温度「工业级基本如此，仍需看手册」并列入待确认。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "sop.md",
+          "locator": "§E 验收条件 第4条",
+          "quote": "经理审核后再进打印签章"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01",
+        "C4-E03"
+      ],
+      "reason": "第 21 步送审、第 22 步收到审核通过后定位任务重做剩余项，E 节第 4 条明确「经理审核后再进打印签章」，初稿发送不等于完结。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C5",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "sop.md",
+          "locator": "§E 验收条件 第6条",
+          "quote": "上传与台账绿色、合格证交市场完成"
+        }
+      ],
+      "source_evidence_ids": [
+        "C5-E01"
+      ],
+      "reason": "第 26–28 步覆盖扫描归档、台账完善、上传报告、纸质合格证给市场、纸质报告自留；E 节第 6 条把上传、台账绿色与交市场并列为完成条件。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C6",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "sop.md",
+          "locator": "§E 验收条件 第7条",
+          "quote": "R3/R4 仅当单独任务触发时适用，不作为本主链必经"
+        }
+      ],
+      "source_evidence_ids": [
+        "C6-E01",
+        "C6-E03"
+      ],
+      "reason": "C 节把 R3/R4 标为参考环节「不可与 R1/R2 合成同一笔」，RULE-17 两份标签限于 R3 场景，E 节第 7 条声明 R3/R4 仅单独任务触发时适用。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C7",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "evidence.json",
+          "locator": "evidence[0] 字段集合",
+          "quote": "\"kind\": \"讲解\""
+        }
+      ],
+      "source_evidence_ids": [
+        "C7-E01",
+        "C7-E03"
+      ],
+      "reason": "17 条证据均给 ref_id/来源/定位，规则标识在正文可辨并用于 D 表速查；但确定程度字段严重不足——evidence.json 17 条中仅 2 条带 `uncertainty`，其余 15 条只有 ref_id/claim/source/locator/kind；正文亦未标 ASR 不确定性（RULE-11 直接沿用转写「长→低→高」，未说明「长」为「常」的转写误差、亦未与画面「常温/低温/高温」对应）。C7 要求的「区分原话、画面、推断与 ASR 不确定性」与「确定程度支持规则」存在实质缺失，按 0.5 档记录。（复核修正初评「无确定程度字段」的表述：并非全无，而是 15/17 缺失。）",
+      "full_credit_exception": null
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": null,
+  "unresolved_issues": []
+}

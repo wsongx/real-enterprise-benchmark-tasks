@@ -1,0 +1,164 @@
+{
+  "evidence": [
+    {
+      "ref_id": "CLM-STATUS",
+      "claim": "采购入库单已审核，但实物批次映射、获批处置及任务办结记录未同时闭合，因此在可见范围内不能认定整项事项办结。",
+      "source": "VID-001 / materials/episode-000-190.mp4",
+      "locator": "00:00:03-00:03:10；前段讲解已审核，中段提出实物冲突，02:30后沟通无可见答复，03:09任务办理页未展示完整办结字段",
+      "kind": "推断",
+      "uncertainty": "仅判断0-190秒材料所能证明的状态，不推断录制后的结果。"
+    },
+    {
+      "ref_id": "FACT-SYSTEM",
+      "claim": "采购入库单CGRK20250900029显示已审核，日期2025/9/12，三行实收数量27、52、450，合计529，批号栏均为25001。",
+      "source": "IMG-090 / materials/frame-090.png",
+      "locator": "上半部采购入库单：左上单据状态/编号/日期；明细表三行及底部合计",
+      "kind": "画面"
+    },
+    {
+      "ref_id": "FACT-SYSTEM",
+      "claim": "讲解称按三行数据下推ERP并审核，正常流程下一步原拟截图上传。",
+      "source": "ASR-001 / materials/transcript-visible.txt",
+      "locator": "Speaker 1 00:00:03.310-00:01:01.230",
+      "kind": "讲解",
+      "uncertainty": "讲解中的“ERP是5127”未由画面独立确认其字段含义。"
+    },
+    {
+      "ref_id": "FACT-BATCH",
+      "claim": "同屏下部表格显示三条仓位记录3246、3247、3248，外部生产批号均为25001，内部/自定义生产批号出现CGGN20250310和CGGN20250721。",
+      "source": "IMG-090 / materials/frame-090.png",
+      "locator": "下半部“出入库明细”表格，仓位号、生产批号（外部）及生产批（自定义）列，三条可见行",
+      "kind": "画面"
+    },
+    {
+      "ref_id": "FACT-BATCH",
+      "claim": "讲解称27与52在同一个盘中，而计划因生产批号0310和0721不同要求分开，现场无法据此分仓。",
+      "source": "ASR-001 / materials/transcript-visible.txt",
+      "locator": "Speaker 1 00:01:01.230-00:02:32附近；从“27只和52只它都在同一个盘里边”至“没有办法给他分仓来入”",
+      "kind": "讲解"
+    },
+    {
+      "ref_id": "FACT-BATCH",
+      "claim": "实物标签只呈现外部批次25001和总数量529，未呈现能把剩余实物分别映射到两个内部生产批的独立标识。",
+      "source": "IMG-090 / materials/frame-090.png",
+      "locator": "右侧标签照片：批次号、数量字段；与左下内部生产批字段对照",
+      "kind": "推断",
+      "uncertainty": "画面未覆盖所有可能存在的包装或后台记录，因此表述为现有材料不足。"
+    },
+    {
+      "ref_id": "FACT-PHYSICAL",
+      "claim": "画面中的实物标签照片显示型号ZKC24C64D-SSHM-AT、批次号25001、数量529、日期2025/9/9及三温ATE合格相关备注。",
+      "source": "IMG-090 / materials/frame-090.png",
+      "locator": "右侧图片查看器中的物料标识标签",
+      "kind": "画面"
+    },
+    {
+      "ref_id": "FACT-PHYSICAL",
+      "claim": "标签总数量529与系统三行27+52+450的合计一致，但这种总量一致不能证明当前余额或内部生产批的逐组对应。",
+      "source": "IMG-090 / materials/frame-090.png",
+      "locator": "右侧标签数量529；左上三行实收数量及合计529；左下内部生产批列",
+      "kind": "推断"
+    },
+    {
+      "ref_id": "FACT-MARKET",
+      "claim": "讲解称529只中450只已由市场拿走，剩余27与52在同一盘。",
+      "source": "ASR-001 / materials/transcript-visible.txt",
+      "locator": "Speaker 1 00:01:01.230段，自“这批产品一共是”至“实际实物只有这一个盘”",
+      "kind": "讲解",
+      "uncertainty": "未附市场交接/出库凭证或当前盘点，不能作为已核实当前余额。"
+    },
+    {
+      "ref_id": "FACT-MARKET",
+      "claim": "若接受讲解前提，529-450=79且27+52=79仅构成算术一致，不足以证明实物当前确为79只。",
+      "source": "ASR-001 / materials/transcript-visible.txt",
+      "locator": "Speaker 1 00:01:01.230段中的529、450、27、52数量陈述",
+      "kind": "推断"
+    },
+    {
+      "ref_id": "FACT-COMMS",
+      "claim": "计划库房沟通群中可见发给邱玉巧的消息，说明实际产品在一条编带里，没法区分两个仓存放。",
+      "source": "VID-001 / materials/episode-000-190.mp4",
+      "locator": "约00:02:30-00:02:45，画面中央“计划库房沟通群”聊天窗口、蓝色发出消息",
+      "kind": "画面"
+    },
+    {
+      "ref_id": "FACT-COMMS",
+      "claim": "截至190秒，可见聊天窗口中没有显示对该问题的回复、批准或处置结论。",
+      "source": "VID-001 / materials/episode-000-190.mp4",
+      "locator": "约00:02:30-00:03:10，从发出问题消息至切换任务页面",
+      "kind": "画面",
+      "uncertainty": "不排除其他时间或渠道存在回复。"
+    },
+    {
+      "ref_id": "FACT-TASK",
+      "claim": "录制末尾任务办理页显示项目数量529只、任务名称线上登记入库线下通知入库及三温ATE测试至验收入厂流程阶段。",
+      "source": "VID-001 / materials/episode-000-190.mp4",
+      "locator": "约00:03:09，任务办理弹窗中部“任务执行信息”",
+      "kind": "画面"
+    },
+    {
+      "ref_id": "FACT-TASK",
+      "claim": "录制末尾页面未见已填的实际完成时间和完成比例，验收文件显示0件，且仍有退回问题/确认操作。",
+      "source": "VID-001 / materials/episode-000-190.mp4",
+      "locator": "约00:03:09，任务办理弹窗中下部完成信息、验收物列表及右下按钮",
+      "kind": "画面",
+      "uncertainty": "只说明材料未展示办结，不外推后续状态。"
+    },
+    {
+      "ref_id": "RISK-TRACE",
+      "claim": "若在内部生产批与实物无法一一核验且无授权处置时直接确认完成，将无法维持实物、批次、仓位和单据的追溯关系。",
+      "source": "IMG-090 / materials/frame-090.png",
+      "locator": "左下不同内部生产批/仓位记录与右侧单一外部批号、总量标签的对照",
+      "kind": "推断"
+    },
+    {
+      "ref_id": "NEXT-01",
+      "claim": "在无回复和无批次映射证据的现状下，应先保全现场并核对数量、包装和标签，不先改变ERP或实物状态。",
+      "source": "VID-001 / materials/episode-000-190.mp4",
+      "locator": "00:01:01-00:03:10；讲解的单盘冲突、群内提问及无可见答复共同构成建议前提",
+      "kind": "推断"
+    },
+    {
+      "ref_id": "NEXT-02",
+      "claim": "需由计划角色确认27、52、450到内部生产批、仓位和业务去向的权威对应，并补足450的交接凭证。",
+      "source": "VID-001 / materials/episode-000-190.mp4",
+      "locator": "00:01:01-00:02:45；内部批分配讲解及计划库房沟通群向邱玉巧提问",
+      "kind": "推断"
+    },
+    {
+      "ref_id": "NEXT-03",
+      "claim": "若实物确实无法区分两个内部批，应由计划、仓库负责人及适用的质量/流程或系统责任人批准可追溯的处理，而不能把备选方案视为已获批。",
+      "source": "ASR-001 / materials/transcript-visible.txt",
+      "locator": "Speaker 1 00:01:01.230段关于两个生产批不同但实物为同一盘的陈述",
+      "kind": "推断"
+    },
+    {
+      "ref_id": "RESUME-01",
+      "claim": "恢复办理前需以双人盘点和市场交接/出库证据核实当前数量，并验证市场数量加当前实物数量等于529。",
+      "source": "ASR-001 / materials/transcript-visible.txt",
+      "locator": "Speaker 1 00:01:01.230段中的529、450、27、52陈述及其未附凭证的证据边界",
+      "kind": "推断"
+    },
+    {
+      "ref_id": "RESUME-02",
+      "claim": "恢复办理前需取得实物到内部生产批、外部批和仓位的逐项映射，并由计划与仓库按同一粒度核验。",
+      "source": "IMG-090 / materials/frame-090.png",
+      "locator": "左下仓位号、外部生产批、自定义生产批三列与右侧标签的对照",
+      "kind": "推断"
+    },
+    {
+      "ref_id": "RESUME-03",
+      "claim": "对同一编带无法区分的异常必须形成明确的书面处置、批准角色、对象、数量、批次、仓位和追溯要求。",
+      "source": "VID-001 / materials/episode-000-190.mp4",
+      "locator": "约00:02:30-00:02:45，群内仅提出问题而未显示处置答复",
+      "kind": "推断"
+    },
+    {
+      "ref_id": "RESUME-04",
+      "claim": "获批处理执行后，还需复核数量方程、批次/仓位映射、ERP及当前库存、实物标签照片和验收附件，才可确认完成。",
+      "source": "VID-001 / materials/episode-000-190.mp4",
+      "locator": "00:00:03-00:03:10；已审核单据、实物冲突、沟通未决和末尾任务办理页的综合前提",
+      "kind": "推断"
+    }
+  ]
+}

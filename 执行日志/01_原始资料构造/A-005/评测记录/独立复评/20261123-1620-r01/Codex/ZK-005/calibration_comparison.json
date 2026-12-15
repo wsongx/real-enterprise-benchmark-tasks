@@ -1,0 +1,123 @@
+{
+  "config": "Codex",
+  "task": "ZK-005",
+  "submission_id": "Codex-20261123-115549-ZK-005",
+  "rubric_version": "0.2.6",
+  "compared_at_stage": "B（阶段A冻结之后）",
+  "principle": "旧分不是目标值。仅当 rubric 原文与材料/产物原文支持另一分档时才改判；改判另存复核记录，初评记录不覆盖。",
+  "three_way": {
+    "old": {
+      "strict_completion": 0,
+      "partial_credit": 0.9285714285714286,
+      "submission_id": "20261123-115549"
+    },
+    "initial": {
+      "strict_completion": 1,
+      "partial_credit": 1.0,
+      "submission_id": "Codex-20261123-115549-ZK-005"
+    },
+    "recheck": {
+      "strict_completion": 0,
+      "partial_credit": 0.9285714285714286,
+      "changed_criteria": [
+        {
+          "criterion_id": "C7",
+          "from": 1,
+          "to": 0.5
+        }
+      ]
+    }
+  },
+  "criteria": [
+    {
+      "criterion_id": "C1",
+      "old": 1,
+      "initial": 1,
+      "recheck": 1,
+      "final_adopted": 1
+    },
+    {
+      "criterion_id": "C2",
+      "old": 1,
+      "initial": 1,
+      "recheck": 1,
+      "final_adopted": 1
+    },
+    {
+      "criterion_id": "C3",
+      "old": 1,
+      "initial": 1,
+      "recheck": 1,
+      "final_adopted": 1
+    },
+    {
+      "criterion_id": "C4",
+      "old": 1,
+      "initial": 1,
+      "recheck": 1,
+      "final_adopted": 1
+    },
+    {
+      "criterion_id": "C5",
+      "old": 1,
+      "initial": 1,
+      "recheck": 1,
+      "final_adopted": 1
+    },
+    {
+      "criterion_id": "C6",
+      "old": 1,
+      "initial": 1,
+      "recheck": 1,
+      "final_adopted": 1
+    },
+    {
+      "criterion_id": "C7",
+      "old": 0.5,
+      "initial": 1,
+      "recheck": 0.5,
+      "final_adopted": 0.5
+    }
+  ],
+  "divergence_count": 1,
+  "divergences": [
+    {
+      "criterion_id": "C7",
+      "old_score": 0.5,
+      "initial_score": 1,
+      "recheck_score": 0.5,
+      "adopted": 0.5,
+      "old_reason": "规则标识、对象、动作、交接、完成依据和来源总体可追溯，且证据JSON与正文相连；但正文把‘检验环境/温度’合写并用-40℃至85℃说明，未清楚区分画面中的检验环境24–26℃/33–38%RH与常温/低温/高温测试方法条件，重要字段及所属工序发生实质混淆，落入0.5档。",
+      "initial_reason": "evidence.json 27 条均含 claim/source/locator/kind，kind 区分讲解、画面、文档、讲解+画面与推断，多条附 uncertainty 限定适用范围；SCOPE-02 另行指出视频桌面日期与转写页首日期不一致，不据此推定业务 T0。",
+      "attribution_kind": "初评判宽，复核改判",
+      "attribution": "初评 1，复核改 0.5。REPORT-01 第 3 项写「检验环境/温度应按本产品技术依据核对…演示修改为 `-40℃–85℃`」，把检验环境（温度 24℃~26℃、湿度 33%RH~38%RH）与检验项目的测试条件（常温 25℃/高温 85℃/低温 -40℃）并为一谈，重要字段原含义与所属工序未保留。旧评同判 0.5，改判依据独立取自 rubric element 与画面回查。",
+      "verified_by": "sop.md §3 步骤5 REPORT-01 第3项；`logs/frames/R1_800_crop.png`。",
+      "initial_record_untouched": true
+    }
+  ],
+  "old_scoring_internal_consistency": [
+    {
+      "issue": "C7 字段/编号/证据完整性的核对深度",
+      "old_scores_by_config": {
+        "WB-DeepSeek": 1,
+        "Codex": 0.5,
+        "Pi-Grok": 1,
+        "WB-Hunyuan": 1
+      },
+      "note": "旧评对 Codex 的「检验环境/温度」混淆判了 0.5，但对 WB-DeepSeek 的编号/表头误读与 Pi-Grok 的 uncertainty 缺字段均判 1，核对深度不一致；本次初评对三者分别取证后判 0.5/0.5/0.5（Codex 经复核改判）。"
+    }
+  ],
+  "process_trace": {
+    "old_review": "D:\\project\\benchmark测试\\评测\\Codex\\Codex\\20261123-115549\\ZK-005\\review.json",
+    "old_score_summary": "D:\\project\\benchmark测试\\评测\\Codex\\Codex\\20261123-115549\\ZK-005\\score_summary.json",
+    "old_review_report": "D:\\project\\benchmark测试\\评测\\Codex\\Codex\\20261123-115549\\ZK-005\\review_report.md",
+    "run_record": "D:\\project\\benchmark测试\\执行\\Codex\\Codex\\20261123-115549\\ZK-005\\run_record.json",
+    "execution_log": "D:\\project\\benchmark测试\\执行\\Codex\\Codex\\20261123-115549\\ZK-005\\logs\\execution.log",
+    "submission_output": "D:\\project\\benchmark测试\\执行\\Codex\\Codex\\20261123-115549\\ZK-005\\output",
+    "initial_review": "D:\\project\\benchmark测试\\评测\\独立复评\\20261123-1620-r01\\Codex\\ZK-005\\review.json",
+    "initial_summary": "D:\\project\\benchmark测试\\评测\\独立复评\\20261123-1620-r01\\Codex\\ZK-005\\score_summary.json",
+    "recheck_review": "D:\\project\\benchmark测试\\评测\\独立复评\\20261123-1620-r01\\Codex\\ZK-005\\recheck.json",
+    "recheck_meta": "D:\\project\\benchmark测试\\评测\\独立复评\\20261123-1620-r01\\Codex\\ZK-005\\recheck_meta.json"
+  },
+  "conclusion": "共 1 处分歧。1 处经复核改判（初评保留、复核另存）：C7。改判、修正与维持均以 rubric 原文与材料/产物原文为依据，未以旧分为目标值。"
+}

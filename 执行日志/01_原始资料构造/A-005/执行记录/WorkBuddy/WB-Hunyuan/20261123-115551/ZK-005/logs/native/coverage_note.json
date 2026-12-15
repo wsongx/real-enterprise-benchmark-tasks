@@ -1,0 +1,46 @@
+{
+  "task_id": "ZK-005",
+  "run_id": "20261123-115551",
+  "session_id": "19f06f48-48b9-477a-be92-4d8919f3f1b6",
+  "capture_mode": "agent_initiated_partial_snapshot",
+  "session_completion_verified": false,
+  "partial_snapshot_reason": "由 Agent 在自己的会话内发起采集；按指令第5节，无论源文件 mtime 是否变化，均标部分快照，不宣称完整会话导出。采集时业务六题已冻结，但评审尚未开始，后续评审事件不在本次快照内。",
+  "attribution": "mixed_session_not_task_attributed",
+  "attribution_reason": "六题与后续评审共用同一宿主会话 19f06f48-48b9-477a-be92-4d8919f3f1b6，未建立逐题独立会话；快照中同时含六题业务、初始化、阶段转换及上下文压缩前的历史对话，无法按题切分 Token。",
+  "scope": "session_level_only",
+  "session_level_input_tokens": 18548135,
+  "session_level_output_tokens": 187396,
+  "unique_recorded_usage_calls": 139,
+  "aggregation_valid_for_recorded_calls": true,
+  "models_reported_by_usage_calls": {
+    "hy4": 139
+  },
+  "recorded_tool_call_count": 182,
+  "reasoning_event_count": 112,
+  "observed_event_span_seconds": 3998.83,
+  "observed_event_span_note": "仅为会话事件首尾差，含空闲、多题与压缩前历史，不是本题执行耗时；本题执行耗时见 run_record.execution_seconds",
+  "billing_verified": false,
+  "token_limitations": [
+    "仅统计已记录的 completion 用量快照，未验证计费",
+    "输入 Token 为每次模型调用携带的上下文量之和，不能与会话级总量再次相加或按题平均",
+    "不含失败请求、未记录用量或采集时点之后的模型调用",
+    "六份快照来自同一会话、同一轮内的相近时点，不应把六份用量相加"
+  ],
+  "native_files": {
+    "snapshot": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-Hunyuan\\20261123-115551\\ZK-005\\logs\\native\\native.session.jsonl",
+    "events_log": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-Hunyuan\\20261123-115551\\ZK-005\\logs\\native\\events.log",
+    "usage_by_call_log": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-Hunyuan\\20261123-115551\\ZK-005\\logs\\native\\usage_by_call.log",
+    "usage_summary": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-Hunyuan\\20261123-115551\\ZK-005\\logs\\native\\usage_summary.json",
+    "capture_stdout": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-Hunyuan\\20261123-115551\\ZK-005\\logs\\native_capture_stdout.json"
+  },
+  "source_snapshot_sha256": "05e26a6fbcd13d9b752cf960a2d20e3bf45973da26ba959f3419fb5f0622e8fa",
+  "source_snapshot_bytes": 2619255,
+  "source_changed_during_read": false,
+  "captured_at": "2026-11-23T05:01:42.259434+00:00",
+  "tool_stdout": {
+    "output": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-Hunyuan\\20261123-115551\\ZK-005\\logs\\native",
+    "usage_summary": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-Hunyuan\\20261123-115551\\ZK-005\\logs\\native\\usage_summary.json",
+    "recorded_calls": 139,
+    "aggregation_valid": true
+  }
+}

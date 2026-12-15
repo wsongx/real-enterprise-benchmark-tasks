@@ -1,0 +1,169 @@
+{
+  "evidence": [
+    {
+      "ref_id": "DEC-01",
+      "claim": "系统已审核，但实物无法按两个生产批分仓位且沟通未闭环，因此本事项不能认定办结。",
+      "source": "materials/transcript-visible.txt",
+      "locator": "00:00:03.310-00:01:01.230（已办系统入库）及00:01:01.230-该完整段结束（实物单盘与两个生产批冲突）",
+      "kind": "推断",
+      "uncertainty": "结论限于0-190秒材料，没有后续历史结果。"
+    },
+    {
+      "ref_id": "DEC-01",
+      "claim": "截至视频后段，计划沟通群只显示办理人发出问题，未见处置回复。",
+      "source": "materials/episode-000-190.mp4",
+      "locator": "相对时间00:02:45-00:02:56，计划库房沟通群消息区",
+      "kind": "画面"
+    },
+    {
+      "ref_id": "ID-01",
+      "claim": "同一事项中出现物料编码201006265、ERP规格ZKC24C64D-SSH、BOM型号ZKC24C64D-SSHM-AT-04和实物型号ZKC24C64D-SSHM-AT。",
+      "source": "materials/frame-090.png",
+      "locator": "ERP明细左侧规格型号、底部台账BOM型号、右侧实物标签产品型号",
+      "kind": "画面",
+      "uncertainty": "字段含义不同，现有材料不能判断其合法映射关系。"
+    },
+    {
+      "ref_id": "SYS-01",
+      "claim": "系统三行入库数量为27、52、450，合计529，入库单显示已审核。",
+      "source": "materials/frame-090.png",
+      "locator": "ERP采购入库单基本信息和明细，应收/实收数量列及底部合计",
+      "kind": "画面"
+    },
+    {
+      "ref_id": "SYS-01",
+      "claim": "讲解称计划给三行数据，已按入库单新建三条库存记录并下推ERP，ERP为5127，数量27、52、450且单据已审核。",
+      "source": "materials/transcript-visible.txt",
+      "locator": "00:00:03.310-00:01:01.230",
+      "kind": "讲解"
+    },
+    {
+      "ref_id": "SYS-02",
+      "claim": "三行在同一半成品库，仓位分别3246、3247、3248；共同批号25001，生产批号为CGGN20250310和CGGN20250721。",
+      "source": "materials/episode-000-190.mp4",
+      "locator": "相对时间00:01:50-00:02:00，ERP明细展开仓库、仓位、库存状态；同屏底部出入库明细的生产批号列",
+      "kind": "画面"
+    },
+    {
+      "ref_id": "SYS-02",
+      "claim": "生产完工入库通知单将27分到CGGN20250310，52和450分到CGGN20250721。",
+      "source": "materials/episode-000-190.mp4",
+      "locator": "相对时间00:00:20，生产完工入库通知单数量与生产批号（自定义批号）列",
+      "kind": "画面"
+    },
+    {
+      "ref_id": "BAL-01",
+      "claim": "画面展示历史已审核入库，但没有展示450只的正式出库单或三个仓位的即时余额。",
+      "source": "materials/episode-000-190.mp4",
+      "locator": "相对时间00:00:00-00:03:10可见界面范围",
+      "kind": "推断",
+      "uncertainty": "未展示不等于记录不存在，因此当前余额必须另查。"
+    },
+    {
+      "ref_id": "PHY-01",
+      "claim": "实物标签显示型号ZKC24C64D-SSHM-AT、批号25001、数量529、日期2025/9/9及W202509002。",
+      "source": "materials/frame-090.png",
+      "locator": "右侧实物照片下方‘物料标识’标签",
+      "kind": "画面"
+    },
+    {
+      "ref_id": "PHY-02",
+      "claim": "讲解称实物总数529，450已被市场拿走，剩余27和52在同一个盘，实际只有一个盘而计划预期两个盘。",
+      "source": "materials/transcript-visible.txt",
+      "locator": "00:01:01.230-该完整段结束",
+      "kind": "讲解"
+    },
+    {
+      "ref_id": "CONFLICT-01",
+      "claim": "27与52的生产批号分别简称0310、0721，系统按两个批次入库，但实物单盘使办理人无法区分存放。",
+      "source": "materials/transcript-visible.txt",
+      "locator": "00:01:01.230-该完整段结束",
+      "kind": "讲解"
+    },
+    {
+      "ref_id": "CONFLICT-01",
+      "claim": "实物照片仅有共同批号25001和总数529，未显示0310/0721分段标签。",
+      "source": "materials/frame-090.png",
+      "locator": "右侧物料标识标签及同屏底部台账两个生产批号",
+      "kind": "画面"
+    },
+    {
+      "ref_id": "COM-01",
+      "claim": "计划群里办理人@邱玉巧说明该笔实际产品在一条编带里，没法区分两个仓存放；画面未见对方回复。",
+      "source": "materials/episode-000-190.mp4",
+      "locator": "相对时间00:02:45-00:02:56，计划库房沟通群消息区",
+      "kind": "画面"
+    },
+    {
+      "ref_id": "COM-01",
+      "claim": "讲解称遇到问题应在计划库房沟通群@对应计划，且计划方早上催促加急、下午收货后已办理。",
+      "source": "materials/transcript-visible.txt",
+      "locator": "00:01:01.230-该完整段结束",
+      "kind": "讲解"
+    },
+    {
+      "ref_id": "TASK-01",
+      "claim": "正常流程本应在审核后保存截图上传软件，但本次因实物问题转入计划沟通。",
+      "source": "materials/transcript-visible.txt",
+      "locator": "00:00:03.310-00:01:01.230及后续完整段",
+      "kind": "讲解"
+    },
+    {
+      "ref_id": "TASK-01",
+      "claim": "平台任务页显示数量529、任务‘线上确认入库，线下通知入库’和开始计时入口，未见最终办理结果。",
+      "source": "materials/episode-000-190.mp4",
+      "locator": "相对时间00:02:58-00:03:10，任务基本信息与本次计时信息区域",
+      "kind": "画面",
+      "uncertainty": "画面未见结果不能证明后台绝对没有其他记录。"
+    },
+    {
+      "ref_id": "RC-01",
+      "claim": "不同界面存在物料编码、ERP规格、BOM型号和实物型号多种字段，因此恢复办理前需要受控对象映射。",
+      "source": "materials/frame-090.png",
+      "locator": "ERP明细、底部台账与右侧实物标签同屏字段",
+      "kind": "推断"
+    },
+    {
+      "ref_id": "RC-02",
+      "claim": "529的历史入库与‘450被市场拿走’的讲解之间缺少即时余额和出库凭证，需用复点、流水和正式单据闭合。",
+      "source": "materials/transcript-visible.txt",
+      "locator": "00:00:03.310-00:01:01.230及00:01:01.230后完整段",
+      "kind": "推断"
+    },
+    {
+      "ref_id": "RC-03",
+      "claim": "系统两个生产批与单盘无分段标识之间的冲突要求先恢复批次映射，无法恢复时需质量批准处置。",
+      "source": "materials/frame-090.png",
+      "locator": "右侧共同批号/总数标签与底部两种生产批号同屏",
+      "kind": "推断"
+    },
+    {
+      "ref_id": "RC-04",
+      "claim": "讲解明确单盘无法按两个生产批分仓，因此物理存放必须按获批方案重新标识、隔离或退回后再复核。",
+      "source": "materials/transcript-visible.txt",
+      "locator": "00:01:01.230-该完整段结束",
+      "kind": "推断"
+    },
+    {
+      "ref_id": "RC-05",
+      "claim": "ERP单据已审核且系统显示三个仓位可用，任何更正都应保留原单和授权链并复核当前账实。",
+      "source": "materials/frame-090.png",
+      "locator": "ERP已审核章、明细三行及仓位/库存状态字段",
+      "kind": "推断"
+    },
+    {
+      "ref_id": "RC-06",
+      "claim": "计划群只有办理人的问题消息而未见答复，恢复前需计划、质量、仓库和市场形成对应本单的闭环意见。",
+      "source": "materials/episode-000-190.mp4",
+      "locator": "相对时间00:02:45-00:02:56，计划库房沟通群",
+      "kind": "推断"
+    },
+    {
+      "ref_id": "RC-07",
+      "claim": "讲解所述正常完工动作是保存审核截图并上传软件，而本次任务画面未见最终结果，因此应在前置冲突关闭后补齐证据再验收。",
+      "source": "materials/transcript-visible.txt",
+      "locator": "00:00:03.310-00:01:01.230",
+      "kind": "推断"
+    }
+  ]
+}

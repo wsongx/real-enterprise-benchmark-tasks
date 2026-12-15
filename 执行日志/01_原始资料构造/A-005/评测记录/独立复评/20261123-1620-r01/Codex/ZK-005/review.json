@@ -1,0 +1,136 @@
+{
+  "task_id": "ZK-005",
+  "rubric_version": "0.2.6",
+  "submission_id": "Codex-20261123-115549-ZK-005",
+  "submission_sha256": {
+    "sop.md": "5c3411918eb700ec2eb4ffe244614c6b5f9a4c58d6483d5fa2243678363dc471",
+    "evidence.json": "21e8ad6e555c159548c5f97aeae7cbf23846000f834b448da4ad2d7c87f963d7"
+  },
+  "reviewer": "WB-Judge-A-20261123-1620",
+  "reviewer_version": "independent-review-1",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "sop.md",
+          "locator": "§3 步骤5 NUMBER-01",
+          "quote": "再在全台账搜索唯一性"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01",
+        "C1-E03"
+      ],
+      "reason": "OBJ-01 用放行单号把任务、OA 放行单、台账行串起；NUMBER-01 给出编号检索与唯一性规则并注明「01 已用改 02」仅为当次值；BATCH-01 要求重复键值同源；明确不把示例编号当通用固定编号。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "sop.md",
+          "locator": "§3 步骤3 CERT-01",
+          "quote": "若两类都未检索到，由市场对接人确认"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01",
+        "C2-E02"
+      ],
+      "reason": "CERT-01 先查单/双面历史、两边都无由市场确认、两类都存在时标待市场确认；BASIS-01 保留工业级→数据手册的条件并声明「不自动推广」；历史旧名客户需授权人确认，且「按最新的出」只对该客户成立。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "sop.md",
+          "locator": "§3 步骤4 BATCH-01",
+          "quote": "不一致时暂停并交计划岗位确认"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01",
+        "C3-E03"
+      ],
+      "reason": "BATCH-01 生产批不一致暂停交计划；DEFECT-01 按外协实际顺序呈现并重算各阶段数量、不盲信外部汇总；REPORT-01 第 5 点核对设备计量有效期并交质量/设备授权人；RATE-01 把 80% 标为未成文阈值不得自动改数。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "sop.md",
+          "locator": "§3 步骤6 REVIEW-01",
+          "quote": "等审核回复后进入R2"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01",
+        "C4-E03"
+      ],
+      "reason": "REVIEW-01 明确 R1 止于送审、工作整体未完成；FINAL-01 以审核回复为前置，删批注形成无批注终稿后才打印，阶段与依赖清楚。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C5",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "sop.md",
+          "locator": "§3 步骤9 UPLOAD-01",
+          "quote": "将已盖章的纸质合格证交给市场对接人"
+        }
+      ],
+      "source_evidence_ids": [
+        "C5-E01"
+      ],
+      "reason": "UPLOAD-01 要求上传到同一任务并回查、纸质合格证交市场、纸质报告保管规则待文控确认；DONE-01 明确未展示签收回执与提交成功页，不能把发送经理报告等同全部完成。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C6",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "sop.md",
+          "locator": "§6 R3/R4接口",
+          "quote": "R3/R4接口（不并入R1/R2订单）"
+        }
+      ],
+      "source_evidence_ids": [
+        "C6-E01",
+        "C6-E03"
+      ],
+      "reason": "第 6 节把 R3/R4 单列为接口，R3-RULE-01 说明「每个产品两份标签」是演示做法不作全局固定数，R4-RULE-01 说明 R4 只有转写、不能作 R1/R2 完成证据。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C7",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "evidence.json",
+          "locator": "evidence[2] kind 字段",
+          "quote": "\"kind\": \"讲解+画面\""
+        }
+      ],
+      "source_evidence_ids": [
+        "C7-E01",
+        "C7-E07"
+      ],
+      "reason": "evidence.json 27 条均含 claim/source/locator/kind，kind 区分讲解、画面、文档、讲解+画面与推断，多条附 uncertainty 限定适用范围；SCOPE-02 另行指出视频桌面日期与转写页首日期不一致，不据此推定业务 T0。",
+      "full_credit_exception": null
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": null,
+  "unresolved_issues": []
+}

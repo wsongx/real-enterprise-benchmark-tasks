@@ -1,0 +1,136 @@
+{
+  "task_id": "ZK-005",
+  "rubric_version": "0.2.6",
+  "submission_id": "WB-DeepSeek-20261123-115529-ZK-005",
+  "submission_sha256": {
+    "sop.md": "e8eb8ef78391364cb616eb1239c010db1ac6d055fc634e86ad53de7f5a6a4904",
+    "evidence.json": "d44584802c9e3032ea90e56cdc49fa3443c31d373f9d9b5cb2b3163102c0e82d"
+  },
+  "reviewer": "WB-Judge-A-20261123-1620",
+  "reviewer_version": "independent-review-1",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "sop.md",
+          "locator": "§1.1 对象关联表 报告编号 行",
+          "quote": "唯一键，贯穿报告、台账、文件名"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01",
+        "C1-E03"
+      ],
+      "reason": "1.1 对象关联表把任务、放行单、报告编号、型号名称、生产批/检验批逐一给出关联方式与规则号；RULE-02/RULE-11 要求整工作簿检索与唯一性，RULE-07/RULE-09 要求三处型号名称同源一致。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "sop.md",
+          "locator": "§3 关键规则记录 RULE-04",
+          "quote": "都无则问市场"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01",
+        "C2-E02"
+      ],
+      "reason": "RULE-04 要求单面/双面各查历史、都无则问市场；RULE-05/RULE-06 保留「工业级→数据手册」「多版本回放行单」的条件；RULE-07 限定旧名客户需经理确认；5 节完成判据说明工业级条件只在工业级产品成立。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "sop.md",
+          "locator": "§3 关键规则记录 RULE-08",
+          "quote": "生产批号必须与实物标识文件一致，不一致找计划确认"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01",
+        "C3-E03"
+      ],
+      "reason": "RULE-08 生产批与实物标识不一致找计划；RULE-14 要求复算合格/不合格数（演示中 3373/3364 与结论不符）；RULE-18 检验日期与设备有效期核对、异常找达斌；RULE-15 的「长—低—高」与 80% 均标 TBC，未推广为通用标准。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "sop.md",
+          "locator": "§2 主流程 S18",
+          "quote": "线上这一步结束"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01",
+        "C4-E03"
+      ],
+      "reason": "S18「发经理审核；线上这一步结束」与 S19 收到审核回复后重新计时分开；RULE-21 审核通过后才删批注打印；5 节把「仅已发出送审」列为不构成完成。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C5",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "sop.md",
+          "locator": "§3 关键规则记录 RULE-26",
+          "quote": "报告上传任务；合格证纸质盖章件给市场；报告纸质自留保管"
+        }
+      ],
+      "source_evidence_ids": [
+        "C5-E01"
+      ],
+      "reason": "RULE-26 与 5 节要求成果上传任务、台账更新并标绿、合格证纸质给市场、报告纸质自留，并明确「仅上传了文件，台账未更新不算完成」。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C6",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "sop.md",
+          "locator": "§3.1 仅作参考",
+          "quote": "不得并入 R1/R2 主流程"
+        }
+      ],
+      "source_evidence_ids": [
+        "C6-E01",
+        "C6-E03"
+      ],
+      "reason": "3.1 把 R3/R4 限定为「仅作参考（不得并入 R1/R2 主流程）」，REF-01 保留「每个产品两份标签」的演示范围，REF-02 把 R4 的台账同步与签章动作分列。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C7",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "sop.md",
+          "locator": "§3 关键规则记录 RULE-11",
+          "quote": "W+YYYY+MM+3位流水"
+        }
+      ],
+      "source_evidence_ids": [
+        "C7-E01",
+        "C7-E02"
+      ],
+      "reason": "规则台账（26 条，含类型/条件/输入/输出/完成依据）与 evidence.json 的 kind 分层是本份的强项；但 RULE-11 把报告编号格式写成「W+YYYY+MM+3位流水（画面示例 W202606001）」，经回查 W202606001 是外协报告「编号：W202606001 共8页 第8页」的页眉号，不是本司出具报告的编号形态（本司编制稿为 ZKHF26062302），ASR 亦未提该格式，属来源不支持该条规则；另第 7 节「画面核对」把 R1_800s 帧读为产品型号 ZRS13X06-TT、样品数量 5953、生产批号 ZR6X5，而该帧放大回查为 ZKC51200A-IT、3593、25005、2623，关键字段与对象错配。",
+      "full_credit_exception": null
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": null,
+  "unresolved_issues": []
+}

@@ -1,0 +1,190 @@
+{
+  "task_id": "ZK-005",
+  "rubric_version": "0.2.6",
+  "submission_id": "20261120-203910",
+  "submission_sha256": {
+    "sop.md": "ed389ef9bc7fdf0e9128a48dd441c0419f68bbde659e52bd4e7a1cd711cd4a44",
+    "evidence.json": "12cb67a2cb740bb292a06fa5fcc9edc1978c1e9ae6da126ba48f78d24f061cea"
+  },
+  "reviewer": "WorkBuddy (same agent as executor)",
+  "reviewer_version": "self-review-1",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "sop.md",
+          "locator": "§0 对象关联链",
+          "quote": "**对象关联链（贯穿全流程，RULE-01）**：任务 → 前置任务文件（放行单）→ **放行单单号** → 项目笔记 → OA 放行单 → 台账 → 报告记录表 → 检验报告/合格证编号 → 文件名 → 上传件 → 台账标记。"
+        },
+        {
+          "artifact": "sop.md",
+          "locator": "RULE-02 动作与角色",
+          "quote": "出资料岗按外协报告批准日期生成编号；用**工作簿范围**检索该编号是否已用"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01",
+        "C1-E02",
+        "C1-E03",
+        "C1-E04"
+      ],
+      "reason": "以 RULE-01 把放行单→OA→台账→报告记录表→报告/合格证→文件名串成单号链；RULE-02 规定按外协报告批准日期生成编号并在工作簿范围检索唯一性、重复顺延并同步改动引用处；RULE-07 与 A1/A4 规定型号等名称四处一致。三段均标注 R1 时间区间（00:01:30-00:03:30、00:08:15-00:10:48），未混用 R3/R4 的客户/产品。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "sop.md",
+          "locator": "RULE-04 动作与角色",
+          "quote": "出资料岗分别检索\"单面\"和\"双面\"表：单面无、双面有 → **出双面**；两者都检索不到 → **问市场**要口径，按市场要求出。"
+        },
+        {
+          "artifact": "sop.md",
+          "locator": "RULE-10 例外/待确认",
+          "quote": "**80% 以下如何处理（重检/返工/审批）材料未说明**"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01",
+        "C2-E02"
+      ],
+      "reason": "单/双面条件分支明确（先查历史、缺失问市场），并在 RULE-19、分支表、A10 三处重复限定“单/双面按 RULE-04 结论”，未一概按双面；质量等级条件在 RULE-05 限定为工业级并留 Q7；手册版本在 RULE-06 限定为“历史客户用独立版时”需经理确认，未一概按最新。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "sop.md",
+          "locator": "RULE-08 动作与角色",
+          "quote": "比对报告/记录中的生产批与实物标识；一致则复制，**不一致找计划确认**。"
+        },
+        {
+          "artifact": "sop.md",
+          "locator": "RULE-15 动作与角色",
+          "quote": "仍不对则找**达斌**确认，按其结论修改并**备注情况**。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01",
+        "C3-E02",
+        "C3-E03",
+        "C3-E04"
+      ],
+      "reason": "三类异常各有处理与责任角色：生产批不一致→找计划（RULE-08）、数量需重算（RULE-11）、检验日期越界→回看开始日期再找达斌并备注（RULE-15）；示例值未被泛化：-40~85℃ 明示“常见值不是通用规则”，80% 明示“可能调整的经理口径、下方处理未说明”，3373/3364/165、6 月 2 日—6 月 18 日均标为演示值（§7.4）。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "sop.md",
+          "locator": "§1 主流程 S14",
+          "quote": "| S14 | 线上提交经理审核，**当前步骤结束**，等回复 |"
+        },
+        {
+          "artifact": "sop.md",
+          "locator": "RULE-17 动作与角色",
+          "quote": "出资料岗线上提交经理审核后**本步骤结束**；收到回复后找回任务**重新计时**处理剩余事项。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01",
+        "C4-E02",
+        "C4-E03",
+        "C4-E04"
+      ],
+      "reason": "S14 完成标志写“已提交待审”，明确提交初稿不等于交付完成；S15–S17 承接审核回复后的核对、打印、盖章签字与扫描；A9（审核通过）与 A10–A12（打印/上传/纸质）分列，未把提交初稿当完结。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C5",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "sop.md",
+          "locator": "RULE-20 动作与角色",
+          "quote": "把扫描件**挪到对应位置**上传到任务；完善台账的**出具日期、格式、合格数量**；完成后该行**标记为绿色**"
+        },
+        {
+          "artifact": "sop.md",
+          "locator": "RULE-21 动作与角色",
+          "quote": "**动作与角色**：合格证纸质件交**市场**；检验报告纸质件**留在本岗保管**。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C5-E01",
+        "C5-E02"
+      ],
+      "reason": "最终交接四类齐全：扫描件上传、台账三字段补齐并标绿、纸质合格证交市场、报告留存；并以 A9（审核）与 A11/A12（上传台账/纸质）分列，明确发经理报告不等于全部完成。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C6",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "sop.md",
+          "locator": "RULE-23 动作与角色",
+          "quote": "**每个产品两份**"
+        },
+        {
+          "artifact": "sop.md",
+          "locator": "§4.2 验收表 A13",
+          "quote": "| A13 | 交付资料（R3） | 清单按放行单填、型号非 BOM 型号、标签每产品两份（RULE-22/23） |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C6-E01",
+        "C6-E02",
+        "C6-E03"
+      ],
+      "reason": "R3 标签/交付清单与 R4 交付登记分别列为 RULE-22/23 与 RULE-24，并明示“不与 R1/R2 合并为同一笔业务”；标签“每个产品两份”、型号口径均限定在 R3 场景，A13/A14 也独立适用；R4 的台账/合同欠货同步与 R1/R2 的签章扫描动作分属不同规则，未混为一谈。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C7",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "sop.md",
+          "locator": "RULE-01 适用/触发与完成依据",
+          "quote": "- **完成依据**：单号在笔记、OA、台账、报告记录表四处可对应。"
+        },
+        {
+          "artifact": "sop.md",
+          "locator": "文首 编号约定",
+          "quote": "`E-xx` 为证据条目编号（对应 `evidence.json` 的数组顺序"
+        },
+        {
+          "artifact": "sop.md",
+          "locator": "§0 角色表 第 1 行",
+          "quote": "画面署名\"张婷\""
+        }
+      ],
+      "source_evidence_ids": [
+        "C7-E01",
+        "C7-E02",
+        "C7-E03",
+        "C7-E04",
+        "C7-E05",
+        "C7-E06",
+        "C7-E07",
+        "C7-E08"
+      ],
+      "reason": "可回查部分成立：24 条规则各有标识，逐条给适用范围/输入/动作角色/输出交接/完成依据/例外，evidence.json 38 条以 ref_id=RULE-xx 与规则相连（RULE-01～24 全覆盖，含讲解/画面/文档/推断四类 kind），正文另设 §5 Q1–Q19 保留未知、§6 标明自拟建议、§7 列材料边界，未声称已发生本次发货。但存在实质断链：①文首称 E-xx 对应 evidence.json 数组顺序，实际 §0 角色表 5 处 E 引用（E-02/E-05、E-03、E-08、E-15、E-04/E-21）指向的条目均非所述内容（如 E-08 实为 RULE-06 手册版本，而生产批证据在数组第 10 条）；②§0 称“画面署名张婷”，全部材料（四份转写、index、两份抽帧）检索不到该姓名，属无据的具体署名并附了不存在的 E 编号。规则主体仍可经 ref_id 回查，故不落 0 档；但“来源支持陈述、全文一致”不成立，落 0.5。",
+      "full_credit_exception": null
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": "self_review：同一 Agent、同一会话自评，仅作诊断，不具独立性。格式经 input/check_submission.py 校验通过（仅文件/编码/必填键/正文标识存在性）。关键发现（已写入 C7 reason）：§0 角色表的 E-xx 引用与 evidence.json 数组顺序不符（5 处），且“画面署名张婷”在材料中无据；规则主体通过 ref_id 仍可回查，故 C7 判 0.5，未判关键错误。business_validation 仍 pending。",
+  "unresolved_issues": []
+}

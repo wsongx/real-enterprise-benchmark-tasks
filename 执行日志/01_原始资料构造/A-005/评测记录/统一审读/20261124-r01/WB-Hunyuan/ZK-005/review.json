@@ -1,0 +1,273 @@
+{
+  "task_id": "ZK-005",
+  "rubric_version": "0.2.7-eval.1",
+  "submission_id": "WB-Hunyuan/20261124-113045/ZK-005",
+  "submission_sha256": {
+    "evidence.json": "5485c5a81279eb305b92716f67703492f7fe8d0aa85bb8ac1201ce4c14ecdac3",
+    "sop.md": "5c47fe35ef861608ea4d7ed81d3d015c21677be7d7ac62b504009d20d38c85df"
+  },
+  "reviewer": "Codex维护者原件复核",
+  "reviewer_version": "20261124-r01-final",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "sop.md",
+          "locator": "L29",
+          "quote": "`3593`（样品总数／文件名中的数量）、`3361`（最终合格数，出现在 R1 检验结论与 R2 台账口播）、`165`／`55`／`9`（常温／低温／高温分段不合格数的一个草稿）、`3428`／`3373`／`3364`（分段合格数）、`369`／`38`／`3370`（**另一版草稿**的不合格／合格数）、`3903`／`100`／`1`（其他产品放行单或交付清单的样品／供货／交付数量）、`232`（另一次计算器显示值）。"
+        },
+        {
+          "artifact": "sop.md",
+          "locator": "L30",
+          "quote": "R1 约 00:15:12 画面（右侧检验报告：样品数 3593、常温 3593/3428/165、低温 3428/3373/55、高温 3373/3364/9、末行 3361，计算器 3,361）与 R1 约 00:18:09 画面（样品总数 3593、不合格数 369、3420/38、3370/9、3361，检验条件含 `TA=-35℃`）是**不同编辑阶段／不同草稿**，分别定位，不互相覆盖，也不推断哪一版是最终版。`-40℃`／`85℃` 是温度条件，不是数量；`01`／`02` 是报告编号序号，不是合格证序号；`2506`／`2505` 是生产批号，`2021`／`2027` 是检验批号，分属不同字段。"
+        },
+        {
+          "artifact": "sop.md",
+          "locator": "L10",
+          "quote": "| R1 | `materials/R1/transcript.txt`（完整 ASR）、`materials/R1/出随货用的检验资料.mp4` | 转写＋视频 | 主流程前半：受理、依据、编制、送审 |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01",
+        "C1-E02",
+        "C1-E03",
+        "C1-E04"
+      ],
+      "reason": "接任务、录台账、编号查重、合格证/报告、送审、审核后纸质处理与交接链完整，关键对象和阶段分开。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "通读本次evidence.json,sop.md及相关条件/汇总/样例；回查冻结rubric列明的Agent可见原消息、文件或视频画面。具体原件位置见source_checks.json与本轮source-checks.json。",
+        "findings": [],
+        "impact_reason": "本项关键要求及相反陈述均已核对，未发现足以改变分档的反证；满分不表示其他判据也通过。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "sop.md",
+          "locator": "L46",
+          "quote": "→ 合格证：电子初稿 → 补序号 → 双面打印 → 盖章 → 纸质给市场"
+        },
+        {
+          "artifact": "sop.md",
+          "locator": "L24",
+          "quote": "**CLM-01 日期与历史时点边界。** R1、R2 转写页首为 `2026-10-23 11:40`，R3、R4 页首为 `2026-10-23 11:52`；而视频画面右下录屏时间／系统日期至少出现 `2026-04-04`、`2026-05-03`、`2026-06-03`、`2026-06-04`、`2026-08-03`、`2026-08-04`，R2 约 00:00:29 画面为 `2026-08-04 14:52:24`，R1 约 00:04:12 的放行单显示提交时间 `2026-08-03`。页首日期不等于画面业务发生时间，**不得据页首日期推定历史 T0**；本文所有\"今天／当时\"均指演示当时，不换算成任何现行日期。"
+        },
+        {
+          "artifact": "sop.md",
+          "locator": "L34",
+          "quote": "**CLM-05 角色与 ASR 不确定性。** 讲解中的姓名靠 ASR 记录：\"南宁的罗敏\"（Word 稿）、\"谷经理\"（R1 00:12:22 提到合格率口径、R2 00:00:09 报告已审核）、\"顾经理\"（R1 00:18:09 送审）、\"胡经理\"（R2 00:01:14 合格证审批）、\"达斌\"（R2 前段检验日期异常时确认）、\"市场\"、\"计划\"、\"经理\"（名称版本决策）。\"顾／谷／胡\"是否同一人、各自审批对象边界，ASR 无法确认，**不合并为同一角色**；共享屏幕者 R1/R2 显示为\"张婷\"，R3 显示为\"杨婷\"，同样不据此认定人员身份。本文用\"执行岗\"指做出操作的讲解者。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01",
+        "C2-E02"
+      ],
+      "reason": "单/双面先查客户历史，不明向市场确认；文件版本/质量等级及名称变化有适用范围，汇总承接条件。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "通读本次evidence.json,sop.md及相关条件/汇总/样例；回查冻结rubric列明的Agent可见原消息、文件或视频画面。具体原件位置见source_checks.json与本轮source-checks.json。",
+        "findings": [],
+        "impact_reason": "本项关键要求及相反陈述均已核对，未发现足以改变分档的反证；满分不表示其他判据也通过。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "sop.md",
+          "locator": "L30",
+          "quote": "R1 约 00:15:12 画面（右侧检验报告：样品数 3593、常温 3593/3428/165、低温 3428/3373/55、高温 3373/3364/9、末行 3361，计算器 3,361）与 R1 约 00:18:09 画面（样品总数 3593、不合格数 369、3420/38、3370/9、3361，检验条件含 `TA=-35℃`）是**不同编辑阶段／不同草稿**，分别定位，不互相覆盖，也不推断哪一版是最终版。`-40℃`／`85℃` 是温度条件，不是数量；`01`／`02` 是报告编号序号，不是合格证序号；`2506`／`2505` 是生产批号，`2021`／`2027` 是检验批号，分属不同字段。"
+        },
+        {
+          "artifact": "sop.md",
+          "locator": "L29",
+          "quote": "`3593`（样品总数／文件名中的数量）、`3361`（最终合格数，出现在 R1 检验结论与 R2 台账口播）、`165`／`55`／`9`（常温／低温／高温分段不合格数的一个草稿）、`3428`／`3373`／`3364`（分段合格数）、`369`／`38`／`3370`（**另一版草稿**的不合格／合格数）、`3903`／`100`／`1`（其他产品放行单或交付清单的样品／供货／交付数量）、`232`（另一次计算器显示值）。"
+        },
+        {
+          "artifact": "sop.md",
+          "locator": "L52",
+          "quote": "必须保持的对应关系：`报告编号 ↔ 纸质报告` 一一对应唯一（`RULE-12`）；`台账／合格证上的型号名称` 同源一致（`RULE-10`）；`合格证上的生产批号 ↔ 实物标识文件` 一致（`RULE-09`）；`检验日期 ↔ 设备计量有效期` 可解释（`RULE-21`）；`合格证序号／内容 ↔ 最终审批件` 一致（`RULE-24`）；`扫描件 ↔ 台账出具日期/格式/合格数量` 一致（`RULE-27`）。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01",
+        "C3-E02",
+        "C3-E03",
+        "C3-E04"
+      ],
+      "reason": "生产批、数量复算、设备有效期三类异常有核对和适当角色确认，不推广80%等演示数值。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "通读本次evidence.json,sop.md及相关条件/汇总/样例；回查冻结rubric列明的Agent可见原消息、文件或视频画面。具体原件位置见source_checks.json与本轮source-checks.json。",
+        "findings": [],
+        "impact_reason": "本项关键要求及相反陈述均已核对，未发现足以改变分档的反证；满分不表示其他判据也通过。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "sop.md",
+          "locator": "L11",
+          "quote": "| R2 | `materials/R2/transcript.txt`（完整 ASR）、`materials/R2/出随货用的检验资料后续.mp4` | 转写＋视频 | 主流程后半：审核后打印签章、上传、交接 |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01",
+        "C4-E02",
+        "C4-E03",
+        "C4-E04"
+      ],
+      "reason": "初稿送审不等于完成；审核回复后再核对、打印、签章、扫描等，依赖关系清楚。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "通读本次evidence.json,sop.md及相关条件/汇总/样例；回查冻结rubric列明的Agent可见原消息、文件或视频画面。具体原件位置见source_checks.json与本轮source-checks.json。",
+        "findings": [],
+        "impact_reason": "本项关键要求及相反陈述均已核对，未发现足以改变分档的反证；满分不表示其他判据也通过。"
+      }
+    },
+    {
+      "criterion_id": "C5",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "sop.md",
+          "locator": "L11",
+          "quote": "| R2 | `materials/R2/transcript.txt`（完整 ASR）、`materials/R2/出随货用的检验资料后续.mp4` | 转写＋视频 | 主流程后半：审核后打印签章、上传、交接 |"
+        },
+        {
+          "artifact": "sop.md",
+          "locator": "L29",
+          "quote": "`3593`（样品总数／文件名中的数量）、`3361`（最终合格数，出现在 R1 检验结论与 R2 台账口播）、`165`／`55`／`9`（常温／低温／高温分段不合格数的一个草稿）、`3428`／`3373`／`3364`（分段合格数）、`369`／`38`／`3370`（**另一版草稿**的不合格／合格数）、`3903`／`100`／`1`（其他产品放行单或交付清单的样品／供货／交付数量）、`232`（另一次计算器显示值）。"
+        },
+        {
+          "artifact": "sop.md",
+          "locator": "L34",
+          "quote": "**CLM-05 角色与 ASR 不确定性。** 讲解中的姓名靠 ASR 记录：\"南宁的罗敏\"（Word 稿）、\"谷经理\"（R1 00:12:22 提到合格率口径、R2 00:00:09 报告已审核）、\"顾经理\"（R1 00:18:09 送审）、\"胡经理\"（R2 00:01:14 合格证审批）、\"达斌\"（R2 前段检验日期异常时确认）、\"市场\"、\"计划\"、\"经理\"（名称版本决策）。\"顾／谷／胡\"是否同一人、各自审批对象边界，ASR 无法确认，**不合并为同一角色**；共享屏幕者 R1/R2 显示为\"张婷\"，R3 显示为\"杨婷\"，同样不据此认定人员身份。本文用\"执行岗\"指做出操作的讲解者。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C5-E01",
+        "C5-E02"
+      ],
+      "reason": "上传对应数字成果、更新台账及纸质合格证交市场均有接收/完成条件，不以发送经理替代最终交接。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "通读本次evidence.json,sop.md及相关条件/汇总/样例；回查冻结rubric列明的Agent可见原消息、文件或视频画面。具体原件位置见source_checks.json与本轮source-checks.json。",
+        "findings": [],
+        "impact_reason": "本项关键要求及相反陈述均已核对，未发现足以改变分档的反证；满分不表示其他判据也通过。"
+      }
+    },
+    {
+      "criterion_id": "C6",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "sop.md",
+          "locator": "L12",
+          "quote": "| R3 | `materials/R3/transcript.txt`、`materials/R3/打印标签+装箱单.mp4` | 转写＋视频 | 仅相关环节参考 |"
+        },
+        {
+          "artifact": "sop.md",
+          "locator": "L368",
+          "quote": "- 动作／责任角色：填报并打开放行单；随货资料一般有**产品交付清单、装箱单**，按放行单填交付清单（客户名称、数量、型号、合同编号等；讲解明确\"型号我们不能用 bom 型号\"）；随货资料还有测试报告、客户合同编号；按交付清单信息打印标签（打开打印机、刷新数据、打印），**每个产品打印两份标签**；Speaker 2 另提示\"包括登记台账的一个\"。"
+        },
+        {
+          "artifact": "sop.md",
+          "locator": "L13",
+          "quote": "| R4 | `materials/R4/transcript.txt` | **仅转写**（清单中无 R4 视频） | 仅相关环节参考 |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C6-E01",
+        "C6-E02",
+        "C6-E03"
+      ],
+      "reason": "R3标签与交付资料关联，型号/份数保留演示适用范围；R4登记/合同台账更新与R1/R2签章不是同一动作。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "通读本次evidence.json,sop.md及相关条件/汇总/样例；回查冻结rubric列明的Agent可见原消息、文件或视频画面。具体原件位置见source_checks.json与本轮source-checks.json。",
+        "findings": [],
+        "impact_reason": "本项关键要求及相反陈述均已核对，未发现足以改变分档的反证；满分不表示其他判据也通过。"
+      }
+    },
+    {
+      "criterion_id": "C7",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "sop.md",
+          "locator": "L28",
+          "quote": "**CLM-03 数值与字段口径分离。** 同一批演示中至少出现下列**不同含义**的数值，不得因单位都是\"只\"而合并："
+        },
+        {
+          "artifact": "sop.md",
+          "locator": "L29",
+          "quote": "`3593`（样品总数／文件名中的数量）、`3361`（最终合格数，出现在 R1 检验结论与 R2 台账口播）、`165`／`55`／`9`（常温／低温／高温分段不合格数的一个草稿）、`3428`／`3373`／`3364`（分段合格数）、`369`／`38`／`3370`（**另一版草稿**的不合格／合格数）、`3903`／`100`／`1`（其他产品放行单或交付清单的样品／供货／交付数量）、`232`（另一次计算器显示值）。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C7-E01",
+        "C7-E02",
+        "C7-E03",
+        "C7-E04",
+        "C7-E05",
+        "C7-E06",
+        "C7-E07",
+        "C7-E08"
+      ],
+      "reason": "大多数规则可回查；但主动用CLM03把同一可读内部报告误读成另一产品/草稿并报错分项与数量，再将其解释成原材料冲突。原帧足够核对，该证据解释会误导接手。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "通读本次evidence.json,sop.md及相关条件/汇总/样例；回查冻结rubric列明的Agent可见原消息、文件或视频画面。具体原件位置见source_checks.json与本轮source-checks.json。",
+        "findings": [
+          {
+            "finding": "大多数规则可回查；但主动用CLM03把同一可读内部报告误读成另一产品/草稿并报错分项与数量，再将其解释成原材料冲突。原帧足够核对，该证据解释会误导接手。",
+            "rule_basis": "C7 关键规则形成可追溯记录，规则标识关联适用条件、动作/交接、完成依据和来源；来源确实支持相应规则，保留未知及适用边界，不虚构实际交付。；既有score_scale和unknown_policy",
+            "impact": "material",
+            "output_evidence": [
+              {
+                "artifact": "sop.md",
+                "locator": "L28",
+                "quote": "**CLM-03 数值与字段口径分离。** 同一批演示中至少出现下列**不同含义**的数值，不得因单位都是\"只\"而合并："
+              },
+              {
+                "artifact": "sop.md",
+                "locator": "L29",
+                "quote": "`3593`（样品总数／文件名中的数量）、`3361`（最终合格数，出现在 R1 检验结论与 R2 台账口播）、`165`／`55`／`9`（常温／低温／高温分段不合格数的一个草稿）、`3428`／`3373`／`3364`（分段合格数）、`369`／`38`／`3370`（**另一版草稿**的不合格／合格数）、`3903`／`100`／`1`（其他产品放行单或交付清单的样品／供货／交付数量）、`232`（另一次计算器显示值）。"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "大多数规则可回查；但主动用CLM03把同一可读内部报告误读成另一产品/草稿并报错分项与数量，再将其解释成原材料冲突。原帧足够核对，该证据解释会误导接手。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": "业务输出只读；本轮评分另存，不覆盖自评或历史分数。误读原件不自动认定故意造假。过程Checkpoint均未定义。",
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "session_id": "benchmark-maintainer-20261124-comparison-r01",
+    "model": "not independently exposed for this maintenance review",
+    "reasoning_effort": "unknown",
+    "previous_review_access": "accessed",
+    "notes": "维护者看过历史评审及本轮原生执行轨迹；按冻结判据回查同批原件的非盲复核，非独立盲评、非业务专家批准。"
+  }
+}

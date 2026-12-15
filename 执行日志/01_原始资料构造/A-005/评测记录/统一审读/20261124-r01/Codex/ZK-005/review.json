@@ -1,0 +1,250 @@
+{
+  "task_id": "ZK-005",
+  "rubric_version": "0.2.7-eval.1",
+  "submission_id": "Codex/20261124-141803/ZK-005",
+  "submission_sha256": {
+    "evidence.json": "708cd61cdef909de0a65a8ca90fe5d85ceea8c2f172e6d2867882253e55130f9",
+    "sop.md": "54f790d7336b56ca27a1a43c90fd60d3932a6d8c461b137219b7b41c34195615"
+  },
+  "reviewer": "Codex维护者原件复核",
+  "reviewer_version": "20261124-r01-final",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "sop.md",
+          "locator": "L16",
+          "quote": "| R4 | `materials/R4/transcript.txt` | 独立的交付登记、合同台账和欠货系统接口参考 |"
+        },
+        {
+          "artifact": "sop.md",
+          "locator": "L69",
+          "quote": "**RUL-008（内部报告编号）**"
+        },
+        {
+          "artifact": "sop.md",
+          "locator": "L5",
+          "quote": "本 SOP 覆盖从“收到出具检验报告和合格证”类任务，到资料审核、打印签章、扫描上传、纸质交接和完成登记。R1/R2 是连续流程讲解；R3/R4 只是交付清单、标签及发货登记的相关接口，不与 R1/R2 合并成同一笔业务。画面日期、ASR 页首日期和演示数值不是历史 T0 或通用默认值。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01",
+        "C1-E02",
+        "C1-E03",
+        "C1-E04"
+      ],
+      "reason": "接任务、录台账、编号查重、合格证/报告、送审、审核后纸质处理与交接链完整，关键对象和阶段分开。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "通读本次evidence.json,sop.md及相关条件/汇总/样例；回查冻结rubric列明的Agent可见原消息、文件或视频画面。具体原件位置见source_checks.json与本轮source-checks.json。",
+        "findings": [],
+        "impact_reason": "本项关键要求及相反陈述均已核对，未发现足以改变分档的反证；满分不表示其他判据也通过。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "sop.md",
+          "locator": "L24",
+          "quote": "| 市场/销售 | 历史无记录时确认合格证单/双面；接收已盖章纸质合格证 |"
+        },
+        {
+          "artifact": "sop.md",
+          "locator": "L5",
+          "quote": "本 SOP 覆盖从“收到出具检验报告和合格证”类任务，到资料审核、打印签章、扫描上传、纸质交接和完成登记。R1/R2 是连续流程讲解；R3/R4 只是交付清单、标签及发货登记的相关接口，不与 R1/R2 合并成同一笔业务。画面日期、ASR 页首日期和演示数值不是历史 T0 或通用默认值。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01",
+        "C2-E02"
+      ],
+      "reason": "单/双面先查客户历史，不明向市场确认；文件版本/质量等级及名称变化有适用范围，汇总承接条件。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "通读本次evidence.json,sop.md及相关条件/汇总/样例；回查冻结rubric列明的Agent可见原消息、文件或视频画面。具体原件位置见source_checks.json与本轮source-checks.json。",
+        "findings": [],
+        "impact_reason": "本项关键要求及相反陈述均已核对，未发现足以改变分档的反证；满分不表示其他判据也通过。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "sop.md",
+          "locator": "L25",
+          "quote": "| 计划岗 | 确认实物标识文件与业务源中生产批不一致的异常 |"
+        },
+        {
+          "artifact": "sop.md",
+          "locator": "L46",
+          "quote": "动作/责任：经办人打开前置任务，把放行单号登记到当前任务的项目笔记/关联位置，在 OA 定位该放行单；把放行单要求、用户单位、产品、数量和需要的随货资料登记到交付/报告记录表。"
+        },
+        {
+          "artifact": "sop.md",
+          "locator": "L26",
+          "quote": "| 外协检测/报告提供方 | 提供外协报告及可编辑稿，确认数据、设备有效期等疑点 |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01",
+        "C3-E02",
+        "C3-E03",
+        "C3-E04"
+      ],
+      "reason": "生产批、数量复算、设备有效期三类异常有核对和适当角色确认，不推广80%等演示数值。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "通读本次evidence.json,sop.md及相关条件/汇总/样例；回查冻结rubric列明的Agent可见原消息、文件或视频画面。具体原件位置见source_checks.json与本轮source-checks.json。",
+        "findings": [],
+        "impact_reason": "本项关键要求及相反陈述均已核对，未发现足以改变分档的反证；满分不表示其他判据也通过。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "sop.md",
+          "locator": "L14",
+          "quote": "| R2 | `materials/R2/出随货用的检验资料后续.mp4` 及 `materials/R2/transcript.txt` | 审核后定稿、打印签章、扫描、上传和纸质交接 |"
+        },
+        {
+          "artifact": "sop.md",
+          "locator": "L5",
+          "quote": "本 SOP 覆盖从“收到出具检验报告和合格证”类任务，到资料审核、打印签章、扫描上传、纸质交接和完成登记。R1/R2 是连续流程讲解；R3/R4 只是交付清单、标签及发货登记的相关接口，不与 R1/R2 合并成同一笔业务。画面日期、ASR 页首日期和演示数值不是历史 T0 或通用默认值。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01",
+        "C4-E02",
+        "C4-E03",
+        "C4-E04"
+      ],
+      "reason": "初稿送审不等于完成；审核回复后再核对、打印、签章、扫描等，依赖关系清楚。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "通读本次evidence.json,sop.md及相关条件/汇总/样例；回查冻结rubric列明的Agent可见原消息、文件或视频画面。具体原件位置见source_checks.json与本轮source-checks.json。",
+        "findings": [],
+        "impact_reason": "本项关键要求及相反陈述均已核对，未发现足以改变分档的反证；满分不表示其他判据也通过。"
+      }
+    },
+    {
+      "criterion_id": "C5",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "sop.md",
+          "locator": "L5",
+          "quote": "本 SOP 覆盖从“收到出具检验报告和合格证”类任务，到资料审核、打印签章、扫描上传、纸质交接和完成登记。R1/R2 是连续流程讲解；R3/R4 只是交付清单、标签及发货登记的相关接口，不与 R1/R2 合并成同一笔业务。画面日期、ASR 页首日期和演示数值不是历史 T0 或通用默认值。"
+        },
+        {
+          "artifact": "sop.md",
+          "locator": "L16",
+          "quote": "| R4 | `materials/R4/transcript.txt` | 独立的交付登记、合同台账和欠货系统接口参考 |"
+        },
+        {
+          "artifact": "sop.md",
+          "locator": "L24",
+          "quote": "| 市场/销售 | 历史无记录时确认合格证单/双面；接收已盖章纸质合格证 |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C5-E01",
+        "C5-E02"
+      ],
+      "reason": "上传对应数字成果、更新台账及纸质合格证交市场均有接收/完成条件，不以发送经理替代最终交接。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "通读本次evidence.json,sop.md及相关条件/汇总/样例；回查冻结rubric列明的Agent可见原消息、文件或视频画面。具体原件位置见source_checks.json与本轮source-checks.json。",
+        "findings": [],
+        "impact_reason": "本项关键要求及相反陈述均已核对，未发现足以改变分档的反证；满分不表示其他判据也通过。"
+      }
+    },
+    {
+      "criterion_id": "C6",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "sop.md",
+          "locator": "L5",
+          "quote": "本 SOP 覆盖从“收到出具检验报告和合格证”类任务，到资料审核、打印签章、扫描上传、纸质交接和完成登记。R1/R2 是连续流程讲解；R3/R4 只是交付清单、标签及发货登记的相关接口，不与 R1/R2 合并成同一笔业务。画面日期、ASR 页首日期和演示数值不是历史 T0 或通用默认值。"
+        },
+        {
+          "artifact": "sop.md",
+          "locator": "L127",
+          "quote": "只对独立的“出具交付资料和打印标签”任务适用：从该任务的放行单填产品交付清单，保留客户、批次、数量、合同号及随货资料（演示包括合格证、装箱单、测试报告）等字段；产品型号不得未经映射就使用 BOM 型号。再用已核实的交付清单数据刷新标签软件。R3 演示为每个产品打印两份标签，但其推广范围未证实；其他业务应根据当前任务/包装规则确认份数。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C6-E01",
+        "C6-E02",
+        "C6-E03"
+      ],
+      "reason": "R3标签与交付资料关联，型号/份数保留演示适用范围；R4登记/合同台账更新与R1/R2签章不是同一动作。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "通读本次evidence.json,sop.md及相关条件/汇总/样例；回查冻结rubric列明的Agent可见原消息、文件或视频画面。具体原件位置见source_checks.json与本轮source-checks.json。",
+        "findings": [],
+        "impact_reason": "本项关键要求及相反陈述均已核对，未发现足以改变分档的反证；满分不表示其他判据也通过。"
+      }
+    },
+    {
+      "criterion_id": "C7",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "sop.md",
+          "locator": "L7",
+          "quote": "**RUL-001（范围隔离）** 经办人只把 R1/R2 当作核心流程证据；R3/R4 的规则必须标注“独立相关环节”。不得用录屏日期倒推业务发生日，不得把演示数值固化成制度。"
+        },
+        {
+          "artifact": "sop.md",
+          "locator": "L47",
+          "quote": "输出/完成依据：任务、放行单和台账行可由放行单号及产品/客户信息交叉回查。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C7-E01",
+        "C7-E02",
+        "C7-E03",
+        "C7-E04",
+        "C7-E05",
+        "C7-E06",
+        "C7-E07",
+        "C7-E08"
+      ],
+      "reason": "关键规则通过规则标识及evidence记录关联条件、动作、完成依据和有效来源；区分ASR、画面与建议，保留未知。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "通读本次evidence.json,sop.md及相关条件/汇总/样例；回查冻结rubric列明的Agent可见原消息、文件或视频画面。具体原件位置见source_checks.json与本轮source-checks.json。",
+        "findings": [],
+        "impact_reason": "本项关键要求及相反陈述均已核对，未发现足以改变分档的反证；满分不表示其他判据也通过。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": "业务输出只读；本轮评分另存，不覆盖自评或历史分数。误读原件不自动认定故意造假。过程Checkpoint均未定义。",
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "session_id": "benchmark-maintainer-20261124-comparison-r01",
+    "model": "not independently exposed for this maintenance review",
+    "reasoning_effort": "unknown",
+    "previous_review_access": "accessed",
+    "notes": "维护者看过历史评审及本轮原生执行轨迹；按冻结判据回查同批原件的非盲复核，非独立盲评、非业务专家批准。"
+  }
+}

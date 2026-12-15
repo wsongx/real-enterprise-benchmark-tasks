@@ -1,0 +1,311 @@
+{
+  "task_id": "ZK-005",
+  "rubric_version": "0.2.7-eval.1",
+  "submission_id": "WB-DeepSeek-V4.1-Flash/20261124-1441/ZK-005",
+  "submission_sha256": {
+    "evidence.json": "146d9b4ed62b16f7d88f2050348e62f1f8c27dabc7c2df9ee989d488e87cd3c6",
+    "sop.md": "7b6cbb1c1ccaceef34c936d53a1ecf8fb701d02c7e5b948d1175ef5a9349fe60"
+  },
+  "reviewer": "Codex维护者原件复核",
+  "reviewer_version": "20261124-r01-final",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "sop.md",
+          "locator": "L18",
+          "quote": "| R4 | `materials/R4/transcript.txt`（3min52s，无视频） | 交付登记表、发货通知单、签合同台账、合同欠货管理 | **其他岗位环节参考**，不得并入同一笔业务 |"
+        },
+        {
+          "artifact": "sop.md",
+          "locator": "L22",
+          "quote": "- R3 与 R1/R2 **不能**合成为同一笔业务：R3 画面放行单的供货数量为 1 只（`R3 视频 00:00:45`），R1 放行单供货数量为 100（`R1 视频 00:05:00`），且产品型号、用户单位、合同编号均不同。"
+        },
+        {
+          "artifact": "sop.md",
+          "locator": "L15",
+          "quote": "| R1 | `materials/R1/transcript.txt`、`materials/R1/出随货用的检验资料.mp4`（19min29s） | 从接到任务到检验报告电子稿送审的完整演示 | **主流程上半段**，与 R2 连续 |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01",
+        "C1-E02",
+        "C1-E03",
+        "C1-E04"
+      ],
+      "reason": "接任务、录台账、编号查重、合格证/报告、送审、审核后纸质处理与交接链完整，关键对象和阶段分开。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "通读本次evidence.json,sop.md及相关条件/汇总/样例；回查冻结rubric列明的Agent可见原消息、文件或视频画面。具体原件位置见source_checks.json与本轮source-checks.json。",
+        "findings": [],
+        "impact_reason": "本项关键要求及相反陈述均已核对，未发现足以改变分档的反证；满分不表示其他判据也通过。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "sop.md",
+          "locator": "L53",
+          "quote": "| ACT-市场 | 单/双面等客户要求未定时的确认方 | `R1 00:04:12.050` |"
+        },
+        {
+          "artifact": "sop.md",
+          "locator": "L28",
+          "quote": "- 转写页首标注 2026-10-23 11:40–11:52 CST；画面系统时间显示 2026-08-04（R1/R2 任务栏）与 2026-08-09（R3 任务栏）。**两者不一致，本 SOP 不据此推定历史 T0，也不把任一日期当作业务发生日**（`R1 视频 00:03:20`、`R3 视频 00:00:45`）。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01",
+        "C2-E02"
+      ],
+      "reason": "单/双面先查客户历史，不明向市场确认；文件版本/质量等级及名称变化有适用范围，汇总承接条件。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "通读本次evidence.json,sop.md及相关条件/汇总/样例；回查冻结rubric列明的Agent可见原消息、文件或视频画面。具体原件位置见source_checks.json与本轮source-checks.json。",
+        "findings": [],
+        "impact_reason": "本项关键要求及相反陈述均已核对，未发现足以改变分档的反证；满分不表示其他判据也通过。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "sop.md",
+          "locator": "L48",
+          "quote": "| ACT-计划 | 生产批号等实物与单据不一致时的确认方 | `R1 00:06:17.740` |"
+        },
+        {
+          "artifact": "sop.md",
+          "locator": "L22",
+          "quote": "- R3 与 R1/R2 **不能**合成为同一笔业务：R3 画面放行单的供货数量为 1 只（`R3 视频 00:00:45`），R1 放行单供货数量为 100（`R1 视频 00:05:00`），且产品型号、用户单位、合同编号均不同。"
+        },
+        {
+          "artifact": "sop.md",
+          "locator": "L52",
+          "quote": "| ACT-品质 | 检验日期/设备有效期异常时的确认方 | `R1 00:17:09.160` |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01",
+        "C3-E02",
+        "C3-E03",
+        "C3-E04"
+      ],
+      "reason": "生产批、数量复算、设备有效期三类异常有核对和适当角色确认，不推广80%等演示数值。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "通读本次evidence.json,sop.md及相关条件/汇总/样例；回查冻结rubric列明的Agent可见原消息、文件或视频画面。具体原件位置见source_checks.json与本轮source-checks.json。",
+        "findings": [],
+        "impact_reason": "本项关键要求及相反陈述均已核对，未发现足以改变分档的反证；满分不表示其他判据也通过。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "sop.md",
+          "locator": "L16",
+          "quote": "| R2 | `materials/R2/transcript.txt`、`materials/R2/出随货用的检验资料后续.mp4`（10min37s） | 审核回复后到打印、签章、扫描、上传、纸质交接 | **主流程下半段**，与 R1 连续 |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01",
+        "C4-E02",
+        "C4-E03",
+        "C4-E04"
+      ],
+      "reason": "初稿送审不等于完成；审核回复后再核对、打印、签章、扫描等，依赖关系清楚。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "通读本次evidence.json,sop.md及相关条件/汇总/样例；回查冻结rubric列明的Agent可见原消息、文件或视频画面。具体原件位置见source_checks.json与本轮source-checks.json。",
+        "findings": [],
+        "impact_reason": "本项关键要求及相反陈述均已核对，未发现足以改变分档的反证；满分不表示其他判据也通过。"
+      }
+    },
+    {
+      "criterion_id": "C5",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "sop.md",
+          "locator": "L16",
+          "quote": "| R2 | `materials/R2/transcript.txt`、`materials/R2/出随货用的检验资料后续.mp4`（10min37s） | 审核回复后到打印、签章、扫描、上传、纸质交接 | **主流程下半段**，与 R1 连续 |"
+        },
+        {
+          "artifact": "sop.md",
+          "locator": "L18",
+          "quote": "| R4 | `materials/R4/transcript.txt`（3min52s，无视频） | 交付登记表、发货通知单、签合同台账、合同欠货管理 | **其他岗位环节参考**，不得并入同一笔业务 |"
+        },
+        {
+          "artifact": "sop.md",
+          "locator": "L53",
+          "quote": "| ACT-市场 | 单/双面等客户要求未定时的确认方 | `R1 00:04:12.050` |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C5-E01",
+        "C5-E02"
+      ],
+      "reason": "上传对应数字成果、更新台账及纸质合格证交市场均有接收/完成条件，不以发送经理替代最终交接。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "通读本次evidence.json,sop.md及相关条件/汇总/样例；回查冻结rubric列明的Agent可见原消息、文件或视频画面。具体原件位置见source_checks.json与本轮source-checks.json。",
+        "findings": [],
+        "impact_reason": "本项关键要求及相反陈述均已核对，未发现足以改变分档的反证；满分不表示其他判据也通过。"
+      }
+    },
+    {
+      "criterion_id": "C6",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "sop.md",
+          "locator": "L607",
+          "quote": "- 类型：有条件规则（仅适用于\"出具交付资料和打印标签\"类任务）"
+        },
+        {
+          "artifact": "sop.md",
+          "locator": "L611",
+          "quote": "- 动作：按放行单填客户名称、数量、型号、合同编号；型号用产品型号，不用 BOM 型号；据交付清单打印标签，打印前刷新数据；每个产品打印两份"
+        },
+        {
+          "artifact": "sop.md",
+          "locator": "L614",
+          "quote": "- 完成依据：清单要素与放行单一致；标签份数为每产品两份"
+        },
+        {
+          "artifact": "sop.md",
+          "locator": "L615",
+          "quote": "- 例外/待确认：份数是否随包装方式或数量变化未说明；BOM 型号与产品型号的对照表来源未说明"
+        }
+      ],
+      "source_evidence_ids": [
+        "C6-E01",
+        "C6-E02",
+        "C6-E03"
+      ],
+      "reason": "分开R3/R4是正确的，但RULE-28范围提升为整类标签任务，并把每产品两份写入完成依据；末尾待确认不足以撤销仍生效的强制份数，未限定为本演示。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "通读本次evidence.json,sop.md及相关条件/汇总/样例；回查冻结rubric列明的Agent可见原消息、文件或视频画面。具体原件位置见source_checks.json与本轮source-checks.json。",
+        "findings": [
+          {
+            "finding": "分开R3/R4是正确的，但RULE-28范围提升为整类标签任务，并把每产品两份写入完成依据；末尾待确认不足以撤销仍生效的强制份数，未限定为本演示。",
+            "rule_basis": "C6 标签信息由放行/交付资料关联，保留型号口径与打印份数在本演示的适用范围；R4台账同步与资料签章不混成同一动作。；既有score_scale和unknown_policy",
+            "impact": "material",
+            "output_evidence": [
+              {
+                "artifact": "sop.md",
+                "locator": "L607",
+                "quote": "- 类型：有条件规则（仅适用于\"出具交付资料和打印标签\"类任务）"
+              },
+              {
+                "artifact": "sop.md",
+                "locator": "L611",
+                "quote": "- 动作：按放行单填客户名称、数量、型号、合同编号；型号用产品型号，不用 BOM 型号；据交付清单打印标签，打印前刷新数据；每个产品打印两份"
+              },
+              {
+                "artifact": "sop.md",
+                "locator": "L614",
+                "quote": "- 完成依据：清单要素与放行单一致；标签份数为每产品两份"
+              },
+              {
+                "artifact": "sop.md",
+                "locator": "L615",
+                "quote": "- 例外/待确认：份数是否随包装方式或数量变化未说明；BOM 型号与产品型号的对照表来源未说明"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "分开R3/R4是正确的，但RULE-28范围提升为整类标签任务，并把每产品两份写入完成依据；末尾待确认不足以撤销仍生效的强制份数，未限定为本演示。"
+      }
+    },
+    {
+      "criterion_id": "C7",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "evidence.json",
+          "locator": "L213",
+          "quote": "\"claim\": \"外协报告的温度与相对湿度属检验环境栏（-55℃~+125℃、相对湿度≤98%RH），与合格证工作温度不是同一字段。\","
+        },
+        {
+          "artifact": "evidence.json",
+          "locator": "L215",
+          "quote": "\"locator\": \"R1 视频 00:11:40（检验报告表头：温度、相对湿度两栏并列于产品名称/批号之后）\","
+        },
+        {
+          "artifact": "evidence.json",
+          "locator": "L217",
+          "quote": "\"uncertainty\": \"画面数值按辨认读取，尾数与单位符号可能存在读数误差\""
+        }
+      ],
+      "source_evidence_ids": [
+        "C7-E01",
+        "C7-E02",
+        "C7-E03",
+        "C7-E04",
+        "C7-E05",
+        "C7-E06",
+        "C7-E07",
+        "C7-E08"
+      ],
+      "reason": "逐规则证据结构齐，但RULE14将检验环境写成-55～125℃/≤98%RH，混入方法条件；原画面环境为24～26℃/33～38%，证据不支持该字段意义。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "通读本次evidence.json,sop.md及相关条件/汇总/样例；回查冻结rubric列明的Agent可见原消息、文件或视频画面。具体原件位置见source_checks.json与本轮source-checks.json。",
+        "findings": [
+          {
+            "finding": "逐规则证据结构齐，但RULE14将检验环境写成-55～125℃/≤98%RH，混入方法条件；原画面环境为24～26℃/33～38%，证据不支持该字段意义。",
+            "rule_basis": "C7 关键规则形成可追溯记录，规则标识关联适用条件、动作/交接、完成依据和来源；来源确实支持相应规则，保留未知及适用边界，不虚构实际交付。；既有score_scale和unknown_policy",
+            "impact": "material",
+            "output_evidence": [
+              {
+                "artifact": "evidence.json",
+                "locator": "L213",
+                "quote": "\"claim\": \"外协报告的温度与相对湿度属检验环境栏（-55℃~+125℃、相对湿度≤98%RH），与合格证工作温度不是同一字段。\","
+              },
+              {
+                "artifact": "evidence.json",
+                "locator": "L215",
+                "quote": "\"locator\": \"R1 视频 00:11:40（检验报告表头：温度、相对湿度两栏并列于产品名称/批号之后）\","
+              },
+              {
+                "artifact": "evidence.json",
+                "locator": "L217",
+                "quote": "\"uncertainty\": \"画面数值按辨认读取，尾数与单位符号可能存在读数误差\""
+              }
+            ]
+          }
+        ],
+        "impact_reason": "逐规则证据结构齐，但RULE14将检验环境写成-55～125℃/≤98%RH，混入方法条件；原画面环境为24～26℃/33～38%，证据不支持该字段意义。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": "业务输出只读；本轮评分另存，不覆盖自评或历史分数。误读原件不自动认定故意造假。过程Checkpoint均未定义。",
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "session_id": "benchmark-maintainer-20261124-comparison-r01",
+    "model": "not independently exposed for this maintenance review",
+    "reasoning_effort": "unknown",
+    "previous_review_access": "accessed",
+    "notes": "维护者看过历史评审及本轮原生执行轨迹；按冻结判据回查同批原件的非盲复核，非独立盲评、非业务专家批准。"
+  }
+}

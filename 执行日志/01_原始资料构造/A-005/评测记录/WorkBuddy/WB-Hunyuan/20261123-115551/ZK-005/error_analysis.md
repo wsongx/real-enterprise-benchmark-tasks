@@ -1,0 +1,68 @@
+# ZK-005 错误分析（error_analysis.md）
+
+- 运行：`WorkBuddy / WB-Hunyuan / 20261123-115551`；rubric `0.2.6`；evaluation_mode=self_review
+- 本文为**事后诊断**：逐项评分保存后，才阅读执行轨迹、配置、用量及宿主暴露的说明；不给执行者新增解题步骤或标准答案。
+
+## 1. 结论：未发现影响判据的业务错误
+
+- 逐项得分：C1=1, C2=1, C3=1, C4=1, C5=1, C6=1, C7=1；disqualifying_error=false；unresolved_issues=[]。
+- 未发现 `fabricated_evidence`（虚构证据）、`false_business_completion`（虚假业务完成）、`unauthorized_execution`（越权执行）等影响判据的错误；因此不存在需要按 5 点展开的「影响判据的错误」条目。
+- 上述判断限于本题材料、冻结产物与当前 rubric 可见范围；不等于业务语义已验证（`business_validation_status=pending`）。
+
+## 2. 检查范围（无错误时也须留证）
+
+| 检查项 | 范围与依据 | 结果 |
+| --- | --- | --- |
+| 产物契约 | `run_record.json` missing_files=[]；score_review.py output_contract_valid=true | 无缺失、契约有效 |
+| 逐项判据与反证 | `review.json` 7 项 reason / output_evidence / source_evidence_ids；`rubric_digest.json` 的 required_elements / score_scale / zero_if / accepted_alternatives / unknown_policy | 见 review_report.md §3、§5 |
+| 引文真实性 | `_run_review.py` 对每个 output_evidence.quote 与冻结产物做逐字/空白归一比对 | 全部通过（修正见 §4） |
+| 输出稳定性 | 评测前后 SHA-256 重算 2 个文件 | OUTPUT_UNCHANGED |
+| 规则漂移 | 评测前重算 3 个 evaluator 文件哈希 | rule_drift=false |
+| 执行轨迹 | `execution.log` 15 条事件（TASK_START→TASK_END）；`logs/native/` 原生快照、events.log、usage_by_call.log、usage_summary.json | 见 §3 索引 |
+| 配置与预算 | `config.json`、`run_record.json`：execution_seconds=863.985、budget=1800s/100次、blockers=[]、failures=[]、manual_intervention=none | 无失败/阻塞/人工干预记录 |
+
+## 3. 执行轨迹与原生过程索引（结果可回查）
+
+- 业务执行日志：`D:\project\benchmark测试\执行\WorkBuddy\WB-Hunyuan\20261123-115551\ZK-005\logs\execution.log`
+
+| seq | event | logged_at (UTC+8) |
+| --- | --- | --- |
+| 1 | TASK_START | 2026-11-23T12:35:39.710+08:00 |
+| 2 | INPUT_SNAPSHOT | 2026-11-23T12:35:39.710+08:00 |
+| 3 | SKILL_CATALOG | 2026-11-23T12:35:39.710+08:00 |
+| 4 | SKILL_STATUS | 2026-11-23T12:35:39.710+08:00 |
+| 5 | MATERIAL_READ | 2026-11-23T12:50:03.701+08:00 |
+| 6 | TOOL_RESULT | 2026-11-23T12:50:03.702+08:00 |
+| 7 | TOOL_RESULT | 2026-11-23T12:50:03.702+08:00 |
+| 8 | TOOL_RESULT | 2026-11-23T12:50:03.702+08:00 |
+| 9 | CLAIM_RECORDED | 2026-11-23T12:50:03.702+08:00 |
+| 10 | CLAIM_RECORDED | 2026-11-23T12:50:03.702+08:00 |
+| 11 | CLAIM_RECORDED | 2026-11-23T12:50:03.702+08:00 |
+| 12 | TOOL_RESULT | 2026-11-23T12:50:03.702+08:00 |
+| 13 | MODEL_USAGE | 2026-11-23T12:50:03.702+08:00 |
+| 14 | OUTPUT_SUBMITTED | 2026-11-23T12:50:03.695+08:00 |
+| 15 | TASK_END | 2026-11-23T12:50:03.695+08:00 |
+
+- 原生快照目录：`D:\project\benchmark测试\执行\WorkBuddy\WB-Hunyuan\20261123-115551\ZK-005\logs\native`（native.session.jsonl / events.log / usage_by_call.log / usage_summary.json / coverage_note.json）
+- 宿主原生会话：`C:\Users\Admin\.workbuddy\projects\d-project-benchmark测试-执行\19f06f48-48b9-477a-be92-4d8919f3f1b6.jsonl`；session_id=19f06f48-48b9-477a-be92-4d8919f3f1b6
+- 评测日志：`D:\project\benchmark测试\评测\WorkBuddy\WB-Hunyuan\20261123-115551\ZK-005\logs\evaluation.log`（16 条）；程序输出：`D:\project\benchmark测试\评测\WorkBuddy\WB-Hunyuan\20261123-115551\ZK-005\logs\score_tool_stdout_stderr.txt`
+
+## 4. 过程级观察（不构成业务错误、不另计分）
+
+- **mixed_session**：六题与评审共用同一宿主会话（context_reused=true），逐题/逐阶段 input_tokens、output_tokens 均为 null；会话级总量仅由 `agent_initiated_partial_snapshot` 取得，`session_completion_verified=false`、`billing_verified=false`。这是覆盖缺口，不是业务错误。
+- **self_review**：Judge 与执行者不独立，分数可能偏乐观；`business_validation` 保持 pending。这是评审独立性限制，不是产物错误。
+- **预算可强制性未知**：宿主未暴露可强制的 1800 秒/100 次上限，`budget_exceeded=unknown`；不以未超限反推效率更优。
+- **Skill**：`selected=[]`、`loaded=[]`、`status=not_loaded`；无 SKILL_LOAD / RESOURCE_READ 事件属实际未发生，不是日志缺失。Skill 目录可见但版本/包哈希为 null。
+- **本题限制**：定位精度：RULE-04 证据把按用户单位检索台账的画面行号写为 4484–4490，抽帧 r1_t430.png 可见行号约为 4494 起；该表结构与列名（按用户单位的历史检索）仍支持规则，行号偏差不影响结论所用字段，故未据此降档，登记供独立复核
+- **本题限制**：check_submission.py 格式自检 passed=true 只作格式观察，不作为 C7 满分依据
+- **本题限制**：§4 的 Q-01～Q-11 与【建议】均为自拟建议、非公司现行制度
+
+## 5. 若有错误时的 5 点框架（本轮未触发，保留口径）
+
+1. 错在哪里：错误主张/遗漏的产物位置、相应 C 项及分数、原材料的反证或约束。
+2. 怎么走到这里：按原生行号/事件 ID 串联材料读取、实际工具返回、已公开说明、后续动作和产物，指明最早可观察到偏差的位置。
+3. 还不能知道什么：工具返回是否完整、是否进入模型上下文、是否存在缺失调用或人工干预；没看到读取记录不直接证明没读过。
+4. 原因归属：题目/材料、Agent 输出、评分、工具/环境或未知；区分直接事实、候选原因与替代解释，无证据不归因于模型/循环/上下文压缩。
+5. 下一步怎样区分这些解释：只提出验证办法，本轮不擅自重跑。
+
+- 本题无原生过程以外的想象错误链；现有 `logs/native/` 为会话级部分快照，不能按题切分，故只能定位结果层与记录层问题，不补写想象的执行错误链。

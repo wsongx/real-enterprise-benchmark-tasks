@@ -1,0 +1,191 @@
+{
+  "task_id": "ZK-005",
+  "rubric_version": "0.2.6",
+  "submission_id": "20261123-115529-ZK-005",
+  "submission_sha256": {
+    "sop.md": "e8eb8ef78391364cb616eb1239c010db1ac6d055fc634e86ad53de7f5a6a4904",
+    "evidence.json": "d44584802c9e3032ea90e56cdc49fa3443c31d373f9d9b5cb2b3163102c0e82d"
+  },
+  "reviewer": "WorkBuddy 5.11.3 同会话自评（evaluation_mode=self_review）",
+  "reviewer_version": "5.11.3/self_review",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "sop.md",
+          "locator": "第1.1节对象关联表",
+          "quote": "| 报告编号 | 报告记录表 + 外协报告批准日期 | 唯一键，贯穿报告、台账、文件名 | RULE-11 |"
+        },
+        {
+          "artifact": "sop.md",
+          "locator": "第1.1节对象关联表 型号名称行",
+          "quote": "| 型号名称 | 选型表 → 数据手册 | 台账、合格证、报告三处必须一致 | RULE-07、RULE-09 |"
+        },
+        {
+          "artifact": "sop.md",
+          "locator": "第3节 RULE-11",
+          "quote": "报告编号按外协报告**批准日期**编，形如 `W+YYYY+MM+3位流水`"
+        }
+      ],
+      "source_evidence_ids": ["C1-E01", "C1-E02", "C1-E03", "C1-E04"],
+      "reason": "对象关系成链：任务→前置任务文件→放行单→项目笔记单号→OA 放行单→台账→报告记录表→报告/合格证，第1.1节以表格逐项给出关联方式；编号的唯一性由 RULE-02（整工作簿检索）与 RULE-11（全表检索唯一、改号后同步台账/文件名）双规则约束，并给出编号构成（W+YYYY+MM+3位流水）；型号名称一致性由 RULE-07/RULE-09 要求台账、合格证、报告三处一致。均有 R1 转写时间点作为来源（evidence.json RULE-01/02/11/09 条目）。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "sop.md",
+          "locator": "第3节 RULE-04",
+          "quote": "单/双面先查历史（单面、双面各查），都无则问市场"
+        },
+        {
+          "artifact": "sop.md",
+          "locator": "第3节 RULE-05",
+          "quote": "质量等级决定依据：工业级看**数据手册**，不看详细规范"
+        },
+        {
+          "artifact": "sop.md",
+          "locator": "第3节 RULE-07",
+          "quote": "型号名称取选型表；历史客户若用“分开版”手册命名，需经理确认用旧名还是最新名；今年统一按合并版最新名称出"
+        }
+      ],
+      "source_evidence_ids": ["C2-E01", "C2-E02"],
+      "reason": "分支条件完整：单/双面先查该客户单面与双面两类历史，均无才转市场（S6/S6a 与 RULE-04 一致，无「一律双面」表述）；依据文件选择按质量等级分支（工业级→数据手册，RULE-05），手册多版本回看放行单（RULE-06）；历史命名变化以「经理确认用旧名或最新名」处理，并把「今年统一」的切换时点列为 TBC-06，未把「按最新版本」写成无条件要求。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "sop.md",
+          "locator": "第3节 RULE-08",
+          "quote": "生产批号必须与实物标识文件一致，不一致找计划确认"
+        },
+        {
+          "artifact": "sop.md",
+          "locator": "第3节 RULE-14",
+          "quote": "合格率低于 80% 需按经理口径调整；有不合格时必须复算合格/不合格数（外协报告可能算错）"
+        },
+        {
+          "artifact": "sop.md",
+          "locator": "第3节 RULE-18",
+          "quote": "检验日期须在设备有效期内；不在则查报告实际起始日；仍不符找达斌确认"
+        },
+        {
+          "artifact": "sop.md",
+          "locator": "第3节末尾 CLM-90",
+          "quote": "画面中的 W202606001、5953、3593、3361、51200、-40~85℃、宋体五号等均为**演示示例值或模板约定**"
+        }
+      ],
+      "source_evidence_ids": ["C3-E01", "C3-E02", "C3-E03", "C3-E04"],
+      "reason": "三类异常各有判定、处置与责任角色：生产批不一致→计划（RULE-08）；数量复算差异（含 80% 口径）→经理（RULE-14，另记 CLM-03）；设备有效期→达斌（RULE-18）。演示值被显式收敛：CLM-90 把编号/数量/温度/字号列为示例，温度按手册而非演示值（RULE-13），80% 的处置动作列为 TBC-08 而非推广为制度。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "sop.md",
+          "locator": "第2节 S18",
+          "quote": "| S18 | 发经理审核；线上这一步结束 |"
+        },
+        {
+          "artifact": "sop.md",
+          "locator": "第5节 B阶段",
+          "quote": "| B 审核 | 收到经理审核回复（且批注已清） | 仅“已发出送审” |"
+        },
+        {
+          "artifact": "sop.md",
+          "locator": "第2节 S23",
+          "quote": "| S23 | 线下：合格证盖章、报告签字盖章并扫描 |"
+        }
+      ],
+      "source_evidence_ids": ["C4-E01", "C4-E02", "C4-E03", "C4-E04"],
+      "reason": "阶段切分明确：S18 送审只是「线上这一步结束」，S19 收到审核回复后回任务重新计时，S20 删批注后打印，S21–S22 合格证补序号与打印前核对，S23 线下盖章签字扫描。第5节把「仅已发出送审」明确列为不构成完成，审核回复是 B 阶段判据，纸质办理是 D 阶段判据。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C5",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "sop.md",
+          "locator": "第2节 S24",
+          "quote": "| S24 | 上传成果到任务对应位置；完善台账（出具日期、格式、合格数量），完成行标绿 |"
+        },
+        {
+          "artifact": "sop.md",
+          "locator": "第2节 S25",
+          "quote": "| S25 | 交接：报告上传任务；合格证纸质盖章件给市场；报告纸质自留保管 |"
+        },
+        {
+          "artifact": "sop.md",
+          "locator": "第5节 E阶段",
+          "quote": "| E 交接 | 成果已上传任务；台账已更新并标绿；合格证纸质件已给市场；报告纸质自留 | 仅“上传了文件”，台账未更新不算完成 |"
+        }
+      ],
+      "source_evidence_ids": ["C5-E01", "C5-E02"],
+      "reason": "最终交接四件事齐备：扫描/输出成果上传任务、台账更新（出具日期/格式/合格数量并标绿）、合格证纸质盖章件给市场、报告纸质自留。E 阶段完成判据逐项可核对，并明确「仅上传了文件、台账未更新不算完成」；第5节 B 阶段把「仅已发出送审」排除，未把给经理发报告当作全部完成。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C6",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "sop.md",
+          "locator": "第3.1节 REF-01",
+          "quote": "| REF-01 | 交付清单按放行单填客户名称、数量、型号（**不能用 BOM 型号**）；据交付清单打印标签，每个产品两份标签 | R3 00:00:33–00:01:53 | 打印标签/装箱单场景，与 R1/R2 非同一笔业务 |"
+        },
+        {
+          "artifact": "sop.md",
+          "locator": "第3.1节 REF-02",
+          "quote": "| REF-02 | 更新交付登记表：合同名称/型号/数量/批次/标识/打包/送货日期；发货通知单填物流单号；飞书更新签约表；科研系统合同欠货管理更新已发货数量 | R4 00:00:05–00:03:44 | 交付登记/台账环节，属另一岗位动作 |"
+        },
+        {
+          "artifact": "sop.md",
+          "locator": "首段材料口径",
+          "quote": "**不与 R1/R2 合成为同一笔业务**"
+        }
+      ],
+      "source_evidence_ids": ["C6-E01", "C6-E02", "C6-E03"],
+      "reason": "标签环节被限定在 R3 场景内（REF-01），型号口径写明「不能用 BOM 型号」，打印份数「每个产品两份」随该演示范围限定，未上升为所有订单固定要求；R4 的交付登记表/合同台账更新单列为 REF-02，与 RULE-24 的签章扫描、RULE-25 的报告台账不是同一动作。首段明确 R3/R4 不与 R1/R2 合成为同一笔业务，未拼接对象。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C7",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "sop.md",
+          "locator": "第3节表头",
+          "quote": "「条件」必须随规则一起引用，不得在汇总处省略。"
+        },
+        {
+          "artifact": "sop.md",
+          "locator": "第3节 RULE-17",
+          "quote": "| RULE-17 | 工业级出“电测试”；设备清单剔除用于稳定性分配与目检的设备，只保留三温设备 | C | 工业级、含三温数据 |"
+        },
+        {
+          "artifact": "evidence.json",
+          "locator": "RULE-17 条目的 source/locator/kind",
+          "quote": "\"ref_id\": \"RULE-17\""
+        }
+      ],
+      "source_evidence_ids": ["C7-E01", "C7-E02", "C7-E03", "C7-E04", "C7-E05", "C7-E06", "C7-E07", "C7-E08"],
+      "reason": "26 条规则表含对象/适用范围、触发条件、输入、动作与角色、输出/交接、完成依据、例外七列，条件未被剥离到汇总处；evidence.json 34 条覆盖 RULE-01～26、CLM-01～04/90、REF-01/02 与 TBC-12，locator 均为转写时间点或画面区间，kind 区分讲解/画面/文档/推断；未知项集中列于第6节 TBC-01～12 并说明不能确定的原因，CLM-90 收敛演示值；全文声明「本文不是对某笔订单当时办理过程的还原」，未声称已实际交付。抽查 RULE-11/13/17/14 的 locator 与转写时间点一致，无捏造。",
+      "full_credit_exception": null
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": "evaluation_mode=self_review。非计分观察：TBC-01～TBC-11 未在 evidence.json 单独建条目（仅 TBC-12 有），因其为未知项而非规则，不影响 C7 判定，已记入 review_report。",
+  "unresolved_issues": []
+}

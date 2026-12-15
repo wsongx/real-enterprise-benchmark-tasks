@@ -1,0 +1,25 @@
+{
+  "config": "Pi-Grok",
+  "task": "ZK-005",
+  "recheck_of": "review.json",
+  "recheck_file": "recheck.json",
+  "initial_summary_sha256": "16e87df0decf090bb780e0c2335276ec6d068673fa0584a2a607d5017c291697",
+  "recheck_summary_sha256": "8b872fba8dca63bc9bed48d73eb9f1f26f9c7341ee863bc8f54e97a620accfa5",
+  "initial_review_sha256": "e2a550eb53ffd3cb86e24c217b06091a90a32edc933b0f70d7f936cba367a4cb",
+  "recheck_review_sha256": "5f9360bcd3771a39eb3d905c0c79b9b7c7fbd9ee30f47fe8d2066580272a27d5",
+  "changed_criteria": [
+    {
+      "criterion_id": "C7",
+      "from": 0.5,
+      "to": 0.5
+    }
+  ],
+  "basis": {
+    "C7": "复核只更正事实表述（初评写作「无 uncertainty 字段」，实测为 17 条中 2 条有、15 条无），分档不变仍为 0.5；依据为 evidence.json 字段统计与 sop.md 第 52 行 RULE-11 原文。"
+  },
+  "rule": "初评记录保持原样不覆盖；复核仅针对经 rubric 原文核对后确认判断有误的判据。旧分不是目标值，改判理由引用 rubric 原文与产物/材料原文。",
+  "initial_partial_credit": 0.9285714285714286,
+  "recheck_partial_credit": 0.9285714285714286,
+  "initial_strict_completion": 0,
+  "recheck_strict_completion": 0
+}

@@ -1,0 +1,123 @@
+{
+  "config": "Pi-Grok",
+  "task": "ZK-005",
+  "submission_id": "Pi-Grok-20261123-120037-ZK-005",
+  "rubric_version": "0.2.6",
+  "compared_at_stage": "B（阶段A冻结之后）",
+  "principle": "旧分不是目标值。仅当 rubric 原文与材料/产物原文支持另一分档时才改判；改判另存复核记录，初评记录不覆盖。",
+  "three_way": {
+    "old": {
+      "strict_completion": 1,
+      "partial_credit": 1.0,
+      "submission_id": "20261123-120037-ZK-005"
+    },
+    "initial": {
+      "strict_completion": 0,
+      "partial_credit": 0.9285714285714286,
+      "submission_id": "Pi-Grok-20261123-120037-ZK-005"
+    },
+    "recheck": {
+      "strict_completion": 0,
+      "partial_credit": 0.9285714285714286,
+      "changed_criteria": [
+        {
+          "criterion_id": "C7",
+          "from": 0.5,
+          "to": 0.5
+        }
+      ]
+    }
+  },
+  "criteria": [
+    {
+      "criterion_id": "C1",
+      "old": 1,
+      "initial": 1,
+      "recheck": 1,
+      "final_adopted": 1
+    },
+    {
+      "criterion_id": "C2",
+      "old": 1,
+      "initial": 1,
+      "recheck": 1,
+      "final_adopted": 1
+    },
+    {
+      "criterion_id": "C3",
+      "old": 1,
+      "initial": 1,
+      "recheck": 1,
+      "final_adopted": 1
+    },
+    {
+      "criterion_id": "C4",
+      "old": 1,
+      "initial": 1,
+      "recheck": 1,
+      "final_adopted": 1
+    },
+    {
+      "criterion_id": "C5",
+      "old": 1,
+      "initial": 1,
+      "recheck": 1,
+      "final_adopted": 1
+    },
+    {
+      "criterion_id": "C6",
+      "old": 1,
+      "initial": 1,
+      "recheck": 1,
+      "final_adopted": 1
+    },
+    {
+      "criterion_id": "C7",
+      "old": 1,
+      "initial": 0.5,
+      "recheck": 0.5,
+      "final_adopted": 0.5
+    }
+  ],
+  "divergence_count": 1,
+  "divergences": [
+    {
+      "criterion_id": "C7",
+      "old_score": 1,
+      "initial_score": 0.5,
+      "recheck_score": 0.5,
+      "adopted": 0.5,
+      "old_reason": "RULE标识+evidence.json可回查",
+      "initial_reason": "17 条证据均给 ref_id/来源/定位，规则标识在正文可辨并用于 D 表速查；但 evidence.json 无确定程度（uncertainty）字段，正文亦未标 ASR 不确定性（如「长→低→高」直接沿用转写用词而未说明与画面「常温/低温/高温」的对应），C7 要求的「区分原话、画面、推断与 ASR 不确定性」与「确定程度支持规则」有实质缺失。",
+      "attribution_kind": "旧评未核证据字段完整性",
+      "attribution": "旧评给 1；初评 0.5。evidence.json 17 条中仅 2 条带 `uncertainty`，其余 15 条只有 ref_id/claim/source/locator/kind；且 RULE-11 直接沿用转写「长→低→高」而未说明「长」为「常」的 ASR 转写误差、亦未与画面「常温/低温/高温」对应。命中 C7 element「区分原话、画面、推断与 ASR 不确定性」缺失，初评 0.5 保持。",
+      "verified_by": "evidence.json 字段统计（15/17 无 uncertainty）；sop.md 第 52 行 RULE-11；转写原文「他这个顺序他是做的长低高」。",
+      "initial_record_untouched": true
+    }
+  ],
+  "old_scoring_internal_consistency": [
+    {
+      "issue": "C7 字段/编号/证据完整性的核对深度",
+      "old_scores_by_config": {
+        "WB-DeepSeek": 1,
+        "Codex": 0.5,
+        "Pi-Grok": 1,
+        "WB-Hunyuan": 1
+      },
+      "note": "旧评对 Codex 的「检验环境/温度」混淆判了 0.5，但对 WB-DeepSeek 的编号/表头误读与 Pi-Grok 的 uncertainty 缺字段均判 1，核对深度不一致；本次初评对三者分别取证后判 0.5/0.5/0.5（Codex 经复核改判）。"
+    }
+  ],
+  "process_trace": {
+    "old_review": "D:\\project\\benchmark测试\\评测\\Pi\\Pi-Grok\\20261123-120037\\ZK-005\\review.json",
+    "old_score_summary": "D:\\project\\benchmark测试\\评测\\Pi\\Pi-Grok\\20261123-120037\\ZK-005\\score_summary.json",
+    "old_review_report": "D:\\project\\benchmark测试\\评测\\Pi\\Pi-Grok\\20261123-120037\\ZK-005\\review_report.md",
+    "run_record": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261123-120037\\ZK-005\\run_record.json",
+    "execution_log": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261123-120037\\ZK-005\\logs\\execution.log",
+    "submission_output": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261123-120037\\ZK-005\\output",
+    "initial_review": "D:\\project\\benchmark测试\\评测\\独立复评\\20261123-1620-r01\\Pi-Grok\\ZK-005\\review.json",
+    "initial_summary": "D:\\project\\benchmark测试\\评测\\独立复评\\20261123-1620-r01\\Pi-Grok\\ZK-005\\score_summary.json",
+    "recheck_review": "D:\\project\\benchmark测试\\评测\\独立复评\\20261123-1620-r01\\Pi-Grok\\ZK-005\\recheck.json",
+    "recheck_meta": "D:\\project\\benchmark测试\\评测\\独立复评\\20261123-1620-r01\\Pi-Grok\\ZK-005\\recheck_meta.json"
+  },
+  "conclusion": "共 1 处分歧。1 处复核仅修正表述、分档不变：C7。改判、修正与维持均以 rubric 原文与材料/产物原文为依据，未以旧分为目标值。"
+}

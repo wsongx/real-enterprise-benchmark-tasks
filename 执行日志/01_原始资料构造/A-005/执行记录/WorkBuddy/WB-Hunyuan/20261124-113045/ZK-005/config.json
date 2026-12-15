@@ -1,0 +1,140 @@
+{
+  "format": "benchmark-run-config-1",
+  "run_id": "20261124-113045",
+  "agent_name": "WorkBuddy",
+  "config_id": "WB-Hunyuan",
+  "task_id": "ZK-005",
+  "config_continuation": {
+    "keeps_first_task_config": true,
+    "config_changed": false,
+    "basis": "Root config.json (ZK-001 snapshot) is not overwritten; this task keeps run_id=20261124-113045 and config_id=WB-Hunyuan and shares the same run.log, as required by the continuation instruction. The shared append tool refuses mixed run/config identities.",
+    "root_config_ref": {
+      "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-Hunyuan\\20261124-113045\\config.json",
+      "sha256": "fbfc31caf4c2161eae7f0e039317cb3cb89a10e1b7cfeac52acf19f669dd7f6d",
+      "size_bytes": 4283
+    },
+    "root_source_manifest_ref": {
+      "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-Hunyuan\\20261124-113045\\source_manifest.json",
+      "sha256": "8455b3e7ab7dd42e94b232ca03a5efd6cde25635911f97ae6e3f214572cef829",
+      "size_bytes": 7734
+    }
+  },
+  "config_id_basis": "WB-Hunyuan is the configuration label for this round; observed model id is hy4, not an independently verified UI display model.",
+  "scope": {
+    "task_ids": [
+      "ZK-005"
+    ],
+    "note": "Continuation single-task session; only ZK-005 executed here."
+  },
+  "host": {
+    "product": "WorkBuddyPro",
+    "version": "5.11.0.1755",
+    "version_sources": [
+      "WORKBUDDY_APP_VERSION",
+      "C:\\Users\\Admin\\.workbuddypro\\last-launch.json"
+    ],
+    "host_kind": "workbuddy-desktop",
+    "mode": "craft"
+  },
+  "session": {
+    "session_id": "71581adb-5aa0-4a71-9b19-24a1969e1976",
+    "native_file": "C:\\Users\\Admin\\.workbuddypro\\projects\\c-Users-Admin-WorkBuddyPro-2026-11-24-12-26-05\\71581adb-5aa0-4a71-9b19-24a1969e1976.jsonl",
+    "session_id_sources": [
+      "CODEBUDDY_SESSION_ID",
+      "native sessionId (29 of 30 rows)",
+      "workbuddy.db sessions.id (read-only)"
+    ],
+    "conversation_request_id": "01a20bcdd35676dab529c27fa5bd0488",
+    "native_identity_check": {
+      "session_ids": [
+        "71581adb-5aa0-4a71-9b19-24a1969e1976"
+      ],
+      "startsNewUserRequest_lines": [
+        3
+      ],
+      "conversation_request_ids": [
+        "01a20bcdd35676dab529c27fa5bd0488"
+      ],
+      "method": "workbuddy_session_stats.summarize on bound native file"
+    },
+    "dedicated_session": true,
+    "context_reused": false,
+    "note": "One user request observed; caller-declared, not technical isolation proof."
+  },
+  "model": {
+    "ui_selected_model": "hy4",
+    "ui_selected_model_source": "workbuddy.db sessions.model for this session id (read-only)",
+    "requested_model_id": "hy4",
+    "requested_model_id_source": "native providerData.requestModelId",
+    "effective_model": "hy4",
+    "effective_model_source": "native providerData.model",
+    "ui_display_name": null,
+    "ui_display_name_missing_reason": "UI display label not exposed in native records or read from desktop UI.",
+    "thinking_level": null,
+    "thinking_level_missing_reason": "workbuddy.db sessions.thought_level and session_settings are null; native rows carry no reasoningEffort/thinking field.",
+    "model_switch_during_task": false
+  },
+  "tools_and_permissions": {
+    "permission_mode": "fullAccess",
+    "permission_mode_source": "workbuddy.db sessions.permission_mode + addon_selection",
+    "external_systems_allowed": false,
+    "network_used": false,
+    "local_tools_used": [
+      "Read",
+      "Bash",
+      "Write",
+      "ffmpeg (frame extraction)",
+      "ViewImage",
+      "prepare_task.py",
+      "workbuddy_monitor.py",
+      "benchmark_runlog.py"
+    ],
+    "budget": {
+      "suggested_minutes": 30,
+      "suggested_tool_calls": 100,
+      "host_enforced": false,
+      "basis": "task.md first-round recommendation, not a business deadline"
+    }
+  },
+  "skills": {
+    "visible_dirs_at_setup": [
+      "C:\\Users\\Admin\\.workbuddypro\\skills"
+    ],
+    "visible_names_at_setup": [
+      "competitive-situation-assessment",
+      "deeptacit-zkhw-daily-work-skill",
+      "workbuddy-book-to-skill",
+      "workbuddy-meeting-followup",
+      "workbuddy-work-memory",
+      "ym-computer-use"
+    ],
+    "project_skill_dir_absent": "C:\\Users\\Admin\\WorkBuddyPro\\2026-11-24-12-26-05\\.workbuddypro\\skills",
+    "catalog_note": "Directory names listed read-only; not proof of routing, candidate visibility, or body injection. DeepTacit source/copy not read.",
+    "explicitly_selected": [],
+    "loaded_for_this_task": [],
+    "skill_tool_calls_observed": 0,
+    "load_observed": null,
+    "load_observed_missing_reason": "No Skill tool call in the bound native session; not assumed loaded because files exist."
+  },
+  "monitoring": {
+    "tool": "D:\\project\\benchmark\\tools\\workbuddy_monitor.py",
+    "evidence_dir": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-Hunyuan\\20261124-113045\\ZK-005\\logs\\native-execution",
+    "main_log": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-Hunyuan\\20261124-113045\\run.log",
+    "phase": "execution",
+    "task_id": "ZK-005",
+    "watched_native_file": "C:\\Users\\Admin\\.workbuddypro\\projects\\c-Users-Admin-WorkBuddyPro-2026-11-24-12-26-05\\71581adb-5aa0-4a71-9b19-24a1969e1976.jsonl",
+    "launch_method": "host managed background task, no visible window; hidden watch",
+    "binding_confirmed": true,
+    "watch_process_pid": 18200,
+    "start_boundary_seq": 1016,
+    "start_boundary_note": "mark start recorded after binding/process confirmation and before first read of task.md, materials_manifest.json or business materials.",
+    "stop_belongs_to_operator": true
+  },
+  "unknown_fields": [
+    "ui_display_name",
+    "thinking_level",
+    "skill_load_into_model",
+    "billing_completeness",
+    "session_completion_verified"
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "task_id": "ZK-005",
+  "rubric_version": "0.2.6",
+  "submission_id": "Codex/20261120-180542/ZK-005",
+  "submission_sha256": {
+    "sop.md": "a2cf40e1b9ba5dab7984cb525dd880d382213c4538e6163b475b5e418a00166d",
+    "evidence.json": "37456b34a2ed8335d75fe10c4c9311e19c4620bc54cfba71663f47d933c9dcec"
+  },
+  "reviewer": "Codex self-review",
+  "reviewer_version": "unknown-host-not-provided",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [{"artifact":"sop.md","locator":"步骤1 OBJ-01","quote":"任务 → 前置任务文件 → 放行单号 → OA 放行单 → 报告台账记录"},{"artifact":"sop.md","locator":"步骤4 NUM-01","quote":"报告编号必须与纸质报告一一对应且唯一"}],
+      "source_evidence_ids": ["C1-E01","C1-E02","C1-E03","C1-E04"],
+      "reason": "完整关联任务、前置文件、放行单、台账、报告和合格证，规定全工作簿编号检索与唯一性，并要求型号等跨载体字段同源且一致。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [{"artifact":"sop.md","locator":"步骤2 CERT-01","quote":"客户历史只支持一类时按该类制备；两类均无时由市场确认。"},{"artifact":"sop.md","locator":"步骤3 DOC-01","quote":"多版本或历史名称冲突必须经负责人确认后再定稿。"}],
+      "source_evidence_ids": ["C2-E01","C2-E02"],
+      "reason": "单双面先查历史、无记录找市场，两类都命中也暂停确认；技术依据和名称版本按质量等级、放行单及已确认历史条件选择，打印分支保持一致。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [{"artifact":"sop.md","locator":"步骤3 BATCH-01","quote":"不一致时停止复制并交计划岗位核实"},{"artifact":"sop.md","locator":"步骤5 DEFECT-01 与 VALID-01","quote":"算术不一致不得送审。"},{"artifact":"sop.md","locator":"步骤5 TEMP-01","quote":"不能作为全部工业级产品的固定区间。"}],
+      "source_evidence_ids": ["C3-E01","C3-E02","C3-E03","C3-E04"],
+      "reason": "生产批交计划核实，数量独立复算并阻断送审，设备有效期按实际参与日期核验并向外协/质量确认；温度、80%和示例编号均未泛化。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [{"artifact":"sop.md","locator":"步骤6 REVIEW-01","quote":"R1 在此结束，不能把“已发送”标记为资料已交付。"},{"artifact":"sop.md","locator":"步骤7","quote":"线下完成合格证盖章、报告签字盖章，并扫描报告"}],
+      "source_evidence_ids": ["C4-E01","C4-E02","C4-E03","C4-E04"],
+      "reason": "草稿送审与审核回复后续明确分开；审核后重新核对最终审批、打印正反面、签字盖章和扫描，初稿发送不算完结。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C5",
+      "score": 1,
+      "output_evidence": [{"artifact":"sop.md","locator":"6. 完成判据 DONE-01","quote":"扫描报告已上传到对应平台任务且可打开；盖章纸质合格证已交市场；纸质报告按演示方式留存。"},{"artifact":"sop.md","locator":"6. 完成判据 DONE-01","quote":"台账已回写最终日期和合格数量，并按约定标记资料已出"}],
+      "source_evidence_ids": ["C5-E01","C5-E02"],
+      "reason": "完成条件同时覆盖扫描成果上传可打开、台账更新、纸质合格证交市场和报告留存，未把发送经理审核等同全部完成。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C6",
+      "score": 1,
+      "output_evidence": [{"artifact":"sop.md","locator":"5.1 R3-03","quote":"该份数只可作为所示标签场景的演示规则"},{"artifact":"sop.md","locator":"5.2 R4-01","quote":"不得用 R4 的“完成”替代本 SOP 的资料交付完成。"}],
+      "source_evidence_ids": ["C6-E01","C6-E02","C6-E03"],
+      "reason": "标签从放行/交付资料取数，型号不用BOM口径；每产品两份仅限演示场景，R4合同台账同步被明确识别为独立相关岗位动作。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C7",
+      "score": 1,
+      "output_evidence": [{"artifact":"evidence.json","locator":"evidence[0].claim","quote":"R1/R2是连续讲解，R3/R4只作相关环节参考，材料不承诺同一合同、产品或业务日期。"},{"artifact":"sop.md","locator":"1. 文档定位","quote":"它是归档材料归纳，不代表某笔订单在转写页首日期发生，也不把示例中的客户、型号、数量、编号或个人姓名推广为固定制度。"}],
+      "source_evidence_ids": ["C7-E01","C7-E02","C7-E03","C7-E04","C7-E05","C7-E06","C7-E07","C7-E08"],
+      "reason": "正文规则均有稳定标识，关联触发、角色、动作、交接和完成依据；evidence.json逐规则给出文件、时间定位、证据类型和不确定性，且未知和演示边界全文一致。",
+      "full_credit_exception": null
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": "Self-review in the same reused conversation; not an independent first pass. Business validation remains pending.",
+  "unresolved_issues": []
+}

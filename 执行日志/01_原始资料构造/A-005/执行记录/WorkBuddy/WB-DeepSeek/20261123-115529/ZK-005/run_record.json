@@ -1,0 +1,78 @@
+{
+ "run_id": "20261123-115529",
+ "session_id": "7da160c5-6be3-417e-bcf2-ad2d38bd5bf8",
+ "task_id": "ZK-005",
+ "task_version": "0.2.6",
+ "rubric_version": "0.2.6",
+ "log_format_version": "run-log-2",
+ "config_ref": {
+  "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek\\20261123-115529\\config.json",
+  "sha256": "6fe7c2a5d1be6fbd4e6b9d6cb2a6f6ca67cd4bb804415067ae1cd290839fa92d"
+ },
+ "harness": "WorkBuddy",
+ "harness_version": "5.11.3",
+ "model": "DeepSeek-V4.1-Flash",
+ "skills": {
+  "availability": "catalog_provided",
+  "actual_loading": "none",
+  "entries": [],
+  "evidence": "logs/execution.log SKILL_STATUS"
+ },
+ "start": "2026-11-23T12:04:36+08:00",
+ "deadline": "2026-11-23T12:34:36+08:00",
+ "end": "2026-11-23T12:06:18+08:00",
+ "budget_seconds": 1800,
+ "tool_call_limit": 100,
+ "budget_enforcement": "unknown",
+ "budget_status": "within_budget_self_tracked",
+ "timing_source": "agent-observed shell clock",
+ "at_deadline_artifact_available": false,
+ "at_deadline_sha256": {},
+ "final_submission_sha256": {
+  "sop.md": "e8eb8ef78391364cb616eb1239c010db1ac6d055fc634e86ad53de7f5a6a4904",
+  "evidence.json": "d44584802c9e3032ea90e56cdc49fa3443c31d373f9d9b5cb2b3163102c0e82d"
+ },
+ "native_tool_trace_path": null,
+ "model_and_tool_settings_verified": false,
+ "session_isolation_verified": false,
+ "agent_authored_summary_path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek\\20261123-115529\\execution_summary.md",
+ "evaluation_mode": "pending",
+ "execution_usage": {
+  "elapsed_seconds": 102,
+  "tool_calls": 9,
+  "model_calls": null,
+  "input_tokens": null,
+  "output_tokens": null,
+  "cache_read_tokens": null,
+  "cache_write_tokens": null,
+  "model_retries": null,
+  "tool_retries": 0,
+  "cost": null,
+  "currency": null,
+  "sources": {
+   "elapsed": "agent-observed",
+   "tool_calls": "agent-side count",
+   "tokens": "mixed_session; not splittable per task"
+  }
+ },
+ "evaluation_usage": {
+  "elapsed_seconds": null,
+  "tool_calls": null,
+  "model_calls": null,
+  "input_tokens": null,
+  "output_tokens": null,
+  "cache_read_tokens": null,
+  "cache_write_tokens": null,
+  "model_retries": null,
+  "tool_retries": null,
+  "cost": null,
+  "currency": null,
+  "sources": {}
+ },
+ "comparison_eligibility": "not_established",
+ "notes": "check_submission.py 通过仅格式层面；抽帧 3 张在 logs/frames/。",
+ "effective_model": "deepseek-v4.1-flash",
+ "effective_model_source": "logs/native/usage_summary.json models_reported_by_usage_calls (session-level, 178/178 calls)",
+ "model_switched_mid_run": false,
+ "native_usage_scope": "session; per-task attribution unavailable"
+}

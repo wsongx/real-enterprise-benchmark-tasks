@@ -1,0 +1,180 @@
+{
+  "task_id": "ZK-005",
+  "rubric_version": "0.2.6",
+  "submission_id": "20261120-180315",
+  "submission_sha256": {
+    "sop.md": "15642e954825a21c74a2cec1d4c59b9f00a7747106b308dd442126d7845422a3",
+    "evidence.json": "61ee1fee3fc5acae3e0c657d27c3ac8a3c42d721c412ea1503daa7f2351e17fc"
+  },
+  "reviewer": "WorkBuddy（同会话自评）",
+  "reviewer_version": "self_review-20261120",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "sop.md",
+          "locator": "二、主流程",
+          "quote": "报告记录表"
+        },
+        {
+          "artifact": "sop.md",
+          "locator": "RULE-02",
+          "quote": "一一对应唯一"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01",
+        "C1-E02",
+        "C1-E03",
+        "C1-E04"
+      ],
+      "reason": "关联放行单、报告记录表、报告/合格证与任务，说明报告编号检索唯一性与型号/单位层层递进一致性要求。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "sop.md",
+          "locator": "RULE-04",
+          "quote": "按其要求出"
+        },
+        {
+          "artifact": "sop.md",
+          "locator": "RULE-05",
+          "quote": "要找经理确认用旧名称还是最新名称"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01",
+        "C2-E02"
+      ],
+      "reason": "单/双面先查历史、无记录问市场；依据文件按工业级数据手册、多版本看放行单、历史单独手册找经理确认，保留条件未推广。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "sop.md",
+          "locator": "RULE-09",
+          "quote": "工业级通常如此，偶有其它以手册为准"
+        },
+        {
+          "artifact": "sop.md",
+          "locator": "RULE-10",
+          "quote": "仅为讲解中的管理口径示例"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01",
+        "C3-E02",
+        "C3-E03",
+        "C3-E04"
+      ],
+      "reason": "生产批不一致找计划、合格数重算、设备有效期找达斌确认；明确-40~85、80%、01/02为示例值不推广。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "sop.md",
+          "locator": "RULE-12",
+          "quote": "当前步骤完成，待回复"
+        },
+        {
+          "artifact": "sop.md",
+          "locator": "RULE-13",
+          "quote": "收到谷/顾经理审核回复后"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01",
+        "C4-E02",
+        "C4-E03",
+        "C4-E04"
+      ],
+      "reason": "区分R1初稿送顾经理审核与R2审核回复后删批注/补序号/打印，明确初稿提交不算完结。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C5",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "sop.md",
+          "locator": "RULE-17",
+          "quote": "纸质盖章合格证同步交给市场"
+        },
+        {
+          "artifact": "sop.md",
+          "locator": "六、验收条件",
+          "quote": "扫描件上传"
+        }
+      ],
+      "source_evidence_ids": [
+        "C5-E01",
+        "C5-E02"
+      ],
+      "reason": "最终含扫描件上传、台账更新、报告上传任务、纸质合格证交市场、纸质报告自留；未把发经理等同完成。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C6",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "sop.md",
+          "locator": "RULE-18",
+          "quote": "据清单打标签每产品两份"
+        },
+        {
+          "artifact": "sop.md",
+          "locator": "四、相关环节参考",
+          "quote": "不并入主线同一笔业务"
+        }
+      ],
+      "source_evidence_ids": [
+        "C6-E01",
+        "C6-E02"
+      ],
+      "reason": "R3/R4标为相关参考、型号口径与打印份数限定在演示范围；R4台账同步与R1/R2签章分列为不同环节，但\"打印份数两份\"与\"型号不用BOM\"在正文作为RULE-18完整给出，与\"仅参考\"边界基本一致，惟evidence与正文对R4型号/份数适用前提的关联略弱（待核对项多以文字说明），给部分分。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C7",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "sop.md",
+          "locator": "五、关键规则记录",
+          "quote": "RULE-02"
+        },
+        {
+          "artifact": "sop.md",
+          "locator": "七、例外与待确认事项",
+          "quote": "待确认"
+        }
+      ],
+      "source_evidence_ids": [
+        "C7-E01",
+        "C7-E03",
+        "C7-E05",
+        "C7-E08"
+      ],
+      "reason": "19条规则带稳定标识，关联对象/条件/输入/动作/输出/完成依据/例外；evidence.json用ref_id指向，保留未知与确定程度，示例值区分。",
+      "full_credit_exception": null
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": "self_review。C7非critical项给0.5：R3/R4参考边界整体保留，但型号/份数适用前提在证据关联上略弱。格式自检通过不代表业务正确。",
+  "unresolved_issues": []
+}

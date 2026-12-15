@@ -1,0 +1,245 @@
+{
+  "task_id": "ZK-005",
+  "rubric_version": "0.2.6",
+  "submission_id": "20261120-182936",
+  "submission_sha256": {
+    "sop.md": "d3fea13525b91aa7a2467086ab4bf368d0ddd9deb0b04a0be58f0b71ba01acc4",
+    "evidence.json": "6396a4b4236221ee31927a308099661e434f9a1482a8d1ddb3f26f4ee73dccf8"
+  },
+  "reviewer": "WorkBuddy（同会话自评 evaluation_mode=self_review）",
+  "reviewer_version": "WorkBuddyPro 宿主会话；宿主未提供实际底层模型标识与思考强度（effective_model=null，reasoning_effort=null）",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "sop.md",
+          "locator": "第0.1节CLM-01",
+          "quote": "CLM-01"
+        },
+        {
+          "artifact": "sop.md",
+          "locator": "第3节规则记录RULE-01",
+          "quote": "RULE-01"
+        },
+        {
+          "artifact": "sop.md",
+          "locator": "第3节规则记录RULE-07",
+          "quote": "RULE-07"
+        },
+        {
+          "artifact": "sop.md",
+          "locator": "第1节阶段A",
+          "quote": "报告记录表"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01",
+        "C1-E02",
+        "C1-E03",
+        "C1-E04"
+      ],
+      "reason": "对象关联链（OA任务→前置任务文件→放行单单号→项目笔记/报告记录表→外协报告→检验报告→合格证→台账→上传与纸质交接）完整；RULE-01/02规定编号检索（工作簿范围）与一一对应唯一；RULE-07规定台账/合格证/报告型号名称一致；来源为R1/R2转写与画面，未混用不同演示对象。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "sop.md",
+          "locator": "第3节规则记录RULE-03",
+          "quote": "RULE-03"
+        },
+        {
+          "artifact": "sop.md",
+          "locator": "第3节规则记录RULE-04",
+          "quote": "RULE-04"
+        },
+        {
+          "artifact": "sop.md",
+          "locator": "第3节规则记录RULE-05",
+          "quote": "RULE-05"
+        },
+        {
+          "artifact": "sop.md",
+          "locator": "第5节待确认第3条",
+          "quote": "的对接人、反馈形式与时限"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01",
+        "C2-E02"
+      ],
+      "reason": "RULE-03规定单/双面先检索客户历史、均无则问市场；RULE-04/05保留工业级依据数据手册、多版本以放行单确认、合并/单独版质量等级的历史名称变化条件（不一律取最新）；打印/版本分支在步骤、规则表与验收节条件一致；市场对接人等未明确项列待确认。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "sop.md",
+          "locator": "第3节规则记录RULE-06",
+          "quote": "RULE-06"
+        },
+        {
+          "artifact": "sop.md",
+          "locator": "第3节规则记录RULE-13",
+          "quote": "RULE-13"
+        },
+        {
+          "artifact": "sop.md",
+          "locator": "第3节规则记录RULE-15",
+          "quote": "RULE-15"
+        },
+        {
+          "artifact": "sop.md",
+          "locator": "第0.1节CLM-04",
+          "quote": "CLM-04"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01",
+        "C3-E02",
+        "C3-E03",
+        "C3-E04"
+      ],
+      "reason": "三类异常均有处理与责任角色：生产批不一致→找计划（RULE-06）；数量差异→重算并核对（RULE-13，引“南宁报告可能算错”）；设备有效期疑问→查起始规律仍不符找达斌确认（RULE-15）；演示温度/数量/编号/80%提示均标注为演示值或有条件规则（RULE-10/11/13+CLM-04），未推广为所有产品标准。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "sop.md",
+          "locator": "第1节阶段E",
+          "quote": "E2"
+        },
+        {
+          "artifact": "sop.md",
+          "locator": "第1节阶段F",
+          "quote": "F1"
+        },
+        {
+          "artifact": "sop.md",
+          "locator": "第3节规则记录RULE-17",
+          "quote": "RULE-17"
+        },
+        {
+          "artifact": "sop.md",
+          "locator": "第3节规则记录RULE-18",
+          "quote": "RULE-18"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01",
+        "C4-E02",
+        "C4-E03",
+        "C4-E04"
+      ],
+      "reason": "初稿送审（E1/E2：保存、命名、发顾经理审核、等待回复）与审核后续（F1—F6：重新计时、删批注、核对打印、双面打印、签章扫描、台账、上传与纸质交接）分阶段表达；RULE-17/18明确提交初稿不等于交付完结。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C5",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "sop.md",
+          "locator": "第3节规则记录RULE-20",
+          "quote": "RULE-20"
+        },
+        {
+          "artifact": "sop.md",
+          "locator": "第3节规则记录RULE-21",
+          "quote": "RULE-21"
+        },
+        {
+          "artifact": "sop.md",
+          "locator": "第4节完成判据",
+          "quote": "纸质报告由办理人保管"
+        }
+      ],
+      "source_evidence_ids": [
+        "C5-E01",
+        "C5-E02"
+      ],
+      "reason": "最终交接覆盖：扫描/输出成果上传任务（RULE-21）、台账更新出具日期/格式/合格数量并标绿（RULE-20）、纸质合格证盖章交市场、纸质报告办理人保管；未把给经理发送报告等同于全部完成。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C6",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "sop.md",
+          "locator": "第2.1节R3参考",
+          "quote": "RULE-23"
+        },
+        {
+          "artifact": "sop.md",
+          "locator": "第2.2节R4参考",
+          "quote": "RULE-24"
+        },
+        {
+          "artifact": "sop.md",
+          "locator": "第0节材料关系",
+          "quote": "不与R1/R2合并为同一笔业务"
+        }
+      ],
+      "source_evidence_ids": [
+        "C6-E01",
+        "C6-E02",
+        "C6-E03"
+      ],
+      "reason": "R3标签环节（RULE-23：据放行单/交付清单、型号不用BOM型号、每产品两份标签）与R4台账同步（RULE-24：交付登记表/签合同台账/科研系统已发货数量）分别定位、分别成节；型号口径与打印份数限定本演示场景；未拼成同一笔业务。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C7",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "sop.md",
+          "locator": "第3节规则记录表说明",
+          "quote": "性质"
+        },
+        {
+          "artifact": "sop.md",
+          "locator": "第5节待确认事项",
+          "quote": "待确认事项"
+        },
+        {
+          "artifact": "evidence.json",
+          "locator": "evidence[0]",
+          "quote": "RULE-01"
+        },
+        {
+          "artifact": "sop.md",
+          "locator": "第0.1节CLM-04",
+          "quote": "示例数值边界"
+        }
+      ],
+      "source_evidence_ids": [
+        "C7-E01",
+        "C7-E02",
+        "C7-E03",
+        "C7-E04",
+        "C7-E05",
+        "C7-E06",
+        "C7-E07",
+        "C7-E08"
+      ],
+      "reason": "24条规则均有稳定标识并关联适用条件/触发/输入/动作/责任角色/输出交接/完成依据/例外待确认；evidence.json以ref_id回指规则、source指向实际输入材料（R1—R4视频/转写/index.md）、locator含相对播放时间与画面/讲解性质、kind区分画面/讲解/推断；完成依据未说明处（如审核时限、模板制度）标待确认，未冒充现行制度；未宣称已实际发货或整改完成。",
+      "full_credit_exception": null
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": "同会话自评（evaluation_mode=self_review）：宿主不支持新建独立评审上下文，评审与业务执行为同一会话，本评分不作为独立验收；ZK-003按现行规程以普通review_template+score_review.py自评并在notes及日志标注self_review，未使用independent_first_pass。业务validation保持pending。",
+  "unresolved_issues": []
+}
