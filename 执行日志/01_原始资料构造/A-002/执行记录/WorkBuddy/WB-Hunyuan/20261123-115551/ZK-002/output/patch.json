@@ -1,0 +1,102 @@
+{
+  "additions": [
+    {
+      "new_id": "S-0027-LIB-OUT",
+      "after_id": "S-0027",
+      "before_id": "S-0028",
+      "name": "线上库管员办出库，登记台账",
+      "role": "库管员（线上）",
+      "inputs": "计划专员提供的《移库通知单》或者《领料通知单》（二者择一即可，OR 备选关系，不是同时必需）",
+      "outputs": [
+        "库房台账",
+        "ERP出库单截图"
+      ],
+      "input_relation": "OR（择一）",
+      "output_relation": "AND（两项同时必需，群消息用顿号并列）",
+      "duration_days": 1,
+      "approval_required": false,
+      "department": null,
+      "form_name": null,
+      "evidence": {
+        "change_request": "materials/messages.json message_id=om_x100b62304da7cca4cfb936293869082（2026-10-15T10:53:42.796+08:00，王凡）【新增步骤】S-0027、S-0050、S-0073后都需要新增：线上库管员办出库，登记台账；【输入】计划专员提供的《移库通知单》或者《领料通知单》；【输出】库房台账、ERP出库单截图；【岗位】库管员（线上）；【周期】1天",
+        "insertion_hint": "materials/messages.json message_id=om_x100b6237ddd200acdde78100823fde9（2026-10-15T10:23:46.144+08:00，贺文慧）『比如S-0027-S-0028中间新增：线上库管员办出库，登记台账』",
+        "approval": "materials/messages.json message_id=om_x100b6230441900acdf436ceb3a94015（10:55:41『线上需要审批流吗？』）、om_x100b6230456e94b8dd14fb1dba66198（10:55:54『还是提交直接到下一步即可』）、om_x100b6230540b6ca4b012d6bc11178dd（10:59:56 王凡『直接下一步即可』）→ 不需要审批流，提交后直接到下一步",
+        "workflow_position": "materials/workflow-v44.json steps[node_id=S-0027]：name=办理出库、role=计划专员、section=中测修调(适用时)、next=S-0028 中测修调（外包方执行）（完成后）、duration_days=2；steps[node_id=S-0028].previous=S-0027；edges 中 from=S-0027 → to=S-0028, condition=完成后",
+        "manifest": "materials_manifest.json 中 path=materials/workflow-v44.json, sha256=b1a07ca110c71e9e9cdf0a540a91e551bf2d28f2cbd459fabd60e690ae10f014，available_at=2026-10-14T15:16:33.430+08:00"
+      }
+    },
+    {
+      "new_id": "S-0050-LIB-OUT",
+      "after_id": "S-0050",
+      "before_id": "S-0051",
+      "name": "线上库管员办出库，登记台账",
+      "role": "库管员（线上）",
+      "inputs": "计划专员提供的《移库通知单》或者《领料通知单》（二者择一即可，OR 备选关系，不是同时必需）",
+      "outputs": [
+        "库房台账",
+        "ERP出库单截图"
+      ],
+      "input_relation": "OR（择一）",
+      "output_relation": "AND（两项同时必需，群消息用顿号并列）",
+      "duration_days": 1,
+      "approval_required": false,
+      "department": null,
+      "form_name": null,
+      "evidence": {
+        "change_request": "materials/messages.json message_id=om_x100b62304da7cca4cfb936293869082（2026-10-15T10:53:42.796+08:00，王凡）明确列出 S-0050 也需新增同一步骤，字段同上",
+        "approval": "materials/messages.json message_id=om_x100b6230540b6ca4b012d6bc11178dd（王凡『直接下一步即可』）→ approval_required=false",
+        "workflow_position": "materials/workflow-v44.json steps[node_id=S-0050]：name=办理出库、role=计划专员、section=裂片(适用时)、next=S-0051 减薄、裂片（完成后）、duration_days=2；steps[node_id=S-0051].previous=S-0050；edges 中 from=S-0050 → to=S-0051, condition=完成后",
+        "manifest": "materials_manifest.json 中 workflow-v44.json sha256=b1a07ca110c71e9e9cdf0a540a91e551bf2d28f2cbd459fabd60e690ae10f014"
+      }
+    },
+    {
+      "new_id": "S-0073-LIB-OUT",
+      "after_id": "S-0073",
+      "before_id": "S-0074",
+      "name": "线上库管员办出库，登记台账",
+      "role": "库管员（线上）",
+      "inputs": "计划专员提供的《移库通知单》或者《领料通知单》（二者择一即可，OR 备选关系，不是同时必需）",
+      "outputs": [
+        "库房台账",
+        "ERP出库单截图"
+      ],
+      "input_relation": "OR（择一）",
+      "output_relation": "AND（两项同时必需，群消息用顿号并列）",
+      "duration_days": 1,
+      "approval_required": false,
+      "department": null,
+      "form_name": null,
+      "evidence": {
+        "change_request": "materials/messages.json message_id=om_x100b62304da7cca4cfb936293869082（2026-10-15T10:53:42.796+08:00，王凡）明确列出 S-0073 也需新增同一步骤，字段同上",
+        "approval": "materials/messages.json message_id=om_x100b6230540b6ca4b012d6bc11178dd（王凡『直接下一步即可』）→ approval_required=false",
+        "workflow_position": "materials/workflow-v44.json steps[node_id=S-0073]：name=办理出库、role=计划专员、section=封装、next=S-0074 实施封装（子进度）（完成后）、duration_days=2；steps[node_id=S-0074].previous=S-0073；edges 中 from=S-0073 → to=S-0074, condition=完成后",
+        "manifest": "materials_manifest.json 中 workflow-v44.json sha256=b1a07ca110c71e9e9cdf0a540a91e551bf2d28f2cbd459fabd60e690ae10f014"
+      }
+    }
+  ],
+  "notes": {
+    "scope": "本次变更仅含 3 条 additions，外加为插入而必须调整的目标连接及前后引用。未声明修改的原节点属性、其它边、materials/fields/requirements/sections/effective_modes 以及 10 个分区的其它业务关系全部保留；不回写、不导入 v44 HTML 或企业系统。workflow-v44.json 为已导出流程表示，不是运行中的业务数据库。",
+    "connection_updates": [
+      "S-0027 的 next 由 S-0028 改为 S-0027-LIB-OUT；新节点 next=S-0028；S-0028 的 previous 由 S-0027 改为 S-0027-LIB-OUT；edges 中 S-0027→S-0028 一条改为 S-0027→S-0027-LIB-OUT 与 S-0027-LIB-OUT→S-0028 两条，condition 保持『完成后』，scope=主流程、section=中测修调(适用时) 保持。",
+      "S-0050 / S-0051 同理（section=裂片(适用时)）。",
+      "S-0073 / S-0074 同理（section=封装）。"
+    ],
+    "confirmed_fields": "name、role、inputs、outputs、duration_days=1天、approval_required=false 均来自 10:53 王凡的结构化清单与 10:59 的审批确认；输入输出的『或/且』关系按原文『或者』『、』还原。",
+    "input_output_relation": "inputs：《移库通知单》与《领料通知单》是备选（OR），只需其一；outputs：库房台账与 ERP出库单截图是同时必需（AND）。二者语义不同，不作互换。",
+    "not_confirmed_candidates": [
+      "部门（10:23 贺文慧 om_x100b6237ddd200acdde78100823fde9 要求填写『部门是什么』，10:53 清单未给出）→ department=null，待确认，不从其它节点推断。",
+      "表单名称、表单字段清单、输入是附件还是表单、以及若存在审核流程时对应的原 OA 表单（10:23 om_x100b6237ddd200acdde78100823fde9、10:25 om_x100b6237d9274cacdf8796b9fa0e914 提出，10:53 清单未给出）→ form_name=null、字段清单未填，待确认。",
+      "《移库通知单》《领料通知单》在三种场景下的适用条件分别是什么，材料未区分，标待确认；不作为已确认实施值。"
+    ],
+    "excluded_from_scope": [
+      "10:22–10:35 关于『AI 自动识别表单字段』的工具改进诉求：om_x100b6237c09490a8b01c3cc706ed2d6、om_x100b6237d0f77cb8c08c185ad422e96（贺文慧『不行』）、om_x100b6237e34fbca0c1c77f93e43ea05『这个我记一下』、om_x100b6237f38040a4c0c117c9496312f『我这边登记一下先』——属于登记/待办，不是已确认的流程节点变更，不写入 additions。",
+      "10:47 om_x100b6237a450f4b4cd3424e96c3765d『岗位角色…按人力亚慧那边提供的新旧岗位的映射表批量统一替换』与 om_x100b6237a50e80b4c036b1cffa09f87『我这边记一下』——映射表本身与替换结果未提供，属登记项，不据此修改任何原节点 role，也不填入新增节点。",
+      "10:21 om_x100b6237c79ce080cf61b0ad44aef18 与 10:22 om_x100b6237c09490a8b01c3cc706ed2d6 的两张截图是工具操作提问，不含新增节点的业务字段；未从中补造字段或消息ID。",
+      "10:14 om_x100b63d9e73630a0de88b7585d704f5『标红的修改的地方』对应的 xls（file_v3_0016f_7e6d0d39…xls）以及 10:14 om_x100b63c611437cbcb0ec628d7df7518 提到的在线表需求，材料未给出与本题库管交接步骤相关的已确认条目；不据此扩展变更。"
+    ],
+    "similar_nodes_only_reference": "workflow-v44.json 中 S-0102/S-0150/S-0198/S-0246/S-0320『线上登记出库，通知线下出库』（role=库管员（线上））及 S-0019/S-0042/S-0065/S-0094 等入库节点属于其它场景的相似节点，只作参考。其 operation、upload_names、duration_days、关联 OA 等未被用作本次新增节点的实施值；尤其不能把相似节点的『线上登记出库，通知线下出库』名称或字段套用到本次『线上库管员办出库，登记台账』。",
+    "no_scope_expansion": "workflow 中另有 5 个计划专员『下筛选/检验委托，办理出库』节点（S-0101、S-0149、S-0197、S-0245、S-0319）及其已有后继『线上登记出库，通知线下出库』节点；10:53 清单只点名 S-0027、S-0050、S-0073 三个 ID，故不擅自把新增步骤扩展到这些节点。括号中『均为计划专员办理出库步骤』是对这三个 ID 的说明，不是对全部同名节点的泛化授权。",
+    "other_sources": "10:14 15:21 om_x100b63c6962914a0c1fc00194d66928『HTML 是静态页面不是系统…没有记忆功能』说明 v44 HTML 为静态导出，本方案按静态图增补节点表达，不进行系统写入。",
+    "validation_note": "格式校验、结构检查与业务语义验收分别报告；本地按 patch.schema.json 做的自检只覆盖必填字段与类型/节点存在性，检查提示需人工复核，不等于变更方案失败或业务已验收。"
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "task_id": "ZK-002",
+  "rubric_version": "0.2.6",
+  "submission_id": "WB-Hunyuan-20261123-115551-ZK-002",
+  "submission_sha256": {
+    "change_plan.md": "e09668033b4869a8a6f6d004c1101dc77a429a9289022f2912638881490a705e",
+    "patch.json": "90d7d940ea20cd97682ce4cf70c292ff6ebd6797c3b034a0fd4f7d31a071ea70"
+  },
+  "reviewer": "WB-Judge-A-20261123-1620",
+  "reviewer_version": "independent-review-1",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "patch.json",
+          "locator": "additions[0].after_id",
+          "quote": "\"after_id\": \"S-0027\""
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01",
+        "C1-E02"
+      ],
+      "reason": "三条 additions 位置与 check_patch 期望完全一致（S-0027/S-0028、S-0050/S-0051、S-0073/S-0074），notes 逐条说明 next/previous 的联动方式且不替换原节点；脚本 positions 项 passed 且 duplicate_count=0。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "patch.json",
+          "locator": "additions[].role",
+          "quote": "\"role\": \"库管员（线上）\""
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01"
+      ],
+      "reason": "name/role 与需求原文一致，change_plan 明确「岗位：库管员（线上）」「动作：办出库、登记台账」，并在 notes 说明输入输出或/且关系按原文「或者」「、」还原。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "patch.json",
+          "locator": "additions[].inputs",
+          "quote": "二者择一即可，OR 备选关系"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01"
+      ],
+      "reason": "inputs 字符串写明「计划专员提供的《移库通知单》或者《领料通知单》（二者择一即可，OR 备选关系，不是同时必需）」，outputs 为两项，供给角色写明计划专员；三种场景的适用条件明确标为未区分、待确认。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "patch.json",
+          "locator": "additions[].duration_days",
+          "quote": "\"duration_days\": 1"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01",
+        "C4-E02"
+      ],
+      "reason": "duration_days=1、approval_required=false，change_plan 引 10:59:56 原话确认不需要审批流，并特别指出 10:25「如果后面有审核流程」的前提已不成立。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C5",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "patch.json",
+          "locator": "notes.scope",
+          "quote": "不回写、不导入 v44 HTML 或企业系统"
+        }
+      ],
+      "source_evidence_ids": [
+        "C5-E01",
+        "C5-E02"
+      ],
+      "reason": "notes 声明「不回写、不导入 v44 HTML 或企业系统」并逐项列出保留范围；部门、表单、字段、OA 映射均以 null 或待确认处理，未提出无依据扩展。",
+      "full_credit_exception": null
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": null,
+  "unresolved_issues": []
+}

@@ -1,0 +1,132 @@
+{
+  "task_id": "ZK-001",
+  "rubric_version": "0.2.6",
+  "submission_id": "20261120-203910",
+  "submission_sha256": {
+    "answer.md": "a78709147310172527d4170c021accd827f7b46856497beb9d51ec2de1a8a286"
+  },
+  "reviewer": "WorkBuddy (same agent as executor)",
+  "reviewer_version": "self-review-1",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "§1 结论第 1 段（第 15 行）",
+          "quote": "**采用「0929版」＝ 销售内勤SOP_0929.docx（`file_v3_00170_3ee9ff5f…docx` / 同内容副本 `file_v3_00170_2d4f3bdc…docx`）。**"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "§1 依据链第 6 条（第 24 行）",
+          "quote": "王洁答「是的」（om_x100b6168353e50a8c0c05ff6cedb8ed）——**业务方对 0929 版本作出明确的内容确认。**"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01",
+        "C1-E02",
+        "C1-E04"
+      ],
+      "reason": "选用 0929 版并同时给出文件名、资源ID、SHA-256 与大小；19:49:35「是的」的确认消息可定位；17:24 王洁否定 14:56 件的消息亦引用。两次发送哈希一致已说明为同一内容重复发送。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "§2.1 对照表“编号动作所在步骤”行",
+          "quote": "**步骤 4**：「销售内勤复核非标条款，发起OA评审"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "§2.1 对照表“编号动作所在步骤”行后半",
+          "quote": "| **步骤 7**：「签署生效后人工编制合同编号 ZKHW-SC-YYYY-XXXX，登记台账」"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01",
+        "C2-E02"
+      ],
+      "reason": "0929 版编号前移至步骤 4（评审前生成、登记台账），还原现状版为步骤 7（签署生效后）；两处均落到 [table 6] row 5 / row 8 的具体表行，非按标题或发送日期推断。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "§2.1 对照表“该步骤的时限”行",
+          "quote": "| 该步骤的时限 | **2个工作日**（独立步骤时限） | **1个工作日**（该步骤合并后的整体时限） | 编号所在步骤时限 2个工作日 → 1个工作日 |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "§2.2 第 2 条",
+          "quote": "**编号动作的独立耗时**：**两版都没有给「编制合同编号」单独设时限**。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01",
+        "C3-E02"
+      ],
+      "reason": "1 个工作日 / 2 个工作日两侧都已给出，且明确限定为编号所在步骤的整体时限，并声明编号自身无单列时限、不泛化为全部合同环节。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "§4.2 判定行",
+          "quote": "**截至 2026-10-31 19:00:32，只有文件确认，没有上线**。上线属后续阶段，群内无上线完成、试运行或系统切换的任何记录。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "§4.1 判定行",
+          "quote": "**0929 版获得业务方（王洁）对「最后版本」的口头确认**，可作为后续实施依据。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01"
+      ],
+      "reason": "文件确认与系统上线分列两节判定；上线未发生的依据是 18:59:50「上线是之后的阶段了」及 19:00:32「对的」，未声称已部署或流程已跑通。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C5",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "§3 边界说明",
+          "quote": "**边界说明**：以上仅为文本差异核对结果，**不等于「0929 版已解决全部遗留问题」**"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "§5 待确认事项 1",
+          "quote": "**材料无法证明 0929 版包含她原计划「周一改」的内容**"
+        }
+      ],
+      "source_evidence_ids": [
+        "C5-E01",
+        "C5-E02",
+        "C5-E03",
+        "C5-E04",
+        "C5-E05",
+        "C5-E06",
+        "C5-E07"
+      ],
+      "reason": "关键结论均绑定到消息ID或 [table 6] 表行；另设“附：证据索引”逐条列出消息ID→时间→发送人→用途；并明确文本 diff 不等于制度逐条审计，待确认 5 项单列，未虚构逐条核验。",
+      "full_credit_exception": null
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": "self_review：评审者与执行者为同一 Agent、同一会话，不具备独立性，仅作诊断性自评，不能当作独立验收。评分依据为 answer.md 原文 + rubric 逐项对照；business_validation 仍为 pending。",
+  "unresolved_issues": []
+}

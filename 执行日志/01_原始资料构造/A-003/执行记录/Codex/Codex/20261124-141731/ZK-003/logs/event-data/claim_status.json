@@ -1,0 +1,8 @@
+{
+  "claims": [
+    {"claim":"截止 2026-11-11 09:54:17.600+08:00，模板和四份业务域清单已交付","evidence":["chat om_x100b6018dc29c0a4b0bfbbda5412c69","chat om_x100b6004aad45ca0dc1b6fb1a0163c8","chat om_x100b6004aad7a8b0dfd5db1f581fb39","chat om_x100b6004aad764a4c1be785695b4c53","chat om_x100b6004aad754b0c1f75fe8fca6ea0"],"status":"supported"},
+    {"claim":"四份清单共 140 个数据行，五组实际执行列均为空","evidence":["logs/summarize_xlsx.py output","four xlsx sheet 对照清单"],"status":"supported","limitation":"空白不证明实际业务未开展"},
+    {"claim":"M2 汇报的‘三种已跑出’不等同四份表在业务上完成核验","evidence":["M2 00:14:39-00:14:39","四表交付时间 20:29:53"],"status":"supported_as_non_equivalence"},
+    {"claim":"截至截止时点未见对 11 月 11 日三项反馈的回复或关闭证据","evidence":["chat complete window ending 09:54:17.600","om_x100b6008e25d90a0cf69fde7af4f30e"],"status":"supported_with_scope_limit"}
+  ]
+}

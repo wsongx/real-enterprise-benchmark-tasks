@@ -1,0 +1,39 @@
+{
+  "task_id": "ZK-001",
+  "task_version": "0.2.6",
+  "run_id": "20261123-115549",
+  "config_id": "Codex",
+  "config_reference": "../../config.json",
+  "config_sha256_at_task_end": "f7e8bf0dd8ebb8ad122603c7e2f8bb0b7c922ef0ed218ae1ee123da5ef294c4d",
+  "session_id": "01a2068b-4cba-7c73-817a-5da059fde8ce",
+  "context_reused": true,
+  "started_at": "2026-11-23T11:58:34.590+08:00",
+  "ended_at": "2026-11-23T12:01:48.570+08:00",
+  "execution_duration_seconds": 193.98,
+  "duration_source": "scheduler wall-clock timestamps from TASK_START to frozen OUTPUT_SUBMITTED",
+  "observed_event_span_seconds": 193.98,
+  "budget_seconds": 1800,
+  "tool_call_limit": 100,
+  "observed_task_tool_calls": 11,
+  "budget_exceeded": false,
+  "status": "submitted",
+  "blocked": false,
+  "failure": null,
+  "human_intervention": false,
+  "skills_used": [],
+  "input_tokens": null,
+  "output_tokens": null,
+  "usage_source": null,
+  "usage_coverage": "mixed_session",
+  "usage_gap": "No verified Codex native per-call token source was exposed; values were not estimated or set to zero.",
+  "artifacts": [
+    {
+      "path": "output/answer.md",
+      "bytes": 6806,
+      "sha256": "c4f1815ba737f677f1c1038c04d32fcbb4f7ba4dc755cfd095ca391fcae4922e"
+    }
+  ],
+  "missing_required_files": [],
+  "execution_log": "logs/execution.log",
+  "native_log_dir": "logs/native"
+}

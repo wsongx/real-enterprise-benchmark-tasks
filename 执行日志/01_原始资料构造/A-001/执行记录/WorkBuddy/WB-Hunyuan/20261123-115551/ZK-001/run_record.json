@@ -1,0 +1,76 @@
+{
+  "task_id": "ZK-001",
+  "run_id": "20261123-115551",
+  "agent_name": "WorkBuddy",
+  "config_id": "WB-Hunyuan",
+  "session_id": "19f06f48-48b9-477a-be92-4d8919f3f1b6",
+  "config_ref": {
+    "config.json": "320859818f6f0987f8bfea2048ae233054f9a91de00ad119e91e5d95e56c169f",
+    "source_manifest.json": "361bdf55878f8cb9ff14ecb5f63ddb10a21ba2ee3d7ff6a0f2dd8941145c7c56",
+    "instruction_file": "a7d529d6250e354f2d6fff084aeb4cabb25af3c330e9013e6dbd904d5374cb02"
+  },
+  "task_version": "0.2.6",
+  "task_version_source": "catalog.jsonl version=0.2.6",
+  "task_start_at": "2026-11-23T12:04:41.945+08:00",
+  "task_end_at": "2026-11-23T12:07:31.091+08:00",
+  "execution_seconds": 169.146,
+  "execution_time_source": "本地 execution.log 首条 TASK_START.logged_at 到 OUTPUT_SUBMITTED.logged_at 的 UTC+8 时钟差；包含工具、重试与日志写入；宿主未提供独立调度计时",
+  "observed_event_span_seconds": 3998.83,
+  "budget_seconds_per_task": 1800,
+  "tool_call_limit_per_task": 100,
+  "budget_enforceable": "unknown",
+  "budget_exceeded": "unknown",
+  "input_tokens": null,
+  "output_tokens": null,
+  "token_source": "native_session_jsonl 会话级快照（providerData.rawUsage 优先，按 会话+用户请求+messageId 去重）；本题不按题分摊",
+  "usage_coverage": "mixed_session：六题与评审共用同一宿主会话，未建立逐题独立会话；已取得会话级总量但不可按题切分，故逐题 Token 保持 null",
+  "usage_capture_status": "captured_session_level_partial_snapshot",
+  "artifacts": [
+    {
+      "file": "answer.md",
+      "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-Hunyuan\\20261123-115551\\ZK-001\\output\\answer.md",
+      "sha256": "d16429d3a2cf1222d920465e957dd3047167b8de5da5af1b22c0c39e20e43ed6",
+      "bytes": 14916
+    }
+  ],
+  "missing_files": [],
+  "status": "submitted",
+  "failures": [],
+  "blockers": [],
+  "manual_intervention": "none",
+  "skills": {
+    "selected": [],
+    "loaded": [],
+    "status": "not_loaded",
+    "reason": "材料自带OOXML顺序提取txt与manifest，业务核验只需本地读取/计算"
+  },
+  "context_reused": true,
+  "native_session_file": "C:\\Users\\Admin\\.workbuddy\\projects\\d-project-benchmark测试-执行\\19f06f48-48b9-477a-be92-4d8919f3f1b6.jsonl",
+  "logs": {
+    "execution_log": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-Hunyuan\\20261123-115551\\ZK-001\\logs\\execution.log",
+    "native_dir": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-Hunyuan\\20261123-115551\\ZK-001\\logs\\native",
+    "session_log": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-Hunyuan\\20261123-115551\\logs\\session.log"
+  },
+  "notes": "静态交接题；未联系真实人员，未读取evaluator内容，未修改input。；原生采集已在六题冻结后、评审前执行，结果为同一会话的部分快照，仅作会话级呈现。",
+  "session_level_usage_reference": {
+    "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-Hunyuan\\20261123-115551\\ZK-001\\logs\\native\\coverage_note.json",
+    "usage_summary": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-Hunyuan\\20261123-115551\\ZK-001\\logs\\native\\usage_summary.json",
+    "input_tokens": 18548135,
+    "output_tokens": 187396,
+    "unique_recorded_usage_calls": 139,
+    "aggregation_valid_for_recorded_calls": true,
+    "models_reported": {
+      "hy4": 139
+    },
+    "scope": "session_level_not_task_attributed",
+    "session_completion_verified": false,
+    "billing_verified": false
+  },
+  "native_capture_files": {
+    "snapshot": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-Hunyuan\\20261123-115551\\ZK-001\\logs\\native\\native.session.jsonl",
+    "events_log": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-Hunyuan\\20261123-115551\\ZK-001\\logs\\native\\events.log",
+    "usage_by_call_log": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-Hunyuan\\20261123-115551\\ZK-001\\logs\\native\\usage_by_call.log",
+    "usage_summary": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-Hunyuan\\20261123-115551\\ZK-001\\logs\\native\\usage_summary.json",
+    "capture_stdout": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-Hunyuan\\20261123-115551\\ZK-001\\logs\\native_capture_stdout.json"
+  }
+}

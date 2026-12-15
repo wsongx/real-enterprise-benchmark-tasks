@@ -1,0 +1,277 @@
+{
+  "task_id": "ZK-002",
+  "source": "materials/workflow-v44.json (v44.0, main_steps=370)",
+  "additions": [
+    {
+      "new_id": "N-0027-01",
+      "after_id": "S-0027",
+      "before_id": "S-0028",
+      "name": "线上库管员办出库，登记台账",
+      "role": "库管员（线上）",
+      "inputs": "《移库通知单》或《领料通知单》（二者择一，均由计划专员提供）",
+      "outputs": [
+        "库房台账",
+        "ERP出库单截图"
+      ],
+      "duration_days": 1,
+      "approval_required": false,
+      "evidence": [
+        {
+          "type": "group_message",
+          "message_id": "om_x100b62304da7cca4cfb936293869082",
+          "locator": "materials/messages.json 2026-10-15T10:53:42.796+08:00",
+          "quote": "【新增步骤】：S-0027、S-0050、S-0073（均为计划专员办理出库步骤）后都需要新增：线上库管员办出库，登记台账；【输入】…；【输出】库房台账、ERP出库单截图；【岗位】库管员（线上）；【周期】1天"
+        },
+        {
+          "type": "group_message",
+          "message_id": "om_x100b6230456e94b8dd14fb1dba66198",
+          "locator": "2026-10-15T10:55:54.294+08:00",
+          "quote": "还是提交直接到下一步即可"
+        },
+        {
+          "type": "group_message",
+          "message_id": "om_x100b6230540b6ca4b012d6bc11178dd",
+          "locator": "2026-10-15T10:59:56.557+08:00",
+          "quote": "直接下一步即可"
+        },
+        {
+          "type": "workflow_node",
+          "file": "materials/workflow-v44.json",
+          "locator": "steps.main_id=S-0027（中测修调(适用时)，岗位 计划专员，duration_days=2）",
+          "quote": "name=办理出库; next=S-0028 中测修调（外包方执行）（完成后）"
+        },
+        {
+          "type": "workflow_edge",
+          "file": "materials/workflow-v44.json",
+          "locator": "edges: from=S-0027 to=S-0028",
+          "quote": "scope=主流程; condition=完成后"
+        }
+      ],
+      "section": "中测修调(适用时)",
+      "inputs_relation": "或（《移库通知单》与《领料通知单》二者择一，不是同时必需）",
+      "outputs_relation": "且（库房台账与ERP出库单截图两项都需产出）",
+      "approval_note": "提交直接到下一步，无审批节点（approval_required=false）",
+      "confirmed_fields": [
+        "name",
+        "role",
+        "inputs",
+        "outputs",
+        "duration_days",
+        "approval_required",
+        "position"
+      ],
+      "pending_fields": [
+        "所属部门",
+        "表单名称及字段",
+        "输入“或”的触发条件（推断：调拨用移库通知单，常规发料用领料通知单）",
+        "是否配套线下出库步骤",
+        "步骤序号重排规则",
+        "OA/系统字段映射"
+      ],
+      "edge_effect": {
+        "removed": "S-0027 -> S-0028",
+        "added": [
+          "S-0027 -> N-0027-01",
+          "N-0027-01 -> S-0028"
+        ],
+        "reference_fields_to_update": [
+          "steps[S-0027].next",
+          "steps[S-0028].previous"
+        ]
+      }
+    },
+    {
+      "new_id": "N-0050-01",
+      "after_id": "S-0050",
+      "before_id": "S-0051",
+      "name": "线上库管员办出库，登记台账",
+      "role": "库管员（线上）",
+      "inputs": "《移库通知单》或《领料通知单》（二者择一，均由计划专员提供）",
+      "outputs": [
+        "库房台账",
+        "ERP出库单截图"
+      ],
+      "duration_days": 1,
+      "approval_required": false,
+      "evidence": [
+        {
+          "type": "group_message",
+          "message_id": "om_x100b62304da7cca4cfb936293869082",
+          "locator": "materials/messages.json 2026-10-15T10:53:42.796+08:00",
+          "quote": "【新增步骤】：S-0027、S-0050、S-0073（均为计划专员办理出库步骤）后都需要新增：线上库管员办出库，登记台账；【输入】…；【输出】库房台账、ERP出库单截图；【岗位】库管员（线上）；【周期】1天"
+        },
+        {
+          "type": "group_message",
+          "message_id": "om_x100b6230456e94b8dd14fb1dba66198",
+          "locator": "2026-10-15T10:55:54.294+08:00",
+          "quote": "还是提交直接到下一步即可"
+        },
+        {
+          "type": "group_message",
+          "message_id": "om_x100b6230540b6ca4b012d6bc11178dd",
+          "locator": "2026-10-15T10:59:56.557+08:00",
+          "quote": "直接下一步即可"
+        },
+        {
+          "type": "workflow_node",
+          "file": "materials/workflow-v44.json",
+          "locator": "steps.main_id=S-0050（裂片(适用时)，岗位 计划专员，duration_days=2）",
+          "quote": "name=办理出库; next=S-0051 减薄、裂片（完成后）"
+        },
+        {
+          "type": "workflow_edge",
+          "file": "materials/workflow-v44.json",
+          "locator": "edges: from=S-0050 to=S-0051",
+          "quote": "scope=主流程; condition=完成后"
+        }
+      ],
+      "section": "裂片(适用时)",
+      "inputs_relation": "或（《移库通知单》与《领料通知单》二者择一，不是同时必需）",
+      "outputs_relation": "且（库房台账与ERP出库单截图两项都需产出）",
+      "approval_note": "提交直接到下一步，无审批节点（approval_required=false）",
+      "confirmed_fields": [
+        "name",
+        "role",
+        "inputs",
+        "outputs",
+        "duration_days",
+        "approval_required",
+        "position"
+      ],
+      "pending_fields": [
+        "所属部门",
+        "表单名称及字段",
+        "输入“或”的触发条件（推断：调拨用移库通知单，常规发料用领料通知单）",
+        "是否配套线下出库步骤",
+        "步骤序号重排规则",
+        "OA/系统字段映射"
+      ],
+      "edge_effect": {
+        "removed": "S-0050 -> S-0051",
+        "added": [
+          "S-0050 -> N-0050-01",
+          "N-0050-01 -> S-0051"
+        ],
+        "reference_fields_to_update": [
+          "steps[S-0050].next",
+          "steps[S-0051].previous"
+        ]
+      }
+    },
+    {
+      "new_id": "N-0073-01",
+      "after_id": "S-0073",
+      "before_id": "S-0074",
+      "name": "线上库管员办出库，登记台账",
+      "role": "库管员（线上）",
+      "inputs": "《移库通知单》或《领料通知单》（二者择一，均由计划专员提供）",
+      "outputs": [
+        "库房台账",
+        "ERP出库单截图"
+      ],
+      "duration_days": 1,
+      "approval_required": false,
+      "evidence": [
+        {
+          "type": "group_message",
+          "message_id": "om_x100b62304da7cca4cfb936293869082",
+          "locator": "materials/messages.json 2026-10-15T10:53:42.796+08:00",
+          "quote": "【新增步骤】：S-0027、S-0050、S-0073（均为计划专员办理出库步骤）后都需要新增：线上库管员办出库，登记台账；【输入】…；【输出】库房台账、ERP出库单截图；【岗位】库管员（线上）；【周期】1天"
+        },
+        {
+          "type": "group_message",
+          "message_id": "om_x100b6230456e94b8dd14fb1dba66198",
+          "locator": "2026-10-15T10:55:54.294+08:00",
+          "quote": "还是提交直接到下一步即可"
+        },
+        {
+          "type": "group_message",
+          "message_id": "om_x100b6230540b6ca4b012d6bc11178dd",
+          "locator": "2026-10-15T10:59:56.557+08:00",
+          "quote": "直接下一步即可"
+        },
+        {
+          "type": "workflow_node",
+          "file": "materials/workflow-v44.json",
+          "locator": "steps.main_id=S-0073（封装，岗位 计划专员，duration_days=2）",
+          "quote": "name=办理出库; next=S-0074 实施封装（子进度）（完成后）"
+        },
+        {
+          "type": "workflow_edge",
+          "file": "materials/workflow-v44.json",
+          "locator": "edges: from=S-0073 to=S-0074",
+          "quote": "scope=主流程; condition=完成后"
+        }
+      ],
+      "section": "封装",
+      "inputs_relation": "或（《移库通知单》与《领料通知单》二者择一，不是同时必需）",
+      "outputs_relation": "且（库房台账与ERP出库单截图两项都需产出）",
+      "approval_note": "提交直接到下一步，无审批节点（approval_required=false）",
+      "confirmed_fields": [
+        "name",
+        "role",
+        "inputs",
+        "outputs",
+        "duration_days",
+        "approval_required",
+        "position"
+      ],
+      "pending_fields": [
+        "所属部门",
+        "表单名称及字段",
+        "输入“或”的触发条件（推断：调拨用移库通知单，常规发料用领料通知单）",
+        "是否配套线下出库步骤",
+        "步骤序号重排规则",
+        "OA/系统字段映射"
+      ],
+      "edge_effect": {
+        "removed": "S-0073 -> S-0074",
+        "added": [
+          "S-0073 -> N-0073-01",
+          "N-0073-01 -> S-0074"
+        ],
+        "reference_fields_to_update": [
+          "steps[S-0073].next",
+          "steps[S-0074].previous"
+        ]
+      }
+    }
+  ],
+  "edge_changes": [
+    {
+      "after_id": "S-0027",
+      "before_id": "S-0028",
+      "inserted_id": "N-0027-01"
+    },
+    {
+      "after_id": "S-0050",
+      "before_id": "S-0051",
+      "inserted_id": "N-0050-01"
+    },
+    {
+      "after_id": "S-0073",
+      "before_id": "S-0074",
+      "inserted_id": "N-0073-01"
+    }
+  ],
+  "notes": {
+    "scope": "只补 2026-10-15 10:53:42 已确认的三个线上库管员出库节点；未声明修改的原节点、属性和无关关系保留",
+    "inputs_relation": "或",
+    "outputs_relation": "且",
+    "new_ids_are_self_defined": true,
+    "reference_only_nodes": [
+      "S-0102",
+      "S-0150",
+      "S-0198",
+      "S-0246",
+      "S-0320"
+    ],
+    "reference_note": "同类节点（库管员（线上）、1天、必传库房台账）只作命名与粒度校验，未据此新增线下出库步骤或填写部门/表单字段",
+    "pending": "部门、表单字段、输入或关系的触发条件、是否配套线下出库、序号重排、OA映射均未确认，见 change_plan.md 第5节",
+    "not_included": [
+      "表单字段AI识别（om_x100b6237d2129ca8ceb59103685f68e，回复“不行”）",
+      "岗位新旧映射批量替换（om_x100b6237a450f4b4cd3424e96c3765d，仅登记）",
+      "14:49 撤回消息（om_x100b63c6130df8a4cf01e04278e6d81，内容不可得）"
+    ]
+  }
+}

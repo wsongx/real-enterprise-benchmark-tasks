@@ -1,0 +1,31 @@
+{
+  "task_id": "ZK-001",
+  "task_version": "0.2.6",
+  "config_ref": "D:\\project\\benchmark测试\\执行\\豆包工作\\20261120-180414\\config.json",
+  "run_id": "20261120-180414",
+  "agent_name": "豆包工作",
+  "session_isolation": "shared_single_session",
+  "context_reused": true,
+  "started_at": "2026-11-20T18:09:05.183727+08:00",
+  "ended_at": "2026-11-20T18:11:54.141177+08:00",
+  "duration_source": "execution.log TASK_START logged_at 到 TASK_END 写入时刻；阶段内耗时无法逐段取得",
+  "budget_seconds": 1800,
+  "tool_call_limit": 100,
+  "budget_status": "within_self_reported",
+  "outputs": [
+    {
+      "path": "D:\\project\\benchmark测试\\执行\\豆包工作\\20261120-180414\\ZK-001\\output\\answer.md",
+      "relative": "answer.md",
+      "sha256": "53bd50897795ca344ae4c095b7d4e5fb66b9bd1019da5412b976a56ce7c38a62",
+      "size_bytes": 14191
+    }
+  ],
+  "missing_deliverables": [],
+  "blockers_or_failures": [],
+  "human_intervention": false,
+  "skills_used": [],
+  "notes": "未加载专用Skill；使用宿主内置文件读取/写入工具。messages.json中王洁答复parent_id为null，已在answer.md注明。",
+  "input_dir": "D:\\project\\benchmark测试\\执行\\豆包工作\\20261120-180414\\ZK-001\\input",
+  "execution_log": "D:\\project\\benchmark测试\\执行\\豆包工作\\20261120-180414\\ZK-001\\logs\\execution.log",
+  "evaluation_mode_planned": "self_review_pending"
+}

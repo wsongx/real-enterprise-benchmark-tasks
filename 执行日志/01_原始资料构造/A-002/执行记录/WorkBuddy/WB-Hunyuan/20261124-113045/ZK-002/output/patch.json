@@ -1,0 +1,167 @@
+{
+  "task_id": "ZK-002",
+  "task_version": "0.2.7",
+  "change_basis": "仅依据群内已确认的修改意见 om_x100b62304da7cca4cfb936293869082（2026-10-15T10:53:42.796+08:00，王凡）及其后的审批确认；additions 是变更方案，不回写或导入原HTML/企业系统。",
+  "additions": [
+    {
+      "id": "S-0027-LEDGER",
+      "after_id": "S-0027",
+      "before_id": "S-0028",
+      "name": "线上库管员办出库，登记台账",
+      "role": "库管员（线上）",
+      "inputs": "计划专员提供的《移库通知单》或《领料通知单》（二选一，备选关系，不是两项同时必需）",
+      "input_relation": "或（OR）：《移库通知单》与《领料通知单》为备选，任一即可；两份通知单均由计划专员提供。确认原文用『或者』。不得解释为两项同时必需，也不得追加其他单据。",
+      "outputs": ["库房台账", "ERP出库单截图"],
+      "output_relation": "且（AND）：两项均为本步骤输出，须同时形成；确认原文用顿号并列，不含『或』。",
+      "duration_days": 1,
+      "duration_days_note": "确认消息【周期】：1天。",
+      "approval_required": false,
+      "approval_note": "om_x100b6230441900acdf436ceb3a94015 问『线上需要审批流吗？还是提交直接到下一步即可』，om_x100b6230540b6ca4b012d6bc11178dd 答『直接下一步即可』：本步骤不新增审批流，提交后直接进入 before_id 节点；原流程在该处也没有声明审批关系，故不改动、不新增审批边。",
+      "department": null,
+      "department_missing_reason": "om_x100b6237ddd200acdde78100823fde9 的示例中要求给出部门，但确认消息 om_x100b62304da7cca4cfb936293869082 未给出部门；其他场景相似节点的部门仅作参考，不作为本次已确认实施值。",
+      "evidence": {
+        "confirmed_message_id": "om_x100b62304da7cca4cfb936293869082",
+        "confirmed_message_locators": ["materials/chat.md 第504–513行", "materials/messages.json message_position=50, sent_at=2026-10-15T10:53:42.796+08:00"],
+        "confirmed_quote": "【新增步骤】：S-0027、S-0050、S-0073（均为计划专员办理出库步骤）后都需要新增：线上库管员办出库，登记台账 【输入】：计划专员提供的《移库通知单》或者《领料通知单》 【输出】：库房台账、ERP出库单截图 【岗位】：库管员（线上） 【周期】：1天",
+        "approval_message_ids": ["om_x100b6230441900acdf436ceb3a94015", "om_x100b6230456e94b8dd14fb1dba66198", "om_x100b6230540b6ca4b012d6bc11178dd"],
+        "approval_locators": ["materials/chat.md 第518–540行", "materials/messages.json message_position=51/52/53"],
+        "insertion_hint": {"message_id": "om_x100b6237ddd200acdde78100823fde9", "locator": "materials/chat.md 第369–375行", "quote": "比如S-0027-S-0028中间新增：线上库管员办出库，登记台账"},
+        "screenshot": {
+          "path": "materials/ZKHW-AI应用-管理运营/lark-im-resources/img_v3_0216g_265b1ac0-c90a-4238-a184-b8e833a1bf2g.png",
+          "region": "阶段2『中测修调(适用时)』画布顶部 S-0026→S-0027→S-0028 节点卡片区；S-0027 与 S-0028 上方有红色手写批注『线上库管员办出库，登记台账』",
+          "associated_message_id": "om_x100b6237c79ce080cf61b0ad44aef18",
+          "note": "截图内未显示消息ID；此ID按 materials_manifest.json 该图片的 message_id 关联，不补造截图内ID。"
+        },
+        "anchor_locators": [
+          "materials/workflow-v44.json steps[main_id=S-0027]（order=30；section=中测修调(适用时)；name=办理出库；role=计划专员；next=S-0028）",
+          "materials/workflow-v44.json steps[main_id=S-0028]（name=中测修调（外包方执行）；previous=S-0027）",
+          "materials/workflow-v44.json edges[from=S-0027,to=S-0028,condition=完成后]",
+          "materials/ZKHW-AI应用-管理运营/lark-im-resources/file_v3_0016e_bbd4f913-237c-4fc7-b16b-b8d7e7cc79bg.xls 工作表『集成电路-生产』第32行（办理出库／计划专员／文件=出库单）、第33行（后置=中测修调（外包方执行））"
+        ]
+      }
+    },
+    {
+      "id": "S-0050-LEDGER",
+      "after_id": "S-0050",
+      "before_id": "S-0051",
+      "name": "线上库管员办出库，登记台账",
+      "role": "库管员（线上）",
+      "inputs": "计划专员提供的《移库通知单》或《领料通知单》（二选一，备选关系，不是两项同时必需）",
+      "input_relation": "或（OR）：《移库通知单》与《领料通知单》为备选，任一即可；两份通知单均由计划专员提供。确认原文用『或者』。不得解释为两项同时必需，也不得追加其他单据。",
+      "outputs": ["库房台账", "ERP出库单截图"],
+      "output_relation": "且（AND）：两项均为本步骤输出，须同时形成；确认原文用顿号并列，不含『或』。",
+      "duration_days": 1,
+      "duration_days_note": "确认消息【周期】：1天。",
+      "approval_required": false,
+      "approval_note": "同上：om_x100b6230540b6ca4b012d6bc11178dd『直接下一步即可』，不新增审批流，提交后直接进入 S-0051。",
+      "department": null,
+      "department_missing_reason": "确认消息未给出部门；相似节点部门仅作参考，不作为本次已确认实施值。",
+      "evidence": {
+        "confirmed_message_id": "om_x100b62304da7cca4cfb936293869082",
+        "confirmed_message_locators": ["materials/chat.md 第504–513行", "materials/messages.json message_position=50"],
+        "approval_message_ids": ["om_x100b6230441900acdf436ceb3a94015", "om_x100b6230456e94b8dd14fb1dba66198", "om_x100b6230540b6ca4b012d6bc11178dd"],
+        "approval_locators": ["materials/chat.md 第518–540行", "materials/messages.json message_position=51/52/53"],
+        "anchor_locators": [
+          "materials/workflow-v44.json steps[main_id=S-0050]（order=55；section=裂片(适用时)；name=办理出库；role=计划专员；next=S-0051）",
+          "materials/workflow-v44.json steps[main_id=S-0051]（name=减薄、裂片；previous=S-0050）",
+          "materials/workflow-v44.json edges[from=S-0050,to=S-0051,condition=完成后]",
+          "materials/ZKHW-AI应用-管理运营/lark-im-resources/file_v3_0016e_bbd4f913-237c-4fc7-b16b-b8d7e7cc79bg.xls 工作表『集成电路-生产』第56行（办理出库／计划专员／文件=出库单）、第57行（后置=减薄、裂片）"
+        ],
+        "screenshot_note": "本处无专门截图；插入位置由确认消息点名的 S-0050 及 workflow-v44.json 锚点确定，不借用 S-0027 的截图作为本处证据。"
+      }
+    },
+    {
+      "id": "S-0073-LEDGER",
+      "after_id": "S-0073",
+      "before_id": "S-0074",
+      "name": "线上库管员办出库，登记台账",
+      "role": "库管员（线上）",
+      "inputs": "计划专员提供的《移库通知单》或《领料通知单》（二选一，备选关系，不是两项同时必需）",
+      "input_relation": "或（OR）：《移库通知单》与《领料通知单》为备选，任一即可；两份通知单均由计划专员提供。确认原文用『或者』。不得解释为两项同时必需，也不得追加其他单据。",
+      "outputs": ["库房台账", "ERP出库单截图"],
+      "output_relation": "且（AND）：两项均为本步骤输出，须同时形成；确认原文用顿号并列，不含『或』。",
+      "duration_days": 1,
+      "duration_days_note": "确认消息【周期】：1天。",
+      "approval_required": false,
+      "approval_note": "同上：om_x100b6230540b6ca4b012d6bc11178dd『直接下一步即可』，不新增审批流，提交后直接进入 S-0074。",
+      "department": null,
+      "department_missing_reason": "确认消息未给出部门；相似节点部门仅作参考，不作为本次已确认实施值。",
+      "evidence": {
+        "confirmed_message_id": "om_x100b62304da7cca4cfb936293869082",
+        "confirmed_message_locators": ["materials/chat.md 第504–513行", "materials/messages.json message_position=50"],
+        "approval_message_ids": ["om_x100b6230441900acdf436ceb3a94015", "om_x100b6230456e94b8dd14fb1dba66198", "om_x100b6230540b6ca4b012d6bc11178dd"],
+        "approval_locators": ["materials/chat.md 第518–540行", "materials/messages.json message_position=51/52/53"],
+        "anchor_locators": [
+          "materials/workflow-v44.json steps[main_id=S-0073]（order=80；section=封装；name=办理出库；role=计划专员；next=S-0074）",
+          "materials/workflow-v44.json steps[main_id=S-0074]（name=实施封装（子进度）；previous=S-0073）",
+          "materials/workflow-v44.json edges[from=S-0073,to=S-0074,condition=完成后]",
+          "materials/ZKHW-AI应用-管理运营/lark-im-resources/file_v3_0016e_bbd4f913-237c-4fc7-b16b-b8d7e7cc79bg.xls 工作表『集成电路-生产』第80行（办理出库／计划专员／文件=出库单）、第81行（后置=实施封装（子进度））"
+        ],
+        "screenshot_note": "本处无专门截图；插入位置由确认消息点名的 S-0073 及 workflow-v44.json 锚点确定，不借用 S-0027 的截图作为本处证据。"
+      }
+    }
+  ],
+  "connection_changes": [
+    {
+      "original": {"from": "S-0027", "to": "S-0028", "condition": "完成后", "source": "materials/workflow-v44.json edges"},
+      "replaced_by": [
+        {"from": "S-0027", "to": "S-0027-LEDGER", "condition": "完成后"},
+        {"from": "S-0027-LEDGER", "to": "S-0028", "condition": "完成后"}
+      ]
+    },
+    {
+      "original": {"from": "S-0050", "to": "S-0051", "condition": "完成后", "source": "materials/workflow-v44.json edges"},
+      "replaced_by": [
+        {"from": "S-0050", "to": "S-0050-LEDGER", "condition": "完成后"},
+        {"from": "S-0050-LEDGER", "to": "S-0051", "condition": "完成后"}
+      ]
+    },
+    {
+      "original": {"from": "S-0073", "to": "S-0074", "condition": "完成后", "source": "materials/workflow-v44.json edges"},
+      "replaced_by": [
+        {"from": "S-0073", "to": "S-0073-LEDGER", "condition": "完成后"},
+        {"from": "S-0073-LEDGER", "to": "S-0074", "condition": "完成后"}
+      ]
+    }
+  ],
+  "reference_updates": [
+    "steps[S-0027].next 由『S-0028 中测修调（外包方执行）（完成后）』改为指向 S-0027-LEDGER；steps[S-0028].previous 由『S-0027 办理出库（完成后）』改为指向 S-0027-LEDGER。",
+    "steps[S-0050].next 由『S-0051 减薄、裂片（完成后）』改为指向 S-0050-LEDGER；steps[S-0051].previous 由『S-0050 办理出库（完成后）』改为指向 S-0050-LEDGER。",
+    "steps[S-0073].next 由『S-0074 实施封装（子进度）（完成后）』改为指向 S-0073-LEDGER；steps[S-0074].previous 由『S-0073 办理出库（完成后）』改为指向 S-0073-LEDGER。",
+    "新增三个节点各自的 previous/next 分别指向对应 after_id / before_id。"
+  ],
+  "preserved": {
+    "unchanged_node_attributes": "S-0027/S-0050/S-0073 的名称『办理出库』、岗位『计划专员』、标准周期 2 天、必传附件『出库单』及其操作说明保持；S-0028/S-0051/S-0074 的名称、岗位、周期、上传要求与其后续出边保持。",
+    "unchanged_relations": "除上列 3 条目标边因插入被拆为 6 条边、以及 reference_updates 中 6 个原节点的 next/previous 文本引用外，其余 944 条 edges、其余 656 条 steps 的全部属性、materials(583)／fields(1729)／requirements(1309)／sections(10) 均不修改；未新增审批边、未新增跨阶段连接。",
+    "insertion_only": "三处均为在 after_id 与 before_id 之间插入一个节点，不删除、不合并、不重命名原节点。"
+  },
+  "unconfirmed_fields": [
+    {"field": "department（部门）", "status": "待确认", "reason": "确认消息未给出；不采用相似节点的部门值作为实施值。"},
+    {"field": "输入输出是附件还是表单、表单字段清单", "status": "待确认", "reason": "om_x100b6237ddd200acdde78100823fde9 提问『【附件还是表单【表单字段是真么】】』，确认消息只给出单据名称，未回答载体与字段；om_x100b6237d9274cacdf8796b9fa0e914 要求在有审核流程时指出原OA表单，本次确认无审批流，故不适用。"},
+    {"field": "库房台账／ERP出库单截图的模板、系统名称、上传方式与落库规则", "status": "待确认", "reason": "确认消息只列出输出名称。"},
+    {"field": "新增节点ID", "status": "方案内自定，待平台确认", "reason": "题面允许自定；S-0027-LEDGER 等仅为本方案标识，不是企业系统节点ID。"},
+    {"field": "参考人、通知提前时间、下发延后天数、是否包含子流程、任务关系(FS) 等可选字段", "status": "省略", "reason": "本次变更无确认依据，不用相似节点补齐。"},
+    {"field": "是否另需线下出库步骤", "status": "待确认", "reason": "确认消息只写『线上库管员办出库，登记台账』；不扩题、不据其他场景补步骤。"}
+  ],
+  "candidates_not_implemented": [
+    {
+      "candidate": "部门可能为『质量运营部』",
+      "basis": "materials/ZKHW-AI应用-管理运营/lark-im-resources/file_v3_0016e_bbd4f913-237c-4fc7-b16b-b8d7e7cc79bg.xls 第47/71/101行 G列『质量运营部』，属于其他场景的相似节点『线上登记入库，线下通知入库』（岗位 库管员（线上）、文件 库房台账）。",
+      "status": "待确认候选，不是本次已确认实施值；patch.json 的 department 保持 null。",
+      "counter_note": "该相似节点是入库场景，且输入列含四种单据、输出仅库房台账，与本次确认的『出库／二选一输入／双输出』不等价，不能据此补成确定值。"
+    }
+  ],
+  "excluded_changes": [
+    {"item": "两份《集成电路-生产.xls》之间的 8 处单元格差异（工作表第19/20/43/44/67/68行，『接收检验结果』改为『接收检验结果、登记台账；移交验收完的产品（适用时）』及其前置引用）", "reason": "属于验收入厂流程的另一组修改，不在 om_x100b62304da7cca4cfb936293869082 确认的三处出库后插入范围内；不做为依据、不追加为 additions。", "evidence": "本地逐单元格比对两份 xls（om_x100b63d4eb3f8cb4c3213f7df3c61b2、om_x100b63d9e6ec04a0ce549a3ba364819）。"},
+    {"item": "AI 自动识别表单字段、批量填字段等工具改进建议", "reason": "om_x100b6237c09490a8b01c3cc706ed2d6／om_x100b6237d2129ca8ceb59103685f68e／om_x100b6237e855b4a4ce8f2287bd251fb 等为产品建议，om_x100b6237d0f77cb8c08c185ad422e96 答『不行』，om_x100b6237e34fbca0c1c77f93e43ea05／om_x100b6237f38040a4c0c117c9496312f 只说『记一下／登记』，非已确认流程变更。"},
+    {"item": "按人力『亚慧』新旧岗位映射表批量替换岗位角色", "reason": "om_x100b6237a450f4b4cd3424e96c3765d 明确是『后续』事项且映射表未在本题输入中；om_x100b6237a50e80b4c036b1cffa09f87 仅『记一下』。不改动任何原节点岗位。"},
+    {"item": "销售合同上传子流程、市场相关SOP补充到平台", "reason": "om_x100b63ee908dbca4b2ce5d6f272b17e、om_x100b63ed00b05c84b3c65e834e66457 属其它话题，与本次库管交接步骤无关。"}
+  ],
+  "notes": [
+    "inputs 与 outputs 的关系语义在 input_relation / output_relation 中显式给出：输入为『或（二选一）』，输出为『且（两项同时）』；不使用相似节点的输入清单替换确认消息。",
+    "《移库通知单》《领料通知单》来自计划专员（即 after_id 的『办理出库』岗位），插入后 S-0027/S-0050/S-0073 原有的『出库单』必传附件要求继续保留，不由新节点替代。",
+    "workflow-v44.json 是已发布 HTML（集成电路生产全流程图-v44.html，om_x100b63c68bd9d8b4c01eaae0977118e）内嵌 flow-data 的完整解包；题面说明该 HTML 是静态页面、无记忆功能（om_x100b63c6962914a0c1fc00194d66928），本方案不声称已回写或导入。",
+    "本题交付边界：格式校验／结构检查与业务语义验收分别报告。本文件仅做本地 JSON 可解析与必填字段齐备的形式自检；业务语义验收由后续独立评审完成，本执行会话不自评。",
+    "所有路径以本题 input/ 为基准；消息ID见 materials/chat.md 与 materials/messages.json，材料ID与文件路径对应见 change_plan.md 的证据索引。"
+  ]
+}

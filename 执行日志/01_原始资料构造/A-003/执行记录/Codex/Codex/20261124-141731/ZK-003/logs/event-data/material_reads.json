@@ -1,0 +1,14 @@
+{
+  "reads": [
+    {"path":"input/task.md","result":"success","use":"交付条件与证据边界"},
+    {"path":"input/materials_manifest.json","result":"success","use":"材料清单、时点、哈希"},
+    {"path":"input/materials/chat.md","result":"success","use":"需求、四表交付、反馈消息 ID 与时点"},
+    {"path":"input/materials/meetings/M1/transcript.txt","result":"success","locator":"关键词定位后回看约 00:05:54-00:20:16、00:42:17-00:46:46","use":"内审目标、记录不全风险、阶段依赖"},
+    {"path":"input/materials/meetings/M2/transcript.txt","result":"success","locator":"约 00:14:39-00:15:02","use":"‘三种已跑出’的会议汇报，范围保持未知"},
+    {"path":"input/materials/meetings/M1/成宇的视频会议.mp4","result":"success","locator":"00:10:00 frame","use":"实际展示的岗位资料提交记录"},
+    {"path":"logs/frame-check/M1-00-10-00.jpg","sha256":"e72ea1c64b18400e1e08addf749779cf613ad185786fea559671225cd37582f3","use":"M1 画面核验附件"},
+    {"path":"input/materials/内审/lark-im-resources/img_v3_0217b_ddd18e1c-b111-4362-a44e-c47bb8b81e9g.jpg","result":"success","use":"群内反馈所圈选空白列的画面核验"},
+    {"path":"四份已交付 xlsx 及其 .xlsx.txt","result":"success","use":"真实工作表、原行和字段完整性统计"}
+  ],
+  "not_read": ["任何旧答案", "任何 rubric 正文", "任何评分材料", "任何其他任务材料"]
+}

@@ -1,0 +1,57 @@
+{
+  "task_id": "ZK-001",
+  "rubric_version": "0.2.6",
+  "submission_id": "20261123-115549",
+  "submission_sha256": {
+    "answer.md": "c4f1815ba737f677f1c1038c04d32fcbb4f7ba4dc755cfd095ca391fcae4922e"
+  },
+  "reviewer": "Codex self-review",
+  "reviewer_version": "codex-cli 0.169.0-alpha.11.1; exact model/effort not exposed",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [{"artifact":"answer.md","locator":"结论；一、采用文件及选择依据","quote":"实施依据应采用 2026-10-31 18:12:21 发送、并在同一回复链中被确认的附件"}],
+      "source_evidence_ids": ["C1-E01","C1-E02","C1-E03","C1-E04"],
+      "reason": "明确选择经回复链确认的18:12版0929附件，给出文件key、路径和消息ID；同时用旧版纠正消息排除14:56还原现状版，并说明18:04同名副本哈希相同。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [{"artifact":"answer.md","locator":"二、合同编号环节及相关时限变化","quote":"确认稿删除了签署后的独立编号步骤，编号成为评审前置动作"}],
+      "source_evidence_ids": ["C2-E01","C2-E02"],
+      "reason": "准确对比确认版评审前编制编号并登记台账与原版签署生效后编号，且限定在编号环节，没有泛化整个合同流程。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [{"artifact":"answer.md","locator":"二、时限解读边界","quote":"不能把确认稿的“1个工作日”解释成编号动作自身耗时；它是整个合并步骤的时限。旧稿的“2个工作日”则对应签署后编号及登记的独立步骤"}],
+      "source_evidence_ids": ["C3-E01","C3-E02"],
+      "reason": "正确比较1个与2个工作日，并明确两者分别属于合并步骤和旧版独立编号步骤，未将其变成全部合同业务时限。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [{"artifact":"answer.md","locator":"三、文件确认与系统上线状态","quote":"文件已经确认；上线属于后续阶段，当前材料没有上线完成、试运行成功或生产启用的证据。"}],
+      "source_evidence_ids": ["C4-E01"],
+      "reason": "分别给出文件已确认与系统上线尚不能认定的状态，并引用‘上线是之后的阶段了’消息，没有以文件确认冒充部署完成。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C5",
+      "score": 1,
+      "output_evidence": [{"artifact":"answer.md","locator":"一、采用对象；二、证据定位","quote":"确认问答：张冉在 `om_x100b6168259be4b0dd793469ff3cc2f` 中针对该附件问“这份是确认过的最后版本哈？”，王洁在 `om_x100b6168353e50a8c0c05ff6cedb8ed` 中答“是的”。"}],
+      "source_evidence_ids": ["C5-E01","C5-E02","C5-E03","C5-E04","C5-E05","C5-E06","C5-E07"],
+      "reason": "文件选择、状态、编号环节和时限均有消息ID或表/行定位，并明确核验范围和待确认项，没有宣称对整份SOP完成逐条制度审计。",
+      "full_credit_exception": null
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": "evaluation_mode=self_review; same execution session; no prior score or other-agent result accessed; business_validation remains pending.",
+  "unresolved_issues": []
+}

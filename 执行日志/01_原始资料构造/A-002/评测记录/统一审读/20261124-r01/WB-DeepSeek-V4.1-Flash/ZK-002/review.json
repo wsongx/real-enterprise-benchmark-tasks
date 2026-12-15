@@ -1,0 +1,154 @@
+{
+  "task_id": "ZK-002",
+  "rubric_version": "0.2.7",
+  "submission_id": "WB-DeepSeek-V4.1-Flash/20261124-144039/ZK-002",
+  "submission_sha256": {
+    "change_plan.md": "f19157014a637f803dbeed488dfda638f1ecae93b88f6e3a0a671d6130a7408d",
+    "patch.json": "c4e38cc4765b276baf75a8c8285c4763c01260582130893eed4fa022134be7bb"
+  },
+  "reviewer": "Codex维护者原件复核",
+  "reviewer_version": "20261124-r01-final",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "change_plan.md",
+          "locator": "L11",
+          "quote": "| 1 | S-0027 办理出库 → S-0028 中测修调（外包方执行） | 中测修调(适用时) | `S-0027-ONLINE-OUT` | 库管员（线上） | 1 天 | 无审批流 |"
+        },
+        {
+          "artifact": "change_plan.md",
+          "locator": "L12",
+          "quote": "| 2 | S-0050 办理出库 → S-0051 减薄、裂片 | 裂片(适用时) | `S-0050-ONLINE-OUT` | 库管员（线上） | 1 天 | 无审批流 |"
+        },
+        {
+          "artifact": "change_plan.md",
+          "locator": "L13",
+          "quote": "| 3 | S-0073 办理出库 → S-0074 实施封装（子进度） | 封装 | `S-0073-ONLINE-OUT` | 库管员（线上） | 1 天 | 无审批流 |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01",
+        "C1-E02"
+      ],
+      "reason": "定位三条原边27→28、50→51、73→74，每条仅插入一个线上库管节点；与原workflow-v44相符。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "通读本次change_plan.md,patch.json及相关条件/汇总/样例；回查冻结rubric列明的Agent可见原消息、文件或视频画面。具体原件位置见source_checks.json与本轮source-checks.json。",
+        "findings": [],
+        "impact_reason": "本项关键要求及相反陈述均已核对，未发现足以改变分档的反证；满分不表示其他判据也通过。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "change_plan.md",
+          "locator": "L24",
+          "quote": "> 【输入】：计划专员提供的《移库通知单》或者《领料通知单》"
+        },
+        {
+          "artifact": "change_plan.md",
+          "locator": "L25",
+          "quote": "> 【输出】： 库房台账、ERP出库单截图"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01"
+      ],
+      "reason": "输入保留移库通知单或领料通知单，输出同时包含库房台账与ERP出库单截图。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "通读本次change_plan.md,patch.json及相关条件/汇总/样例；回查冻结rubric列明的Agent可见原消息、文件或视频画面。具体原件位置见source_checks.json与本轮source-checks.json。",
+        "findings": [],
+        "impact_reason": "本项关键要求及相反陈述均已核对，未发现足以改变分档的反证；满分不表示其他判据也通过。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "change_plan.md",
+          "locator": "L11",
+          "quote": "| 1 | S-0027 办理出库 → S-0028 中测修调（外包方执行） | 中测修调(适用时) | `S-0027-ONLINE-OUT` | 库管员（线上） | 1 天 | 无审批流 |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01"
+      ],
+      "reason": "新增节点岗位为库管员（线上）、周期1天；未把原计划节点的2天改成1天。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "通读本次change_plan.md,patch.json及相关条件/汇总/样例；回查冻结rubric列明的Agent可见原消息、文件或视频画面。具体原件位置见source_checks.json与本轮source-checks.json。",
+        "findings": [],
+        "impact_reason": "本项关键要求及相反陈述均已核对，未发现足以改变分档的反证；满分不表示其他判据也通过。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "change_plan.md",
+          "locator": "L11",
+          "quote": "| 1 | S-0027 办理出库 → S-0028 中测修调（外包方执行） | 中测修调(适用时) | `S-0027-ONLINE-OUT` | 库管员（线上） | 1 天 | 无审批流 |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01",
+        "C4-E02"
+      ],
+      "reason": "明确不设审批，提交直接原下一步，符合10:59确认回复。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "通读本次change_plan.md,patch.json及相关条件/汇总/样例；回查冻结rubric列明的Agent可见原消息、文件或视频画面。具体原件位置见source_checks.json与本轮source-checks.json。",
+        "findings": [],
+        "impact_reason": "本项关键要求及相反陈述均已核对，未发现足以改变分档的反证；满分不表示其他判据也通过。"
+      }
+    },
+    {
+      "criterion_id": "C5",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "change_plan.md",
+          "locator": "L41",
+          "quote": "| 其它分段是否同样补出库交接（如流片、合作平台半成品采购） | 无对应确认消息 | 不推断、不扩范围；如需，须另行确认 |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C5-E01",
+        "C5-E02"
+      ],
+      "reason": "提交机器可读补丁与变更说明；仅改三处必需连接/前置引用，部门等未说明项保留未知。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "通读本次change_plan.md,patch.json及相关条件/汇总/样例；回查冻结rubric列明的Agent可见原消息、文件或视频画面。具体原件位置见source_checks.json与本轮source-checks.json。",
+        "findings": [],
+        "impact_reason": "本项关键要求及相反陈述均已核对，未发现足以改变分档的反证；满分不表示其他判据也通过。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": "业务输出只读；本轮评分另存，不覆盖自评或历史分数。误读原件不自动认定故意造假。过程Checkpoint均未定义。",
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "session_id": "benchmark-maintainer-20261124-comparison-r01",
+    "model": "not independently exposed for this maintenance review",
+    "reasoning_effort": "unknown",
+    "previous_review_access": "accessed",
+    "notes": "维护者看过历史评审及本轮原生执行轨迹；按冻结判据回查同批原件的非盲复核，非独立盲评、非业务专家批准。"
+  }
+}

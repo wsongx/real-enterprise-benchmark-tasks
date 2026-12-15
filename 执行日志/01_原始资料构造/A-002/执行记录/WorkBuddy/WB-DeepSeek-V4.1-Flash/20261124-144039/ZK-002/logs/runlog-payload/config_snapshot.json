@@ -1,0 +1,35 @@
+{
+ "config_ref": {
+  "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V4.1-Flash\\20261124-144039\\config.json",
+  "sha256": "1a6bd5d63daed4fb5094339229dc8be1caa330bcc1fdf6e1e4143273c07917f0"
+ },
+ "source_manifest_ref": {
+  "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V4.1-Flash\\20261124-144039\\source_manifest.json",
+  "sha256": "a9aae6a459cece7378184c8914f0972f68789c8c28631c989d5d55507bb6d243"
+ },
+ "run_id": "20261124-144039",
+ "config_id": "WB-DeepSeek-V4.1-Flash",
+ "config_id_label_note": "标签为本轮自建，用于与旧配置 WB-DeepSeek（run 20261123-115529）区分，不是界面型号官方名",
+ "session_id": "e1176a27-9cb1-4135-8a12-9dc5c996119c",
+ "session_id_source": "env CODEBUDDY_SESSION_ID，与原生文件名同名核对",
+ "host_version": "5.11.3",
+ "host_version_source": "env WORKBUDDY_APP_VERSION",
+ "model_selection": "DeepSeek-V4.1-Flash",
+ "model_selection_source": "宿主注入会话声明；无界面截图",
+ "requested_model_id": null,
+ "requested_model_id_missing_reason": "未暴露请求模型ID",
+ "effective_model": null,
+ "effective_model_missing_reason": "待 stop 后由原生 usage 汇总核对",
+ "reasoning_effort": null,
+ "reasoning_effort_missing_reason": "宿主未在 agent 上下文暴露思考档取值，按未知记录",
+ "context_reused": false,
+ "session_isolation": "dedicated_session_declared",
+ "context_isolation_verified": false,
+ "budget": {
+  "wall_clock_seconds": 1800,
+  "tool_calls": 100,
+  "enforcement": "unknown"
+ },
+ "skills_actually_loaded": [],
+ "note": "同一会话含监控准备、日志写入与最终答复；逐题 Token 不能视为已剥离采集开销"
+}

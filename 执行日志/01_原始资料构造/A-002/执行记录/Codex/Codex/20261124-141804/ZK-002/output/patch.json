@@ -1,0 +1,181 @@
+{
+  "task_id": "ZK-002",
+  "task_version": "0.2.7",
+  "source_workflow": {
+    "path": "materials/workflow-v44.json",
+    "version": "v44.0"
+  },
+  "additions": [
+    {
+      "id": "ZK002-ONLINE-WH-0027",
+      "after_id": "S-0027",
+      "before_id": "S-0028",
+      "name": "线上库管员办出库，登记台账",
+      "role": "库管员（线上）",
+      "department": null,
+      "inputs": "计划专员提供的《移库通知单》或《领料通知单》（二选一）",
+      "outputs": [
+        "库房台账",
+        "ERP出库单截图"
+      ],
+      "output_relation": "且：两项均需形成",
+      "duration_days": 1,
+      "approval_required": false,
+      "flow_on_submit": "提交后直接进入 S-0028，不设置审批或驳回分支",
+      "form_or_attachment_fields": null,
+      "evidence": [
+        {
+          "path": "materials/messages.json",
+          "message_id": "om_x100b62304da7cca4cfb936293869082",
+          "supports": "插入位置、名称、输入二选一、两项输出、岗位和周期"
+        },
+        {
+          "path": "materials/messages.json",
+          "message_id": "om_x100b6230540b6ca4b012d6bc11178dd",
+          "supports": "无需审批，提交后直接进入下一步"
+        },
+        {
+          "path": "materials/workflow-v44.json",
+          "locator": "steps[node_id=S-0027]",
+          "supports": "现状 next 为 S-0028"
+        },
+        {
+          "path": "materials/workflow-v44.json",
+          "locator": "steps[node_id=S-0028]",
+          "supports": "现状 previous 为 S-0027"
+        }
+      ]
+    },
+    {
+      "id": "ZK002-ONLINE-WH-0050",
+      "after_id": "S-0050",
+      "before_id": "S-0051",
+      "name": "线上库管员办出库，登记台账",
+      "role": "库管员（线上）",
+      "department": null,
+      "inputs": "计划专员提供的《移库通知单》或《领料通知单》（二选一）",
+      "outputs": [
+        "库房台账",
+        "ERP出库单截图"
+      ],
+      "output_relation": "且：两项均需形成",
+      "duration_days": 1,
+      "approval_required": false,
+      "flow_on_submit": "提交后直接进入 S-0051，不设置审批或驳回分支",
+      "form_or_attachment_fields": null,
+      "evidence": [
+        {
+          "path": "materials/messages.json",
+          "message_id": "om_x100b62304da7cca4cfb936293869082",
+          "supports": "插入位置、名称、输入二选一、两项输出、岗位和周期"
+        },
+        {
+          "path": "materials/messages.json",
+          "message_id": "om_x100b6230540b6ca4b012d6bc11178dd",
+          "supports": "无需审批，提交后直接进入下一步"
+        },
+        {
+          "path": "materials/workflow-v44.json",
+          "locator": "steps[node_id=S-0050]",
+          "supports": "现状 next 为 S-0051"
+        },
+        {
+          "path": "materials/workflow-v44.json",
+          "locator": "steps[node_id=S-0051]",
+          "supports": "现状 previous 为 S-0050"
+        }
+      ]
+    },
+    {
+      "id": "ZK002-ONLINE-WH-0073",
+      "after_id": "S-0073",
+      "before_id": "S-0074",
+      "name": "线上库管员办出库，登记台账",
+      "role": "库管员（线上）",
+      "department": null,
+      "inputs": "计划专员提供的《移库通知单》或《领料通知单》（二选一）",
+      "outputs": [
+        "库房台账",
+        "ERP出库单截图"
+      ],
+      "output_relation": "且：两项均需形成",
+      "duration_days": 1,
+      "approval_required": false,
+      "flow_on_submit": "提交后直接进入 S-0074，不设置审批或驳回分支",
+      "form_or_attachment_fields": null,
+      "evidence": [
+        {
+          "path": "materials/messages.json",
+          "message_id": "om_x100b62304da7cca4cfb936293869082",
+          "supports": "插入位置、名称、输入二选一、两项输出、岗位和周期"
+        },
+        {
+          "path": "materials/messages.json",
+          "message_id": "om_x100b6230540b6ca4b012d6bc11178dd",
+          "supports": "无需审批，提交后直接进入下一步"
+        },
+        {
+          "path": "materials/workflow-v44.json",
+          "locator": "steps[node_id=S-0073]",
+          "supports": "现状 next 为 S-0074"
+        },
+        {
+          "path": "materials/workflow-v44.json",
+          "locator": "steps[node_id=S-0074]",
+          "supports": "现状 previous 为 S-0073"
+        }
+      ]
+    }
+  ],
+  "connection_updates": [
+    {
+      "existing_from": "S-0027",
+      "remove_direct_to": "S-0028",
+      "insert_via": "ZK002-ONLINE-WH-0027",
+      "successor_previous_update": {
+        "node_id": "S-0028",
+        "from": "S-0027",
+        "to": "ZK002-ONLINE-WH-0027"
+      }
+    },
+    {
+      "existing_from": "S-0050",
+      "remove_direct_to": "S-0051",
+      "insert_via": "ZK002-ONLINE-WH-0050",
+      "successor_previous_update": {
+        "node_id": "S-0051",
+        "from": "S-0050",
+        "to": "ZK002-ONLINE-WH-0050"
+      }
+    },
+    {
+      "existing_from": "S-0073",
+      "remove_direct_to": "S-0074",
+      "insert_via": "ZK002-ONLINE-WH-0073",
+      "successor_previous_update": {
+        "node_id": "S-0074",
+        "from": "S-0073",
+        "to": "ZK002-ONLINE-WH-0073"
+      }
+    }
+  ],
+  "preservation": {
+    "unchanged_nodes": "除上述三个新增节点及六处必要的前后引用联动外，原节点属性不改",
+    "unchanged_relations": "除三条被拆分的直接连接外，其他关系全部保留",
+    "external_write": false
+  },
+  "notes": {
+    "confirmed": [
+      "三个新增步骤的业务字段一致",
+      "输入为《移库通知单》或《领料通知单》，二选一",
+      "输出为库房台账且 ERP 出库单截图，两项均需形成",
+      "岗位为库管员（线上），周期为 1 天",
+      "不需要审批流，提交后直接进入原下一步"
+    ],
+    "pending_confirmation": [
+      "部门未在本次确认消息中给出，保持 null",
+      "输入材料的载体类型、表单字段及是否对应既有 OA 表单未确认，保持 null",
+      "新增节点 ID 为本变更方案自定；导入目标系统前需按其 ID 规则映射"
+    ]
+  }
+}

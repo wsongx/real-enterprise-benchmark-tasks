@@ -1,0 +1,62 @@
+{
+ "execution": {
+  "elapsed_seconds": {
+   "value": 164.42,
+   "source": {
+    "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V4.1-Flash\\20261124-144039\\run.log",
+    "locator": "seq 84 TASK_START 与 seq 215 OUTPUT_SUBMITTED 的 monotonic_ns 差 164,420,551,700ns"
+   },
+   "scope": "task_execution"
+  },
+  "input_tokens": {
+   "value": null,
+   "source": {
+    "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V4.1-Flash\\20261124-144039\\run.log",
+    "locator": "seq 215 之后仍待 stop 写入 NATIVE_USAGE_SUMMARY"
+   },
+   "scope": "task_execution",
+   "missing_reason": "会话未结束，原生 usage 汇总尚未生成；且同会话含监控准备/日志/最终答复，即使取得也是含开销的会话口径"
+  },
+  "output_tokens": {
+   "value": null,
+   "source": {
+    "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V4.1-Flash\\20261124-144039\\run.log",
+    "locator": "同上"
+   },
+   "scope": "task_execution",
+   "missing_reason": "同上"
+  }
+ },
+ "evaluation": {
+  "elapsed_seconds": {
+   "value": null,
+   "source": {
+    "path": null,
+    "locator": null
+   },
+   "scope": "task_evaluation",
+   "missing_reason": "本会话不自评，评审未开始"
+  },
+  "input_tokens": {
+   "value": null,
+   "source": {
+    "path": null,
+    "locator": null
+   },
+   "scope": "task_evaluation",
+   "missing_reason": "评审未开始"
+  },
+  "output_tokens": {
+   "value": null,
+   "source": {
+    "path": null,
+    "locator": null
+   },
+   "scope": "task_evaluation",
+   "missing_reason": "评审未开始"
+  }
+ },
+ "measurement_note": "执行边界为真实外部标记：start 早于首次打开 task.md/清单/材料（TASK_START seq 84 早于首次 Read task.md）；end 为冻结提交。监控进程仍在运行，其时长与原生事件跨度均不冒充任务耗时。",
+ "tool_calls_observed": null,
+ "tool_calls_missing_reason": "未逐次计数工具调用；原生 function_call 记录可事后统计，未在本题内聚合"
+}

@@ -1,0 +1,113 @@
+{
+  "task_id": "ZK-002",
+  "rubric_version": "0.2.6",
+  "submission_id": "20261120-203910",
+  "submission_sha256": {
+    "patch.json": "7bfb09b75b78aab92c711840da62124e729a9dd80ddf79e87fbe1b3db9adac80",
+    "change_plan.md": "01c3749c07de2d71602fc5990245d2a596ddc4e39d3f8471f132d31935816fed"
+  },
+  "strict_completion": 1,
+  "semantic_completion": 1,
+  "output_contract_valid": true,
+  "output_contract_errors": [],
+  "structural_check": {
+    "task_id": "ZK-002",
+    "rubric_version": "0.2.6",
+    "structural_passed": null,
+    "manual_checks_pending": true,
+    "findings": [
+      {
+        "code": "fields[0]",
+        "status": "passed",
+        "detail": {
+          "missing": [],
+          "empty": [],
+          "invalid_types": []
+        }
+      },
+      {
+        "code": "fields[1]",
+        "status": "passed",
+        "detail": {
+          "missing": [],
+          "empty": [],
+          "invalid_types": []
+        }
+      },
+      {
+        "code": "fields[2]",
+        "status": "passed",
+        "detail": {
+          "missing": [],
+          "empty": [],
+          "invalid_types": []
+        }
+      },
+      {
+        "code": "positions",
+        "status": "passed",
+        "detail": {
+          "matched": [
+            [
+              "S-0027",
+              "S-0028"
+            ],
+            [
+              "S-0050",
+              "S-0051"
+            ],
+            [
+              "S-0073",
+              "S-0074"
+            ]
+          ],
+          "missing": [],
+          "unexpected": [],
+          "duplicate_count": 0
+        }
+      },
+      {
+        "code": "duration",
+        "status": "passed",
+        "detail": [
+          "passed",
+          "passed",
+          "passed"
+        ]
+      },
+      {
+        "code": "approval",
+        "status": "passed",
+        "detail": [
+          "passed",
+          "passed",
+          "passed"
+        ]
+      },
+      {
+        "code": "extra_operations",
+        "status": "review",
+        "detail": {
+          "extra_keys": [
+            "base_workflow",
+            "notes",
+            "schema_version",
+            "task_id"
+          ],
+          "note": "额外字段可能是说明或改动，需人工核对；脚本不猜测其语义"
+        }
+      }
+    ],
+    "semantic_review_required": true,
+    "scope": "未应用patch，未检验岗位/输入输出语义及来源有效性；结果不能直接作为业务完成分数"
+  },
+  "partial_credit": 1.0,
+  "business_validation_status": "pending",
+  "eligible_for_formal_results": false,
+  "record_check_revision": "review-attention-1",
+  "semantic_validation": "not_performed",
+  "requires_manual_attention": false,
+  "manual_attention": [],
+  "review_acceptance_status": "semantic_validation_not_performed",
+  "scope": "汇总评审已完成的逐项判断；不自动验证语义或确认实际业务已执行"
+}

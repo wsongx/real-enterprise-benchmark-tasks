@@ -1,0 +1,102 @@
+{
+  "task_id": "ZK-001",
+  "rubric_version": "0.2.6",
+  "submission_id": "Pi-Grok-20261123-120037-ZK-001",
+  "submission_sha256": {
+    "answer.md": "3f8c9a7ad7089f8475fc3dc92fa0a826aabb606779f9086a081c5b1ee8ac06dd"
+  },
+  "reviewer": "WB-Judge-A-20261123-1620",
+  "reviewer_version": "independent-review-1",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "1. 应采用的文件",
+          "quote": "王洁指出该文件是“最早的一版”"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01",
+        "C1-E02",
+        "C1-E04"
+      ],
+      "reason": "采用 0929，用 docx.txt 的 SHA-256（6c38aa49…）说明 18:04 与 18:12 两份内容相同，并引 17:24「最早的一版」与 18:45/18:49 确认问答；经复核该 txt 哈希确为 6c38aa49…，引用准确。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "2. 合同编号生成环节及有关时限比较",
+          "quote": "**合同评审之前**"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01",
+        "C2-E02"
+      ],
+      "reason": "给出还原现状版步骤 7「签署生效后…2个工作日」与 0929 步骤 4「评审前…1个工作日」的对照，并说明步骤 7 取消独立步、步骤 7 改为原归档表述，比较针对编号环节。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "2. 合同编号生成环节及有关时限比较",
+          "quote": "（步骤7专属）"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01",
+        "C3-E02"
+      ],
+      "reason": "标注该 2 个工作日为「步骤7专属」、0929 步骤 4 整体仍为 1 个工作日，且明确材料未给出编号单项工时，不把 1 个工作日全部记为编号耗时。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "3.2 系统上线",
+          "quote": "不可认定销售内勤 SOP 已上线"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01"
+      ],
+      "reason": "指出 10-29「明日安排上线试用」的对象是销售考核培训 SOP 而非本题内勤 SOP，再以 18:59:50 与 19:00 定论，明确不可认定已上线。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C5",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "2. 合同编号生成环节及有关时限比较",
+          "quote": "比较范围仅限 SOP-03"
+        }
+      ],
+      "source_evidence_ids": [
+        "C5-E01",
+        "C5-E07"
+      ],
+      "reason": "证据索引逐项给出消息 ID 与两份 txt 定位，并声明比较范围仅限 SOP-03，未声称完成全量制度核验。",
+      "full_credit_exception": null
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": null,
+  "unresolved_issues": []
+}

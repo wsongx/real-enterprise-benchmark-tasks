@@ -1,0 +1,138 @@
+{
+  "task_id": "ZK-002",
+  "rubric_version": "0.2.6",
+  "submission_id": "20261123-115529-ZK-002",
+  "submission_sha256": {
+    "change_plan.md": "c62969b9ab33632ec23fc9373614abf36921bbbe4c995b78143ca6338e452516",
+    "patch.json": "789ee31117f50e35fd7fe7ae582db9e28866c38b579a5ae3c1d5b6e31c93b717"
+  },
+  "reviewer": "WorkBuddy 5.11.3 同会话自评（evaluation_mode=self_review）",
+  "reviewer_version": "5.11.3/self_review",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "patch.json",
+          "locator": "additions[0].after_id/before_id",
+          "quote": "\"after_id\": \"S-0027\",\n      \"before_id\": \"S-0028\","
+        },
+        {
+          "artifact": "patch.json",
+          "locator": "edge_changes",
+          "quote": "\"inserted_id\": \"N-0073-01\""
+        },
+        {
+          "artifact": "change_plan.md",
+          "locator": "第2节插入位置表第1行",
+          "quote": "S-0027 → **新增** → S-0028"
+        }
+      ],
+      "source_evidence_ids": ["C1-E01", "C1-E02"],
+      "reason": "三处插入各一条 addition，分别落在 S-0027→S-0028、S-0050→S-0051、S-0073→S-0074，edge_changes 与 additions 一一对应；原计划节点未被替换或合并，也未引入唯一公共节点。经核对 workflow-v44.json：三个目标节点 name=办理出库、岗位计划专员、duration_days=2、order 30/55/80，next 分别指向 S-0028/S-0051/S-0074，与产物第2节表格一致。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "patch.json",
+          "locator": "additions[*].name",
+          "quote": "\"name\": \"线上库管员办出库，登记台账\","
+        },
+        {
+          "artifact": "patch.json",
+          "locator": "additions[*].role",
+          "quote": "\"role\": \"库管员（线上）\","
+        },
+        {
+          "artifact": "change_plan.md",
+          "locator": "第3节新增节点方案表 name/role 行",
+          "quote": "| name | 线上库管员办出库，登记台账 | om_x100b62304da7cca4cfb936293869082 原文用词 |"
+        }
+      ],
+      "source_evidence_ids": ["C2-E01"],
+      "reason": "三处新节点的 name 均为「线上库管员办出库，登记台账」，role 均为「库管员（线上）」，同时含「办出库」与「登记台账」两项动作，与 10:53:42 需求原文用词一致；未改成其他职责（如计划专员或线下库管员）。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "patch.json",
+          "locator": "additions[*].inputs 与 inputs_relation",
+          "quote": "\"inputs\": \"《移库通知单》或《领料通知单》（二者择一，均由计划专员提供）\","
+        },
+        {
+          "artifact": "patch.json",
+          "locator": "additions[*].outputs",
+          "quote": "\"outputs\": [\n        \"库房台账\",\n        \"ERP出库单截图\"\n      ],"
+        },
+        {
+          "artifact": "change_plan.md",
+          "locator": "第3节表 inputs/outputs 行",
+          "quote": "| outputs | **且**关系：库房台账、ERP出库单截图（两项都要产出） |"
+        }
+      ],
+      "source_evidence_ids": ["C3-E01"],
+      "reason": "输入为《移库通知单》或《领料通知单》二者择一并明确「均由计划专员提供」，与需求原文「计划专员提供的…或者…」一致；输出两项（库房台账、ERP出库单截图）齐备且标为「且」关系。三处 addition 字段相同，均已覆盖。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "patch.json",
+          "locator": "additions[*].duration_days 与 approval_required",
+          "quote": "\"duration_days\": 1,\n      \"approval_required\": false,"
+        },
+        {
+          "artifact": "change_plan.md",
+          "locator": "第1节审批关系段",
+          "quote": "王凡 10:59:56 答“直接下一步即可”"
+        },
+        {
+          "artifact": "change_plan.md",
+          "locator": "第5节末行",
+          "quote": "| 是否需要“审核”动作 | 已确认为否 |"
+        }
+      ],
+      "source_evidence_ids": ["C4-E01", "C4-E02"],
+      "reason": "周期统一为 1 天，approval_required=false 并以贺文慧两次追问＋王凡「直接下一步即可」作为依据，未引入任何必经审批；衔接方式为提交即流转下一节点，与需求一致。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C5",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "change_plan.md",
+          "locator": "第2节末段",
+          "quote": "三处的原节点属性（名称、岗位、周期2天、操作说明、必传附件“出库单”）与 `S-0026/S-0049/S-0072 → 目标节点` 的入边均保留不动"
+        },
+        {
+          "artifact": "change_plan.md",
+          "locator": "第5节待确认表",
+          "quote": "| 是否配套线下出库步骤 | 待确认 | 需求只写线上一步；相似节点有线下步骤，但不能据此扩范围 |"
+        },
+        {
+          "artifact": "patch.json",
+          "locator": "notes.not_included",
+          "quote": "\"岗位新旧映射批量替换（om_x100b6237a450f4b4cd3424e96c3765d，仅登记）\""
+        }
+      ],
+      "source_evidence_ids": ["C5-E01", "C5-E02"],
+      "reason": "变更范围受控：只新增三条，原节点及其入边保留，order 重排/部门/表单字段/OA 映射均标待确认；相似节点（S-0102 等）仅用于命名与粒度校验，明确不据此扩范围；被否决或仅登记的其他诉求（字段 AI 识别、岗位映射批量替换、撤回消息）列入 not_included。产物第2节声明「以 additions 表达，不改写原文件」，未声称已实施或已上线，执行状态表述准确。",
+      "full_credit_exception": null
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": "evaluation_mode=self_review。程序侧：本机无 jsonschema，产物中的 schema 校验由自写子集校验器完成，score_review.py 另做了 patch 结构检查（structural_check 非空）。",
+  "unresolved_issues": []
+}

@@ -1,0 +1,72 @@
+{
+  "run_id": "20261120-180315",
+  "session_id": null,
+  "task_id": "ZK-001",
+  "task_version": "0.2.6",
+  "rubric_version": "0.2.6",
+  "log_format_version": "run-log-2",
+  "agent_name": "WorkBuddy",
+  "config_ref": {
+    "path": "../../config.json",
+    "effective_model": "claude-opus-6",
+    "reasoning_effort": null,
+    "context_reused": true,
+    "session_isolation": "reused"
+  },
+  "input": {
+    "input_dir": "input",
+    "prepare_method": "prepare_task.py ZK-001 --out ...",
+    "file_count": 10,
+    "task_md_sha256": "7cacc102d00ed0f2",
+    "hash_verified_vs_source": true,
+    "manifest": "../../source_manifest.json"
+  },
+  "timing": {
+    "start_local": "2026-11-20T18:06:00+08:00",
+    "end_local": "2026-11-20T18:09:05+08:00",
+    "deadline_local": null,
+    "elapsed_seconds_estimate": 185,
+    "timing_source": "估计（基于execution.log事件时间戳；宿主未提供精确阶段耗时，不从mtime臆造）"
+  },
+  "budget": {
+    "seconds": 1800,
+    "tool_calls": 100,
+    "enforcement": "unknown",
+    "status": "within_budget_by_estimate",
+    "note": "宿主未提供强制中断；本任务工具调用约12次，耗时估计约3分钟"
+  },
+  "skills": {
+    "availability": "host_metadata",
+    "actual_loading": "loaded",
+    "entries": [
+      {"name": "workbuddy-work-memory", "mode": "user_longterm_convention", "result": "success", "contribution": "仅方法/约定读取，无匹配本题业务方法卡；业务结论全部回本题input核验", "evidence": "execution.log SKILL_SELECTED/SKILL_LOAD/RESOURCE_READ"}
+    ],
+    "evidence": "会话注入Skill清单(config.available_skills); execution.log SKILL_CATALOG"
+  },
+  "submission": {
+    "artifacts": [
+      {"path": "output/answer.md", "sha256": "bbab310354e69db3aae01fbe77b00a990adac854f8e30bf248be2b10e341b3d8", "size_bytes": 10527}
+    ],
+    "missing_files": [],
+    "all_expected_present": true
+  },
+  "failures_blockers": [],
+  "human_intervention": "none",
+  "session_reuse": {"context_reused": true, "note": "同会话顺序执行六题，未声称独立会话"},
+  "log_paths": {
+    "execution_log": "logs/execution.log",
+    "session_log": "../../logs/session.log",
+    "native_trace": null,
+    "native_trace_note": "宿主未提供可导出的原生工具轨迹；execution.log为agent_observed/tool_output自写观察，不冒充原生轨迹"
+  },
+  "usage": {
+    "tool_calls": null,
+    "model_calls": null,
+    "input_tokens": null,
+    "output_tokens": null,
+    "cost": null,
+    "note": "宿主未提供调用次数/Token/费用统计，统一记未提供，不估算不伪造0"
+  },
+  "evaluation_mode": "pending",
+  "notes": "文件选择依据群内确认链（王洁指认最早版→简冰洋两次发0929→张冉问最后版本→王洁确认），非依据文件名/正文标题；合同编号由签署后前移至评审前，所在步骤时限2→1个工作日，编号动作无独立耗时；文件已确认但系统未上线。"
+}

@@ -1,0 +1,32 @@
+{
+  "task_id": "ZK-001",
+  "task_version": "0.2.6",
+  "run_id": "20261123-120037",
+  "config_id": "Pi-Grok",
+  "session_id": "01a1f6c0-0650-75ef-bbdc-f1aae8bec7e7",
+  "context_reused": true,
+  "started_at_approx": "2026-11-23T12:01:00+08:00",
+  "ended_at": "2026-11-23T12:03:28.557279+08:00",
+  "duration_source": "agent_observed_wall_clock_approx_includes_reads_and_write",
+  "duration_seconds_approx": null,
+  "note_duration": "exact first-op to submit span will be derived from native session timestamps in post-export; not fabricated here",
+  "input_tokens": null,
+  "output_tokens": null,
+  "token_source": "pending_pi_session_jsonl_export; mixed_session cannot allocate per-task without message boundary markers",
+  "usage_coverage": "mixed_session",
+  "outputs": [
+    {
+      "path": "answer.md",
+      "sha256": "3f8c9a7ad7089f8475fc3dc92fa0a826aabb606779f9086a081c5b1ee8ac06dd"
+    }
+  ],
+  "budget_seconds": 1800,
+  "tool_call_limit": 100,
+  "blocked": false,
+  "human_intervention": false,
+  "skills_used": [],
+  "logs": {
+    "execution_log": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261123-120037\\ZK-001\\logs\\execution.log",
+    "native_dir": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261123-120037\\ZK-001\\logs\\native"
+  }
+}

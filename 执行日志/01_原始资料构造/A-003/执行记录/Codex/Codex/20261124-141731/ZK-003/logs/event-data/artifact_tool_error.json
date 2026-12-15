@@ -1,0 +1,8 @@
+{
+  "tool": "@oai/artifact-tool via node_repl",
+  "operation": "导入四份现有工作簿并执行 compact inspect",
+  "status": "unavailable",
+  "error": "Trusted RPC service is not configured: artifact_session",
+  "effect": "未修改、未导出任何工作簿",
+  "fallback": "使用 load_workspace_dependencies 返回的捆绑 Python，openpyxl read_only=True 读取；并交叉核对输入自带 OOXML 顺序提取文本"
+}

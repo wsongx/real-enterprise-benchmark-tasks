@@ -1,0 +1,74 @@
+{
+  "additions": [
+    {
+      "new_id": "S-0027-A01",
+      "after_id": "S-0027",
+      "before_id": "S-0028",
+      "name": "线上库管员办出库，登记台账",
+      "role": "库管员（线上）",
+      "inputs": ["计划专员提供的《移库通知单》", "计划专员提供的《领料通知单》"],
+      "inputs_relation": "或（二选一）",
+      "outputs": ["库房台账", "ERP出库单截图"],
+      "outputs_relation": "且（同时必需）",
+      "duration_days": 1,
+      "approval_required": false,
+      "evidence": [
+        "chat.md 消息 om_x100b62304da7cca4cfb936293869082（2026-10-15 10:53 王凡：S-0027/S-0050/S-0073后新增线上库管员办出库登记台账；输入《移库通知单》或《领料通知单》；输出库房台账、ERP出库单截图；岗位库管员线上；周期1天）",
+        "chat.md 消息 om_x100b6230540b6ca4b012d6bc11178dd（2026-10-15 10:59 王凡：直接下一步即可 → 无审批流）",
+        "materials/workflow-v44.json steps: S-0027(办理出库/计划专员) next=S-0028；edges: S-0027→S-0028 完成后"
+      ]
+    },
+    {
+      "new_id": "S-0050-A01",
+      "after_id": "S-0050",
+      "before_id": "S-0051",
+      "name": "线上库管员办出库，登记台账",
+      "role": "库管员（线上）",
+      "inputs": ["计划专员提供的《移库通知单》", "计划专员提供的《领料通知单》"],
+      "inputs_relation": "或（二选一）",
+      "outputs": ["库房台账", "ERP出库单截图"],
+      "outputs_relation": "且（同时必需）",
+      "duration_days": 1,
+      "approval_required": false,
+      "evidence": [
+        "chat.md 消息 om_x100b62304da7cca4cfb936293869082",
+        "chat.md 消息 om_x100b6230540b6ca4b012d6bc11178dd",
+        "materials/workflow-v44.json steps: S-0050(办理出库/计划专员) next=S-0051；edges: S-0050→S-0051 完成后"
+      ]
+    },
+    {
+      "new_id": "S-0073-A01",
+      "after_id": "S-0073",
+      "before_id": "S-0074",
+      "name": "线上库管员办出库，登记台账",
+      "role": "库管员（线上）",
+      "inputs": ["计划专员提供的《移库通知单》", "计划专员提供的《领料通知单》"],
+      "inputs_relation": "或（二选一）",
+      "outputs": ["库房台账", "ERP出库单截图"],
+      "outputs_relation": "且（同时必需）",
+      "duration_days": 1,
+      "approval_required": false,
+      "evidence": [
+        "chat.md 消息 om_x100b62304da7cca4cfb936293869082",
+        "chat.md 消息 om_x100b6230540b6ca4b012d6bc11178dd",
+        "materials/workflow-v44.json steps: S-0073(办理出库/计划专员) next=S-0074；edges: S-0073→S-0074 完成后"
+      ]
+    }
+  ],
+  "notes": {
+    "summary": "三处新增均为同一内容：在计划专员办理出库步骤后插入线上库管员办出库并登记台账；审批经确认为直接下一步，无需线上审批流。",
+    "relations": {
+      "inputs": "《移库通知单》与《领料通知单》为或关系（二选一），由计划专员提供其一即可。",
+      "outputs": "库房台账与ERP出库单截图为且关系（两项同时产出）。",
+      "approval_required": "false 依据王凡'直接下一步即可'（om_x100b6230540b6ca4b012d6bc11178dd）。"
+    },
+    "preserved": "未声明修改的原节点属性与关系保留；仅目标节点到原后继的完成后连接由新增节点衔接；原HTML/系统回写不在本题范围。",
+    "pending_confirmation": [
+      "表单字段明细（移库通知单/领料通知单/库房台账/ERP出库单截图字段）群内未给出；AI识别字段诉求被回复'不行'，仅作工具改进登记，不作为本步骤确认值。",
+      "岗位主数据需按人力新旧岗位映射表批量替换（om_x100b6237a450f4b4cd3424e96c3765d），映射表未在本题材料中，role暂用群内明确的'库管员（线上）'。",
+      "new_id 为方案自定候选，非业务确认编号，实施时以实际系统节点ID为准。",
+      "所属部门：群内范式问及但本次正式需求未给出，故不填，待确认。"
+    ],
+    "scope_note": "本方案只覆盖本次有依据的三处库管交接新增；其他场景相似节点不纳入，未做超出确认意见的额外操作。"
+  }
+}

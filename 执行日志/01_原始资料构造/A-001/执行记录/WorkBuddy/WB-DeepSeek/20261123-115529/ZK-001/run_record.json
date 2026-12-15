@@ -1,0 +1,83 @@
+{
+ "run_id": "20261123-115529",
+ "session_id": "7da160c5-6be3-417e-bcf2-ad2d38bd5bf8",
+ "task_id": "ZK-001",
+ "task_version": "0.2.6",
+ "rubric_version": "0.2.6",
+ "log_format_version": "run-log-2",
+ "config_ref": {
+  "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek\\20261123-115529\\config.json",
+  "sha256": "6fe7c2a5d1be6fbd4e6b9d6cb2a6f6ca67cd4bb804415067ae1cd290839fa92d"
+ },
+ "harness": "WorkBuddy",
+ "harness_version": "5.11.3",
+ "model": "DeepSeek-V4.1-Flash",
+ "skills": {
+  "availability": "catalog_provided",
+  "actual_loading": "none",
+  "entries": [],
+  "evidence": "logs/execution.log SKILL_STATUS seq=3"
+ },
+ "start": null,
+ "deadline": "2026-11-23T12:27:10+08:00",
+ "end": "2026-11-23T11:57:18+08:00",
+ "budget_seconds": 1800,
+ "tool_call_limit": 100,
+ "budget_enforcement": "unknown",
+ "budget_status": "within_budget_self_tracked",
+ "timing_source": "retrospective bounded interval from observed markers; host exposes no per-task timing",
+ "at_deadline_artifact_available": false,
+ "at_deadline_sha256": {},
+ "final_submission_sha256": {
+  "answer.md": "b52a2f94e03a399fcc30c229a1fbbff624cd509d34a13bc526b8fb78116ca28f"
+ },
+ "native_tool_trace_path": null,
+ "native_trace_gap": "single host session; per-task native capture not yet performed, see logs/native once captured",
+ "model_and_tool_settings_verified": false,
+ "session_isolation_verified": false,
+ "agent_authored_summary_path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek\\20261123-115529\\execution_summary.md",
+ "evaluation_mode": "pending",
+ "execution_usage": {
+  "elapsed_seconds": null,
+  "tool_calls": 13,
+  "model_calls": null,
+  "input_tokens": null,
+  "output_tokens": null,
+  "cache_read_tokens": null,
+  "cache_write_tokens": null,
+  "model_retries": null,
+  "tool_retries": 0,
+  "cost": null,
+  "currency": null,
+  "sources": {
+   "elapsed": "unavailable per task; bounded interval recorded",
+   "tool_calls": "agent-side count",
+   "tokens": "mixed_session; per-task split not available in one host session - see logs/native"
+  },
+  "observed_span_bound": {
+   "earliest_marker": "2026-11-23T11:55:29+08:00 (run setup start, observed)",
+   "submission_mtime": "2026-11-23T11:57:18+08:00",
+   "upper_bound_seconds": 109
+  }
+ },
+ "evaluation_usage": {
+  "elapsed_seconds": null,
+  "tool_calls": null,
+  "model_calls": null,
+  "input_tokens": null,
+  "output_tokens": null,
+  "cache_read_tokens": null,
+  "cache_write_tokens": null,
+  "model_retries": null,
+  "tool_retries": null,
+  "cost": null,
+  "currency": null,
+  "sources": {}
+ },
+ "comparison_eligibility": "not_established",
+ "notes": "同一宿主会话内顺序执行六题，context_reused=true；本题 Token 只能在会话级采集，不能按题切分。 时间更正见 logs/execution.log 的 TIMING_CORRECTION（record_source=retrospective）。",
+ "effective_model": "deepseek-v4.1-flash",
+ "effective_model_source": "logs/native/usage_summary.json models_reported_by_usage_calls (session-level, 178/178 calls)",
+ "model_switched_mid_run": false,
+ "native_usage_scope": "session; per-task attribution unavailable"
+}

@@ -1,0 +1,102 @@
+{
+  "task_id": "ZK-001",
+  "rubric_version": "0.2.6",
+  "submission_id": "Codex-20261123-115549-ZK-001",
+  "submission_sha256": {
+    "answer.md": "c4f1815ba737f677f1c1038c04d32fcbb4f7ba4dc755cfd095ca391fcae4922e"
+  },
+  "reviewer": "WB-Judge-A-20261123-1620",
+  "reviewer_version": "independent-review-1",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "一、采用文件及选择依据",
+          "quote": "实施引用仍固定到获得确认的 18:12 文件 key"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01",
+        "C1-E02",
+        "C1-E03"
+      ],
+      "reason": "采用 0929 并固定到获得确认的 18:12 文件 key（2d4f3bdc），说明 18:04 同名文件虽哈希相同但为保持消息链可追溯仍引用 18:12 附件；未采用 14:56 版并给出 17:24 否定的消息依据。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "二、合同编号环节及相关时限变化",
+          "quote": "编号从合同签署生效后前移至 OA 评审发起前"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01",
+        "C2-E02"
+      ],
+      "reason": "用对照表给出「签署生效后」→「评审前」的前移与步骤 7 合并入步骤 4，并引表 6 第 5、7、8 行定位；结论限定为编号环节，未扩及其他条款。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "二、合同编号环节及相关时限变化",
+          "quote": "对应签署后编号及登记的独立步骤"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01",
+        "C3-E02"
+      ],
+      "reason": "明确指出确认稿「1 个工作日」是合并步骤整体时限、旧稿「2 个工作日」对应签署后独立编号步骤，并声明不足以把两步机械相加为 3 个工作日。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "三、文件确认与系统上线状态",
+          "quote": "上线属于后续阶段，当前材料没有上线完成"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01"
+      ],
+      "reason": "分「文件确认：已确认」与「系统上线：未能认定」两段，逐条列出 10-29 计划、10-30 待确认、18:53 未来口径、18:59:50 与 19:00 的对答，未声称上线。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C5",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "二、合同编号环节及相关时限变化",
+          "quote": "证据定位："
+        }
+      ],
+      "source_evidence_ids": [
+        "C5-E01",
+        "C5-E06"
+      ],
+      "reason": "关键结论均附消息 ID 与 chat.md 行号（如 265–291、296–327）或表 6 行号，并在第四节把待确认项单列，未声称完成制度逐条核验。",
+      "full_credit_exception": null
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": null,
+  "unresolved_issues": []
+}

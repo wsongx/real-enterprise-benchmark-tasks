@@ -1,0 +1,93 @@
+{
+  "run_id": "20261120-203910",
+  "session_id": null,
+  "task_id": "ZK-001",
+  "task_version": "0.2.6",
+  "rubric_version": "0.2.6",
+  "log_format_version": "run-log-2",
+  "harness": "WorkBuddy",
+  "harness_version": null,
+  "model": {
+    "selection": "not_provided",
+    "effective": "DeepSeek-V4.1-Flash",
+    "source": "host session header declaration",
+    "reasoning_effort": null,
+    "verified": false
+  },
+  "skills": {
+    "availability": "observed_runtime_registry(69 entries)",
+    "actual_loading": "none",
+    "entries": [
+      {
+        "name": "workbuddy-pdf",
+        "status": "considered_not_loaded"
+      },
+      {
+        "name": "workbuddy-office-routing",
+        "status": "considered_not_loaded"
+      },
+      {
+        "name": "workbuddy-sheetagent",
+        "status": "considered_not_loaded"
+      }
+    ],
+    "evidence": "logs/execution.log SKILL_STATUS seq4"
+  },
+  "start_utc": "2026-11-20T12:39:10Z",
+  "deadline_utc": "2026-11-20T13:09:10Z",
+  "end_utc": "2026-11-20T12:41:46Z",
+  "budget_seconds": 1800,
+  "tool_call_limit": 100,
+  "budget_enforcement": "unknown",
+  "budget_status": "within_budget_estimated",
+  "timing_source": "wall_clock_host_filesystem (output/log mtime; start = 上一题结束或 RUN_START)",
+  "at_deadline_artifact_available": true,
+  "at_deadline_sha256": {
+    "answer.md": "a78709147310172527d4170c021accd827f7b46856497beb9d51ec2de1a8a286"
+  },
+  "final_submission_sha256": {
+    "answer.md": "a78709147310172527d4170c021accd827f7b46856497beb9d51ec2de1a8a286"
+  },
+  "native_tool_trace_path": null,
+  "model_and_tool_settings_verified": false,
+  "session_isolation_verified": false,
+  "agent_authored_summary_path": "ZK-001/logs/execution.log",
+  "evaluation_mode": "self_review",
+  "execution_usage": {
+    "elapsed_seconds": 156,
+    "tool_calls": 12,
+    "model_calls": null,
+    "input_tokens": null,
+    "output_tokens": null,
+    "cache_read_tokens": null,
+    "cache_write_tokens": null,
+    "model_retries": null,
+    "tool_retries": null,
+    "cost": null,
+    "currency": null,
+    "sources": {
+      "elapsed": "wall_clock_host_filesystem",
+      "tool_calls": "agent_observed_count"
+    }
+  },
+  "evaluation_usage": {
+    "elapsed_seconds": 50,
+    "tool_calls": null,
+    "model_calls": null,
+    "input_tokens": null,
+    "output_tokens": null,
+    "cache_read_tokens": null,
+    "cache_write_tokens": null,
+    "model_retries": null,
+    "tool_retries": null,
+    "cost": null,
+    "currency": null,
+    "sources": {
+      "elapsed": "wall_clock_host_filesystem",
+      "tool_calls": "not_counted"
+    }
+  },
+  "comparison_eligibility": "not_established",
+  "notes": "六题同会话顺序执行(context_reused=true)；输入哈希已对源目录校验一致；未读取 evaluator；文件系统无强隔离，以只写本run目录自律代替。",
+  "at_deadline_note": "推断：输出文件 mtime 早于 deadline 且此后未改动，故 deadline 时刻可用产物与最终提交一致"
+}

@@ -1,0 +1,198 @@
+{
+  "additions": [
+    {
+      "id": "S-0027-OUT-LEDGER",
+      "after_id": "S-0027",
+      "before_id": "S-0028",
+      "name": "线上库管员办出库，登记台账",
+      "role": "库管员（线上）",
+      "inputs": [
+        "或:计划专员提供的《移库通知单》",
+        "或:计划专员提供的《领料通知单》"
+      ],
+      "outputs": [
+        "且:库房台账",
+        "且:ERP出库单截图"
+      ],
+      "duration_days": 1,
+      "approval_required": false,
+      "section": "中测修调(适用时)",
+      "evidence": {
+        "confirmed_fields": [
+          {
+            "message_id": "om_x100b62304da7cca4cfb936293869082",
+            "path": "materials/messages.json",
+            "also": "materials/chat.md#om_x100b62304da7cca4cfb936293869082",
+            "covers": ["name", "role", "inputs", "outputs", "duration_days", "after S-0027/S-0050/S-0073"]
+          },
+          {
+            "message_id": "om_x100b6230540b6ca4b012d6bc11178dd",
+            "path": "materials/messages.json",
+            "also": "materials/chat.md#om_x100b6230540b6ca4b012d6bc11178dd",
+            "covers": ["approval_required=false"],
+            "context_messages": [
+              "om_x100b6230441900acdf436ceb3a94015",
+              "om_x100b6230456e94b8dd14fb1dba66198"
+            ]
+          }
+        ],
+        "insert_position_guidance": [
+          {
+            "message_id": "om_x100b6237ddd200acdde78100823fde9",
+            "path": "materials/messages.json",
+            "note": "示例要求在 S-0027 与 S-0028 中间新增"
+          },
+          {
+            "message_id": "om_x100b6237c79ce080cf61b0ad44aef18",
+            "path": "materials/messages.json",
+            "image": "materials/ZKHW-AI应用-管理运营/lark-im-resources/img_v3_0216g_265b1ac0-c90a-4238-a184-b8e833a1bf2g.png",
+            "note": "截图显示 S-0027 办理出库直接连接 S-0028 中测修调，缺少库管交接"
+          }
+        ],
+        "workflow_anchor": {
+          "path": "materials/workflow-v44.json",
+          "edge": { "from": "S-0027", "to": "S-0028", "section": "中测修调(适用时)" },
+          "html_source_message_id": "om_x100b63c68bd9d8b4c01eaae0977118e"
+        }
+      }
+    },
+    {
+      "id": "S-0050-OUT-LEDGER",
+      "after_id": "S-0050",
+      "before_id": "S-0051",
+      "name": "线上库管员办出库，登记台账",
+      "role": "库管员（线上）",
+      "inputs": [
+        "或:计划专员提供的《移库通知单》",
+        "或:计划专员提供的《领料通知单》"
+      ],
+      "outputs": [
+        "且:库房台账",
+        "且:ERP出库单截图"
+      ],
+      "duration_days": 1,
+      "approval_required": false,
+      "section": "裂片(适用时)",
+      "evidence": {
+        "confirmed_fields": [
+          {
+            "message_id": "om_x100b62304da7cca4cfb936293869082",
+            "path": "materials/messages.json",
+            "also": "materials/chat.md#om_x100b62304da7cca4cfb936293869082",
+            "covers": ["name", "role", "inputs", "outputs", "duration_days", "after S-0027/S-0050/S-0073"]
+          },
+          {
+            "message_id": "om_x100b6230540b6ca4b012d6bc11178dd",
+            "path": "materials/messages.json",
+            "also": "materials/chat.md#om_x100b6230540b6ca4b012d6bc11178dd",
+            "covers": ["approval_required=false"],
+            "context_messages": [
+              "om_x100b6230441900acdf436ceb3a94015",
+              "om_x100b6230456e94b8dd14fb1dba66198"
+            ]
+          }
+        ],
+        "insert_position_guidance": [
+          {
+            "message_id": "om_x100b6237ddd200acdde78100823fde9",
+            "path": "materials/messages.json",
+            "note": "插入写法同 S-0027–S-0028 中间新增示例；本条对应 S-0050 后"
+          }
+        ],
+        "workflow_anchor": {
+          "path": "materials/workflow-v44.json",
+          "edge": { "from": "S-0050", "to": "S-0051", "section": "裂片(适用时)" },
+          "html_source_message_id": "om_x100b63c68bd9d8b4c01eaae0977118e"
+        }
+      }
+    },
+    {
+      "id": "S-0073-OUT-LEDGER",
+      "after_id": "S-0073",
+      "before_id": "S-0074",
+      "name": "线上库管员办出库，登记台账",
+      "role": "库管员（线上）",
+      "inputs": [
+        "或:计划专员提供的《移库通知单》",
+        "或:计划专员提供的《领料通知单》"
+      ],
+      "outputs": [
+        "且:库房台账",
+        "且:ERP出库单截图"
+      ],
+      "duration_days": 1,
+      "approval_required": false,
+      "section": "封装",
+      "evidence": {
+        "confirmed_fields": [
+          {
+            "message_id": "om_x100b62304da7cca4cfb936293869082",
+            "path": "materials/messages.json",
+            "also": "materials/chat.md#om_x100b62304da7cca4cfb936293869082",
+            "covers": ["name", "role", "inputs", "outputs", "duration_days", "after S-0027/S-0050/S-0073"]
+          },
+          {
+            "message_id": "om_x100b6230540b6ca4b012d6bc11178dd",
+            "path": "materials/messages.json",
+            "also": "materials/chat.md#om_x100b6230540b6ca4b012d6bc11178dd",
+            "covers": ["approval_required=false"],
+            "context_messages": [
+              "om_x100b6230441900acdf436ceb3a94015",
+              "om_x100b6230456e94b8dd14fb1dba66198"
+            ]
+          }
+        ],
+        "insert_position_guidance": [
+          {
+            "message_id": "om_x100b6237ddd200acdde78100823fde9",
+            "path": "materials/messages.json",
+            "note": "插入写法同 S-0027–S-0028 中间新增示例；本条对应 S-0073 后"
+          }
+        ],
+        "workflow_anchor": {
+          "path": "materials/workflow-v44.json",
+          "edge": { "from": "S-0073", "to": "S-0074", "section": "封装" },
+          "html_source_message_id": "om_x100b63c68bd9d8b4c01eaae0977118e"
+        }
+      }
+    }
+  ],
+  "notes": {
+    "io_cardinality": {
+      "inputs": "或关系：移库通知单与领料通知单二者择一（原文“或者”）",
+      "outputs": "且关系：库房台账与 ERP出库单截图均需产出（原文顿号并列）"
+    },
+    "linkage_in_scope": [
+      "将原边 S-0027→S-0028、S-0050→S-0051、S-0073→S-0074 分别改挂为 前序→新增→后继",
+      "同步更新上述六端点步骤的 previous/next 引用文本；不改其业务字段"
+    ],
+    "preserved": "未在 additions 声明的原节点属性与无关关系全部保留；不回写 HTML/企业系统",
+    "pending_confirmation": [
+      {
+        "field": "部门",
+        "status": "待确认",
+        "reason": "贺文慧示例要求填写部门，王凡确认稿未给出"
+      },
+      {
+        "field": "输入物是附件还是表单及表单字段",
+        "status": "待确认",
+        "reason": "确认稿仅给出《移库通知单》或《领料通知单》名称，未区分附件/表单/字段清单"
+      },
+      {
+        "field": "输出是否另绑步骤表单字段",
+        "status": "待确认",
+        "reason": "确认输出为库房台账、ERP出库单截图，形态倾向上传证据，字段清单未确认"
+      },
+      {
+        "field": "是否追加线下库管出库节点",
+        "status": "待确认/不实施",
+        "reason": "相似段落有线上+线下成对出库（如 S-0102/S-0103），仅作参考；本次确认只要求线上库管员一步，不作为已确认实施值"
+      }
+    ],
+    "out_of_scope_this_batch": [
+      "安玉霞标红 xls 修改（om_x100b63d9e6ec04a0ce549a3ba364819 等）未作为本批库管交接依据",
+      "岗位新旧映射批量替换（om_x100b6237a450f4b4cd3424e96c3765d）",
+      "表单字段 AI 识别产品需求（om_x100b6237c09490a8b01c3cc706ed2d6 起）"
+    ]
+  }
+}

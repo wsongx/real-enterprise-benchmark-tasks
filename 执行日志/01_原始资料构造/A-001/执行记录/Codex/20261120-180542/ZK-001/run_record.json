@@ -1,0 +1,28 @@
+{
+  "schema_version": "run-log-2",
+  "agent_name": "Codex",
+  "run_id": "20261120-180542",
+  "task_id": "ZK-001",
+  "task_version": "0.2.6",
+  "config_ref": "../../config.json",
+  "config_sha256": "666985f085c7a5f06512c6bcfce9f97f10d7faa936490b604931b08dfcd11803",
+  "source_manifest_ref": "../../source_manifest.json",
+  "source_manifest_sha256": "fd24cdaa4e445a22a97e6b6e7babd97f8ad5db2bfd9a61e95dfa646f7a74d0bf",
+  "started_at": "2026-11-20T18:08:40.181+08:00",
+  "ended_at": "2026-11-20T18:10:29.426+08:00",
+  "duration_seconds": 109.245,
+  "duration_source": "host clock observed at first task read and output hash",
+  "outputs": [
+    {"path":"output/answer.md","sha256":"9e05adcb950fd1015cd716876c77e5022c3ed625c1110e912ffd3aa0a52f40c2","size_bytes":6234}
+  ],
+  "missing_required_outputs": [],
+  "status": "submitted",
+  "failure_or_block": null,
+  "budget": {"seconds":1800,"tool_calls":100,"hard_enforcement":"unknown","observed_tool_calls":7,"status":"within_budget"},
+  "human_intervention": false,
+  "skills": {"selected":[],"loaded":[],"resources_read":[]},
+  "context_reused": true,
+  "execution_log": "logs/execution.log",
+  "tokens": null,
+  "cost": null
+}

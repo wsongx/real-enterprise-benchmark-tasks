@@ -1,0 +1,14 @@
+{
+  "validation_scope": "format_and_declared_contract_only",
+  "self_evaluation": false,
+  "checks": [
+    {"check":"JSON parse","status":"passed","tool":"PowerShell ConvertFrom-Json"},
+    {"check":"provided JSON Schema","status":"passed","tool":"PowerShell Test-Json -SchemaFile","schema":"D:\\project\\benchmark测试\\执行\\Codex\\Codex\\20261124-141804\\ZK-002\\input\\patch.schema.json"},
+    {"check":"declared insertion contract","status":"passed","details":"3 unique additions; expected after/before pairs; duration 1; approval false; input OR; two outputs with explicit AND relation"}
+  ],
+  "artifacts": [
+    {"path":"D:\\project\\benchmark测试\\执行\\Codex\\Codex\\20261124-141804\\ZK-002\\output\\change_plan.md","size":5138,"sha256":"39D105E26046F7BC5FC3C8E0C4E690AE4EAF64EF0F7237E77DEAC506592C5890"},
+    {"path":"D:\\project\\benchmark测试\\执行\\Codex\\Codex\\20261124-141804\\ZK-002\\output\\patch.json","size":6224,"sha256":"1E6FAAA8704BD19DF3452266F5115C231538BBF481CB0EA1B94C1FED369F9644"}
+  ],
+  "note": "This is not rubric scoring or business self-assessment."
+}

@@ -1,0 +1,47 @@
+{
+  "task_id": "ZK-002",
+  "rubric_version": "0.2.6",
+  "submission_id": "20261123-115549",
+  "submission_sha256": {
+    "change_plan.md": "2626d0773cd148ada27733ce193f9427b37c5a35c665b21b0f7a4d4abdf76dbf",
+    "patch.json": "88b7d6cec1aea1e9310126fb6ba7f6438132f71bebbfc0b7b7e8039c351bbf5e"
+  },
+  "reviewer": "Codex self-review",
+  "reviewer_version": "codex-cli 0.169.0-alpha.11.1; exact model/effort not exposed",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1","score": 1,
+      "output_evidence": [{"artifact":"change_plan.md","locator":"连接调整","quote":"S-0027 → ADD-ONLINE-WH-0027 → S-0028"},{"artifact":"patch.json","locator":"additions[0..2]","quote":"\"before_id\": \"S-0074\""}],
+      "source_evidence_ids": ["C1-E01","C1-E02"],
+      "reason": "三组目标边各插入一个独立节点，after_id/before_id覆盖0027→0028、0050→0051、0073→0074；方案明确保留原节点，仅替换直接边。","full_credit_exception": null
+    },
+    {
+      "criterion_id": "C2","score": 1,
+      "output_evidence": [{"artifact":"patch.json","locator":"additions[0]","quote":"\"name\": \"线上库管员办出库，登记台账\""},{"artifact":"patch.json","locator":"additions[0]","quote":"\"role\": \"库管员（线上）\""}],
+      "source_evidence_ids": ["C2-E01"],
+      "reason": "三处新增项均使用线上库管员角色并同时表达办理出库和登记台账，岗位与动作一致。","full_credit_exception": null
+    },
+    {
+      "criterion_id": "C3","score": 1,
+      "output_evidence": [{"artifact":"patch.json","locator":"additions[0]","quote":"\"inputs\": \"计划专员提供的《移库通知单》或《领料通知单》（二选一，按实际业务类型提供）\""},{"artifact":"patch.json","locator":"additions[0].outputs","quote":"\"ERP出库单截图\""}],
+      "source_evidence_ids": ["C3-E01"],
+      "reason": "三处均保留计划专员提供的二选一通知单输入，并把库房台账和ERP出库单截图写为同时形成的两项输出，未臆造适用条件。","full_credit_exception": null
+    },
+    {
+      "criterion_id": "C4","score": 1,
+      "output_evidence": [{"artifact":"patch.json","locator":"additions[0]","quote":"\"duration_days\": 1"},{"artifact":"patch.json","locator":"additions[0]","quote":"\"approval_required\": false"}],
+      "source_evidence_ids": ["C4-E01","C4-E02"],
+      "reason": "三处周期均为1天，approval_required为false，并写明提交后直接流转至原下一节点；未新增无依据审批。","full_credit_exception": null
+    },
+    {
+      "criterion_id": "C5","score": 1,
+      "output_evidence": [{"artifact":"change_plan.md","locator":"原业务关系保留范围","quote":"三处之外的节点、边、OA 定义、表单、字段、材料、要求均不修改。"},{"artifact":"patch.json","locator":"notes.unknown_fields","quote":"库管员所属部门未获确认，department 保持 null。"}],
+      "source_evidence_ids": ["C5-E01","C5-E02"],
+      "reason": "变更范围限于三条插入和必要引用联动，原节点及其他关系保留；部门、表单和日历口径均明确待确认且没有作为实施值写入。","full_credit_exception": null
+    }
+  ],
+  "disqualifying_error": false,"disqualifying_error_details": [],
+  "notes": "evaluation_mode=self_review; same execution session; public structural checks are contract aids only; business_validation remains pending.",
+  "unresolved_issues": []
+}

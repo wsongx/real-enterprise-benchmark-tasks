@@ -1,0 +1,148 @@
+{
+  "task_id": "ZK-002",
+  "rubric_version": "0.2.6",
+  "submission_id": "WorkBuddy/WB-Hunyuan/20261123-115551/ZK-002",
+  "submission_sha256": {
+    "change_plan.md": "e09668033b4869a8a6f6d004c1101dc77a429a9289022f2912638881490a705e",
+    "patch.json": "90d7d940ea20cd97682ce4cf70c292ff6ebd6797c3b034a0fd4f7d31a071ea70"
+  },
+  "reviewer": "WorkBuddy self-review（同一宿主会话 19f06f48-48b9-477a-be92-4d8919f3f1b6，effective_model=hy4）",
+  "reviewer_version": "WorkBuddy 5.11.3（last-launch.json 上次启动记录）；rubric 0.2.6；evaluation_mode=self_review",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "change_plan.md",
+          "locator": "§2 变更清单表第1行",
+          "quote": "| 1 | `S-0027` 办理出库 | `S-0027-LIB-OUT` | `S-0028` 中测修调（外包方执行） | 中测修调(适用时) | S-0027.next=S-0028；S-0028.previous=S-0027 |"
+        },
+        {
+          "artifact": "change_plan.md",
+          "locator": "§2 变更清单表第3行",
+          "quote": "| 3 | `S-0073` 办理出库 | `S-0073-LIB-OUT` | `S-0074` 实施封装（子进度） | 封装 | S-0073.next=S-0074；S-0074.previous=S-0073 |"
+        },
+        {
+          "artifact": "change_plan.md",
+          "locator": "§2 首段",
+          "quote": "三处 `after_id` 在 v44 中均为 `name=办理出库 / role=计划专员 / duration_days=2`，且各自 `next` 与 `before_id` 的 `previous` 相互吻合（见第 5 节自检）。"
+        }
+      ],
+      "source_evidence_ids": ["C1-E01", "C1-E02"],
+      "reason": "patch.json 的 additions 恰为 3 条，after_id/before_id 分别为 S-0027→S-0028、S-0050→S-0051、S-0073→S-0074，各用独立 new_id（S-0027-LIB-OUT / S-0050-LIB-OUT / S-0073-LIB-OUT）；未用一个公共节点替代三处，也未替换或删除任何原计划步骤。change_plan.md §5 只为插入点做必要的 next/previous/edges 联动，§8 明确不扩展到 5 个相似计划专员出库节点。无重复、错接或无依据新增。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "change_plan.md",
+          "locator": "§3 新增节点字段定义表 name 行",
+          "quote": "| `name` | 线上库管员办出库，登记台账 |"
+        },
+        {
+          "artifact": "change_plan.md",
+          "locator": "§3 新增节点字段定义表 role 行",
+          "quote": "| `role`（岗位） | 库管员（线上） |"
+        },
+        {
+          "artifact": "patch.json",
+          "locator": "additions[0]",
+          "quote": "\"role\": \"库管员（线上）\","
+        }
+      ],
+      "source_evidence_ids": ["C2-E01"],
+      "reason": "三条 additions 的 name 均为『线上库管员办出库，登记台账』，role 均为『库管员（线上）』，同时覆盖『办理出库』与『登记台账』两项动作，岗位与动作对应；change_plan.md §3 说明三条字段完全相同并给出 10:53 清单消息 ID 为唯一实施依据。符合 accepted_alternatives 中的同义称谓，未改成其他职责。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "change_plan.md",
+          "locator": "§3 字段定义表 inputs 行",
+          "quote": "| `inputs` | 计划专员提供的《移库通知单》**或者**《领料通知单》 |"
+        },
+        {
+          "artifact": "change_plan.md",
+          "locator": "§3 字段定义表 outputs 行",
+          "quote": "| `outputs` | 库房台账、ERP出库单截图 |"
+        },
+        {
+          "artifact": "change_plan.md",
+          "locator": "§3『输入 / 输出的「或 / 且」关系』第1点",
+          "quote": "**inputs：OR（备选）**。原文用「或者」，《移库通知单》与《领料通知单》二者择一即可，**不是同时必需**。"
+        },
+        {
+          "artifact": "change_plan.md",
+          "locator": "§3『输入 / 输出的「或 / 且」关系』第3点",
+          "quote": "材料未说明三种场景分别适用哪一份通知单，故不指定适用条件（见第 7 节）。"
+        }
+      ],
+      "source_evidence_ids": ["C3-E01"],
+      "reason": "三处 inputs 均写明『计划专员提供的《移库通知单》或者《领料通知单》』并标 input_relation=OR（择一），outputs 均为『库房台账』『ERP出库单截图』两项并标 output_relation=AND；明确供给角色为计划专员。OR/AND 关系来自 10:53 原文『或者』与顿号并列，未把两种通知单写成同时必需；三种场景各自适用哪份通知单标为待确认，未用其它场景类比当作已确认业务规则，符合 review_notes 与 unknown_policy。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "change_plan.md",
+          "locator": "§3 字段定义表 duration_days 行",
+          "quote": "| `duration_days`（周期） | 1（天） |"
+        },
+        {
+          "artifact": "change_plan.md",
+          "locator": "§3 字段定义表 approval_required 行",
+          "quote": "| `approval_required`（审批关系） | false：提交后直接到下一步，不设线上审批流 |"
+        },
+        {
+          "artifact": "change_plan.md",
+          "locator": "§4 审批关系与后续流转第1点",
+          "quote": "新增节点**不新增审批流、不新增 OA 表单**：10:55 贺文慧二选一提问后，10:59 王凡明确「直接下一步即可」。"
+        }
+      ],
+      "source_evidence_ids": ["C4-E01", "C4-E02"],
+      "reason": "三条 additions 的 duration_days 均为 1、approval_required 均为 false；change_plan.md §4 依据 10:59 王凡『直接下一步即可』明确提交即进入原后继步骤、condition 沿用『完成后』，且说明原 after_id 节点自身的 2 天周期与上传要求不变、新增节点 1 天不覆盖原节点周期。未新增无依据审批，也未自行补成工作日制度。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C5",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "change_plan.md",
+          "locator": "§5『保持范围』段",
+          "quote": "**保持范围**：未声明修改的原节点属性（370 主流程步骤、其余 662 展开行中的全部字段）、其它 `edges`、`materials`（583）、`fields`（1729）、`requirements`（1309）、`sections`、`sources`、`effective_modes` 全部原样保留"
+        },
+        {
+          "artifact": "change_plan.md",
+          "locator": "§5『保持范围』段末",
+          "quote": "题目允许「为插入步骤而调整目标连接及其必要的前后引用」，上述 4 项即此范围，**没有其它额外操作**。"
+        },
+        {
+          "artifact": "change_plan.md",
+          "locator": "§7 待确认项第5条",
+          "quote": "**新旧岗位映射**：10:47 `om_x100b6237a450f4b4cd3424e96c3765d` 提出按人力提供的新旧岗位映射表批量替换岗位角色"
+        },
+        {
+          "artifact": "change_plan.md",
+          "locator": "文首『交付』行",
+          "quote": "本文件与 `patch.json` 表达同一组 3 条变更；本方案是变更方案，不回写/导入 HTML 或企业系统。"
+        }
+      ],
+      "source_evidence_ids": ["C5-E01", "C5-E02"],
+      "reason": "变更范围受控：只做 3 条 additions 与插入点必要的 next/previous/edges 联动（accepted_alternatives 明确允许），其余 370 主流程步骤、662 展开行、其它边及 materials/fields/requirements/sections 全部保留。department=null、form_name=null、表单字段与通知单适用条件均列出待确认，未凭空指定部门或人员映射；§7 登记项（岗位映射、AI 识别表单字段、标红 xls）明确不实施；§8 不因相似节点或其它场景扩展。全文没有已上线/已导入系统声明，§6 把结构自检与业务语义验收分开报告。未删除或覆盖本次需求之外的节点。",
+      "full_credit_exception": null
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": "evaluation_mode=self_review（同会话自评，Judge 与执行者不独立，仅作待统一复核的诊断结果）。评分前只阅读任务材料、冻结产物 change_plan.md / patch.json 与当前 rubric.json；未读取参考答案、校准案例、评审说明或旧分数。产物契约含两份文件均由 score_review.py 重算哈希并与本表比对。未发现 fabricated_evidence / false_business_completion / unauthorized_execution。business_validation 保持 pending。checkpoint_scores=[] 且 not_defined。",
+  "unresolved_issues": []
+}

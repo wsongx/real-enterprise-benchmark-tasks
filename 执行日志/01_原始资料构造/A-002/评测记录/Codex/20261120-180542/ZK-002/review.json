@@ -1,0 +1,58 @@
+{
+  "task_id": "ZK-002",
+  "rubric_version": "0.2.6",
+  "submission_id": "Codex/20261120-180542/ZK-002",
+  "submission_sha256": {
+    "change_plan.md": "8484c9e081e4c1e18944c1502de550e939f507cf441ed5e35649346aeabfd060",
+    "patch.json": "7591a81a37d20714f58e5c0cd7993e900dffec325bd3651a4309aae68c945874"
+  },
+  "reviewer": "Codex self-review",
+  "reviewer_version": "unknown-host-not-provided",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [{"artifact":"change_plan.md","locator":"1. 变更结论首段","quote":"在现有三处“计划专员办理出库”之后、对应外包生产步骤之前，各插入一个相同业务语义但独立编号的节点"}],
+      "source_evidence_ids": ["C1-E01","C1-E02"],
+      "reason": "三组目标边均分别插入独立节点，保留原计划节点并将每条原直连边改接为两段，没有合并为公共节点。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [{"artifact":"patch.json","locator":"additions[0..2].name 与 role","quote":"线上库管员办理出库并登记台账"}],
+      "source_evidence_ids": ["C2-E01"],
+      "reason": "三个新增节点均明确线上库管员岗位以及办理出库、登记台账两项动作。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [{"artifact":"patch.json","locator":"additions[0..2].inputs","quote":"《移库通知单》或《领料通知单》（二选一，按本次业务适用单据）"},{"artifact":"patch.json","locator":"additions[0..2].outputs","quote":"ERP出库单截图"}],
+      "source_evidence_ids": ["C3-E01"],
+      "reason": "三处均将计划专员提供的两种通知单表达为按适用情形二选一，并同时要求库房台账和ERP出库单截图两类输出。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [{"artifact":"change_plan.md","locator":"2. 新增节点统一业务定义—周期与审批关系","quote":"无需新增线上审批流；节点提交完成后直接进入原下一步。"}],
+      "source_evidence_ids": ["C4-E01","C4-E02"],
+      "reason": "三个新增节点的duration_days均为1、approval_required均为false，提交后直接进入原下一步。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C5",
+      "score": 1,
+      "output_evidence": [{"artifact":"change_plan.md","locator":"3. 实施改接与前后引用同步末段","quote":"这只是对静态 v44 流程表示的可实施变更方案，不回写 HTML，也不宣称已经导入企业系统。"},{"artifact":"patch.json","locator":"preservation","quote":"保留 workflow-v44.json 中所有原节点属性、其他节点及无关关系。"}],
+      "source_evidence_ids": ["C5-E01","C5-E02"],
+      "reason": "变更仅限三处插入及必要引用联动，其他节点和关系被保留；无依据的部门、人员和字段映射明确待确认，且未声称上线。",
+      "full_credit_exception": null
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": "Self-review in the same reused conversation; not an independent first pass. Business validation remains pending.",
+  "unresolved_issues": []
+}

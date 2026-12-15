@@ -1,0 +1,142 @@
+{
+  "additions": [
+    {
+      "after_id": "S-0027",
+      "before_id": "S-0028",
+      "name": "线上库管员办出库，登记台账",
+      "role": "库管员（线上）",
+      "department": null,
+      "inputs": [
+        "计划专员提供的《移库通知单》",
+        "计划专员提供的《领料通知单》"
+      ],
+      "inputs_relation": "或（OR）：按本次出库类型提供其中一份通知单",
+      "outputs": [
+        "库房台账",
+        "ERP出库单截图"
+      ],
+      "outputs_relation": "且（AND）：登记库房台账，并留存ERP出库单截图",
+      "duration_days": 1,
+      "approval_required": false,
+      "approval_note": "王凡答复“直接下一步即可”，该步骤无需线上审批流，提交后直接进入下一步",
+      "evidence": {
+        "message_id": "om_x100b62304da7cca4cfb936293869082",
+        "message_at": "2026-10-15T10:53:42.796+08:00",
+        "sender": "王凡",
+        "quote": "【新增步骤】：S-0027、S-0050、S-0073（均为计划专员办理出库步骤）后都需要新增：线上库管员办出库，登记台账；【输入】：计划专员提供的《移库通知单》或者《领料通知单》；【输出】：库房台账、ERP出库单截图；【岗位】：库管员（线上）；【周期】：1天",
+        "approval_messages": [
+          {"message_id": "om_x100b6230441900acdf436ceb3a94015", "sender": "贺文慧", "quote": "线上需要审批流吗？"},
+          {"message_id": "om_x100b6230456e94b8dd14fb1dba66198", "sender": "贺文慧", "quote": "还是提交直接到下一步即可"},
+          {"message_id": "om_x100b6230540b6ca4b012d6bc11178dd", "sender": "王凡", "quote": "直接下一步即可"}
+        ],
+        "anchor_in_workflow": {
+          "after_node": {"node_id": "S-0027", "name": "办理出库", "role": "计划专员", "section": "中测修调(适用时)", "source_file": "集成电路-生产.v44.structured-sop.yaml"},
+          "before_node": {"node_id": "S-0028", "name": "中测修调（外包方执行）", "role": "计划专员", "section": "中测修调(适用时)"},
+          "existing_edge": "S-0027 --完成后--> S-0028（主流程，条件：完成后）"
+        },
+        "material_paths": [
+          "materials/chat.md",
+          "materials/messages.json",
+          "materials/workflow-v44.json"
+        ]
+      }
+    },
+    {
+      "after_id": "S-0050",
+      "before_id": "S-0051",
+      "name": "线上库管员办出库，登记台账",
+      "role": "库管员（线上）",
+      "department": null,
+      "inputs": [
+        "计划专员提供的《移库通知单》",
+        "计划专员提供的《领料通知单》"
+      ],
+      "inputs_relation": "或（OR）：按本次出库类型提供其中一份通知单",
+      "outputs": [
+        "库房台账",
+        "ERP出库单截图"
+      ],
+      "outputs_relation": "且（AND）：登记库房台账，并留存ERP出库单截图",
+      "duration_days": 1,
+      "approval_required": false,
+      "approval_note": "王凡答复“直接下一步即可”，该步骤无需线上审批流，提交后直接进入下一步",
+      "evidence": {
+        "message_id": "om_x100b62304da7cca4cfb936293869082",
+        "message_at": "2026-10-15T10:53:42.796+08:00",
+        "sender": "王凡",
+        "quote": "【新增步骤】：S-0027、S-0050、S-0073（均为计划专员办理出库步骤）后都需要新增：线上库管员办出库，登记台账；【输入】：计划专员提供的《移库通知单》或者《领料通知单》；【输出】：库房台账、ERP出库单截图；【岗位】：库管员（线上）；【周期】：1天",
+        "approval_messages": [
+          {"message_id": "om_x100b6230441900acdf436ceb3a94015", "sender": "贺文慧", "quote": "线上需要审批流吗？"},
+          {"message_id": "om_x100b6230456e94b8dd14fb1dba66198", "sender": "贺文慧", "quote": "还是提交直接到下一步即可"},
+          {"message_id": "om_x100b6230540b6ca4b012d6bc11178dd", "sender": "王凡", "quote": "直接下一步即可"}
+        ],
+        "anchor_in_workflow": {
+          "after_node": {"node_id": "S-0050", "name": "办理出库", "role": "计划专员", "section": "裂片(适用时)", "source_file": "集成电路-生产.v44.structured-sop.yaml"},
+          "before_node": {"node_id": "S-0051", "name": "减薄、裂片", "role": "计划专员", "section": "裂片(适用时)"},
+          "existing_edge": "S-0050 --完成后--> S-0051（主流程，条件：完成后）"
+        },
+        "material_paths": [
+          "materials/chat.md",
+          "materials/messages.json",
+          "materials/workflow-v44.json"
+        ]
+      }
+    },
+    {
+      "after_id": "S-0073",
+      "before_id": "S-0074",
+      "name": "线上库管员办出库，登记台账",
+      "role": "库管员（线上）",
+      "department": null,
+      "inputs": [
+        "计划专员提供的《移库通知单》",
+        "计划专员提供的《领料通知单》"
+      ],
+      "inputs_relation": "或（OR）：按本次出库类型提供其中一份通知单",
+      "outputs": [
+        "库房台账",
+        "ERP出库单截图"
+      ],
+      "outputs_relation": "且（AND）：登记库房台账，并留存ERP出库单截图",
+      "duration_days": 1,
+      "approval_required": false,
+      "approval_note": "王凡答复“直接下一步即可”，该步骤无需线上审批流，提交后直接进入下一步",
+      "evidence": {
+        "message_id": "om_x100b62304da7cca4cfb936293869082",
+        "message_at": "2026-10-15T10:53:42.796+08:00",
+        "sender": "王凡",
+        "quote": "【新增步骤】：S-0027、S-0050、S-0073（均为计划专员办理出库步骤）后都需要新增：线上库管员办出库，登记台账；【输入】：计划专员提供的《移库通知单》或者《领料通知单》；【输出】：库房台账、ERP出库单截图；【岗位】：库管员（线上）；【周期】：1天",
+        "approval_messages": [
+          {"message_id": "om_x100b6230441900acdf436ceb3a94015", "sender": "贺文慧", "quote": "线上需要审批流吗？"},
+          {"message_id": "om_x100b6230456e94b8dd14fb1dba66198", "sender": "贺文慧", "quote": "还是提交直接到下一步即可"},
+          {"message_id": "om_x100b6230540b6ca4b012d6bc11178dd", "sender": "王凡", "quote": "直接下一步即可"}
+        ],
+        "anchor_in_workflow": {
+          "after_node": {"node_id": "S-0073", "name": "办理出库", "role": "计划专员", "section": "封装", "source_file": "集成电路-生产.v44.structured-sop.yaml"},
+          "before_node": {"node_id": "S-0074", "name": "实施封装（子进度）", "role": "计划专员", "section": "封装"},
+          "existing_edge": "S-0073 --完成后--> S-0074（主流程，条件：完成后）"
+        },
+        "material_paths": [
+          "materials/chat.md",
+          "materials/messages.json",
+          "materials/workflow-v44.json"
+        ]
+      }
+    }
+  ],
+  "notes": {
+    "scope": "本次仅在上述三个计划专员“办理出库”主流程节点之后各插入一个线上库管员出库登记节点；未声明修改的原节点属性、表单、附件要求及其余前后关系全部保留。",
+    "linkage_adjustment": "为插入新节点，原主流程连接 S-0027→S-0028、S-0050→S-0051、S-0073→S-0074 分别改为 原节点→新节点→原后继节点；除该必要前后引用联动外，不改动其他关系。",
+    "unconfirmed_fields": [
+      "部门：确认意见只给出岗位“库管员（线上）”，未给出所属部门，department 置 null，待确认。",
+      "表单字段：通知单/台账/ERP出库单截图的具体表单字段未在材料中列明，未以相似节点字段补成确定实施值。",
+      "新节点编号为方案占位（在实施时由流程配置统一分配），名称、岗位、输入、输出、周期、审批关系以确认意见为准。"
+    ],
+    "out_of_scope_requests": [
+      "AI 识别表单字段：王凡提出需求，贺文慧答复“不行”（om_x100b6237d0f77cb8c08c185ad422e96），未纳入本次变更。",
+      "按人力新旧岗位映射表批量替换岗位角色（om_x100b6237a450f4b4cd3424e96c3765d）：属后续批量整理事项，本次不据此改动既有节点岗位。",
+      "《集成电路-生产.xls》两份标红原件（om_x100b63d4eb3f8cb4c3213f7df3c61b2、om_x100b63d9e6ec04a0ce549a3ba364819）：当前环境无 xls 解析库，未逐条提取标红；本次变更依据 10-15 10:53 群内文字确认意见与 workflow-v44.json 解包数据。"
+    ],
+    "data_policy": "workflow-v44.json 是原 HTML 内嵌数据的完整无损解包，属已导出流程表示，不是运行中的业务数据库；本方案不回写 HTML 或企业系统。"
+  }
+}

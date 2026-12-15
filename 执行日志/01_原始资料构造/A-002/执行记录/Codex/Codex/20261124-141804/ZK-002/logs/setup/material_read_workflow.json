@@ -1,0 +1,7 @@
+{
+  "material": {"path":"D:\\project\\benchmark测试\\执行\\Codex\\Codex\\20261124-141804\\ZK-002\\input\\materials\\workflow-v44.json","sha256":"B1A07CA110C71E9E9CDF0A540A91E551BF2D28F2CBD459FABD60E690AE10F014"},
+  "read_method": "Local structured JSON selection",
+  "locators": ["steps[node_id=S-0027]","steps[node_id=S-0028]","steps[node_id=S-0050]","steps[node_id=S-0051]","steps[node_id=S-0073]","steps[node_id=S-0074]"],
+  "finding": "The three confirmed predecessor nodes currently point to S-0028/S-0051/S-0074 respectively, and each successor currently points back to its predecessor. These are the only target connections to split for the additions.",
+  "material_version": "v44.0"
+}

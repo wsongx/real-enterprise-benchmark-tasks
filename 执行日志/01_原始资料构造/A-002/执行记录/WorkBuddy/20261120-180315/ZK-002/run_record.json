@@ -1,0 +1,26 @@
+{
+  "run_id": "20261120-180315",
+  "session_id": null,
+  "task_id": "ZK-002",
+  "task_version": "0.2.6",
+  "rubric_version": "0.2.6",
+  "log_format_version": "run-log-2",
+  "agent_name": "WorkBuddy",
+  "config_ref": {"path":"../../config.json","effective_model":"claude-opus-6","reasoning_effort":null,"context_reused":true},
+  "input": {"input_dir":"input","file_count":27,"task_md_sha256":"3829f653e31fc7c4","hash_verified_vs_source":true,"manifest":"../../source_manifest.json"},
+  "timing": {"start_local":"2026-11-20T18:11:20+08:00","end_local":"2026-11-20T18:15:05+08:00","deadline_local":null,"elapsed_seconds_estimate":225,"timing_source":"估计（基于execution.log事件时间戳）"},
+  "budget": {"seconds":1800,"tool_calls":100,"enforcement":"unknown","status":"within_budget_by_estimate","note":"约9次工具调用，耗时估计约4分钟"},
+  "skills": {"availability":"host_metadata","actual_loading":"none_task_specific","entries":[{"name":"workbuddy-work-memory","result":"沿用工作前约定观察，无本题业务方法卡"}],"evidence":"execution.log SKILL_STATUS/SKILL_CATALOG"},
+  "submission": {"artifacts":[
+    {"path":"output/change_plan.md","sha256":"2c91508fc19d415baadc7510794bb3ea6c476cdc3b6b0fb54766192dd9dab566","size_bytes":6202},
+    {"path":"output/patch.json","sha256":"e283755b908ad43e33a5a90eb881f0774fdac237554783581a4ab26d39776802","size_bytes":4302}
+  ],"missing_files":[],"all_expected_present":true},
+  "format_validation": {"method":"手工必填字段校验（jsonschema未安装）","result":"3条additions均含全部必填字段；evaluator的check_patch.py属评分工具未读"},
+  "failures_blockers": [],
+  "human_intervention": "none",
+  "session_reuse": {"context_reused":true},
+  "log_paths": {"execution_log":"logs/execution.log","session_log":"../../logs/session.log","native_trace":null,"native_trace_note":"宿主未提供原生轨迹；自写观察不冒充原生"},
+  "usage": {"tool_calls":null,"model_calls":null,"input_tokens":null,"output_tokens":null,"cost":null,"note":"宿主未提供，统一记未提供"},
+  "evaluation_mode": "pending",
+  "notes": "三处插入依据10:53王凡消息，审批false依据10:59『直接下一步即可』；inputs为或、outputs为且；未确认字段放notes标待确认，未写入实施值。"
+}

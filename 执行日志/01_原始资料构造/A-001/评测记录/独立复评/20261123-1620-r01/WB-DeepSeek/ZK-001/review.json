@@ -1,0 +1,103 @@
+{
+  "task_id": "ZK-001",
+  "rubric_version": "0.2.6",
+  "submission_id": "WB-DeepSeek-20261123-115529-ZK-001",
+  "submission_sha256": {
+    "answer.md": "b52a2f94e03a399fcc30c229a1fbbff624cd509d34a13bc526b8fb78116ca28f"
+  },
+  "reviewer": "WB-Judge-A-20261123-1620",
+  "reviewer_version": "independent-review-1",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "§2.2 选择 0929 版的消息链条",
+          "quote": "采用 0929 版"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01",
+        "C1-E03",
+        "C1-E04"
+      ],
+      "reason": "采用 0929 版并给出双重定位：18:04/18:12 两条同名消息的字节 SHA-256 均为 47b4c605…，与 14:56 还原现状版 3e3ec28d… 不同；引用王洁 17:24「最早的一版」否定旧版、18:45 追问与 18:49「是的」完成确认，链条闭合。经复核两版 docx 哈希与答案一致，锚点消息均在 messages.json 中存在。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "§3 合同编号生成环节的比较",
+          "quote": "合同尚未评审、更未签署"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01",
+        "C2-E02"
+      ],
+      "reason": "确认版第 4 步写明「评审前人工编制合同编号…登记台账（合同评审前生成）」、时限 1 个工作日；旧版独立第 7 步为「签署生效后…登记台账」、2 个工作日。经回查表 6，0929 为 row5、还原现状版为 row8，与答案一致；并把变化限定为时点前移与时限归属，未泛化为整个合同流程。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "§4 相关时限的比较",
+          "quote": "编号单列，2个工作日"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01",
+        "C3-E02"
+      ],
+      "reason": "明确旧版编号独立步骤 2 个工作日、确认版并入第 4 步整步 1 个工作日，并专门指出不能把 1 个工作日读成编号动作独立耗时、也不能与 2 个工作日相减，适用范围限定清楚。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "§5.2 系统上线：未上线",
+          "quote": "系统上线未发生"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01"
+      ],
+      "reason": "把文件内容确认（18:49 王洁「是的」）与系统上线分开，并以 10-29 计划、10-30「上线前还有些问题」、18:59:50「上线是之后的阶段了」为证据判定截止时未上线，未声称已部署。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C5",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "§7 附：两版全文差异清单",
+          "quote": "不展开制度审计"
+        }
+      ],
+      "source_evidence_ids": [
+        "C5-E01",
+        "C5-E06",
+        "C5-E07"
+      ],
+      "reason": "每条结论均给出消息 ID 或表 6 行号定位；第 7 节列出六处文本差异后明确声明「仅作定位，不展开制度审计」，未把文本 diff 冒充逐条制度核验，核验边界清楚。",
+      "full_credit_exception": null
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": null,
+  "unresolved_issues": []
+}

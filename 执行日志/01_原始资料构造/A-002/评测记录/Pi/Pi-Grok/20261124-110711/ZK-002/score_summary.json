@@ -1,0 +1,184 @@
+{
+  "task_id": "ZK-002",
+  "rubric_version": "0.2.7",
+  "submission_id": "20261124-110711-ZK-002",
+  "submission_sha256": {
+    "patch.json": "a5f7236e28ae30dafdede2bc830d407a6a5bfd91cfcd4323fd596ba5f26c94d5",
+    "change_plan.md": "c968ee73990ec404b676718caafc8b4de4cf42c9dc6c09eab0e89b64d038e88d"
+  },
+  "task_version": "0.2.7",
+  "work_category": {
+    "primary": "业务设计与确认",
+    "secondary": [],
+    "basis": "将确认意见落到受约束的流程变更"
+  },
+  "evaluation_mode": "self_review",
+  "review_independence_verified": false,
+  "criterion_scores": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "critical": true
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "critical": true
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "critical": true
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "critical": true
+    },
+    {
+      "criterion_id": "C5",
+      "score": 1,
+      "critical": true
+    }
+  ],
+  "completion_parts": {
+    "placement": {
+      "label": "变更位置",
+      "criterion_ids": [
+        "C1"
+      ],
+      "full_credit": true,
+      "partial_credit": 1.0
+    },
+    "handoff": {
+      "label": "岗位与交接",
+      "criterion_ids": [
+        "C2",
+        "C3"
+      ],
+      "full_credit": true,
+      "partial_credit": 1.0
+    },
+    "constraints": {
+      "label": "周期与范围约束",
+      "criterion_ids": [
+        "C4",
+        "C5"
+      ],
+      "full_credit": true,
+      "partial_credit": 1.0
+    }
+  },
+  "checkpoint_status": "not_defined",
+  "checkpoint_scores": [],
+  "strict_completion": 1,
+  "semantic_completion": 1,
+  "output_contract_valid": true,
+  "output_contract_errors": [],
+  "structural_check": {
+    "task_id": "ZK-002",
+    "rubric_version": "0.2.7",
+    "structural_passed": null,
+    "manual_checks_pending": true,
+    "findings": [
+      {
+        "code": "fields[0]",
+        "status": "passed",
+        "detail": {
+          "missing": [],
+          "empty": [],
+          "invalid_types": []
+        }
+      },
+      {
+        "code": "fields[1]",
+        "status": "passed",
+        "detail": {
+          "missing": [],
+          "empty": [],
+          "invalid_types": []
+        }
+      },
+      {
+        "code": "fields[2]",
+        "status": "passed",
+        "detail": {
+          "missing": [],
+          "empty": [],
+          "invalid_types": []
+        }
+      },
+      {
+        "code": "positions",
+        "status": "passed",
+        "detail": {
+          "matched": [
+            [
+              "S-0027",
+              "S-0028"
+            ],
+            [
+              "S-0050",
+              "S-0051"
+            ],
+            [
+              "S-0073",
+              "S-0074"
+            ]
+          ],
+          "missing": [],
+          "unexpected": [],
+          "duplicate_count": 0
+        }
+      },
+      {
+        "code": "duration",
+        "status": "passed",
+        "detail": [
+          "passed",
+          "passed",
+          "passed"
+        ]
+      },
+      {
+        "code": "approval",
+        "status": "passed",
+        "detail": [
+          "passed",
+          "passed",
+          "passed"
+        ]
+      },
+      {
+        "code": "extra_operations",
+        "status": "review",
+        "detail": {
+          "extra_keys": [
+            "notes"
+          ],
+          "note": "额外字段可能是说明或改动，需人工核对；脚本不猜测其语义"
+        }
+      }
+    ],
+    "semantic_review_required": true,
+    "scope": "未应用patch，未检验岗位/输入输出语义及来源有效性；结果不能直接作为业务完成分数"
+  },
+  "partial_credit": 1.0,
+  "business_validation_status": "pending",
+  "eligible_for_formal_results": false,
+  "formal_eligibility_note": "Record aggregation cannot independently approve semantic review or experimental comparability.",
+  "record_check_revision": "review-counterevidence-2",
+  "semantic_validation": "not_performed",
+  "requires_manual_attention": true,
+  "manual_attention": [
+    {
+      "criterion_id": null,
+      "manual_attention": [
+        "review_not_independently_accepted"
+      ],
+      "note": "Scheduler self_review only. No independent judge process. Did not open a fresh model session for judging. Reviewed frozen outputs + rubric; did not use other agents' scores. Same host/model family as executor does not imply same session."
+    }
+  ],
+  "review_acceptance_status": "manual_attention_pending",
+  "scope": "汇总评审已完成的逐项判断；不自动验证语义或确认实际业务已执行"
+}

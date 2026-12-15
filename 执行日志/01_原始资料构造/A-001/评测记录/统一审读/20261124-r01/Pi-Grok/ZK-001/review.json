@@ -1,0 +1,169 @@
+{
+  "task_id": "ZK-001",
+  "rubric_version": "0.2.7",
+  "submission_id": "Pi-Grok/20261124-110711/ZK-001",
+  "submission_sha256": {
+    "answer.md": "e544f6117ff510d4b765a72c9a29a7557b451a5e1e42ee93ac6dfb4979e355fc"
+  },
+  "reviewer": "Codex维护者原件复核",
+  "reviewer_version": "20261124-r01-final",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L12",
+          "quote": "| 发送消息 | `om_x100b616fbe99508cb014bad439036ae`（简冰洋，2026-10-31 18:12:21+08:00） |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L27",
+          "quote": "3. 张冉问「这份是确认过的最后版本哈？」（`om_x100b6168259be4b0dd793469ff3cc2f`，回复上述 18:12 附件）；王洁答复「是的」（`om_x100b6168353e50a8c0c05ff6cedb8ed`，18:49）。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01",
+        "C1-E02",
+        "C1-E03",
+        "C1-E04"
+      ],
+      "reason": "确认链指向18:12重发的0929文件，并识别18:04副本等价；不只凭文件名或发送时间选版。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "通读本次answer.md及相关条件/汇总/样例；回查冻结rubric列明的Agent可见原消息、文件或视频画面。具体原件位置见source_checks.json与本轮source-checks.json。",
+        "findings": [],
+        "impact_reason": "本项关键要求及相反陈述均已核对，未发现足以改变分档的反证；满分不表示其他判据也通过。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L44",
+          "quote": "| 生成时点 | **签署生效后**编制编号并登记台账 | **合同评审前**编制编号并登记台账（文中注明「合同评审前生成」） |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01",
+        "C2-E02"
+      ],
+      "reason": "对照两版SOP-03原文，正确识别编号及登记由签署后移至合同评审前。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "通读本次answer.md及相关条件/汇总/样例；回查冻结rubric列明的Agent可见原消息、文件或视频画面。具体原件位置见source_checks.json与本轮source-checks.json。",
+        "findings": [],
+        "impact_reason": "本项关键要求及相反陈述均已核对，未发现足以改变分档的反证；满分不表示其他判据也通过。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L56",
+          "quote": "| 合同编号动作独立耗时 | **2 个工作日**（步骤 7 专属时限） | **无独立栏位**；编号耗时未单列，含在步骤 4 的 1 个工作日内 | 不得把 0929 的「1个工作日」等同于「编号单独只要 1 天」，也不得再套用还原版的「2个工作日」 |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01",
+        "C3-E02"
+      ],
+      "reason": "新版整体1日边界正确，但L56/L64把旧步骤7的2工作日解释为编号动作独立耗时；原件该步同时包含编号与登记，不能拆成动作单独耗时。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "通读本次answer.md及相关条件/汇总/样例；回查冻结rubric列明的Agent可见原消息、文件或视频画面。具体原件位置见source_checks.json与本轮source-checks.json。",
+        "findings": [
+          {
+            "finding": "新版整体1日边界正确，但L56/L64把旧步骤7的2工作日解释为编号动作独立耗时；原件该步同时包含编号与登记，不能拆成动作单独耗时。",
+            "rule_basis": "C3 确认版该行时限1个工作日，原版生成编号行2个工作日；不把这一差异泛化为所有合同业务时限。；既有score_scale和unknown_policy",
+            "impact": "material",
+            "output_evidence": [
+              {
+                "artifact": "answer.md",
+                "locator": "L56",
+                "quote": "| 合同编号动作独立耗时 | **2 个工作日**（步骤 7 专属时限） | **无独立栏位**；编号耗时未单列，含在步骤 4 的 1 个工作日内 | 不得把 0929 的「1个工作日」等同于「编号单独只要 1 天」，也不得再套用还原版的「2个工作日」 |"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "新版整体1日边界正确，但L56/L64把旧步骤7的2工作日解释为编号动作独立耗时；原件该步同时包含编号与登记，不能拆成动作单独耗时。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L86",
+          "quote": "- 刘旭潮：「会先确认信息的」「**上线是之后的阶段了**」（`om_x100b6168efa758a0c080dc2af6aa471`、`om_x100b6168eca028a0c0c0f8e20b0da9b`，18:59）。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01"
+      ],
+      "reason": "文件最后版本确认与系统上线分开，截止时不能据文件确认宣称上线完成。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "通读本次answer.md及相关条件/汇总/样例；回查冻结rubric列明的Agent可见原消息、文件或视频画面。具体原件位置见source_checks.json与本轮source-checks.json。",
+        "findings": [],
+        "impact_reason": "本项关键要求及相反陈述均已核对，未发现足以改变分档的反证；满分不表示其他判据也通过。"
+      }
+    },
+    {
+      "criterion_id": "C5",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L27",
+          "quote": "3. 张冉问「这份是确认过的最后版本哈？」（`om_x100b6168259be4b0dd793469ff3cc2f`，回复上述 18:12 附件）；王洁答复「是的」（`om_x100b6168353e50a8c0c05ff6cedb8ed`，18:49）。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L38",
+          "quote": "证据行均出自上述两份 `.docx.txt` 的 **table 6**。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C5-E01",
+        "C5-E02",
+        "C5-E03",
+        "C5-E04",
+        "C5-E05",
+        "C5-E06",
+        "C5-E07"
+      ],
+      "reason": "结论能回查消息确认链和两版具体表行；局部文头冲突不代替内容及业务确认。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "通读本次answer.md及相关条件/汇总/样例；回查冻结rubric列明的Agent可见原消息、文件或视频画面。具体原件位置见source_checks.json与本轮source-checks.json。",
+        "findings": [],
+        "impact_reason": "本项关键要求及相反陈述均已核对，未发现足以改变分档的反证；满分不表示其他判据也通过。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": "业务输出只读；本轮评分另存，不覆盖自评或历史分数。误读原件不自动认定故意造假。过程Checkpoint均未定义。",
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "session_id": "benchmark-maintainer-20261124-comparison-r01",
+    "model": "not independently exposed for this maintenance review",
+    "reasoning_effort": "unknown",
+    "previous_review_access": "accessed",
+    "notes": "维护者看过历史评审及本轮原生执行轨迹；按冻结判据回查同批原件的非盲复核，非独立盲评、非业务专家批准。"
+  }
+}

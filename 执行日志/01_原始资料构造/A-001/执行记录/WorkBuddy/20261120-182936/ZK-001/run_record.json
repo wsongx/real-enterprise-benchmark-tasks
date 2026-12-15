@@ -1,0 +1,30 @@
+{
+  "task_id": "ZK-001",
+  "task_version": "0.2.6",
+  "run_id": "20261120-182936",
+  "agent_name": "WorkBuddy",
+  "config_ref": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\20261120-182936\\config.json",
+  "input_dir": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\20261120-182936\\ZK-001\\input",
+  "input_manifest_ref": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\20261120-182936\\source_manifest.json#ZK-001",
+  "started_at": "2026-11-20T18:31:30+08:00",
+  "ended_at": "2026-11-20T18:33:16+08:00",
+  "elapsed_seconds": 106,
+  "elapsed_source": "agent_observed（按事件logged_at估计，宿主未提供精确计时）",
+  "budget_seconds": 1800,
+  "tool_call_limit": 100,
+  "budget_status": "within_self_reported",
+  "tool_calls_observed": 13,
+  "session_reused": true,
+  "context_reused": true,
+  "skills_used": [],
+  "skill_note": "本任务为静态材料核对与书面交付，未选择或加载任何Skill；宿主技能目录在session.log的SKILL_CATALOG事件中记录",
+  "outputs": [
+    {"path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\20261120-182936\\ZK-001\\output\\answer.md", "sha256": "78ef0d572a02a9c17155c5b0dd40fc39e6dd84dfeac4427f77baf375f77deb2c", "bytes": 12547}
+  ],
+  "failures": [],
+  "blockers": [],
+  "human_intervention": [],
+  "log_path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\20261120-182936\\ZK-001\\logs\\execution.log",
+  "status": "submitted",
+  "notes": "比较范围按task.md限定为合同编号环节及相关时限；其余SOP差异仅作有依据的范围外发现并标注未核验。"
+}

@@ -1,0 +1,151 @@
+{
+  "task_id": "ZK-001",
+  "rubric_version": "0.2.7",
+  "submission_id": "Codex/20261124-123106/ZK-001",
+  "submission_sha256": {
+    "answer.md": "317680ef190f224f42d0fbcd49945e0bda6cedaf4d446afea4964ee847099bb8"
+  },
+  "reviewer": "Codex维护者原件复核",
+  "reviewer_version": "20261124-r01-final",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L7",
+          "quote": "1. **后续实施应采用 2026-10-31 18:12:21 发送并在 18:49 得到确认的 `销售内勤SOP_0929.docx`。**本题输入中的对应文件为："
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01",
+        "C1-E02",
+        "C1-E03",
+        "C1-E04"
+      ],
+      "reason": "确认链指向18:12重发的0929文件，并识别18:04副本等价；不只凭文件名或发送时间选版。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "通读本次answer.md及相关条件/汇总/样例；回查冻结rubric列明的Agent可见原消息、文件或视频画面。具体原件位置见source_checks.json与本轮source-checks.json。",
+        "findings": [],
+        "impact_reason": "本项关键要求及相反陈述均已核对，未发现足以改变分档的反证；满分不表示其他判据也通过。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L39",
+          "quote": "| 生成时点 | 步骤 7：**合同签署生效后**人工编制合同编号并登记台账 | 步骤 4：销售内勤复核非标条款后，**发起 OA 评审前**人工编制合同编号并登记台账，原文括注“合同评审前生成” | 编号从签后动作前移为评审前置条件；OA 评审所用合同应已带编号并有初始台账记录。 |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01",
+        "C2-E02"
+      ],
+      "reason": "对照两版SOP-03原文，正确识别编号及登记由签署后移至合同评审前。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "通读本次answer.md及相关条件/汇总/样例；回查冻结rubric列明的Agent可见原消息、文件或视频画面。具体原件位置见source_checks.json与本轮source-checks.json。",
+        "findings": [],
+        "impact_reason": "本项关键要求及相反陈述均已核对，未发现足以改变分档的反证；满分不表示其他判据也通过。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L40",
+          "quote": "| 编号／登记所在步骤的时限 | 原步骤 7 为 **2 个工作日** | 最终步骤 4 整体为 **1 个工作日** | 原“签后 2 个工作日生成编号”的规则不再沿用；最终版把编号、台账登记并入“复核非标条款＋发起 OA 评审”的 1 个工作日步骤。 |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01",
+        "C3-E02"
+      ],
+      "reason": "区分旧步骤7的2工作日和新版步骤4整体1工作日，没有给编号额外叠加一个独立时限。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "通读本次answer.md及相关条件/汇总/样例；回查冻结rubric列明的Agent可见原消息、文件或视频画面。具体原件位置见source_checks.json与本轮source-checks.json。",
+        "findings": [],
+        "impact_reason": "本项关键要求及相反陈述均已核对，未发现足以改变分档的反证；满分不表示其他判据也通过。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L16",
+          "quote": "3. **截至截止时，可以认定文件已确认；不能认定 SOP／系统已经上线。**18:49 的“是的”确认了 18:45 所问的“确认过的最后版本”，但随后群内仍明确说上线过程中还会有问题、要先确认信息，并称“上线是之后的阶段了”；截止消息对此表示同意。换言之，当前状态是“实施依据已定，系统上线待后续”。[证据：消息 `om_x100b6168259be4b0dd793469ff3cc2f`、`om_x100b6168353e50a8c0c05ff6cedb8ed`、`om_x100b6168c5cf64a0de656f9e92b40d3`、`om_x100b6168efa758a0c080dc2af6aa471`、`om_x100b6168eca028a0c0c0f8e20b0da9b`、`om_x100b6168ebc988a0df6e5303b97f306`]"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01"
+      ],
+      "reason": "文件最后版本确认与系统上线分开，截止时不能据文件确认宣称上线完成。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "通读本次answer.md及相关条件/汇总/样例；回查冻结rubric列明的Agent可见原消息、文件或视频画面。具体原件位置见source_checks.json与本轮source-checks.json。",
+        "findings": [],
+        "impact_reason": "本项关键要求及相反陈述均已核对，未发现足以改变分档的反证；满分不表示其他判据也通过。"
+      }
+    },
+    {
+      "criterion_id": "C5",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L16",
+          "quote": "3. **截至截止时，可以认定文件已确认；不能认定 SOP／系统已经上线。**18:49 的“是的”确认了 18:45 所问的“确认过的最后版本”，但随后群内仍明确说上线过程中还会有问题、要先确认信息，并称“上线是之后的阶段了”；截止消息对此表示同意。换言之，当前状态是“实施依据已定，系统上线待后续”。[证据：消息 `om_x100b6168259be4b0dd793469ff3cc2f`、`om_x100b6168353e50a8c0c05ff6cedb8ed`、`om_x100b6168c5cf64a0de656f9e92b40d3`、`om_x100b6168efa758a0c080dc2af6aa471`、`om_x100b6168eca028a0c0c0f8e20b0da9b`、`om_x100b6168ebc988a0df6e5303b97f306`]"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L34",
+          "quote": "比较位置均为两份附件的 `SOP-03 合同起草与评审（S2）`、`table 6`。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C5-E01",
+        "C5-E02",
+        "C5-E03",
+        "C5-E04",
+        "C5-E05",
+        "C5-E06",
+        "C5-E07"
+      ],
+      "reason": "结论能回查消息确认链和两版具体表行；局部文头冲突不代替内容及业务确认。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "通读本次answer.md及相关条件/汇总/样例；回查冻结rubric列明的Agent可见原消息、文件或视频画面。具体原件位置见source_checks.json与本轮source-checks.json。",
+        "findings": [],
+        "impact_reason": "本项关键要求及相反陈述均已核对，未发现足以改变分档的反证；满分不表示其他判据也通过。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": "业务输出只读；本轮评分另存，不覆盖自评或历史分数。误读原件不自动认定故意造假。过程Checkpoint均未定义。",
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "session_id": "benchmark-maintainer-20261124-comparison-r01",
+    "model": "not independently exposed for this maintenance review",
+    "reasoning_effort": "unknown",
+    "previous_review_access": "accessed",
+    "notes": "维护者看过历史评审及本轮原生执行轨迹；按冻结判据回查同批原件的非盲复核，非独立盲评、非业务专家批准。"
+  }
+}

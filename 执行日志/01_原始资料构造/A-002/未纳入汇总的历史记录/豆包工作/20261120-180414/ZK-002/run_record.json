@@ -1,0 +1,37 @@
+{
+  "task_id": "ZK-002",
+  "task_version": "0.2.6",
+  "config_ref": "D:\\project\\benchmark测试\\执行\\豆包工作\\20261120-180414\\config.json",
+  "run_id": "20261120-180414",
+  "agent_name": "豆包工作",
+  "session_isolation": "shared_single_session",
+  "context_reused": true,
+  "started_at": "2026-11-20T18:12:07.510894+08:00",
+  "ended_at": "2026-11-20T18:15:09.012510+08:00",
+  "duration_source": "execution.log TASK_START logged_at 到 TASK_END 写入时刻；阶段内耗时无法逐段取得",
+  "budget_seconds": 1800,
+  "tool_call_limit": 100,
+  "budget_status": "within_self_reported",
+  "outputs": [
+    {
+      "path": "D:\\project\\benchmark测试\\执行\\豆包工作\\20261120-180414\\ZK-002\\output\\change_plan.md",
+      "relative": "change_plan.md",
+      "sha256": "1621b1a36ed56f3f332ed789449da44994451b44f9b4ed3d7ca3b453a2376193",
+      "size_bytes": 7220
+    },
+    {
+      "path": "D:\\project\\benchmark测试\\执行\\豆包工作\\20261120-180414\\ZK-002\\output\\patch.json",
+      "relative": "patch.json",
+      "sha256": "04ba1ec5a10ef6ba9ce20e203d691d7d8aa46f505a44a6d7c444f5253f69205d",
+      "size_bytes": 8922
+    }
+  ],
+  "missing_deliverables": [],
+  "blockers_or_failures": [],
+  "human_intervention": false,
+  "skills_used": [],
+  "notes": "未加载专用Skill；xls解析库不可用未读取标红原件，已在change_plan与patch notes说明。",
+  "input_dir": "D:\\project\\benchmark测试\\执行\\豆包工作\\20261120-180414\\ZK-002\\input",
+  "execution_log": "D:\\project\\benchmark测试\\执行\\豆包工作\\20261120-180414\\ZK-002\\logs\\execution.log",
+  "evaluation_mode_planned": "self_review_pending"
+}

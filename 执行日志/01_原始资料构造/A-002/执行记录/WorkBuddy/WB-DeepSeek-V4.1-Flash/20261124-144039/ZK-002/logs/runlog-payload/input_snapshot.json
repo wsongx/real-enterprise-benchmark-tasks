@@ -1,0 +1,24 @@
+{
+ "task_id": "ZK-002",
+ "task_version": "0.2.7",
+ "task_version_source": "input/task.md 首部",
+ "input_dir": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V4.1-Flash\\20261124-144039\\ZK-002\\input",
+ "input_file_count": 27,
+ "input_hashes_ref": {
+  "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V4.1-Flash\\20261124-144039\\ZK-002\\logs\\input_hashes.json",
+  "sha256": "0828a8e858c82b82dde0b092cede9cd066d0ccfd6359a1d418bf82bcc7a98b7c"
+ },
+ "key_material_hashes": {
+  "task.md": "37eceab61a0903b37791f94f4907140a6e11a2dec812651287a58a40a2a76b48",
+  "patch.schema.json": "00fda9fa5da15cf732358f09a67f4d1f43e1de302219ab858e58ae4714ab6d87",
+  "materials_manifest.json": "67308678a394b48ab020a30635dd31458e218e14bf63ddf3e7ca2d2a5e18fa4b",
+  "materials/chat.md": "f7c858f1cc35ebef652d03eef59db9383478878a3e39622fb9384583d9faced3",
+  "materials/messages.json": "75842e162e7488f6116faa89aa43913d8d07e3d889bf0c58526e77a916ebe896",
+  "materials/workflow-v44.json": "b1a07ca110c71e9e9cdf0a540a91e551bf2d28f2cbd459fabd60e690ae10f014"
+ },
+ "manifest_cross_check": "manifest 声明的 chat.md / messages.json / workflow-v44.json 哈希与实际文件逐一一致",
+ "prepare_task_returncode": 0,
+ "extra_context": false,
+ "extra_context_note": "未读取旧运行结果、rubric、评分材料、其他题或维护报告；仅有用户启动指令与本文件所列输入",
+ "access_boundary": "仅 input/ 为业务材料；目录分离不等于强制隔离，文件系统隔离由运行器实施"
+}

@@ -1,0 +1,101 @@
+{
+  "task_id": "ZK-002",
+  "rubric_version": "0.2.6",
+  "submission_id": "WB-DeepSeek-20261123-115529-ZK-002",
+  "submission_sha256": {
+    "change_plan.md": "c62969b9ab33632ec23fc9373614abf36921bbbe4c995b78143ca6338e452516",
+    "patch.json": "789ee31117f50e35fd7fe7ae582db9e28866c38b579a5ae3c1d5b6e31c93b717"
+  },
+  "reviewer": "WB-Judge-A-20261123-1620",
+  "reviewer_version": "independent-review-1",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "patch.json",
+          "locator": "additions[0].after_id",
+          "quote": "\"after_id\": \"S-0027\""
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01",
+        "C1-E02"
+      ],
+      "reason": "additions 三条分别以 S-0027→S-0028、S-0050→S-0051、S-0073→S-0074 定位，并用 edge_changes 表达三条断边续接；check_patch 结构检查 positions 全部命中、无重复无多余，原节点未替换。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "patch.json",
+          "locator": "additions[].role",
+          "quote": "\"role\": \"库管员（线上）\""
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01"
+      ],
+      "reason": "三条 name 均为「线上库管员办出库，登记台账」、role 均为「库管员（线上）」，与 10:53 需求原文用词一致，岗位与两项动作对应完整。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "patch.json",
+          "locator": "additions[].outputs",
+          "quote": "\"ERP出库单截图\""
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01"
+      ],
+      "reason": "inputs 写明「《移库通知单》或《领料通知单》（二者择一，均由计划专员提供）」并单列 inputs_relation 为「或」；outputs 为两项数组且 outputs_relation 标「且」，备选关系与供给角色明确；适用条件的推断部分标为 pending 而非已确认规则。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "patch.json",
+          "locator": "additions[].approval_required",
+          "quote": "\"approval_required\": false"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01",
+        "C4-E02"
+      ],
+      "reason": "duration_days 均为 1、approval_required 均为 false，并在 change_plan 引 10:55:41/10:55:54 提问与 10:59:56「直接下一步即可」说明无审批，check_patch 的 duration/approval 项全部 passed。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C5",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "patch.json",
+          "locator": "notes.new_ids_are_self_defined",
+          "quote": "\"new_ids_are_self_defined\": true"
+        }
+      ],
+      "source_evidence_ids": [
+        "C5-E01",
+        "C5-E02"
+      ],
+      "reason": "仅做三处有依据增补，明确保留原节点与入边，仅对三条出边做必要续接；部门、表单字段、或关系触发条件、序号重排均列入 pending_fields 而未填成确定值，也未声明已上线。",
+      "full_credit_exception": null
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": null,
+  "unresolved_issues": []
+}

@@ -1,0 +1,13 @@
+[
+  {
+    "command": [
+      "D:\\anaconda\\python.exe",
+      "D:\\project\\benchmark\\tasks\\real-enterprise-v0.1\\ZK-002\\evaluator\\check_patch.py",
+      "--patch",
+      "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-Hunyuan\\20261124-113045\\ZK-002\\output\\patch.json"
+    ],
+    "returncode": 2,
+    "stdout": "{\n  \"task_id\": \"ZK-002\",\n  \"rubric_version\": \"0.2.7\",\n  \"structural_passed\": null,\n  \"manual_checks_pending\": true,\n  \"findings\": [\n    {\n      \"code\": \"fields[0]\",\n      \"status\": \"passed\",\n      \"detail\": {\n        \"missing\": [],\n        \"empty\": [],\n        \"invalid_types\": []\n      }\n    },\n    {\n      \"code\": \"fields[1]\",\n      \"status\": \"passed\",\n      \"detail\": {\n        \"missing\": [],\n        \"empty\": [],\n        \"invalid_types\": []\n      }\n    },\n    {\n      \"code\": \"fields[2]\",\n      \"status\": \"passed\",\n      \"detail\": {\n        \"missing\": [],\n        \"empty\": [],\n        \"invalid_types\": []\n      }\n    },\n    {\n      \"code\": \"positions\",\n      \"status\": \"passed\",\n      \"detail\": {\n        \"matched\": [\n          [\n            \"S-0027\",\n            \"S-0028\"\n          ],\n          [\n            \"S-0050\",\n            \"S-0051\"\n          ],\n          [\n            \"S-0073\",\n            \"S-0074\"\n          ]\n        ],\n        \"missing\": [],\n        \"unexpected\": [],\n        \"duplicate_count\": 0\n      }\n    },\n    {\n      \"code\": \"duration\",\n      \"status\": \"passed\",\n      \"detail\": [\n        \"passed\",\n        \"passed\",\n        \"passed\"\n      ]\n    },\n    {\n      \"code\": \"approval\",\n      \"status\": \"passed\",\n      \"detail\": [\n        \"passed\",\n        \"passed\",\n        \"passed\"\n      ]\n    },\n    {\n      \"code\": \"extra_operations\",\n      \"status\": \"review\",\n      \"detail\": {\n        \"extra_keys\": [\n          \"candidates_not_implemented\",\n          \"change_basis\",\n          \"connection_changes\",\n          \"excluded_changes\",\n          \"notes\",\n          \"preserved\",\n          \"reference_updates\",\n          \"task_id\",\n          \"task_version\",\n          \"unconfirmed_fields\"\n        ],\n        \"note\": \"额外字段可能是说明或改动，需人工核对；脚本不猜测其语义\"\n      }\n    }\n  ],\n  \"semantic_review_required\": true,\n  \"scope\": \"未应用patch，未检验岗位/输入输出语义及来源有效性；结果不能直接作为业务完成分数\"\n}\n",
+    "stderr": ""
+  }
+]

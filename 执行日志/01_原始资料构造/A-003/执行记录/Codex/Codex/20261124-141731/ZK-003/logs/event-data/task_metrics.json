@@ -1,0 +1,28 @@
+{
+  "execution": {
+    "elapsed_seconds": {
+      "value": 1444.672,
+      "source": {"path":"D:\\project\\benchmark测试\\执行\\Codex\\Codex\\20261124-141731\\run.log","locator":"TASK_START seq 77 to OUTPUT_SUBMITTED seq 537"},
+      "scope": "task_execution",
+      "missing_reason": null
+    },
+    "input_tokens": {
+      "value": null,
+      "source": {"path":"D:\\project\\benchmark测试\\执行\\Codex\\Codex\\20261124-141731\\ZK-003\\logs\\native-execution-r01","locator":"final NATIVE_USAGE_SUMMARY after user stop"},
+      "scope": "dedicated_session_including_monitor_setup_logging_business_and_final_reply",
+      "missing_reason": "监控仍在运行，最终回复尚未写入；由用户 stop 后生成最终汇总，不提前使用临时累计量"
+    },
+    "output_tokens": {
+      "value": null,
+      "source": {"path":"D:\\project\\benchmark测试\\执行\\Codex\\Codex\\20261124-141731\\ZK-003\\logs\\native-execution-r01","locator":"final NATIVE_USAGE_SUMMARY after user stop"},
+      "scope": "dedicated_session_including_monitor_setup_logging_business_and_final_reply",
+      "missing_reason": "监控仍在运行，最终回复尚未写入；由用户 stop 后生成最终汇总，不提前使用临时累计量"
+    }
+  },
+  "evaluation": {
+    "elapsed_seconds": {"value":null,"source":null,"scope":"task_evaluation","missing_reason":"本会话按用户要求不评审"},
+    "input_tokens": {"value":null,"source":null,"scope":"task_evaluation","missing_reason":"本会话按用户要求不评审"},
+    "output_tokens": {"value":null,"source":null,"scope":"task_evaluation","missing_reason":"本会话按用户要求不评审"}
+  },
+  "measurement_note": "时间仅覆盖真实 start 到冻结 submit；专用会话 Token 最终范围还包含 start 前监控准备、日志以及 submit 后最终回复，二者边界不同，不能称为已拆出的纯业务 Token。"
+}

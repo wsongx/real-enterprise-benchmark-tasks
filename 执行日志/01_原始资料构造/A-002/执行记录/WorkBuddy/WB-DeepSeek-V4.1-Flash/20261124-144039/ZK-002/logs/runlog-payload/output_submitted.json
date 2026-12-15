@@ -1,0 +1,30 @@
+{
+ "artifacts": [
+  {
+   "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V4.1-Flash\\20261124-144039\\ZK-002\\output\\change_plan.md",
+   "bytes": 13786,
+   "sha256": "f19157014a637f803dbeed488dfda638f1ecae93b88f6e3a0a671d6130a7408d"
+  },
+  {
+   "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V4.1-Flash\\20261124-144039\\ZK-002\\output\\patch.json",
+   "bytes": 17096,
+   "sha256": "c4e38cc4765b276baf75a8c8285c4763c01260582130893eed4fa022134be7bb"
+  }
+ ],
+ "submit_marker_ref": {
+  "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V4.1-Flash\\20261124-144039\\run.log",
+  "locator": "seq 215 OUTPUT_SUBMITTED（监控器 mark submit 的实际边界）",
+  "note": "冻结时刻由监控器标记写入，未另存 marks 文件"
+ },
+ "completeness": {
+  "required_deliverables": [
+   "change_plan.md",
+   "patch.json"
+  ],
+  "all_present": true,
+  "unfinished": [],
+  "format_check": "patch.json 按 schema 必填/类型自查 0 错；未安装 jsonschema 包，未做完整 Draft2020-12 引擎校验",
+  "not_graded": "本次不执行评分，语义验收留待独立评审"
+ },
+ "note": "哈希在本事件写入前重算，与 OUTPUT_SUBMITTED(seq 215) 记录的冻结时刻一致；此后再修改即应记录 OUTPUT_CHANGED"
+}

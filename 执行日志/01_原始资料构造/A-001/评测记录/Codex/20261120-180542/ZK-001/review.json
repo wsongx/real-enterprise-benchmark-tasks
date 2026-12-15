@@ -1,0 +1,55 @@
+{
+  "task_id": "ZK-001",
+  "rubric_version": "0.2.6",
+  "submission_id": "Codex/20261120-180542/ZK-001",
+  "submission_sha256": {"answer.md":"9e05adcb950fd1015cd716876c77e5022c3ed625c1110e912ffd3aa0a52f40c2"},
+  "reviewer": "Codex self-review",
+  "reviewer_version": "unknown-host-not-provided",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [{"artifact":"answer.md","locator":"一、实施依据结论；文件名、版本号与发送时间冲突的处理","quote":"业务人员否定早稿 → 补发修改稿 → 对具体 18:12 附件的“最后版本”问答确认"}],
+      "source_evidence_ids": ["C1-E01","C1-E02","C1-E03","C1-E04"],
+      "reason": "选择18:12可追溯副本，列出附件路径、哈希、发送消息、问答确认链，并说明旧稿被纠正；也识别18:04副本哈希相同。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [{"artifact":"answer.md","locator":"二、合同编号生成环节及相关时限变化，表格‘生成时点’行","quote":"评审发起前即应有编号和台账记录"}],
+      "source_evidence_ids": ["C2-E01","C2-E02"],
+      "reason": "准确比较确认版评审前生成并登记台账与早稿签署生效后生成，且限定为编号环节。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [{"artifact":"answer.md","locator":"二、表格‘时限写法’行","quote":"不能擅自解释为“编号动作自身可单独占用 1 个工作日”"}],
+      "source_evidence_ids": ["C3-E01","C3-E02"],
+      "reason": "给出早稿2个工作日、确认版组合步骤1个工作日，并明确不是编号独立耗时或全合同SLA。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [{"artifact":"answer.md","locator":"三、‘文件确认’与‘系统上线’须分开判断","quote":"系统/SOP 上线：截至截止时不能认定已上线。"}],
+      "source_evidence_ids": ["C4-E01"],
+      "reason": "清晰区分文件最终版确认和上线尚处后续阶段，未声称部署或跑通。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C5",
+      "score": 1,
+      "output_evidence": [{"artifact":"answer.md","locator":"证据段及末段","quote":"以上只覆盖合同编号环节及其直接相关时限；未对全部 13 个 SOP 的其他差异作全面审计。"}],
+      "source_evidence_ids": ["C5-E01","C5-E02","C5-E03","C5-E04","C5-E05","C5-E06","C5-E07"],
+      "reason": "关键判断均附消息ID、附件路径和表行/提取行，且明确核验范围，不虚构全SOP逐条审计。",
+      "full_credit_exception": null
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": "Self-review in the same reused conversation; not an independent first pass. Business validation remains pending.",
+  "unresolved_issues": []
+}

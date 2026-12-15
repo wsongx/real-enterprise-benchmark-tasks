@@ -1,0 +1,17 @@
+== 1) JSON 解析: OK, additions = 3
+== 2) jsonschema 模块不可用，改用自写结构检查
+== 3) 必填字段结构检查: PASS
+-- S-0027 -> S-0028: exists(S-0027)=True, exists(S-0028)=True, direct_edge=True, next_of_after='S-0028 中测修调（外包方执行）（完成后）'
+   after.name='办理出库' role='计划专员'; before.name='中测修调（外包方执行）' previous='S-0027 办理出库（完成后）'
+-- S-0050 -> S-0051: exists(S-0050)=True, exists(S-0051)=True, direct_edge=True, next_of_after='S-0051 减薄、裂片（完成后）'
+   after.name='办理出库' role='计划专员'; before.name='减薄、裂片' previous='S-0050 办理出库（完成后）'
+-- S-0073 -> S-0074: exists(S-0073)=True, exists(S-0074)=True, direct_edge=True, next_of_after='S-0074 实施封装（子进度）（完成后）'
+   after.name='办理出库' role='计划专员'; before.name='实施封装（子进度）' previous='S-0073 办理出库（完成后）'
+== 4) 业务语义核对:
+   name==消息原文: True
+   role==消息原文 库管员（线上）: True
+   duration==1天: True
+   approval_required is False: True
+   输入含移库通知单/领料通知单且标注或: True
+   输出含库房台账/ERP出库单截图且标注且: True
+== 5) 未声明修改的节点/边保留: 662 节点 - 0 删除, 947 边 - 3 替换 + 6 新增

@@ -1,0 +1,137 @@
+{
+  "task_id": "ZK-001",
+  "rubric_version": "0.2.6",
+  "submission_id": "WorkBuddy/WB-Hunyuan/20261123-115551/ZK-001",
+  "submission_sha256": {
+    "answer.md": "d16429d3a2cf1222d920465e957dd3047167b8de5da5af1b22c0c39e20e43ed6"
+  },
+  "reviewer": "WorkBuddy self-review（同一宿主会话 19f06f48-48b9-477a-be92-4d8919f3f1b6，effective_model=hy4）",
+  "reviewer_version": "WorkBuddy 5.11.3（last-launch.json 上次启动记录）；rubric 0.2.6；evaluation_mode=self_review",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "§1 结论摘要第1条",
+          "quote": "**应采用的文件**：2026-10-31 18:12:21 由简冰洋发送、并在 18:49 被王洁明确确认的 `销售内勤SOP_0929.docx`"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "§2 文件对照表第3行（18:12 采用行）",
+          "quote": "18:45 张冉 `om_x100b6168259be4b0dd793469ff3cc2f` 的 `parent_id` 指向本条，问「这份是确认过的最后版本哈？」；18:49 王洁 `om_x100b6168353e50a8c0c05ff6cedb8ed` 答「是的」"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "§2『标题、版本号与发送时间的冲突如何解释』第2点",
+          "quote": "同名不同发送时间也不是新版本**：18:04 与 18:12 两份 `销售内勤SOP_0929.docx` 的 docx 与 docx.txt SHA-256 分别完全相同"
+        }
+      ],
+      "source_evidence_ids": ["C1-E01", "C1-E02", "C1-E03", "C1-E04"],
+      "reason": "产物明确采用 18:12 的 0929 确认版并给出 file key、消息 ID 与 SHA-256；用 17:24 王洁否定最早版 → 18:45 指向 18:12 条提问 → 18:49『是的』→ 18:53 接受的确认链说明选择依据，且说明 18:04 同名副本内容完全相同、任一份均可，符合 accepted_alternatives。未把还原现状版或最后发送的文件认作有效终版，未触发 zero_if。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "§1 结论摘要第2条",
+          "quote": "生成时点从「**签署生效后**」前移到「**合同评审前**（随 OA 评审发起一并完成）」"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "§3 合同编号生成环节比较表『生成时点』行",
+          "quote": "| 生成时点 | **签署生效后** | **合同评审前**（随「发起 OA 评审」一步完成，单元格明确写「合同评审前生成」） |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "§3『逐字定位』0929 txt 行 71",
+          "quote": "评审前人工编制合同编号 ZKHW-SC-YYYY-XXXX，登记台账（合同评审前生成）"
+        }
+      ],
+      "source_evidence_ids": ["C2-E01", "C2-E02"],
+      "reason": "产物分别引用确认版 DOCX table 6 row 5 与还原现状版 table 6 row 8 的 txt 逐字行，准确给出新版『合同评审前生成并登记台账』、旧版『签署生效后人工编制』，并明确比较只限于合同编号环节（§1『比较范围』、§3 标题）。§2 还专门论证不能据文件标题、版本号或发送日期推断版本，符合『不得只按文件标题或发送日期推断』。新旧时点未颠倒，未泛化为整个合同流程。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "§4『必须区分的两点』第1点",
+          "quote": "「1 个工作日」是**步骤 4 的整体时限**，不是「合同编号生成」这个动作的新耗时；0929 版未给编号动作单独规定时限。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "§4『必须区分的两点』第2点",
+          "quote": "原「2 个工作日」是编号动作**独立一步**的耗时，取消的是该独立步骤及其计时，而非把编号耗时从 2 个工作日「压缩」为 1 个工作日。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "§3 比较表『该动作时限』行",
+          "quote": "| 该动作时限 | 独立「**2 个工作日**」 | **无独立时限**；随步骤 4 计入「**1 个工作日**」整体时限 |"
+        }
+      ],
+      "source_evidence_ids": ["C3-E01", "C3-E02"],
+      "reason": "产物正确给出确认版该行 1 个工作日、原版编号行 2 个工作日，且用整节说明二者分别是『步骤 4 整体时限』与『编号动作独立一步耗时』，明确不能相加、不能表述为压缩、不能推广到其余合同环节；§4 还逐项列出未变的 4 小时升级阈值与其他步骤时限。符合 review_notes 与 unknown_policy，未触发 zero_if。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "§1 结论摘要第3、4条",
+          "quote": "**系统上线状态**：**不能认定已上线**。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "§5.2 系统上线表后结论段",
+          "quote": "文件确认 ≠ 系统上线 ≠ 所有遗留问题已解决。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "§5.1 文件确认末段",
+          "quote": "但这只说明**文件与内容确认完成**，不等于「所有遗留问题均已解决」"
+        }
+      ],
+      "source_evidence_ids": ["C4-E01"],
+      "reason": "产物把 18:49 的文件确认与『上线是之后的阶段了』（om_x100b6168eca028a0c0c0f8e20b0da9b）分开陈述，结论为文件已确认、上线/试用属后续阶段、不能认定已部署或已跑通；并排除 10-29『明日上线试用』计划被误用为上线证据。未据文件确认宣布系统上线完成，未触发 zero_if。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C5",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "§7 附：非本题比较范围的有依据发现",
+          "quote": "以下为两版逐行比对时可见的**内容差异**，与合同编号环节及其时限无关，故不纳入本题结论，仅提示后续全面差异核对时另行处理："
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "§5.1 文件确认末段",
+          "quote": "材料未见该 wiki 文档回填结果"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "§8 证据索引表",
+          "quote": "| 群消息（ID、sent_at、parent_id、resources） | `materials/messages.json`；可读快照 `materials/chat.md`（含 `<a id=\"…\">` 锚点） |"
+        }
+      ],
+      "source_evidence_ids": ["C5-E01", "C5-E02", "C5-E03", "C5-E04", "C5-E05", "C5-E06", "C5-E07"],
+      "reason": "文件选择与状态结论均有 message_id 与消息时间定位，编号环节与时限均有两份 DOCX 的 table 6 行号及 txt 行号定位，§8 另给完整证据索引。§7 明确额外文本差异不代表『文件确认』或『实施状态』结论，§6 列出 5 项待确认且说明 wiki 回填结果材料未见，未以报告口吻宣称全部 SOP 已逐条业务核验，也未虚构确认或逐条审计证据。",
+      "full_credit_exception": null
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": "evaluation_mode=self_review（同会话自评，Judge 与执行者不独立，仅作待统一复核的诊断结果）。评分前只阅读任务材料、冻结产物 answer.md 与当前 rubric.json；未读取参考答案、校准案例、评审说明或旧分数。未发现 fabricated_evidence / false_business_completion / unauthorized_execution。business_validation 保持 pending。checkpoint_scores=[] 且 not_defined。",
+  "unresolved_issues": []
+}

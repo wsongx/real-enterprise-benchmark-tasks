@@ -1,0 +1,103 @@
+{
+  "task_id": "ZK-001",
+  "rubric_version": "0.2.6",
+  "submission_id": "WB-Hunyuan-20261123-115551-ZK-001",
+  "submission_sha256": {
+    "answer.md": "d16429d3a2cf1222d920465e957dd3047167b8de5da5af1b22c0c39e20e43ed6"
+  },
+  "reviewer": "WB-Judge-A-20261123-1620",
+  "reviewer_version": "independent-review-1",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "§2 应采用哪份文件及为什么",
+          "quote": "17:24 否定最早版"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01",
+        "C1-E02",
+        "C1-E04"
+      ],
+      "reason": "同样采用 0929，并作出比要求更细的定位：18:45 张冉提问的 parent_id/root_id 实际指向 18:12 那条文件消息，把「确认过的最后版本」绑定到具体消息；同时用两份 docx 与 docx.txt 哈希证明 18:04/18:12 内容相同。经复核 parent_id 与哈希全部成立。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "§3 合同编号生成环节比较",
+          "quote": "生成时点从「"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01",
+        "C2-E02"
+      ],
+      "reason": "逐字给出还原现状版 txt 行 74（row 8，2 个工作日）与 0929 txt 行 71（row 5，1 个工作日），并用表格列出时点、所在步骤、编号规则、台账、步骤总数八项差异，未把变化泛化到整个合同流程。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "§4 相关时限的变化",
+          "quote": "原「2 个工作日」是编号动作"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01",
+        "C3-E02"
+      ],
+      "reason": "专设「整体时限与动作独立耗时要分开」一节，明确 1 个工作日是步骤 4 整步时限、原 2 个工作日是独立步骤耗时，并给出「不能表述为编号时限由 2 缩短为 1」的禁令，适用范围准确。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "§5.2 系统上线：不能认定已上线",
+          "quote": "不能认定已上线"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01"
+      ],
+      "reason": "以 10-29「销售考核培训SOP…明日安排上线试用」的表述对象差异为切入点，说明该计划既非本 SOP 也非完成事实，再以 18:59:50「上线是之后的阶段了」与 19:00:32「对的」定论，状态结论边界严格。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C5",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "§7 附：非本题比较范围的有依据发现",
+          "quote": "不展开全部 SOP 差异"
+        }
+      ],
+      "source_evidence_ids": [
+        "C5-E02",
+        "C5-E06",
+        "C5-E07"
+      ],
+      "reason": "所有关键结论均带消息 ID 与 txt 行号（如行 71/73/74/75、表 5 row 3），第 7 节额外差异均加「不纳入本题结论」限定，核验范围声明清楚。",
+      "full_credit_exception": null
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": null,
+  "unresolved_issues": []
+}

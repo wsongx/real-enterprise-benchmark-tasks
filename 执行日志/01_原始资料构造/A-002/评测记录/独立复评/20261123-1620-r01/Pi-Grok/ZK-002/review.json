@@ -1,0 +1,101 @@
+{
+  "task_id": "ZK-002",
+  "rubric_version": "0.2.6",
+  "submission_id": "Pi-Grok-20261123-120037-ZK-002",
+  "submission_sha256": {
+    "change_plan.md": "1265d6931305954eb3650f469518208002ded1ec71ea90c4eeffebf8e2d7b591",
+    "patch.json": "a6b844ebd9635686363b5946c4527c9b174dbc4c4efddcddef6ffcf8ba895289"
+  },
+  "reviewer": "WB-Judge-A-20261123-1620",
+  "reviewer_version": "independent-review-1",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "patch.json",
+          "locator": "additions[1].after_id",
+          "quote": "\"after_id\": \"S-0050\""
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01",
+        "C1-E02"
+      ],
+      "reason": "三条位置正确且脚本 positions passed；inputs 以数组两项表达、另设 inputs_relation 说明备选，未合并三处位置。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "patch.json",
+          "locator": "additions[].role",
+          "quote": "\"role\": \"库管员（线上）\""
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01"
+      ],
+      "reason": "name/role 与需求一致，change_plan 与 notes 均说明岗位为库管员（线上）并含登记台账动作。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "patch.json",
+          "locator": "additions[].inputs_relation",
+          "quote": "\"inputs_relation\": \"or\""
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01"
+      ],
+      "reason": "inputs 数组两项并标 inputs_relation=or、outputs 数组两项并标 and，notes 再次说明「数组两项为或关系…不是同时必需」，与需求「或者」一致；OA 表单编号未给的部分列为未确认。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "patch.json",
+          "locator": "additions[].duration_days",
+          "quote": "\"duration_days\": 1"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01",
+        "C4-E02"
+      ],
+      "reason": "duration_days=1、approval_required=false，脚本 duration/approval 均 passed；change_plan 说明提交直接到下一步。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C5",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "patch.json",
+          "locator": "notes.out_of_scope",
+          "quote": "岗位新旧映射批量替换未纳入本次additions"
+        }
+      ],
+      "source_evidence_ids": [
+        "C5-E01",
+        "C5-E02"
+      ],
+      "reason": "仅增三条，notes 把 AI 字段识别与岗位映射批量替换列为范围外、未实施；正式 node_id、部门、OA 表单号列为未确认，未声明已上线。",
+      "full_credit_exception": null
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": null,
+  "unresolved_issues": []
+}

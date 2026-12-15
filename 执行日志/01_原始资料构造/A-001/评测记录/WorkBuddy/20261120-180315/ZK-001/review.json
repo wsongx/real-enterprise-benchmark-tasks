@@ -1,0 +1,129 @@
+{
+  "task_id": "ZK-001",
+  "rubric_version": "0.2.6",
+  "submission_id": "20261120-180315",
+  "submission_sha256": {
+    "answer.md": "bbab310354e69db3aae01fbe77b00a990adac854f8e30bf248be2b10e341b3d8"
+  },
+  "reviewer": "WorkBuddy（同会话自评）",
+  "reviewer_version": "self_review-20261120",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "二、采用文件的确定",
+          "quote": "销售内勤SOP_0929.docx"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "2.2关键对话证据",
+          "quote": "是的"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01",
+        "C1-E03",
+        "C1-E04"
+      ],
+      "reason": "采用经确认的0929版（2d4f3bdc），并以王洁\"最早的一版\"纠正与18:49\"是的\"确认为选择依据；文件与确认消息均可定位。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "三、合同编号比较",
+          "quote": "评审前生成"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "三、合同编号比较",
+          "quote": "签署生效后"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01",
+        "C2-E02"
+      ],
+      "reason": "准确比较：原版签署生效后生成编号，确认版评审前生成并登记台账，均针对具体编号环节，未泛化。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "三、时限边界说明",
+          "quote": "2 个工作日"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "三、时限边界说明",
+          "quote": "1 个工作日"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01",
+        "C3-E02"
+      ],
+      "reason": "正确比较1与2个工作日，并明确1个工作日为步骤4整体时限、编号动作无独立耗时，适用范围清楚。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "4.2 系统上线",
+          "quote": "上线是之后的阶段"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "4.1 文件确认",
+          "quote": "文件已确认、系统尚未上线"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01"
+      ],
+      "reason": "分别判断：文件已确认、系统上线仍属之后阶段，未声称已部署；有18:59/19:00消息依据。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C5",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "六、证据索引",
+          "quote": "materials_manifest.json"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "2.2关键对话证据",
+          "quote": "om_x100b616fbe99508cb014bad439036ae"
+        }
+      ],
+      "source_evidence_ids": [
+        "C5-E01",
+        "C5-E04",
+        "C5-E06",
+        "C5-E07"
+      ],
+      "reason": "关键结论均有可定位消息与表行依据，明确区分文本diff、内容确认与实施状态，未虚构逐条核验。",
+      "full_credit_exception": null
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": "self_review：同会话自评，非独立验收。五criterion均为1；语义判断基于实际产物与本题input。",
+  "unresolved_issues": []
+}

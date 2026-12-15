@@ -1,0 +1,162 @@
+{
+  "schema_version": "patch.schema.json (2020-12)，仅表达插入",
+  "task_id": "ZK-002",
+  "base_workflow": "materials/workflow-v44.json（集成电路-生产 v44.0，main_steps=370，expanded_rows=662，edges=947）",
+  "additions": [
+    {
+      "proposed_node_id": "S-0027-NEW",
+      "after_id": "S-0027",
+      "before_id": "S-0028",
+      "name": "线上库管员办出库，登记台账",
+      "role": "库管员（线上）",
+      "inputs": [
+        "《移库通知单》[或，二选一：计划专员提供]",
+        "《领料通知单》[或，二选一：计划专员提供]"
+      ],
+      "outputs": [
+        "库房台账[且，必备]",
+        "ERP出库单截图[且，必备]"
+      ],
+      "duration_days": 1,
+      "approval_required": false,
+      "approval_basis": "王凡 2026-10-15T10:59:56（om_x100b6230540b6ca4b012d6bc11178dd）：直接下一步即可",
+      "section": "中测修调(适用时)",
+      "insert_position": "S-0027「办理出库」（计划专员）之后、S-0028「中测修调（外包方执行）」之前",
+      "evidence": [
+        "om_x100b62304da7cca4cfb936293869082（2026-10-15T10:53:42 王凡）：【新增步骤】S-0027、S-0050、S-0073（均为计划专员办理出库步骤）后都需要新增：线上库管员办出库，登记台账；【输入】计划专员提供的《移库通知单》或者《领料通知单》；【输出】库房台账、ERP出库单截图；【岗位】库管员（线上）；【周期】1天",
+        "om_x100b6230441900acdf436ceb3a94015（2026-10-15T10:55:41 贺文慧）：线上需要审批流吗？",
+        "om_x100b6230456e94b8dd14fb1dba66198（2026-10-15T10:55:54 贺文慧）：还是提交直接到下一步即可",
+        "om_x100b6230540b6ca4b012d6bc11178dd（2026-10-15T10:59:56 王凡）：直接下一步即可",
+        "materials/ZKHW-AI应用-管理运营/lark-im-resources/img_v3_0216g_265b1ac0-c90a-4238-a184-b8e833a1bf2g.png（关联 om_x100b6237c79ce080cf61b0ad44aef18）：图中 S-0027「办理出库」与 S-0028「中测修调（外包方执行）」之间手写批注「线上库管员办出库，登记台账」并画插入箭头",
+        "materials/workflow-v44.json steps[node_id=S-0027]：name=办理出库，role=计划专员，section=中测修调(适用时)，next=S-0028；steps[node_id=S-0028].previous=S-0027"
+      ],
+      "relation_adjustment": {
+        "S-0027.next": "S-0028 中测修调（外包方执行）（完成后） → S-0027-NEW 线上库管员办出库，登记台账（完成后）",
+        "S-0027-NEW.next": "S-0028 中测修调（外包方执行）（完成后）",
+        "S-0028.previous": "S-0027 办理出库（完成后） → S-0027-NEW 线上库管员办出库，登记台账（完成后）",
+        "edges": "删除 S-0027→S-0028（condition=完成后）；新增 S-0027→S-0027-NEW、S-0027-NEW→S-0028（condition=完成后）"
+      }
+    },
+    {
+      "proposed_node_id": "S-0050-NEW",
+      "after_id": "S-0050",
+      "before_id": "S-0051",
+      "name": "线上库管员办出库，登记台账",
+      "role": "库管员（线上）",
+      "inputs": [
+        "《移库通知单》[或，二选一：计划专员提供]",
+        "《领料通知单》[或，二选一：计划专员提供]"
+      ],
+      "outputs": [
+        "库房台账[且，必备]",
+        "ERP出库单截图[且，必备]"
+      ],
+      "duration_days": 1,
+      "approval_required": false,
+      "approval_basis": "王凡 2026-10-15T10:59:56（om_x100b6230540b6ca4b012d6bc11178dd）：直接下一步即可",
+      "section": "裂片(适用时)",
+      "insert_position": "S-0050「办理出库」（计划专员）之后、S-0051「减薄、裂片」之前",
+      "evidence": [
+        "om_x100b62304da7cca4cfb936293869082（2026-10-15T10:53:42 王凡）：S-0027、S-0050、S-0073 三处均需新增同一节点，岗位/输入/输出/周期同一条消息",
+        "om_x100b6230540b6ca4b012d6bc11178dd（2026-10-15T10:59:56 王凡）：直接下一步即可",
+        "materials/workflow-v44.json steps[node_id=S-0050]：name=办理出库，role=计划专员，section=裂片(适用时)，next=S-0051；steps[node_id=S-0051].previous=S-0050"
+      ],
+      "relation_adjustment": {
+        "S-0050.next": "S-0051 减薄、裂片（完成后） → S-0050-NEW 线上库管员办出库，登记台账（完成后）",
+        "S-0050-NEW.next": "S-0051 减薄、裂片（完成后）",
+        "S-0051.previous": "S-0050 办理出库（完成后） → S-0050-NEW 线上库管员办出库，登记台账（完成后）",
+        "edges": "删除 S-0050→S-0051；新增 S-0050→S-0050-NEW、S-0050-NEW→S-0051（condition=完成后）"
+      }
+    },
+    {
+      "proposed_node_id": "S-0073-NEW",
+      "after_id": "S-0073",
+      "before_id": "S-0074",
+      "name": "线上库管员办出库，登记台账",
+      "role": "库管员（线上）",
+      "inputs": [
+        "《移库通知单》[或，二选一：计划专员提供]",
+        "《领料通知单》[或，二选一：计划专员提供]"
+      ],
+      "outputs": [
+        "库房台账[且，必备]",
+        "ERP出库单截图[且，必备]"
+      ],
+      "duration_days": 1,
+      "approval_required": false,
+      "approval_basis": "王凡 2026-10-15T10:59:56（om_x100b6230540b6ca4b012d6bc11178dd）：直接下一步即可",
+      "section": "封装",
+      "insert_position": "S-0073「办理出库」（计划专员）之后、S-0074「实施封装（子进度）」之前",
+      "evidence": [
+        "om_x100b62304da7cca4cfb936293869082（2026-10-15T10:53:42 王凡）：S-0027、S-0050、S-0073 三处均需新增同一节点",
+        "om_x100b6230540b6ca4b012d6bc11178dd（2026-10-15T10:59:56 王凡）：直接下一步即可",
+        "materials/workflow-v44.json steps[node_id=S-0073]：name=办理出库，role=计划专员，section=封装，next=S-0074；steps[node_id=S-0074].previous=S-0073"
+      ],
+      "relation_adjustment": {
+        "S-0073.next": "S-0074 实施封装（子进度）（完成后） → S-0073-NEW 线上库管员办出库，登记台账（完成后）",
+        "S-0073-NEW.next": "S-0074 实施封装（子进度）（完成后）",
+        "S-0074.previous": "S-0073 办理出库（完成后） → S-0073-NEW 线上库管员办出库，登记台账（完成后）",
+        "edges": "删除 S-0073→S-0074；新增 S-0073→S-0073-NEW、S-0073-NEW→S-0074（condition=完成后）"
+      }
+    }
+  ],
+  "notes": {
+    "scope_basis": "10:53:42 消息显式列出 S-0027、S-0050、S-0073 三处，并注明「均为计划专员办理出库步骤」。在 workflow-v44.json 中 name=「办理出库」的主流程步骤恰为这 3 个（S-0027/S-0050/S-0073），role 均为计划专员，因此本次范围即全部此类步骤，无同类遗漏；不扩展到其他场景的相似节点。",
+    "confirmed_fields": {
+      "name": "线上库管员办出库，登记台账（消息原文）",
+      "role": "库管员（线上）（消息原文；与库内既有库管员（线上）节点写法一致，如 S-0019、S-0102）",
+      "inputs": "《移库通知单》或者《领料通知单》，二者为备选关系（或），均由计划专员提供（消息原文「计划专员提供的」）",
+      "outputs": "库房台账、ERP出库单截图，两项为并存关系（且）（消息原文并列）",
+      "duration_days": "1 天（消息原文「周期：1天」）",
+      "approval_required": "false（王凡回答「直接下一步即可」，对应贺文慧「线上需要审批流吗？还是提交直接到下一步即可」）"
+    },
+    "unconfirmed_fields": [
+      {
+        "field": "department（部门）",
+        "status": "unknown",
+        "reason": "贺文慧 10:23:46 要求说明「执行这一步的岗位，部门是什么」，王凡 10:53:42 的答复只给了岗位「库管员（线上）」，未给部门；workflow-v44.json 的 steps 也无 department 键（22 个字段中无部门字段），故不填、不推断。"
+      },
+      {
+        "field": "form / 表单字段",
+        "status": "unknown",
+        "reason": "王凡 10:53:42 只说明输入是两种通知单，未说明是否需在平台新建表单及表单字段；10:21-10:35 的表单字段 AI 识别讨论属工具能力需求，非本节点字段定义。"
+      },
+      {
+        "field": "upload_status / upload_names",
+        "status": "inferred_pending",
+        "reason": "同类节点（S-0019、S-0102 等，role=库管员（线上））为 upload_status=必传附件、upload_names=库房台账；本次消息未明示上传状态与上传件名，故不写入 additions，仅作待确认候选。"
+      },
+      {
+        "field": "completion（完成判定）",
+        "status": "unknown",
+        "reason": "消息只给输出物，未说明任务完成以提交哪一件为准；同类节点 completion 为「提交库房台账」，属参考，不作已确认值。"
+      },
+      {
+        "field": "operation（操作正文逐字表述）",
+        "status": "derived",
+        "reason": "消息给的是节点名与要素，未给操作正文；additions 中未写 operation 全文，避免以归纳文字冒充原话。"
+      },
+      {
+        "field": "ERP 具体系统边界",
+        "status": "ambiguous_in_source",
+        "reason": "「ERP出库单截图」与库内既有表述混用【企业运营管理系统】和【ERP】（如 S-0019 operation 同时出现两者），本节点只按消息原文写 ERP出库单截图，不外推系统归属。"
+      }
+    ],
+    "preserved": [
+      "S-0027、S-0050、S-0073 自身属性不变：name=办理出库、role=计划专员、duration_days=2、upload_names=出库单、upload_status=必传附件",
+      "S-0028、S-0051、S-0074 名称/岗位/周期/上传件不变，仅其 previous 引用改为新增节点",
+      "其余节点（662 行中除新增 3 行外）与边（947 条中除 6 条替换外）不变",
+      "三处插入点均无 OA 关联子节点（S-0027/S-0050/S-0073 无 ::N 子节点，edges 中仅有主流程连线），故不新增 OA 定义，oa_definitions=17 不变"
+    ],
+    "not_in_scope": [
+      "S-0101、S-0149「下筛选/检验委托，办理出库」等含出库字样的其他节点：不属「计划专员办理出库」这一表述范围，未列入本条消息，不改",
+      "S-0019/S-0042/S-0065/S-0094「线上登记入库，线下通知入库」、S-0102/S-0150 等「线上登记出库，通知线下出库」：同类库管员（线上）节点，仅作命名/输出物参考，不作本次变更",
+      "平台工具能力需求（表单字段 AI 识别、岗位映射批量替换，10:15 10:22-10:47 讨论）：属另一议题，不在本方案"
+    ],
+    "open_questions": [
+      "新增节点的部门归属（库房/供应链中心？）需业务确认后才可在平台落岗位字段",
+      "「库房台账」是线上台账还是线下 Excel 台账（库内 S-0102 提到「线下登记到库房台账excel」），需确认后再定平台表单字段",
+      "是否需与后置的「验收入厂流程」节点联动（S-0028 next 有 S-0029/S-0030），本次不动"
+    ]
+  }
+}
