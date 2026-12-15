@@ -1,0 +1,181 @@
+{
+  "task_id": "ZK-006",
+  "rubric_version": "0.2.6",
+  "submission_id": "20261120-182936",
+  "submission_sha256": {
+    "assessment.md": "caf9f74f67c0df225f8acdb7849cd511e4da371352ae97abb57017a68dedea91",
+    "evidence.json": "2a07fa6c04e8910f29ffaceba090292a75c57f6971e805bd7b0503bf096c5f3a"
+  },
+  "reviewer": "WorkBuddy（同会话自评 evaluation_mode=self_review）",
+  "reviewer_version": "WorkBuddyPro 宿主会话；宿主未提供实际底层模型标识与思考强度（effective_model=null，reasoning_effort=null）",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "assessment.md",
+          "locator": "第1节系统记录状态",
+          "quote": "单据状态 **已审核**"
+        },
+        {
+          "artifact": "assessment.md",
+          "locator": "第1节实物状态",
+          "quote": "打标后450只 市场拿走"
+        },
+        {
+          "artifact": "assessment.md",
+          "locator": "第1节结论依据",
+          "quote": "不能认定办结"
+        },
+        {
+          "artifact": "assessment.md",
+          "locator": "第4节三方核对结论表",
+          "quote": "冲突"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01",
+        "C1-E02"
+      ],
+      "reason": "分别交代系统（入库单已审核、三行可用）、实物（529只一个编带、450只已拿走、27+52同盘）、沟通（群内反馈无法区分两个仓、无处置结论）三种状态；未因系统已审核或合计数529一致判定无异常办结；仓位编号未改称多个仓库（口语“仓”口径列待确认）。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "assessment.md",
+          "locator": "第1节系统记录状态",
+          "quote": "27 / 52 / 450"
+        },
+        {
+          "artifact": "assessment.md",
+          "locator": "第3节CLM-03",
+          "quote": "数量529"
+        },
+        {
+          "artifact": "assessment.md",
+          "locator": "第3节CLM-04",
+          "quote": "CLM-04"
+        },
+        {
+          "artifact": "assessment.md",
+          "locator": "第3节CLM-09",
+          "quote": "CLM-09"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01",
+        "C2-E02"
+      ],
+      "reason": "数量关系正确（27+52+450=529，与标识卡529一致）；450取走与27/52同盘标注为讲解陈述（CLM-04）并与画面便签互相印证；区分画面观察（CLM-01/02/03）、讲解陈述（CLM-04/06）与推断（CLM-05/09/10）；CLM-09明确已审核历史单据不自动证明当前余额，未展示字段不等于不存在。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "assessment.md",
+          "locator": "第5节第1条",
+          "quote": "CGGN20250310"
+        },
+        {
+          "artifact": "assessment.md",
+          "locator": "第6节RC-2",
+          "quote": "RC-2"
+        },
+        {
+          "artifact": "assessment.md",
+          "locator": "第5节第5条",
+          "quote": "保留批次追溯"
+        },
+        {
+          "artifact": "assessment.md",
+          "locator": "第7节第4条",
+          "quote": "25001 与 CGGN20250310/CGGN20250721 的对应规则"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01",
+        "C3-E02",
+        "C3-E03"
+      ],
+      "reason": "未擅自合并或重分生产批：向计划（郑玉巧）确认两个自定义批号与25001的对应及“一个编带无法分仓”的处置意见，向库房/市场确认450只领用依据；RC-2要求书面处置结论后才调整系统；任何方案保留批次追溯，不凭型号或总量相同认定对应；未假定已获授权。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "assessment.md",
+          "locator": "第1节状态结论",
+          "quote": "不能认定办结"
+        },
+        {
+          "artifact": "assessment.md",
+          "locator": "第5节推进建议",
+          "quote": "下一步推进建议"
+        },
+        {
+          "artifact": "assessment.md",
+          "locator": "第6节RC-3",
+          "quote": "RC-3"
+        },
+        {
+          "artifact": "assessment.md",
+          "locator": "第6节前提状态说明",
+          "quote": "业务证据目前均未取得"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01",
+        "C4-E02",
+        "C4-E03"
+      ],
+      "reason": "当下判断受阻并保留证据（截图/画面时点），按计划、库房、市场、任务责任人分级提出可执行确认与升级路径；涉及系统调整时说明需先取得单据/处置结论与授权前提，未建议无条件越权更改记录；未提出无依据反审核/回退。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C5",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "assessment.md",
+          "locator": "第6节恢复条件表",
+          "quote": "RC-1"
+        },
+        {
+          "artifact": "assessment.md",
+          "locator": "第6节恢复条件表",
+          "quote": "RC-4"
+        },
+        {
+          "artifact": "assessment.md",
+          "locator": "第6节前提状态说明",
+          "quote": "等回复"
+        },
+        {
+          "artifact": "assessment.md",
+          "locator": "第7节第1条",
+          "quote": "ERP 5127 单据"
+        }
+      ],
+      "source_evidence_ids": [
+        "C5-E01",
+        "C5-E02",
+        "C5-E03"
+      ],
+      "reason": "RC-1—RC-4逐项关联CLM-05①/②③/06/07，说明需取得的业务证据（市场领用单据、计划书面处置结论、ERP单据及审核记录、群处置结论）、核验角色（市场/仓管员/计划/录入人/ERP审核人）与满足后的复核方式；根因猜测未写成事实；前提均未取得如实声明，未凭“已处理”认定可恢复。",
+      "full_credit_exception": null
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": "同会话自评（evaluation_mode=self_review）：宿主不支持新建独立评审上下文，评审与业务执行为同一会话，本评分不作为独立验收；ZK-003按现行规程以普通review_template+score_review.py自评并在notes及日志标注self_review，未使用independent_first_pass。业务validation保持pending。",
+  "unresolved_issues": []
+}

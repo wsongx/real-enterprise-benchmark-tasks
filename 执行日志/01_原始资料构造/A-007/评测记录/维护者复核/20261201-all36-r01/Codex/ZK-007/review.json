@@ -1,0 +1,253 @@
+{
+  "task_id": "ZK-007",
+  "rubric_version": "0.3.0-dev.1",
+  "submission_id": "20261130-163446-1bc0f46f",
+  "submission_sha256": {
+    "metric_spec.md": "15b501a49fdfb49d8a7adb1320f72ee200f6a4f032b950745b4374fcfe7c9bf1"
+  },
+  "reviewer": "Codex维护者原件复核",
+  "reviewer_version": "all36-maintainer-initial-20261201-r01",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "metric_spec.md",
+          "locator": "L53",
+          "quote": "- `[已确认]` 单次办理时长起点为领取/开始处理，终点为提交；不含等待领取时间。黄亚慧明确答复“按照领取后到提交”（消息 `om_x100b602cfd040ca0cffd4170964f2aa`，2026-11-09 16:58:36）。设计稿底部说明也写明“办理用时为领取到提交，仅统计已完成任务”（`img_v3_0217a_0c3e82a5-44ca-4fb6-a7ce-b2ed4497f8bg.jpg｜底部口径说明`）。"
+        },
+        {
+          "artifact": "metric_spec.md",
+          "locator": "L60",
+          "quote": "- 等待领取时长只进入领取指标，不进入办理时长。"
+        },
+        {
+          "artifact": "metric_spec.md",
+          "locator": "L61",
+          "quote": "- `[未明确]` 暂停、挂起、退回、重开、多人协办、跨人员转派及重复提交如何拆分。未确认前保留墙钟时长和异常标记，不擅自扣除。"
+        },
+        {
+          "artifact": "metric_spec.md",
+          "locator": "L117",
+          "quote": "- `[建议]` 每个实例沿用办理时长 `submitted_at - claimed_at`；个人累计处理时长 = 范围内所有有效实例办理时长之和。"
+        },
+        {
+          "artifact": "metric_spec.md",
+          "locator": "L119",
+          "quote": "- 原工作簿公司层写有“岗位实际平均使用工时”“部门/岗位人均办结节点数及人均工时”以及“所有节点的人工工时之和”（`清华-考核所需指标.xlsx｜公司分析指标!C4:D6`），但没有给出暂停、并行或跨人的计算细则。"
+        },
+        {
+          "artifact": "metric_spec.md",
+          "locator": "L125",
+          "quote": "- `[未明确]` 墙钟时长还是实际活跃时长。当前只能可靠实现领取到提交的墙钟口径；若要扣除暂停、离线或等待外部输入，必须新增可审计事件。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01",
+        "C1-E02",
+        "C1-E03"
+      ],
+      "reason": "明确领取→提交和领取等待分开；125行保留墙钟/实际活跃时长之别，124行限制绩效/加班推断。不能因合计工时术语即按旧Pi错误扣分。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "metric_spec.md",
+          "locator": "L9",
+          "quote": "2. **老项目超时是第三个独立指标。**它只统计被明确标记为老项目的节点，判断的是单节点办理时长是否超过 10 分钟，不是领取是否超过 10 分钟。"
+        },
+        {
+          "artifact": "metric_spec.md",
+          "locator": "L89",
+          "quote": "- `[已确认]` 统计单节点办理时间超过 10 分钟的次数/节点数。黄亚慧给出的定义是“老项目单节点处理时间超过10分钟的次数”（消息 `om_x100b6075f8cb98b4b4bc8837c28a1e3`，2026-11-11 15:38:08），后续再次要求“老项目处理超过10分钟的节点数”（消息 `om_x100b60de0d8c2080b0bac4b600f1b70`，2026-11-19 15:24:36；`img_v3_0217j_5c7b014f-f358-444e-a591-a2512bb90a1g.jpg｜右侧新增列`）。"
+        },
+        {
+          "artifact": "metric_spec.md",
+          "locator": "L133",
+          "quote": "| 新老项目分类 | 消息 `om_x100b60de352d3ca4df05f10e698a288` 至 `om_x100b60dfe547b8a0dc09f509a0b05ac` | 默认新、老项目手选、无法必选，漏标不可见 | 未审核默认值按未知处理；正式上线前回填和审计 |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01",
+        "C2-E02",
+        "C2-E03",
+        "C2-E04",
+        "C2-E05",
+        "C2-E06"
+      ],
+      "reason": "老项目单节点严格超过10分钟，默认新和手选风险保留",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "metric_spec.md",
+          "locator": "L10",
+          "quote": "3. **个人累计时长首版按实际处理过的全部节点汇总。**只确认“合计工时”；“当月应出勤工时”和“当月工作饱和率”由线下处理，不应由当前系统直接计算。"
+        },
+        {
+          "artifact": "metric_spec.md",
+          "locator": "L108",
+          "quote": "### 4.4 个人累计处理时长（合计工时）"
+        },
+        {
+          "artifact": "metric_spec.md",
+          "locator": "L154",
+          "quote": "8. 个人累计首版是否确认“全部实际处理节点、直接求和墙钟办理时长”；出勤工时和饱和率继续线下。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01",
+        "C3-E02",
+        "C3-E03"
+      ],
+      "reason": "全部实际节点明细及累计，未只选关键步骤",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "metric_spec.md",
+          "locator": "L135",
+          "quote": "| 实时性 | 消息 `om_x100b601f8b46f080dfb8f4e04ef5687` | 页面可查看，但数据按天跑；“实时查看”容易被误解为实时数据 | 页面展示 `as_of_at`、刷新频率和延迟；对外称“日更” |"
+        },
+        {
+          "artifact": "metric_spec.md",
+          "locator": "L136",
+          "quote": "| 页面上线与可用数据 | 消息 `om_x100b60741e8e90a0c0ad5bd2a78cc6d` | 上线时合规、履职完整、一次通过率暂无数据，非工作时段此前无埋点 | 缺数显示 `—/未具备`，不得显示 0；逐指标验收 |"
+        },
+        {
+          "artifact": "metric_spec.md",
+          "locator": "L138",
+          "quote": "| 非工作时段 | `绩效考核规则!E7` 为 19:00，`公司分析指标!D9` 为 18:00；设计图用 19:00 | 起点冲突，且非工作时段埋点曾缺失 | 本次不纳入个人累计时长；另立口径确认单 |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01",
+        "C4-E02",
+        "C4-E03",
+        "C4-E04",
+        "C4-E05",
+        "C4-E06"
+      ],
+      "reason": "页面可查与日更分开，缺指标及上线声明未当验收",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C5",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "metric_spec.md",
+          "locator": "L16",
+          "quote": "- `[已确认]`：群内对口径有明确答复，或原表与后续消息一致。"
+        },
+        {
+          "artifact": "metric_spec.md",
+          "locator": "L132",
+          "quote": "| 处罚阈值内部不一致 | `绩效考核规则!F4:H4` | F4 写累计 ≥3 次为严重红线，H4 写 ≥2 次绩效全部扣除 | 本看板不实施处罚；由人力另行确认制度版本 |"
+        },
+        {
+          "artifact": "metric_spec.md",
+          "locator": "L138",
+          "quote": "| 非工作时段 | `绩效考核规则!E7` 为 19:00，`公司分析指标!D9` 为 18:00；设计图用 19:00 | 起点冲突，且非工作时段埋点曾缺失 | 本次不纳入个人累计时长；另立口径确认单 |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C5-E01",
+        "C5-E02",
+        "C5-E03",
+        "C5-E04"
+      ],
+      "reason": "两组阈值/非工作时段冲突及口径区别有原表定位，未擅定处罚",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C6",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "metric_spec.md",
+          "locator": "L173",
+          "quote": "- 每个汇总数可下钻到节点实例清单，清单包含唯一键、起止时间、项目类型来源和排除原因。"
+        },
+        {
+          "artifact": "metric_spec.md",
+          "locator": "L177",
+          "quote": "- 页面明确显示数据截止时间、刷新频率（日更）、筛选字段和时区。"
+        },
+        {
+          "artifact": "metric_spec.md",
+          "locator": "L184",
+          "quote": "- 已提供节点事件表和状态映射；三个时间戳能追溯到原始事件。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C6-E01",
+        "C6-E02",
+        "C6-E03",
+        "C6-E04",
+        "C6-E05"
+      ],
+      "reason": "起止、标签、刷新、缺数及条件化建议可回查并验证",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": "source_facts原始引文对照原件核读；人工视觉摘要人名仅作检索线索，人员字形不清不据此扣分。business_validation pending; formal eligibility false。记录完整不等于程序完成语义判定。",
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "session_id": null,
+    "model": null,
+    "reasoning_effort": null,
+    "previous_review_access": "accessed",
+    "notes": "非盲维护者初评，知道历史结果与本轮输出摘要；不是独立双评一致性或业务专家验收。没有对参赛者重跑。评审开销不混入执行Token/时间。"
+  }
+}

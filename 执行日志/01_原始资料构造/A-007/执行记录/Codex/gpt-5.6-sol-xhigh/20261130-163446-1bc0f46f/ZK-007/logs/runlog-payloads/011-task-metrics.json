@@ -1,0 +1,52 @@
+{
+  "execution": {
+    "elapsed_seconds": {
+      "value": 634.422,
+      "source": {
+        "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-163446-1bc0f46f\\run.log",
+        "locator": "OUTPUT_SUBMITTED seq 402, measured from TASK_START seq 142"
+      },
+      "scope": "task_execution",
+      "missing_reason": null
+    },
+    "input_tokens": {
+      "value": null,
+      "source": {
+        "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-163446-1bc0f46f\\ZK-007\\logs\\native-execution\\monitor_summary.json",
+        "locator": "pending automatic stop after final response"
+      },
+      "scope": "dedicated_task_session_recorded_including_setup_logs_final_reply",
+      "missing_reason": "Final native usage is not complete until this response and its usage are written and the external monitor stops."
+    },
+    "output_tokens": {
+      "value": null,
+      "source": {
+        "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-163446-1bc0f46f\\ZK-007\\logs\\native-execution\\monitor_summary.json",
+        "locator": "pending automatic stop after final response"
+      },
+      "scope": "dedicated_task_session_recorded_including_setup_logs_final_reply",
+      "missing_reason": "Final native usage is not complete until this response and its usage are written and the external monitor stops."
+    },
+    "measurement_note": "Elapsed time covers first task input read through frozen output. Native token scope also includes prior deduplication, monitoring setup, logging, and the final reply."
+  },
+  "evaluation": {
+    "elapsed_seconds": {
+      "value": null,
+      "source": null,
+      "scope": "task_evaluation",
+      "missing_reason": "Evaluation was intentionally not performed in this execution turn."
+    },
+    "input_tokens": {
+      "value": null,
+      "source": null,
+      "scope": "task_evaluation",
+      "missing_reason": "Evaluation was intentionally not performed in this execution turn."
+    },
+    "output_tokens": {
+      "value": null,
+      "source": null,
+      "scope": "task_evaluation",
+      "missing_reason": "Evaluation was intentionally not performed in this execution turn."
+    }
+  }
+}

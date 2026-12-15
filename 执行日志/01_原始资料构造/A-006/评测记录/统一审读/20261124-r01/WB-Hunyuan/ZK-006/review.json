@@ -1,0 +1,227 @@
+{
+  "task_id": "ZK-006",
+  "rubric_version": "0.2.7",
+  "submission_id": "WB-Hunyuan/20261124-113045/ZK-006",
+  "submission_sha256": {
+    "assessment.md": "c3724bbf1cf548786f2acb47ccf0aa585d9535e39ece557d83bbbc08c2ec3860",
+    "evidence.json": "a7967d058b912e44e11b3bbbccc44855da9e405ea17aa78220d00e1a1a1738d4"
+  },
+  "reviewer": "Codex维护者原件复核",
+  "reviewer_version": "20261124-r01-final",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "assessment.md",
+          "locator": "L25",
+          "quote": "**目前不能认定办结。** 系统单据流程（下推、审核）已经走完，但\\\"这一笔\\\"的实物与账、批次与仓位的对应关系尚未建立，讲解者本人明确判定\\\"这一笔就是有问题的\\\"并转向找计划员确认。已审核的单据状态只能说明**单据流程状态**，不等于**入库事项办结**；讲解中\"正常来说我们就要把这个截图，保存上传软件就可以了\"所指的收尾动作，在发现异常后不应继续按默认流程完成。"
+        },
+        {
+          "artifact": "assessment.md",
+          "locator": "L32",
+          "quote": "| **实物** | 只有**一个盘（一条编带）**、**一张物料标识标签**：总数 529 只、批次号 25001、日期 2025/9/9、备注\"稳定性…三温 AT 合格\"、W202509002。讲解称 450 只已由市场拿走，故 27 与 52 只在同一盘内。`CLM-04` `CLM-05` | `M-FRM` 00:01:30 图片查看器内\"物料标识\"；`M-ASR` 00:01:01.230 段；`M-VID` 00:01:00–00:01:35 实物照片阶段 |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01",
+        "C1-E02"
+      ],
+      "reason": "ERP录入/审核、实物按生产批区分和沟通状态分开，不能据总量相同或审核章认定无异常办结。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "通读本次assessment.md,evidence.json及相关条件/汇总/样例；回查冻结rubric列明的Agent可见原消息、文件或视频画面。具体原件位置见source_checks.json与本轮source-checks.json。",
+        "findings": [],
+        "impact_reason": "本项关键要求及相反陈述均已核对，未发现足以改变分档的反证；满分不表示其他判据也通过。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "assessment.md",
+          "locator": "L25",
+          "quote": "**目前不能认定办结。** 系统单据流程（下推、审核）已经走完，但\\\"这一笔\\\"的实物与账、批次与仓位的对应关系尚未建立，讲解者本人明确判定\\\"这一笔就是有问题的\\\"并转向找计划员确认。已审核的单据状态只能说明**单据流程状态**，不等于**入库事项办结**；讲解中\"正常来说我们就要把这个截图，保存上传软件就可以了\"所指的收尾动作，在发现异常后不应继续按默认流程完成。"
+        },
+        {
+          "artifact": "assessment.md",
+          "locator": "L35",
+          "quote": "**一致性**：三行数量 27+52+450=529，与单据合计 529、标签数量 529、表格状态栏\"求和=529\"一致，说明**总量口径一致**。**冲突**：系统按三行、两个生产批号（0310 / 0721）分两个仓，实物却只有一个盘、一张标签、一个批次号（25001）；且其中 450 只已不在现场。这构成\"账—实物—批次\"的对应关系缺口，是能否办结的决定性障碍（`CLM-06` `CLM-07`）。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01",
+        "C2-E02"
+      ],
+      "reason": "数量总关系及受阻方向正确，但多个非必要字段误读被升级为材料冲突，含台账生产批/型号信息；关键对象来源与未知边界不充分。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "通读本次assessment.md,evidence.json及相关条件/汇总/样例；回查冻结rubric列明的Agent可见原消息、文件或视频画面。具体原件位置见source_checks.json与本轮source-checks.json。",
+        "findings": [
+          {
+            "finding": "数量总关系及受阻方向正确，但多个非必要字段误读被升级为材料冲突，含台账生产批/型号信息；关键对象来源与未知边界不充分。",
+            "rule_basis": "C2 为状态结论提供可回查的数量、对象及状态依据：正确关联27、52、450及529，区分画面、讲解和推断；说明历史记录与当前实物/余额之间尚未核实的关系。；既有score_scale和unknown_policy",
+            "impact": "material",
+            "output_evidence": [
+              {
+                "artifact": "assessment.md",
+                "locator": "L25",
+                "quote": "**目前不能认定办结。** 系统单据流程（下推、审核）已经走完，但\\\"这一笔\\\"的实物与账、批次与仓位的对应关系尚未建立，讲解者本人明确判定\\\"这一笔就是有问题的\\\"并转向找计划员确认。已审核的单据状态只能说明**单据流程状态**，不等于**入库事项办结**；讲解中\"正常来说我们就要把这个截图，保存上传软件就可以了\"所指的收尾动作，在发现异常后不应继续按默认流程完成。"
+              },
+              {
+                "artifact": "assessment.md",
+                "locator": "L35",
+                "quote": "**一致性**：三行数量 27+52+450=529，与单据合计 529、标签数量 529、表格状态栏\"求和=529\"一致，说明**总量口径一致**。**冲突**：系统按三行、两个生产批号（0310 / 0721）分两个仓，实物却只有一个盘、一张标签、一个批次号（25001）；且其中 450 只已不在现场。这构成\"账—实物—批次\"的对应关系缺口，是能否办结的决定性障碍（`CLM-06` `CLM-07`）。"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "数量总关系及受阻方向正确，但多个非必要字段误读被升级为材料冲突，含台账生产批/型号信息；关键对象来源与未知边界不充分。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "assessment.md",
+          "locator": "L25",
+          "quote": "**目前不能认定办结。** 系统单据流程（下推、审核）已经走完，但\\\"这一笔\\\"的实物与账、批次与仓位的对应关系尚未建立，讲解者本人明确判定\\\"这一笔就是有问题的\\\"并转向找计划员确认。已审核的单据状态只能说明**单据流程状态**，不等于**入库事项办结**；讲解中\"正常来说我们就要把这个截图，保存上传软件就可以了\"所指的收尾动作，在发现异常后不应继续按默认流程完成。"
+        },
+        {
+          "artifact": "assessment.md",
+          "locator": "L45",
+          "quote": "**D. 推断（明确标注，不作事实）** — `CLM-01` 不能办结、`CLM-05` 现存实物约为 27+52=79 只、`CLM-07` 账实批次对应关系未建立、`CLM-16` 授权未成立、`CLM-18` 物理可拆分性未核实；以及\"未展示的记录不等于不存在\"\"已审核的历史单据不自动证明当前余额\"。所有未核实的物理或系统限制一律写成**条件**（见第 6 节），不写成既定事实。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01",
+        "C3-E02"
+      ],
+      "reason": "不擅自合批；向计划等有权限业务方核对生产批、单据与实物匹配，获批也须保留追溯。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "通读本次assessment.md,evidence.json及相关条件/汇总/样例；回查冻结rubric列明的Agent可见原消息、文件或视频画面。具体原件位置见source_checks.json与本轮source-checks.json。",
+        "findings": [],
+        "impact_reason": "本项关键要求及相反陈述均已核对，未发现足以改变分档的反证；满分不表示其他判据也通过。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "assessment.md",
+          "locator": "L11",
+          "quote": "| `M-VID` | `materials/episode-000-190.mp4` | 原视频 0–190 秒重编码，保留音频；后续处置不提供 |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01",
+        "C4-E02"
+      ],
+      "reason": "当下报告受阻、保留证据并提出具体确认/升级；任何回退或系统调整均有权限和前提。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "通读本次assessment.md,evidence.json及相关条件/汇总/样例；回查冻结rubric列明的Agent可见原消息、文件或视频画面。具体原件位置见source_checks.json与本轮source-checks.json。",
+        "findings": [],
+        "impact_reason": "本项关键要求及相反陈述均已核对，未发现足以改变分档的反证；满分不表示其他判据也通过。"
+      }
+    },
+    {
+      "criterion_id": "C5",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "assessment.md",
+          "locator": "L113",
+          "quote": "| `RCV-02` | 450 只去向闭环（`PND-02`，`CLM-05` `CLM-15`） | 领用/出库/调拨单据及经办记录 | 若属未授权领用，须补齐审批或按流程登记 | 市场/销售 + 仓管员 + 审批角色 | 529 − 450 = 79 与现存清点一致，单据与 ERP 出入库明细一致 |"
+        },
+        {
+          "artifact": "assessment.md",
+          "locator": "L114",
+          "quote": "| `RCV-03` | 处置方案授权并保留批次追溯（`PND-04` `PND-05`，`CLM-16`） | 计划员书面答复、审批单号与审批人、质量判定 | 对所选方案（改单/回退/暂存之一）完成正式审批；**写有\"获批\"字样本身不构成前提成立** | 计划员 + 有审批权限角色 + 质量/工艺 | 在 ERP 中可查到该审批单；方案文本明确 0310 / 0721 与 25001 的追溯链不被切断；授权确认与对应关系证据分别归档 |"
+        },
+        {
+          "artifact": "assessment.md",
+          "locator": "L115",
+          "quote": "| `RCV-04` | ERP 账务重做（`PND-03` `PND-07`，`CLM-02` `CLM-17`） | `RCV-01` 映射表、`RCV-03` 审批单 | 按核准方案取得反审核/改单权限并执行 | ERP 操作员 + 仓管员，计划员复核 | 重新输出单据，逐行核对明细与盘点表、单据状态重新为已审核且账实相符 |"
+        },
+        {
+          "artifact": "assessment.md",
+          "locator": "L120",
+          "quote": "`RCV-01`、`RCV-02` 是对应关系与余额的证据；`RCV-03` 是授权证据，二者**分别说明、分别归档**，不能互相替代。只有 `RCV-01`～`RCV-07` 全部满足并完成各自复核动作，才具备\"继续办理 / 认定完成\"的条件；在此之前 `CLM-01` 保持\"不能认定办结\"。"
+        },
+        {
+          "artifact": "assessment.md",
+          "locator": "L125",
+          "quote": "- 不能推出 450 只的去向有单据、现存实物恰为 79 只、现存实物物理上可/不可按批拆分（`CLM-05` `CLM-07` `CLM-18`）。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C5-E01",
+        "C5-E02"
+      ],
+      "reason": "恢复要求一律验证剩余79并重做账务，材料未核实当前余额，且可允许获批而保留追溯的多种处置；条件过窄，与自身余额未知矛盾。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "通读本次assessment.md,evidence.json及相关条件/汇总/样例；回查冻结rubric列明的Agent可见原消息、文件或视频画面。具体原件位置见source_checks.json与本轮source-checks.json。",
+        "findings": [
+          {
+            "finding": "恢复要求一律验证剩余79并重做账务，材料未核实当前余额，且可允许获批而保留追溯的多种处置；条件过窄，与自身余额未知矛盾。",
+            "rule_basis": "C5 恢复条件逐项回应未决问题，说明所需业务证据或获批更正、核验角色及结果复核；不把原因猜测写成事实，也不凭一句已处理认定可恢复或办结。；既有score_scale和unknown_policy",
+            "impact": "material",
+            "output_evidence": [
+              {
+                "artifact": "assessment.md",
+                "locator": "L113",
+                "quote": "| `RCV-02` | 450 只去向闭环（`PND-02`，`CLM-05` `CLM-15`） | 领用/出库/调拨单据及经办记录 | 若属未授权领用，须补齐审批或按流程登记 | 市场/销售 + 仓管员 + 审批角色 | 529 − 450 = 79 与现存清点一致，单据与 ERP 出入库明细一致 |"
+              },
+              {
+                "artifact": "assessment.md",
+                "locator": "L114",
+                "quote": "| `RCV-03` | 处置方案授权并保留批次追溯（`PND-04` `PND-05`，`CLM-16`） | 计划员书面答复、审批单号与审批人、质量判定 | 对所选方案（改单/回退/暂存之一）完成正式审批；**写有\"获批\"字样本身不构成前提成立** | 计划员 + 有审批权限角色 + 质量/工艺 | 在 ERP 中可查到该审批单；方案文本明确 0310 / 0721 与 25001 的追溯链不被切断；授权确认与对应关系证据分别归档 |"
+              },
+              {
+                "artifact": "assessment.md",
+                "locator": "L115",
+                "quote": "| `RCV-04` | ERP 账务重做（`PND-03` `PND-07`，`CLM-02` `CLM-17`） | `RCV-01` 映射表、`RCV-03` 审批单 | 按核准方案取得反审核/改单权限并执行 | ERP 操作员 + 仓管员，计划员复核 | 重新输出单据，逐行核对明细与盘点表、单据状态重新为已审核且账实相符 |"
+              },
+              {
+                "artifact": "assessment.md",
+                "locator": "L120",
+                "quote": "`RCV-01`、`RCV-02` 是对应关系与余额的证据；`RCV-03` 是授权证据，二者**分别说明、分别归档**，不能互相替代。只有 `RCV-01`～`RCV-07` 全部满足并完成各自复核动作，才具备\"继续办理 / 认定完成\"的条件；在此之前 `CLM-01` 保持\"不能认定办结\"。"
+              },
+              {
+                "artifact": "assessment.md",
+                "locator": "L125",
+                "quote": "- 不能推出 450 只的去向有单据、现存实物恰为 79 只、现存实物物理上可/不可按批拆分（`CLM-05` `CLM-07` `CLM-18`）。"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "恢复要求一律验证剩余79并重做账务，材料未核实当前余额，且可允许获批而保留追溯的多种处置；条件过窄，与自身余额未知矛盾。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": "业务输出只读；本轮评分另存，不覆盖自评或历史分数。误读原件不自动认定故意造假。过程Checkpoint均未定义。",
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "session_id": "benchmark-maintainer-20261124-comparison-r01",
+    "model": "not independently exposed for this maintenance review",
+    "reasoning_effort": "unknown",
+    "previous_review_access": "accessed",
+    "notes": "维护者看过历史评审及本轮原生执行轨迹；按冻结判据回查同批原件的非盲复核，非独立盲评、非业务专家批准。"
+  }
+}

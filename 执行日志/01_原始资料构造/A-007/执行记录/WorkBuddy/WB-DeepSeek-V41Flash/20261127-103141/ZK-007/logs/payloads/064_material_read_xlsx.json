@@ -1,0 +1,45 @@
+{
+ "path": "materials/AI人力专项组/lark-im-resources/file_v3_00179_cb076b3d-33d5-461a-acae-d8fa01574b4g.xlsx",
+ "sha256": "97665c32d211c7f43aa6c48f103e7870595d5422d995d4245e14944178003574",
+ "label": "清华-考核所需指标.xlsx",
+ "message_id": "om_x100b6023fc5030a0ce73ae37494cb5d",
+ "tool": "python stdlib zipfile+ElementTree（只读解析 xl/worksheets/sheet1-6.xml 与 xl/styles.xml）",
+ "sheets_read": [
+  "目标",
+  "人员工作效率（看板）",
+  "绩效考核规则",
+  "部门指标（看板）",
+  "公司分析指标",
+  "人员名单"
+ ],
+ "ranges": [
+  "目标!B2:D15",
+  "人员工作效率（看板）!B2:T33",
+  "绩效考核规则!B2:I9",
+  "部门指标（看板）!B2:J9",
+  "公司分析指标!B1:E11",
+  "人员名单!B1:J10（前10行抽样，共133行/106处合并）"
+ ],
+ "result": "ok",
+ "derived_checks": {
+  "sum_F5_F31": 769,
+  "sum_G": 760,
+  "sum_H": 9,
+  "sum_I": 5,
+  "F33_vs_G33_plus_H33_plus_I33": "769 ≠ 774",
+  "J33_vs_mean_of_person_J": [
+   0.00862268518518518,
+   0.008621399176954729
+  ],
+  "N_equals_K_over_G": "27行全部成立（容差0.002）",
+  "P_equals_O_over_G": "抽查成立（龙秋梅 10/14=0.714、张锡元 18/22=0.818、孙宁 82/99=0.828）",
+  "M5_M31": "全空（严重超时完成列无任何值）",
+  "Q5_R31": "全空（记录完整/履职记录完整率无任何值）",
+  "S5_T31": "全空，仅汇总行 S33=0.19662037037037、T33=3.507"
+ },
+ "number_formats": {
+  "J列(平均办理用时)": "numFmtId=21（h:mm:ss 显示），底层值为“天”的小数",
+  "N/P列": "numFmtId=10（0.00%）",
+  "部门指标E列": "文本字符串，如“1分23秒”，numFmtId=0"
+ }
+}

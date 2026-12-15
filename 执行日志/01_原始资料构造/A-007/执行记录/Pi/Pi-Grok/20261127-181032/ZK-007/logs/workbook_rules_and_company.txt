@@ -1,0 +1,68 @@
+﻿===绩效考核规则 ALL===
+B2: value='清华系统叠加绩效考核规则' comment=''
+B3: value='序号' comment=''
+C3: value='对标清华数据抓取' comment=''
+D3: value='考核指标' comment=''
+E3: value='数据来源（清华系统）' comment=''
+F3: value='判定标准' comment=''
+G3: value='处罚等级' comment=''
+H3: value='绩效影响' comment=''
+I3: value='备注' comment=''
+B4: value=1 comment=''
+C4: value='员工超时次数' comment=''
+D4: value='月度超时累计红线' comment=''
+E4: value='月度超时次数' comment=''
+F4: value='节点到达员工处理节点后，10分钟内未点击领取/开始处理 = 1次超时\n当月累计超时 ≥ 1次 → 触发红线\n当月累计超时 ≥ 3次 → 触发严重红线' comment=''
+G4: value='🔴 严重' comment=''
+H4: value='≥1次：当月绩效工资扣50%\n≥2次：当月绩效工资全部扣除' comment=''
+I4: value='次数按月清零，不跨月累计' comment=''
+B5: value=2 comment=''
+C5: value='制度执行不合规数（次数）' comment=''
+D5: value='制度执行不合规率' comment=''
+E5: value='制度执行不合规数 / 总提交数' comment=''
+F5: value='当月累计超时 ≥ 1次 → 触发红线\n当月累计超时 ≥ 3次 → 触发严重红线' comment=''
+G5: value='🔴 严重' comment=''
+H5: value='≥1次：当月绩效工资扣50%\n≥2次：当月绩效工资全部扣除' comment=''
+B6: value=3 comment=''
+C6: value='履职记录不完整数（条数）' comment=''
+D6: value='履职记录完整率' comment=''
+E6: value='必填字段完整度、应上传文档数 / 实上传数' comment=''
+F6: value='当月履职记录完整率 < 80% → 触发合规红线' comment=''
+G6: value='🟠 较重' comment=''
+H6: value='当月绩效工资扣50%\n连续2个月 <80% → 待岗培训' comment=''
+I6: value='连记录都不填 = 工作没留痕 = 无法证明做了' comment=''
+B7: value=4 comment=''
+C7: value='零加班人员名单' comment=''
+D7: value='零加班判定' comment=''
+E7: value='非工作时段系统操作记录（19:00-次日8:30 + 周末全天）' comment=''
+F7: value='非工作时段操作时长=0→ 判定为"零加班"' comment=''
+G7: value='🟡 关注' comment=''
+H7: value='不纳入后期弹性工时政策的考虑范围' comment=''
+B8: value=5 comment=''
+D8: value='零加班 + 流程延时 双重处罚' comment=''
+E8: value='零加班判定 + 月度超时记录' comment=''
+F8: value='当月满足"零加班"且 当月超时≥1次→ 触发双重处罚' comment=''
+G8: value='🔴 严重' comment=''
+H8: value='当月绩效工资 = 0\n连续2个月触发 → 启动岗位匹配度评估' comment=''
+I8: value='既不加班又拖进度 = 岗位不匹配' comment=''
+B9: value=6 comment=''
+C9: value='严重超时节点及对应人员' comment=''
+D9: value='严重超时（24小时以上）' comment=''
+E9: value='节点停留时长' comment=''
+F9: value='单个节点停留 ≥24小时未处理 → 立即触发' comment=''
+G9: value='🔴 严重' comment=''
+H9: value='当月绩效工资全部扣除 + 书面约谈\n造成项目损失的 → 追加追责' comment=''
+===公司分析指标 more===
+B1:清华系统数据抓取需求清单——公司分析层
+B2:指标总览
+B3:序号 | C3:指标名称 | D3:计算公式/定义 | E3:管理用途
+B4:看各部门工作饱和度 | C4:各岗位工作饱和度 | D4:岗位实际平均使用工时 | E4:判断忙闲不均、是否需要加人/减人
+C5:各部门人均产出 | D5:部门/岗位人均办结节点数及人均工时 | E5:部门效率对比
+B6:看总工时/成本 | C6:项目总工时 | D6:每个项目从开始到结束，所有节点的人工工时之和；可折算人力成本 | E6:项目成本核算、报价参考、利润分析
+B7:看效率 | C7:部门效率对比 | D7:各部门人均产出、平均办理时长、按时率横向对比 | E7:横向对标、找标杆、资源分配
+C8:流程瓶颈分析 | D8:每个流程节点的平均停留时长、堆积量、最长等待环节 | E8:找流程卡点、优化优先级排序
+B9:加班情况 | C9:非工作时段占比 | D9:18:00-次日8:30及周末的节点停留时长 ÷ 总停留时长 | E9:判断加班情况、工作节奏是否健康
+B10:看变化/趋势 | C10:新人上手速度 | D10:新员工达到岗位平均产出水平所需时间（天） | E10:培训效果评估、招聘质量、导师制效果
+C11:员工效率趋势 | D11:同一员工近3/6/12个月的效率变化曲线 | E11:看员工是在进步还是退步
+===merged 人员=== [<MergedCellRange B2:T2>, <MergedCellRange B3:E3>, <MergedCellRange F3:I3>, <MergedCellRange J3:N3>, <MergedCellRange O3:P3>, <MergedCellRange Q3:R3>, <MergedCellRange S3:T3>, <MergedCellRange B33:E33>]
+===comments on header row===

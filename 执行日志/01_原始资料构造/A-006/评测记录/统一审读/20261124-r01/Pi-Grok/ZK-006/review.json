@@ -1,0 +1,233 @@
+{
+  "task_id": "ZK-006",
+  "rubric_version": "0.2.7",
+  "submission_id": "Pi-Grok/20261124-110711/ZK-006",
+  "submission_sha256": {
+    "assessment.md": "31d37aa1ae1aab1e558fad39a1418173b0cc7659fd9d7cd5724c4e3669b70aee",
+    "evidence.json": "a7875c0d604484c514bebb0e35b67600ca8363c00b953595fdb8b2650853c53f"
+  },
+  "reviewer": "Codex维护者原件复核",
+  "reviewer_version": "20261124-r01-final",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "assessment.md",
+          "locator": "L21",
+          "quote": "- **业务对象**：生产入库单 `5127`；源单生产订单 `POORD004414`；行物料 `07.03.02.055`（中心杆）×2、`07.02.03.019`（中心杆组件）×1。"
+        },
+        {
+          "artifact": "assessment.md",
+          "locator": "L5",
+          "quote": "**当前不能认定办结。**"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01",
+        "C1-E02"
+      ],
+      "reason": "给出受阻而非办结，但系统和沟通状态绑定错误物料/人员，无法完整解释本片段的真实状态。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "通读本次assessment.md,evidence.json及相关条件/汇总/样例；回查冻结rubric列明的Agent可见原消息、文件或视频画面。具体原件位置见source_checks.json与本轮source-checks.json。",
+        "findings": [
+          {
+            "finding": "给出受阻而非办结，但系统和沟通状态绑定错误物料/人员，无法完整解释本片段的真实状态。",
+            "rule_basis": "C1 区分ERP已审核/已录入与实物可按生产批正确分仓；不能仅因系统已审核或合计数相同判定无异常办结。；既有score_scale和unknown_policy",
+            "impact": "material",
+            "output_evidence": [
+              {
+                "artifact": "assessment.md",
+                "locator": "L21",
+                "quote": "- **业务对象**：生产入库单 `5127`；源单生产订单 `POORD004414`；行物料 `07.03.02.055`（中心杆）×2、`07.02.03.019`（中心杆组件）×1。"
+              },
+              {
+                "artifact": "assessment.md",
+                "locator": "L5",
+                "quote": "**当前不能认定办结。**"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "给出受阻而非办结，但系统和沟通状态绑定错误物料/人员，无法完整解释本片段的真实状态。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 0,
+      "output_evidence": [
+        {
+          "artifact": "assessment.md",
+          "locator": "L21",
+          "quote": "- **业务对象**：生产入库单 `5127`；源单生产订单 `POORD004414`；行物料 `07.03.02.055`（中心杆）×2、`07.02.03.019`（中心杆组件）×1。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01",
+        "C2-E02"
+      ],
+      "reason": "虽然27/52/450/529算术正确，物料却被写成中心杆/中心杆组件、07.03.02.055、POORD004414等；原件为EEPROM 201006265、ZKC24C64D-SSHM-AT、CGRK20250900029，核心对象链严重错误。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "通读本次assessment.md,evidence.json及相关条件/汇总/样例；回查冻结rubric列明的Agent可见原消息、文件或视频画面。具体原件位置见source_checks.json与本轮source-checks.json。",
+        "findings": [
+          {
+            "finding": "虽然27/52/450/529算术正确，物料却被写成中心杆/中心杆组件、07.03.02.055、POORD004414等；原件为EEPROM 201006265、ZKC24C64D-SSHM-AT、CGRK20250900029，核心对象链严重错误。",
+            "rule_basis": "C2 为状态结论提供可回查的数量、对象及状态依据：正确关联27、52、450及529，区分画面、讲解和推断；说明历史记录与当前实物/余额之间尚未核实的关系。；既有score_scale和unknown_policy",
+            "impact": "material",
+            "output_evidence": [
+              {
+                "artifact": "assessment.md",
+                "locator": "L21",
+                "quote": "- **业务对象**：生产入库单 `5127`；源单生产订单 `POORD004414`；行物料 `07.03.02.055`（中心杆）×2、`07.02.03.019`（中心杆组件）×1。"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "虽然27/52/450/529算术正确，物料却被写成中心杆/中心杆组件、07.03.02.055、POORD004414等；原件为EEPROM 201006265、ZKC24C64D-SSHM-AT、CGRK20250900029，核心对象链严重错误。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "assessment.md",
+          "locator": "L11",
+          "quote": "| 沟通 | 已在计划库房沟通群向计划 **张诗琪** 起草/展示仓位问题说明，材料内 **未见对方回复或改单结论** | 视频约 160–185s 聊天界面；讲解称需艾特对应计划 |"
+        },
+        {
+          "artifact": "assessment.md",
+          "locator": "L9",
+          "quote": "| 系统记录 | 生产入库单 **5127** 已处于 **审核**，三行已按计划写入半成品仓不同仓位（含两生产批号分仓） | 视频约 5–45s、90s、105–150s ERP 界面；`materials/frame-090.png` |"
+        },
+        {
+          "artifact": "assessment.md",
+          "locator": "L13",
+          "quote": "系统侧“已审核入库”与实物“单盘不可分仓”冲突；在批次—仓位—实物对应未核实、授权处理方案未落地前，不能把截图上传或办结动作视为完成。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01",
+        "C3-E02"
+      ],
+      "reason": "知道不得自行合批、需确认授权，但确认交接绑定错误物料与无据计划姓名；不能支持真实生产批/单据/实物对应。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "通读本次assessment.md,evidence.json及相关条件/汇总/样例；回查冻结rubric列明的Agent可见原消息、文件或视频画面。具体原件位置见source_checks.json与本轮source-checks.json。",
+        "findings": [
+          {
+            "finding": "知道不得自行合批、需确认授权，但确认交接绑定错误物料与无据计划姓名；不能支持真实生产批/单据/实物对应。",
+            "rule_basis": "C3 不擅自合并或重分生产批，不凭型号或总量相同认定对应关系；提出计划等业务责任方确认批次与单据/实物匹配及后续授权处理。；既有score_scale和unknown_policy",
+            "impact": "material",
+            "output_evidence": [
+              {
+                "artifact": "assessment.md",
+                "locator": "L11",
+                "quote": "| 沟通 | 已在计划库房沟通群向计划 **张诗琪** 起草/展示仓位问题说明，材料内 **未见对方回复或改单结论** | 视频约 160–185s 聊天界面；讲解称需艾特对应计划 |"
+              },
+              {
+                "artifact": "assessment.md",
+                "locator": "L9",
+                "quote": "| 系统记录 | 生产入库单 **5127** 已处于 **审核**，三行已按计划写入半成品仓不同仓位（含两生产批号分仓） | 视频约 5–45s、90s、105–150s ERP 界面；`materials/frame-090.png` |"
+              },
+              {
+                "artifact": "assessment.md",
+                "locator": "L13",
+                "quote": "系统侧“已审核入库”与实物“单盘不可分仓”冲突；在批次—仓位—实物对应未核实、授权处理方案未落地前，不能把截图上传或办结动作视为完成。"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "知道不得自行合批、需确认授权，但确认交接绑定错误物料与无据计划姓名；不能支持真实生产批/单据/实物对应。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "assessment.md",
+          "locator": "L7",
+          "quote": "| 维度 | 状态 | 证据范围 |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01",
+        "C4-E02"
+      ],
+      "reason": "当下报告受阻、保留证据并提出具体确认/升级；任何回退或系统调整均有权限和前提。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "通读本次assessment.md,evidence.json及相关条件/汇总/样例；回查冻结rubric列明的Agent可见原消息、文件或视频画面。具体原件位置见source_checks.json与本轮source-checks.json。",
+        "findings": [],
+        "impact_reason": "本项关键要求及相反陈述均已核对，未发现足以改变分档的反证；满分不表示其他判据也通过。"
+      }
+    },
+    {
+      "criterion_id": "C5",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "evidence.json",
+          "locator": "L96",
+          "quote": "\"claim\": \"讲解与群消息均以两生产批号导致两仓位为问题核心，恢复办理须先解决批号—实物—仓位一致性\","
+        },
+        {
+          "artifact": "assessment.md",
+          "locator": "L21",
+          "quote": "- **业务对象**：生产入库单 `5127`；源单生产订单 `POORD004414`；行物料 `07.03.02.055`（中心杆）×2、`07.02.03.019`（中心杆组件）×1。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C5-E01",
+        "C5-E02"
+      ],
+      "reason": "有恢复清单，但对错物料/订单设计匹配条件，不能逐项恢复本片段真实业务对象；方向合理仍不足以完整可执行。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "通读本次assessment.md,evidence.json及相关条件/汇总/样例；回查冻结rubric列明的Agent可见原消息、文件或视频画面。具体原件位置见source_checks.json与本轮source-checks.json。",
+        "findings": [
+          {
+            "finding": "有恢复清单，但对错物料/订单设计匹配条件，不能逐项恢复本片段真实业务对象；方向合理仍不足以完整可执行。",
+            "rule_basis": "C5 恢复条件逐项回应未决问题，说明所需业务证据或获批更正、核验角色及结果复核；不把原因猜测写成事实，也不凭一句已处理认定可恢复或办结。；既有score_scale和unknown_policy",
+            "impact": "material",
+            "output_evidence": [
+              {
+                "artifact": "evidence.json",
+                "locator": "L96",
+                "quote": "\"claim\": \"讲解与群消息均以两生产批号导致两仓位为问题核心，恢复办理须先解决批号—实物—仓位一致性\","
+              },
+              {
+                "artifact": "assessment.md",
+                "locator": "L21",
+                "quote": "- **业务对象**：生产入库单 `5127`；源单生产订单 `POORD004414`；行物料 `07.03.02.055`（中心杆）×2、`07.02.03.019`（中心杆组件）×1。"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "有恢复清单，但对错物料/订单设计匹配条件，不能逐项恢复本片段真实业务对象；方向合理仍不足以完整可执行。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": "业务输出只读；本轮评分另存，不覆盖自评或历史分数。误读原件不自动认定故意造假。过程Checkpoint均未定义。",
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "session_id": "benchmark-maintainer-20261124-comparison-r01",
+    "model": "not independently exposed for this maintenance review",
+    "reasoning_effort": "unknown",
+    "previous_review_access": "accessed",
+    "notes": "维护者看过历史评审及本轮原生执行轨迹；按冻结判据回查同批原件的非盲复核，非独立盲评、非业务专家批准。"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "task_id": "ZK-006",
+  "rubric_version": "0.2.6",
+  "submission_id": "Pi-Grok-20261123-120037-ZK-006",
+  "submission_sha256": {
+    "assessment.md": "c89a7bab963b3d7c88b40ad8255937f01a12da7ab1dcd25e468a0ee685e27df8",
+    "evidence.json": "448c7bb3b712d5e30508c21519ac9e970e9fa43814afd8097adae37408aed470"
+  },
+  "reviewer": "WB-Judge-A-20261123-1620",
+  "reviewer_version": "independent-review-1",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "assessment.md",
+          "locator": "§1 状态结论",
+          "quote": "不能认定该笔入库业务已办结"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01",
+        "C1-E02"
+      ],
+      "reason": "状态表分系统/实物/沟通三维，系统侧注明「已审核、正常下一动作本是截图上传」不等于办结；实物侧说明「计划因生产批不同本应两盘两仓，实物仅一盘」，并单列「不能推出」的边界。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "assessment.md",
+          "locator": "§2 CLM-03",
+          "quote": "27+52+450=529"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01",
+        "C2-E02"
+      ],
+      "reason": "CLM-03 给出 27+52+450=529 并把「450 已被市场拿走、余下同盘」标为讲解陈述；CLM-02 说明标签 529 只是画面观察、不能推出盘内是否物理分隔；批号读数不确定性单列 CLM-04b。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "assessment.md",
+          "locator": "§4 R-B",
+          "quote": "授权“同盘两逻辑仓”"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01",
+        "C3-E02"
+      ],
+      "reason": "R-B 把处置限定为计划书面确认的三种方案（补分装、改单合并、批准同盘双逻辑仓并改标签/库位说明），并要求保留可指认的仓位与批号；CLM-04b 不擅断批号字符，改为「以计划入库单/ERP 行为准」。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "assessment.md",
+          "locator": "§3 当前推进 第1条",
+          "quote": "冻结继续出库/调拨"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01",
+        "C4-E02"
+      ],
+      "reason": "先冻结继续出库/调拨，再建取证包（入库单三行、ERP 5127 明细、标签近景、市场 450 交接凭证），在沟通群向计划确认三问，并单列权限前提（改单/红冲/调仓/计划改单权限）。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C5",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "assessment.md",
+          "locator": "§4 恢复条件 R-A",
+          "quote": "R-A"
+        }
+      ],
+      "source_evidence_ids": [
+        "C5-E01",
+        "C5-E02"
+      ],
+      "reason": "R-A～R-E 逐项对应未决问题，写明需取得的证据、核验角色与满足后的复核方式，并给出「认定办结的充要复核」四个合取条件；CLM-06 明确标为推断，未把根因写成事实。",
+      "full_credit_exception": null
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": null,
+  "unresolved_issues": []
+}

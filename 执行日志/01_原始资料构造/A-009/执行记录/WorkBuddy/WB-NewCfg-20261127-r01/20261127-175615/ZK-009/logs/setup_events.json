@@ -1,0 +1,120 @@
+[
+  {
+    "phase": "setup",
+    "event": "RUN_START",
+    "task_id": null,
+    "record_source": "agent_observed",
+    "data": {
+      "run_id": "20261127-175615",
+      "config_id": "WB-NewCfg-20261127-r01",
+      "config_kind": "new_configuration_test",
+      "agent_name": "WorkBuddy",
+      "new_run_root": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-NewCfg-20261127-r01\\20261127-175615",
+      "old_run_root_reused": false,
+      "old_answers_or_scores_read": false,
+      "user_instruction_lines": [
+        "读取 D:\\project\\benchmark\\docs\\WorkBuddy新增八题执行说明.md，按文档执行并启用监控。",
+        "本次只执行 ZK-009，使用当前选定的新模型和思考设置。",
+        "这是新配置测试：登记实际模型、思考设置及config_id，新建run_id，运行根为：",
+        "D:\\project\\benchmark测试\\执行\\WorkBuddy\\<新config_id>\\<新run_id>",
+        "保留旧结果，不沿用旧运行根。新根共用唯一run.log，本题目录已存在则停止，不覆盖。",
+        "首次读取题面或材料前mark start，冻结output时mark submit。按完整九环节记录，包括实际模型、思考设置及Skill发现、选择和加载；无法取得的信息注明未知。",
+        "本会话只执行任务，不自评、不读取旧答案或评分。",
+        "最终给出实际运行根、产物、run.log、监控目录及完整PowerShell stop命令；最终回复结束后由我停止采集。"
+      ],
+      "planned_task_scope": ["ZK-009"],
+      "planned_task_scope_note": "用户本次明确只执行 ZK-009 并指定新配置/新运行根；执行说明中的八题列表属于另一轮计划，不作为本轮统计范围，不自动连跑或重跑其他题",
+      "session_id": "3632da31-5109-4598-b600-407f0d5bc2ef",
+      "conversation_request_id": "01a21c6ce70a7940bd3577a9839a9e45",
+      "native_session_file": "C:\\Users\\Admin\\.workbuddypro\\projects\\c-Users-Admin-WorkBuddyPro-2026-11-27-17-53-48\\3632da31-5109-4598-b600-407f0d5bc2ef.jsonl",
+      "actual_model": {"reported_model_id": "hy4", "requested_model_id": "hy4", "request_model_name": "Hy4", "evidence": ["env:CODEBUDDY_CURRENT_MODEL_ID=hy4", "native providerData.model/requestModelId=hy4, requestModelName=Hy4 (36 records)"], "ui_selected_label": null, "ui_selected_missing_reason": "界面所选型号未由宿主暴露"},
+      "thinking_setting": {"value": null, "user_declared": "使用当前选定的新模型和思考设置", "missing_reason": "宿主环境变量与本会话原生记录未暴露思考强度档位值；产品配置中 hy4 的 reasoning.effort=high/summary=auto 是模型能力定义而非当前实际选择，不冒充；无法取得，记为 null"},
+      "host_version": "5.11.0.1755",
+      "host_version_source": "WORKBUDDY_APP_VERSION",
+      "budget": {"per_task_minutes": 30, "per_task_tool_calls": 100, "host_enforced": null, "host_enforced_missing_reason": "宿主是否强制限制未暴露"},
+      "isolation_note": "无挂载级隔离证据，目录分开不等于强隔离；--dedicated-session 为运行器声明，不是技术隔离证明",
+      "self_review_forbidden": true
+    }
+  },
+  {
+    "phase": "setup",
+    "event": "CONFIG_SNAPSHOT",
+    "task_id": "ZK-009",
+    "record_source": "agent_observed",
+    "data": {
+      "config_ref": {"__ref__": "D:/project/benchmark测试/执行/WorkBuddy/WB-NewCfg-20261127-r01/20261127-175615/config.json"},
+      "task_config_ref": {"__ref__": "D:/project/benchmark测试/执行/WorkBuddy/WB-NewCfg-20261127-r01/20261127-175615/ZK-009/config.json"},
+      "source_manifest_ref": {"__ref__": "D:/project/benchmark测试/执行/WorkBuddy/WB-NewCfg-20261127-r01/20261127-175615/source_manifest.json"},
+      "config_id": "WB-NewCfg-20261127-r01",
+      "run_id": "20261127-175615",
+      "config_label_note": "本次新建标签，不冒充宿主实际模型ID；根快照不覆盖",
+      "actual_model": {"reported_model_id": "hy4", "requested_model_id": "hy4", "request_model_name": "Hy4"},
+      "thinking_setting": {"value": null, "missing_reason": "宿主未暴露当前选定思考档位值，产品配置 effort=high 为模型能力定义，不作为选择证据"},
+      "host": {"product": "WorkBuddyPro", "app_version": "5.11.0.1755", "session_meta_version": "2.176.0"},
+      "tools_and_permissions": {"permission_boundary": null, "missing_reason": "完整工具权限边界与沙箱范围未由宿主结构化暴露"},
+      "checkpoint_status": "not_defined",
+      "checkpoint_scores": [],
+      "evaluation_mode_note": "本会话只执行业务任务，不自评、不读取评分；执行阶段得分待后续独立 Judge"
+    }
+  },
+  {
+    "phase": "setup",
+    "event": "SKILL_CATALOG",
+    "task_id": "ZK-009",
+    "record_source": "agent_observed",
+    "data": {
+      "catalog_source": "宿主在会话上下文中注入的 available_skills 清单（当时可见目录，非事后磁盘清单）",
+      "catalog_dirs": [
+        {"dir": "C:\\Users\\Admin\\.workbuddypro\\skills", "scope": "user-level", "sample_names": ["competitive-situation-assessment", "workbuddy-book-to-skill", "workbuddy-ceo-commitments", "workbuddy-meeting-followup", "workbuddy-work-memory", "workflow-data-package-update", "ym-computer-use"]},
+        {"dir": "workbuddy-builtin (内置技能目录，CODEBUDDY_BUILTIN_SKILLS_DIR)", "scope": "builtin", "sample_names": ["workbuddy-pptx", "workbuddy-docx", "workbuddy-sheetagent", "workbuddy-office-routing", "workbuddy-pdf", "tencent-xmind", "library", "expert-manager", "skill-creator", "recommend-connectors", "recommend-experts", "geo-map-compliance-guard"]},
+        {"dir": "C:\\Users\\Admin\\.workbuddypro\\plugins\\cache\\codebuddy-plugins-official\\find-skills", "scope": "plugin", "sample_names": ["find-skills"]},
+        {"dir": "C:\\Users\\Admin\\.workbuddypro\\plugins\\cache\\workbuddy-connector-plugins-official\\feishu", "scope": "connector-plugin", "sample_names": ["lark-doc", "lark-im", "lark-meeting", "lark-minutes", "lark-base", "lark-sheets", "lark-calendar", "lark-mail", "lark-task", "lark-wiki"]}
+      ],
+      "descriptions_visible": true,
+      "descriptions_note": "宿主注入的清单含名称与简短描述；本事件只做发现登记，不把技能正文载入业务上下文",
+      "versions": null,
+      "package_hashes": null,
+      "enablement_scope": "按宿主注入的清单可见；精确启用范围与 skillOverrides 未在本会话结构化暴露",
+      "parse_errors": null,
+      "unknown_note": "版本、包哈希、完整启用范围、解析错误及技能正文是否隐式注入均无法取得，保留未知；不做磁盘枚举冒充当时目录",
+      "total_count": null,
+      "total_count_missing_reason": "宿主未给出可核实总数，不按名称清单自行计数冒充"
+    }
+  },
+  {
+    "phase": "setup",
+    "event": "SKILL_STATUS",
+    "task_id": "ZK-009",
+    "record_source": "agent_observed",
+    "data": {
+      "stage": "pre_start_initial_state",
+      "explicitly_specified_by_user": false,
+      "selected": null,
+      "loaded": null,
+      "load_method": null,
+      "reason": "用户未显式指定任何 Skill；执行说明允许正常选择但禁止安装/改造 Skill，并禁止携带旧答案、evaluator 或本题专属参考结论进入上下文。导出、监控绑定与配置登记阶段未选择、未加载任何 Skill。",
+      "final_status_note": "本题实际选择与加载状态在首次读取题面后按事实补记；初始未选不覆盖后续可能发生的实际加载"
+    }
+  },
+  {
+    "phase": "setup",
+    "event": "RESOURCE_READ",
+    "task_id": "ZK-009",
+    "record_source": "agent_observed",
+    "data": {
+      "scope": "运行与采集协议资料，不是本题业务配套资源",
+      "resources": [
+        {"kind": "execution_notice", "ref": {"__ref__": "D:/project/benchmark/docs/WorkBuddy新增八题执行说明.md"}},
+        {"kind": "monitor_notice", "ref": {"__ref__": "D:/project/benchmark/docs/WorkBuddy监控采集使用说明.md"}},
+        {"kind": "run_log_format_protocol", "ref": {"__ref__": "D:/project/benchmark/tasks/real-enterprise-v0.1/运行日志格式.md"}},
+        {"kind": "export_tool", "ref": {"__ref__": "D:/project/benchmark/tasks/real-enterprise-v0.3/prepare_task.py"}},
+        {"kind": "monitor_tool", "ref": {"__ref__": "D:/project/benchmark/tools/workbuddy_monitor.py"}},
+        {"kind": "runlog_tool", "ref": {"__ref__": "D:/project/benchmark/tools/benchmark_runlog.py"}},
+        {"kind": "session_stats_tool", "ref": {"__ref__": "D:/project/benchmark/tools/workbuddy_session_stats.py"}}
+      ],
+      "read_results": "以上文件均已读取且内容进入本会话上下文，哈希见各 ref；导出工具仅被执行导出命令，未读取构建台账、参考依据、其他任务正文或 evaluator",
+      "business_resources_note": "本题业务配套资源以 input 目录内文件为准，须在 mark start 之后记录",
+      "unobservable": ["技能正文是否隐式注入模型", "视觉工具所用模型"]
+    }
+  }
+]

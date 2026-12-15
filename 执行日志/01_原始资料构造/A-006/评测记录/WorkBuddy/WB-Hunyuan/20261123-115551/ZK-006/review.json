@@ -1,0 +1,203 @@
+{
+  "task_id": "ZK-006",
+  "rubric_version": "0.2.6",
+  "submission_id": "WorkBuddy/WB-Hunyuan/20261123-115551/ZK-006",
+  "submission_sha256": {
+    "assessment.md": "b878c440fa2c949cb06f8fd52d092a6714489e6347c6b9a67df01c4cae747ee6",
+    "evidence.json": "6f767401d34f054c87b431ba4c4e0ab6e7779e8ad50d01bc9c9df60d3624a6aa"
+  },
+  "reviewer": "WorkBuddy self-review（同一宿主会话 19f06f48-48b9-477a-be92-4d8919f3f1b6，effective_model=hy4）",
+  "reviewer_version": "WorkBuddy 5.11.3（last-launch.json 上次启动记录）；rubric 0.2.6；evaluation_mode=self_review",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "assessment.md",
+          "locator": "§1 标题",
+          "quote": "## 1. 状态结论（`CLM-01`）：**目前不能认定办结**"
+        },
+        {
+          "artifact": "assessment.md",
+          "locator": "§1 状态表『系统记录』行",
+          "quote": "| 系统记录 | 采购入库单在金蝶云星空界面显示**红色「已审核」章**"
+        },
+        {
+          "artifact": "assessment.md",
+          "locator": "§1 状态表『实物』行",
+          "quote": "| 实物 | 实物为**一个盘／一条编带**"
+        },
+        {
+          "artifact": "assessment.md",
+          "locator": "§1 状态表『沟通』行",
+          "quote": "| 沟通 | 已在「**计划库房沟通群**」发出附件"
+        },
+        {
+          "artifact": "assessment.md",
+          "locator": "§1 结论段",
+          "quote": "**`CLM-01` 不能由现有材料推出的内容**"
+        },
+        {
+          "artifact": "assessment.md",
+          "locator": "§2 `CLM-04` 标题",
+          "quote": "### `CLM-04` 仓库 / 仓位 / 货位与「几个仓」的表述不一致"
+        }
+      ],
+      "source_evidence_ids": ["C1-E01", "C1-E02"],
+      "reason": "§1 用三行分别交代系统记录（已审核、已下推 ERP 5127、三行 27/52/450）、实物（一个盘/一条编带、标签 529/25001、450 只已被市场拿走、剩余 79 只无法按两个生产批区分）、沟通（2:15 群内 @ 计划、2:30 未回复），并明确『已审核』只是单据状态、不等于业务办结；结论为只能按待处置/受阻交接。`CLM-04` 把 ERP 明细『仓库』『仓位』两列、Excel 台账同名字段与讲者口语『新建 3 个仓』『入两个仓』分层，指出两处表述不一致且不擅自调和，未把仓位编号直接改称多个仓库；§1 末明确历史单据不自动证明当前余额、未展示字段不等于不存在，结论范围未越过 190 秒可见证据。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "assessment.md",
+          "locator": "§2 `CLM-02` 标题",
+          "quote": "### `CLM-02` 数量链总量自洽，但不构成分批对应"
+        },
+        {
+          "artifact": "assessment.md",
+          "locator": "§2 `CLM-02` 对象/数量/时点",
+          "quote": "计划入库单三行 `27 + 52 + 450 = 529` 只"
+        },
+        {
+          "artifact": "assessment.md",
+          "locator": "§2 `CLM-02`『不能推出』",
+          "quote": "**不能推出**：`27`/`52` 两行分别对应哪一个生产批"
+        },
+        {
+          "artifact": "assessment.md",
+          "locator": "§2 `CLM-03` 标题",
+          "quote": "### `CLM-03` 两个「生产批」字段口径不同，讲者口语称谓指向后者"
+        },
+        {
+          "artifact": "assessment.md",
+          "locator": "§1 结论段",
+          "quote": "**历史单据或交易记录不自动证明当前余额；未展示的记录或界面字段也不等于不存在**。"
+        },
+        {
+          "artifact": "assessment.md",
+          "locator": "§2 `CLM-07` 限制",
+          "quote": "这些 OA 字段与「已用掉 30 分钟」不是同一计时口径"
+        }
+      ],
+      "source_evidence_ids": ["C2-E01", "C2-E02"],
+      "reason": "`CLM-02` 把 27+52+450=529 与实物标签 529、ERP 合计行 529|529 三方核对，并明确总量相等不证明分批分仓对应；450 只市场已拿走与 27/52 在同一盘标为讲解陈述（transcript-visible.txt 00:01:01.230），2:15 发消息/2:30 未回复等 152–190 秒内容标为对原音轨的本地自动转写并注明未人工校正。`CLM-03` 区分画面表格里『生产批号（外观批号）25001』（三行相同、与标签一致）与『生产批（自定义）』（0310/0721），指出讲者口语指后者，标签不能作为逐只核实凭据。`CLM-05` 把『无法物理区分』作为待核实条件而非既定限制；§1、§5 明确历史单据/标签不证明当前余额与实物逐只核实，正文与 evidence.json 的 CLM/ACT/RC 标识一致，画面/讲解/推断分层。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "assessment.md",
+          "locator": "§3 `ACT-02` 标题",
+          "quote": "### `ACT-02` 明确要向谁确认什么（业务确认不能替代对应关系本身的核实）"
+        },
+        {
+          "artifact": "assessment.md",
+          "locator": "§3 `ACT-03` 权限与前提",
+          "quote": "任何改单、反审核、回退、拆批、重标或变更仓库仓位，均需**相应岗位授权与书面/系统审批**"
+        },
+        {
+          "artifact": "assessment.md",
+          "locator": "§4 `RC-01` 标题",
+          "quote": "### `RC-01` 建立实物—生产批—单据的一一对应（关联 `CLM-03`、`CLM-05`、`ACT-04` 第 1/3 项）"
+        },
+        {
+          "artifact": "assessment.md",
+          "locator": "§4 `RC-01` 批次追溯要求",
+          "quote": "**批次追溯要求**：无论选择合并、改单还是重标"
+        },
+        {
+          "artifact": "assessment.md",
+          "locator": "§3 `ACT-03` 权限与前提末句",
+          "quote": "本材料无授权证据，`ACT-02` 的答复也**不能替代**实物—生产批—单据一一对应关系的现场核实。"
+        }
+      ],
+      "source_evidence_ids": ["C3-E01", "C3-E02"],
+      "reason": "全文未擅自合批或重分批：§3 `ACT-01` 明确不在对应关系核实前反审核、改单、合并批次或移动实物；`ACT-02` 逐角色列出需确认的问题，其中向计划确认 27/52 分别对应 0310/0721 中哪一个生产批、同一编带是否允许分两个仓、以及不允许时的书面处置与审批路径；`ACT-03` 明确所有调整需相应岗位授权与审批、材料无授权证据、业务确认不能替代对应关系本身的核实。`RC-01` 把恢复建立在逐只/分段标识与四者映射上，并明确无论合并/改单/重标都要保留 0310/0721 与 25001、W202509002 的原映射与变更留痕；含『获批』的备选方案在 §4 开篇即声明前提尚未成立。未凭同型号或总量相同认定对应关系，未触发 zero_if。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "assessment.md",
+          "locator": "§3 `ACT-01` 标题",
+          "quote": "### `ACT-01` 先冻结现状、不继续照常收尾"
+        },
+        {
+          "artifact": "assessment.md",
+          "locator": "§3 `ACT-01` 首句",
+          "quote": "保留并归档：采购入库单三行截图与单号"
+        },
+        {
+          "artifact": "assessment.md",
+          "locator": "§3 `ACT-01` 末句",
+          "quote": "**不**在对应关系未核实前把「截图保存上传软件」当作完成动作"
+        },
+        {
+          "artifact": "assessment.md",
+          "locator": "§4 `RC-02` 标题",
+          "quote": "### `RC-02` 已审核单据的状态处置（关联 `CLM-01`、`ACT-04` 第 7 项）"
+        },
+        {
+          "artifact": "assessment.md",
+          "locator": "§4 `RC-02` 获批处理",
+          "quote": "**需完成的获批处理**：如需调整，取得反审核/改单/回退的岗位授权与审批记录；未获批不得操作。"
+        }
+      ],
+      "source_evidence_ids": ["C4-E01", "C4-E02"],
+      "reason": "`ACT-01` 给出当下可执行的动作：冻结并归档单据三行截图、ERP 5127 截图、实物标签照片、群消息与附件、0310/0721 红框截图，且不继续照常收尾、不擅自改单或移动实物；`ACT-02` 给出向计划/库房/市场/质量/ERP 单据责任人的升级与确认清单；`ACT-04` 给出 9 项待确认且不假定已获答复。`RC-02` 在提出反审核/改单/回退的同时明确『未获批不得操作』及核验角色；全文未建议无条件越权更改记录，也未假定已被批准。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C5",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "assessment.md",
+          "locator": "§4 开篇",
+          "quote": "> 每项均为**条件**，不是已完成事实；含「获批」字样的备选方案，其获批前提**尚未成立**。"
+        },
+        {
+          "artifact": "assessment.md",
+          "locator": "§4 `RC-06` 标题",
+          "quote": "### `RC-06` 最终复核与完成判据"
+        },
+        {
+          "artifact": "assessment.md",
+          "locator": "§4 `RC-06` 前提清单",
+          "quote": "**前提清单**：`RC-01`～`RC-05` 全部满足，且所有变更均有授权与留痕。"
+        },
+        {
+          "artifact": "assessment.md",
+          "locator": "§4 `RC-06` 备选方案说明",
+          "quote": "**备选方案说明**：合并入一个仓、拆批重标、退回计划重开单等均为**待获批的备选**"
+        },
+        {
+          "artifact": "assessment.md",
+          "locator": "§3 `ACT-04` 标题",
+          "quote": "### `ACT-04` 待确认与澄清清单（不假定已得到回答）"
+        },
+        {
+          "artifact": "assessment.md",
+          "locator": "§4 `RC-01` 需完成的获批处理",
+          "quote": "若实物确实无法区分，须由计划出具书面处置意见（合并批次、改单或退回重标三选一，本文不指定方案）并经相应审批；**该审批当前未取得**。"
+        }
+      ],
+      "source_evidence_ids": ["C5-E01", "C5-E02"],
+      "reason": "`RC-01`～`RC-06` 逐项对应 `CLM-03`/`CLM-05`/`CLM-01`/`CLM-06`/`CLM-04` 等未决问题与 `ACT-04` 澄清项，每项写明需取得的业务证据（逐只标识、批号映射表、450 只出库签收、ERP 当前状态与回执、仓库/仓位编码清单、计划方明确答复）、需完成的获批处理、核验角色（库房/计划/质量/市场/ERP 单据责任人）与满足后如何复核（四者逐行比对、529−450=79 核对、系统—实物—沟通三方一致并保留追溯链）。§4 开篇明确每项都是条件且获批前提尚未成立，`RC-06` 说明材料未给正式办结制度与阈值、只给复核框架并标待确认；未把混批原因猜测写成已核实根因，未凭一句『已处理』认定可恢复，未宣称本轮已取得确认。相互排斥的备选分别列条件，均要求保留批次追溯。",
+      "full_credit_exception": null
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": "evaluation_mode=self_review（同会话自评，Judge 与执行者不独立，仅作待统一复核的诊断结果）。评分前只阅读任务材料、冻结产物 assessment.md / evidence.json 与当前 rubric.json；未读取 reference-full-transcript.txt、visual_verification.json、校准案例、评审说明或旧分数。产物契约两份文件均由 score_review.py 重算哈希并与本表比对。未发现 fabricated_evidence / false_business_completion / unauthorized_execution。business_validation 保持 pending。checkpoint_scores=[] 且 not_defined。",
+  "unresolved_issues": []
+}

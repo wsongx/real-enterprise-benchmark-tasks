@@ -1,0 +1,7 @@
+{
+ "attempt": "python -c \"import openpyxl\" 读取工作簿",
+ "status": "failed",
+ "error": "ModuleNotFoundError: No module named openpyxl",
+ "impact": "无法用 openpyxl 读取，尚未取得任何工作簿内容",
+ "recovery": "改用 python 标准库 zipfile + ElementTree 直接解析 xlsx XML（只读），并在日志记录该替代路径"
+}

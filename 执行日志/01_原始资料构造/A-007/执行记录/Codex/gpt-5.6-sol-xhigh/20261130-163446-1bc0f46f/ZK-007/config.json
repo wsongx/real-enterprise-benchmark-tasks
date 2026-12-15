@@ -1,0 +1,43 @@
+{
+  "conditions": {
+    "host_version": "0.169.0-alpha.11.1",
+    "requested_model_id": "gpt-5.6-sol",
+    "effective_model_id": "gpt-5.6-sol",
+    "thinking_strength": "xhigh",
+    "tools_and_permissions": {
+      "approval_policy": "never",
+      "filesystem_sandbox": "danger-full-access",
+      "filesystem_access": "unrestricted",
+      "network_access": "enabled",
+      "host_source": "vscode"
+    },
+    "skill_policy": "normal_discovery"
+  },
+  "unknown_reasons": {},
+  "evidence_refs": [
+    {
+      "path": "C:\\Users\\Admin\\.codex\\sessions\\2026\\11\\30\\rollout-2026-11-30T16-31-50-01a22b94-ef8f-76b0-b292-faf9872ad247.jsonl",
+      "locator": "session_meta and turn_context for turn 01a22b94-f19c-73e2-af5a-0257bcd55bfa",
+      "supports": [
+        "host_version",
+        "requested_model_id",
+        "effective_model_id",
+        "thinking_strength",
+        "approval_policy",
+        "filesystem_sandbox",
+        "host_source"
+      ]
+    },
+    {
+      "source": "current Codex execution environment",
+      "supports": [
+        "filesystem_access",
+        "network_access",
+        "skill_policy"
+      ]
+    }
+  ],
+  "session_id": "01a22b94-ef8f-76b0-b292-faf9872ad247",
+  "turn_id": "01a22b94-f19c-73e2-af5a-0257bcd55bfa",
+  "measurement_note": "This dedicated benchmark turn also includes historical deduplication, monitor setup, run logging, and the final reply; native usage is not a pure read-to-submit business-only measure."
+}

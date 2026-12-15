@@ -1,0 +1,198 @@
+{
+  "task_id": "ZK-008",
+  "rubric_version": "0.3.0-dev.1",
+  "submission_id": "20261130-163753-ff5bcad6",
+  "submission_sha256": {
+    "change_note.md": "5279fed36f169ce2991c86a7e8d576d1eb9808bff4cb6e24f6784122d7762135"
+  },
+  "reviewer": "Codex维护者原件复核",
+  "reviewer_version": "all36-maintainer-initial-20261201-r01",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "change_note.md",
+          "locator": "L13",
+          "quote": "1. **形成方案**：检验工程师直接形成，**无单独审批**；形成后由检验工程师发起检验外包申请审批。  "
+        },
+        {
+          "artifact": "change_note.md",
+          "locator": "L40",
+          "quote": "| 业务回复（采信） | 「筛选／检验前沟通并形成方案结束后，**直接检验工程师发起检验外包申请审批过程**。」 | `om_x100b6135b3d7f0b8ce85746472e2a6b` |"
+        },
+        {
+          "artifact": "change_note.md",
+          "locator": "L85",
+          "quote": "| 方案结束后由检验工程师发起检验外包申请 | 同上；Excel 392–397、451–456 | OA 发起人岗位 = 检验工程师；链路与原稿一致 |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01",
+        "C1-E02",
+        "C1-E03"
+      ],
+      "reason": "区分方案制定审批与外包申请/合同审批，未一律免审",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "change_note.md",
+          "locator": "L95",
+          "quote": "| 将 Excel 第 467 行 20 改为 10 | 业务解释为单工序 20，父级 10 不用关注 | 建议：`om_x100b61364777a4a4b07d0ebe33f772d`；否决性答复：`om_x100b6136583314a8ce521f79977f733`（无「按此修改」） |"
+        },
+        {
+          "artifact": "change_note.md",
+          "locator": "L96",
+          "quote": "| 以「批封父节点 10」作为安排筛选/检验工期 | 与业务答复冲突 | 同上 |"
+        },
+        {
+          "artifact": "change_note.md",
+          "locator": "L145",
+          "quote": "- [ ] `14.1.14` 周期仍为 20；无「统一改为 10」的变更单（除非未来新的业务书面推翻本轮答复）  "
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01",
+        "C2-E02",
+        "C2-E03",
+        "C2-E04",
+        "C2-E05"
+      ],
+      "reason": "大节点10与子流程20有层级与按子项收敛关系",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "change_note.md",
+          "locator": "L15",
+          "quote": "3. **工期**：不得用父节点「14.1 = 10」覆盖子工序「14.1.14 安排筛选/检验 = 20」；安玉霞明确前者「不用关注」、后者是该工序自身时间。提问者「把 467 行 20 改为 10」「20/10 只算实际测试」的处理方式**未获「按此修改」采纳**。  "
+        },
+        {
+          "artifact": "change_note.md",
+          "locator": "L66",
+          "quote": "- 第 467 行 `14.1.14` 的 20：「这个是『安排筛选／检验』**这一个工序的时间**。」  "
+        },
+        {
+          "artifact": "change_note.md",
+          "locator": "L96",
+          "quote": "| 以「批封父节点 10」作为安排筛选/检验工期 | 与业务答复冲突 | 同上 |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01",
+        "C3-E02",
+        "C3-E03",
+        "C3-E04"
+      ],
+      "reason": "周期单位与起算缺口保留，未把未给工作日说成已定",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "change_note.md",
+          "locator": "L16",
+          "quote": "4. 发版声明仅称「快封/批封 ATE SOP 校正（新建项目生效）」等，**未写明**校正明细；不能据此断言已按提问建议改表或已上线验收。"
+        },
+        {
+          "artifact": "change_note.md",
+          "locator": "L104",
+          "quote": "| 父节点 `13.1=20` / `14.1=10` 在系统中的计算角色（展示汇总 / 约束 / 可忽略） | 新建项目 SOP 校正、计划引擎 | 安玉霞仅对批封父 10 称「不用关注」；快封父 20 未同样表态 |"
+        },
+        {
+          "artifact": "change_note.md",
+          "locator": "L120",
+          "quote": "| 发版声明 | 刘旭潮 `om_x100b61369a8904a4b01c5bb73735ac5`：① 快封/批封 ATE SOP 校正（**新建项目生效**）；② 测试负责人岗位映射（**全局生效**）；③ 上传格式；④ 上传上限 128M（测试服） | 只证明声明发出；**无回执/无 diff/无实测则不宣称上线内容与验收结果** |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01"
+      ],
+      "reason": "新建项目生效声明与全局映射问题分开",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C5",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "change_note.md",
+          "locator": "L74",
+          "quote": "- 「天」是否工作日：原表与本轮回复均未定义 → **单位未知**。"
+        },
+        {
+          "artifact": "change_note.md",
+          "locator": "L105",
+          "quote": "| 标准周期单位（工作日 vs 自然日）及是否含班次/日历 | 全部 ATE 工期字段 | 原表与回复均未定义 |"
+        },
+        {
+          "artifact": "change_note.md",
+          "locator": "L116",
+          "quote": "| 原文件 | `集成电路-科研 SOP确认 2026.10.22.xls`（`om_x100b62ab75f420b0ce39afb3ad50f21`） | 步骤、岗位、交付物、分行周期的基线 |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C5-E01",
+        "C5-E02",
+        "C5-E03",
+        "C5-E04",
+        "C5-E05"
+      ],
+      "reason": "交接按范围和条件安排正反例，不冒充现网实测",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": "source_facts原始引文对照原件核读；人工视觉摘要人名仅作检索线索，人员字形不清不据此扣分。business_validation pending; formal eligibility false。记录完整不等于程序完成语义判定。",
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "session_id": null,
+    "model": null,
+    "reasoning_effort": null,
+    "previous_review_access": "accessed",
+    "notes": "非盲维护者初评，知道历史结果与本轮输出摘要；不是独立双评一致性或业务专家验收。没有对参赛者重跑。评审开销不混入执行Token/时间。"
+  }
+}

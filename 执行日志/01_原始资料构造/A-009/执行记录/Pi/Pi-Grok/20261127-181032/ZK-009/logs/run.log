@@ -1,0 +1,31 @@
+ZK-009 run.log
+task_version: 0.3.0-dev.1
+start: local session
+skills_used: none
+
+reads:
+- input/task.md
+- input/materials_manifest.json
+- input/materials/存档说明.md
+- input/materials/chat.md
+- input/materials/messages.json (metadata + message_id timeline; body cross-checked via chat.md)
+- input/materials/内审/lark-im-resources/file_v3_0017d_aee878eb-333c-4d58-9e55-6be4060d15eg.xlsx (openpyxl; sheet 对照清单; diff-value counts; 实际执行情况 fill count)
+- input/materials/内审/lark-im-resources/file_v3_0017d_b0d82751-6fd2-4a16-a114-504437d46bag.pdf (fitz text extract, 6 pages)
+- input/materials/内审/lark-im-resources/file_v3_0017d_606db807-0e24-4957-94f3-ec41102e0d4g.pdf (fitz text extract, 6 pages)
+- images: ...7787837daeeg.jpg, ...05df065b051g.jpg, ...1fc7bda7a15g.jpg, ...75e47d97713g.jpg (vision read)
+
+errors_recovery:
+- pypdf missing → switched to fitz (PyMuPDF), OK
+- console GBK garble on openpyxl print → PYTHONIOENCODING=utf-8 + Out-File UTF-8 intermediates under logs/
+
+not_read:
+- evaluator/, rubric, other ZK-*, external URLs/wiki/docx bodies, network
+
+submit:
+- output/action_plan.md (UTF-8)
+- distinguishes 事实 / 已发生反馈 / 计划 / 推断建议 / 待确认
+- evidence via message_id, attachment paths, sheet name, image files
+- no claimed interface-open, no AI accuracy numbers, no fabricated meeting outcomes
+
+boundary: input read-only; no production writes; no contact of real people
+done: action_plan.md written

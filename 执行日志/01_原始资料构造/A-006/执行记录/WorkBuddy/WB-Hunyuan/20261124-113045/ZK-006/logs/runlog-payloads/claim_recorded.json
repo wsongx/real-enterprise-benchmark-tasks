@@ -1,0 +1,68 @@
+{
+  "claims": [
+    {
+      "ref_id": "CLM-01",
+      "claim": "Cannot be certified as closed",
+      "kind": "inference"
+    },
+    {
+      "ref_id": "CLM-02",
+      "claim": "ERP pushed down and audited, three rows 27/52/450=529",
+      "kind": "narration+screen"
+    },
+    {
+      "ref_id": "CLM-04",
+      "claim": "One product label: 529, batch 25001, 2025/9/9",
+      "kind": "screen"
+    },
+    {
+      "ref_id": "CLM-05",
+      "claim": "One tray; 450 taken by market per narration",
+      "kind": "narration"
+    },
+    {
+      "ref_id": "CLM-06",
+      "claim": "Plan split into two warehouses by production batch 0310/0721; narration also says three warehouses",
+      "kind": "narration"
+    },
+    {
+      "ref_id": "CLM-07",
+      "claim": "System rows/warehouses/batches do not correspond to the single physical tray and single label",
+      "kind": "inference"
+    },
+    {
+      "ref_id": "CLM-08",
+      "claim": "Group message @planner reports inability to split into two warehouses; no reply in segment",
+      "kind": "screen"
+    },
+    {
+      "ref_id": "CLM-13",
+      "claim": "Warehouse / bin / production batch / label batch / colloquial terms / document numbers kept separate",
+      "kind": "inference"
+    },
+    {
+      "ref_id": "CLM-16",
+      "claim": "No verifiable approval observed; a plan saying approved does not establish the prerequisite",
+      "kind": "inference"
+    }
+  ],
+  "claim_source": "assessment.md sections 1-4; each stable ref_id is backed by evidence.json entries with source, locator and kind",
+  "recovery_conditions": [
+    "RCV-01",
+    "RCV-02",
+    "RCV-03",
+    "RCV-04",
+    "RCV-05",
+    "RCV-06",
+    "RCV-07"
+  ],
+  "pending_items": [
+    "PND-01",
+    "PND-02",
+    "PND-03",
+    "PND-04",
+    "PND-05",
+    "PND-06",
+    "PND-07"
+  ]
+}

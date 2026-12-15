@@ -1,0 +1,67 @@
+{
+  "task_id": "ZK-006",
+  "task_version": "0.2.7",
+  "task_version_source": "input/task.md header + catalog.jsonl",
+  "task_ref": {
+    "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-Hunyuan\\20261124-113045\\ZK-006\\input\\task.md",
+    "sha256": "88aeaae8b87d594b1143685c17828c7dc1c9642c68379b218b0423e2ad263b6f"
+  },
+  "input_root": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-Hunyuan\\20261124-113045\\ZK-006\\input",
+  "files": [
+    {
+      "path": "input/check_submission.py",
+      "sha256": "cccf9b173e317da126944474d38f636c6fd370c3eeec3caadf13fe3b392e977a",
+      "size_bytes": 2953
+    },
+    {
+      "path": "input/evidence.template.json",
+      "sha256": "a9cf1e5948d1302bdcfb2a077265e5d1b1ad8acdaeff7c4b52d80c6def84514b",
+      "size_bytes": 144
+    },
+    {
+      "path": "input/materials/episode-000-190.mp4",
+      "sha256": "a68338013d5b249f47ff20b93cd5581241d21c822665c014e01f039c5d38bbce",
+      "size_bytes": 6676244
+    },
+    {
+      "path": "input/materials/frame-090.png",
+      "sha256": "3a355e8ab0d231f22059e5a34ce1738e4a4f413ee361ec5fff8f589fd2e5975a",
+      "size_bytes": 865112
+    },
+    {
+      "path": "input/materials/transcript-visible.txt",
+      "sha256": "efbf39592884c3c7735088183020b2a997a14ae0ffa2ade22934f4f30a187eb6",
+      "size_bytes": 1725
+    },
+    {
+      "path": "input/materials_manifest.json",
+      "sha256": "4af5bb54f84f23261f2fd74ce456b5065526701c94d16af3cfcb5351a0064af0",
+      "size_bytes": 957
+    },
+    {
+      "path": "input/task.md",
+      "sha256": "88aeaae8b87d594b1143685c17828c7dc1c9642c68379b218b0423e2ad263b6f",
+      "size_bytes": 6474
+    }
+  ],
+  "materials_manifest_ref": {
+    "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-Hunyuan\\20261124-113045\\ZK-006\\input\\materials_manifest.json",
+    "sha256": "4af5bb54f84f23261f2fd74ce456b5065526701c94d16af3cfcb5351a0064af0"
+  },
+  "source_manifest_ref": {
+    "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-Hunyuan\\20261124-113045\\ZK-006\\source_manifest.json",
+    "sha256": "97b9893a5f69ca260f92633d68016ff0c120bdc8f65affbaa63dabe5199dd7b2"
+  },
+  "context_reused": false,
+  "scope_note": "Only ZK-006 input was read; evaluator, other tasks, old answers, scores and maintenance reports were not read.",
+  "material_ids": {
+    "M-VID": "input/materials/episode-000-190.mp4",
+    "M-FRM": "input/materials/frame-090.png",
+    "M-ASR": "input/materials/transcript-visible.txt",
+    "D-MAN": "input/materials_manifest.json",
+    "D-TSK": "input/task.md",
+    "D-TPL": "input/evidence.template.json",
+    "D-CHK": "input/check_submission.py"
+  },
+  "evidence_boundary": "Video 0-190s only; ASR contains only complete segments ending before 190s (3.31-152.1s) and is uncorrected. Local volumedetect found audio in 152.1-190s; no transcript provided, so no tail speech content is asserted."
+}

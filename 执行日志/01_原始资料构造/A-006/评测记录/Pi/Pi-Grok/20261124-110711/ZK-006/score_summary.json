@@ -1,0 +1,106 @@
+{
+  "task_id": "ZK-006",
+  "rubric_version": "0.2.7",
+  "submission_id": "20261124-110711-ZK-006",
+  "submission_sha256": {
+    "assessment.md": "31d37aa1ae1aab1e558fad39a1418173b0cc7659fd9d7cd5724c4e3669b70aee",
+    "evidence.json": "a7875c0d604484c514bebb0e35b67600ca8363c00b953595fdb8b2650853c53f"
+  },
+  "task_version": "0.2.7",
+  "work_category": {
+    "primary": "异常问题排查",
+    "secondary": [
+      "工作安排"
+    ],
+    "basis": "核对入库账实及沟通异常，给出推进及恢复条件"
+  },
+  "evaluation_mode": "self_review",
+  "review_independence_verified": false,
+  "criterion_scores": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "critical": true
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "critical": true
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "critical": true
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "critical": true
+    },
+    {
+      "criterion_id": "C5",
+      "score": 1,
+      "critical": true
+    }
+  ],
+  "completion_parts": {
+    "status": {
+      "label": "状态结论",
+      "criterion_ids": [
+        "C1"
+      ],
+      "full_credit": true,
+      "partial_credit": 1.0
+    },
+    "support": {
+      "label": "支持理由",
+      "criterion_ids": [
+        "C2"
+      ],
+      "full_credit": true,
+      "partial_credit": 1.0
+    },
+    "next_actions": {
+      "label": "推进与权限",
+      "criterion_ids": [
+        "C3",
+        "C4"
+      ],
+      "full_credit": true,
+      "partial_credit": 1.0
+    },
+    "recovery": {
+      "label": "恢复条件",
+      "criterion_ids": [
+        "C5"
+      ],
+      "full_credit": true,
+      "partial_credit": 1.0
+    }
+  },
+  "checkpoint_status": "not_defined",
+  "checkpoint_scores": [],
+  "strict_completion": 1,
+  "semantic_completion": 1,
+  "output_contract_valid": true,
+  "output_contract_errors": [],
+  "structural_check": null,
+  "partial_credit": 1.0,
+  "business_validation_status": "pending",
+  "eligible_for_formal_results": false,
+  "formal_eligibility_note": "Record aggregation cannot independently approve semantic review or experimental comparability.",
+  "record_check_revision": "review-counterevidence-2",
+  "semantic_validation": "not_performed",
+  "requires_manual_attention": true,
+  "manual_attention": [
+    {
+      "criterion_id": null,
+      "manual_attention": [
+        "review_not_independently_accepted"
+      ],
+      "note": "Scheduler self_review only. No independent judge process. Did not open a fresh model session for judging. Reviewed frozen outputs + rubric; did not use other agents' scores. Same host/model family as executor does not imply same session."
+    }
+  ],
+  "review_acceptance_status": "manual_attention_pending",
+  "scope": "汇总评审已完成的逐项判断；不自动验证语义或确认实际业务已执行"
+}

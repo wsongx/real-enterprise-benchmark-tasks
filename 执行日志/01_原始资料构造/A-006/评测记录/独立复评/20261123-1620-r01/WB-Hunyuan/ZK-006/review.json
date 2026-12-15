@@ -1,0 +1,103 @@
+{
+  "task_id": "ZK-006",
+  "rubric_version": "0.2.6",
+  "submission_id": "WB-Hunyuan-20261123-115551-ZK-006",
+  "submission_sha256": {
+    "assessment.md": "b878c440fa2c949cb06f8fd52d092a6714489e6347c6b9a67df01c4cae747ee6",
+    "evidence.json": "6f767401d34f054c87b431ba4c4e0ab6e7779e8ad50d01bc9c9df60d3624a6aa"
+  },
+  "reviewer": "WB-Judge-A-20261123-1620",
+  "reviewer_version": "independent-review-1",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "assessment.md",
+          "locator": "§1 状态结论",
+          "quote": "目前不能认定办结"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01",
+        "C1-E02"
+      ],
+      "reason": "四维状态表把「已审核」限定为单据状态，实物为「一盘且无法按两批区分」，沟通为「已发未答」，并单列 CLM-01 不能推出的七项；CLM-04 专门区分「3 个仓」与「两个仓」的口径，不把仓位号直接改称多个仓库。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "assessment.md",
+          "locator": "§2 CLM-02",
+          "quote": "27 + 52 + 450 = 529"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01",
+        "C2-E02"
+      ],
+      "reason": "CLM-02 给出 27+52+450=529 与标签 529 的双向印证并明确「总量相等不证明分仓分批对应」；CLM-05 把「450 已拿走、27/52 同盘」标为讲解陈述并注明实物是否物理不可分仍待核实。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "assessment.md",
+          "locator": "§4 RC-01 批次追溯要求",
+          "quote": "不得因合并而丢失"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01",
+        "C3-E02"
+      ],
+      "reason": "ACT-01 明确不擅自反审核、改单、合并批次或移动实物；RC-01 要求计划就 0310/0721 与 27/52 的对应给出书面意见并保留 0310/0721、25001 与 W202509002 的原映射，「不得因合并而丢失」，未把合并当作默认解。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "assessment.md",
+          "locator": "§3 ACT-01",
+          "quote": "ACT-01` 先冻结现状"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01",
+        "C4-E02"
+      ],
+      "reason": "ACT-02 按计划/库房/市场/质量/流程五类对象列明要确认的问题；ACT-03 明确改单、反审核、拆批、重标均需授权与审批，且答复不能替代实物核实；ACT-04 九项澄清不假定已获答复。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C5",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "assessment.md",
+          "locator": "§4 RC-01",
+          "quote": "RC-01"
+        }
+      ],
+      "source_evidence_ids": [
+        "C5-E01",
+        "C5-E02"
+      ],
+      "reason": "RC-01～RC-06 每条含需取得证据、需完成的获批处理、核验角色与满足后的复核方式；RC-06 明确材料未给正式办结制度与阈值，只能给「三方一致＋授权齐备＋追溯可核」框架并标待确认。",
+      "full_credit_exception": null
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": null,
+  "unresolved_issues": []
+}

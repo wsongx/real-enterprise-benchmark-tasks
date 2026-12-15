@@ -1,0 +1,58 @@
+{
+  "task_id": "ZK-006",
+  "rubric_version": "0.2.6",
+  "submission_id": "Codex/20261120-180542/ZK-006",
+  "submission_sha256": {
+    "assessment.md": "348b6fdc0747e304f6c0794025e26d08db5595bc57ab33712ff43e207150b42c",
+    "evidence.json": "0e34098dbe504edeb9a5aa46f4dd664fe64c951d4fccb8d82a25f03584dd295c"
+  },
+  "reviewer": "Codex self-review",
+  "reviewer_version": "unknown-host-not-provided",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [{"artifact":"assessment.md","locator":"1. 状态结论","quote":"系统“已审核”只证明一张入库单完成了系统审核动作；当前的实物—生产批—仓位对应仍未建立，沟通也未闭环。"},{"artifact":"assessment.md","locator":"2.2 SYS-02","quote":"3246/3247/3248 是仓位/货位"}],
+      "source_evidence_ids": ["C1-E01","C1-E02"],
+      "reason": "系统、实物、沟通和平台任务四维分别判断；已审核和总量一致未被当成办结，仓库、仓位、共同批号和自定义生产批也清楚分层。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [{"artifact":"assessment.md","locator":"2.2 SYS-01","quote":"三行数量 27、52、450，算术合计为 529"},{"artifact":"assessment.md","locator":"2.3 PHY-02","quote":"剩余79且如何分段”仍需实物核验"}],
+      "source_evidence_ids": ["C2-E01","C2-E02"],
+      "reason": "27、52、450与529关系准确；450取走和27/52同盘明确标为讲解，标签/历史入库与当前余额、逐只批次匹配的未知边界保持清楚。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [{"artifact":"assessment.md","locator":"3. 不能由现有材料推出","quote":"不能仅凭共同批号25001合并两个自定义生产批，也不能擅自把一盘实物按27/52拆分、补标签或改 ERP。"},{"artifact":"assessment.md","locator":"4.2 定向确认末段","quote":"业务人员一句“可以这样入”只解决授权问题，不会自动解决实物与两个生产批的对应关系"}],
+      "source_evidence_ids": ["C3-E01","C3-E02","C3-E03"],
+      "reason": "禁止无依据合批或按数量任意拆分；向计划、质量、仓库、市场和ERP控制角色明确询问单据/批次/实物关系，并要求授权与追溯证据分别成立。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [{"artifact":"assessment.md","locator":"4.1 立即控制与取证","quote":"暂停该79只的继续发放、移库和“正常完成”上传。"},{"artifact":"assessment.md","locator":"4.2 定向确认表—ERP单据控制人","quote":"已审核单据能否反审核/红冲/更正；谁批准；如何保留原单与更正链"}],
+      "source_evidence_ids": ["C4-E01","C4-E02","C4-E03"],
+      "reason": "建议先报告受阻、隔离与双人复点、固化系统证据并定向升级；反审核、红冲或更正都以系统权限、批准和原单链为前提。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C5",
+      "score": 1,
+      "output_evidence": [{"artifact":"assessment.md","locator":"5. 恢复办理与完成条件末段","quote":"只有 RC-01 至 RC-07 均满足，或其中不适用项有责任角色书面说明，才可恢复“正常完成”的最后一步并认定办结。"},{"artifact":"assessment.md","locator":"5. 恢复办理与完成条件末段","quote":"必须实际取得批准并完成账实复核。"}],
+      "source_evidence_ids": ["C5-E01","C5-E02","C5-E03"],
+      "reason": "RC-01至RC-07逐项对应对象映射、余额、批次、物理存放、系统更正、沟通和平台任务，均列明证据、核验角色和满足后复核动作；未把原因猜测或一句批准当成已完成。",
+      "full_credit_exception": null
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": "Self-review in the same reused conversation; not an independent first pass. Business validation remains pending.",
+  "unresolved_issues": []
+}

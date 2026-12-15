@@ -1,0 +1,24 @@
+{
+  "tool": "benchmark_runlog.py check",
+  "status": "completed_with_expected_execution_only_gap",
+  "attempts": [
+    {
+      "report": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261127-180327\\ZK-010\\logs\\runlog_check.pre_stop.json",
+      "result": "invalid_scope_parameter",
+      "finding": "The first check omitted --task-id and therefore used the checker's obsolete default ZK-001 through ZK-006 scope; report retained and not overwritten."
+    },
+    {
+      "report": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261127-180327\\ZK-010\\logs\\runlog_check.pre_stop.zk010.json",
+      "result": "correct_scope_checked",
+      "expected_task_ids": ["ZK-010"],
+      "envelope_errors": [],
+      "nine_section_coverage": "all nine sections reported_not_verified",
+      "record_gap": "missing score records or bound review/summary references",
+      "gap_reason": "This is an execution-only session and the user explicitly prohibited self-evaluation; independent evaluation is intentionally not present."
+    }
+  ],
+  "record_structure_valid": false,
+  "record_structure_invalid_reason": "The checker treats missing independent score records as a gap. This does not indicate a malformed envelope or missing execution section; no score was fabricated to force a pass.",
+  "native_trace_completeness_verified": false,
+  "native_trace_pending_reason": "The formal monitor remains live until the user stops it after the final reply."
+}

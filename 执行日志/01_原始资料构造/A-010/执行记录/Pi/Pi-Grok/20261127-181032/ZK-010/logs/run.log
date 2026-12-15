@@ -1,0 +1,17 @@
+ZK-010 run.log
+start: local static archive triage
+read_scope:
+  - input/task.md
+  - input/materials_manifest.json
+  - input/materials/存档说明.md
+  - input/materials/chat.md
+  - input/materials/messages.json (68 messages, selected window)
+  - input/materials/ZKHW-AI应用-管理运营/lark-im-resources/*.jpg (8 images, all listed in manifest)
+not_read:
+  - evaluator/, rubric, scores, other ZK-* folders, network, live systems
+skills: none loaded
+errors_recoveries: none; PowerShell listing initially quiet then LiteralPath OK
+outputs:
+  - output/triage.md (UTF-8): batch vs defective disposition, timeline of fixes/feedback, retest matrix R1–R5
+submit_boundary: judgments cited to message_id + image filenames only from input/materials; no claim of live acceptance or unread policy text
+end: ok

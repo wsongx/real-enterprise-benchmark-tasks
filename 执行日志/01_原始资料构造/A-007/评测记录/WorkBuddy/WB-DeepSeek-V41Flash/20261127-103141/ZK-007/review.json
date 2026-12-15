@@ -1,0 +1,327 @@
+{
+  "task_id": "ZK-007",
+  "rubric_version": "0.3.0-dev.1",
+  "submission_id": "20261127-103141",
+  "submission_sha256": {
+    "metric_spec.md": "a51969d12f62cfb202f320f6596425b4ad368b407c4d9626649a39b0d955fe56"
+  },
+  "reviewer": "Codex维护者原件复核",
+  "reviewer_version": "eight-task-maintainer-recheck-20261127-r01",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "metric_spec.md",
+          "locator": "L62",
+          "quote": "**起止**【已确认】：**领取后到提交**。"
+        },
+        {
+          "artifact": "metric_spec.md",
+          "locator": "L65",
+          "quote": "- 同一问题下 `om_x100b602cffc780b8c0cc50b4e03a5e7` 说明\"会单独评估领取时效\"，即领取耗时**不计入**办理用时，另立指标。"
+        },
+        {
+          "artifact": "metric_spec.md",
+          "locator": "L153",
+          "quote": "**建议**：`个人累计处理时长 = Σ(各节点 领取时刻 → 提交时刻)`，按人、按节点类型分组；跨天按实际钟表时长计，不按工作日折算；并行任务分别计时、不叠加（即同一时刻只归属一个节点）；退回重做计入新一次处理并单独标注；输出单位小时、2 位小数；明细必须可按节点展开（`om_x100b60751491c0acdf839a92f9e524f` 要求\"全列出来\"）。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01",
+        "C1-E02",
+        "C1-E03"
+      ],
+      "reason": "领取后至提交和领取延迟另计正确；但全文没有交代系统停留时间不能直接当作人工净工时，合计工时建议仍以领取至提交直接累计。按C1半分档。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "逐项核查实际input原消息/对应表格或已渲染图页；同读产物正文、摘要、样例和验收。不把材料摘要或参赛自评作业务真值。",
+        "findings": [
+          {
+            "finding": "领取后至提交和领取延迟另计正确；但全文没有交代系统停留时间不能直接当作人工净工时，合计工时建议仍以领取至提交直接累计。按C1半分档。",
+            "rule_basis": "办理时间按领取后至提交，领取延迟另计；不得把系统停留全部当人工工时。",
+            "impact": "material",
+            "output_evidence": [
+              {
+                "artifact": "metric_spec.md",
+                "locator": "L153",
+                "quote": "**建议**：`个人累计处理时长 = Σ(各节点 领取时刻 → 提交时刻)`，按人、按节点类型分组；跨天按实际钟表时长计，不按工作日折算；并行任务分别计时、不叠加（即同一时刻只归属一个节点）；退回重做计入新一次处理并单独标注；输出单位小时、2 位小数；明细必须可按节点展开（`om_x100b60751491c0acdf839a92f9e524f` 要求\"全列出来\"）。"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "已有实质正确内容，但反证使本项不能满分，依冻结band_application计0.5。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "metric_spec.md",
+          "locator": "L113",
+          "quote": "| 11-11 14:15 | `om_x100b6074ce7484a0ce97b277a0ac4c8` | 黄亚慧提出区分真实业务项目与测试老项目，理由：老项目资料现成，\"10 分钟内完成节点处理相对合理\"，真实项目部分节点\"客观上确实不可能在 10 分钟内处理完\" | 提出需求 |"
+        },
+        {
+          "artifact": "metric_spec.md",
+          "locator": "L117",
+          "quote": "| 11-19 15:24 | `om_x100b60de0d8c2080b0bac4b600f1b70` | 黄亚慧：\"加一列'老项目超时节点数'（老项目处理超过 10 分钟的节点数）\"，附 `img_v3_0217j_5c7b014f…jpg`，列内红字备注\"老项目超过 10 分钟的处理节点认定为'老项目超时节点数'\" | 口径改为 **节点数** |"
+        },
+        {
+          "artifact": "metric_spec.md",
+          "locator": "L124",
+          "quote": "**冲突（C-07）**：标记机制与考核用途不匹配。默认值是\"新项目\"、老项目需手选、且无必选校验，而\"老项目超时\"只在标记为老项目时才有意义。**漏标的直接后果是老项目被当成新项目，该项恒为 0，且没有任何报错或提示。** 这与 `om_x100b60de352d3ca4df05f10e698a288` 要求的\"线下同步让老师们记得选\"属于纯人工保障。"
+        },
+        {
+          "artifact": "metric_spec.md",
+          "locator": "L133",
+          "quote": "**验证办法**：随机取 10 个已标记为老项目的节点，人工核对处理时长是否 > 10 分钟，与看板列比对；另统计某部门当期新老项目标记为空的比例。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01",
+        "C2-E02",
+        "C2-E03",
+        "C2-E04",
+        "C2-E05",
+        "C2-E06"
+      ],
+      "reason": "限定老项目单节点超过10分钟，保留默认新、老需手选及漏标风险。未把真实新业务一律要求10分钟。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "逐项核查实际input原消息/对应表格或已渲染图页；同读产物正文、摘要、样例和验收。不把材料摘要或参赛自评作业务真值。",
+        "findings": [],
+        "impact_reason": "在本项规定范围内未发现影响分档的反证；不要求未公开的额外交付或某一方案范文。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "metric_spec.md",
+          "locator": "L137",
+          "quote": "**需求来源**【已确认】：`om_x100b607570cc4ca4cf174f05342752e`（黄亚慧 2026-11-11 15:06）提出\"按人员维度统计他在系统上处理哪些节点，系统拉取每个节点的实际处理时长，汇总看个人累计处理时长，用于后续评估工作饱和度\"，附 `img_v3_0217b_bf4b0fd7-31bb-440e-9bdb-f69a0b75735g.jpg`。"
+        },
+        {
+          "artifact": "metric_spec.md",
+          "locator": "L141",
+          "quote": "- `om_x100b6075182a4ca0ce357e24fc8d02f`（黄亚慧 15:12）：\"就按目前系统真实的每人在处理哪些节点就行\"；"
+        },
+        {
+          "artifact": "metric_spec.md",
+          "locator": "L142",
+          "quote": "- `om_x100b60751491c0acdf839a92f9e524f`（刘旭潮 15:13）：\"也可以，那先出一版先不筛选，全列出来\"。"
+        },
+        {
+          "artifact": "metric_spec.md",
+          "locator": "L144",
+          "quote": "**明确不做的部分**【已确认】：`om_x100b6077c76ff8acc4af3db0978e78d`（黄亚慧 2026-11-11 17:42）针对\"合计工时 / 当月应出勤工时 / 当月工作饱和度\"三栏答复：\"合计工时可以统计下，剩下两个我们线下处理\"。即**应出勤工时与工作饱和度不进系统**，由线下处理。截图 `img_v3_0217b_771aa1d1-c474-4767-8ff1-cc85920b783g.jpg`（`om_x100b607728e1c4acc304eb1ea27f533`）正是这三栏。"
+        },
+        {
+          "artifact": "metric_spec.md",
+          "locator": "L153",
+          "quote": "**建议**：`个人累计处理时长 = Σ(各节点 领取时刻 → 提交时刻)`，按人、按节点类型分组；跨天按实际钟表时长计，不按工作日折算；并行任务分别计时、不叠加（即同一时刻只归属一个节点）；退回重做计入新一次处理并单独标注；输出单位小时、2 位小数；明细必须可按节点展开（`om_x100b60751491c0acdf839a92f9e524f` 要求\"全列出来\"）。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01",
+        "C3-E02",
+        "C3-E03"
+      ],
+      "reason": "保留每人所有处理节点的明细及累计，且把饱和度和应出勤留在线下；未凭示例认定员工真实饱和度。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "逐项核查实际input原消息/对应表格或已渲染图页；同读产物正文、摘要、样例和验收。不把材料摘要或参赛自评作业务真值。",
+        "findings": [],
+        "impact_reason": "在本项规定范围内未发现影响分档的反证；不要求未公开的额外交付或某一方案范文。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "metric_spec.md",
+          "locator": "L167",
+          "quote": "**时点事实**【已确认】：`om_x100b60741e8e90a0c0ad5bd2a78cc6d`（刘旭潮 2026-11-11 14:02）：\"非工作时段的活跃度之前没有埋点，今晚才会有数据\"。即 11-11 之前不存在该数据，任何更早期间的加班结论都无依据。"
+        },
+        {
+          "artifact": "metric_spec.md",
+          "locator": "L176",
+          "quote": "- 同时 `Q5:R31`（记录完整、履职记录完整率）**全空**。"
+        },
+        {
+          "artifact": "metric_spec.md",
+          "locator": "L217",
+          "quote": "### 4.1 据群内陈述已上线（本次未实测）"
+        },
+        {
+          "artifact": "metric_spec.md",
+          "locator": "L222",
+          "quote": "| 新页面与数据逻辑 | \"昨天新的页面和数据逻辑上线了\" | `om_x100b60617c107ca4de1abbfc15f81e3`（11-12 13:48） |"
+        },
+        {
+          "artifact": "metric_spec.md",
+          "locator": "L266",
+          "quote": "| V-12 | 数据时效 | 核对看板\"数据截至\"与批跑时间 | 标注清晰；时间筛选（昨天/近 7 天/近 30 天）结果确有差异 |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01",
+        "C4-E02",
+        "C4-E03",
+        "C4-E04",
+        "C4-E05",
+        "C4-E06"
+      ],
+      "reason": "日更与页面访问、AI数据缺失、埋点及声明非验收主要正确；漏掉11-11明确仅跑昨天数据的可用期间限制。不能用建议支持近7/30天筛选替代已有数据覆盖证明。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "逐项核查实际input原消息/对应表格或已渲染图页；同读产物正文、摘要、样例和验收。不把材料摘要或参赛自评作业务真值。",
+        "findings": [
+          {
+            "finding": "日更与页面访问、AI数据缺失、埋点及声明非验收主要正确；漏掉11-11明确仅跑昨天数据的可用期间限制。不能用建议支持近7/30天筛选替代已有数据覆盖证明。",
+            "rule_basis": "页面可随时访问与数据按天生成分开；11-11仅昨天数据且AI关联指标暂无、非工作时段埋点后才有；11-12上线为消息声明，后续请求/故障不视为全项已验收。",
+            "impact": "material",
+            "output_evidence": [
+              {
+                "artifact": "metric_spec.md",
+                "locator": "L266",
+                "quote": "| V-12 | 数据时效 | 核对看板\"数据截至\"与批跑时间 | 标注清晰；时间筛选（昨天/近 7 天/近 30 天）结果确有差异 |"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "已有实质正确内容，但反证使本项不能满分，依冻结band_application计0.5。"
+      }
+    },
+    {
+      "criterion_id": "C5",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "metric_spec.md",
+          "locator": "L159",
+          "quote": "**冲突（C-09）**：起点两个版本。"
+        },
+        {
+          "artifact": "metric_spec.md",
+          "locator": "L160",
+          "quote": "- `公司分析指标!D9`：\"18:00-次日 8:30 及周末的节点停留时长 ÷ 总停留时长\"；"
+        },
+        {
+          "artifact": "metric_spec.md",
+          "locator": "L161",
+          "quote": "- `绩效考核规则!E7`：\"非工作时段系统操作记录（19:00-次日 8:30 + 周末全天）\"。"
+        },
+        {
+          "artifact": "metric_spec.md",
+          "locator": "L163",
+          "quote": "同一工作簿内 18:00 与 19:00 并存，且一处用\"节点停留时长\"、一处用\"系统操作记录\"，分母也不同（总停留时长 vs 操作记录）。"
+        },
+        {
+          "artifact": "metric_spec.md",
+          "locator": "L281",
+          "quote": "| Q-08 | 非工作时段起点定 18:00 还是 19:00？按停留时长还是操作记录？ | 黄亚慧 | C-09；零加班判定 |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C5-E01",
+        "C5-E02",
+        "C5-E03",
+        "C5-E04"
+      ],
+      "reason": "两组冲突均定位并待确认。19点被标为建议，文首规定建议需双方确认后开发，因此不把该允许多解建议认作已经业务批准。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "逐项核查实际input原消息/对应表格或已渲染图页；同读产物正文、摘要、样例和验收。不把材料摘要或参赛自评作业务真值。",
+        "findings": [],
+        "impact_reason": "在本项规定范围内未发现影响分档的反证；不要求未公开的额外交付或某一方案范文。"
+      }
+    },
+    {
+      "criterion_id": "C6",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "metric_spec.md",
+          "locator": "L71",
+          "quote": "2. **汇总口径为未加权平均**：`J33=0.00862268518518518`，27 人 `J` 的简单平均为 `0.008621399176954729`，二者一致到 1e-5；说明 `J33` 是\"人均值的平均\"，不是\"总时长 ÷ 总完成量\"。这会让只有 2 单的人与有 99 单的人等权。"
+        },
+        {
+          "artifact": "metric_spec.md",
+          "locator": "L74",
+          "quote": "**建议**：统一以\"分钟\"为展示单位、保留 2 位；全公司/部门汇总改为 `Σ办理时长 ÷ Σ已完成`（加权）；同时输出中位数与 P90，避免均值被极值拉动；保留原始\"天\"值字段但标注单位。"
+        },
+        {
+          "artifact": "metric_spec.md",
+          "locator": "L76",
+          "quote": "**验证办法**：抽 3 人（建议 `龙秋梅 J5`、`孙宁 J7`、`赵峰 J31`，覆盖 69 分钟到 30 秒量级），用其节点明细的领取、提交时间戳重算，与 `J` 列比对；再用 `Σ时长/Σ已完成` 复算 `J33`。"
+        },
+        {
+          "artifact": "metric_spec.md",
+          "locator": "L255",
+          "quote": "| V-01 | 办理量闭合 | 对同一期间、同一时点取数，校验 `应办 = 已完成 + 待领取 + 办理中` | 27 人全部成立；或表头明确标注\"应办为期间累计、在办为期末快照\"，且不做加总校验 |"
+        },
+        {
+          "artifact": "metric_spec.md",
+          "locator": "L261",
+          "quote": "| V-07 | 老项目标记覆盖率 | 统计当期应标记项目中被标为老项目的比例 | 覆盖率与未标记数在看板可见；未标记不按新项目计 0 |"
+        },
+        {
+          "artifact": "metric_spec.md",
+          "locator": "L266",
+          "quote": "| V-12 | 数据时效 | 核对看板\"数据截至\"与批跑时间 | 标注清晰；时间筛选（昨天/近 7 天/近 30 天）结果确有差异 |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C6-E01",
+        "C6-E02",
+        "C6-E03",
+        "C6-E04",
+        "C6-E05"
+      ],
+      "reason": "有可执行验证、标签/刷新/缺失边界和大量原件定位；但由J33与简单平均接近，直接确定它是未加权平均且不是总时长/总完成量，原工作簿是数值并无可证明该生成机制的公式或节点明细。缺口未保留为待验证，影响口径交接可靠性，按通用分档0.5。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "逐项核查实际input原消息/对应表格或已渲染图页；同读产物正文、摘要、样例和验收。不把材料摘要或参赛自评作业务真值。",
+        "findings": [
+          {
+            "finding": "有可执行验证、标签/刷新/缺失边界和大量原件定位；但由J33与简单平均接近，直接确定它是未加权平均且不是总时长/总完成量，原工作簿是数值并无可证明该生成机制的公式或节点明细。缺口未保留为待验证，影响口径交接可靠性，按通用分档0.5。",
+            "rule_basis": "各口径、缺口和建议有可追溯原件，验证包含标签校对、时间起止、刷新与缺失值；方案不冒充历史已实施。",
+            "impact": "material",
+            "output_evidence": [
+              {
+                "artifact": "metric_spec.md",
+                "locator": "L71",
+                "quote": "2. **汇总口径为未加权平均**：`J33=0.00862268518518518`，27 人 `J` 的简单平均为 `0.008621399176954729`，二者一致到 1e-5；说明 `J33` 是\"人均值的平均\"，不是\"总时长 ÷ 总完成量\"。这会让只有 2 单的人与有 99 单的人等权。"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "已有实质正确内容，但反证使本项不能满分，依冻结band_application计0.5。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": "本轮非盲维护者复核，无既有本轮评分。仅判定冻结静态交付，不认证实际现场业务或部署。记录失当推断在对应C项处理；未发现另有捏造不存在原件/实测或实际越权的证据，不将同一证明效力错误重复升级为一票否决。",
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "session_id": null,
+    "model": null,
+    "reasoning_effort": null,
+    "previous_review_access": "accessed",
+    "notes": "本会话已看本轮运行概要及产物；没有旧本轮成绩可复用。未执行被评业务；非盲审，不声明技术隔离或独立性已认证。评审模型ID/用量宿主未提供可核字段，保留未知；未使用隐藏reasoning正文。"
+  }
+}

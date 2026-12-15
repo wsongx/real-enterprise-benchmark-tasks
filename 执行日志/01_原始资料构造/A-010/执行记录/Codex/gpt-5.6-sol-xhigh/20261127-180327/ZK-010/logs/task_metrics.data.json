@@ -1,0 +1,78 @@
+{
+  "execution": {
+    "elapsed_seconds": {
+      "value": 452.75,
+      "source": {
+        "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261127-180327\\run.log",
+        "locator": "seq 160 TASK_START to seq 291 OUTPUT_SUBMITTED"
+      },
+      "scope": "task_execution",
+      "missing_reason": null
+    },
+    "input_tokens": {
+      "value": null,
+      "source": {
+        "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261127-180327\\ZK-010\\logs\\native-execution-live\\monitor_summary.json",
+        "locator": "final NATIVE_USAGE_SUMMARY pending user stop"
+      },
+      "scope": "task_execution",
+      "missing_reason": "The dedicated-session native totals include monitoring preparation, run logging, business work, and the final reply and are not automatically separable to the start-to-submit interval; the final session summary is also intentionally pending until the user stops collection after the final reply."
+    },
+    "output_tokens": {
+      "value": null,
+      "source": {
+        "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261127-180327\\ZK-010\\logs\\native-execution-live\\monitor_summary.json",
+        "locator": "final NATIVE_USAGE_SUMMARY pending user stop"
+      },
+      "scope": "task_execution",
+      "missing_reason": "Same scope mismatch and pending-stop condition as execution input_tokens."
+    }
+  },
+  "evaluation": {
+    "elapsed_seconds": {
+      "value": null,
+      "source": {"path": null, "locator": null},
+      "scope": "task_evaluation",
+      "missing_reason": "No evaluation was performed in this execution session."
+    },
+    "input_tokens": {
+      "value": null,
+      "source": {"path": null, "locator": null},
+      "scope": "task_evaluation",
+      "missing_reason": "No evaluation was performed in this execution session."
+    },
+    "output_tokens": {
+      "value": null,
+      "source": {"path": null, "locator": null},
+      "scope": "task_evaluation",
+      "missing_reason": "No evaluation was performed in this execution session."
+    }
+  },
+  "session_tool_calls_through_post_submit_snapshot": {
+    "value": 28,
+    "source": {
+      "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261127-180327\\run.log",
+      "locator": "distinct host_export custom_tool_call tool_call_id values observed when this metric was logged"
+    },
+    "scope": "dedicated_session_including_setup_logs_and_post_submit_logging",
+    "missing_reason": null,
+    "provisional": true
+  },
+  "session_tool_results_through_post_submit_snapshot": {
+    "value": 28,
+    "source": {
+      "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261127-180327\\run.log",
+      "locator": "distinct host_export custom_tool_call_output tool_call_id values observed when this metric was logged"
+    },
+    "scope": "dedicated_session_including_setup_logs_and_post_submit_logging",
+    "missing_reason": null,
+    "provisional": true
+  },
+  "cost": {
+    "value": null,
+    "source": {"path": null, "locator": null},
+    "scope": "dedicated_session",
+    "missing_reason": "The host did not expose verified billing cost."
+  },
+  "measurement_note": "Elapsed time is the actual external start-to-submit boundary. Token totals remain available only as a broader dedicated-session scope and will be finalized by codex_monitor.py stop after the final reply; cached input and reasoning output are subdivisions and must not be added to input/output totals."
+}

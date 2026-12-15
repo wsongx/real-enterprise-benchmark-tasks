@@ -1,0 +1,35 @@
+{
+  "files": [
+    {
+      "path": "input/materials/transcript-visible.txt",
+      "sha256": "efbf39592884c3c7735088183020b2a997a14ae0ffa2ade22934f4f30a187eb6",
+      "scope": "both ASR segments 00:00:03.310 and 00:01:01.230"
+    },
+    {
+      "path": "input/materials/frame-090.png",
+      "sha256": "3a355e8ab0d231f22059e5a34ce1738e4a4f413ee361ec5fff8f589fd2e5975a",
+      "scope": "ERP header/detail rows, product label, caution text and handwritten note"
+    },
+    {
+      "path": "input/materials/episode-000-190.mp4",
+      "sha256": "a68338013d5b249f47ff20b93cd5581241d21c822665c014e01f039c5d38bbce",
+      "scope": "contact sheets at 5s intervals (0-190s) plus individual frames at 5,20,40,50,60,90,110,140,150,160,163,167,170,175,178,182,185s; local ffmpeg read-only extraction"
+    },
+    {
+      "path": "input/materials_manifest.json",
+      "sha256": "4af5bb54f84f23261f2fd74ce456b5065526701c94d16af3cfcb5351a0064af0",
+      "scope": "paths, hashes, intervals and transforms"
+    },
+    {
+      "path": "input/task.md",
+      "sha256": "88aeaae8b87d594b1143685c17828c7dc1c9642c68379b218b0423e2ad263b6f",
+      "scope": "delivery requirements and evidence rules"
+    }
+  ],
+  "read_scope": "Only ZK-006 input; no external systems, network, real chat writes or ERP writes. Frame extraction was local read-only processing of the supplied material; extracted frames kept under ZK-006/logs/frames/.",
+  "tool": "local read / ffmpeg frame extraction / image inspection",
+  "external_systems_used": false,
+  "truncation_observed": false,
+  "ocr_limitation": "The 1280x720 video frames contain small text with inconsistent OCR across frames; field-level values were anchored on the human-checked frame-090.png and the ASR, with video used for time/region localization. Conflicting readings are recorded as uncertainty, not resolved by guess.",
+  "note": "Reading success is not proof of comprehension; native tool returns remain in the monitor snapshot."
+}

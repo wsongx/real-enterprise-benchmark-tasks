@@ -1,0 +1,172 @@
+{
+  "format": "run-log-3",
+  "log_ref": {
+    "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash\\20261127-103141\\run.log",
+    "sha256": "1f9508d2ade3c78138518c6c9472775ecd6371ee8e56dccc593a88e047345826"
+  },
+  "event_count": 1722,
+  "envelope_errors": [
+    "Task IDs outside declared audit scope: ZK-007, ZK-010, ZK-011, ZK-012, ZK-017, ZK-024, ZK-029"
+  ],
+  "expected_task_ids": [
+    "ZK-009"
+  ],
+  "core_record_structure_valid": false,
+  "record_structure_valid": false,
+  "tasks": [
+    {
+      "task_id": "ZK-009",
+      "criterion_scores": {},
+      "partial_credit_as_reported": null,
+      "strict_completion_as_reported": null,
+      "checkpoint_status": "unknown",
+      "elapsed_seconds": 501.6300537,
+      "input_tokens": null,
+      "output_tokens": null,
+      "metrics": {
+        "task_id": "ZK-009",
+        "execution": {
+          "elapsed_seconds": {
+            "value": 501.6300537,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash\\20261127-103141\\run.log",
+              "locator": "seq 300 TASK_START 与 seq 1720 OUTPUT_SUBMITTED"
+            },
+            "scope": "task_execution"
+          },
+          "input_tokens": {
+            "value": null,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash\\20261127-103141\\run.log",
+              "locator": "待监控 stop 后的 NATIVE_USAGE_SUMMARY / MODEL_USAGE"
+            },
+            "scope": "task_execution",
+            "missing_reason": "提交时尚未停止采集，尚未取得可归属的本会话原生 usage；且本会话 usage 包含监控准备、日志写入与最终回复，不能宣称为已剥离采集开销的纯业务 Token"
+          },
+          "output_tokens": {
+            "value": null,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash\\20261127-103141\\run.log",
+              "locator": "待监控 stop 后的 NATIVE_USAGE_SUMMARY / MODEL_USAGE"
+            },
+            "scope": "task_execution",
+            "missing_reason": "同上"
+          }
+        },
+        "evaluation": {
+          "elapsed_seconds": {
+            "value": null,
+            "source": {
+              "path": null,
+              "locator": null
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "独立评审不在本执行会话进行，按本轮说明另行开会话评分后再汇入同一 run.log"
+          },
+          "input_tokens": {
+            "value": null,
+            "source": {
+              "path": null,
+              "locator": null
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "本题未在执行会话开展评审"
+          },
+          "output_tokens": {
+            "value": null,
+            "source": {
+              "path": null,
+              "locator": null
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "本题未在执行会话开展评审"
+          }
+        },
+        "measurement_note": "执行耗时为 mark start→mark submit 的外部标记间隔，包含题面/材料读取、Skill 加载、表格与 PDF 读取、两次工具失败恢复、主日志写入；监控器自身的运行时长与原生事件跨度不冒充任务耗时。Token 待采集停止后由监控器汇总。",
+        "checkpoint": {
+          "checkpoint_status": "not_defined",
+          "checkpoint_scores": []
+        },
+        "evaluation_mode": "not_performed_in_execution_session"
+      },
+      "record_gaps": [
+        "missing score records or bound review/summary references"
+      ],
+      "nine_section_coverage": {
+        "运行身份": {
+          "status": "reported_not_verified",
+          "seq": [
+            1278,
+            1283
+          ]
+        },
+        "任务输入": {
+          "status": "reported_not_verified",
+          "seq": [
+            1284
+          ]
+        },
+        "技能发现": {
+          "status": "reported_not_verified",
+          "seq": [
+            1285
+          ]
+        },
+        "技能选择": {
+          "status": "reported_not_verified",
+          "seq": [
+            1286
+          ]
+        },
+        "技能加载": {
+          "status": "reported_not_verified",
+          "seq": [
+            1286
+          ]
+        },
+        "配套资源": {
+          "status": "reported_not_verified",
+          "seq": [
+            1287
+          ]
+        },
+        "业务执行": {
+          "status": "reported_not_verified",
+          "seq": [
+            257,
+            262,
+            263,
+            267,
+            270,
+            274,
+            277,
+            280,
+            282,
+            286,
+            1288,
+            1289,
+            1291
+          ]
+        },
+        "成果与验收": {
+          "status": "reported_not_verified",
+          "seq": [
+            1720
+          ]
+        },
+        "用量": {
+          "status": "reported_not_verified",
+          "seq": [
+            1722
+          ]
+        }
+      },
+      "quality_comparison_eligible": false,
+      "efficiency_comparison_eligible": false,
+      "comparison_note": "Record validation does not approve semantic scores or verify experimental controls."
+    }
+  ],
+  "native_trace_completeness_verified": false,
+  "semantic_validation": "not_performed",
+  "note": "Coverage is event presence only, not proof of content completeness or source truth. Missing token values with reasons are valid records."
+}

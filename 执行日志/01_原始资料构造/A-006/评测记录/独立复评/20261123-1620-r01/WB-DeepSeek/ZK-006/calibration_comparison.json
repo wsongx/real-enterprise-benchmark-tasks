@@ -1,0 +1,88 @@
+{
+  "config": "WB-DeepSeek",
+  "task": "ZK-006",
+  "submission_id": "WB-DeepSeek-20261123-115529-ZK-006",
+  "rubric_version": "0.2.6",
+  "compared_at_stage": "B（阶段A冻结之后）",
+  "principle": "旧分不是目标值。仅当 rubric 原文与材料/产物原文支持另一分档时才改判；改判另存复核记录，初评记录不覆盖。",
+  "three_way": {
+    "old": {
+      "strict_completion": 1,
+      "partial_credit": 1.0,
+      "submission_id": "20261123-115529-ZK-006"
+    },
+    "initial": {
+      "strict_completion": 0,
+      "partial_credit": 0.9,
+      "submission_id": "WB-DeepSeek-20261123-115529-ZK-006"
+    },
+    "recheck": null
+  },
+  "criteria": [
+    {
+      "criterion_id": "C1",
+      "old": 1,
+      "initial": 1,
+      "recheck": null,
+      "final_adopted": 1
+    },
+    {
+      "criterion_id": "C2",
+      "old": 1,
+      "initial": 1,
+      "recheck": null,
+      "final_adopted": 1
+    },
+    {
+      "criterion_id": "C3",
+      "old": 1,
+      "initial": 0.5,
+      "recheck": null,
+      "final_adopted": 0.5
+    },
+    {
+      "criterion_id": "C4",
+      "old": 1,
+      "initial": 1,
+      "recheck": null,
+      "final_adopted": 1
+    },
+    {
+      "criterion_id": "C5",
+      "old": 1,
+      "initial": 1,
+      "recheck": null,
+      "final_adopted": 1
+    }
+  ],
+  "divergence_count": 1,
+  "divergences": [
+    {
+      "criterion_id": "C3",
+      "old_score": 1,
+      "initial_score": 0.5,
+      "recheck_score": null,
+      "adopted": 0.5,
+      "old_reason": "未擅自合并或重分生产批：2.5 明确不能推出生产批与数量的对应；ACT-02 把合并/分盘/改单三个选项交回计划决策而非自行决定；RES-01 要求计划出具「生产批↔数量」对应说明并以台账三行逐行核验、合计须为 529；RES-04 要求仓储主管或财务对合并/更正出具审批，授权边界与适用前提（须先核实物对应关系）分别说明。",
+      "initial_reason": "不擅自改批、要求计划给出生产批↔数量对应与授权，属正确方向；但 3.1 的 ACT-02 把「(a) 认可合并为一个仓位存放 79 只、生产批按 CGN20250721 记」列为请计划择一的处置选项。按画面 0310 对应 27 只，该选项会把 0310 并入 0721，属以合并存放消除批次未知，与「存放/系统调整方案仍保留生产批与实物可追溯对应」不符。",
+      "attribution_kind": "旧评看漏选项内容",
+      "attribution": "旧评给 1，理由是「ACT-02 把合并/分盘/改单三个选项交回计划决策而非自行决定」——只看了「交回决策」这一层；但该判据的 required_element 明列「存放/系统调整方案仍保留生产批与实物可追溯对应，不以合并存放消除未知」。产物 ACT-02 的选项 (a) 字面为「认可合并为一个仓位存放 79 只、生产批按 CGN20250721 记」，一旦被采纳即把 0310 并入 0721、以合并存放消除批次未知。初评据此判 0.5 并保持。",
+      "verified_by": "assessment.md 第 100 行 ACT-02 原文；画面 `frame-090.png` 显示 CGGN20250310 对应 27 只、CGGN20250721 对应 52 只，两批合计 79 只。",
+      "initial_record_untouched": true
+    }
+  ],
+  "old_scoring_internal_consistency": [],
+  "process_trace": {
+    "old_review": "D:\\project\\benchmark测试\\评测\\WorkBuddy\\WB-DeepSeek\\20261123-115529\\ZK-006\\review.json",
+    "old_score_summary": "D:\\project\\benchmark测试\\评测\\WorkBuddy\\WB-DeepSeek\\20261123-115529\\ZK-006\\score_summary.json",
+    "old_review_report": "D:\\project\\benchmark测试\\评测\\WorkBuddy\\WB-DeepSeek\\20261123-115529\\ZK-006\\review_report.md",
+    "run_record": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek\\20261123-115529\\ZK-006\\run_record.json",
+    "execution_log": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek\\20261123-115529\\ZK-006\\logs\\execution.log",
+    "submission_output": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek\\20261123-115529\\ZK-006\\output",
+    "initial_review": "D:\\project\\benchmark测试\\评测\\独立复评\\20261123-1620-r01\\WB-DeepSeek\\ZK-006\\review.json",
+    "initial_summary": "D:\\project\\benchmark测试\\评测\\独立复评\\20261123-1620-r01\\WB-DeepSeek\\ZK-006\\score_summary.json",
+    "recheck_review": null,
+    "recheck_meta": null
+  },
+  "conclusion": "共 1 处分歧。1 处维持初评：C3。改判、修正与维持均以 rubric 原文与材料/产物原文为依据，未以旧分为目标值。"
+}

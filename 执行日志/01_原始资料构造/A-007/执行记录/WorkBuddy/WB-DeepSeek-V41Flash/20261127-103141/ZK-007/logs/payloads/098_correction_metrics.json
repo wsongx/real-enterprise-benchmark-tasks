@@ -1,0 +1,28 @@
+{
+ "corrects_seq": 212,
+ "correction_type": "field_supersede",
+ "field": "execution.input_tokens / execution.output_tokens",
+ "old_value": {
+  "input_tokens": null,
+  "output_tokens": null
+ },
+ "new_value": {
+  "input_tokens": 4548331,
+  "output_tokens": 57004,
+  "unique_recorded_usage_calls": 49,
+  "superseded_by_seq": 244,
+  "scope": "task_execution",
+  "scope_note": "专用会话的已记录总量，含监控准备、日志写入与最终回复，非纯业务 Token；不得标成已剥离采集开销",
+  "coverage": "recorded_completions_only_not_billing_verified",
+  "session_completion_verified": false
+ },
+ "source": {
+  "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash\\20261127-103141\\ZK-007\\logs\\native-execution\\monitor_summary.json",
+  "sha256": "dc82cc9d5887a56fa6ab8dd7b23cb6c2dc9fd5fbff1eed4fe3560a095ed0a526"
+ },
+ "unchanged": {
+  "execution.elapsed_seconds": 209.1697188,
+  "elapsed_basis": "TASK_START seq94 → OUTPUT_SUBMITTED seq194 的外部标记区间",
+  "range_mismatch_note": "Token 覆盖整个专用会话（含准备与最终回复），耗时只覆盖 start→submit，两者起止范围不同，效率比较前需统一口径"
+ }
+}

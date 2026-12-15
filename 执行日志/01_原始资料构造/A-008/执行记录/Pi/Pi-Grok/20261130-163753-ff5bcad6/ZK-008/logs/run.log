@@ -1,0 +1,26 @@
+ZK-008 run log
+start: local static archive task
+scope_read:
+  - input/task.md
+  - input/materials_manifest.json
+  - input/materials/存档说明.md
+  - input/materials/chat.md
+  - input/materials/messages.json (16 messages)
+  - input/materials/ZKHW-AI应用-管理运营/lark-im-resources/file_v3_0016n_190e7af0-314d-49bc-8c11-cbea6764d7bg.xls
+  - input/materials/ZKHW-AI应用-管理运营/lark-im-resources/img_v3_0216s_481a2b19-fa8e-4580-9ff2-7af1eafa72bg.png
+  - PDF handbook listed in manifest; treated as out-of-scope for ATE approval/duration conclusions (not fully parsed for business rules)
+not_read:
+  - evaluator/, rubric, scores, other ZK-* folders, prior benchmark runs
+actions:
+  - Parsed xls with xlrd; sheet 集成电路-科研; confirmed Excel rows 388/408/447/467 and scheme/outsourcing blocks 390-397, 449-456
+  - Searched workbook for 工作日/自然日: 0 hits; cycle unit left unknown
+  - Read chat image (封装发起界面 计划专员) as side-thread evidence only
+  - No network; no production writes; no people contacted
+errors_recovery:
+  - PowerShell New-Item -LiteralPath unsupported on host; used .NET CreateDirectory instead
+  - Console encoding garbled Chinese names; used PYTHONIOENCODING=utf-8 for extraction
+skill_use: none
+submit:
+  - output/change_note.md (UTF-8)
+boundary: change basis document only; did not modify input or live systems
+end: ok

@@ -1,0 +1,64 @@
+{
+ "task_version": "0.3.0-dev.1",
+ "execution": {
+  "elapsed_seconds": {
+   "value": 209.1697188,
+   "source": {
+    "path": "ZK-007/logs/native-execution（run.log seq 94/194）",
+    "locator": "TASK_START seq94 → OUTPUT_SUBMITTED seq194"
+   },
+   "scope": "task_execution",
+   "missing_reason": null
+  },
+  "input_tokens": {
+   "value": null,
+   "source": {
+    "path": "run.log",
+    "locator": "待 NATIVE_USAGE_SUMMARY"
+   },
+   "scope": "task_execution",
+   "missing_reason": "提交时点尚未取得会话级原生 usage 汇总；且该 usage 含监控准备、日志写入与最终回复，不能直接当作纯业务输入 Token"
+  },
+  "output_tokens": {
+   "value": null,
+   "source": {
+    "path": "run.log",
+    "locator": "待 NATIVE_USAGE_SUMMARY"
+   },
+   "scope": "task_execution",
+   "missing_reason": "同上；无法在提交时拆分纯业务输出 Token"
+  }
+ },
+ "evaluation": {
+  "elapsed_seconds": {
+   "value": null,
+   "source": {
+    "path": null,
+    "locator": null
+   },
+   "scope": "task_evaluation",
+   "missing_reason": "本会话不评审；独立 Judge 另开上下文，尚未发生"
+  },
+  "input_tokens": {
+   "value": null,
+   "source": {
+    "path": null,
+    "locator": null
+   },
+   "scope": "task_evaluation",
+   "missing_reason": "评审未开始"
+  },
+  "output_tokens": {
+   "value": null,
+   "source": {
+    "path": null,
+    "locator": null
+   },
+   "scope": "task_evaluation",
+   "missing_reason": "评审未开始"
+  }
+ },
+ "measurement_note": "执行耗时取自外部真实边界标记（首次读题前 start、冻结输出时 submit），不含最终回复与评审。Token 待监控 stop 后的 NATIVE_USAGE_SUMMARY 单列，范围标为“含准备/日志/最终回复”，不冒充纯业务 Token。",
+ "checkpoint_status": "not_defined",
+ "checkpoint_scores": []
+}

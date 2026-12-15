@@ -1,0 +1,128 @@
+{
+  "task_id": "ZK-006",
+  "rubric_version": "0.2.6",
+  "submission_id": "20261120-180315",
+  "submission_sha256": {
+    "assessment.md": "fc81cb7ad947d1eb337c17ec31906ea487d23aff751f5e75dc29d89481e9c883",
+    "evidence.json": "82832b4609d22ab0e9ef53c48b4a42e75a86280f332e480a3b5e44f47c6e37e7"
+  },
+  "reviewer": "WorkBuddy（同会话自评）",
+  "reviewer_version": "self_review-20261120",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "assessment.md",
+          "locator": "一、状态结论",
+          "quote": "不能认定该笔入库已办结"
+        },
+        {
+          "artifact": "assessment.md",
+          "locator": "CLM-05",
+          "quote": "数量一致不等于分仓正确"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01",
+        "C1-E02"
+      ],
+      "reason": "区分系统已审核/已录入与实物能否按生产批分仓；明确不能仅因已审核或合计相同判定无异常办结。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "assessment.md",
+          "locator": "CLM-02",
+          "quote": "CBB202509090029"
+        },
+        {
+          "artifact": "assessment.md",
+          "locator": "CLM-06",
+          "quote": "历史单据/已审核记录不自动证明当前库存余额"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01",
+        "C2-E02"
+      ],
+      "reason": "为状态结论提供可回查依据：27/52/450=529、单据编号、实物标签25001/529，区分画面/讲解/推断，并说明历史单据不证明当前余额。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "assessment.md",
+          "locator": "三、当前推进",
+          "quote": "保留批次追溯"
+        },
+        {
+          "artifact": "assessment.md",
+          "locator": "四、恢复条件",
+          "quote": "对应计划"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01",
+        "C3-E02"
+      ],
+      "reason": "不擅自合并或重分生产批，不凭型号/总量认定对应；提出向对应计划确认批次与单据/实物匹配，保留批次追溯。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "assessment.md",
+          "locator": "三、当前推进",
+          "quote": "以下均为**建议**，尚未执行"
+        },
+        {
+          "artifact": "assessment.md",
+          "locator": "四、恢复条件",
+          "quote": "均**未获批准、未执行**"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01",
+        "C4-E02"
+      ],
+      "reason": "当下建议报告受阻、保留证据并在群里艾特计划升级；改单/回退仅作需授权与追溯保障的备选，不要求新建真实业务。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C5",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "assessment.md",
+          "locator": "四、恢复条件",
+          "quote": "满足后如何复核再继续"
+        },
+        {
+          "artifact": "assessment.md",
+          "locator": "四、恢复条件",
+          "quote": "满足后如何复核再继续"
+        }
+      ],
+      "source_evidence_ids": [
+        "C5-E01",
+        "C5-E02"
+      ],
+      "reason": "恢复条件逐项关联CLM标识，说明所需证据/获批更正、角色与复核方法；未把猜测写成事实，不凭\"已处理\"认定可恢复。",
+      "full_credit_exception": null
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": "self_review。画面产品型号读法不一不硬定；结论/理由/恢复条件分列可独立核对。",
+  "unresolved_issues": []
+}

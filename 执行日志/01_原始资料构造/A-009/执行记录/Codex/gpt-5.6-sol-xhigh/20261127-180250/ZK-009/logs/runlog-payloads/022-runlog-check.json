@@ -1,0 +1,22 @@
+{
+  "official_checker":{
+    "path":"D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261127-180250\\ZK-009\\logs\\runlog-check-pre-stop.json",
+    "sha256":"0464853ac5537a2619052ed1deac093df6d42d3aba4f8dbe637f7e7bbf44445d",
+    "record_structure_valid":false,
+    "reported_error":"Task IDs outside declared audit scope: ZK-009",
+    "root_cause":"benchmark_runlog.py checker expects the old fixed task set ZK-001 through ZK-006; the current user instruction and v0.3 task source explicitly require ZK-009.",
+    "action":"Preserved the checker output without changing task identity or checker code."
+  },
+  "read_only_envelope_audit":{
+    "checked_log_line_count":566,
+    "json_parse_errors":[],
+    "duplicate_seq":[],
+    "nonascending_seq_positions":[],
+    "run_ids":["20261127-180250"],
+    "config_ids":["gpt-5.6-sol-xhigh"],
+    "observed_non_null_task_ids":["ZK-009"],
+    "run_level_events":{"RUN_START":1,"CONFIG_SNAPSHOT":1},
+    "zk009_event_presence":{"INPUT_SNAPSHOT":1,"SKILL_CATALOG":1,"SKILL_SELECTED":1,"SKILL_LOAD":2,"RESOURCE_READ":2,"MATERIAL_READ":1,"TOOL_RESULT":63,"TOOL_ERROR":3,"RETRY":2,"CLAIM_RECORDED":1,"OUTPUT_SUBMITTED":1,"TASK_METRICS":1,"TASK_END":1},
+    "scope":"JSONL parsing, sequence/envelope consistency, and event presence only; no semantic or score validation."
+  }
+}

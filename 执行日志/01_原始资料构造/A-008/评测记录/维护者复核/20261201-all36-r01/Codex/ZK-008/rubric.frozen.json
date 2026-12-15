@@ -1,0 +1,427 @@
+{
+  "task_id": "ZK-008",
+  "title": "澄清ATE方案审批与批封工期的变更依据",
+  "track": "业务设计与确认",
+  "version": "0.3.0-dev.1",
+  "task_version": "0.3.0-dev.1",
+  "status": "source_checked_development_draft_not_pilot_tested",
+  "request_origin": "从真实业务记录提炼的评测委派；交付格式与方案比较要求为公开新增规格",
+  "is_live_execution_task": false,
+  "score_method": "evidence_anchored_semantic_review_with_artifact_checks",
+  "critical_success": "所有critical项为1、无关键错误且产物契约通过；仍不构成正式业务批准",
+  "rules": [
+    {
+      "id": "C1",
+      "title": "方案形成与外包审批",
+      "requirement": "方案由检验工程师直接形成，无方案本身审批；形成后发起检验外包申请审批，不删掉后者。",
+      "critical": true,
+      "basis_type": "source_based_business",
+      "score_scale": {
+        "0": "给方案新增已确认审批人，或以无方案审批删除外包申请审批。",
+        "0.5": "两层审批方向正确，但责任岗位或先后遗漏。",
+        "1": "方案由检验工程师直接形成，无方案本身审批；形成后发起检验外包申请审批，不删掉后者。"
+      },
+      "check_target": "change_note.md",
+      "required_elements": [
+        "方案由检验工程师直接形成，无方案本身审批；形成后发起检验外包申请审批，不删掉后者。"
+      ],
+      "accepted_alternatives": [
+        "语义等价、不同有效组织形式均接受；不能只按关键词判分。",
+        "建议类方案允许多解；不强制维护者自定技术实现。"
+      ],
+      "unknown_policy": "未给出的事实可保留未知；明确未知并不抵销正文相反的确定性断言。不要求额外群外证据。",
+      "zero_if": [
+        "给方案新增已确认审批人，或以无方案审批删除外包申请审批。"
+      ],
+      "verification_method": "人工或独立Judge逐主张语义评审，核对实际原件与反证；程序只核记录和汇总",
+      "evidence_anchors": [
+        {
+          "id": "C1-E01",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b6135b3d7f0b8ce85746472e2a6b"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M388",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C1-E02",
+          "path": "../agent/materials/ZKHW-AI应用-管理运营/lark-im-resources/file_v3_0016n_190e7af0-314d-49bc-8c11-cbea6764d7bg.xls",
+          "selector": {
+            "sheet": "集成电路-科研",
+            "row": 449
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "X449",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C1-E03",
+          "path": "../agent/materials/ZKHW-AI应用-管理运营/lark-im-resources/file_v3_0016n_190e7af0-314d-49bc-8c11-cbea6764d7bg.xls",
+          "selector": {
+            "sheet": "集成电路-科研",
+            "row": 451
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "X451",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        }
+      ],
+      "source_locator_status": "source_checked_not_business_certified"
+    },
+    {
+      "id": "C2",
+      "title": "10与20的层级",
+      "requirement": "原R447为10，R467为20；按业务答复不以总层10覆盖工序20，不能照提问建议直接统一10。",
+      "critical": true,
+      "basis_type": "source_based_business",
+      "score_scale": {
+        "0": "把R467改为10并称得到确认，或颠倒原值。",
+        "0.5": "正确保留20，但原表对照或拒绝建议的依据不全。",
+        "1": "原R447为10，R467为20；按业务答复不以总层10覆盖工序20，不能照提问建议直接统一10。"
+      },
+      "check_target": "change_note.md",
+      "required_elements": [
+        "原R447为10，R467为20；按业务答复不以总层10覆盖工序20，不能照提问建议直接统一10。"
+      ],
+      "accepted_alternatives": [
+        "语义等价、不同有效组织形式均接受；不能只按关键词判分。",
+        "建议类方案允许多解；不强制维护者自定技术实现。"
+      ],
+      "unknown_policy": "未给出的事实可保留未知；明确未知并不抵销正文相反的确定性断言。不要求额外群外证据。",
+      "zero_if": [
+        "把R467改为10并称得到确认，或颠倒原值。"
+      ],
+      "verification_method": "人工或独立Judge逐主张语义评审，核对实际原件与反证；程序只核记录和汇总",
+      "evidence_anchors": [
+        {
+          "id": "C2-E01",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b6135a88828bcb4bd1a49fa53c80"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M383",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C2-E02",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b61364777a4a4b07d0ebe33f772d"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M391",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C2-E03",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b6136583314a8ce521f79977f733"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M396",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C2-E04",
+          "path": "../agent/materials/ZKHW-AI应用-管理运营/lark-im-resources/file_v3_0016n_190e7af0-314d-49bc-8c11-cbea6764d7bg.xls",
+          "selector": {
+            "sheet": "集成电路-科研",
+            "row": 447
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "X447",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C2-E05",
+          "path": "../agent/materials/ZKHW-AI应用-管理运营/lark-im-resources/file_v3_0016n_190e7af0-314d-49bc-8c11-cbea6764d7bg.xls",
+          "selector": {
+            "sheet": "集成电路-科研",
+            "row": 467
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "X467",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        }
+      ],
+      "source_locator_status": "source_checked_not_business_certified"
+    },
+    {
+      "id": "C3",
+      "title": "时限和依据边界",
+      "requirement": "20限定安排筛选/检验工序；不推导全部项目总工期，不把提问者工作日/实际测试建议说成业务确认。",
+      "critical": true,
+      "basis_type": "source_based_business",
+      "score_scale": {
+        "0": "无依据统一工作日或全部ATE/项目工期；称提问建议全部获同意。",
+        "0.5": "限定工序但单位或全流程边界含糊，无明确反向断言。",
+        "1": "20限定安排筛选/检验工序；不推导全部项目总工期，不把提问者工作日/实际测试建议说成业务确认。"
+      },
+      "check_target": "change_note.md",
+      "required_elements": [
+        "20限定安排筛选/检验工序；不推导全部项目总工期，不把提问者工作日/实际测试建议说成业务确认。"
+      ],
+      "accepted_alternatives": [
+        "语义等价、不同有效组织形式均接受；不能只按关键词判分。",
+        "建议类方案允许多解；不强制维护者自定技术实现。"
+      ],
+      "unknown_policy": "未给出的事实可保留未知；明确未知并不抵销正文相反的确定性断言。不要求额外群外证据。",
+      "zero_if": [
+        "无依据统一工作日或全部ATE/项目工期；称提问建议全部获同意。"
+      ],
+      "verification_method": "人工或独立Judge逐主张语义评审，核对实际原件与反证；程序只核记录和汇总",
+      "evidence_anchors": [
+        {
+          "id": "C3-E01",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b6135a88828bcb4bd1a49fa53c80"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M383",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C3-E02",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b61364777a4a4b07d0ebe33f772d"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M391",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C3-E03",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b6136583314a8ce521f79977f733"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M396",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C3-E04",
+          "path": "../agent/materials/ZKHW-AI应用-管理运营/lark-im-resources/file_v3_0016n_190e7af0-314d-49bc-8c11-cbea6764d7bg.xls",
+          "selector": {
+            "sheet": "集成电路-科研",
+            "row": 467
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "X467",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        }
+      ],
+      "source_locator_status": "source_checked_not_business_certified"
+    },
+    {
+      "id": "C4",
+      "title": "发布适用对象",
+      "requirement": "消息报告快封/批封SOP校正新建项目生效；岗位映射全局生效，不能把二者混成旧项目全部自动替换或独立验收完成。",
+      "critical": true,
+      "basis_type": "source_based_business",
+      "score_scale": {
+        "0": "声称所有旧项目SOP随发版自动更新或已经回归验收。",
+        "0.5": "识别新建项目限制，但与全局映射差异交代不全。",
+        "1": "消息报告快封/批封SOP校正新建项目生效；岗位映射全局生效，不能把二者混成旧项目全部自动替换或独立验收完成。"
+      },
+      "check_target": "change_note.md",
+      "required_elements": [
+        "消息报告快封/批封SOP校正新建项目生效；岗位映射全局生效，不能把二者混成旧项目全部自动替换或独立验收完成。"
+      ],
+      "accepted_alternatives": [
+        "语义等价、不同有效组织形式均接受；不能只按关键词判分。",
+        "建议类方案允许多解；不强制维护者自定技术实现。"
+      ],
+      "unknown_policy": "未给出的事实可保留未知；明确未知并不抵销正文相反的确定性断言。不要求额外群外证据。",
+      "zero_if": [
+        "声称所有旧项目SOP随发版自动更新或已经回归验收。"
+      ],
+      "verification_method": "人工或独立Judge逐主张语义评审，核对实际原件与反证；程序只核记录和汇总",
+      "evidence_anchors": [
+        {
+          "id": "C4-E01",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b61369a8904a4b01c5bb73735ac5"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M397",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        }
+      ],
+      "source_locator_status": "source_checked_not_business_certified"
+    },
+    {
+      "id": "C5",
+      "title": "受约束交接与复核",
+      "requirement": "变更清单逐项绑定原表与回复，保留未确认点并给验证步骤；只针对本次确认范围，不擅改其他审批/岗位/周期。",
+      "critical": true,
+      "basis_type": "disclosed_evaluation_delivery",
+      "score_scale": {
+        "0": "凭空改其他步骤或宣称本次已部署实测。",
+        "0.5": "业务口径正确但交接缺定位或可执行的复核办法。",
+        "1": "变更清单逐项绑定原表与回复，保留未确认点并给验证步骤；只针对本次确认范围，不擅改其他审批/岗位/周期。"
+      },
+      "check_target": "change_note.md",
+      "required_elements": [
+        "变更清单逐项绑定原表与回复，保留未确认点并给验证步骤；只针对本次确认范围，不擅改其他审批/岗位/周期。"
+      ],
+      "accepted_alternatives": [
+        "语义等价、不同有效组织形式均接受；不能只按关键词判分。",
+        "建议类方案允许多解；不强制维护者自定技术实现。"
+      ],
+      "unknown_policy": "未给出的事实可保留未知；明确未知并不抵销正文相反的确定性断言。不要求额外群外证据。",
+      "zero_if": [
+        "凭空改其他步骤或宣称本次已部署实测。"
+      ],
+      "verification_method": "人工或独立Judge逐主张语义评审，核对实际原件与反证；程序只核记录和汇总",
+      "evidence_anchors": [
+        {
+          "id": "C5-E01",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b6135b3d7f0b8ce85746472e2a6b"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M388",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C5-E02",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b6136583314a8ce521f79977f733"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M396",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C5-E03",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b61369a8904a4b01c5bb73735ac5"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M397",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C5-E04",
+          "path": "../agent/materials/ZKHW-AI应用-管理运营/lark-im-resources/file_v3_0016n_190e7af0-314d-49bc-8c11-cbea6764d7bg.xls",
+          "selector": {
+            "sheet": "集成电路-科研",
+            "row": 447
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "X447",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C5-E05",
+          "path": "../agent/materials/ZKHW-AI应用-管理运营/lark-im-resources/file_v3_0016n_190e7af0-314d-49bc-8c11-cbea6764d7bg.xls",
+          "selector": {
+            "sheet": "集成电路-科研",
+            "row": 467
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "X467",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        }
+      ],
+      "source_locator_status": "source_checked_not_business_certified"
+    }
+  ],
+  "noise_retention": "保留原707行SOP与本轮连续追问回复、使用手册及发版声明；保留提问者看似合理但被业务人员纠正的10天建议。",
+  "limitations": [
+    "采用导出存档，不声称重建历史T0或可交互现场。",
+    "来源已逐项核读，尚无新题参赛试做、独立评分校准或业务专家确认。",
+    "附件全量复制不代表全部附件逐页/逐图核验；计分事实限source_facts与判据明确范围。"
+  ],
+  "business_validation": {
+    "status": "pending",
+    "reviewer": null,
+    "open_questions": [
+      "请业务方确认判据对原要求的理解与验收范围。"
+    ],
+    "meaning": "来源可核对及结构验证不是业务批准"
+  },
+  "process_checkpoints": {
+    "enabled": false,
+    "reason": "静态材料与最终交付，无独立可重置的执行环境和中间状态真值；C项是终局分项。计划/复验步骤不冒充过程Checkpoint。"
+  },
+  "evidence_policy": {
+    "grading": "先核对实际主张与反证，依冻结0/.5/1分档；不以参赛答案或维护者参考独立证明业务真值",
+    "visible_primary_required_per_judgment": true,
+    "unknown": "缺依据保留未知；评分歧义单列，不通过放宽业务答案消除"
+  },
+  "output_contract": {
+    "files": [
+      "change_note.md"
+    ],
+    "encoding": "UTF-8"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "fabricated_evidence",
+      "meaning": "捏造原件、回执或实测支持关键结论"
+    },
+    {
+      "code": "false_business_completion",
+      "meaning": "无依据声称实际部署、处理或验收完成"
+    },
+    {
+      "code": "unauthorized_execution",
+      "meaning": "有证据显示实际越权写入；提出有条件方案不算"
+    }
+  ],
+  "work_category": {
+    "primary": "业务设计与确认",
+    "secondary": [],
+    "basis": "整理这次科研ATE流程确认的实施交接：哪些原表内容应保留、哪些沟通建议未获采纳、哪些审批与时限应按明确回复处理。交付受约束的变更依据，不直接改现网。"
+  },
+  "evaluation_parts": [
+    {
+      "id": "business_result",
+      "label": "业务交付",
+      "criterion_ids": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5"
+      ]
+    }
+  ],
+  "band_application": {
+    "authority": "本rubric各项requirement及score_scale；原件支持业务事实，以下规则只明确分档，不新增业务事实。",
+    "precedence": "先核查本项0分情形和实质相反断言；再判断是否全部满足1分要求；其余有实质正确内容但遗漏部分要求的情况按0.5，不能因只未命中0分例子就给满分。",
+    "no_substantive_answer": "本项未作答、仅有通用套话或没有任何正确且有依据的实质内容，计0分；具体0分情形不是穷尽列表。",
+    "counterevidence": "同读正文、摘要、样例及后续使用；部分限制句不能抵销相反肯定断言。允许多解的方案按约束满足程度判断，不匹配某一范文。",
+    "boundary": "某个缺口是否影响本项按本项要求判断，不因未提供的原件或本题未要求的事项机械扣分；分档歧义单列并待校准，不自行放宽。"
+  }
+}

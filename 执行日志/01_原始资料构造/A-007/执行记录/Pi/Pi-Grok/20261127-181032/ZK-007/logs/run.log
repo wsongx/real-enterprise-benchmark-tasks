@@ -1,0 +1,19 @@
+ZK-007 run log
+start: task.md + materials_manifest.json
+read: materials/存档说明.md, materials/chat.md
+list: materials/ tree (xlsx + images + messages.json)
+extract: 清华-考核所需指标.xlsx via openpyxl → logs/workbook_extract.txt, workbook_rules_and_company.txt, scan_workbook.txt
+sheets: 目标, 人员工作效率（看板）, 绩效考核规则, 部门指标（看板）, 公司分析指标, 人员名单
+images read (key metrics): 
+  img_v3_02179_d851973c-a00c-46ec-a664-32922253aceg.jpg (办理用时确认)
+  img_v3_0217b_bf4b0fd7-31bb-440e-9bdb-f69a0b75735g.jpg (节点耗时/累计)
+  img_v3_0217b_771aa1d1-c474-4767-8ff1-cc85920b783g.jpg (标准/合计工时/效率)
+  img_v3_0217j_5c7b014f-f358-444e-a591-a2512bb90a1g.jpg (新老项目属性)
+  img_v3_0217b_752548ab-83ab-4a54-84af-061878ab432g.jpg (时间筛选)
+  design imgs 0217a_* (人员效率看板 UI)
+messages.json: 82 msgs; key IDs dumped to logs/key_messages.txt
+no network; no evaluator; no input mutation
+skill: none
+output: output/metric_spec.md (UTF-8)
+boundary: static archive only; no claim of live验收 or meeting录像
+done

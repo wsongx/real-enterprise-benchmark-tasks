@@ -1,0 +1,44 @@
+{
+  "claims": [
+    {
+      "claim": "Processing duration is measured from claim/start to submission and excludes the waiting-to-claim interval.",
+      "evidence": [
+        "messages.json message om_x100b602cfd040ca0cffd4170964f2aa",
+        "img_v3_0217a_0c3e82a5-44ca-4fb6-a7ce-b2ed4497f8bg.jpg bottom note"
+      ]
+    },
+    {
+      "claim": "Claim timeliness starts when the node reaches the employee and uses a ten-minute threshold before claim/start.",
+      "evidence": [
+        "清华-考核所需指标.xlsx 绩效考核规则!C4:F4",
+        "img_v3_02179_d851973c-a00c-46ec-a664-32922253aceg.jpg"
+      ]
+    },
+    {
+      "claim": "Old-project overtime counts old-project node processing durations over ten minutes and is distinct from claim overtime.",
+      "evidence": [
+        "messages.json message om_x100b6075f8cb98b4b4bc8837c28a1e3",
+        "messages.json message om_x100b60de0d8c2080b0bac4b600f1b70"
+      ]
+    },
+    {
+      "claim": "The current old-project classification is not completeness-safe because old projects require manual selection while new is the default and the interaction has no required step.",
+      "evidence": [
+        "messages.json messages om_x100b60de352d3ca4df05f10e698a288 through om_x100b60dfe547b8a0dc09f509a0b05ac"
+      ]
+    },
+    {
+      "claim": "Personal cumulative processing time may be totaled, while attendance hours and saturation rate remain offline and out of system scope.",
+      "evidence": [
+        "messages.json message om_x100b6077c76ff8acc4af3db0978e78d",
+        "img_v3_0217b_771aa1d1-c474-4767-8ff1-cc85920b783g.jpg"
+      ]
+    }
+  ],
+  "unsupported_claims_avoided": [
+    "No claim that the page or metrics passed production acceptance",
+    "No claim that old/new project classification is complete",
+    "No employee performance calculation",
+    "No live-system write or external contact"
+  ]
+}

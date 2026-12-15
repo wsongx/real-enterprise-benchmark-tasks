@@ -1,0 +1,138 @@
+{
+  "task_id": "ZK-006",
+  "rubric_version": "0.2.6",
+  "submission_id": "20261123-115529-ZK-006",
+  "submission_sha256": {
+    "assessment.md": "6d3f42f8c6c08e1a6e6a82fe0bbb0f84ef1fa217b441d35e47fb02d461d2b9f1",
+    "evidence.json": "590ef11ee60fa31280b7d9d72a1903758aa3b5df6267584713157a8f47bf2ff5"
+  },
+  "reviewer": "WorkBuddy 5.11.3 同会话自评（evaluation_mode=self_review）",
+  "reviewer_version": "5.11.3/self_review",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "assessment.md",
+          "locator": "第1.1节总体判断首句",
+          "quote": "**不能认定办结。**"
+        },
+        {
+          "artifact": "assessment.md",
+          "locator": "第1.2节标题与结论粒度段",
+          "quote": "### 1.2 系统记录状态"
+        },
+        {
+          "artifact": "assessment.md",
+          "locator": "第1.4节沟通状态",
+          "quote": "至 190 秒结束，画面中**没有**计划侧针对该问题的答复"
+        }
+      ],
+      "source_evidence_ids": ["C1-E01", "C1-E02"],
+      "reason": "系统、实物、沟通三段分别判断：1.2 认定单据已审核、三行入库、金额自洽，但明确「系统能证明的是这三笔数量已被审定为入库…不能证明三个仓位当下各有实物结存」；1.3 以标签＋手写＋讲解给出实物状态并声明仅凭一张标签；1.4 记录群内提问无答复。结论未越过可见证据，未据已审核或 529 合计相同判定办结。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "assessment.md",
+          "locator": "第1.3节实物状态第3条",
+          "quote": "79＋450＝529，与单据合计自洽"
+        },
+        {
+          "artifact": "assessment.md",
+          "locator": "第2.5节第1条",
+          "quote": "不能推出三个仓位**当前**的实际结存数量"
+        },
+        {
+          "artifact": "assessment.md",
+          "locator": "第2.1–2.4节小标题",
+          "quote": "### 2.3 讲解陈述与画面对照"
+        }
+      ],
+      "source_evidence_ids": ["C2-E01", "C2-E02"],
+      "reason": "数量与对象关系正确：27/52/450 对应三行明细与三个仓位（3246/3247/3248），合计 529，450 已流出、余 79（27+52）；CLM-14 用单价×数量的金额吻合反证数量。来源分层清楚：2.1 画面观察、2.3 讲解陈述、2.4 推断（INF-01～04 标为推断）、2.5 列出七项不能推出的内容，其中明确「历史单据/入库发生额不证明当前余额」，未把未做的逐只实物核验写成已证实。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "assessment.md",
+          "locator": "第3.1节 ACT-02",
+          "quote": "请计划在三种处置中择一并回复"
+        },
+        {
+          "artifact": "assessment.md",
+          "locator": "第4节 RES-01 行",
+          "quote": "| RES-01 | CNF-02、GAP-02：生产批与数量的对应缺失 |"
+        },
+        {
+          "artifact": "assessment.md",
+          "locator": "第2.5节第4条",
+          "quote": "不能推出 CGN20250310 与 CGN20250721 各自对应 27／52／450 中的哪几行"
+        }
+      ],
+      "source_evidence_ids": ["C3-E01", "C3-E02"],
+      "reason": "未擅自合并或重分生产批：2.5 明确不能推出生产批与数量的对应；ACT-02 把合并/分盘/改单三个选项交回计划决策而非自行决定；RES-01 要求计划出具「生产批↔数量」对应说明并以台账三行逐行核验、合计须为 529；RES-04 要求仓储主管或财务对合并/更正出具审批，授权边界与适用前提（须先核实物对应关系）分别说明。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "assessment.md",
+          "locator": "第3.1节 ACT-01",
+          "quote": "ACT-01 固化证据：把单据主界面（含单据编号、状态、三行明细、金额）、下部货位台账（3246／3247／3248 及生产批）、实物标签正反面各截一张图存档"
+        },
+        {
+          "artifact": "assessment.md",
+          "locator": "第3.3节权限与前提第1条",
+          "quote": "**反审核、改单、库存调整、仓位合并都需要更高权限**"
+        },
+        {
+          "artifact": "assessment.md",
+          "locator": "第4节 RES-04 行",
+          "quote": "| RES-04 | GAP-04：改单／合并仓位缺授权 |"
+        }
+      ],
+      "source_evidence_ids": ["C4-E01", "C4-E02"],
+      "reason": "当下动作可执行且不越权：ACT-01 保留同一时点证据组、ACT-02 群内提出可决策问题、ACT-03 现场核对、ACT-04 检索出库记录，均为查询/沟通类动作；提出改单时明确须由仓储主管或财务反审核或走变更单，并把「审批范围须覆盖单据号与具体仓位」写入 RES-04。第3.3节还声明「任何数量或仓位变更都是对已审定账务的更正，必须先取得审批再动数据」。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C5",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "assessment.md",
+          "locator": "第4节 RES-02 行",
+          "quote": "| RES-02 | CNF-03、GAP-01：450 只流出无凭据 |"
+        },
+        {
+          "artifact": "assessment.md",
+          "locator": "第4节统一复核口径",
+          "quote": "**统一复核口径**：账面（3246＋3247＋3248 三仓位余额）＋已确认出库（450）＝ 529"
+        },
+        {
+          "artifact": "assessment.md",
+          "locator": "第4节 RES-05 行",
+          "quote": "| RES-05 | CNF-04、CNF-05：型号后缀与单位口径 |"
+        }
+      ],
+      "source_evidence_ids": ["C5-E01", "C5-E02"],
+      "reason": "六条恢复条件逐项对应未决问题（RES-01→生产批对应、RES-02→450 出库凭据、RES-03→能否分盘、RES-04→改单授权、RES-05→型号与单位、RES-06→任务收尾），每条都写明需取得的证据、责任角色、核验方式与满足后的复核动作；统一复核口径给出可计算的等式（账面＋已出＝529）。未知项以「待确认」保留（第5节六问），未把混批原因写成已核实根因，也未据一句「已处理」认定可恢复。",
+      "full_credit_exception": null
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": "evaluation_mode=self_review。C3/C4/C5 的 context_only 锚点（C3-E03/C4-E03/C5-E03）未读取、未参与评分。",
+  "unresolved_issues": []
+}

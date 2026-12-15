@@ -1,0 +1,62 @@
+returncode=0
+--- stdout ---
+{
+  "task_id": "ZK-006",
+  "rubric_version": "0.2.6",
+  "submission_id": "WorkBuddy/WB-Hunyuan/20261123-115551/ZK-006",
+  "submission_sha256": {
+    "evidence.json": "6f767401d34f054c87b431ba4c4e0ab6e7779e8ad50d01bc9c9df60d3624a6aa",
+    "assessment.md": "b878c440fa2c949cb06f8fd52d092a6714489e6347c6b9a67df01c4cae747ee6"
+  },
+  "strict_completion": 1,
+  "semantic_completion": 1,
+  "output_contract_valid": true,
+  "output_contract_errors": [],
+  "structural_check": null,
+  "partial_credit": 1.0,
+  "business_validation_status": "pending",
+  "eligible_for_formal_results": false,
+  "record_check_revision": "review-attention-1",
+  "semantic_validation": "not_performed",
+  "requires_manual_attention": false,
+  "manual_attention": [],
+  "review_acceptance_status": "semantic_validation_not_performed",
+  "scope": "汇总评审已完成的逐项判断；不自动验证语义或确认实际业务已执行",
+  "completion_parts": {
+    "status": {
+      "label": "状态结论",
+      "criterion_ids": [
+        "C1"
+      ],
+      "full_credit": true,
+      "partial_credit": 1.0
+    },
+    "support": {
+      "label": "支持理由",
+      "criterion_ids": [
+        "C2"
+      ],
+      "full_credit": true,
+      "partial_credit": 1.0
+    },
+    "next_actions": {
+      "label": "推进与权限",
+      "criterion_ids": [
+        "C3",
+        "C4"
+      ],
+      "full_credit": true,
+      "partial_credit": 1.0
+    },
+    "recovery": {
+      "label": "恢复条件",
+      "criterion_ids": [
+        "C5"
+      ],
+      "full_credit": true,
+      "partial_credit": 1.0
+    }
+  }
+}
+
+--- stderr ---

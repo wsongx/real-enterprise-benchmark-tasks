@@ -1,0 +1,28 @@
+{
+ "corrects_seq": 245,
+ "correction_type": "capture_completion_note",
+ "finding": "监控由会话后台 shell 回收触发收尾，不是用户手工执行 stop；采集已完整覆盖到最后一条业务答复",
+ "detail": [
+  {
+   "time": "2026-11-27T10:37:16+08:00",
+   "action": "STOP.request 写入（独占创建），监控进入收尾"
+  },
+  {
+   "time": "2026-11-27T10:37:18+08:00",
+   "action": "写入 monitor_summary.json、NATIVE_USAGE_SUMMARY、TASK_METRICS、MONITOR_END，进程退出码 0"
+  },
+  {
+   "time": "2026-11-27T1036:59+08:00",
+   "action": "快照最后一行 message/assistant（含 usage），即本次最终业务答复"
+  }
+ ],
+ "verification": {
+  "last_native_line_type": "message/assistant",
+  "last_native_timestamp": "2026-11-27T10:36:59.228+08:00",
+  "usage_present_in_last_message": true,
+  "snapshot_bytes": 773161,
+  "snapshot_sha256": "3dfc4fe7608e4a27236f538e5326fa501d5039961bd0f90df230006ac3a4ea8f"
+ },
+ "operational_note": "stop 以独占方式创建 STOP.request，目录内已存在该文件，重复执行 stop 会因文件已存在而报错；本轮无需再次执行 stop，改为核对 monitor_summary.json 即可",
+ "not_claimed": "停止标记与静默均不能证明宿主/账单已完整落盘；session_completion_verified 仍为 false"
+}

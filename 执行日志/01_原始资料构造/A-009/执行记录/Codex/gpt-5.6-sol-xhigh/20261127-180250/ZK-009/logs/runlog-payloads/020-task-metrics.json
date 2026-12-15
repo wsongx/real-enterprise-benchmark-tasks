@@ -1,0 +1,15 @@
+{
+  "execution":{
+    "elapsed_seconds":{"value":694.75,"source":{"path":"D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261127-180250\\run.log","locator":"seq 157 TASK_START to seq 527 OUTPUT_SUBMITTED"},"scope":"task_execution","missing_reason":null},
+    "input_tokens":{"value":null,"source":{"path":"D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261127-180250\\ZK-009\\logs\\native-execution\\native.session.jsonl","locator":"current dedicated session, final aggregation pending user stop"},"scope":"task_execution","missing_reason":"Native session usage includes monitoring preparation, logging, task work and final reply; pure start-to-submit input tokens are not reported as a validated task metric."},
+    "output_tokens":{"value":null,"source":{"path":"D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261127-180250\\ZK-009\\logs\\native-execution\\native.session.jsonl","locator":"current dedicated session, final aggregation pending user stop"},"scope":"task_execution","missing_reason":"Native session usage includes monitoring preparation, logging, task work and final reply; pure start-to-submit output tokens are not reported as a validated task metric."}
+  },
+  "evaluation":{
+    "elapsed_seconds":{"value":null,"source":{"path":"user instruction","locator":"本会话只执行任务，不自评"},"scope":"task_evaluation","missing_reason":"No self-evaluation was performed in this execution session."},
+    "input_tokens":{"value":null,"source":{"path":"user instruction","locator":"本会话只执行任务，不自评"},"scope":"task_evaluation","missing_reason":"No evaluation model call was made."},
+    "output_tokens":{"value":null,"source":{"path":"user instruction","locator":"本会话只执行任务，不自评"},"scope":"task_evaluation","missing_reason":"No evaluation model call was made."}
+  },
+  "session_usage_note":"Final dedicated-session totals will be produced only after the user runs the supplied stop command following the final assistant reply. They must be labeled dedicated_task_session_recorded_including_setup_logs_final_reply, not pure business tokens.",
+  "platform_tool_calls":{"value":null,"missing_reason":"Final native call/return reconciliation is pending monitor stop."},
+  "retry_summary":{"monitor_watch_retries":1,"prepare_task_retries":1,"workbook_reader_fallbacks":1}
+}

@@ -1,0 +1,14 @@
+{
+ "corrects_seq": 211,
+ "correction_type": "field_correction",
+ "field": "budget_status.tool_calls_used_approx",
+ "old_value": 45,
+ "new_value": {
+  "total_in_session": 54,
+  "before_start": 26,
+  "after_start_until_submit": 27,
+  "after_submit": 1
+ },
+ "basis": "原生 JSONL function_call 记录逐条计数（含本次两条补记前的实际调用）",
+ "note": "总量含准备、监控、日志写入与读取；宿主未暴露官方计数接口，此为原生记录计数，非宿主账单口径"
+}

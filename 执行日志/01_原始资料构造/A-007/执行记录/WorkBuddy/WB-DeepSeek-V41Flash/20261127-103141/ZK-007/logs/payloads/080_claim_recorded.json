@@ -1,0 +1,130 @@
+{
+ "claims": [
+  {
+   "claim_id": "CL-01",
+   "statement": "平均办理用时 = 领取后到提交，不含领取耗时",
+   "status": "confirmed_by_both_sides",
+   "refs": [
+    "om_x100b602ce17c1ca8c4ec99645c9b2ca",
+    "om_x100b602cfd040ca0cffd4170964f2aa",
+    "om_x100b602cffc780b8c0cc50b4e03a5e7"
+   ]
+  },
+  {
+   "claim_id": "CL-02",
+   "statement": "看板 J33 为人员均值的平均，非按办理量加权；J 列底层为“天”小数、显示 h:mm:ss",
+   "status": "computed_from_workbook",
+   "refs": [
+    "人员工作效率（看板）!J5:J31",
+    "!J33",
+    "numFmtId=21"
+   ]
+  },
+  {
+   "claim_id": "CL-03",
+   "statement": "应办次数 ≠ 已完成+待领取+办理中：27 行中 25 行成立，汪魁、赵宇两行不成立，汇总 769 vs 774",
+   "status": "computed_from_workbook",
+   "refs": [
+    "!F33:I33",
+    "!B20:I20",
+    "!B26:I26"
+   ]
+  },
+  {
+   "claim_id": "CL-04",
+   "statement": "严重超时完成列 M5:M31 全空，履职记录完整 Q5:R31 全空，逐人非工作时段 S5:T31 全空",
+   "status": "computed_from_workbook",
+   "refs": [
+    "!M5:M31",
+    "!Q5:R31",
+    "!S5:T31"
+   ]
+  },
+  {
+   "claim_id": "CL-05",
+   "statement": "老项目超时口径由“次数”（11-11 15:38）改为“节点数”（11-19 15:24），后者为最终表述",
+   "status": "confirmed_by_chat_timeline",
+   "refs": [
+    "om_x100b6075f8cb98b4b4bc8837c28a1e3",
+    "om_x100b60de0d8c2080b0bac4b600f1b70",
+    "img_v3_0217j_5c7b014f-f358-444e-a591-a2512bb90a1g.jpg"
+   ]
+  },
+  {
+   "claim_id": "CL-06",
+   "statement": "老项目标记为非必选、默认“新项目”、需手选，漏标即按新项目计",
+   "status": "confirmed_by_chat",
+   "refs": [
+    "om_x100b60dfe9543484c49f2e6fe3136b4",
+    "om_x100b60dfe547b8a0dc09f509a0b05ac",
+    "om_x100b60de352d3ca4df05f10e698a288"
+   ]
+  },
+  {
+   "claim_id": "CL-07",
+   "statement": "个人累计时长原型图自相矛盾：行合计 33 与合计工时 100 不符，饱和度 60% 与 100/100 不符",
+   "status": "observed_from_image",
+   "refs": [
+    "img_v3_0217b_bf4b0fd7-31bb-440e-9bdb-f69a0b75735g.jpg",
+    "img_v3_0217b_771aa1d1-c474-4767-8ff1-cc85920b783g.jpg"
+   ]
+  },
+  {
+   "claim_id": "CL-08",
+   "statement": "应出勤工时与工作饱和度不进系统，线下处理",
+   "status": "confirmed_by_chat",
+   "refs": [
+    "om_x100b6077c76ff8acc4af3db0978e78d"
+   ]
+  },
+  {
+   "claim_id": "CL-09",
+   "statement": "非工作时段起点两版：18:00（公司分析指标!D9）与 19:00（绩效考核规则!E7）",
+   "status": "computed_from_workbook",
+   "refs": [
+    "公司分析指标!D9",
+    "绩效考核规则!E7"
+   ]
+  },
+  {
+   "claim_id": "CL-10",
+   "statement": "刘旭潮称合规/履职/一次通过率“暂时没有数据”，但看板 O/P 有值、Q/R 全空",
+   "status": "conflict_confirmed",
+   "refs": [
+    "om_x100b60741e8e90a0c0ad5bd2a78cc6d",
+    "!O5:P31",
+    "!Q5:R31"
+   ]
+  },
+  {
+   "claim_id": "CL-11",
+   "statement": "看板排名按平均用时降序，最慢者排第 1",
+   "status": "computed_from_workbook",
+   "refs": [
+    "!B5:J31"
+   ]
+  },
+  {
+   "claim_id": "CL-12",
+   "statement": "页面上线、8 人权限、新老项目可区分均为群内陈述，本次未实测",
+   "status": "reported_not_verified",
+   "refs": [
+    "om_x100b60741e8e90a0c0ad5bd2a78cc6d",
+    "om_x100b60617c107ca4de1abbfc15f81e3",
+    "om_x100b60de0d8c2080b0bac4b600f1b70"
+   ]
+  }
+ ],
+ "output_locator": {
+  "artifact": "metric_spec.md",
+  "sections": [
+   "2.1-2.9",
+   "3（C-01..C-18）",
+   "4",
+   "5（V-01..V-12）",
+   "6（Q-01..Q-13）",
+   "7"
+  ]
+ },
+ "note": "以上为文档中已写明的判断与其直接依据，不是自评分数"
+}

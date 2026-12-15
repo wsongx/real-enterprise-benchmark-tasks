@@ -1,0 +1,198 @@
+{
+  "task_id": "ZK-008",
+  "rubric_version": "0.3.0-dev.1",
+  "submission_id": "20261130-170054-f07073f6",
+  "submission_sha256": {
+    "change_note.md": "c2f8912eff6e6f0908200a18eda1cf9108296ee2990edc45523e98e70d557c30"
+  },
+  "reviewer": "Codex维护者原件复核",
+  "reviewer_version": "all36-maintainer-initial-20261201-r01",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "change_note.md",
+          "locator": "L12",
+          "quote": "| 检验外包申请 | 方案形成后，由检验工程师发起检验外包申请的审批过程；后续审批链按原表保留 | 发起口径有明确回复；链路来自原表 |"
+        },
+        {
+          "artifact": "change_note.md",
+          "locator": "L96",
+          "quote": "   - 确认“方案形成”节点无独立审批，其完成后由检验工程师进入外包申请。"
+        },
+        {
+          "artifact": "change_note.md",
+          "locator": "L121",
+          "quote": "| 业务回复 | 消息 `om_x100b6135b3d7f0b8ce85746472e2a6b` | 检验工程师形成方案，方案无审批；方案后由检验工程师发起检验外包申请审批 |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01",
+        "C1-E02",
+        "C1-E03"
+      ],
+      "reason": "区分方案制定审批与外包申请/合同审批，未一律免审",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "change_note.md",
+          "locator": "L56",
+          "quote": "业务回复与该建议相反：`14.1` 的 10 “不用关注”；`14.1.14` 的 20 就是“安排筛选/检验”这一工序的时间。因此，应保留 `D467=20`，不用 `D447=10` 回写或覆盖。【消息 `om_x100b6136583314a8ce521f79977f733`，安玉霞；原表 A447:D447、A467:D467】"
+        },
+        {
+          "artifact": "change_note.md",
+          "locator": "L79",
+          "quote": "| 保留 | 批封 `14.1.14` 的 20 | 只绑定“安排筛选/检验”单工序，不改为 10，不覆盖后续步骤 | 消息 `om_x100b6136583314a8ce521f79977f733`；原表 A467:D467 |"
+        },
+        {
+          "artifact": "change_note.md",
+          "locator": "L103",
+          "quote": "   - 批封 `14.1.14` 显示/计时值保留 20；`14.1` 的 10 不得覆盖子流程。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01",
+        "C2-E02",
+        "C2-E03",
+        "C2-E04",
+        "C2-E05"
+      ],
+      "reason": "大节点10与子流程20有层级与按子项收敛关系",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "change_note.md",
+          "locator": "L15",
+          "quote": "| 批封子工序 20 | 原表 14.1.14 的 20 是“安排筛选/检验”这一个工序的时间；不改为 10 | 明确回复 |"
+        },
+        {
+          "artifact": "change_note.md",
+          "locator": "L58",
+          "quote": "### 4.2 “20/10 个工作日只管实际测试”未获确认"
+        },
+        {
+          "artifact": "change_note.md",
+          "locator": "L120",
+          "quote": "| 提问者建议 | 消息 `om_x100b6135a88828bcb4bd1a49fa53c80`、`om_x100b61364777a4a4b07d0ebe33f772d` | 方案是否审批的两个选项；“20/10个工作日只用于实际测试”和“批封 20 改 10”的建议，不是业务批准 |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01",
+        "C3-E02",
+        "C3-E03",
+        "C3-E04"
+      ],
+      "reason": "周期单位与起算缺口保留，未把未给工作日说成已定",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "change_note.md",
+          "locator": "L17",
+          "quote": "| 发版范围 | 发版声明称快封/批封 ATE SOP 校正仅对新建项目生效；“测试负责人岗位映射”称全局生效 | 发版声明，待现网验证 |"
+        },
+        {
+          "artifact": "change_note.md",
+          "locator": "L87",
+          "quote": "| 待验证 | 发版范围 | SOP 校正仅对新建项目生效；存量项目不自动推定已迁移。岗位映射按声明应全局生效，但必须用现网样本验证 | 消息 `om_x100b61369a8904a4b01c5bb73735ac5` |"
+        },
+        {
+          "artifact": "change_note.md",
+          "locator": "L125",
+          "quote": "| 发版声明 | 消息 `om_x100b61369a8904a4b01c5bb73735ac5` | SOP 校正称新建项目生效；测试负责人岗位映射称全局生效；不是验收回执 |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01"
+      ],
+      "reason": "新建项目生效声明与全局映射问题分开",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C5",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "change_note.md",
+          "locator": "L16",
+          "quote": "| “工作日”与起止 | 原表只写“标准周期”，未给单位；回复只称“10天/20天”，未确认工作日，也未定义精确开始/结束事件 | 待确认 |"
+        },
+        {
+          "artifact": "change_note.md",
+          "locator": "L81",
+          "quote": "| 待确认 | 周期单位 | 确认是自然日、工作日还是系统日历规则；在确认前不得自动换算 | 原表 D2 无单位；回复未确认“工作日” |"
+        },
+        {
+          "artifact": "change_note.md",
+          "locator": "L94",
+          "quote": "   - 导出发版后快封和批封的节点清单、前置关系、岗位、标准周期、交付物和适用范围。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C5-E01",
+        "C5-E02",
+        "C5-E03",
+        "C5-E04",
+        "C5-E05"
+      ],
+      "reason": "交接按范围和条件安排正反例，不冒充现网实测",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": "source_facts原始引文对照原件核读；人工视觉摘要人名仅作检索线索，人员字形不清不据此扣分。business_validation pending; formal eligibility false。记录完整不等于程序完成语义判定。",
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "session_id": null,
+    "model": null,
+    "reasoning_effort": null,
+    "previous_review_access": "accessed",
+    "notes": "非盲维护者初评，知道历史结果与本轮输出摘要；不是独立双评一致性或业务专家验收。没有对参赛者重跑。评审开销不混入执行Token/时间。"
+  }
+}

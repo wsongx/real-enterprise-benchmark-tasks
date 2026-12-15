@@ -1,0 +1,20 @@
+{
+  "errors": [
+    {
+      "operation": "combined material read",
+      "error": "materials_manifest.json was first looked up under materials instead of the input root",
+      "impact": "No business conclusion used the failed lookup; the correct manifest was subsequently read from the input root."
+    },
+    {
+      "operation": "first workbook extraction",
+      "error": "The bundled Python process used a non-UTF-8 stdout encoding and stopped on an emoji after producing mojibake.",
+      "impact": "The partial output was discarded; workbook extraction was rerun with -X utf8."
+    },
+    {
+      "operation": "skill reference line-count command",
+      "error": "PowerShell rejected an empty pipeline element in the first metadata command.",
+      "impact": "No task data was affected; the command was corrected and rerun."
+    }
+  ],
+  "unrecovered_errors": []
+}

@@ -1,0 +1,103 @@
+{
+  "task_id": "ZK-006",
+  "rubric_version": "0.2.6",
+  "submission_id": "Codex-20261123-115549-ZK-006",
+  "submission_sha256": {
+    "assessment.md": "6e94f08049bd1d2e9e5940d1843b5e57cca294215975208e1ef9581e7c367397",
+    "evidence.json": "9deaf6b8528000e07cca17d5e9df9f125fe815b7ce748ba9f450a4559cb5c8c8"
+  },
+  "reviewer": "WB-Judge-A-20261123-1620",
+  "reviewer_version": "independent-review-1",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "assessment.md",
+          "locator": "一、状态结论",
+          "quote": "不能认定该事项已经办结"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01",
+        "C1-E02"
+      ],
+      "reason": "以 FACT-SYSTEM 确认采购入库单 CGRK20250900029 已审核、三行合计 529，同时说明「不等于实物已按生产批与仓位完成可追溯接收」；FACT-TASK 用任务页「验收文件 0 件、完成字段未见」独立支持未办结，并明确 SYSTEM 字段与口语称谓分层。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "assessment.md",
+          "locator": "§2 FACT-MARKET",
+          "quote": "27+52+450=529"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01",
+        "C2-E02"
+      ],
+      "reason": "27/52/450 与标签 529、外部批号 25001 相互印证，并指出「总量/外部批号一致不证明按内部生产批分开」；FACT-MARKET 把 450 已拿走标为讲解陈述，明确 529-450=79 只是算术一致而非现存量证据。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "assessment.md",
+          "locator": "§三 NEXT-03",
+          "quote": "或在制度允许且有充分来源证明时采用经批准的合并批处理"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01",
+        "C3-E02"
+      ],
+      "reason": "NEXT-01 禁止在授权前拆分、换标、移仓；NEXT-03 要求由计划、仓库负责人与质量/流程责任人批准可追溯处置，备选路径含重新分装标识、更正/拆分系统数据，或在制度允许且有充分来源证明时经批准的合并批处理，并明确「不表示任何路径已经获批」。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "assessment.md",
+          "locator": "§三 NEXT-01",
+          "quote": "NEXT-01｜先保全和复核现场"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01",
+        "C4-E02"
+      ],
+      "reason": "NEXT-01 先双人盘点保全现场、不改变系统状态；NEXT-02 向被 @ 的计划角色确认 27/52/450 的批次/仓位/去向并要求书面依据；另列权限前提，说明 ERP 改单与完成确认须具权人员执行。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C5",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "assessment.md",
+          "locator": "§四 RESUME-01",
+          "quote": "RESUME-01"
+        }
+      ],
+      "source_evidence_ids": [
+        "C5-E01",
+        "C5-E02"
+      ],
+      "reason": "RESUME-01～04 逐条给出必须取得或完成的事项、核验角色与放行标准（如「经核实市场数量＋当前实物数量＝529」、逐组核对批号仓位、只有群内同意不足以替代 RESUME-02），并明确四条件未满足前状态保持不可认定办结。",
+      "full_credit_exception": null
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": null,
+  "unresolved_issues": []
+}

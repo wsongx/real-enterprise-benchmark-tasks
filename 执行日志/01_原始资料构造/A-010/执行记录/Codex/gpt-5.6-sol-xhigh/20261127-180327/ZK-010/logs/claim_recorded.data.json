@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "claim": "The recorded batch has 8 qualified units and 2 nonconforming units; the two dimensions must be retained separately.",
+      "basis": ["om_x100b6155d86f8ca4c05f0ae27174e57 / img_v3_02171_0433e8c1-a430-4a16-a6d2-b166e05ddc3g.jpg center table", "om_x100b61558b0dfca4c0e229e393b1075"]
+    },
+    {
+      "claim": "For this archived case the batch conclusion may be recorded as qualified based on the user's stated 50% criterion, while the two individual nonconforming units still require the nonconforming-disposition process before the acceptance report.",
+      "basis": ["om_x100b6155850b8ca4c137bacb1dd5c4b", "om_x100b6156d423f8a0df287010d744089", "om_x100b6156d3a62ca4de467a6d27bfd7d"],
+      "limitation": "The full inspection specification was not provided, so the 50% threshold is a recorded personnel statement, not independently verified policy."
+    },
+    {
+      "claim": "The system failure came from overloading batch conclusion and individual nonconforming presence; downstream routing skipped five packaging-disposition steps because station conclusions were '合格'.",
+      "basis": ["om_x100b61558b0dfca4c0e229e393b1075", "om_x100b6156dae8dca4de0d0c0448d716d / img_v3_02171_cecef59f-fcfa-4713-96ce-fe547baa4c7g.jpg skipped-step table"]
+    },
+    {
+      "claim": "A later fix introduced an explicit '是否发现不合格品：有／无' field and a mirror for testing, but the archive does not prove full four-combination regression or live rollout status.",
+      "basis": ["om_x100b61570f5810a8c062d21e7e28df8", "om_x100b61570bd0b8a4c05f45dc6eaa1fe", "om_x100b615706e784a4cee2cc3ee3c92af"]
+    }
+  ]
+}

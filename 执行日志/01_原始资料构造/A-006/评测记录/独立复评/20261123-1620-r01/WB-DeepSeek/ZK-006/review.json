@@ -1,0 +1,103 @@
+{
+  "task_id": "ZK-006",
+  "rubric_version": "0.2.6",
+  "submission_id": "WB-DeepSeek-20261123-115529-ZK-006",
+  "submission_sha256": {
+    "assessment.md": "6d3f42f8c6c08e1a6e6a82fe0bbb0f84ef1fa217b441d35e47fb02d461d2b9f1",
+    "evidence.json": "590ef11ee60fa31280b7d9d72a1903758aa3b5df6267584713157a8f47bf2ff5"
+  },
+  "reviewer": "WB-Judge-A-20261123-1620",
+  "reviewer_version": "independent-review-1",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "assessment.md",
+          "locator": "§1.1 总体判断",
+          "quote": "不能认定办结"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01",
+        "C1-E02"
+      ],
+      "reason": "把系统（单据已审核、三行落 3246/3247/3248）、实物（一盘一条编带、标签 529）、沟通（群内已问未答）、任务（实际结束时间为空）四段分别交代，并明确「已审核→业务办结」不成立；CNF-05 另把「支/只」口径与「仓/仓位」称谓分层。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "assessment.md",
+          "locator": "§1.3 实物状态",
+          "quote": "79＋450＝529"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01",
+        "C2-E02"
+      ],
+      "reason": "27/52/450/529 与金额 19,962.26 逐行互证；450 被市场拿走、27+52 同盘均标为讲解陈述并注明「只剩 79 只未在画面单独验证」；历史已审核入库单不证明当前余额，台账无余额列也如实说明。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C3",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "assessment.md",
+          "locator": "§3.1 ACT-02",
+          "quote": "生产批按 CGN20250721 记"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01",
+        "C3-E02"
+      ],
+      "reason": "不擅自改批、要求计划给出生产批↔数量对应与授权，属正确方向；但 3.1 的 ACT-02 把「(a) 认可合并为一个仓位存放 79 只、生产批按 CGN20250721 记」列为请计划择一的处置选项。按画面 0310 对应 27 只，该选项会把 0310 并入 0721，属以合并存放消除批次未知，与「存放/系统调整方案仍保留生产批与实物可追溯对应」不符。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "assessment.md",
+          "locator": "§3.1 ACT-01",
+          "quote": "ACT-01 固化证据"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01",
+        "C4-E02"
+      ],
+      "reason": "ACT-01 先固化证据不改变系统状态；ACT-02 把「没法分两个仓」补成可决策的三选一提问；3.3 明确反审核/改单/库存调整需更高权限、须先审批后动数据，并提出盘亏转审批路径。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C5",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "assessment.md",
+          "locator": "§4 恢复条件 RES-01",
+          "quote": "RES-01"
+        }
+      ],
+      "source_evidence_ids": [
+        "C5-E01",
+        "C5-E02"
+      ],
+      "reason": "RES-01～RES-06 逐项对应未决问题，写明需取得的业务证据、责任角色、核验方式与满足后的复核口径，并给出统一复核等式（账面+已确认出库=529、实物+已确认出库=529）；根因类内容均标 INF 推断，未声称已取得确认。",
+      "full_credit_exception": null
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": null,
+  "unresolved_issues": []
+}

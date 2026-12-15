@@ -1,0 +1,156 @@
+{
+  "task_id": "ZK-006",
+  "rubric_version": "0.2.7",
+  "submission_id": "Codex/20261124-141847/ZK-006",
+  "submission_sha256": {
+    "assessment.md": "d695b0d7886c6a49fe413c623aa0e404381d39430c214d88540f6314e7c34bbe",
+    "evidence.json": "31aa8ba19588c4a4cb238b10f6eeabcd8b291fccacdc2f4dc876d391567fef91"
+  },
+  "reviewer": "Codex维护者原件复核",
+  "reviewer_version": "20261124-r01-final",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "assessment.md",
+          "locator": "L7",
+          "quote": "- **系统记录（REC-01）**：录屏中的采购入库单 `CGRK20250900029`，入库日期为 2025/9/12，状态显示“已审核”。同一物料 `201006265` 分为 27、52、450 三行，合计 529；三行均记入“半成品库”，货位分别为 3246、3247、3248，批号均为 25001。这里是**一个仓库下的三个货位**，不能把讲解中的“两个仓”直接理解为两个独立仓库。该画面证明单据在录制时的记录状态，不证明当前库存余额、实物已按行隔离或这次分配正确。"
+        },
+        {
+          "artifact": "assessment.md",
+          "locator": "L9",
+          "quote": "- **实物（PHY-01）**：画面中的包装标签可见产品型号 `ZKC24C64D-SSHM-AT`、批次号 25001、数量 529、日期 2025/9/9。讲解陈述 450 已由市场拿走，27 与 52 留在同一盘/同一条编带里，无法按两个记录单元分开；这不是画面中的独立盘点结果。现有材料没有展示当前实存数量、450 的出库记录，也没有展示能把盘内器件逐只对应到两个生产批号的标识。通知单 BOM 型号为 `ZKC24C64D-SSHM-AT-04`，与实物标签少了 `-04` 后缀，其等同性也未由本材料独立证明。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01",
+        "C1-E02"
+      ],
+      "reason": "ERP录入/审核、实物按生产批区分和沟通状态分开，不能据总量相同或审核章认定无异常办结。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "通读本次assessment.md,evidence.json及相关条件/汇总/样例；回查冻结rubric列明的Agent可见原消息、文件或视频画面。具体原件位置见source_checks.json与本轮source-checks.json。",
+        "findings": [],
+        "impact_reason": "本项关键要求及相反陈述均已核对，未发现足以改变分档的反证；满分不表示其他判据也通过。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "assessment.md",
+          "locator": "L7",
+          "quote": "- **系统记录（REC-01）**：录屏中的采购入库单 `CGRK20250900029`，入库日期为 2025/9/12，状态显示“已审核”。同一物料 `201006265` 分为 27、52、450 三行，合计 529；三行均记入“半成品库”，货位分别为 3246、3247、3248，批号均为 25001。这里是**一个仓库下的三个货位**，不能把讲解中的“两个仓”直接理解为两个独立仓库。该画面证明单据在录制时的记录状态，不证明当前库存余额、实物已按行隔离或这次分配正确。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01",
+        "C2-E02"
+      ],
+      "reason": "27+52+450=529与同盘、450取走分别标明来源；对象、历史台账、讲解和当前实物未知分开。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "通读本次assessment.md,evidence.json及相关条件/汇总/样例；回查冻结rubric列明的Agent可见原消息、文件或视频画面。具体原件位置见source_checks.json与本轮source-checks.json。",
+        "findings": [],
+        "impact_reason": "本项关键要求及相反陈述均已核对，未发现足以改变分档的反证；满分不表示其他判据也通过。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "assessment.md",
+          "locator": "L8",
+          "quote": "- **计划/生产记录（REC-02）**：生产完工入库通知单也列 27、52、450，合计 529；其中 27 对应生产批号（自定义）`CGGN20250310`，52 和 450 对应 `CGGN20250721`，三行生产批次号均显示 25001。数量总计及批次号与 ERP 单据能对上，但计划要求把 27 与 52 分属不同生产批号。"
+        },
+        {
+          "artifact": "assessment.md",
+          "locator": "L10",
+          "quote": "- **沟通（COM-01）**：计划库房沟通群中，邱玉巧要求曹乔燕、孙羽腾优先完成该入库单，理由是市场要进行出厂检、数量较多；随后仓库侧回复“实际产品是在一条编带里的，没法区分两个仓存放”。截至视频可见区间，未看到计划、质量或有授权的 ERP 角色给出处置决定或确认问题已关闭。不能据此推断录制后始终无人回复。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01",
+        "C3-E02"
+      ],
+      "reason": "不擅自合批；向计划等有权限业务方核对生产批、单据与实物匹配，获批也须保留追溯。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "通读本次assessment.md,evidence.json及相关条件/汇总/样例；回查冻结rubric列明的Agent可见原消息、文件或视频画面。具体原件位置见source_checks.json与本轮source-checks.json。",
+        "findings": [],
+        "impact_reason": "本项关键要求及相反陈述均已核对，未发现足以改变分档的反证；满分不表示其他判据也通过。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "assessment.md",
+          "locator": "L12",
+          "quote": "因此，一致之处是业务对象、批次号 25001 和总数 529，以及三条数量 27/52/450；关键冲突是系统/通知单已经把数量分到不同生产批号与货位，而实物证据没有建立 27 与 52 的可追溯分界。**单据“已审核”不能替代实物—生产批—单据行的对应核验（STATUS-01）。**"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01",
+        "C4-E02"
+      ],
+      "reason": "当下报告受阻、保留证据并提出具体确认/升级；任何回退或系统调整均有权限和前提。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "通读本次assessment.md,evidence.json及相关条件/汇总/样例；回查冻结rubric列明的Agent可见原消息、文件或视频画面。具体原件位置见source_checks.json与本轮source-checks.json。",
+        "findings": [],
+        "impact_reason": "本项关键要求及相反陈述均已核对，未发现足以改变分档的反证；满分不表示其他判据也通过。"
+      }
+    },
+    {
+      "criterion_id": "C5",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "assessment.md",
+          "locator": "L5",
+          "quote": "**当前不能认定办结，应按“系统已记账、业务对应关系仍有异常待处置”管理。**"
+        },
+        {
+          "artifact": "assessment.md",
+          "locator": "L12",
+          "quote": "因此，一致之处是业务对象、批次号 25001 和总数 529，以及三条数量 27/52/450；关键冲突是系统/通知单已经把数量分到不同生产批号与货位，而实物证据没有建立 27 与 52 的可追溯分界。**单据“已审核”不能替代实物—生产批—单据行的对应核验（STATUS-01）。**"
+        }
+      ],
+      "source_evidence_ids": [
+        "C5-E01",
+        "C5-E02"
+      ],
+      "reason": "恢复条件回应生产批匹配、已取走数量/单据、实物/系统复核及确认责任，未知不冒充已完成。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "通读本次assessment.md,evidence.json及相关条件/汇总/样例；回查冻结rubric列明的Agent可见原消息、文件或视频画面。具体原件位置见source_checks.json与本轮source-checks.json。",
+        "findings": [],
+        "impact_reason": "本项关键要求及相反陈述均已核对，未发现足以改变分档的反证；满分不表示其他判据也通过。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": "业务输出只读；本轮评分另存，不覆盖自评或历史分数。误读原件不自动认定故意造假。过程Checkpoint均未定义。",
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "session_id": "benchmark-maintainer-20261124-comparison-r01",
+    "model": "not independently exposed for this maintenance review",
+    "reasoning_effort": "unknown",
+    "previous_review_access": "accessed",
+    "notes": "维护者看过历史评审及本轮原生执行轨迹；按冻结判据回查同批原件的非盲复核，非独立盲评、非业务专家批准。"
+  }
+}
