@@ -1,0 +1,19 @@
+You are an independent benchmark reviewer. Produce ONE JSON file only.
+
+Task ID: ZK-069
+Frozen input dir: D:\project\benchmark测试\执行\Pi\Pi-Grok\20261204-154124-76989de0\ZK-069\input
+Frozen output dir: D:\project\benchmark测试\执行\Pi\Pi-Grok\20261204-154124-76989de0\ZK-069\output
+Final reply text file: D:\project\benchmark测试\执行\Pi\Pi-Grok\20261204-154124-76989de0\ZK-069\logs\native-execution\final_reply.txt
+Rubric: D:\project\benchmark\tasks\real-enterprise-001-036-expansion-v0.1\06_待定\ZK-069\evaluator\rubric.json
+Review template: D:\project\benchmark\tasks\real-enterprise-001-036-expansion-v0.1\06_待定\ZK-069\evaluator\review_template.json
+
+Rules:
+1. Read only the paths above. Do not read other tasks, old scores, or execution traces beyond final_reply.txt.
+2. Copy review_template.json structure exactly; fill scores 0/0.5/1 for every criterion.
+3. Set reviewer and reviewer_version to non-empty strings (e.g. independent_benchmark_reviewer / 0.1.0).
+4. For each judgment provide reason, output_evidence with artifact/locator/quote copied EXACTLY from actual output file bytes (no ellipsis, no paraphrase), source_evidence_ids from that criterion's evidence_anchors primary visible ids, and counterevidence_check with status checked_none_found|found|limited, scope, findings, impact_reason.
+5. Set review_status=completed, disqualifying_error=false, disqualifying_error_details=[], unresolved_issues=[].
+6. Set review_context.mode=independent_first_pass, previous_review_access=none, notes explaining you only saw this task's frozen materials, model=grok-4.5, reasoning_effort=medium, session_id=null.
+7. Write the completed review JSON to: D:\project\benchmark测试\执行\Pi\Pi-Grok\20261204-154124-76989de0\ZK-069\logs\review_draft.json
+
+Start by reading the rubric and template, then the submission and final reply, then write review_draft.json.

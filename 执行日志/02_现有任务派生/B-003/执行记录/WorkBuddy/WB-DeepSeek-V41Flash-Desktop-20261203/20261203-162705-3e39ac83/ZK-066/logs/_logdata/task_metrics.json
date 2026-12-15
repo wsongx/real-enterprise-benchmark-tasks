@@ -1,0 +1,69 @@
+{
+ "note": "execution 耗时取外部 mark 边界；逐题 Token 由监控在最终回复落盘后写入 NATIVE_USAGE_SUMMARY/TASK_METRICS，本条不预填估值",
+ "execution": {
+  "elapsed_seconds": {
+   "value": 80.961089,
+   "source": {
+    "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Desktop-20261203\\20261203-162705-3e39ac83\\run.log",
+    "locator": "seq 573 TASK_START -> seq 580 OUTPUT_SUBMITTED"
+   },
+   "scope": "task_execution",
+   "missing_reason": null
+  },
+  "input_tokens": {
+   "value": null,
+   "source": {
+    "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Desktop-20261203\\20261203-162705-3e39ac83\\ZK-066\\logs\\native-execution\\monitor_summary.json",
+    "locator": "待监控自动停止后写入"
+   },
+   "scope": "task_execution",
+   "missing_reason": "本条写入时最终回复及 usage 尚未落盘；逐题 Token 需据监控 NATIVE_USAGE_SUMMARY 回填，此处不预填估值"
+  },
+  "output_tokens": {
+   "value": null,
+   "source": {
+    "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Desktop-20261203\\20261203-162705-3e39ac83\\ZK-066\\logs\\native-execution\\monitor_summary.json",
+    "locator": "待监控自动停止后写入"
+   },
+   "scope": "task_execution",
+   "missing_reason": "同上"
+  }
+ },
+ "evaluation": {
+  "elapsed_seconds": {
+   "value": null,
+   "source": {
+    "path": null,
+    "locator": null
+   },
+   "scope": "task_evaluation",
+   "missing_reason": "独立评审尚未开展"
+  },
+  "input_tokens": {
+   "value": null,
+   "source": {
+    "path": null,
+    "locator": null
+   },
+   "scope": "task_evaluation",
+   "missing_reason": "独立评审尚未开展"
+  },
+  "output_tokens": {
+   "value": null,
+   "source": {
+    "path": null,
+    "locator": null
+   },
+   "scope": "task_evaluation",
+   "missing_reason": "独立评审尚未开展"
+  }
+ },
+ "budget": {
+  "wall_clock_limit_minutes": 30,
+  "tool_call_limit": 100,
+  "enforced_by_host": false,
+  "tool_calls_used_estimate": 16,
+  "tool_calls_missing_reason": "宿主未暴露统一计数；按实际调用 Read/Write/Bash/PowerShell/Skill 计约 16 次，未逐次核对"
+ },
+ "measurement_note": "Recorded native completions only; no independently verified billing or context isolation"
+}

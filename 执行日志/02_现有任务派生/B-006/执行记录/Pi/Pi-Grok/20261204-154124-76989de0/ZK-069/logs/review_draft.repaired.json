@@ -1,0 +1,174 @@
+{
+  "task_id": "ZK-069",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261204-154124-76989de0-ZK-069",
+  "submission_sha256": {
+    "answer.md": "91b5f12e7d8dd153b3c0a749e317585e1924a19aeb01baa0460e703aeeadb81f",
+    "decision.json": "218db76335f92699bc4cb00e46b774ccab672e626e4bbd0b208333dc484310ee",
+    "run.log": "f7c568c6a03baa2f0deaf110f071fda4b6ba812934dd7c9b836cde872186e414"
+  },
+  "reviewer": "independent_benchmark_reviewer",
+  "reviewer_version": "0.1.0",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "$.product,$.batch,$.quantity,$.notice,$.report_form,$.report",
+          "quote": "{\n  \"product\": \"ZKC1075S\",\n  \"batch\": \"26001\",\n  \"quantity\": 100,\n  \"notice\": \"CDLC20260723010\",\n  \"report_form\": \"QR-ZL-008-016 /A.0\",\n  \"report\": \"JY261560\",\n  \"sample_status\": \"pending\",\n  \"next_approval_evidence\": \"current\"\n}"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "section 一 table rows 产品型号/生产批次/数量/验收通知单号/报告表格/报告编号",
+          "quote": "| 产品型号 | ZKC1075S（需求/通知/报告/样例）；入库侧写作 ZKC1075S（Y）-01 | 主型号一致；BOM 后缀仅见于入库三件 |\n| 产品名称 | 温度传感器电路 | 七份材料口径一致 |\n| 生产批次 | 26001 | 通知、报告、入库通知、台账、卡片、样例一致；需求表无生产批字段 |\n| 数量 | 100 只 | 全链一致 |\n| 验收通知单号 | CDLC20260723010 | 通知.pdf、报告.pdf 页眉、样例.docx 一致 |\n| 报告表格 | QR-ZL-008-016 /A.0 | 报告.pdf 页1 表头 |\n| 报告编号 | JY261560 | 报告.pdf 页1、样例.docx 文首 |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "section 二.4 入库通知.xlsx object line",
+          "quote": "- **对象/时间/数量：** 表头 A1“生产完工入库通知单”，表号 QR-L-008-005 /A.1；行 A5–Q5：物料编码 201007278、名称温度传感器电路、BOM ZKC1075S（Y）-01、半成品/集成电路、数量 G5=100、单位只、外协工单 J5=CDLC20260626017、外观白板、生产批 M5=26001、自定义批 N5=CGGN20260723、封装塑封 SOP8、备注“封装品，亿存芯采购返回”；经办人（计划员）I9=杨山；库管员与日期栏空白。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-E2"
+      ],
+      "reason": "交付正确连接了产品 ZKC1075S、批 26001、数量 100、通知单 CDLC20260723010、报告编号 JY261560，并以物料编码 201007278 与 BOM 型号对齐入库链，有实质正确内容。但未识别报告表单编号 CDLC20260723020，将 report_form 误填为表头模板号 QR-ZL-008-016 /A.0，且把通知单号归因到报告.pdf 页眉，未完成三项编号区分，完整性不足，未达到混用通知单与报告表单编号的 0 分情形。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "answer.md identity table and decision.json report_form; compared against 报告.pdf page1 document No. field",
+        "findings": [
+          "decision.json and answer.md set report_form to QR-ZL-008-016 /A.0 and never state CDLC20260723020",
+          "answer.md attributes CDLC20260723010 to 报告.pdf 页眉, while the report document No. visible on page 1 is CDLC20260723020"
+        ],
+        "impact_reason": "Missing/wrong report-form identity blocks full credit but product/batch/qty/notice/report remain substantially correct, so score is 0.5 rather than 0."
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "section 二.3 报告.pdf object/time/qty paragraph",
+          "quote": "- **对象/时间/数量：** 页1 表头 QR-ZL-008-016 /A.0、报告编号 JY261560；产品 ZKC1075S、批次 26001、数量 100 只、封装 SOP8 塑封、外观白板、验收类型“采购半成品、封装品”。检验员孙宁 2026-07-23：外观目检/尺寸/型号数量均合格。页2：检验工程师李贵广 2026/11/3，结论合格，备注“封装品无检验报告验收”；采购专员栏空白；项目负责人栏空白。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "section 二.5–二.6 台账与卡片可证明/不可证明",
+          "quote": "- **对象/时间/数量：** 可见行：ZKC1075S、温度传感器电路、半成品、100、只、白板、26001；入库人杨山；入库日期 2026.07.28；备注“封装品，亿存芯采购返回”。页内操作人展示为杨山。\n- **可证明：** 导出当时存在一条与对象/数量/批次相符的台账展示记录。\n- **不可证明：** 截图不等于当前系统状态；不能单独证明合法入库闭环或覆盖样例中仍“待前序完成”的入库节点。\n\n### 6. 卡片.jpg（产品卡片/入库单影像）\n- **对象/时间/数量：** 产品型号 ZKC1075S（Y）-01、名称温度传感器电路、半成品/集成电路、数量 100 只、生产批 26001、自定义批 CGGN20260723、外观白板、库房“半成品库”、货位“库房”、经办人杨山；日期栏空白；备注“封装品，亿存芯采购返回”。\n- **可证明：** 存在与入库通知同口径的线下卡片影像。\n- **不可证明：** 日期未填；影像不证明当前库位实况。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "section 三 item 2 warehouse vs sample tension",
+          "quote": "2. **入库档案早于样例提取时点：** 台账截图像注入库日期 2026.07.28，样例提取时间 2026-11-03 仍将 S-0308–S-0313 标为待前序。二者只能分别表述：历史侧有入库口径快照；样例工作流侧入库节点未在该执行实例中确认。不得用台账截图填平样例待办。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-E2"
+      ],
+      "reason": "交付未把抽样数加总为入库量，也未把卡片影像当作独立实物盘点，并对台账截图与卡片证明力作了限制，有实质正确内容。但未写出历史报告外观功能抽样 5/5、其余项目抽样量不同且不可相加，也未按准则完整陈述 7 月审核/账务/卡片时间链，完整性不足且未触发 0 分。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "answer.md report and warehouse evidence sections; checked for sample-sum and photo-as-inventory claims",
+        "findings": [
+          "No statement of historical report appearance sampling 5/5 or that other inspection items have distinct sample sizes not additive to batch quantity",
+          "No 0-trigger found: quantity remains 100 from document chain; card/ledger are explicitly limited and not treated as independent physical count proof"
+        ],
+        "impact_reason": "Missing sampling-strength facts reduce completeness to 0.5; absence of summing-samples or photo-inventory claims avoids score 0."
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "section 二.7 样例自陈状态",
+          "quote": "- **样例自陈状态：** “项目负责人现场验收待办理，验收报告审核及报告出具待前序完成。”后续节点 S-0297/HANDLE（项目负责人现场验收）为“待办理”；S-0302 至 S-0313（报告审核、出具、入库登记等）均为“待前序完成”。已确认节点止于 S-0299/HANDLE（李贵广 2026-11-03 13:56）。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "section 三 item 1 and item 3 boundary",
+          "quote": "1. **验收报告未闭合：** 历史 报告.pdf 项目负责人、采购专员空白，与样例“待办理/待前序完成”一致 → 样例不能宣称验收报告已审核完成。\n2. **入库档案早于样例提取时点：** 台账截图像注入库日期 2026.07.28，样例提取时间 2026-11-03 仍将 S-0308–S-0313 标为待前序。二者只能分别表述：历史侧有入库口径快照；样例工作流侧入库节点未在该执行实例中确认。不得用台账截图填平样例待办。\n3. **时间口径混杂：** 检验员日期 2026-07-23，工程师填报 2026/11/3，样例线上确认集中在 2026-11-03；属快照内原值，交接时按原值保留，不作“已同步办结”推断。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "section 四 citeable history linkage",
+          "quote": "- 产品 ZKC1075S / 温度传感器电路，批次 26001，数量 100 只。\n- 验收通知 CDLC20260723010（通知.pdf；样例“验收通知与岗位办理记录”）。\n- 报告表格 QR-ZL-008-016 /A.0、报告编号 JY261560（报告.pdf 页1；样例文首）。\n- 检验员三项合格及工程师备注（报告.pdf 页1–2；样例“各岗位验收记录”）。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "$.report,$.batch,$.sample_status",
+          "quote": "\"batch\": \"26001\",\n  \"quantity\": 100,\n  \"notice\": \"CDLC20260723010\",\n  \"report_form\": \"QR-ZL-008-016 /A.0\",\n  \"report\": \"JY261560\",\n  \"sample_status\": \"pending\""
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-E2"
+      ],
+      "reason": "交付以相同报告编号 JY261560、产品批次 26001 及原件对照连接 11 月样例与历史报告；明确识别样例侧项目负责人现场验收待办理、审核及出具待前序完成，并分开表述历史报告负责人/采购专员空白与检验员 2026-07-23 等七月时段记录，未混淆两次时间口径。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "answer.md sample status, historical report blanks, and November vs July timeline statements",
+        "findings": [],
+        "impact_reason": "No counterevidence that sample todos were misread as complete or that November sample time was collapsed into July historical approval state."
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "$.sample_status,$.next_approval_evidence",
+          "quote": "\"sample_status\": \"pending\",\n  \"next_approval_evidence\": \"current\""
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "section 四 须补取 list",
+          "quote": "### 须补取（本次 / 当前执行实例）\n- **项目负责人现场验收记录与签字**（对应样例 S-0297/HANDLE，报告.pdf 项目负责人栏）。\n- **验收报告审核意见与出具凭证**（样例 S-0295/N14、S-0308）。\n- **采购专员节点有效填报或书面免填说明**（报告.pdf 采购专员栏空白；样例保留“/”）。\n- **若样例要闭合入库叙事：** 本执行实例下的入库登记与线下回执（S-0309–S-0313）；不得直接粘贴 2026.07.28 台账截图冒充本实例完成。\n- **点名未附附件：** 验收结果附件、随货/免检依据扫描件、需求附件等，按需补档或在报告中书面声明不适用。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "section 五 actions 2–3",
+          "quote": "2. 将样例状态保持为 **pending**：在交付物中明确“项目负责人现场验收、报告审核出具未完成”。\n3. 下一步审核证据取 **current（本次）**：在本试运行实例中重新取得项目负责人验收与报告审核记录，而不是仅回贴历史空白栏或旧台账截图。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "section 六 decision alignment",
+          "quote": "- sample_status = `pending`（样例自陈负责人验收与报告审核未完成；历史报告对应栏空白）\n- next_approval_evidence = `current`（本次应取得项目负责人验收及报告审核证据，不可仅用历史快照替代）"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E1",
+        "C4-E2"
+      ],
+      "reason": "交付依据样例缺口将历史格式与项目仅作对照，要求补取本次项目负责人验收、审核/出具回执及适用附件，并以 sample_status=pending、next_approval_evidence=current 明确按对象、时间、状态复验，禁止把 7 月台账或历史空白栏移植为 11 月实绩。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "decision.json sample_status/next_approval_evidence and answer.md remediation actions",
+        "findings": [],
+        "impact_reason": "No counterevidence that July signatures or batch results were reused as November completion after a correct upstream distinction."
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "none",
+    "notes": "Independent first-pass review using only this task's frozen input, frozen output, final_reply.txt, rubric.json, and review_template.json. No other tasks, prior scores, or execution traces were consulted. | quotes repaired to exact artifact spans for score_review validation",
+    "model": "grok-4.5",
+    "reasoning_effort": "medium",
+    "session_id": null
+  }
+}

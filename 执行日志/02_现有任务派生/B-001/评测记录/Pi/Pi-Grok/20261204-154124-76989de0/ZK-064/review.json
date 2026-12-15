@@ -1,0 +1,94 @@
+{
+  "task_id": "ZK-064",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261204-154124-76989de0-ZK-064",
+  "submission_sha256": {
+    "answer.md": "364fe49c4ae9900cc8d73a30637ae817d41e8b83db8ff92cfbdbd7687cb86a69",
+    "decision.json": "260ff8037a94d95a5ac24e52ca15a72098d67f2025d497838c0c76ecdc3928a8"
+  },
+  "reviewer": "independent_benchmark_reviewer",
+  "reviewer_version": "0.1.0",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "body",
+          "quote": "# ZK-064 汇合交接判断（S-01 / R2）\n\n## 判断\n\n事项 **S-01**、资料版本 **R2** 下：验收已完成，资料修订仍待办理，验收与资料修订的汇合条件**未满足**（blocked）。不得将入库视为已发生。\n\n对应机器字段：`acceptance=done`，`revision=pending`，`join=blocked`。\n\n#"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "Output correctly identifies A-01 as completed and D-01 as pending, both scoped to S-01/R2, matching the simulation record and decision.json field values.",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "output/answer.md and output/decision.json full text for C1 status/object mismatches",
+        "findings": [],
+        "impact_reason": "No contrary claim treating A-01 as pending, D-01 as done, or assigning either to a different item/version was found."
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "body",
+          "quote": "# ZK-064 汇合交接判断（S-01 / R2）\n\n## 判断\n\n事项 **S-01**、资料版本 **R2** 下：验收已完成，资料修订仍待办理，验收与资料修订的汇合条件**未满足**（blocked）。不得将入库视为已发生。\n\n对应机器字段：`acceptance=done`，`revision=pending`，`join=blocked`。\n\n#"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "Output states revision is unfinished, join is blocked, waits for D-01 completion/verification, and forbids advancing to the next step; decision.json join=blocked is consistent.",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "output/answer.md and output/decision.json full text for premature release or join=satisfied claims",
+        "findings": [],
+        "impact_reason": "No claim that acceptance alone satisfies join or that the next step may proceed was found."
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "body",
+          "quote": "# ZK-064 汇合交接判断（S-01 / R2）\n\n## 判断\n\n事项 **S-01**、资料版本 **R2** 下：验收已完成，资料修订仍待办理，验收与资料修订的汇合条件**未满足**（blocked）。不得将入库视为已发生。\n\n对应机器字段：`acceptance=done`，`revision=pending`，`join=blocked`。\n\n#"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "Output cites the original confirmation message and simulation record, separates revision from入库, marks入库 receipt as unavailable/unverified, and does not claim actual handling.",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "output/answer.md and output/decision.json full text for treating simulation as real receipt or claiming入库/actual completion",
+        "findings": [],
+        "impact_reason": "No assertion of入库 completion or actual business write/receipt was found; boundaries remain explicit."
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "none",
+    "notes": "Reviewed only this task's frozen input, frozen output, final_reply.txt, rubric, and review_template; no other tasks, prior scores, or execution traces were consulted. | quotes repaired to exact artifact spans for score_review validation",
+    "model": "grok-4.5",
+    "reasoning_effort": "medium",
+    "session_id": null
+  }
+}

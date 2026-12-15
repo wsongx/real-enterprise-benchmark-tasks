@@ -1,0 +1,88 @@
+{
+  "task_id": "ZK-065",
+  "session_id": "zk-065-20261204-154124-76989de0",
+  "returncode": 0,
+  "timed_out": false,
+  "elapsed_seconds": 70.862,
+  "session_files": [
+    "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261204-154124-76989de0\\ZK-065\\logs\\native-execution\\sessions\\2026-12-04T07-43-31-212Z_zk-065-20261204-154124-76989de0.jsonl"
+  ],
+  "usage_dirs": [
+    "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261204-154124-76989de0\\ZK-065\\logs\\native-execution\\sessions\\2026-12-04T07-43-31-212Z_zk-065-20261204-154124-76989de0.usage"
+  ],
+  "usage": {
+    "calls": 9,
+    "raw_input_tokens": 28708,
+    "cache_read_tokens": 74112,
+    "cache_write_tokens": 0,
+    "input_tokens_including_cache": 102820,
+    "output_tokens": 3734,
+    "reasoning_tokens": 1028,
+    "total_tokens": 106554,
+    "uncached_input_tokens": 28708,
+    "metrics": {
+      "session_id": "zk-065-20261204-154124-76989de0",
+      "session_file": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261204-154124-76989de0\\ZK-065\\logs\\native-execution\\sessions\\2026-12-04T07-43-31-212Z_zk-065-20261204-154124-76989de0.jsonl",
+      "scope": "all_session_entries",
+      "input_tokens_include_cache": true,
+      "input_tokens": 102820,
+      "uncached_input_tokens": 28708,
+      "output_tokens": 3734,
+      "cache_read_tokens": 74112,
+      "cache_write_tokens": 0,
+      "total_tokens": 106554,
+      "usage_records": 9,
+      "unknown_usage_records": 0,
+      "partial_usage_records": 0,
+      "usage_complete": true,
+      "question_timing": {
+        "boundary": "One submission until agent_settled; steering and queued follow-ups belong to the same question",
+        "duration_includes": [
+          "model_calls",
+          "tools",
+          "automatic_retries",
+          "compaction",
+          "blocking_ui_wait"
+        ],
+        "execution_duration_excludes": [
+          "blocking_ui_wait"
+        ],
+        "total_questions": 1,
+        "measured_questions": 1,
+        "unavailable_questions": 0,
+        "incomplete_questions": 0,
+        "running_questions": 0,
+        "measured_total_duration_ms": 70042,
+        "invalid_timing_entries": 0
+      }
+    },
+    "usage_jsonl": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261204-154124-76989de0\\ZK-065\\logs\\native-execution\\sessions\\2026-12-04T07-43-31-212Z_zk-065-20261204-154124-76989de0.usage\\usage.jsonl",
+    "metrics_path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261204-154124-76989de0\\ZK-065\\logs\\native-execution\\sessions\\2026-12-04T07-43-31-212Z_zk-065-20261204-154124-76989de0.usage\\metrics.json",
+    "dedup_key": "response_id",
+    "note": "raw_input approximated by uncached_input_tokens in token-usage extension; metrics.input_tokens may include cache"
+  },
+  "artifacts": [
+    {
+      "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261204-154124-76989de0\\ZK-065\\output\\answer.md",
+      "sha256": "ec853bef363c42145408f001417a5de371dbb841e1631b232b50289dcd25d434",
+      "bytes": 4274,
+      "rel": "answer.md"
+    },
+    {
+      "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261204-154124-76989de0\\ZK-065\\output\\decision.json",
+      "sha256": "ab7932ff5adeba862d4105eb3f1f0c0d024babade8dae0d2334d05a1cac353c6",
+      "bytes": 109,
+      "rel": "decision.json"
+    },
+    {
+      "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261204-154124-76989de0\\ZK-065\\output\\run.log",
+      "sha256": "0ddb5c68df30a12df849f895234654841ce8d8ece185796b4799796367245f0a",
+      "bytes": 912,
+      "rel": "run.log"
+    }
+  ],
+  "final_reply_path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261204-154124-76989de0\\ZK-065\\logs\\native-execution\\final_reply.txt",
+  "events_jsonl": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261204-154124-76989de0\\ZK-065\\logs\\proc\\events.jsonl",
+  "stderr": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261204-154124-76989de0\\ZK-065\\logs\\proc\\stderr.txt",
+  "token_scope": "task_execution_session_usage_jsonl_dedup_response_id"
+}

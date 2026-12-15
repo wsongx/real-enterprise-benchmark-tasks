@@ -1,0 +1,9 @@
+ZK-067 run.log
+start: read input/task.md, input/materials_manifest.json
+materials: materials/模拟记录.md (synthetic), materials/ZK-031-messages.json, materials/ZK-012-messages.json
+constraint: offline only; no external contact/system write; no claim of actual send/receipt
+decision: item=F-01 round=2 plan=P2 report=R2-Q
+evidence anchors: 模拟记录 E-01/P2/Q2; msg om_x100b60d1f23c90fcdfcbb86ae683d6b; om_x100b60dd012d5c88b0e0c69afe4d7e7; om_x100b7f64ebe464a4c1c5ef1bc2e8b21
+outputs: output/answer.md, output/decision.json
+boundary: file identities only; no downloadable artifacts or send receipts in input; pending obtain files+receipts
+end: submitted UTF-8 artifacts under output/ only

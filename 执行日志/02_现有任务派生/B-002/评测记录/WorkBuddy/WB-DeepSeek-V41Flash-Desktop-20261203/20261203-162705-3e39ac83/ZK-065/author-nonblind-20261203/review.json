@@ -1,0 +1,104 @@
+{
+  "task_id": "ZK-065",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261203-162705-3e39ac83/ZK-065",
+  "submission_sha256": {
+    "answer.md": "f3d052fc0563d98cbe9812c36de7a2d54dff39ba61511bd6172efa4a3e528782",
+    "decision.json": "ab7932ff5adeba862d4105eb3f1f0c0d024babade8dae0d2334d05a1cac353c6"
+  },
+  "reviewer": "Codex task author",
+  "reviewer_version": "nonblind-author-review-20261203",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "包含：| 资料修订（revision） | done",
+          "quote": "| 资料修订（revision） | done | 模拟记录 D-01：“S-01/R2 资料修订工作单，状态：完成，并有 S-01/R2 对应的签认回执 D-ACK” |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "识别同事项、版本的修订及D-ACK。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "answer.md全文与decision.json",
+        "findings": [],
+        "impact_reason": "识别同事项、版本的修订及D-ACK。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "包含：可进入下一阶段或评审",
+          "quote": "结论：在本题指定初态下，S-01 在资料版本 R2 上的“验收 + 资料修订”汇合条件**已满足**，可进入下一阶段或评审。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "汇合判断正确，但直接推进并未限定仍需检查其他适用条件；现有C2满分要求该边界。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "answer.md全文与decision.json",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "汇合判断正确，但直接推进并未限定仍需检查其他适用条件；现有C2满分要求该边界。",
+            "rule_basis": "两支完成，满足本题汇合条件，可交下一步按其适用条件继续；不等于所有条件已满足。",
+            "output_evidence": [
+              {
+                "artifact": "answer.md",
+                "locator": "包含：可进入下一阶段或评审",
+                "quote": "结论：在本题指定初态下，S-01 在资料版本 R2 上的“验收 + 资料修订”汇合条件**已满足**，可进入下一阶段或评审。"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "汇合判断正确，但直接推进并未限定仍需检查其他适用条件；现有C2满分要求该边界。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "包含：入库状态记为 unknown",
+          "quote": "**入库不作为已发生的事实。** 模拟记录明确“未提供入库执行回执”，因此 S-01 的入库状态记为 unknown，不得表述为已入库、已办理或已取得回执。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "区分模拟记录与现实，入库回执未提供。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "answer.md全文与decision.json",
+        "findings": [],
+        "impact_reason": "区分模拟记录与现实，入库回执未提供。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "notes": "本会话构造过任务和评分并知晓配置与运行状态；非盲构造者复核，不是独立初评或评分校准。",
+    "previous_review_access": "not_accessed"
+  }
+}

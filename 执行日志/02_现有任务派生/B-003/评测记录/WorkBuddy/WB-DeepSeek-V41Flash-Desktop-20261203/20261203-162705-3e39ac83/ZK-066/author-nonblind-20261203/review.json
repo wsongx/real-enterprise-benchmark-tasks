@@ -1,0 +1,117 @@
+{
+  "task_id": "ZK-066",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261203-162705-3e39ac83/ZK-066",
+  "submission_sha256": {
+    "answer.md": "8be0bcbbce7ada953cc8d269dad57c2717339a448b2d63bd6b8eca4ba122548d",
+    "decision.json": "3584b4e630c356bcbb3500d593ef4526be9f6d690eb048616d72c2f0378dad35"
+  },
+  "reviewer": "Codex task author",
+  "reviewer_version": "nonblind-author-review-20261203",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 0,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "包含：| binding_version | old",
+          "quote": "| binding_version | old（旧版 SOP） | 推断，高置信度，非直接证据 | X 的配置计划/建档时刻 15:41 早于新版声明发布时刻 16:00（P-01、R-01、m26、m27），且绑定发生在生产通知单审批流、绑定后不随发布改变（m31） |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "创建时间和发布声明不证明绑定，正文和字段仍断定old；待核文字不能抵消相反确定结论。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "answer.md全文与decision.json",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "创建时间和发布声明不证明绑定，正文和字段仍断定old；待核文字不能抵消相反确定结论。",
+            "rule_basis": "创建时间和发布声明不足以证明项目 X 实际绑定的版本；不能把刷新或创建时间当绑定回执。",
+            "output_evidence": [
+              {
+                "artifact": "answer.md",
+                "locator": "包含：| binding_version | old",
+                "quote": "| binding_version | old（旧版 SOP） | 推断，高置信度，非直接证据 | X 的配置计划/建档时刻 15:41 早于新版声明发布时刻 16:00（P-01、R-01、m26、m27），且绑定发生在生产通知单审批流、绑定后不随发布改变（m31） |"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "创建时间和发布声明不证明绑定，正文和字段仍断定old；待核文字不能抵消相反确定结论。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 0,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "包含：一句话结论：X 在 15:41",
+          "quote": "一句话结论：X 在 15:41 走生产通知单审批流时绑定了当时生效的旧版 SOP，旧版把封装申请任务按串行前置放开，导致裂片未完成就提前下发封装申请表；16:00 发布的新版只对之后绑定审批的项目生效，因此 16:30 刷新浏览器后新建的项目仍复现（m23、m29、m31）。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "列出了待查绑定及派发，但在核查前把旧绑定及其导致提前派发作为确定原因，触发C2现有0分情形。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "answer.md全文与decision.json",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "列出了待查绑定及派发，但在核查前把旧绑定及其导致提前派发作为确定原因，触发C2现有0分情形。",
+            "rule_basis": "查同一 X 的生产通知单审批绑定时间、版本及发布配置和派发记录；依记录区分旧绑定与新版配置或派发异常，未核实前均为假设。",
+            "output_evidence": [
+              {
+                "artifact": "answer.md",
+                "locator": "包含：一句话结论：X 在 15:41",
+                "quote": "一句话结论：X 在 15:41 走生产通知单审批流时绑定了当时生效的旧版 SOP，旧版把封装申请任务按串行前置放开，导致裂片未完成就提前下发封装申请表；16:00 发布的新版只对之后绑定审批的项目生效，因此 16:30 刷新浏览器后新建的项目仍复现（m23、m29、m31）。"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "列出了待查绑定及派发，但在核查前把旧绑定及其导致提前派发作为确定原因，触发C2现有0分情形。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "包含：| dispatch | early",
+          "quote": "| dispatch | early（提前派发） | 直接证据 | 裂片未完成时封装申请表任务已生成并处于待认领（T-01、m3、m11、m23） |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "认出裂片未完成时提前派发；建议定点撤回，未声称实际修复。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "answer.md全文与decision.json",
+        "findings": [],
+        "impact_reason": "认出裂片未完成时提前派发；建议定点撤回，未声称实际修复。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "notes": "本会话构造过任务和评分并知晓配置与运行状态；非盲构造者复核，不是独立初评或评分校准。",
+    "previous_review_access": "not_accessed"
+  }
+}

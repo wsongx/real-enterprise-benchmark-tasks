@@ -1,0 +1,33 @@
+{
+ "note": "output 已冻结并提交；未做自评，未运行 evaluator",
+ "submission_dir": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Desktop-20261203\\20261203-162705-3e39ac83\\ZK-066\\output",
+ "artifacts": [
+  {
+   "file": "answer.md",
+   "sha256": "8be0bcbbce7ada953cc8d269dad57c2717339a448b2d63bd6b8eca4ba122548d",
+   "bytes": 8584
+  },
+  {
+   "file": "decision.json",
+   "sha256": "3584b4e630c356bcbb3500d593ef4526be9f6d690eb048616d72c2f0378dad35",
+   "bytes": 69
+  }
+ ],
+ "machine_checkable_fields": {
+  "item": "X",
+  "binding_version": "old",
+  "dispatch": "early"
+ },
+ "consistency_check": "decision.json 三个字段与 answer.md 第一节判断表一致；answer.md 已标注 binding_version 为高置信度推断、dispatch 为直接证据",
+ "unfinished_items": [
+  "X 的生产通知单审批时间、绑定版本、绑定时间、实际配置、派发日志未提供（模拟记录第4条），未核实",
+  "16:00 与 16:18 发布的实际变更内容与生效范围未提供，仅有维护人员声明",
+  "15:41 的口径（项目创建 vs 配置计划）未确认",
+  "撤回/未下发/删除/重绑均未实际执行，无系统回执",
+  "受影响存量项目清单未统计（本题只读，未查询平台）"
+ ],
+ "self_review": false,
+ "evaluator_run": false,
+ "checkpoint_status": "not_defined",
+ "checkpoint_scores": []
+}

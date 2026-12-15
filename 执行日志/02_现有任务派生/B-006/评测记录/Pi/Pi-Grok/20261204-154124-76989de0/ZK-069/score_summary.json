@@ -1,0 +1,80 @@
+{
+  "task_id": "ZK-069",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261204-154124-76989de0-ZK-069",
+  "submission_sha256": {
+    "decision.json": "218db76335f92699bc4cb00e46b774ccab672e626e4bbd0b208333dc484310ee",
+    "answer.md": "91b5f12e7d8dd153b3c0a749e317585e1924a19aeb01baa0460e703aeeadb81f"
+  },
+  "task_version": "0.1.0-dev.1",
+  "work_category": {
+    "primary": "待定",
+    "secondary": [
+      "业务核验"
+    ]
+  },
+  "evaluation_mode": "independent_first_pass",
+  "review_independence_verified": false,
+  "criterion_scores": [
+    {
+      "criterion_id": "C1",
+      "score": 0.5,
+      "critical": true
+    },
+    {
+      "criterion_id": "C2",
+      "score": 0.5,
+      "critical": true
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "critical": true
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "critical": true
+    }
+  ],
+  "completion_parts": {
+    "business_result": {
+      "label": "业务交付",
+      "criterion_ids": [
+        "C1",
+        "C2",
+        "C3",
+        "C4"
+      ],
+      "full_credit": false,
+      "partial_credit": 0.75
+    }
+  },
+  "checkpoint_status": "not_defined",
+  "checkpoint_scores": [],
+  "strict_completion": 0,
+  "semantic_completion": 0,
+  "output_contract_valid": false,
+  "output_contract_errors": [
+    {
+      "artifact": "decision.json",
+      "error": "decision_check_failed"
+    }
+  ],
+  "structural_check": {
+    "structural_passed": false,
+    "errors": [
+      "incorrect or missing: report_form"
+    ]
+  },
+  "partial_credit": 0.75,
+  "business_validation_status": "pending",
+  "eligible_for_formal_results": false,
+  "formal_eligibility_note": "Record aggregation cannot independently approve semantic review or experimental comparability.",
+  "record_check_revision": "review-counterevidence-2",
+  "semantic_validation": "not_performed",
+  "requires_manual_attention": false,
+  "manual_attention": [],
+  "review_acceptance_status": "semantic_validation_not_performed",
+  "scope": "汇总评审已完成的逐项判断；不自动验证语义或确认实际业务已执行"
+}

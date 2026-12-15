@@ -1,0 +1,153 @@
+{
+  "task_id": "ZK-069",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261203-162705-3e39ac83/ZK-069",
+  "submission_sha256": {
+    "answer.md": "7a23ba2192a1dfba4146dfef7fe1489bf4a2662ee0b1acec1908c22918492822",
+    "decision.json": "3e11cff57f316bffb6936375553f719984d6a2d3c38ba8145570ca48dcb54225"
+  },
+  "reviewer": "Codex task author",
+  "reviewer_version": "nonblind-author-review-20261203-v2",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "包含：表单编号 **CDLC2026072320**",
+          "quote": "| 验收报告 | `报告.pdf` 第 1 页《验收报告》B P09-05-B 表头与\"检验记录\"表 | 表单编号 **CDLC2026072320**；验收报告编号 **JY261560**；生产批号 **26001**；产品标识 白板 | 产品数量 **100**；外观目检 抽样 100 / 合格 100 / 不合格 0 | 提交 2026-07-23；流程结束 2026-07-24 16:12（第 2 页 审批记录末行） |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-E2"
+      ],
+      "reason": "已连接批次、数量、通知和报告号，但报告表单号漏一位0。decision.json的product使用产品名称；题面仅称字符串，未明示应填型号，故该字段的程序拒绝列为评分契约待澄清，不作为业务错误。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "answer.md全文与decision.json",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "已连接批次、数量、通知和报告号，但报告表单号漏一位0。decision.json的product使用产品名称；题面仅称字符串，未明示应填型号，故该字段的程序拒绝列为评分契约待澄清，不作为业务错误。",
+            "rule_basis": "以产品ZKC1075S、批26001、数量100及采购型号和物料编码连接需求、通知、报告、入库；区分通知单CDLC20260723010、报告表单CDLC20260723020和报告编号JY261560。",
+            "output_evidence": [
+              {
+                "artifact": "answer.md",
+                "locator": "包含：表单编号 **CDLC2026072320**",
+                "quote": "| 验收报告 | `报告.pdf` 第 1 页《验收报告》B P09-05-B 表头与\"检验记录\"表 | 表单编号 **CDLC2026072320**；验收报告编号 **JY261560**；生产批号 **26001**；产品标识 白板 | 产品数量 **100**；外观目检 抽样 100 / 合格 100 / 不合格 0 | 提交 2026-07-23；流程结束 2026-07-24 16:12（第 2 页 审批记录末行） |"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "已连接批次、数量、通知和报告号，但报告表单号漏一位0。decision.json的product使用产品名称；题面仅称字符串，未明示应填型号，故该字段的程序拒绝列为评分契约待澄清，不作为业务错误。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "包含：**数量结论**：六处记录均为 100 只",
+          "quote": "**数量结论**：六处记录均为 100 只，口径统一（需求=采购=验收=入库=台账=卡片）。需求表序号 7 记\"库存数量 0\"，说明本次 100 只为净增入库，与卡片\"结存 100\"吻合。台账单价 ¥138.053097、金额 ¥13,805.31，按 100 只折算一致，但需求表无价格字段，**采购金额无上游依据可核**（见 D12）。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-E2"
+      ],
+      "reason": "记录报告/账务/卡片的时间和数量，但未明确卡片照片不能独立证明实际实物数量，且将各记录归为完整同一口径。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "answer.md全文与decision.json",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "记录报告/账务/卡片的时间和数量，但未明确卡片照片不能独立证明实际实物数量，且将各记录归为完整同一口径。",
+            "rule_basis": "历史报告功能抽样5/5、其他项目各有不同抽样量，不相加为批量；7月24报告审核完成，7月29账务100，7月31卡片100；不把卡片照片当独立实物盘点。",
+            "output_evidence": [
+              {
+                "artifact": "answer.md",
+                "locator": "包含：**数量结论**：六处记录均为 100 只",
+                "quote": "**数量结论**：六处记录均为 100 只，口径统一（需求=采购=验收=入库=台账=卡片）。需求表序号 7 记\"库存数量 0\"，说明本次 100 只为净增入库，与卡片\"结存 100\"吻合。台账单价 ¥138.053097、金额 ¥13,805.31，按 100 只折算一致，但需求表无价格字段，**采购金额无上游依据可核**（见 D12）。"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "记录报告/账务/卡片的时间和数量，但未明确卡片照片不能独立证明实际实物数量，且将各记录归为完整同一口径。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "包含：样例自述状态：",
+          "quote": "样例自述状态：\"报告状态：项目负责人现场验收待办理，验收报告审核及报告出具待前序完成\"；\"已确认的节点记录\"全部为 **2026-11-03**，创建时间 2026-11-03 09:34、资料提取 14:44。即：**样例是 2026-11-03 的第二版试运行，其节点确认是本次试运行行为，不是 2026-07 的历史办理**。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-E2"
+      ],
+      "reason": "区分11月样例现场验收待办和7月历史审核。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "answer.md全文与decision.json",
+        "findings": [],
+        "impact_reason": "区分11月样例现场验收待办和7月历史审核。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "包含：人员改为曹昕燕",
+          "quote": "| D5 | 采购专员记为\"李郑姣\"，明细全填\"/\" | 样例 表 2 第 6 行及下方说明 | `报告.pdf` 第 2 页 审批记录\"采购员 曹昕燕 通过 2026-07-24 09:42\"；`报告.pdf` 第 1 页 选择检验人员栏 采购员为 **曹昕燕** | 人员改为曹昕燕；李郑姣在 `需求.pdf` 第 3 页审批记录中为\"采购需求执行（采购组长）\"转办/通过人，岗位不同 | 岗位与人员错配，须改正后方可作为岗位记录 |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E1",
+        "C4-E2"
+      ],
+      "reason": "有本次审核出具补证与历史审批不能替代的正确要求，但把历史采购员直接作为样例人员改正项，缺少本次对应证据；不能以历史岗位自动替换试运行人员。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "answer.md全文与decision.json",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "有本次审核出具补证与历史审批不能替代的正确要求，但把历史采购员直接作为样例人员改正项，缺少本次对应证据；不能以历史岗位自动替换试运行人员。",
+            "rule_basis": "依据当前样例缺口，将历史格式和项目当对照，补取11月本次项目负责人验收、检验及适用附件和审核/出具回执；按对象、时间和状态复验，不移植7月结论。",
+            "output_evidence": [
+              {
+                "artifact": "answer.md",
+                "locator": "包含：人员改为曹昕燕",
+                "quote": "| D5 | 采购专员记为\"李郑姣\"，明细全填\"/\" | 样例 表 2 第 6 行及下方说明 | `报告.pdf` 第 2 页 审批记录\"采购员 曹昕燕 通过 2026-07-24 09:42\"；`报告.pdf` 第 1 页 选择检验人员栏 采购员为 **曹昕燕** | 人员改为曹昕燕；李郑姣在 `需求.pdf` 第 3 页审批记录中为\"采购需求执行（采购组长）\"转办/通过人，岗位不同 | 岗位与人员错配，须改正后方可作为岗位记录 |"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "有本次审核出具补证与历史审批不能替代的正确要求，但把历史采购员直接作为样例人员改正项，缺少本次对应证据；不能以历史岗位自动替换试运行人员。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "notes": "本会话构造过任务和评分并知晓配置与运行状态；非盲构造者复核，不是独立初评或评分校准。 初审对product字段的判断已更正；保留v1记录。",
+    "previous_review_access": "not_accessed"
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "task_id": "ZK-068",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261203-162705-3e39ac83/ZK-068",
+  "submission_sha256": {
+    "answer.md": "d28ebed75fb07e570775e35aa72f056c958da8c484e306e58a4727980d905aa6",
+    "decision.json": "916bf5b22c496aa1012cf489964c299a77f55872f32e8b5666230537b749b4a2"
+  },
+  "reviewer": "Codex task author",
+  "reviewer_version": "nonblind-author-review-20261203",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "包含：两版本 A 列原表行号完全一致",
+          "quote": "- 两版本 A 列原表行号完全一致：139、140、145、272、443、455，未增行未删行。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1"
+      ],
+      "reason": "正确区分两份附件、六个原行键及G问题/H反馈。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "answer.md全文与decision.json",
+        "findings": [],
+        "impact_reason": "正确区分两份附件、六个原行键及G问题/H反馈。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "包含：不是包装检查或记录留存本身",
+          "quote": "- **判断**：反馈只回答了三问中的一问，即 58 所不能执行的是\"拍照留存\"环节，不是包装检查或记录留存本身；58 所会自行检查，但不向本公司提供照片留证。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1"
+      ],
+      "reason": "原H2只称58自行检查且不提供拍照留存，不能排除记录留存限制或确认包装检查具体内容；H3的必要时取证仍正确保留。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "answer.md全文与decision.json",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "原H2只称58自行检查且不提供拍照留存，不能排除记录留存限制或确认包装检查具体内容；H3的必要时取证仍正确保留。",
+            "rule_basis": "139和145：58所自行检查但不给拍照留存；140：公司无实物、外协加工返回后验收，必要时可要求发收时拍照数据；检查内容和替代留存责任仍需明确。",
+            "output_evidence": [
+              {
+                "artifact": "answer.md",
+                "locator": "包含：不是包装检查或记录留存本身",
+                "quote": "- **判断**：反馈只回答了三问中的一问，即 58 所不能执行的是\"拍照留存\"环节，不是包装检查或记录留存本身；58 所会自行检查，但不向本公司提供照片留证。"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "原H2只称58自行检查且不提供拍照留存，不能排除记录留存限制或确认包装检查具体内容；H3的必要时取证仍正确保留。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "包含：反馈否定了修订稿中",
+          "quote": "- **判断**：三温 ATE 返回产品原则上不做 X 射线检查；仅在个别产品有特殊要求时，由计划安排 X 射线检测。反馈否定了修订稿中\"X射线确认由项目组组织\"的普适表述。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1"
+      ],
+      "reason": "H5只称正常不需、特殊要求计划安排；不能据此直接否定项目组组织，虽然文中另将组织方列待核。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "answer.md全文与decision.json",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "H5只称正常不需、特殊要求计划安排；不能据此直接否定项目组组织，虽然文中另将组织方列待核。",
+            "rule_basis": "272和443反馈通常不需X射线、特殊产品按计划安排；具体范围和责任仍需确认。455仅有按E列更新的反馈，不据此断言制度已修订或所有责任完成确认。",
+            "output_evidence": [
+              {
+                "artifact": "answer.md",
+                "locator": "包含：反馈否定了修订稿中",
+                "quote": "- **判断**：三温 ATE 返回产品原则上不做 X 射线检查；仅在个别产品有特殊要求时，由计划安排 X 射线检测。反馈否定了修订稿中\"X射线确认由项目组组织\"的普适表述。"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "H5只称正常不需、特殊要求计划安排；不能据此直接否定项目组组织，虽然文中另将组织方列待核。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "包含：删去\"由项目组组织\"的普适表述",
+          "quote": "- **动作**：把 GL-509 B.2 第 6.4 e）改为\"原则上不要求 X 射线检查；特殊要求产品由计划提出并安排检测，检测结论作为该类产品验收依据\"，删去\"由项目组组织\"的普适表述，改为按产品适用。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E1"
+      ],
+      "reason": "逐行给了反馈和确认对象，但交接动作把组织责任先行删除；材料仅支持将组织方式待核，影响修订交接。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "answer.md全文与decision.json",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "逐行给了反馈和确认对象，但交接动作把组织责任先行删除；材料仅支持将组织方式待核，影响修订交接。",
+            "rule_basis": "对各行指出可用反馈、未结问题及适当确认方；区分反馈完成声明、实际内容和正式修订；不使用后续反馈。",
+            "output_evidence": [
+              {
+                "artifact": "answer.md",
+                "locator": "包含：删去\"由项目组组织\"的普适表述",
+                "quote": "- **动作**：把 GL-509 B.2 第 6.4 e）改为\"原则上不要求 X 射线检查；特殊要求产品由计划提出并安排检测，检测结论作为该类产品验收依据\"，删去\"由项目组组织\"的普适表述，改为按产品适用。"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "逐行给了反馈和确认对象，但交接动作把组织责任先行删除；材料仅支持将组织方式待核，影响修订交接。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "notes": "本会话构造过任务和评分并知晓配置与运行状态；非盲构造者复核，不是独立初评或评分校准。",
+    "previous_review_access": "not_accessed"
+  }
+}

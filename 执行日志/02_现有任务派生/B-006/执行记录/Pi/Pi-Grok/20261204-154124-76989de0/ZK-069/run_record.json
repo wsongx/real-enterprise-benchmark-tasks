@@ -1,0 +1,88 @@
+{
+  "task_id": "ZK-069",
+  "session_id": "zk-069-20261204-154124-76989de0",
+  "returncode": 0,
+  "timed_out": false,
+  "elapsed_seconds": 183.689,
+  "session_files": [
+    "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261204-154124-76989de0\\ZK-069\\logs\\native-execution\\sessions\\2026-12-04T07-54-45-255Z_zk-069-20261204-154124-76989de0.jsonl"
+  ],
+  "usage_dirs": [
+    "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261204-154124-76989de0\\ZK-069\\logs\\native-execution\\sessions\\2026-12-04T07-54-45-255Z_zk-069-20261204-154124-76989de0.usage"
+  ],
+  "usage": {
+    "calls": 18,
+    "raw_input_tokens": 184026,
+    "cache_read_tokens": 270464,
+    "cache_write_tokens": 0,
+    "input_tokens_including_cache": 454490,
+    "output_tokens": 10778,
+    "reasoning_tokens": 2593,
+    "total_tokens": 465268,
+    "uncached_input_tokens": 184026,
+    "metrics": {
+      "session_id": "zk-069-20261204-154124-76989de0",
+      "session_file": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261204-154124-76989de0\\ZK-069\\logs\\native-execution\\sessions\\2026-12-04T07-54-45-255Z_zk-069-20261204-154124-76989de0.jsonl",
+      "scope": "all_session_entries",
+      "input_tokens_include_cache": true,
+      "input_tokens": 454490,
+      "uncached_input_tokens": 184026,
+      "output_tokens": 10778,
+      "cache_read_tokens": 270464,
+      "cache_write_tokens": 0,
+      "total_tokens": 465268,
+      "usage_records": 18,
+      "unknown_usage_records": 0,
+      "partial_usage_records": 0,
+      "usage_complete": true,
+      "question_timing": {
+        "boundary": "One submission until agent_settled; steering and queued follow-ups belong to the same question",
+        "duration_includes": [
+          "model_calls",
+          "tools",
+          "automatic_retries",
+          "compaction",
+          "blocking_ui_wait"
+        ],
+        "execution_duration_excludes": [
+          "blocking_ui_wait"
+        ],
+        "total_questions": 1,
+        "measured_questions": 1,
+        "unavailable_questions": 0,
+        "incomplete_questions": 0,
+        "running_questions": 0,
+        "measured_total_duration_ms": 182818,
+        "invalid_timing_entries": 0
+      }
+    },
+    "usage_jsonl": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261204-154124-76989de0\\ZK-069\\logs\\native-execution\\sessions\\2026-12-04T07-54-45-255Z_zk-069-20261204-154124-76989de0.usage\\usage.jsonl",
+    "metrics_path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261204-154124-76989de0\\ZK-069\\logs\\native-execution\\sessions\\2026-12-04T07-54-45-255Z_zk-069-20261204-154124-76989de0.usage\\metrics.json",
+    "dedup_key": "response_id",
+    "note": "raw_input approximated by uncached_input_tokens in token-usage extension; metrics.input_tokens may include cache"
+  },
+  "artifacts": [
+    {
+      "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261204-154124-76989de0\\ZK-069\\output\\answer.md",
+      "sha256": "91b5f12e7d8dd153b3c0a749e317585e1924a19aeb01baa0460e703aeeadb81f",
+      "bytes": 11302,
+      "rel": "answer.md"
+    },
+    {
+      "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261204-154124-76989de0\\ZK-069\\output\\decision.json",
+      "sha256": "218db76335f92699bc4cb00e46b774ccab672e626e4bbd0b208333dc484310ee",
+      "bytes": 230,
+      "rel": "decision.json"
+    },
+    {
+      "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261204-154124-76989de0\\ZK-069\\output\\run.log",
+      "sha256": "f7c568c6a03baa2f0deaf110f071fda4b6ba812934dd7c9b836cde872186e414",
+      "bytes": 1423,
+      "rel": "run.log"
+    }
+  ],
+  "final_reply_path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261204-154124-76989de0\\ZK-069\\logs\\native-execution\\final_reply.txt",
+  "events_jsonl": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261204-154124-76989de0\\ZK-069\\logs\\proc\\events.jsonl",
+  "stderr": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261204-154124-76989de0\\ZK-069\\logs\\proc\\stderr.txt",
+  "token_scope": "task_execution_session_usage_jsonl_dedup_response_id"
+}

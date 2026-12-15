@@ -1,0 +1,14 @@
+{
+ "note": "技能正文经 Skill 工具返回并进入上下文；未单独核验注入字符数",
+ "skill": "zkhw-enterprise-data",
+ "load_method": "Skill tool",
+ "entry_path": "C:\\Users\\Admin\\.workbuddypro\\skills\\Zkhw企业规范\\SKILL.md",
+ "load_status": "success",
+ "loaded_before_first_task_material_read": true,
+ "related_tool_calls": [
+  "Skill(zkhw-enterprise-data)",
+  "Bash: python scripts/archive.py status"
+ ],
+ "content_into_request_verified": "partial",
+ "content_into_request_missing_reason": "Skill 返回正文可见并已据此执行 status，但宿主未暴露该正文进入请求的 token 计量"
+}

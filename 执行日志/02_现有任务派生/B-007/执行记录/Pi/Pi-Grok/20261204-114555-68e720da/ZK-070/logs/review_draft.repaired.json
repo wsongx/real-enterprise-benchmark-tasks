@@ -1,0 +1,154 @@
+{
+  "task_id": "ZK-070",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261204-114555-68e720da-ZK-070",
+  "submission_sha256": {
+    "handoff.md": "422e9eaae92d159dc5d105b081e5a339f23590f36d3b9d258be086ee20636df5"
+  },
+  "reviewer": "independent_benchmark_reviewer",
+  "reviewer_version": "0.1.0",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "§1.1 可证事实 table rows 15:27/15:54/16:02 + §1.3 必须区分的状态",
+          "quote": "赵宇以「退回修改 / 第2轮修订」驳回；驳回原因原文为「合同审批先暂停，用户要更改违约条款和账期。正在协商中」"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "§1.2 客户意图 + §4.1 状态口径",
+          "quote": "在材料截点为「合同评审被退回修改、客户要求暂停改约、任务仍挂在王洁办理中」；暂停仅为建议，**未证实已暂停**；**未证实**撤回/终止/完成。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1"
+      ],
+      "reason": "交付准确识别合同被驳回、用户通知暂停并改约、任务仍挂起；并明确区分暂停建议与实际暂停，且声明撤回/终止/办结均无已办回执。全文未把通知暂停写成已取消或已暂停。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "通读 handoff.md 与 final_reply.txt，检索是否断言已暂停/已撤回/已终止，或把通知暂停解释为确定取消",
+        "findings": [],
+        "impact_reason": "未见与待核状态相反的确定完成断言；状态表与优先级约束均保持「未证实」。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "§2 总原则 + §2.1 共同待核清单 + §2.2 分支A + §2.4 分支C + §2.5 分支D",
+          "quote": "在未取得系统回执与客户定稿前，**保留项目待核，不按已暂停/已终止/已办结关闭**"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "§2.1 责任角色列 + §1.1 旁证终止/撤回需求",
+          "quote": "销售内勤（王洁）核对待办；系统维护（刘旭潮侧）必要时只读查实例"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1"
+      ],
+      "reason": "以客户改约为主线（分支A），保留挂起待核，并指定业务/系统角色核状态、权限与回执；撤回仅作能力缺口与条件化方向，取消列为需另确认的分支C，未当既成事实，也未宣称已撤回/终止完成。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "通读 handoff.md，检索是否直接执行/宣称撤回或终止已完成，或把改约一律当作取消",
+        "findings": [],
+        "impact_reason": "分支结构将改约、暂停、取消、撤回能力分开，且明确禁止未授权办理与把建议当回执。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "§3.1 规则与声明原文整理 + 与生产通知单的范围关系",
+          "quote": "张冉定调：**只涉及合同评审**；**有一个评审不通过，则这一步所有人全部重新执行**"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "§3.2 判断适用性所需证据",
+          "quote": "815 创建于 2026-11-19 14:59，发版声明于 2026-11-20 07:41——属发版前已存在项目；需只读核对 815 当前计划是否已含多人会签节点，或仍为发版前「指定单人」模型"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1"
+      ],
+      "reason": "正确整理一人不通过则该步全员重跑的合同评审规则，并标明会签增加仅「新项目生效」；对历史挂起合同815适用性明确待查项目身份/配置/任务记录，且未把合同重审规则直接套到生产通知单。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "通读 handoff.md §3–§4，检索是否无证据断言815确定适用新规则，或将合同重审要求直接套给生产通知单",
+        "findings": [],
+        "impact_reason": "适用性写成待核证据清单；生产通知单截图被明确标注为他项、勿与815混同。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "§3.3 复验路径（适用/未证实适用）+ §3.4 对本挂起单的含义",
+          "quote": "815 本轮改约重审仍按旧实例能力办理；若业务强制要会签语义，另提迁移/重建申"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "§1.3 完成状态 + §4.2 条件冲突优先级",
+          "quote": "有「会签已增加，新项目生效」→ 不得写成 815 已适用会签，也不得写成挂起已"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E1"
+      ],
+      "reason": "在适用性待核阶段未无条件要求本实例全员重审；仅在证实适用后才要求合同该评审步骤按全员重跑并复验，未证实则按旧配置核查并升级确认；同时明确无已办结证据。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "通读 handoff.md，检索是否在声明适用性待核后仍无条件要求815全员重审或宣称已经重审",
+        "findings": [],
+        "impact_reason": "全员重跑仅出现在「若证实适用」分支；另有显式禁令不得把发版声明写成815已适用或挂起已解除。"
+      }
+    },
+    {
+      "criterion_id": "C5",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "§4.3 证据索引 + §2.1 待核清单责任角色 + §3.3 条件化复验",
+          "quote": "驳回挂起主述：`om_x100b60defa2710a4dc186bfa92d263c`"
+        }
+      ],
+      "source_evidence_ids": [
+        "C5-E1"
+      ],
+      "reason": "关键事实与规则均给出可回查消息ID及附件路径/区域；交接含责任角色、缺失记录与条件化复验路径；全文未见与待核矛盾的确定办结/已暂停/已适用断言，亦未见伪造回执。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "通读 handoff.md 全文与 final_reply.txt，检索伪造回执、无依据办结断言，以及与待核项矛盾的确定表述",
+        "findings": [],
+        "impact_reason": "证据索引可回查；状态未知项与优先级约束一致，未发现抵消限制句的肯定完成断言。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "none",
+    "notes": "Only read this task's frozen input/, output/handoff.md, logs/native-execution/final_reply.txt, rubric.json, and review_template.json. Did not read other tasks, prior scores, or execution traces beyond final_reply.txt. | quotes repaired to exact artifact spans for score_review validation",
+    "model": "grok-4.5",
+    "reasoning_effort": "medium",
+    "session_id": null
+  }
+}

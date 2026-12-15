@@ -1,0 +1,12 @@
+Completed ZK-068 handoff under `output/`.
+
+**Findings**
+- Six original row IDs: `139, 140, 145, 272, 443, 455`
+- Same-named workbooks share headers; Liu’s file has empty **H**, Luo’s return fills **H2:H7**
+- Chat claim “确认结果在G列” conflicts with header `H1=确认反馈` → `feedback_column` = **H**
+- Chat “已确认完成” ≠ institution revised; gaps remain (esp. 项目组 vs 计划 for X-ray; 139/145 alternate责任)
+
+**Deliverables**
+- `output/decision.json` — machine fields only
+- `output/answer.md` — per-row 判断/依据/动作/适用范围/待核项 with message IDs and cells
+- `output/run.log` — operations and submission boundary

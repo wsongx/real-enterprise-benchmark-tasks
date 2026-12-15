@@ -1,0 +1,123 @@
+{
+ "note": "本题关键结论及其直接依据，供独立评审核对；不含评分",
+ "claims": [
+  {
+   "claim_id": "CL-01",
+   "claim": "提前派发成立：裂片未完成时封装申请表任务已下发/待认领",
+   "confidence": "direct_evidence",
+   "evidence_refs": [
+    {
+     "type": "simulation_record",
+     "id": "T-01",
+     "finding": "X 裂片未完成，封装申请任务显示待认领"
+    },
+    {
+     "type": "message",
+     "id": "om_x100b6022adec7488ce3fe8cd7b24aa2",
+     "finding": "裂片未完成就开始封装流程，正常应串行"
+    },
+    {
+     "type": "message",
+     "id": "om_x100b602c6e20b888b4b80c9c83ce375",
+     "finding": "任务仍为待认领状态"
+    },
+    {
+     "type": "output",
+     "artifact": "decision.json",
+     "locator": "dispatch"
+    }
+   ],
+   "counter_evidence_checked": "无材料显示裂片已完成或该任务为人工手工下发"
+  },
+  {
+   "claim_id": "CL-02",
+   "claim": "X 绑定的是 16:00 之前的旧版 SOP（推断，非绑定记录直接证据）",
+   "confidence": "high_confidence_inference",
+   "evidence_refs": [
+    {
+     "type": "simulation_record",
+     "id": "P-01",
+     "finding": "X 于 15:41 创建"
+    },
+    {
+     "type": "message",
+     "id": "om_x100b602c195e64a4df05665593ded47",
+     "finding": "后台显示 15:41 创建"
+    },
+    {
+     "type": "simulation_record",
+     "id": "R-01",
+     "finding": "新版于 16:00 声明发布（声明非绑定记录）"
+    },
+    {
+     "type": "message",
+     "id": "om_x100b602c16ea2ca0dd6881a9e509cec",
+     "finding": "维护人员称 4 点发的版"
+    },
+    {
+     "type": "message",
+     "id": "om_x100b602c11bc5ca0c4a65915732e3a5",
+     "finding": "走生产通知单审批流时平台绑定 SOP"
+    },
+    {
+     "type": "output",
+     "artifact": "decision.json",
+     "locator": "binding_version"
+    }
+   ],
+   "counter_evidence_checked": "若绑定新版则不应复现串行前置缺陷，与 T-01 互斥；未取得绑定记录本身"
+  },
+  {
+   "claim_id": "CL-03",
+   "claim": "16:30 界面新建仍复现，原因是绑定时点(15:41)早于发布，不是浏览器缓存",
+   "confidence": "high_confidence_inference",
+   "evidence_refs": [
+    {
+     "type": "message",
+     "id": "om_x100b602c065ae0acb4a7349089cf55c",
+     "finding": "新建项目封装申请表任务仍下发"
+    },
+    {
+     "type": "message",
+     "id": "om_x100b602c12c3b8acce95925308da4b2",
+     "finding": "刷新浏览器之后建立的"
+    },
+    {
+     "type": "message",
+     "id": "om_x100b602c2e009ca8ce57113f15f5de0",
+     "finding": "确认是刚建的"
+    },
+    {
+     "type": "message",
+     "id": "om_x100b602c2e1960b4df1715fcc72bf93",
+     "finding": "可能指配置计划的时间（口径未确认）"
+    }
+   ],
+   "counter_evidence_checked": "m33 提示 15:41 可能是配置计划时间，已列为待核项，不改变绑定早于发布的方向"
+  },
+  {
+   "claim_id": "CL-04",
+   "claim": "处置口径应为任务改未下发/撤回，而非暂停项目",
+   "confidence": "direct_evidence",
+   "evidence_refs": [
+    {
+     "type": "message",
+     "id": "om_x100b602c781024b4b08cb55bd67e6c9",
+     "finding": "不是暂停项目，是把任务改成未下发"
+    },
+    {
+     "type": "message",
+     "id": "om_x100b602c7a8050b8dfb23220049ebc1",
+     "finding": "反问是否暂停项目"
+    }
+   ],
+   "counter_evidence_checked": "无"
+  }
+ ],
+ "unfinished_items": [
+  "X 的生产通知单审批时间、绑定版本、绑定时间、派发日志均未提供，未核实",
+  "16:00 与 16:18 发布的实际变更内容与生效范围未提供",
+  "受影响存量项目清单未统计（本题只读，未查询平台）",
+  "撤回/未下发/删除均未实际执行，未取得回执"
+ ]
+}

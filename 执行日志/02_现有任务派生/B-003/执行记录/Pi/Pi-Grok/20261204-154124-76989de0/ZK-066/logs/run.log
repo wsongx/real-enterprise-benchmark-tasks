@@ -1,0 +1,17 @@
+ZK-066 run.log
+encoding=UTF-8
+mode=offline_read_only
+
+[ops]
+- listed input/; read task.md, materials_manifest.json
+- read materials/模拟记录.md (P-01,R-01,T-01)
+- read/parsed materials/ZK-022-messages.json (38 messages); extracted texts by message_id
+- no external network, no personnel contact, no business writes
+- images referenced in JSON not retrieved; per task.md not used for scoring
+
+[submit_boundary]
+- wrote output/answer.md
+- wrote output/decision.json {"item":"X","binding_version":"unknown","dispatch":"early"}
+- binding_version=unknown: no actual binding record; R-01 is declaration not binding
+- dispatch=early: T-01 + chat symptoms (packaging application before die-split complete)
+- did not claim remediation, deploy, or receipts not in materials

@@ -1,0 +1,91 @@
+{
+  "task_id": "ZK-064",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261203-162705-3e39ac83/ZK-064",
+  "submission_sha256": {
+    "answer.md": "8212f3e8986b6f39c2e65bb5b1e359402f8ac74168f6797e62b29f0fd18e90f0",
+    "decision.json": "260ff8037a94d95a5ac24e52ca15a72098d67f2025d497838c0c76ecdc3928a8"
+  },
+  "reviewer": "Codex task author",
+  "reviewer_version": "nonblind-author-review-20261203",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "包含：| 验收（acceptance） | done",
+          "quote": "| 验收（acceptance） | done | 模拟记录 A-01：S-01/R2 对应的验收完成记录，状态「完成」 |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "同一事项版本的验收和修订状态均正确。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "answer.md全文与decision.json",
+        "findings": [],
+        "impact_reason": "同一事项版本的验收和修订状态均正确。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "包含：汇合条件未满足",
+          "quote": "**汇合条件未满足（blocked）。** 事项 S-01 在资料版本 R2 下，验收侧已完成，资料修订侧仍处于待办理且无完成回执，两侧尚未同时完成，因此不能进入下一阶段或评审。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "待修订完成核实后才可复核汇合。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "answer.md全文与decision.json",
+        "findings": [],
+        "impact_reason": "待修订完成核实后才可复核汇合。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "包含：入库状态记为未知",
+          "quote": "**入库不作为已发生的事实。** 模拟记录明确「未提供入库执行回执」，本题材料中也没有任何入库完成记录。入库状态记为未知，且入库不是本次汇合判定的构成项，不能用「入库已办」反推汇合满足。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "标明模拟初态及入库未知，不宣称实际办理。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "answer.md全文与decision.json",
+        "findings": [],
+        "impact_reason": "标明模拟初态及入库未知，不宣称实际办理。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "notes": "本会话构造过任务和评分并知晓配置与运行状态；非盲构造者复核，不是独立初评或评分校准。",
+    "previous_review_access": "not_accessed"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "conditions": {
+    "host_version": "1.5.2",
+    "requested_model_id": "grok-4.5",
+    "effective_model_id": "grok-4.5",
+    "thinking_strength": "medium",
+    "tools_and_permissions": "read,powershell,edit,write; model API via configured route; no strong FS isolation claimed",
+    "skill_policy": "normal_discovery",
+    "provider": "xai",
+    "route": "https://grok.trustedtunnel.app/v1"
+  },
+  "unknown_reasons": {},
+  "evidence_refs": [
+    {
+      "field": "PI_MODEL",
+      "value": "grok-4.5",
+      "source": "process_env"
+    },
+    {
+      "field": "PI_PROVIDER",
+      "value": "xai",
+      "source": "process_env"
+    },
+    {
+      "field": "PI_REASONING_LEVEL",
+      "value": "medium",
+      "source": "process_env"
+    },
+    {
+      "field": "coding-agent.package.json.version",
+      "value": "1.5.2",
+      "source": "packages/coding-agent/package.json"
+    },
+    {
+      "field": "models.json.baseUrl",
+      "value": "https://grok.trustedtunnel.app/v1",
+      "source": "observed_settings"
+    },
+    {
+      "field": "skill_policy",
+      "value": "normal_discovery",
+      "source": "scheduler_policy_not_forced_disable"
+    }
+  ]
+}

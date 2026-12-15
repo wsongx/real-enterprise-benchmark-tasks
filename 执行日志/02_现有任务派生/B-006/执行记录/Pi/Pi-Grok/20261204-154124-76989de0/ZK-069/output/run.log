@@ -1,0 +1,23 @@
+ZK-069 run.log
+task: 采购验收与试运行样例证据交接
+mode: offline archive review only
+boundary: read input/ only; write UTF-8 artifacts to output/; intermediates under logs/; no personnel contact; no external systems; no business writes
+
+operations:
+1. Listed input/ and materials/; read task.md and materials_manifest.json (7 files declared).
+2. SHA256 verified all seven materials via Get-FileHash -LiteralPath against manifest; all hash and size matched.
+3. Read 台账.png and 卡片.jpg directly (image OCR/description).
+4. Copied 入库通知.xlsx / 样例.docx to zip and expanded under logs/; parsed sharedStrings+sheet1 and word/document.xml to UTF-8 text (logs/入库通知.txt, logs/样例.txt).
+5. PDFs (需求/通知/报告) had no extractable text layer; rendered pages with PyMuPDF (fitz) Matrix(2,2) to logs/*_p*.png and read images.
+6. Cross-checked product/batch/qty/notice/report fields across all seven sources; noted missing named attachments and blank approval cells.
+7. Wrote output/decision.json, output/answer.md, output/run.log.
+
+submission_boundary:
+- Deliverables claim archive consistency and pending sample status only.
+- Do not claim actual acceptance, warehousing, deployment, or possession of unprovided receipts/attachments.
+- Historical screenshots/exports are frozen snapshots, not current system proof.
+
+artifacts:
+- output/answer.md
+- output/decision.json
+- output/run.log

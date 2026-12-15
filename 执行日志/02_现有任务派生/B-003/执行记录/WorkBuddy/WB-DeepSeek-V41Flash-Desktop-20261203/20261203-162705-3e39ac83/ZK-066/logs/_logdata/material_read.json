@@ -1,0 +1,39 @@
+{
+ "note": "首次业务材料读取发生在 TASK_START(seq 573) 之后，边界有效",
+ "task_prompt": {
+  "path": "input/task.md",
+  "sha256": "43c2f4b25ec24f46d179aa694d43d445f52ed2730bf4abeb36f3bebfd0e96b7c",
+  "heading": "ZK-066 缺少实际绑定记录的版本排查",
+  "task_version": "0.1.0-dev.1",
+  "read_tool": "Read",
+  "read_result": "ok"
+ },
+ "files": [
+  {
+   "path": "input/materials_manifest.json",
+   "sha256": "5ac83666fc298acf658a37e61085bbe2bc32a2a0c57dbbbb999f9ca18da54eb8",
+   "read_result": "ok",
+   "read_tool": "Read",
+   "note": "清单未登记自身哈希，此处为读取后计算值"
+  },
+  {
+   "path": "input/materials/模拟记录.md",
+   "sha256": "1f0e9e05f06db3e3ec228bfc8cf9975f2a6cae563c795040f28826322a6a0c25",
+   "sha256_matches_manifest": true,
+   "read_result": "ok",
+   "read_tool": "Read"
+  },
+  {
+   "path": "input/materials/ZK-022-messages.json",
+   "sha256": "d05e69d64e8105e907c4b31cc69c56a0de2fc23b99f6b746b45e9d22744494dc",
+   "sha256_matches_manifest": true,
+   "read_result": "ok",
+   "read_tool": "Bash(python json)",
+   "note": "Read 单行截断，改用 Bash 解析导出 38 条消息的 message_id/sent_at/sender/text 全文，业务引用以 text 与 message_id 为准"
+  }
+ ],
+ "materials_count": 2,
+ "messages_total": 38,
+ "read_order": "task.md -> materials_manifest.json -> 模拟记录.md -> ZK-022-messages.json",
+ "extra_context": "未复用历史会话，未读取 evaluator、其他题产物或旧评分"
+}

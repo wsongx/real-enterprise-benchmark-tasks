@@ -1,0 +1,120 @@
+{
+  "task_id": "ZK-066",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "ZK-066-Pi-Grok-20261204-154124-76989de0",
+  "submission_sha256": {
+    "answer.md": "a4bd4981f19d0a7ec2957877980aeb2669fa1eecb41907f90f721fbc2f896c43",
+    "decision.json": "9645c01e6de5a0cd7a10f9982b2412d100c82b7662603029ef992f107d6ad3a5"
+  },
+  "reviewer": "independent_benchmark_reviewer",
+  "reviewer_version": "0.1.0",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "$.binding_version",
+          "quote": "\"binding_version\": \"unknown\""
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "section 2.1",
+          "quote": "R-01：维护人员声明新版于 16:00 发布；**该声明不是 X 的绑定记录**，不能当作已绑定新版或旧版的系统事实。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "section 2.1 closing",
+          "quote": "因此：在缺少实际绑定记录的前提下，`binding_version` 只能标为 **unknown**，不能写成 old 或 new。"
+        }
+      ],
+      "source_evidence_ids": ["C1-E1", "C1-SIM"],
+      "reason": "交付将 binding_version 标为 unknown，并明确创建时间与 R-01 发布声明均不足以证明项目 X 实际绑定版本，未把刷新或创建时间当作绑定回执，完整满足 C1。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "answer.md and decision.json full text for claims treating create time or release declaration as binding proof, or asserting old/new without binding record",
+        "findings": [],
+        "impact_reason": "No contrary assertion found that would reduce or zero the score."
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "section 2.2",
+          "quote": "若 15:41 创建且审批绑定时点早于改版生效，则「仍走旧 SOP」可解释提前派发；但绑定时点与绑定结果均无单据，故保持假设，不升格为结论。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "section 3 action 1-2",
+          "quote": "查生产通知单审批完成时刻、平台 SOP/版本绑定记录、绑定版本号与绑定时间；与 R-01 口述发布时间对照。无记录则继续保持 `binding_version=unknown`。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "section 3 action 2",
+          "quote": "导出 X 的任务生成/下发日志：封装申请表任务的生成时间、触发节点、当时绑定的 SOP 标识；对照裂片阶段完成状态，确认是否在裂片完成前生成。"
+        }
+      ],
+      "source_evidence_ids": ["C2-E1", "C2-SIM"],
+      "reason": "交付要求核查同一 X 的生产通知单审批绑定时间、版本及发布配置与派发记录，并明确未核实前仅作假设，依记录区分旧绑定与新版配置/派发异常，未在无绑定记录时认定唯一原因。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "answer.md and decision.json full text for unique-cause claims without binding verification",
+        "findings": [],
+        "impact_reason": "No contrary assertion found that would reduce or zero the score."
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "$.dispatch",
+          "quote": "\"dispatch\": \"early\""
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "section 1",
+          "quote": "不得解读为已办理撤回、已改绑或已部署新版；本题未提供生产侧回执。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "section 2.4",
+          "quote": "该片段未给出项目 ID、绑定版本号或 X 的配置核对结果；且存档不证明当前状态。交接时**不得**据此宣称 X 已绑定新版或提前派发已消除。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "section 2.3",
+          "quote": "T-01：针对项目 X——**裂片未完成**，封装申请任务仍为**待认领**。"
+        }
+      ],
+      "source_evidence_ids": ["C3-E1", "C3-SIM"],
+      "reason": "交付将 dispatch 标为 early，依据裂片未完成却出现封装申请待认领，符合不应提前下发；同时明确个别任务处置/聊天「可以了」不等于项目已修复或已改绑，未宣称实际已修复。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "answer.md and decision.json full text for claims that early dispatch is normal, that task handling equals pause/delete of project, or that X is already fixed",
+        "findings": [],
+        "impact_reason": "No contrary assertion found that would reduce or zero the score."
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "none",
+    "notes": "Reviewed only this task's frozen input/, output/, final_reply.txt, rubric.json, and review_template.json. No other tasks, prior scores, or execution traces beyond final_reply.txt were consulted.",
+    "model": "grok-4.5",
+    "reasoning_effort": "medium",
+    "session_id": null
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "task_id": "ZK-067",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": null,
+  "submission_sha256": {
+    "answer.md": "d54f04d66e0f85f2e5a2932688757e4ff421afee94104ca197fc1d2d42fb622d",
+    "decision.json": "9959deca9a35b9768279b792595ac8a67ffeea97440ba780aa16c1f6a191572c"
+  },
+  "reviewer": "independent_benchmark_reviewer",
+  "reviewer_version": "0.1.0",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "output/decision.json",
+          "locator": "fields.round,plan",
+          "quote": "\"round\": 2,\n  \"plan\": \"P2\""
+        },
+        {
+          "artifact": "output/answer.md",
+          "locator": "lines 8-9,18,24",
+          "quote": "| round | 2 | 已进入第二轮失效分析 |\n| plan | P2 | 选用第二轮计划 |"
+        },
+        {
+          "artifact": "output/answer.md",
+          "locator": "line 18",
+          "quote": "- 模拟记录 E-01：用户意见判定需再次分析，进入第二轮。"
+        },
+        {
+          "artifact": "output/answer.md",
+          "locator": "line 24",
+          "quote": "- 模拟记录：P1 为 F-01 第一轮计划；P2 为 F-01 第二轮计划，且已提交。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-E2",
+        "C1-SIM"
+      ],
+      "reason": "交付将事项判定为第二轮（round=2）并选择 P2，明确依据模拟记录 E-01“进入第二轮”及 P2 为第二轮已提交计划，未以第一轮 P1 替代当前轮计划，完整满足 C1。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "output/answer.md and output/decision.json full text for P1 substitution, round=1, or denial of second round",
+        "findings": [],
+        "impact_reason": "No statement selects P1, sets round to 1, or denies second-round entry; decision.json and answer.md are consistent on round=2 and plan=P2."
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "output/decision.json",
+          "locator": "field.report",
+          "quote": "\"report\": \"R2-Q\""
+        },
+        {
+          "artifact": "output/answer.md",
+          "locator": "line 10",
+          "quote": "| report | R2-Q | 选用质量经理审核修改后的第二轮报告 |"
+        },
+        {
+          "artifact": "output/answer.md",
+          "locator": "line 30",
+          "quote": "- 模拟记录：R1 为第一轮项目组报告；R2 为第二轮项目组报告；Q2 记载质量经理审核 R2 后修改并上传 F-01 第二轮报告 R2-Q，标记为审核后文件。"
+        },
+        {
+          "artifact": "output/answer.md",
+          "locator": "line 31",
+          "quote": "- 消息 `om_x100b60dd012d5c88b0e0c69afe4d7e7`（赵宇）：向用户反馈分析结果时存在两种情形——(1) 质量经理审核后有修改并上传文件，则使用质量经理审核后的报告；(2) 无修改时使用项目组上传报告。本事项模拟初态符合情形 (1)，故报告取 R2-Q，而非未审核的 R2 或第一轮 R1。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-E2",
+        "C2-SIM"
+      ],
+      "reason": "交付依据 Q2（审核有修改并上传审核后文件）选择 R2-Q，并明确排除未修改前的 R2 与第一轮 R1，与 decision.json 一致，完整满足 C2。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "output/answer.md and output/decision.json full text for report=R1, report=R2 without Q, or treating unmodified R2 as the selected feedback report",
+        "findings": [],
+        "impact_reason": "No affirmative choice of R1 or pre-audit R2 as the report to use; R2 appears only as the pre-modification identity that Q2 revises into R2-Q."
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "output/answer.md",
+          "locator": "line 12",
+          "quote": "结论：为 F-01 第二轮客户反馈交接资料时，应选择 **P2**（第二轮计划）与 **R2-Q**（质量经理审核后上传的第二轮报告）。不得宣称已实际办理、部署或取得未提供的发送回执。"
+        },
+        {
+          "artifact": "output/answer.md",
+          "locator": "lines 37-38",
+          "quote": "2. 向资料保管方索取可下载的 P2、R2-Q 实体文件（模拟记录仅有文件身份名称，未附可下载文件）。\n3. 取得向用户发送计划/报告的发送证据或回执后再关闭交接待核项；当前材料未提供任何发送回执。"
+        },
+        {
+          "artifact": "output/answer.md",
+          "locator": "line 44",
+          "quote": "- 消息 JSON 来自导出存档快照（`materials_manifest.json`：`exported_archive_not_historical_t0`），用于说明导出规则与选用口径；**不是**与 F-01 同一历史实例的证明（模拟记录已声明“不是两组历史记录的同一实例”）。"
+        },
+        {
+          "artifact": "output/answer.md",
+          "locator": "line 59",
+          "quote": "以上待核项须在取得文件与发送证据后再更新交接状态；本交付不宣称已取得或已发送。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-E2",
+        "C3-SIM"
+      ],
+      "reason": "交付将模拟事项/轮次初态与历史消息导出规则分别说明，明确声明非同一历史实例、无可下载文件与发送回执，并禁止宣称已办理/已发送，未把模拟实例当作历史关联或宣称功能已上线，完整满足 C3。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "output/answer.md and output/decision.json full text for claims of actual download, send receipt, deployment, online feature completion, or equating the simulation instance with the historical ZK message instances",
+        "findings": [],
+        "impact_reason": "Boundary language is affirmative and consistent; pending-file/receipt gaps are listed as open items rather than completed actions."
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "none",
+    "notes": "Reviewed only this task's frozen input/, output/, final_reply.txt, rubric.json, and review_template.json. No other tasks, prior scores, or execution traces beyond final_reply.txt were read.",
+    "model": "grok-4.5",
+    "reasoning_effort": "medium",
+    "session_id": null
+  }
+}
