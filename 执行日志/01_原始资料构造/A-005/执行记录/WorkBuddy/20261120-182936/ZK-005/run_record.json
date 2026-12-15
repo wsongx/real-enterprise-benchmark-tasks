@@ -1,0 +1,35 @@
+{
+  "task_id": "ZK-005",
+  "task_version": "0.2.6",
+  "run_id": "20261120-182936",
+  "agent_name": "WorkBuddy",
+  "config_ref": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\20261120-182936\\config.json",
+  "input_dir": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\20261120-182936\\ZK-005\\input",
+  "input_manifest_ref": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\20261120-182936\\source_manifest.json#ZK-005",
+  "started_at": "2026-11-20T18:54:00+08:00",
+  "ended_at": "2026-11-20T19:08:58+08:00",
+  "elapsed_seconds": 898,
+  "elapsed_source": "agent_observed（按事件logged_at估计，宿主未提供精确计时）",
+  "budget_seconds": 1800,
+  "tool_call_limit": 100,
+  "budget_status": "within_self_reported",
+  "tool_calls_observed": 14,
+  "session_reused": true,
+  "context_reused": true,
+  "skills_used": [],
+  "skill_note": "未选择或加载任何Skill",
+  "outputs": [
+    {"path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\20261120-182936\\ZK-005\\output\\sop.md", "sha256": "d3fea13525b91aa7a2467086ab4bf368d0ddd9deb0b04a0be58f0b71ba01acc4", "bytes": 24513},
+    {"path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\20261120-182936\\ZK-005\\output\\evidence.json", "sha256": "6396a4b4236221ee31927a308099661e434f9a1482a8d1ddb3f26f4ee73dccf8", "bytes": 16174}
+  ],
+  "intermediate_evidence": [
+    {"path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\20261120-182936\\ZK-005\\logs\\frames", "note": "R1/R2/R3抽帧（拼接图+关键时点全帧+裁剪图），用于核验画面中的任务、报告、台账与交付清单"}
+  ],
+  "format_check": {"tool": "input/check_submission.py", "result": "passed", "note": "仅格式检查，不代表业务正确"},
+  "failures": [],
+  "blockers": [],
+  "human_intervention": [],
+  "log_path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\20261120-182936\\ZK-005\\logs\\execution.log",
+  "status": "submitted",
+  "notes": "R1+R2为主流程，R3/R4为相关参考单独成节；24条规则均标注性质（演示做法/有条件规则）与待确认项；示例数值与通用规则分开。"
+}

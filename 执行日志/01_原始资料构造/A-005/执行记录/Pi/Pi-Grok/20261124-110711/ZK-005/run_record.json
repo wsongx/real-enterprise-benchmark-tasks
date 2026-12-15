@@ -1,0 +1,68 @@
+{
+  "task_id": "ZK-005",
+  "session_id": "zk-005-20261124-110711",
+  "returncode": 0,
+  "timed_out": false,
+  "started_at": "2026-11-24T11:18:51.726002+08:00",
+  "ended_at": "2026-11-24T11:21:44.878065+08:00",
+  "elapsed_seconds": 173.152,
+  "events_jsonl": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261124-110711\\ZK-005\\logs\\proc\\events.jsonl",
+  "stderr": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261124-110711\\ZK-005\\logs\\proc\\stderr.txt",
+  "session_files": [
+    "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261124-110711\\ZK-005\\logs\\native\\sessions\\2026-11-24T03-18-52-368Z_zk-005-20261124-110711.jsonl"
+  ],
+  "usage_dirs": [
+    "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261124-110711\\ZK-005\\logs\\native\\sessions\\2026-11-24T03-18-52-368Z_zk-005-20261124-110711.usage"
+  ],
+  "metrics": {
+    "session_id": "zk-005-20261124-110711",
+    "session_file": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261124-110711\\ZK-005\\logs\\native\\sessions\\2026-11-24T03-18-52-368Z_zk-005-20261124-110711.jsonl",
+    "scope": "all_session_entries",
+    "input_tokens_include_cache": true,
+    "input_tokens": 487699,
+    "uncached_input_tokens": 272787,
+    "output_tokens": 15731,
+    "cache_read_tokens": 214912,
+    "cache_write_tokens": 0,
+    "total_tokens": 503430,
+    "usage_records": 16,
+    "unknown_usage_records": 0,
+    "partial_usage_records": 0,
+    "usage_complete": true,
+    "question_timing": {
+      "boundary": "One submission until agent_settled; steering and queued follow-ups belong to the same question",
+      "duration_includes": [
+        "model_calls",
+        "tools",
+        "automatic_retries",
+        "compaction",
+        "blocking_ui_wait"
+      ],
+      "execution_duration_excludes": [
+        "blocking_ui_wait"
+      ],
+      "total_questions": 1,
+      "measured_questions": 1,
+      "unavailable_questions": 0,
+      "incomplete_questions": 0,
+      "running_questions": 0,
+      "measured_total_duration_ms": 172381,
+      "invalid_timing_entries": 0
+    }
+  },
+  "usage_index": {
+    "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261124-110711\\ZK-005\\logs\\native\\sessions\\2026-11-24T03-18-52-368Z_zk-005-20261124-110711.usage\\usage.jsonl",
+    "sha256": "ae80abe32ea8f24d8edfaf02870b1900915e2794447f494955ed55431719edee",
+    "calls": 16
+  },
+  "outputs": {
+    "evidence.json": {
+      "sha256": "7cce2c88ba20e4e00690ee2637ccb7682dc0667593ff0b370c232dced67b1eae",
+      "bytes": 14184
+    },
+    "sop.md": {
+      "sha256": "7d871c43765515a74620a9f227923c183d87efa8f2023b8060b91706b4f3c279",
+      "bytes": 23858
+    }
+  }
+}

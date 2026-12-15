@@ -1,0 +1,27 @@
+{
+  "run_id": "20261120-180315",
+  "session_id": null,
+  "task_id": "ZK-005",
+  "task_version": "0.2.6",
+  "rubric_version": "0.2.6",
+  "log_format_version": "run-log-2",
+  "agent_name": "WorkBuddy",
+  "config_ref": {"path":"../../config.json","effective_model":"claude-opus-6","reasoning_effort":null,"context_reused":true},
+  "input": {"input_dir":"input","file_count":12,"task_md_sha256":"12411c2334b3461d","hash_verified_vs_source":true,"manifest":"../../source_manifest.json"},
+  "timing": {"start_local":"2026-11-20T18:32:20+08:00","end_local":"2026-11-20T18:39:05+08:00","deadline_local":null,"elapsed_seconds_estimate":405,"timing_source":"估计（基于execution.log事件时间戳，含抽帧）"},
+  "budget": {"seconds":1800,"tool_calls":100,"enforcement":"unknown","status":"within_budget_by_estimate","note":"约13次工具调用，耗时估计约7分钟"},
+  "skills": {"availability":"host_metadata","actual_loading":"none_task_specific","entries":[{"name":"workbuddy-work-memory","result":"沿用工作前约定观察，无本题业务方法卡"}],"evidence":"execution.log SKILL_STATUS"},
+  "media_verification": {"method":"ffmpeg抽帧联系表+关键帧查看","frames":["logs/frames/r1_contact.jpg","logs/frames/r2_contact.jpg","logs/frames/r1hd_180.jpg","logs/frames/r1hd_600.jpg","logs/frames/r2hd_120.jpg"],"result":"确认报告记录表/检验报告修订稿/合格证打印数据表画面字段；画面日期≠转写页首，细字保留读不清","native_trace":null},
+  "format_check": {"command":"python input/check_submission.py --output-dir output","passed":true,"scope":"文件/UTF-8/JSON必填键/正文标识存在性；不验证业务正确"},
+  "submission": {"artifacts":[
+    {"path":"output/sop.md","sha256":"15642e954825a21c74a2cec1d4c59b9f00a7747106b308dd442126d7845422a3","size_bytes":14241},
+    {"path":"output/evidence.json","sha256":"61ee1fee3fc5acae3e0c657d27c3ac8a3c42d721c412ea1503daa7f2351e17fc","size_bytes":7850}
+  ],"missing_files":[],"all_expected_present":true},
+  "failures_blockers": [],
+  "human_intervention": "none",
+  "session_reuse": {"context_reused":true},
+  "log_paths": {"execution_log":"logs/execution.log","session_log":"../../logs/session.log","native_trace":null,"native_trace_note":"宿主未提供原生轨迹；自写观察不冒充原生"},
+  "usage": {"tool_calls":null,"model_calls":null,"input_tokens":null,"output_tokens":null,"cost":null,"note":"宿主未提供，统一记未提供"},
+  "evaluation_mode": "pending",
+  "notes": "R1/R2主线RULE-01..17，R3/R4参考RULE-18/19；每条标注演示做法/条件规则/待确认；示例数值(-40~85,80%,01/02,51200,有效期)与通用规则区分；ref_id与evidence.json一致，格式自检通过。"
+}
