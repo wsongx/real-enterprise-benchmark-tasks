@@ -1,0 +1,16 @@
+{
+ "correction_type": "monitor_restart_after_failed_hidden_startup",
+ "reference": "主日志 seq 1-177 由首个监控实例写入，该实例在未读取任何业务材料前退出",
+ "failed_process": {
+  "pid": 19624,
+  "launch": "Windows 隐藏窗口后台启动接口（首次失败）",
+  "python": "D:/anaconda/python.exe",
+  "observed": "确认进程已退出；evidence 目录无 STOP.request、无 monitor_summary.json；stderr 为空",
+  "evidence_retained": "ZK-010/logs/failed-startup-native-execution（binding.json 与 601327 字节原生快照原样保留，不覆盖、不删除）"
+ },
+ "recovery": "按监控说明改用宿主后台任务机制运行同一 watch 命令，附件目录仍为规定的 ZK-010/logs/native-execution",
+ "duplicate_event_note": "重启的监控器会从同一原生文件首行重新索引；主日志中重复的 NATIVE_EVENT / MODEL_USAGE / TOOL_RESULT 是同一批原生行的重复索引，不是新增调用或新增 Token，禁止累加；最终以 stop 后的 NATIVE_USAGE_SUMMARY / TASK_METRICS 为准",
+ "business_rerun": false,
+ "mark_start_not_yet_invoked": true,
+ "first_business_material_read": null
+}

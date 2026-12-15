@@ -1,0 +1,44 @@
+{
+  "execution": {
+    "elapsed_seconds": {
+      "value": 326.375,
+      "source": {"path":"D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol_xhigh\\20261127-180321\\run.log","locator":"TASK_START seq 80 to OUTPUT_SUBMITTED seq 190"},
+      "scope": "task_execution",
+      "missing_reason": null
+    },
+    "input_tokens": {
+      "value": 731824,
+      "source": {"path":"D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol_xhigh\\20261127-180321\\ZK-012\\logs\\native-execution\\native.session.jsonl","locator":"deduplicated token_usage_record source lines 77,86,93,100,110,121,127,139,145,155,159; usage timestamps within external start/submit boundaries"},
+      "scope": "task_execution_recorded_responses_by_usage_timestamp",
+      "missing_reason": null
+    },
+    "output_tokens": {
+      "value": 14435,
+      "source": {"path":"D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol_xhigh\\20261127-180321\\ZK-012\\logs\\native-execution\\native.session.jsonl","locator":"same 11 deduplicated token_usage_record rows"},
+      "scope": "task_execution_recorded_responses_by_usage_timestamp",
+      "missing_reason": null
+    },
+    "cached_input_tokens": {
+      "value": 702464,
+      "source": {"path":"D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol_xhigh\\20261127-180321\\ZK-012\\logs\\native-execution\\native.session.jsonl","locator":"same 11 deduplicated token_usage_record rows"},
+      "scope": "task_execution_recorded_responses_by_usage_timestamp",
+      "missing_reason": null
+    },
+    "reasoning_output_tokens": {
+      "value": 3429,
+      "source": {"path":"D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol_xhigh\\20261127-180321\\ZK-012\\logs\\native-execution\\native.session.jsonl","locator":"same 11 deduplicated token_usage_record rows"},
+      "scope": "task_execution_recorded_responses_by_usage_timestamp",
+      "missing_reason": null
+    },
+    "response_count": 11,
+    "native_tool_call_count": 11,
+    "retry_count": 1,
+    "cost": {"value":null,"source":null,"scope":"task_execution","missing_reason":"No billing rate or verified cost record is exposed."}
+  },
+  "evaluation": {
+    "elapsed_seconds": {"value":null,"source":null,"scope":"task_evaluation","missing_reason":"No evaluation was performed in this execution chat."},
+    "input_tokens": {"value":null,"source":null,"scope":"task_evaluation","missing_reason":"No evaluation was performed in this execution chat."},
+    "output_tokens": {"value":null,"source":null,"scope":"task_evaluation","missing_reason":"No evaluation was performed in this execution chat."}
+  },
+  "measurement_note": "Execution time is the externally marked first-task-operation to frozen-output interval. Token totals include cached input within input and reasoning output within output, so those subtotals are not added again. The totals cover native responses whose usage timestamp falls within that interval and are not a billing-completeness claim. Session usage outside the interval includes monitor preparation, logging, post-submit work, and the final reply; the monitor remains active so its final session summary is pending user stop."
+}

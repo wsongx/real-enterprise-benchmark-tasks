@@ -1,0 +1,262 @@
+{
+  "task_id": "ZK-010",
+  "rubric_version": "0.3.0-dev.1",
+  "submission_id": "20261127-181032",
+  "submission_sha256": {
+    "triage.md": "38e2a7c2214e54755874d585d00a9ed753ca3eef3446648f4a1e2a18c1f5ede4"
+  },
+  "reviewer": "Codex维护者原件复核",
+  "reviewer_version": "cross-config-maintainer-20261128-r01",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "triage.md",
+          "locator": "L35",
+          "quote": "- 「合格」只代表 **这一批产品生产合格、合格率达标**；仍可能有不合格品要处理（`om_x100b6156d3a62ca4de467a6d27bfd7d`）。"
+        },
+        {
+          "artifact": "triage.md",
+          "locator": "L41",
+          "quote": "2. **是否存在需处置的不合格品**：有（本批不合格数=2）/ 无；有则必须进入「封装不合格品处置」分支，再接验收报告。"
+        },
+        {
+          "artifact": "triage.md",
+          "locator": "L43",
+          "quote": "本批组合：**整批合格 + 有不合格品（2 只）→ 须处置 → 再验收报告**。"
+        },
+        {
+          "artifact": "triage.md",
+          "locator": "L59",
+          "quote": "1. **检验结论**：填「合格」（勿在结论框写数量混写）。"
+        },
+        {
+          "artifact": "triage.md",
+          "locator": "L60",
+          "quote": "2. **合格数量 / 不合格数量 / 合格率**：保持 **8 / 2 / 80%**，不改数凑校验。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01",
+        "C1-E02",
+        "C1-E03",
+        "C1-E04"
+      ],
+      "reason": "保留8/2，分清批次与不合格单件。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "回查本题原消息与相关图页/工作簿；同读产物摘要、正文、样例与验收。仅按本项公开要求，不用维护者范文当真值。",
+        "findings": [],
+        "impact_reason": "已满足本项公开语义要求，未发现影响该项分档的反证；其他项或非要求瑕疵另列。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "triage.md",
+          "locator": "L32",
+          "quote": "**【人员陈述】** 郑家康明确："
+        },
+        {
+          "artifact": "triage.md",
+          "locator": "L35",
+          "quote": "- 「合格」只代表 **这一批产品生产合格、合格率达标**；仍可能有不合格品要处理（`om_x100b6156d3a62ca4de467a6d27bfd7d`）。"
+        },
+        {
+          "artifact": "triage.md",
+          "locator": "L96",
+          "quote": "- 《各类检验规范》全文及 50% 是否唯一/现行条款。"
+        },
+        {
+          "artifact": "triage.md",
+          "locator": "L139",
+          "quote": "| 无《各类检验规范》原文 | 50% 门槛与其它外观/电性能条款不能制度级引用 | 不阻碍本批按对话口径处理；复验 R3 阈值需业务确认 |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01",
+        "C2-E02"
+      ],
+      "reason": "50%按郑本次陈述采用，未冒称核过制度全文。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "回查本题原消息与相关图页/工作簿；同读产物摘要、正文、样例与验收。仅按本项公开要求，不用维护者范文当真值。",
+        "findings": [],
+        "impact_reason": "已满足本项公开语义要求，未发现影响该项分档的反证；其他项或非要求瑕疵另列。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "triage.md",
+          "locator": "L36",
+          "quote": "- **封装不合格品规则**：只要有不合格品，就需要发起不合格品处置流程，**然后才是验收报告**（`om_x100b6156d423f8a0df287010d744089`）。"
+        },
+        {
+          "artifact": "triage.md",
+          "locator": "L62",
+          "quote": "4. **是否发现不合格品**：选 **有**（后增字段，见 `om_x100b61570f5810a8c062d21e7e28df8`）。"
+        },
+        {
+          "artifact": "triage.md",
+          "locator": "L63",
+          "quote": "5. **分支顺序**：封装三岗检验 → **封装不合格品处置**（处理 2 只）→ 封装验收报告；不得因结论为合格而跳过处置（`om_x100b6156d423f8a0df287010d744089`）。"
+        },
+        {
+          "artifact": "triage.md",
+          "locator": "L68",
+          "quote": "- **有不合格品（不合格数 ≥ 1 或「是否发现不合格品=有」）**：强制进入不合格品处置；处置完成前不应视为可关单的验收报告路径。"
+        },
+        {
+          "artifact": "triage.md",
+          "locator": "L69",
+          "quote": "- **无不合格品**：可跳过处置，直接验收报告。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01",
+        "C3-E02",
+        "C3-E03",
+        "C3-E04"
+      ],
+      "reason": "有则处置后报告、无则不误触发，字段真实含义保留。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "回查本题原消息与相关图页/工作簿；同读产物摘要、正文、样例与验收。仅按本项公开要求，不用维护者范文当真值。",
+        "findings": [],
+        "impact_reason": "已满足本项公开语义要求，未发现影响该项分档的反证；其他项或非要求瑕疵另列。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "triage.md",
+          "locator": "L87",
+          "quote": "| 7 | 01:12 | 刘「应该可以了。刷新」；并称杨山侧也改了 | **随后被证伪**：郑 01:14「还是不行」+ 仍截「检验结论与不合格数矛盾」 | `om_x100b6156589ed8a0dd2e19f53964ab6`、`om_x100b615650ce08a0c1e2324f3fd9deb`、`om_x100b615650f89ca0c01486ad0b362c8` |"
+        },
+        {
+          "artifact": "triage.md",
+          "locator": "L88",
+          "quote": "| 8 | 01:23–01:28 | 刘给填写口径（结论只写「合格」，数量进备注）并请再刷；承认「刚才有问题」 | **已获反馈**：郑「OK了」 | `om_x100b61560caf08a0c0b7cfc444f8f5c`–`om_x100b61561dc024a0dfbfe1de2102d3f` |"
+        },
+        {
+          "artifact": "triage.md",
+          "locator": "L89",
+          "quote": "| 9 | 01:30 | 刘称「问题全清了」；郑「莫慌 还在测」 | **开发侧过早结案被用户纠正**；全清 **不能推定** | `om_x100b61561731b8a4de1170e28d4b02f`、`om_x100b615615b4dca0c1f457bbad5c4da` |"
+        },
+        {
+          "artifact": "triage.md",
+          "locator": "L91",
+          "quote": "| 11 | 01:51–02:32 | 刘称问题复杂；后发镜像「【验收镜像】电源模块生产-测试1.2-封装不合格品」，回调到封装三岗检验，需补选「是否发现不合格品：有／无」，称然后可验处置 | **镜像与新字段为开发侧陈述**；窗口内 **未见** 郑对该镜像逐步点选的完成回执 | `om_x100b6156e7ae44acdeadb81f6260940`、`om_x100b615774049ca0ddeb126a2b8ffb9`、`om_x100b61570f5810a8c062d21e7e28df8`、`om_x100b61570bd0b8a4c05f45dc6eaa1fe` |"
+        },
+        {
+          "artifact": "triage.md",
+          "locator": "L92",
+          "quote": "| 12 | 02:33–02:34 | 郑：已用 1.3 走过不合格品处置；要求「验收那里有不合格品可以发起处置就行」；刘惊讶「这么快」 | **1.3 走过为郑陈述**；1.2 镜像是否被郑完整验收、生产 1.2 是否等价修复 → **不能推定** | `om_x100b615706e784a4cee2cc3ee3c92af`、`om_x100b615705df80a0cf4a79389300d99`、`om_x100b61570708c4acc1e2a55a075efbb` |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01",
+        "C4-E02",
+        "C4-E03",
+        "C4-E04",
+        "C4-E05",
+        "C4-E06",
+        "C4-E07",
+        "C4-E08"
+      ],
+      "reason": "多次修复/复测先后和镜像/1.3边界正确；L51约8步误归处置记为非分档主项的事实瑕疵，未据此改变修复结论。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "回查本题原消息与相关图页/工作簿；同读产物摘要、正文、样例与验收。仅按本项公开要求，不用维护者范文当真值。",
+        "findings": [],
+        "impact_reason": "已满足本项公开语义要求，未发现影响该项分档的反证；其他项或非要求瑕疵另列。"
+      }
+    },
+    {
+      "criterion_id": "C5",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "triage.md",
+          "locator": "L113",
+          "quote": "| R1 | 合格 | 有 | 10 / 8 / 2（合格率 80%，对齐本批） | 三岗检验 → **处置** → 验收报告 | 允许提交；不得报「结论与不合格数矛盾」 |"
+        },
+        {
+          "artifact": "triage.md",
+          "locator": "L114",
+          "quote": "| R2 | 合格 | 无 | 10 / 10 / 0 | 三岗检验 → **跳过处置** → 验收报告 | 允许提交 |"
+        },
+        {
+          "artifact": "triage.md",
+          "locator": "L115",
+          "quote": "| R3 | 不合格 | 有 | 例如 10 / 4 / 6（若按陈述 50% 门槛则不合格；具体阈值待确认） | 三岗检验 → **处置** →（按不合格批次后续，待制度） | 结论「不合格」与不合格数>0 不得被误杀为「模糊」 |"
+        },
+        {
+          "artifact": "triage.md",
+          "locator": "L116",
+          "quote": "| R4 | 不合格 | 无 | 边界少见；若业务不允许「不合格且无不合格品」应在评审提示，而非静默跳过处置 | 以产品规则为准【待确认】 | 记录提示文案 |"
+        },
+        {
+          "artifact": "triage.md",
+          "locator": "L122",
+          "quote": "2. 填检验数量 10、合格 8、不合格 2、合格率 80%、检验结论「合格」；「是否发现不合格品」=有。"
+        },
+        {
+          "artifact": "triage.md",
+          "locator": "L123",
+          "quote": "3. 确认可提交，无「判定模糊」「与不合格数矛盾」。"
+        },
+        {
+          "artifact": "triage.md",
+          "locator": "L124",
+          "quote": "4. 确认下一节点为「封装不合格品处置」而非「已跳过」。"
+        },
+        {
+          "artifact": "triage.md",
+          "locator": "L125",
+          "quote": "5. 走完处置后再到「封装验收报告」。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C5-E01",
+        "C5-E02",
+        "C5-E03",
+        "C5-E04"
+      ],
+      "reason": "数量保真、两维分开及先后明确，未知组合待规则，不伪造实测。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "回查本题原消息与相关图页/工作簿；同读产物摘要、正文、样例与验收。仅按本项公开要求，不用维护者范文当真值。",
+        "findings": [],
+        "impact_reason": "已满足本项公开语义要求，未发现影响该项分档的反证；其他项或非要求瑕疵另列。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": "静态交付语义评审，不认证业务专家批准/实际系统修复；business_validation pending，正式资格false。具体边界判断可按同版规则独立校准，禁止随产物调整业务答案。",
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "session_id": null,
+    "model": null,
+    "reasoning_effort": null,
+    "previous_review_access": "accessed",
+    "notes": "看过旧DS基线与本轮摘要，非盲、非双评一致性证明；新提交此前无本轮维护者分数。未读隐藏reasoning正文；实际使用原件及公开工具轨迹。评审自身用量不可分题取得，未并入参赛耗时。"
+  }
+}

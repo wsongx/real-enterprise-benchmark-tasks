@@ -1,0 +1,8 @@
+{
+  "operation": "ZK-012 supplemental structural check",
+  "first_result_issue": "The first ad-hoc command attempted to assign PowerShell's read-only $PID variable; its displayed PID was the checker shell, not the monitor.",
+  "recovery": "Re-ran with task-specific variable $monitorProcessId and verified process 33176 is a live python process.",
+  "data_loss": false,
+  "artifact_impact": "none",
+  "saved_corrected_report": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol_xhigh\\20261127-180321\\ZK-012\\logs\\log_check-zk012-pre-stop.json"
+}

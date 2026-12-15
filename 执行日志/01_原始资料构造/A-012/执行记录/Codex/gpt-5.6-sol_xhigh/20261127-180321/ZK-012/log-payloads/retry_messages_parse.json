@@ -1,0 +1,8 @@
+{
+  "operation": "Parse messages.json into a compact evidence table",
+  "first_result": "The first query addressed the top-level object as if it were the message array and returned null fields.",
+  "recovery": "Inspected top-level property names only, found the messages array, then re-ran extraction against .messages and obtained all 18 records.",
+  "data_loss": false,
+  "output_impact": "none",
+  "attempts": 2
+}

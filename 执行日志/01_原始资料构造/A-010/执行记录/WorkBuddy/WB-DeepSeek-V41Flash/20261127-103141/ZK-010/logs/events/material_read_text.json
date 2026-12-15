@@ -1,0 +1,9 @@
+{
+  "summary": "读取本题全部文本材料（task.md 已在 INPUT_SNAPSHOT 前置环节读取；此处登记业务材料）",
+  "reads": [
+    {"path": "input/materials/chat.md", "sha256": "e9154a41ce49508cb1ceeb529ae6f081b2ea8d620821c2b5f258f83ca53a5046", "locator": "全文68条消息（2026-10-31T23:24:07 至 2026-11-01T02:34:25+08:00），群 ZKHW-AI应用-管理运营", "result": "读取成功；含1条编辑消息 om_x100b6155d40fa8a8de8dff02363b359（00:39:08）与1条撤回占位 om_x100b6156319138a0df2488e89572420"},
+    {"path": "input/materials/messages.json", "sha256": "2722d9f417a673ff8a859bee1c497c257fa8599567ad993bcc891fd7754e8620", "locator": "messages 数组 68 条，chat_id oc_f6259cc3732ac24ea9905bf1535db385", "result": "读取成功；与 chat.md 一一对应，补齐 message_position、sender open_id、edited_at、deleted 字段"},
+    {"path": "input/materials/存档说明.md", "sha256": "6c2f76a986c502bf65be3681f122e79924851e4acb4eaf47784252bb44de6594", "locator": "全文", "result": "读取成功；窗口 [(748,816)]，快照模式 selected_windows_from_2026-11-24_archive，无缺失资源，未提供独立会议录像"},
+    {"path": "input/materials/materials_manifest.json", "sha256": "5c848c2a319797247c92b091a6070949ee0b7e95aef8e97607917acd903e5dd1", "locator": "13 个文件条目", "result": "读取成功；图片条目含 message_id 与 source_message_sent_at"}
+  ]
+}

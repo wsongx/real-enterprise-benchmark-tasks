@@ -1,0 +1,30 @@
+{
+  "snapshot_ref": "D:/project/benchmark测试/执行/WorkBuddy/WB-NewCfg-20261127-r02/20261127-182300/config.json",
+  "per_task_config_ref": "D:/project/benchmark测试/执行/WorkBuddy/WB-NewCfg-20261127-r02/20261127-182300/ZK-010/config.json",
+  "config_id": "WB-NewCfg-20261127-r02",
+  "config_id_basis": "切换模型后的新配置轮次，按用户要求新建，不复用旧目录",
+  "config_label_note": "中性轮次标签，不冒充宿主实际模型ID；未从任何旧目录名称推断当前模型",
+  "host_reported_model_id": "hy4",
+  "host_reported_model_name": "Hy4",
+  "host_reported_sources": [
+    "env:CODEBUDDY_CURRENT_MODEL_ID = hy4",
+    "native jsonl providerData.model / requestModelId = hy4；requestModelName = Hy4（本会话全部已记录行一致）",
+    "sdk conversation log: modelId = hy4"
+  ],
+  "platform_session_declaration": "claude-opus-6",
+  "platform_declaration_source": "本会话系统上下文声明",
+  "conflict_note": "宿主/原生记录报告 hy4，平台会话声明 claude-opus-6，两者不一致；无第三方可核实证据判定实际推理模型，故并列记录、不择一冒充",
+  "ui_selected_model": null,
+  "ui_selected_model_missing_reason": "环境变量、settings.json、原生会话记录与 SDK 日志均未暴露界面所选型号；用户明确禁止由旧目录名推断",
+  "thinking_level": null,
+  "thinking_level_missing_reason": "原生记录、环境变量、settings.json 与 SDK 日志均未出现 thinking / reasoning / effort / budget_tokens 字段；未取得可核实的思考强度设置",
+  "model_or_thinking_settings_changed_by_agent": false,
+  "host_version": "5.11.0.1755",
+  "working_mode_observed": "craft",
+  "working_mode_note": "仅为 SDK 日志观察，不等同于思考档位",
+  "tool_permissions_complete_set": null,
+  "tool_permissions_complete_set_missing_reason": "宿主未暴露完整权限清单",
+  "mount_level_isolation": null,
+  "mount_level_isolation_missing_reason": "目录分开不等于强隔离；无挂载级隔离证据",
+  "unknown_fields": ["ui_selected_model", "thinking_level", "effective_inference_model_due_to_source_conflict", "tool_permissions_complete_set", "mount_level_isolation"]
+}

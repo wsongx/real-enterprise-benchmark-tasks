@@ -1,0 +1,126 @@
+{
+  "format": "benchmark-skill-catalog-1",
+  "task_id": "ZK-012",
+  "catalog_source": "本会话注入的 available_skills 清单（当时可见目录，非事后磁盘清单）",
+  "visible_skill_dirs": [
+    {
+      "path": "C:/Users/Admin/.workbuddypro/skills",
+      "exists": true,
+      "skill_md_count_depth2": 8
+    },
+    {
+      "path": "C:/Users/Admin/WorkBuddyPro/2026-11-27-18-17-59/.workbuddypro/skills",
+      "exists": false,
+      "note": "项目级技能目录不存在"
+    },
+    {
+      "path": "D:/workbuddy/workbuddypro/resources/app.asar.unpacked/resources/plugins/workbuddy-builtin/skills",
+      "exists": true,
+      "skill_md_count_depth2": 21,
+      "source": "CODEBUDDY_BUILTIN_SKILLS_DIR"
+    },
+    {
+      "path": "C:/Users/Admin/.workbuddypro/plugins/cache/codebuddy-plugins-official/find-skills",
+      "exists": true
+    },
+    {
+      "path": "C:/Users/Admin/.workbuddypro/plugins/cache/workbuddy-connector-plugins-official/feishu",
+      "exists": true
+    }
+  ],
+  "groups": {
+    "user_level_C:/Users/Admin/.workbuddypro/skills": [
+      "competitive-situation-assessment",
+      "workbuddy-book-to-skill",
+      "workbuddy-ceo-commitments",
+      "workbuddy-meeting-followup",
+      "workbuddy-work-memory",
+      "workflow-data-package-update",
+      "ym-computer-use"
+    ],
+    "builtin_D:/workbuddy/workbuddypro/resources/app.asar.unpacked/resources/plugins/workbuddy-builtin/skills": [
+      "buddy-image-processing",
+      "buddy-multimodal-generation",
+      "expert-manager",
+      "geo-map-compliance-guard",
+      "library",
+      "marketplace-skill-installer",
+      "mini-program-development",
+      "recommend-connectors",
+      "recommend-experts",
+      "skill-creator",
+      "tencent-docs-sheet-generation",
+      "tencent-docs-sheetagent",
+      "tencent-docx",
+      "tencent-pptx",
+      "tencent-xmind",
+      "tdoc-orchestrator",
+      "wecom-media-upload",
+      "wecom-wedrive-reference",
+      "weixinpay-feedback",
+      "weixinpay-pay",
+      "weixinpay-register",
+      "workbuddy-docx",
+      "workbuddy-finance-skill",
+      "workbuddy-local-office-edit",
+      "workbuddy-office-routing",
+      "workbuddy-pdf",
+      "workbuddy-pptx",
+      "workbuddy-sheetagent",
+      "tencent-private-docs"
+    ],
+    "plugin_find-skills": [
+      "find-skills"
+    ],
+    "plugin_feishu_connector": [
+      "lark-approval",
+      "lark-apps",
+      "lark-attendance",
+      "lark-base",
+      "lark-calendar",
+      "lark-contact",
+      "lark-doc",
+      "lark-drive",
+      "lark-event",
+      "lark-im",
+      "lark-mail",
+      "lark-markdown",
+      "lark-meeting",
+      "lark-minutes",
+      "lark-note",
+      "lark-okr",
+      "lark-openapi-explorer",
+      "lark-shared",
+      "lark-sheets",
+      "lark-skill-maker",
+      "lark-slides",
+      "lark-task",
+      "lark-vc",
+      "lark-vc-agent",
+      "lark-whiteboard",
+      "lark-wiki",
+      "lark-workflow-meeting-summary",
+      "lark-workflow-standup-report"
+    ]
+  },
+  "name_and_description_injected": true,
+  "version": null,
+  "version_missing_reason": "注入清单未给出各技能版本号；未读取技能包文件，不猜测",
+  "package_hash": null,
+  "package_hash_missing_reason": "未对技能包逐包计算哈希；.skill-list-cache.json 哈希仅作宿主缓存旁证，不冒充当时包哈希",
+  "enabled_scope": {
+    "skillOverrides": {
+      "deeptacit-zkhw-daily-work-skill": "user-invocable-only"
+    },
+    "source": "C:/Users/Admin/.workbuddypro/settings.json"
+  },
+  "parse_errors": null,
+  "parse_errors_missing_reason": "宿主未暴露技能清单解析错误事件；无报错不等于已核实无解析错误",
+  "skill_list_cache_ref": {
+    "path": "C:\\Users\\Admin\\.workbuddypro\\.skill-list-cache.json",
+    "sha256": "5d0e9d35dffed2a5a8c6457f605daf679230756b683fce8915c33e2e6e854a70",
+    "bytes": 30594,
+    "exists": true
+  },
+  "installed_or_modified_by_agent": false
+}

@@ -1,0 +1,34 @@
+ZK-012 run.log
+started: local session
+scope: input/ only; no evaluator; no network; no production writes
+
+reads:
+- input/task.md
+- input/materials_manifest.json
+- input/materials/存档说明.md
+- input/materials/chat.md
+- input/materials/messages.json (partial + keyword scan)
+- images:
+  - img_v3_0217j_f95c4d77-762b-4b51-8f7a-5778c84b236g.jpg (export dialog)
+  - img_v3_0217j_b131af3d-b525-4ff7-8aba-6d1783d7564g.jpg (S08/S12 red boxes)
+  - img_v3_0217o_6c97035b-6dc3-4c79-b05f-3e5f08da639g.jpg (full export + long names)
+  - img_v3_0217j_1aa293c5-bb9c-45a1-8674-101c1744631g.jpg (S10 disposition; side context)
+  - img_v3_0217j_67c55c38-1113-48fb-912b-2690ac734b8g.png (inspection required fields; side)
+  - img_v3_0217j_780377e6-7498-4b07-a543-8a63b78655bg.jpg (return flow; side)
+  - img_v3_0217n_0e9b4d37-0e0a-41ce-90b2-bcbe0374d65g.jpg (wrong person; side)
+- listed materials tree via PowerShell
+
+not read:
+- evaluator/, rubric, scores, other ZK-* runs
+- mp4 bytes not transcribed as meeting (archive states no independent meeting recording); noted as UI cancel demo only via chat text
+
+skills: none loaded
+
+errors/recovery: none
+
+outputs:
+- output/handover.md (UTF-8) — selection/export guidance for 失效分析计划/报告; branches; full vs single-file; conditional acceptance
+- logs/run.log
+
+submission boundary: facts tied to message IDs and image paths; no claim of live button deploy or completed downloads
+done

@@ -1,0 +1,29 @@
+{
+  "run_id": "20261127-182410",
+  "config_id": "WB-Hy4-20261127-r02",
+  "agent_name": "WorkBuddy",
+  "task_scope": {
+    "planned": [
+      "ZK-011"
+    ],
+    "basis": "用户本次指令明确：切换模型后的新一轮测试、仅执行 ZK-011、明确授权重新测试；执行说明中的八题计划范围不作为本会话执行范围",
+    "not_inferred_from_prior_runs": true
+  },
+  "config_ref": {
+    "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-Hy4-20261127-r02\\20261127-182410\\config.json"
+  },
+  "source_ref": {
+    "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-Hy4-20261127-r02\\20261127-182410\\source_manifest.json"
+  },
+  "boundaries": {
+    "monitor_start": "pending",
+    "task_start": "pending mark start",
+    "task_submit": "pending mark submit"
+  },
+  "old_runs": {
+    "excluded_root": "D:/project/benchmark测试/执行/WorkBuddy/WB-DeepSeek-V41Flash/20261127-103141",
+    "action": "保留全部旧产物与日志，不删除、不移动、不覆盖、不追加"
+  },
+  "self_review": "not_performed_by_design",
+  "grading": "deferred_to_independent_judge_after_freeze"
+}

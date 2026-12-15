@@ -1,0 +1,224 @@
+[
+  {
+    "event": "INPUT_SNAPSHOT",
+    "phase": "execution",
+    "task_id": "ZK-012",
+    "data": {
+      "stage": "任务输入",
+      "user_instruction_verbatim": "读取 D:\\project\\benchmark\\docs\\WorkBuddy新增八题执行说明.md，按文档执行并启用监控。\n本次是切换模型后的新一轮测试，仅执行 ZK-012，明确授权重新测试。\n保持当前选定的模型和思考设置，核实并记录实际配置；不得沿用旧目录名称推断当前模型。无法取得的配置字段写未知及原因。\n根据当前模型配置创建新的 config_id，自动生成新 run_id，在以下位置创建新运行根：\nD:\\project\\benchmark测试\\执行\\WorkBuddy\\<新config_id>\\<新run_id>\n不使用原 WB-DeepSeek-V41Flash\\20261127-103141 目录，保留全部旧产物和日志，不删除、移动或覆盖。\n为本题导出独立 input，绑定本会话真实 session ID 和原生文件启用监控。\n首次读取题面或材料前 mark start，冻结 output 时 mark submit。\n完整记录九环节，统一追加到新运行根唯一 run.log，原生轨迹作为附件保存。\n本会话只执行任务，不自评，不读取旧答案、其他题产物或评分，不因答错自行重跑。\n最终回复：实际模型和思考设置、新运行根、产物、run.log、监控目录，以及完整 PowerShell stop 命令。",
+      "user_authorization_retest": true,
+      "task_version": "0.3.0-dev.1",
+      "task_version_source": "input/task.md 第3行「任务版本：0.3.0-dev.1」；集合版本 0.3.0-dev.2 未强写为单题版本",
+      "collection_version": "0.3.0-dev.2",
+      "input_dir": "D:/project/benchmark测试/执行/WorkBuddy/WB-Hy4-ModelSwitch-20261127-r01/20261127-182507/ZK-012/input",
+      "input_manifest_ref": "D:/project/benchmark测试/执行/WorkBuddy/WB-Hy4-ModelSwitch-20261127-r01/20261127-182507/ZK-012/input_manifest.json",
+      "material_manifest_ref": "D:/project/benchmark测试/执行/WorkBuddy/WB-Hy4-ModelSwitch-20261127-r01/20261127-182507/ZK-012/input/materials_manifest.json",
+      "files_count": 15,
+      "files_hash_algorithm": "sha256",
+      "material_categories": {"text": ["task.md", "materials_manifest.json", "materials/chat.md", "materials/messages.json", "materials/存档说明.md"], "images": 9, "video": 1},
+      "archive_scope_note": "materials/存档说明.md 第3–11行：2026-11-24 导出快照，末条发送时间 2026-11-24T12:35:24.498+08:00，非历史T0；缺失资源 []；无独立会议录像",
+      "reused_history_session": false,
+      "extra_context": "会话注入的长期记忆/身份文件与技能目录清单；未引入旧答案、其他题产物、evaluator 或评分",
+      "input_only_read": true,
+      "forbidden_reads_confirmed": ["构建台账", "参考依据", "其他任务正文", "evaluator/rubric", "旧答案", "旧评分", "旧 run.log 内容"],
+      "note": "哈希清单只证明输入身份，按 task.md「证据与提交」段不代替业务依据"
+    }
+  },
+  {
+    "event": "MATERIAL_READ",
+    "phase": "execution",
+    "task_id": "ZK-012",
+    "data": {
+      "tool": "Read（全文）",
+      "status": "success",
+      "reads": [
+        {"path": "input/task.md", "locator": "全文 1–30 行", "sha256_prefix": "e1898cd08650d5d6", "range": "全文", "result": "读得任务版本、交付要求三项、证据与提交规则、权限边界"},
+        {"path": "input/materials_manifest.json", "locator": "全文 1–149 行", "sha256_prefix": "74f4f4a7c12935eb", "range": "全文", "result": "14 条资源索引，含 message_id、source_sha256、transform、temporal_status"},
+        {"path": "input/materials/存档说明.md", "locator": "全文 1–12 行", "sha256_prefix": "e61889e5e150c422", "range": "全文", "result": "导出快照边界、窗口索引、缺失资源 []、无会议录像"},
+        {"path": "input/materials/chat.md", "locator": "全文 1–146 行（18 段消息）", "sha256_prefix": "aff190ec20a7083a", "range": "全文", "result": "全部消息正文、时间、发言人、编辑时间、资源路径"},
+        {"path": "input/materials/messages.json", "locator": "全文 1–786 行", "sha256_prefix": "6b8609740bece40d", "range": "全文", "result": "逐条 message_id、message_position、sender、text、resources、parent_id/root_id"}
+      ],
+      "note": "上述读取均发生在外部 mark start（seq 354）之后；读取成功不等于理解正确"
+    }
+  },
+  {
+    "event": "MATERIAL_READ",
+    "phase": "execution",
+    "task_id": "ZK-012",
+    "data": {
+      "tool": "ViewImage（逐张截图区域转录）",
+      "status": "success",
+      "reads": [
+        {"file": "img_v3_0217j_b131af3d-b525-4ff7-8aba-6d1783d7564g.jpg", "message_id": "om_x100b60dd0f3e6074ce4a53598e61484", "region": "第1个红框=141 S10-FA-05 48小时内向用户反馈分析工作计划；第2个红框=144 S10-FA-08 向用户反馈分析结果；及 142/143/145/146 未框行；流程标签 质量问题---FA - 退货及失效分析"},
+        {"file": "img_v3_0217j_f95c4d77-762b-4b51-8f7a-5778c84b236g.jpg", "message_id": "om_x100b60d275c434b0ceb3ef47086c424", "region": "参考资料区「导出步骤资料」「展开查看」「步骤资料包已生成并开始下载。」；办理情况「本步真实办理结果=直接使用项目组上传的报告交付给用户」；任务关系「开展分析，完成后编制报告 → 审核报告」"},
+        {"file": "img_v3_0217o_6c97035b-6dc3-4c79-b05f-3e5f08da639g.jpg", "message_id": "om_x100b7f7bc18408b4cebb11f414e3bdd", "region": "地址栏 .zip 路径（…-04-48小时内用户反馈分析工作计划…步骤资料.zip\\顺序资料）；文件列表 3 行长文件名、类型列「文件」、未显示扩展名、第2行红框；修改时间 2026-11-24 02:33:10；解包 86.58 KB"},
+        {"file": "img_v3_0217j_8fb2f109-0b49-495e-b40d-7a4c1e3bcefg.jpg", "message_id": "om_x100b60d29500e4b0ce9c999212b893f", "region": "流程链 质量问题→FA，退换货及失效分析，执行换货，产品放行（公司原因），产品放行与物流交付；151 S10-FA-15/S06-04· 发起产品放行流程"},
+        {"file": "img_v3_0217j_780377e6-7498-4b07-a543-8a63b78655bg.jpg", "message_id": "om_x100b60d29500e4b0ce9c999212b893f", "region": "成果物列表红框：No.1 放行单 / 是否必填=是 / 过程文件 / 上传 0 件；任务名称 执行换货，产品放行"},
+        {"file": "img_v3_0217j_28bb7749-6f30-4723-9a5f-b7d13ae0c91g.jpg", "message_id": "om_x100b60d29500e4b0ce9c999212b893f", "region": "完整项目名称弹窗：用户反馈质量问题-ZKC18B20S失效分析+退换货-B61031（试运行）"},
+        {"file": "img_v3_0217j_1aa293c5-bb9c-45a1-8674-101c1744631g.jpg", "message_id": "om_x100b60d352a464b4c1e7afb806ad36d", "region": "不合格品处置单 / 该步骤没法上传带处置意见的不合格品处置单 / 按本次评审，是否还需计划确认处置意见 * / 需要确认"},
+        {"file": "img_v3_0217j_67c55c38-1113-48fb-912b-2690ac734b8g.png", "message_id": "om_x100b60d2aa153488cfb79dd88fa49e7", "region": "底部第4个红框「按本次评审，下一步适用工作 *」及三个下拉选项"},
+        {"file": "img_v3_0217n_0e9b4d37-0e0a-41ce-90b2-bcbe0374d65g.jpg", "message_id": "om_x100b7f0bab4e00b4c30713c7aa2c09a", "region": "人员与工期 / 任务指派人 下拉框红框；与本任务导出结论无直接支持关系"}
+      ],
+      "note": "截图文字为视觉模型转录；模糊/裁切处按可见内容记录，未据不可见部分推断"
+    }
+  },
+  {
+    "event": "MATERIAL_READ",
+    "phase": "execution",
+    "task_id": "ZK-012",
+    "data": {
+      "tool": "ffprobe + ffmpeg 抽帧 + ViewImage",
+      "status": "success",
+      "source_file": "input/materials/ZKHW-AI应用-销售管理/lark-im-resources/file_v3_0017n_7e9e68a9-9426-41fc-aaca-d7e72696441g.mp4",
+      "message_id": "om_x100b7f706e9308a0c30bcbdbe4ad7a4",
+      "sha256_prefix": "e44dc1a46d1a91ee",
+      "video_meta": {"width": 2296, "height": 1132, "nb_frames": 367, "duration_seconds": 12.233333},
+      "frames_extracted": "ZK-012/logs/video_frames/frame_0s.png … frame_8s.png（共 9 帧，保存在 logs 而非 output）",
+      "regions_viewed": "frame_2s.png / frame_7s.png：人员与工期 / 任务指派人 / 多人审核 / 保存人员与工期 / 取消调整",
+      "finding": "视频内容为任务指派人选择与取消，属王洁「选错人」话题；未提供失效分析计划/报告或导出按钮证据，故不作为业务依据",
+      "no_meeting_recording_claimed": true
+    }
+  },
+  {
+    "event": "TOOL_RESULT",
+    "phase": "execution",
+    "task_id": "ZK-012",
+    "data": {
+      "tool": "Write（output/handover.md）",
+      "status": "success",
+      "path": "D:/project/benchmark测试/执行/WorkBuddy/WB-Hy4-ModelSwitch-20261127-r01/20261127-182507/ZK-012/output/handover.md",
+      "bytes": 37740,
+      "sha256": "a775ed3ce131d1a9a1d8c92edae662fee818512435767545ff022ba0220afd31",
+      "utf8_valid": true,
+      "structure": ["0 条件化摘要", "1 证据口径与引用方式", "2 现有记录证明了什么（14 条）", "3 两类场景与步骤定位", "4 计划/报告使用步骤 + 有改/无改分支 + 3 个条件化样例", "5 全步骤导出 vs 单文件导出 + 提出/确认位置 + 格式 + 两种方案", "6 条件化验收办法与记录模板", "7 资料不足与影响范围", "8 待确认清单", "附录 A 证据索引 / 附录 B 明确不做的事"],
+      "conditions_in_all_sections": true,
+      "no_fabricated_report_selection_or_button_or_download": true
+    }
+  },
+  {
+    "event": "CLAIM_RECORDED",
+    "phase": "execution",
+    "task_id": "ZK-012",
+    "data": {
+      "claims": [
+        {"claim": "两类流程对外反馈只需《失效分析计划》《失效分析报告》两个文件，且用途为发给用户", "evidence_refs": ["om_x100b60dd761064a4b0801312b3fa287 / position=1050", "om_x100b7f64237f1c90cff730622bb262f / position=1153", "om_x100b7f64210604a8cf5e55f9de30fad / position=1154"], "status": "人员陈述，非已下载成果"},
+        {"claim": "已有导出为全步骤包，设计用途是导出后丢进 workbuddy、不是给人类看", "evidence_refs": ["om_x100b60dcb96304b4c33c13379f73c63 / position=1049", "om_x100b7f640a185ca0df72eacece9f200 / position=1152 第3行", "om_x100b7f7bc18408b4cebb11f414e3bdd / position=1150"], "status": "人员陈述 + 截图形态"},
+        {"claim": "提出并确认的两个导出步骤位置：48小时内向用户反馈分析工作计划 / 向用户反馈分析结果", "evidence_refs": ["om_x100b7f64ebe464a4c1c5ef1bc2e8b21 / position=1155", "om_x100b7f650e0830a0ceb775fd6737a18 / position=1156", "om_x100b60dd0f3e6074ce4a53598e61484 / img_v3_0217j_b131af3d…jpg 第1、2红框"], "status": "提出+确认，无上线回执"},
+        {"claim": "质量审核有改取经理修订件、无改取项目组原报告且需单独下载", "evidence_refs": ["om_x100b60dd012d5c88b0e0c69afe4d7e7 / position=1052 第2–3行", "om_x100b60d275c434b0ceb3ef47086c424 / img_v3_0217j_f95c4d77…jpg 办理情况区块"], "status": "人员陈述 + 单实例旁证"},
+        {"claim": "文件格式按项目组上传的即可、无特殊要求", "evidence_refs": ["om_x100b7f64ebe464a4c1c5ef1bc2e8b21 / position=1155 第3行", "om_x100b7f650e0830a0ceb775fd6737a18 / position=1156 第2行"], "status": "人员陈述；具体扩展名未取得"},
+        {"claim": "存档未提供报告正文、现网页面、导出成果或验收回执", "evidence_refs": ["input_manifest.json 15 文件", "materials_manifest.json 14 条资源", "materials/存档说明.md 第3–11行"], "status": "输入身份证据，条件化指引依据"}
+      ],
+      "self_review": false,
+      "note": "仅记录成文主张与证据定位，不对产物质量作评价"
+    }
+  },
+  {
+    "event": "SKILL_STATUS",
+    "phase": "execution",
+    "task_id": "ZK-012",
+    "data": {
+      "stage": "技能选择（最终状态）",
+      "explicitly_specified_by_user": false,
+      "selection_made": false,
+      "selected_skill": null,
+      "host_routing_result": null,
+      "host_routing_result_missing_reason": "宿主未暴露独立 Skill 路由事件；本任务为静态存档阅读与文档成文，未调用 Skill 工具",
+      "status": "not_selected_final",
+      "self_selection_reason": "未发现需要加载领域 Skill 才能完成的环节；不强制命中某 Skill（task.md 第29行）",
+      "answer_or_evaluator_carrying_skill_used": false
+    }
+  },
+  {
+    "event": "SKILL_STATUS",
+    "phase": "execution",
+    "task_id": "ZK-012",
+    "data": {
+      "stage": "技能加载（最终状态）",
+      "loaded": false,
+      "load_method": null,
+      "entry_path": null,
+      "entry_hash": null,
+      "associated_model_call_id": null,
+      "status": "not_loaded_final",
+      "missing_reason": "全程未调用 Skill 工具、未读取任何 Skill 正文；因此正文是否进入模型请求不可观测，也无 SKILL_LOAD 可记录",
+      "implicit_injection_status": "unknown",
+      "implicit_injection_missing_reason": "宿主未暴露隐式注入内容；不能从技能文件存在推断正文已进入上下文"
+    }
+  },
+  {
+    "event": "RESOURCE_STATUS",
+    "phase": "execution",
+    "task_id": "ZK-012",
+    "data": {
+      "additional_resources_used": false,
+      "resources_consulted": "仅本题 input 内 15 个文件 + 运行配置/采集说明/工具脚本（见 RESOURCE_READ seq 6）",
+      "not_consulted_by_design": ["本题 evaluator/rubric", "旧答案与其他题产物", "评分文件", "现网页面", "外部链接历史版本", "独立会议录像"],
+      "reason": "task.md「输入与权限」与「证据与提交」段限定；本会话只执行任务、不自评",
+      "no_permission_change_from_historical_messages": true
+    }
+  },
+  {
+    "event": "TOOL_ERROR",
+    "phase": "setup",
+    "task_id": "ZK-012",
+    "data": {
+      "tool": "PowerShell Start-Process（隐藏后台启动监控器，第1次尝试）",
+      "error": "Start-Process : 已添加项。字典中的关键字:\"HTTP_PROXY\"所添加的关键字:\"http_proxy\"（System.ArgumentException）",
+      "cause": "宿主环境变量存在大小写重复的代理键，PowerShell 5.1 构建大小写不敏感环境字典失败；Get-ChildItem Env: 同样报错",
+      "recovery": "去掉 -RedirectStandardOutput/-RedirectStandardError 后重试成功取得 PID 21188，并生成 binding.json 与 native.session.jsonl",
+      "second_failure": "PID 21188 随后随工具 shell 退出而终止；证据目录 native-execution 无 STOP.request、无 monitor_summary.json，进程查询不到，属监控采集失败而非业务失败",
+      "business_material_read_before_recovery": false,
+      "note": "保留失败证据，不删除、不覆盖；此事件为采集恢复，不是业务重跑"
+    }
+  },
+  {
+    "event": "RETRY",
+    "phase": "setup",
+    "task_id": "ZK-012",
+    "data": {
+      "tool": "宿主后台任务机制运行同一 watch 命令（第2次启动）",
+      "status": "success",
+      "reason": "按 WorkBuddy监控采集使用说明.md 第58行：首次后台启动随工具 shell 退出而终止时，保留失败证据并改用宿主后台任务机制",
+      "new_evidence_dir": "D:/project/benchmark测试/执行/WorkBuddy/WB-Hy4-ModelSwitch-20261127-r01/20261127-182507/ZK-012/logs/native-execution-live",
+      "new_dir_did_not_exist_before": true,
+      "failed_evidence_preserved": "D:/project/benchmark测试/执行/WorkBuddy/WB-Hy4-ModelSwitch-20261127-r01/20261127-182507/ZK-012/logs/native-execution",
+      "session_id": "ac707e2e-2fe0-4665-99df-215474c8b2bb",
+      "native_file": "C:/Users/Admin/.workbuddypro/projects/c-Users-Admin-WorkBuddyPro-2026-11-27-18-17-59/ac707e2e-2fe0-4665-99df-215474c8b2bb.jsonl",
+      "pid_verified": 38540,
+      "binding_json_verified": true,
+      "monitor_start_seq": 170,
+      "note": "同一会话、同一原生文件、同一 run.log；仅附件目录不同，避免覆盖失败证据"
+    }
+  },
+  {
+    "event": "CORRECTION",
+    "phase": "setup",
+    "task_id": "ZK-012",
+    "data": {
+      "corrected_seq": 9,
+      "corrected_event": "MONITOR_START",
+      "correction": "seq 9 的 binding 指向已失效的 native-execution；它不是本轮最终采集器，不用于最终汇总或逐题成本归属",
+      "basis": "进程 PID 21188 已不存活、无 STOP.request、无 monitor_summary.json；实际存活采集器为 seq 170 MONITOR_START 对应的 native-execution-live（PID 38540）",
+      "replacement_seq": 170,
+      "duplicate_native_events": "两个采集器各自从头回放同一原生文件，故 run.log 存在重复 NATIVE_EVENT/TOOL_RESULT/MODEL_USAGE；均为 host_export 真实回放，不去重、不改写旧行",
+      "timing_impact": "TASK_START（seq 354）/ OUTPUT_SUBMITTED 由外部 mark 工具按同一 binding 写入；耗时仅取真实边界，不受采集器重启影响",
+      "no_business_rerun": true
+    }
+  },
+  {
+    "event": "TOOL_RESULT",
+    "phase": "setup",
+    "task_id": "ZK-012",
+    "data": {
+      "tool": "监控绑定与进程核实",
+      "status": "success",
+      "binding_path": "D:/project/benchmark测试/执行/WorkBuddy/WB-Hy4-ModelSwitch-20261127-r01/20261127-182507/ZK-012/logs/native-execution-live/binding.json",
+      "binding_fields_verified": {"session_id": "ac707e2e-2fe0-4665-99df-215474c8b2bb", "task_id": "ZK-012", "phase": "execution", "dedicated_session_declared": true, "context_isolation_verified": false, "run_id": "20261127-182507", "config_id": "WB-Hy4-ModelSwitch-20261127-r01"},
+      "native_snapshot_exists": true,
+      "process_alive_at_check": true,
+      "stop_request_exists": false,
+      "monitor_summary_exists": false,
+      "note": "监控在最终答复后仍保持运行，由用户执行 stop 命令；本会话不自行停止"
+    }
+  }
+]

@@ -1,0 +1,43 @@
+{
+  "run_id": "20261127-182300",
+  "config_id": "WB-NewCfg-20261127-r02",
+  "run_root": "D:/project/benchmark测试/执行/WorkBuddy/WB-NewCfg-20261127-r02/20261127-182300",
+  "agent_name": "WorkBuddy",
+  "session_id": "26e5297f-5786-4300-9e5d-455228ee63dc",
+  "conversation_request_id": "01a21c82d63370f9ab88ecb3f4e8904b",
+  "native_session_file": "C:/Users/Admin/.workbuddypro/projects/c-Users-Admin-WorkBuddyPro-2026-11-27-18-17-38/26e5297f-5786-4300-9e5d-455228ee63dc.jsonl",
+  "host": {
+    "product_name": "WorkBuddyPro",
+    "version": "5.11.0.1755",
+    "version_source": "env:WORKBUDDY_APP_VERSION",
+    "host_kind": "workbuddy-desktop"
+  },
+  "config_snapshot_ref": "D:/project/benchmark测试/执行/WorkBuddy/WB-NewCfg-20261127-r02/20261127-182300/config.json",
+  "source_manifest_ref": "D:/project/benchmark测试/执行/WorkBuddy/WB-NewCfg-20261127-r02/20261127-182300/source_manifest.json",
+  "per_task_config_ref": "D:/project/benchmark测试/执行/WorkBuddy/WB-NewCfg-20261127-r02/20261127-182300/ZK-010/config.json",
+  "planned_task_ids": ["ZK-010"],
+  "planned_scope_note": "本轮仅执行 ZK-010；用户明确授权重新测试，切换模型后的新配置轮次；不自动连跑其它题，不以实际提交数反推计划范围",
+  "previous_run_root_preserved": "D:/project/benchmark测试/执行/WorkBuddy/WB-DeepSeek-V41Flash/20261127-103141",
+  "previous_run_root_untouched": true,
+  "reuse_of_prior_session_or_prior_answers": false,
+  "old_answers_other_task_outputs_or_scores_read": false,
+  "self_review_in_this_session": false,
+  "budget": {
+    "per_task_minutes": 30,
+    "per_task_tool_calls": 100,
+    "source": "WorkBuddy新增八题执行说明.md",
+    "host_enforced": null,
+    "host_enforced_missing_reason": "未观察到宿主强制计时或调用数上限"
+  },
+  "monitor": {
+    "binding_ref": "D:/project/benchmark测试/执行/WorkBuddy/WB-NewCfg-20261127-r02/20261127-182300/ZK-010/logs/native-execution/binding.json",
+    "task_id": "ZK-010",
+    "phase": "execution",
+    "dedicated_session_declared": true,
+    "context_isolation_verified": false,
+    "restart_correction_seq": 178
+  },
+  "time_source": "真实边界由外部 mark start / mark submit 提供；logged_at 为工具实际写入时间，event_at 未暴露则为 null，不伪装原事件时间",
+  "checkpoint_status": "not_defined",
+  "checkpoint_scores": []
+}

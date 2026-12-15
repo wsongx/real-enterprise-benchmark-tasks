@@ -1,0 +1,56 @@
+{
+ "catalog_source": "本会话 Skill 工具暴露的可用技能清单（宿主注入，会话开始时可见）",
+ "visible_dirs": [
+  "C:////Users////Admin////.workbuddypro////skills",
+  "workbuddy-builtin",
+  "C:////Users////Admin////.workbuddypro////plugins////cache////workbuddy-connector-plugins-official////feishu",
+  "C:////Users////Admin////.workbuddypro////plugins////cache////codebuddy-plugins-official////find-skills"
+ ],
+ "user_level_skills": [
+  "competitive-situation-assessment",
+  "workbuddy-book-to-skill",
+  "workbuddy-ceo-commitments",
+  "workbuddy-meeting-followup",
+  "workbuddy-work-memory",
+  "workflow-data-package-update",
+  "ym-computer-use"
+ ],
+ "builtin_skills_sample": [
+  "workbuddy-docx",
+  "workbuddy-pptx",
+  "workbuddy-sheetagent",
+  "workbuddy-pdf",
+  "tencent-docx",
+  "tencent-pptx",
+  "tencent-xmind",
+  "tencent-docs-sheetagent",
+  "library",
+  "workbuddy-finance-skill",
+  "expert-manager",
+  "recommend-connectors",
+  "recommend-experts",
+  "skill-creator",
+  "mini-program-development",
+  "workbuddy-local-office-edit",
+  "workbuddy-office-routing",
+  "workbuddy-sheetagent",
+  "geo-map-compliance-guard"
+ ],
+ "plugin_skills_sample": [
+  "lark-doc",
+  "lark-im",
+  "lark-sheet",
+  "lark-base",
+  "lark-calendar",
+  "lark-drive",
+  "lark-wiki",
+  "lark-task",
+  "lark-meeting",
+  "find-skills"
+ ],
+ "parse_errors": null,
+ "parse_errors_missing_reason": "宿主未报告技能解析错误",
+ "package_hash": null,
+ "package_hash_missing_reason": "未逐一计算技能包哈希；本题不依赖具体包版本判定",
+ "note": "目录/清单可见不等于被路由选中，也不等于正文注入模型；实际选择与加载见 SKILL_SELECTED/SKILL_LOAD/SKILL_STATUS"
+}

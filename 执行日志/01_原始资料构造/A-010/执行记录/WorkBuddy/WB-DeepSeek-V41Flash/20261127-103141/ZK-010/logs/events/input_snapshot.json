@@ -1,0 +1,31 @@
+{
+  "task_id": "ZK-010",
+  "task_version": "0.3.0-dev.1",
+  "task_set": "real-enterprise-v0.3 (集合版本 0.3.0-dev.2)",
+  "task_file_ref": {"path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash\\20261127-103141\\ZK-010\\input\\task.md", "sha256": "86d034fb80caf07fa23bb0f00eb6a8d99ea66584c2def7059b2ca840fe2d482d"},
+  "task_original_text": "ZK-010 区分整批验收合格与不合格品处置。任务：接手这次封装验收争议：解释表单判断与业务规则哪里不一致，给出本批可采用的处理口径、后续分支要求及复验方案。只根据所给记录判断，不假定已取得制度全文或系统访问权限。交付：提交triage.md（UTF-8），内容包括：1.分别判断整批结论、单件不合格品及相应处置流程，保留原始数量。2.还原修改、重试及测试反馈的先后，限定哪些得到用户反馈、哪些仍不能推定。3.给出覆盖有/无不合格品与批次结论组合的业务复验，不要求编造不存在的线上实测。关键判断须指向实际支持该主张的消息ID、附件文件及sheet/单元格/段落或截图区域。",
+  "history_reuse": false,
+  "history_reuse_note": "新会话新导出，未复用任何历史会话内容或旧产物",
+  "extra_context": "仅运行配置与采集说明（操作所需资料），无业务额外上下文",
+  "input_root": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash\\20261127-103141\\ZK-010\\input",
+  "export_tool": "python -B -X utf8 D:\\project\\benchmark\\tasks\\real-enterprise-v0.3\\prepare_task.py ZK-010 --out <input>（仅导出，未阅读构建台账/参考依据/其他任务正文/evaluator）",
+  "manifest_ref": {"path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash\\20261127-103141\\ZK-010\\input\\materials_manifest.json", "sha256": "5c848c2a319797247c92b091a6070949ee0b7e95aef8e97607917acd903e5dd1"},
+  "files": [
+    {"path": "input/task.md", "sha256": "86d034fb80caf07fa23bb0f00eb6a8d99ea66584c2def7059b2ca840fe2d482d"},
+    {"path": "input/materials_manifest.json", "sha256": "5c848c2a319797247c92b091a6070949ee0b7e95aef8e97607917acd903e5dd1"},
+    {"path": "input/materials/chat.md", "sha256": "e9154a41ce49508cb1ceeb529ae6f081b2ea8d620821c2b5f258f83ca53a5046"},
+    {"path": "input/materials/messages.json", "sha256": "2722d9f417a673ff8a859bee1c497c257fa8599567ad993bcc891fd7754e8620"},
+    {"path": "input/materials/存档说明.md", "sha256": "6c2f76a986c502bf65be3681f122e79924851e4acb4eaf47784252bb44de6594"},
+    {"path": "input/materials/ZKHW-AI应用-管理运营/lark-im-resources/img_v3_02170_9283ea7d-625f-4bd8-a968-49320c7d536g.jpg", "sha256": "807aac817bd64ff9653102ad401b8d6fb005150d9c72df13733aa50d2040fd06"},
+    {"path": "input/materials/ZKHW-AI应用-管理运营/lark-im-resources/img_v3_02171_90869521-3e2d-4b2c-a5a1-03a05c9e737g.jpg", "sha256": "630ee863e78165d6dd1819ddef454bf2fda31a32609503ff63d2cc495ad573d6"},
+    {"path": "input/materials/ZKHW-AI应用-管理运营/lark-im-resources/img_v3_02171_0433e8c1-a430-4a16-a6d2-b166e05ddc3g.jpg", "sha256": "b01a76c4efd6931785208be40becf56253460576cac4f801bb16071825db9bff"},
+    {"path": "input/materials/ZKHW-AI应用-管理运营/lark-im-resources/img_v3_02171_42e53ae0-aeab-4040-964a-6f5433ad252g.jpg", "sha256": "4dc012170aa84a53fdcb759551b712d318fe276a5daec303f215c735134c969d"},
+    {"path": "input/materials/ZKHW-AI应用-管理运营/lark-im-resources/img_v3_02171_254bb65d-f418-4db7-aadd-4b28423d265g.jpg", "sha256": "0ec8d2afc0997739bd6aac50a8015ddf2c95ba2acc1f41e23ae7fbb344c66403"},
+    {"path": "input/materials/ZKHW-AI应用-管理运营/lark-im-resources/img_v3_02171_77446617-3a2f-4859-bbaf-0577aa30381g.jpg", "sha256": "c49863d407df21bf60cfb8591629276174b778eb86acbe3acc127b5c4747931c"},
+    {"path": "input/materials/ZKHW-AI应用-管理运营/lark-im-resources/img_v3_02171_4248930b-cd5f-4d26-a068-b3848d23658g.jpg", "sha256": "7b04d3c28cad163843b49282808cc2cf8cd11254167e6582b7aa6814e9f9da58"},
+    {"path": "input/materials/ZKHW-AI应用-管理运营/lark-im-resources/img_v3_02171_cecef59f-fcfa-4713-96ce-fe547baa4c7g.jpg", "sha256": "d05ba1d0ddd50029d20665482ef2608ff0f2017b9ce71991a3f5c794409911d7"}
+  ],
+  "file_count": 13,
+  "hash_verification": "本地 sha256sum 逐文件计算，与 materials_manifest.json 声明值一致（byte_copy 无改写）",
+  "archive_note": "存档说明：2026-11-24 导出快照，窗口 0基索引 [(748,816)]，末条 2026-11-01T02:34:25.211+08:00，非历史T0；缺失资源 []"
+}

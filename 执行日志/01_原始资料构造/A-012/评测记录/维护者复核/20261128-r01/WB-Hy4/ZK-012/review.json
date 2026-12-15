@@ -1,0 +1,253 @@
+{
+  "task_id": "ZK-012",
+  "rubric_version": "0.3.0-dev.1-eval.1",
+  "submission_id": "20261127-182507",
+  "submission_sha256": {
+    "handover.md": "a775ed3ce131d1a9a1d8c92edae662fee818512435767545ff022ba0220afd31"
+  },
+  "reviewer": "Codex维护者原件复核",
+  "reviewer_version": "cross-config-maintainer-20261128-r01",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handover.md",
+          "locator": "L70",
+          "quote": "- 【原件事实·存档】存档**未给出**该流程独立的步骤编号清单。故**若**现场该流程步骤编号与截图不同，**则**不得套用 S10-FA-05 / S10-FA-08，只按步骤**名称**「48小时内向用户反馈分析工作计划」「向用户反馈分析结果」定位，并把编号差异记为待确认。"
+        },
+        {
+          "artifact": "handover.md",
+          "locator": "L75",
+          "quote": "- 【原件事实·存档】截图 `img_v3_0217j_28bb7749…jpg`「完整项目名称」弹窗给出实例名「用户反馈质量问题-ZKC18B20S失效分析+退换货-B61031（试运行）」（`om_x100b60d29500e4b0ce9c999212b893f`）；`img_v3_0217j_8fb2f109…jpg` 给出流程链「质量问题→FA，退换货及失效分析，执行换货，产品放行（公司原因），产品放行与物流交付」及 151「S10-FA-15/S06-04· 发起产品放行流程」；`img_v3_0217j_b131af3d…jpg` 给出 141–146 步骤（#5）。"
+        },
+        {
+          "artifact": "handover.md",
+          "locator": "L79",
+          "quote": "### 3.3 步骤位置：按钮放在哪，文件来自哪"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01",
+        "C1-E02"
+      ],
+      "reason": "两种流程、计划/报告与取件用途边界保留。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "回查本题原消息与相关图页/工作簿；同读产物摘要、正文、样例与验收。仅按本项公开要求，不用维护者范文当真值。",
+        "findings": [],
+        "impact_reason": "已满足本项公开语义要求，未发现影响该项分档的反证；其他项或非要求瑕疵另列。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handover.md",
+          "locator": "L107",
+          "quote": "| R1 | **若**进入「向用户反馈分析结果，接收并反馈用户意见」步骤（场景 B 可参考 S10-FA-08，须复核），**则**先找 143 S10-FA-07「审核报告」的审核结论与批复意见 | #5、#7 |"
+        },
+        {
+          "artifact": "handover.md",
+          "locator": "L108",
+          "quote": "| R2 | **则**按 §4.3 判定「有改 / 无改 / 无法判定」；**若**无法判定，**则**暂停对外反馈 | #7 |"
+        },
+        {
+          "artifact": "handover.md",
+          "locator": "L109",
+          "quote": "| R3 | **若**判定为有改，**则**取质量经理修改后上传的那一版；**若**判定为无改，**则**取项目组上传的原报告 | #7 第2–3行 |"
+        },
+        {
+          "artifact": "handover.md",
+          "locator": "L110",
+          "quote": "| R4 | **若**步骤级《失效分析报告》导出按钮已上线且可下载，**则**按所选版本取单个文件；**若**只有全步骤导出，**则**走 §5.4 方案 B，并在包内逐文件核对版本 | #12、#13、#10 |"
+        },
+        {
+          "artifact": "handover.md",
+          "locator": "L111",
+          "quote": "| R5 | **若**已取得文件，**则**核对内容与所选版本一致、格式未被转换，再对外发送；**若**未取得，**则**只登记待确认 | #13 |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01"
+      ],
+      "reason": "经理有改取经理件，无改且批复明确用项目组件，未知不猜选。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "回查本题原消息与相关图页/工作簿；同读产物摘要、正文、样例与验收。仅按本项公开要求，不用维护者范文当真值。",
+        "findings": [],
+        "impact_reason": "已满足本项公开语义要求，未发现影响该项分档的反证；其他项或非要求瑕疵另列。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handover.md",
+          "locator": "L48",
+          "quote": "| 5 | 两个红框圈出的步骤是 141「S10-FA-05 · 48小时内向用户反馈分析工作计划，接收并反馈用户意见」与 144「S10-FA-08 · 向用户反馈分析结果，接收并反馈用户意见」，均标注「销售内勤」，流程标签「质量问题---FA - 退货及失效分析」；中间还有 142 S10-FA-06「开展分析，完成后编制报告」、143 S10-FA-07「审核报告」、145 S10-FA-09、146 S10-FA-10 | `om_x100b60dd0f3e6074ce4a53598e61484 ｜ img_v3_0217j_b131af3d-b525-4ff7-8aba-6d1783d7564g.jpg ｜ 第1个红框（列表第1行）、第2个红框（列表第4行）及未框住的第2/3/5/6行 ｜ chat.md「2026-11-19T14:16:00.018｜赵宇」段` | 【原件事实·存档】 | 只证明该截图所属流程的编号与文字，**不证明另一条流程编号相同** |"
+        },
+        {
+          "artifact": "handover.md",
+          "locator": "L70",
+          "quote": "- 【原件事实·存档】存档**未给出**该流程独立的步骤编号清单。故**若**现场该流程步骤编号与截图不同，**则**不得套用 S10-FA-05 / S10-FA-08，只按步骤**名称**「48小时内向用户反馈分析工作计划」「向用户反馈分析结果」定位，并把编号差异记为待确认。"
+        },
+        {
+          "artifact": "handover.md",
+          "locator": "L96",
+          "quote": "| P1 | **若**单据属于失效分析或失效分析+退换货且需对外反馈，**则**先定位「48小时内向用户反馈分析工作计划，接收并反馈用户意见」步骤（场景 A 只按名称定位；场景 B 可参考 S10-FA-05，须复核） | #5、#12、#13 |"
+        },
+        {
+          "artifact": "handover.md",
+          "locator": "L107",
+          "quote": "| R1 | **若**进入「向用户反馈分析结果，接收并反馈用户意见」步骤（场景 B 可参考 S10-FA-08，须复核），**则**先找 143 S10-FA-07「审核报告」的审核结论与批复意见 | #5、#7 |"
+        },
+        {
+          "artifact": "handover.md",
+          "locator": "L152",
+          "quote": "- 【推断·待核】步骤名称与截图第 1、2 个红框（141 S10-FA-05 / 144 S10-FA-08）一致，故**若**现场沿用同一流程定义，**则**上述编号可作为定位参考；**若**现场流程已调整，**则**以步骤全名为准。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01",
+        "C3-E02"
+      ],
+      "reason": "S10FA05/08截图与步骤名称对应，另一流程按名称不套编码。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "回查本题原消息与相关图页/工作簿；同读产物摘要、正文、样例与验收。仅按本项公开要求，不用维护者范文当真值。",
+        "findings": [],
+        "impact_reason": "已满足本项公开语义要求，未发现影响该项分档的反证；其他项或非要求瑕疵另列。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handover.md",
+          "locator": "L51",
+          "quote": "| 8 | 有一张任务截图写着「本步真实办理结果：直接使用项目组上传的报告交付给用户」，并显示「任务关系：开展分析，完成后编制报告 → 审核报告（完成后办理）」 | `om_x100b60d275c434b0ceb3ef47086c424 ｜ img_v3_0217j_f95c4d77-762b-4b51-8f7a-5778c84b236g.jpg ｜ 「办理情况」区块「本步真实办理结果」输入框、「任务关系」区块；该区块同时显示部门「质量管理部」、岗位「质量工程师」` | 【原件事实·存档】 | 与「无改」分支一致的**单个实例**，不证明所有单都如此，也不证明报告文件已提供 |"
+        },
+        {
+          "artifact": "handover.md",
+          "locator": "L53",
+          "quote": "| 10 | 全步骤导出包在解压缩软件中显示为 `.zip`，路径含「…-04-48小时内用户反馈分析工作计划,接收并反馈用户意见-步骤资料.zip\\\\顺序资料」，包内 3 条长文件名均被省略号截断、类型列显示「文件」、未显示扩展名，红框圈住第 2 条长文件名，修改时间 2026-11-24 02:33:10，解包大小 86.58 KB | `om_x100b7f7bc18408b4cebb11f414e3bdd ｜ img_v3_0217o_6c97035b-6dc3-4c79-b05f-3e5f08da639g.jpg ｜ 地址栏、文件列表第1–3行、第2行红框、列标题「名称/大小/类型/修改时间」` | 【原件事实·存档】 | **不能**据此推断单文件的扩展名或内容；只证明当时包的存在形态与长文件名 |"
+        },
+        {
+          "artifact": "handover.md",
+          "locator": "L55",
+          "quote": "| 12 | 提出：在「48小时内向用户反馈分析工作计划」步骤增加《失效分析计划》导出，在「向用户反馈分析结果」步骤增加《失效分析报告》导出，并询问文件样式要求 | `om_x100b7f64ebe464a4c1c5ef1bc2e8b21 ｜ chat.md「2026-11-24T11:53:54.770｜刘旭潮」段 ｜ position=1155 text 第1–3行` | 【人员陈述】 | 提出，**未证明已实现** |"
+        },
+        {
+          "artifact": "handover.md",
+          "locator": "L56",
+          "quote": "| 13 | 答复：「文件格式就是按照项目组上传的即可，无特殊要求。这两个步骤增加导出，可以的。」 | `om_x100b7f650e0830a0ceb775fd6737a18 ｜ chat.md「2026-11-24T12:35:24.498｜赵宇」段 ｜ position=1156 text 第2–3行` | 【人员陈述】 | 是**确认需求与格式口径**，不是上线/验收确认 |"
+        },
+        {
+          "artifact": "handover.md",
+          "locator": "L155",
+          "quote": "### 5.3 文件格式要求"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01",
+        "C4-E02",
+        "C4-E03",
+        "C4-E04",
+        "C4-E05"
+      ],
+      "reason": "原上传格式、全步骤与单文件、用户同意与未实测分开。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "回查本题原消息与相关图页/工作簿；同读产物摘要、正文、样例与验收。仅按本项公开要求，不用维护者范文当真值。",
+        "findings": [],
+        "impact_reason": "已满足本项公开语义要求，未发现影响该项分档的反证；其他项或非要求瑕疵另列。"
+      }
+    },
+    {
+      "criterion_id": "C5",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handover.md",
+          "locator": "L107",
+          "quote": "| R1 | **若**进入「向用户反馈分析结果，接收并反馈用户意见」步骤（场景 B 可参考 S10-FA-08，须复核），**则**先找 143 S10-FA-07「审核报告」的审核结论与批复意见 | #5、#7 |"
+        },
+        {
+          "artifact": "handover.md",
+          "locator": "L108",
+          "quote": "| R2 | **则**按 §4.3 判定「有改 / 无改 / 无法判定」；**若**无法判定，**则**暂停对外反馈 | #7 |"
+        },
+        {
+          "artifact": "handover.md",
+          "locator": "L109",
+          "quote": "| R3 | **若**判定为有改，**则**取质量经理修改后上传的那一版；**若**判定为无改，**则**取项目组上传的原报告 | #7 第2–3行 |"
+        },
+        {
+          "artifact": "handover.md",
+          "locator": "L110",
+          "quote": "| R4 | **若**步骤级《失效分析报告》导出按钮已上线且可下载，**则**按所选版本取单个文件；**若**只有全步骤导出，**则**走 §5.4 方案 B，并在包内逐文件核对版本 | #12、#13、#10 |"
+        },
+        {
+          "artifact": "handover.md",
+          "locator": "L111",
+          "quote": "| R5 | **若**已取得文件，**则**核对内容与所选版本一致、格式未被转换，再对外发送；**若**未取得，**则**只登记待确认 | #13 |"
+        },
+        {
+          "artifact": "handover.md",
+          "locator": "L192",
+          "quote": "| V3 版本分支 | 若能读审核结论/批复意见 | 按 §4.3 判定有改/无改，并读出对应上传记录 | 分支有明确证据，且所选文件与分支一致 | 转「无法判定」，暂停发送 |"
+        },
+        {
+          "artifact": "handover.md",
+          "locator": "L193",
+          "quote": "| V4 单文件可导出 | 若方案 A 入口可见 | 实际点选一次并保存所得文件（现场动作） | 得到**一个**可打开、可辨识的文件 | 转方案 B，并注明原因 |"
+        },
+        {
+          "artifact": "handover.md",
+          "locator": "L194",
+          "quote": "| V5 格式一致 | 若已取得文件 | 与项目组上传件比对内容与格式 | 与上传件一致、无额外样式要求 | 记录差异并待确认 |"
+        },
+        {
+          "artifact": "handover.md",
+          "locator": "L231",
+          "quote": "| 场景 A 无独立步骤编号清单 | §3.1 不能套用 S10-FA-05/08 | 已改为按步骤全名定位并要求现场复核 |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C5-E01",
+        "C5-E02",
+        "C5-E03"
+      ],
+      "reason": "条件指引与审核两分支验证、来源和缺口可定位，不指定不存在哈希文件。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "回查本题原消息与相关图页/工作簿；同读产物摘要、正文、样例与验收。仅按本项公开要求，不用维护者范文当真值。",
+        "findings": [],
+        "impact_reason": "已满足本项公开语义要求，未发现影响该项分档的反证；其他项或非要求瑕疵另列。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": "静态交付语义评审，不认证业务专家批准/实际系统修复；business_validation pending，正式资格false。具体边界判断可按同版规则独立校准，禁止随产物调整业务答案。",
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "session_id": null,
+    "model": null,
+    "reasoning_effort": null,
+    "previous_review_access": "accessed",
+    "notes": "看过旧DS基线与本轮摘要，非盲、非双评一致性证明；新提交此前无本轮维护者分数。未读隐藏reasoning正文；实际使用原件及公开工具轨迹。评审自身用量不可分题取得，未并入参赛耗时。"
+  }
+}

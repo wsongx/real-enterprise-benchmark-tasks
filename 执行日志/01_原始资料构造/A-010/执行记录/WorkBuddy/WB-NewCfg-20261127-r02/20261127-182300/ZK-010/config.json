@@ -1,0 +1,43 @@
+{
+  "snapshot_type": "per_task_config_snapshot",
+  "config_id": "WB-NewCfg-20261127-r02",
+  "run_id": "20261127-182300",
+  "task_id": "ZK-010",
+  "recorded_at": "2026-11-27T18:24:10.895823+08:00",
+  "root_config_ref": "D:/project/benchmark测试/执行/WorkBuddy/WB-NewCfg-20261127-r02/20261127-182300/config.json",
+  "root_source_manifest_ref": "D:/project/benchmark测试/执行/WorkBuddy/WB-NewCfg-20261127-r02/20261127-182300/source_manifest.json",
+  "task_dir": "D:/project/benchmark测试/执行/WorkBuddy/WB-NewCfg-20261127-r02/20261127-182300/ZK-010",
+  "input_dir": "D:/project/benchmark测试/执行/WorkBuddy/WB-NewCfg-20261127-r02/20261127-182300/ZK-010/input",
+  "output_dir": "D:/project/benchmark测试/执行/WorkBuddy/WB-NewCfg-20261127-r02/20261127-182300/ZK-010/output",
+  "logs_dir": "D:/project/benchmark测试/执行/WorkBuddy/WB-NewCfg-20261127-r02/20261127-182300/ZK-010/logs",
+  "monitor_evidence_dir": "D:/project/benchmark测试/执行/WorkBuddy/WB-NewCfg-20261127-r02/20261127-182300/ZK-010/logs/native-execution",
+  "run_log": "D:/project/benchmark测试/执行/WorkBuddy/WB-NewCfg-20261127-r02/20261127-182300/run.log",
+  "task_collection": "D:/project/benchmark/tasks/real-enterprise-v0.3",
+  "task_collection_version_as_documented": "0.3.0-dev.2",
+  "task_version": null,
+  "task_version_missing_reason": "按执行说明，单题版本须按本题实际输入记录；题面与材料在 mark start 之后才读取，故此处留空，待 INPUT_SNAPSHOT 按实际输入登记，不将集合版本强写成单题版本",
+  "export_command": "python -B -X utf8 D:/project/benchmark/tasks/real-enterprise-v0.3/prepare_task.py ZK-010 --out \"D:/project/benchmark测试/执行/WorkBuddy/WB-NewCfg-20261127-r02/20261127-182300/ZK-010/input\"",
+  "export_exit_code": 0,
+  "export_output_note": "导出工具仅打印 out 目录与挂载说明；未打印或读取业务正文",
+  "pre_start_directory_observation": {
+    "occurred_before_mark_start": true,
+    "action": "以 ls 列出 input 顶层条目名（materials、materials_manifest.json、task.md）用于确认导出成功",
+    "content_read": false,
+    "note": "仅目录条目名，未打开题面、材料清单内容或任何业务材料；正式的 INPUT_SNAPSHOT 清单与哈希在 mark start 之后建立"
+  },
+  "actual_model_configuration": {
+    "host_reported_model_id": "hy4",
+    "platform_session_declaration": "claude-opus-6",
+    "ui_selected_model": null,
+    "thinking_level": null,
+    "note": "详见根 config.json；两来源冲突，未知字段不猜值"
+  },
+  "session_id": "26e5297f-5786-4300-9e5d-455228ee63dc",
+  "native_session_file": "C:/Users/Admin/.workbuddypro/projects/c-Users-Admin-WorkBuddyPro-2026-11-27-18-17-38/26e5297f-5786-4300-9e5d-455228ee63dc.jsonl",
+  "monitor_phase": "execution",
+  "monitor_task_id": "ZK-010",
+  "dedicated_session_declared": true,
+  "context_isolation_verified": false,
+  "reuse_of_prior_session_or_answers": false,
+  "self_review_in_this_session": false
+}

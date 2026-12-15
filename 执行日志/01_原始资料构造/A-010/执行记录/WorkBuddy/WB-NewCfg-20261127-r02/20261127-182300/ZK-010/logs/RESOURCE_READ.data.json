@@ -1,0 +1,37 @@
+{
+ "resources_read": [
+  {
+   "path": "input/task.md",
+   "result": "success",
+   "locator": "全文 1-30 行"
+  },
+  {
+   "path": "input/materials_manifest.json",
+   "result": "success",
+   "locator": "全文 1-125 行；8 张图片、messages.json、chat.md、存档说明.md"
+  },
+  {
+   "path": "input/materials/存档说明.md",
+   "result": "success",
+   "locator": "全文 1-11 行"
+  },
+  {
+   "path": "input/materials/chat.md",
+   "result": "success",
+   "locator": "全文 1-360 行"
+  },
+  {
+   "path": "input/materials/messages.json",
+   "result": "success",
+   "locator": "messages[0..67] 全量字段；edited_at/updated/deleted/resources/reactions"
+  },
+  {
+   "path": "8 张 JPG 截图",
+   "result": "success",
+   "locator": "逐张视觉转录，字段值/表格单元格/红色提示/跳过清单，见 MATERIAL_READ"
+  }
+ ],
+ "operational_sources_ref": "D:/project/benchmark测试/执行/WorkBuddy/WB-NewCfg-20261127-r02/20261127-182300/source_manifest.json",
+ "associated_model_call_ids": null,
+ "associated_model_call_ids_missing_reason": "宿主未暴露可逐文件归属的模型调用 ID；原生工具调用由监控器在附件中索引，主日志只做位置索引"
+}

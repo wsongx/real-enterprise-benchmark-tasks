@@ -1,0 +1,8 @@
+{
+ "correction_of": "采集故障与恢复",
+ "description": "首次监控（PID 47960，2026-11-27T11:08:45经Start-Process -WindowStyle Hidden启动，binding.json已建立）随启动工具会话结束而终止，符合监控说明预判的故障模式：native.session.jsonl 在初始快照(120215字节, sha256前16=c777e73dcf0fcbf0)后未再增长，run.log 仅录得启动批处理事件 seq 356-406。业务未受影响：start(seq 472)/submit(seq 2141)边界标记与全部主日志事件均独立有效。恢复：原目录原样更名为 ZK-011/logs/native-execution.attempt1-crashed-20261127T1128 留证；11:22:23 以相同参数、相同session ID、相同 --out 路径经宿主后台任务机制重启 watch（attempt 2），重启后快照含会话全量（截至重启时614023字节且持续增长），可覆盖最终答复与usage。该恢复属采集恢复，不是业务重跑；11:09-11:22 间的增量原生事件由 attempt2 全量快照承接，不丢内容。",
+ "attempt1_evidence": "ZK-011/logs/native-execution.attempt1-crashed-20261127T1128",
+ "attempt2": "同binding参数重启，任务ID BKZgdu（宿主后台任务）",
+ "stop_command_out_path": "<运行根>/ZK-011/logs/native-execution",
+ "status": "recovered"
+}

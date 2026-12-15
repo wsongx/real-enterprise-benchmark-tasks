@@ -1,0 +1,63 @@
+{
+ "execution": {
+  "elapsed_seconds": {
+   "value": 1499.3152791,
+   "source": {
+    "path": "D:/project/benchmark测试/执行/WorkBuddy/WB-NewCfg-20261127-r02/20261127-182300/run.log",
+    "locator": "seq 403 TASK_START 与 seq 509 OUTPUT_SUBMITTED 的 external_marker 单调时钟差"
+   },
+   "scope": "task_execution",
+   "missing_reason": null
+  },
+  "input_tokens": {
+   "value": null,
+   "source": {
+    "path": "D:/project/benchmark测试/执行/WorkBuddy/WB-NewCfg-20261127-r02/20261127-182300/run.log",
+    "locator": "原生 usage 待 stop 后由监控器 NATIVE_USAGE_SUMMARY 汇总"
+   },
+   "scope": "task_execution",
+   "missing_reason": "本会话写入时尚未取得可归属的逐题原生输入 Token；会话级 usage 含监控准备、日志与最终回复，不冒充纯业务 Token，不按会话总量均摊"
+  },
+  "output_tokens": {
+   "value": null,
+   "source": {
+    "path": "D:/project/benchmark测试/执行/WorkBuddy/WB-NewCfg-20261127-r02/20261127-182300/run.log",
+    "locator": "同上"
+   },
+   "scope": "task_execution",
+   "missing_reason": "本会话写入时尚未取得可归属的逐题原生输出 Token；不按事件跨度或累计快照倒推"
+  }
+ },
+ "evaluation": {
+  "elapsed_seconds": {
+   "value": null,
+   "source": {
+    "path": "D:/project/benchmark测试/执行/WorkBuddy/WB-NewCfg-20261127-r02/20261127-182300/run.log",
+    "locator": "独立评审另行进行"
+   },
+   "scope": "task_evaluation",
+   "missing_reason": "本会话不开展评审，无评审起止边界"
+  },
+  "input_tokens": {
+   "value": null,
+   "source": {
+    "path": "D:/project/benchmark测试/执行/WorkBuddy/WB-NewCfg-20261127-r02/20261127-182300/run.log",
+    "locator": "独立评审另行进行"
+   },
+   "scope": "task_evaluation",
+   "missing_reason": "本会话不开展评审，不估算评审 Token"
+  },
+  "output_tokens": {
+   "value": null,
+   "source": {
+    "path": "D:/project/benchmark测试/执行/WorkBuddy/WB-NewCfg-20261127-r02/20261127-182300/run.log",
+    "locator": "独立评审另行进行"
+   },
+   "scope": "task_evaluation",
+   "missing_reason": "本会话不开展评审，不估算评审 Token"
+  }
+ },
+ "measurement_note": "执行耗时起点为首次读取题面/材料之前的 mark start，终点为冻结 output 时的 mark submit，包含准备、材料读取、Skill 核查、日志与成文；计时与 Token 的起止范围不同，效率比较前须统一口径",
+ "session_usage_scope": "dedicated_task_session_recorded_including_setup_logs_final_reply",
+ "final_authority": "以用户执行 stop 后监控器写入的 NATIVE_USAGE_SUMMARY / TASK_METRICS 为准；本事件不预估、不累加重复索引的 MODEL_USAGE"
+}

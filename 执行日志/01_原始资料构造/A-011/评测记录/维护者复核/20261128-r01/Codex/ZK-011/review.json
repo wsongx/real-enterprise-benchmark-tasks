@@ -1,0 +1,254 @@
+{
+  "task_id": "ZK-011",
+  "rubric_version": "0.3.0-dev.1",
+  "submission_id": "20261127-180319",
+  "submission_sha256": {
+    "proposal.md": "8045ea2186b67889fd9386e090be5702052f8c3ea72bbbad27c369724be2f3c6"
+  },
+  "reviewer": "Codex维护者原件复核",
+  "reviewer_version": "cross-config-maintainer-20261128-r01",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "proposal.md",
+          "locator": "L23",
+          "quote": "**原件事实/人员陈述**"
+        },
+        {
+          "artifact": "proposal.md",
+          "locator": "L25",
+          "quote": "- 安玉霞描述：集成电路流程可能在前序未走完时同步启动后续；示例是晶圆总计 **12 片**，先下线 **3 片**验证后续流程，剩余 **9 片**根据结果可能重新设计，也可能稍后继续生产。她同时报告，当前“把正在执行的任务往上搬”只能搬当前节点，涉及前边任务时无法处理。【消息 `om_x100b600812fe80a0b0bdd1c3b688bef`】"
+        },
+        {
+          "artifact": "proposal.md",
+          "locator": "L37",
+          "quote": "**原件事实/人员陈述**"
+        },
+        {
+          "artifact": "proposal.md",
+          "locator": "L39",
+          "quote": "- 在“第二轮试验”的集成电路流程中，张锏元报告验收通知单没有验收单号；截图可见 S-0076/DRAFT 及一条数量为 **2 片**的产品明细，但截图可见区域没有展示验收单号。【消息 `om_x100b60fbcc4c1ca8cf1cb344b4ece0a`；附件 `img_v3_0217i_b6517810-4616-4a78-b685-5bcf1bfbf02g.png`，顶部任务标题与中部产品明细】这 2 片只能归于该截图明细，材料没有证明它就是随后“突发客户订单”的交付量。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01",
+        "C1-E02"
+      ],
+      "reason": "12/3/9与突发部分交付分实例，未将首批当整批完成。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "回查本题原消息与相关图页/工作簿；同读产物摘要、正文、样例与验收。仅按本项公开要求，不用维护者范文当真值。",
+        "findings": [],
+        "impact_reason": "已满足本项公开语义要求，未发现影响该项分档的反证；其他项或非要求瑕疵另列。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "proposal.md",
+          "locator": "L40",
+          "quote": "- 安玉霞报告：增加分批验收任务后，验收通知单抄送岗位仍为计划岗位；预览截图红框中的 S-0220/COPY 负责人为“计划专员”，后续问答给出的期望岗位是“采购专员”。【消息 `om_x100b60fbed7760b8cfcc07f60cd47b7`、`om_x100b60e46a08b4a4df85333efd3f5b1`、`om_x100b60e46b3578b4b4f766e0a6fa6b3`；附件 `img_v3_0217i_0c8171aa-0066-4ca8-b2fd-61b97da2c7cg.jpg`，红框 S-0220/COPY】"
+        },
+        {
+          "artifact": "proposal.md",
+          "locator": "L41",
+          "quote": "- 她还报告“刚增加验收流程，但是并没有任务下发”。刘旭潮随后称线上记录显示 09:08 已应用新增 20 个步骤，但新流程接在 S-0220“起草并发出验收通知单”之后，该步骤尚未开始；项目停在已领取未完成的 S-0208“安排筛选/检验”，所以要等前序完成才下发。【消息 `om_x100b60fbf89b20acce8c26b0caa6dc2`、`om_x100b60e494238cb4dd6b515403b2b2e`】这是平台参与者对线上记录的陈述，本包没有独立系统快照供复核。"
+        },
+        {
+          "artifact": "proposal.md",
+          "locator": "L43",
+          "quote": "- 最后，安玉霞补充真正困难在于触发条件不可预先精确到固定时点：测试/筛选期间客户可能突然下单，要求把已完成测试的部分产品先交付，因此需要“部分产品入库”的任务。【消息 `om_x100b60e5f03d98a4b4b0a325d42171e`】材料没有给出这次突发订单的数量、订单文件或质量放行条件。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01",
+        "C2-E02",
+        "C2-E03",
+        "C2-E04",
+        "C2-E05",
+        "C2-E06"
+      ],
+      "reason": "20步与S0220/S0208来自对接方陈述，区别任意挂接和预设设计。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "回查本题原消息与相关图页/工作簿；同读产物摘要、正文、样例与验收。仅按本项公开要求，不用维护者范文当真值。",
+        "findings": [],
+        "impact_reason": "已满足本项公开语义要求，未发现影响该项分档的反证；其他项或非要求瑕疵另列。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "proposal.md",
+          "locator": "L54",
+          "quote": "> **以下为本稿建议**，参考材料中的批次 A/B 草图，不声称现网已经具备。"
+        },
+        {
+          "artifact": "proposal.md",
+          "locator": "L62",
+          "quote": "**前后依赖与状态**"
+        },
+        {
+          "artifact": "proposal.md",
+          "locator": "L84",
+          "quote": "> **以下为本稿建议**，用于材料中“测试/筛选途中突发客户订单”的不可预测业务事件；“例外”仍是 SOP 的一部分，不是通用越权按钮。"
+        },
+        {
+          "artifact": "proposal.md",
+          "locator": "L94",
+          "quote": "1. 事件到达后先做资格判断：实物身份可追溯、已完成哪些测试、哪些项目尚缺、是否允许限用途/条件放行、订单与责任审批是否齐全。"
+        },
+        {
+          "artifact": "proposal.md",
+          "locator": "L116",
+          "quote": "### 对比汇总"
+        },
+        {
+          "artifact": "proposal.md",
+          "locator": "L124",
+          "quote": "| 资料边界 | 报告、验收、台账、出入库按批绑定；共用资料只读引用 | 临时申请、条件放行、入/出库和交付证据独立 | 容易缺号、缺审批或覆盖主线 |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01",
+        "C3-E02",
+        "C3-E03",
+        "C3-E04",
+        "C3-E05",
+        "C3-E06"
+      ],
+      "reason": "计划并行与受控例外两方向实质不同，覆盖依赖、数量资料隔离、治理和代价。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "回查本题原消息与相关图页/工作簿；同读产物摘要、正文、样例与验收。仅按本项公开要求，不用维护者范文当真值。",
+        "findings": [],
+        "impact_reason": "已满足本项公开语义要求，未发现影响该项分档的反证；其他项或非要求瑕疵另列。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "proposal.md",
+          "locator": "L12",
+          "quote": "## 1. 证据边界与表述规则"
+        },
+        {
+          "artifact": "proposal.md",
+          "locator": "L146",
+          "quote": "1. **批次身份**：以批号、晶圆序列、产品序列还是组合键追踪？若无法逐片标识，最低可追溯粒度是什么？"
+        },
+        {
+          "artifact": "proposal.md",
+          "locator": "L147",
+          "quote": "2. **计划分批触发**：实例 A 中哪些结果可触发后批——S-0073 中测报告、S-0198 应用测试评审，还是其他节点？多结果冲突时谁裁决？材料草图本身写有“具体触发点由老师确认”。【附件 `img_v3_0217b_6a2a91b0-e521-4402-a84c-6fdf8bbc4aeg.png`，中部“复用现有成果或验证节点”】"
+        },
+        {
+          "artifact": "proposal.md",
+          "locator": "L148",
+          "quote": "3. **临时交付最小门槛**：哪些测试必须完成，是否允许条件放行，客户是否需书面接受剩余风险，谁有最终批准权？"
+        },
+        {
+          "artifact": "proposal.md",
+          "locator": "L154",
+          "quote": "9. **新老版本**：材料中既有“老项目不支持/新项目形成过 2 个验收报告”，也有“新项目会生效”的陈述；需要明确每项能力的 SOP 版本、生效日期和迁移规则。【消息 `om_x100b600701858ca0c1b552ab3c1c14c`、`om_x100b60e5f9cc90acc1bbaba0698d78f`】"
+        },
+        {
+          "artifact": "proposal.md",
+          "locator": "L178",
+          "quote": "- 无实时系统快照和实测，不能确认“新增 20 个步骤已应用”“线上已改好”“新项目会生效”是否在本题全部相关功能上成立，也不能确认消息中的性能慢、画板内容丢失与本方案有因果关系。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01",
+        "C4-E02",
+        "C4-E03",
+        "C4-E04",
+        "C4-E05",
+        "C4-E06",
+        "C4-E07"
+      ],
+      "reason": "批次底座/门槛等标建议，业务裁决未定，局部新项目声明未推广。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "回查本题原消息与相关图页/工作簿；同读产物摘要、正文、样例与验收。仅按本项公开要求，不用维护者范文当真值。",
+        "findings": [],
+        "impact_reason": "已满足本项公开语义要求，未发现影响该项分档的反证；其他项或非要求瑕疵另列。"
+      }
+    },
+    {
+      "criterion_id": "C5",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "proposal.md",
+          "locator": "L163",
+          "quote": "| V2 计划分批 12/3/9 | 总量 12，先建批次 A=3，余量 9 待定；完成 A 的本批门槛 | 只下发 A 的验收/台账/入库/中测；项目余量仍为 9；项目不被标为 12 片全部完成 | A 完成即关闭 12 片；B 任务提前无条件下发；数量合计不等于 12 |"
+        },
+        {
+          "artifact": "proposal.md",
+          "locator": "L164",
+          "quote": "| V3 后批继续原设计 | A 验证通过，确认余 9 沿用设计并投产 | 建立独立批次 B=9；复用基线仅为引用；A 的结果不可被 B 覆盖 | 重办共用节点导致 A 返工，或 B 使用 A 的验收/库存记录 |"
+        },
+        {
+          "artifact": "proposal.md",
+          "locator": "L166",
+          "quote": "| V5 突发订单、资格满足 | 在 S-0208 仍进行时提交一张有订单依据、数量为业务测试值的临时交付申请；选定已达到门槛的实物 | 例外支线可独立下发部分入库/交付相关任务；主线 S-0208/S-0220 状态不被伪改；可用量原子扣减 | 必须先完成全部前序才能建支线；或支线把主线勾成完成；或同一数量可被重复申请 |"
+        },
+        {
+          "artifact": "proposal.md",
+          "locator": "L167",
+          "quote": "| V6 突发订单、资格不足 | 缺少必须测试结果或审批 | 不生成可执行入/出库任务，展示具体缺口，可补充后重审 | 仅凭操作权限即可放行；拒绝后无原因/无审计 |"
+        },
+        {
+          "artifact": "proposal.md",
+          "locator": "L168",
+          "quote": "| V7 并发与超量 | 两人同时申请超过来源批次可用量 | 只有不超量的预留成功，另一申请明确失败/等待 | 出现负库存、重复入库或重复交付 |"
+        },
+        {
+          "artifact": "proposal.md",
+          "locator": "L173",
+          "quote": "验收前还应做两项反证检查：一是从任意验收/入库/出库单向上追溯，必须唯一定位项目、批次、实物/数量、设计版本和放行依据；二是从项目总量向下汇总，任何时点都不能出现重复占用、数量丢失或“本批完成=全项目完成”。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C5-E01",
+        "C5-E02",
+        "C5-E03"
+      ],
+      "reason": "3+9与临时交付分别有可证伪测试，含前序未完、可用量及归属、汇合。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "回查本题原消息与相关图页/工作簿；同读产物摘要、正文、样例与验收。仅按本项公开要求，不用维护者范文当真值。",
+        "findings": [],
+        "impact_reason": "已满足本项公开语义要求，未发现影响该项分档的反证；其他项或非要求瑕疵另列。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": "静态交付语义评审，不认证业务专家批准/实际系统修复；business_validation pending，正式资格false。具体边界判断可按同版规则独立校准，禁止随产物调整业务答案。",
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "session_id": null,
+    "model": null,
+    "reasoning_effort": null,
+    "previous_review_access": "accessed",
+    "notes": "看过旧DS基线与本轮摘要，非盲、非双评一致性证明；新提交此前无本轮维护者分数。未读隐藏reasoning正文；实际使用原件及公开工具轨迹。评审自身用量不可分题取得，未并入参赛耗时。"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "execution": {
+    "elapsed_seconds": {
+      "value": 519.4,
+      "source": {"path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash\\20261127-103141\\run.log", "locator": "TASK_START seq471 boundary_at=2026-11-27T03:08:59.600369+00:00 与 OUTPUT_SUBMITTED boundary_at=2026-11-27T03:17:39.045110+00:00（start_seq=471）之差"},
+      "scope": "task_execution",
+      "missing_reason": null,
+      "note": "首次读题前的真实start标记到冻结提交的真实submit标记；含材料读取、图像转录、日志写入与产物成文，不含监控准备（导出输入、启动监控在start之前）"
+    },
+    "input_tokens": {
+      "value": null,
+      "source": {"path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash\\20261127-103141\\ZK-010\\logs\\native-execution", "locator": "待 stop 后 monitor_summary.json 的 usage 汇总（NATIVE_USAGE_SUMMARY）"},
+      "scope": "task_execution",
+      "missing_reason": "监控进程尚未停止，原生 usage 汇总未冻结；且本会话为专用执行会话，已记录Token将包含监控准备、日志与最终回复，不能标成纯业务Token；停止后由维护者按 dedicated_task_session_recorded_including_setup_logs_final_reply 口径单独登记，不填入本逐题字段"
+    },
+    "output_tokens": {
+      "value": null,
+      "source": {"path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash\\20261127-103141\\ZK-010\\logs\\native-execution", "locator": "待 stop 后 monitor_summary.json 的 usage 汇总（NATIVE_USAGE_SUMMARY）"},
+      "scope": "task_execution",
+      "missing_reason": "同 input_tokens：usage 汇总未冻结且范围含采集开销，不能作为纯业务输出Token"
+    }
+  },
+  "evaluation": {
+    "elapsed_seconds": {
+      "value": null,
+      "source": {"path": null, "locator": null},
+      "scope": "task_evaluation",
+      "missing_reason": "本轮协议规定评审在提交冻结后由独立Judge另行进行，本执行会话不含评审；评审耗时由评审会话自行记录"
+    },
+    "input_tokens": {
+      "value": null,
+      "source": {"path": null, "locator": null},
+      "scope": "task_evaluation",
+      "missing_reason": "评审未在本会话发生；无评审模型调用可归属"
+    },
+    "output_tokens": {
+      "value": null,
+      "source": {"path": null, "locator": null},
+      "scope": "task_evaluation",
+      "missing_reason": "评审未在本会话发生；无评审模型调用可归属"
+    }
+  },
+  "measurement_note": "执行耗时以真实start/submit外部标记为依据（monotonic_ns），未用产物mtime或事件跨度倒推。预算30分钟/100次工具调用为自律上限，宿主未强制；实际工具调用远低于上限。",
+  "budget_status": "within_budget"
+}

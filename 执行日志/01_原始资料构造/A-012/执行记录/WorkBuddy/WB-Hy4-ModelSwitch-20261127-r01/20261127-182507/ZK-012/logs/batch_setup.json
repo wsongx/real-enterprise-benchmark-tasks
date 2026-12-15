@@ -1,0 +1,179 @@
+[
+  {
+    "event": "RUN_START",
+    "phase": "setup",
+    "task_id": null,
+    "data": {
+      "run_id": "20261127-182507",
+      "config_id": "WB-Hy4-ModelSwitch-20261127-r01",
+      "agent_name": "WorkBuddy",
+      "session_id": "ac707e2e-2fe0-4665-99df-215474c8b2bb",
+      "session_id_source": "环境变量 CODEBUDDY_SESSION_ID + 原生记录 sessionId 复核",
+      "native_session_file": "C:/Users/Admin/.workbuddypro/projects/c-Users-Admin-WorkBuddyPro-2026-11-27-18-17-59/ac707e2e-2fe0-4665-99df-215474c8b2bb.jsonl",
+      "run_root": "D:/project/benchmark测试/执行/WorkBuddy/WB-Hy4-ModelSwitch-20261127-r01/20261127-182507",
+      "run_log": "D:/project/benchmark测试/执行/WorkBuddy/WB-Hy4-ModelSwitch-20261127-r01/20261127-182507/run.log",
+      "host_version": "5.11.0.1755",
+      "host_version_source": "WORKBUDDY_APP_VERSION",
+      "host_product": "WorkBuddyPro / workbuddy-desktop",
+      "host_reported_model_id": "hy4",
+      "host_reported_model_name": "Hy4",
+      "ui_selected_model_label": null,
+      "ui_selected_model_label_missing_reason": "宿主未暴露界面选择标签；只取得宿主报告的模型ID",
+      "thinking_level": null,
+      "thinking_level_missing_reason": "settings.json 与原生 providerData 均无档位字段；LevelDB 档位值压缩后无法可靠解码并绑定本会话，不猜测",
+      "reasoning_active_observed": true,
+      "budget": {"declared": "30分钟/100次工具调用", "source": "WorkBuddy新增八题执行说明.md 第6条", "host_enforced": null, "host_enforced_missing_reason": "宿主未暴露预算计数器或强制中断"},
+      "planned_task_ids_this_run": ["ZK-012"],
+      "doc_eight_task_plan_not_this_run": ["ZK-007", "ZK-009", "ZK-010", "ZK-011", "ZK-012", "ZK-017", "ZK-024", "ZK-029"],
+      "user_authorized_retest": true,
+      "prior_run_root_not_reused": "D:/project/benchmark测试/执行/WorkBuddy/WB-DeepSeek-V41Flash/20261127-103141",
+      "old_artifacts_policy": "不删除、不移动、不覆盖；仅核对顶层目录名，未读取旧产物/日志内容",
+      "config_ref": "D:/project/benchmark测试/执行/WorkBuddy/WB-Hy4-ModelSwitch-20261127-r01/20261127-182507/config.json",
+      "source_manifest_ref": "D:/project/benchmark测试/执行/WorkBuddy/WB-Hy4-ModelSwitch-20261127-r01/20261127-182507/source_manifest.json",
+      "config_label_basis": "本会话实测宿主模型ID hy4，未沿用旧目录名称推断",
+      "config_label_is_actual_model_id": false,
+      "checkpoint_status": "not_defined",
+      "checkpoint_scores": [],
+      "self_review": false,
+      "single_log": true,
+      "writer": "tools/benchmark_runlog.py append（加锁）"
+    }
+  },
+  {
+    "event": "CONFIG_SNAPSHOT",
+    "phase": "setup",
+    "task_id": "ZK-012",
+    "data": {
+      "stage": "运行身份",
+      "config_ref": "D:/project/benchmark测试/执行/WorkBuddy/WB-Hy4-ModelSwitch-20261127-r01/20261127-182507/config.json",
+      "task_config_ref": "D:/project/benchmark测试/执行/WorkBuddy/WB-Hy4-ModelSwitch-20261127-r01/20261127-182507/ZK-012/config.json",
+      "source_manifest_ref": "D:/project/benchmark测试/执行/WorkBuddy/WB-Hy4-ModelSwitch-20261127-r01/20261127-182507/source_manifest.json",
+      "model_evidence": ["CODEBUDDY_CURRENT_MODEL_ID=hy4", "原生 providerData.model/requestModelId/requestModelName=hy4/Hy4"],
+      "injected_prompt_label_observed": "claude-opus-6",
+      "injected_prompt_label_note": "仅见于注入系统提示文字，未见于环境变量或原生模型字段；不作为已核实模型ID",
+      "thinking_level": null,
+      "thinking_level_missing_reason": "无档位字段；仅有 reasoning 事件与 completion_thinking_tokens 旁证，不能反推档位",
+      "ui_selected_model_label": null,
+      "ui_selected_model_label_missing_reason": "界面选择文字未暴露",
+      "tool_permission_allowlist": null,
+      "tool_permission_allowlist_missing_reason": "仅观察到注入的工具族名称，宿主未暴露当前审批/沙箱档位枚举",
+      "context_isolation_verified": false,
+      "isolation_note": "目录分开不等于挂载级强隔离",
+      "config_snapshot_linkage": "CONFIG_SNAPSHOT -> config.json / task config.json；根快照不覆盖"
+    }
+  },
+  {
+    "event": "SKILL_CATALOG",
+    "phase": "setup",
+    "task_id": "ZK-012",
+    "data": {
+      "stage": "技能发现",
+      "catalog_ref": "D:/project/benchmark测试/执行/WorkBuddy/WB-Hy4-ModelSwitch-20261127-r01/20261127-182507/ZK-012/logs/skill_catalog.json",
+      "catalog_source": "本会话注入的 available_skills 清单（当时可见目录）",
+      "visible_dirs": [
+        "C:/Users/Admin/.workbuddypro/skills",
+        "D:/workbuddy/workbuddypro/resources/app.asar.unpacked/resources/plugins/workbuddy-builtin/skills",
+        "C:/Users/Admin/.workbuddypro/plugins/cache/codebuddy-plugins-official/find-skills",
+        "C:/Users/Admin/.workbuddypro/plugins/cache/workbuddy-connector-plugins-official/feishu"
+      ],
+      "project_level_skill_dir_exists": false,
+      "name_and_description_injected": true,
+      "version": null,
+      "version_missing_reason": "注入清单未给出版本号，未读取技能包文件",
+      "package_hash": null,
+      "package_hash_missing_reason": "未逐包计算哈希；缓存文件哈希仅作旁证",
+      "enabled_scope": "skillOverrides: deeptacit-zkhw-daily-work-skill = user-invocable-only",
+      "parse_errors": null,
+      "parse_errors_missing_reason": "宿主未暴露解析错误事件",
+      "post_hoc_disk_listing_used_as_catalog": false
+    }
+  },
+  {
+    "event": "SKILL_STATUS",
+    "phase": "setup",
+    "task_id": "ZK-012",
+    "data": {
+      "stage": "技能选择",
+      "explicitly_specified_by_user": false,
+      "selection_made": false,
+      "selected_skill": null,
+      "host_routing_result": null,
+      "host_routing_result_missing_reason": "宿主未单独暴露 Skill 路由事件；截至 setup 阶段未发生自主命中",
+      "status": "not_selected_setup_phase",
+      "note": "用户未点名 Skill；此为读题前的阶段性状态，读题后如实际选择将另追加 SKILL_SELECTED",
+      "answer_or_evaluator_carrying_skill_forbidden": true
+    }
+  },
+  {
+    "event": "SKILL_STATUS",
+    "phase": "setup",
+    "task_id": "ZK-012",
+    "data": {
+      "stage": "技能加载",
+      "loaded": false,
+      "load_method": null,
+      "entry_path": null,
+      "entry_hash": null,
+      "associated_model_call_id": null,
+      "status": "not_loaded_setup_phase",
+      "missing_reason": "截至 setup 阶段未调用 Skill 工具、未读取任何 Skill 正文；正文进入请求不可观测",
+      "note": "未选即未加载；读题后若实际加载将另追加 SKILL_LOAD"
+    }
+  },
+  {
+    "event": "RESOURCE_READ",
+    "phase": "setup",
+    "task_id": "ZK-012",
+    "data": {
+      "stage": "配套资源",
+      "resources": [
+        {"name": "WorkBuddy新增八题执行说明.md", "path": "D:/project/benchmark/docs/WorkBuddy新增八题执行说明.md", "sha256": "2859a23beb44fab8", "role": "本轮执行与监控说明", "read_result": "success"},
+        {"name": "WorkBuddy监控采集使用说明.md", "path": "D:/project/benchmark/docs/WorkBuddy监控采集使用说明.md", "sha256": "e2a02a2b80829309", "role": "监控工具、真实边界与停止流程", "read_result": "success"},
+        {"name": "运行日志格式.md", "path": "D:/project/benchmark/tasks/real-enterprise-v0.1/运行日志格式.md", "sha256": "7e3fe00078630599", "role": "run-log-3 九环节运行协议", "read_result": "success"},
+        {"name": "workbuddy_monitor.py", "path": "D:/project/benchmark/tools/workbuddy_monitor.py", "sha256": "1a5dba6c80ad7a27", "role": "监控器 CLI 参数与边界行为核实", "read_result": "success"},
+        {"name": "benchmark_runlog.py", "path": "D:/project/benchmark/tools/benchmark_runlog.py", "sha256": "033b9d371f9b0882", "role": "加锁追加与九环节事件名核实", "read_result": "success"},
+        {"name": "workbuddy_session_stats.py", "path": "D:/project/benchmark/tools/workbuddy_session_stats.py", "sha256": "0c885ef956b60526", "role": "原生 usage 解析口径核实", "read_result": "success"}
+      ],
+      "note": "sha256 为展示用前16位；完整值见 source_manifest.json。Read 成功不等于内容已理解正确",
+      "full_hash_ref": "D:/project/benchmark测试/执行/WorkBuddy/WB-Hy4-ModelSwitch-20261127-r01/20261127-182507/source_manifest.json",
+      "successful_model_call_ids": null,
+      "successful_model_call_ids_missing_reason": "宿主未向执行上下文暴露与本资源读取一一对应的模型调用ID"
+    }
+  },
+  {
+    "event": "TOOL_RESULT",
+    "phase": "setup",
+    "task_id": "ZK-012",
+    "data": {
+      "tool": "prepare_task.py（只运行导出，未阅读构建台账/参考依据/其他任务正文/evaluator）",
+      "command": "python -B -X utf8 D:/project/benchmark/tasks/real-enterprise-v0.3/prepare_task.py ZK-012 --out <运行根>/ZK-012/input",
+      "exit_code": 0,
+      "status": "success",
+      "stdout_redirected_to": "D:/project/benchmark测试/执行/WorkBuddy/WB-Hy4-ModelSwitch-20261127-r01/20261127-182507/ZK-012/logs/export_stdout.log",
+      "stdout_bytes": 190,
+      "stdout_in_model_context": false,
+      "input_dir": "D:/project/benchmark测试/执行/WorkBuddy/WB-Hy4-ModelSwitch-20261127-r01/20261127-182507/ZK-012/input",
+      "file_count": 15,
+      "subdir_count": 3,
+      "material_contents_read": false,
+      "note": "为避免在 mark start 前读入任何题面或材料清单，导出 stdout 未进入模型上下文，材料名称/哈希留到 start 之后核对"
+    }
+  },
+  {
+    "event": "TOOL_RESULT",
+    "phase": "setup",
+    "task_id": "ZK-012",
+    "data": {
+      "tool": "Bash / Python 配置与证据生成",
+      "status": "success",
+      "artifacts": [
+        "config.json", "source_manifest.json", "ZK-012/config.json",
+        "ZK-012/logs/skill_catalog.json", "ZK-012/logs/export_stdout.log"
+      ],
+      "config_id": "WB-Hy4-ModelSwitch-20261127-r01",
+      "run_id": "20261127-182507",
+      "old_directories_touched": false,
+      "note": "仅新建目录；旧 WB-DeepSeek-V41Flash/20261127-103141 等目录未删除、未移动、未覆盖"
+    }
+  }
+]

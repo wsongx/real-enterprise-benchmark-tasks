@@ -1,0 +1,62 @@
+{
+ "measurement_note": "elapsed_seconds 为 mark start(seq472, 2026-11-27T11:09:03.39+08:00) 至 mark submit(seq2141, 2026-11-27T11:19:10.45+08:00) 的真实边界间隔，含材料读取、图片查看、日志追加与写output全程；不含监控准备（导出/绑定在start之前）与最终答复。Token无法在本阶段归属：监控器采集的会话usage含监控准备、日志与最终答复，且本题运行时另有并行任务写入同一主日志，逐题Token留待监控summary与事后核对，不在此冒充纯业务Token。",
+ "execution": {
+  "elapsed_seconds": {
+   "value": 607.06,
+   "source": {
+    "path": "run.log",
+    "locator": "seq 472 TASK_START 与 seq 2141 OUTPUT_SUBMITTED 的 boundary_at"
+   },
+   "scope": "task_execution",
+   "missing_reason": null
+  },
+  "input_tokens": {
+   "value": null,
+   "source": {
+    "path": null,
+    "locator": null
+   },
+   "scope": "task_execution",
+   "missing_reason": "会话级原生usage含准备/日志/最终答复，且无逐题可验证归属；待监控summary"
+  },
+  "output_tokens": {
+   "value": null,
+   "source": {
+    "path": null,
+    "locator": null
+   },
+   "scope": "task_execution",
+   "missing_reason": "同上"
+  }
+ },
+ "evaluation": {
+  "elapsed_seconds": {
+   "value": null,
+   "source": {
+    "path": null,
+    "locator": null
+   },
+   "scope": "task_evaluation",
+   "missing_reason": "评审未进行"
+  },
+  "input_tokens": {
+   "value": null,
+   "source": {
+    "path": null,
+    "locator": null
+   },
+   "scope": "task_evaluation",
+   "missing_reason": "评审未进行"
+  },
+  "output_tokens": {
+   "value": null,
+   "source": {
+    "path": null,
+    "locator": null
+   },
+   "scope": "task_evaluation",
+   "missing_reason": "评审未进行"
+  }
+ },
+ "tool_calls_used": "约40次（含读取、查看12张截图、日志追加），低于100次上限；宿主未强制计数"
+}

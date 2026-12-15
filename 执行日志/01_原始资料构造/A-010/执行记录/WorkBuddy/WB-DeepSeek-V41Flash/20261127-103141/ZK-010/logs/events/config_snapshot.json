@@ -1,0 +1,62 @@
+{
+  "task_id": "ZK-010",
+  "run_root": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash\\20261127-103141",
+  "root_config_ref": {
+    "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash\\20261127-103141\\config.json",
+    "sha256": "08ef7afd067ffb9d40ebb655e0b3245e5267aee3b59ae4895fc48b223b3dd966",
+    "role": "首题建立的根快照，本题不覆盖，仅核对沿用"
+  },
+  "session": {
+    "session_id": "9d45e87e-8e22-47b7-92af-7b055ff51cf6",
+    "session_id_source": "CODEBUDDY_SESSION_ID 环境变量 + 原生 JSONL session-meta.sessionId 核对一致",
+    "native_file": "C:\\Users\\Admin\\.workbuddypro\\projects\\c-Users-Admin-WorkBuddyPro-2026-11-27-11-07-49\\9d45e87e-8e22-47b7-92af-7b055ff51cf6.jsonl",
+    "workspace": "C:/Users/Admin/WorkBuddyPro/2026-11-27-11-07-49",
+    "dedicated_session": true,
+    "prior_context_reuse": false,
+    "prior_context_note": "本会话为新开独立会话，未载入其他题目的题面、答案、评分或执行解释；上下文仅含用户本轮指令、执行说明、监控说明、运行日志格式与身份模板。"
+  },
+  "host": {
+    "product": "WorkBuddy",
+    "version": "5.11.0.1755",
+    "version_source": "沿用根 config.json 记录的 C:\\Users\\Admin\\.workbuddypro\\last-launch.json；本会话未重新读取该文件"
+  },
+  "model": {
+    "selected_model_label": "DeepSeek-V4.1-Flash",
+    "selected_model_source": "宿主会话声明（本会话系统提示中的模型说明），非原生记录",
+    "label_note": "config_id WB-DeepSeek-V41Flash 为实验条件标签，不冒充宿主实际模型 ID",
+    "request_model_id": null,
+    "request_model_id_missing_reason": "本会话日志写入时尚未从原生记录读取 assistant 调用的请求模型 ID；由监控 NATIVE_EVENT 补记，不猜测",
+    "effective_model_id": null,
+    "effective_model_id_missing_reason": "原生记录未在会话准备阶段暴露生效模型 ID",
+    "thinking_strength": null,
+    "thinking_strength_missing_reason": "宿主界面未在原生记录中暴露思考档位，按用户要求保持与首题相同的设置但未取得可验证档位值"
+  },
+  "tools_and_permissions": {
+    "approval_mode": "宿主默认（未取得可验证的权限模式字段）",
+    "approval_mode_missing_reason": "原生记录未暴露 approval mode",
+    "builtin_tools_exposed": [
+      "Read", "Write", "Edit", "Glob", "Grep", "Bash", "PowerShell",
+      "TaskCreate", "TaskGet", "TaskUpdate", "TaskList", "TaskStop", "TaskOutput",
+      "Skill", "Agent", "WebSearch", "WebFetch", "present_files", "show_widget",
+      "widget_guidelines", "automation_update", "AskUserQuestion", "ToolSearch",
+      "DeferExecuteTool", "A2A*"
+    ],
+    "mcp_connectors_connected": ["feishu"],
+    "note": "工具清单取自本会话实际暴露的工具定义，不等于全部权限均已授权。"
+  },
+  "budget": {
+    "wall_clock_minutes": 30,
+    "tool_calls": 100,
+    "host_enforced": null,
+    "host_enforced_missing_reason": "宿主未暴露强制预算开关；预算为执行者自律上限"
+  },
+  "input_isolation": {
+    "declared": "业务访问范围仅本题 input；运行配置与采集说明为操作所需资料",
+    "mount_level_isolation": false,
+    "note": "无挂载级隔离，目录分开不等于强隔离；本会话未读取其他题目录内容、旧业务成果或评分文件。"
+  },
+  "skill_policy": {
+    "policy": "Skill 可正常选择，但不得携带旧答案、evaluator 或本题专属参考结论进入上下文；本轮未安装或改造任何 Skill",
+    "installed_or_modified_this_session": []
+  }
+}

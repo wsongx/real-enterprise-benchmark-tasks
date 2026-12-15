@@ -1,0 +1,19 @@
+{
+ "correction_type": "fabricated_hash_placeholder_replaced",
+ "corrected_seq": 483,
+ "corrected_event": "INPUT_SNAPSHOT",
+ "corrected_fields": [
+  "data.key_inputs[0].sha256 (task.md)",
+  "data.key_inputs[1].sha256 (materials_manifest.json)"
+ ],
+ "issue": "seq 483 中这两项写成了未取自实测文件的 64 位占位串，属于猜测填充，违反未知值记 null 并说明的记录纪律；该两串无效，不得作为哈希证据",
+ "action": "以本题实测 input_manifest.json 的 sha256 更正；原 seq 483 不回写、不删除，按协议以 CORRECTION 关联",
+ "actual_sha256": {
+  "task.md": "86d034fb80caf07fa23bb0f00eb6a8d99ea66584c2def7059b2ca840fe2d482d",
+  "materials_manifest.json": "5c848c2a319797247c92b091a6070949ee0b7e95aef8e97607917acd903e5dd1"
+ },
+ "measured_source": "D:/project/benchmark测试/执行/WorkBuddy/WB-NewCfg-20261127-r02/20261127-182300/ZK-010/input_manifest.json",
+ "measurement_method": "sha256 逐文件读取字节计算，13 个文件",
+ "unchanged_fields_note": "seq 483 中 messages.json / chat.md / 存档说明.md 的 sha256 取自 materials_manifest.json，实测一致，无需更正",
+ "discipline_note": "材料清单与哈希只证明输入身份，不代替业务依据；后续所有哈希一律引用实测文件，未知则 null 并说明"
+}

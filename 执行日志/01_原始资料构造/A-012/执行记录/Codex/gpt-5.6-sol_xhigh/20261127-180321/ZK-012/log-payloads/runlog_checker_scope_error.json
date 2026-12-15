@@ -1,0 +1,11 @@
+{
+  "tool": "D:\\project\\benchmark\\tools\\benchmark_runlog.py check",
+  "tool_exit_code": 0,
+  "tool_reported_record_structure_valid": false,
+  "report_path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol_xhigh\\20261127-180321\\ZK-012\\logs\\log_check-pre-stop.json",
+  "observed_error": "Task IDs outside declared audit scope: ZK-012",
+  "cause": "The checker report exposes a hard-coded expected_task_ids list limited to ZK-001 through ZK-006, while the user instruction and real-enterprise-v0.3 task source explicitly require ZK-012.",
+  "resolution": "Preserve the checker report as evidence; do not rename, discard, or remap ZK-012. Run an additional task-scoped envelope, sequence, binding, required-event, and artifact-integrity check for ZK-012.",
+  "data_or_artifact_impact": "none",
+  "task_id_authority": "Current user instruction and v0.3 prepare_task.py export"
+}

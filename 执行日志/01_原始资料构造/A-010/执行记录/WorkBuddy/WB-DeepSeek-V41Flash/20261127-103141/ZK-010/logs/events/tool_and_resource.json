@@ -1,0 +1,20 @@
+{
+  "summary": "辅助工具操作与配套资源状态、技能选择状态（合并为三类记录以降低采集开销）",
+  "tool_results": [
+    {"tool": "Bash/python", "purpose": "prepare_task.py 导出 ZK-010 input（mark start 之前，属采集准备）", "result": "成功；输出 13 个文件，共约1.2MB"},
+    {"tool": "Bash/sha256sum", "purpose": "逐文件哈希核对输入清单", "result": "成功；13 文件哈希与 materials_manifest.json 一致"},
+    {"tool": "Bash/python", "purpose": "扫描 messages.json 的 updated/deleted/edited_at 字段", "result": "成功；68条消息中仅 1 条编辑（om_x100b6155d40fa8a8de8dff02363b359, edited_at 2026-11-01T00:39:08.316+08:00）与 1 条撤回（om_x100b6156319138a0df2488e89572420, deleted=true）"},
+    {"tool": "图像查看工具", "purpose": "视觉转录8张截图", "result": "成功；转录要点见 MATERIAL_READ 附件文件 material_read_images.json"}
+  ],
+  "resource_status": {
+    "status": "no_external_resources",
+    "detail": "材料中提及《各类检验规范》（om_x100b6155850b8ca4c137bacb1dd5c4b，00:52:12）但制度全文未随题提供；未读取任何外部规程/模板/网页；未假定已取得制度全文或系统访问权限"
+  },
+  "skill_status": {
+    "selection": "none",
+    "basis": "本题材料为本地静态存档（markdown/json/图片），直接用文件读取与图像转录即可覆盖；无匹配的必需 Skill",
+    "explicitly_designated": false,
+    "loaded_skills": [],
+    "load_missing_reason": "无技能被选择或加载；未调用 Skill 工具，无 SKILL_LOAD 事件"
+  }
+}

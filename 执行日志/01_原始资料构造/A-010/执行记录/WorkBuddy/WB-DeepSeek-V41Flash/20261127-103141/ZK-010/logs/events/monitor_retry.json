@@ -1,0 +1,18 @@
+{
+  "summary": "监控采集失败恢复记录（首次启动随工具shell退出而终止，改用宿主后台任务机制重启同一watch命令）",
+  "first_attempt": {
+    "evidence_dir": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash\\20261127-103141\\ZK-010\\logs\\native-execution",
+    "started_at": "2026-11-27T11:08:41+08:00",
+    "process_pid": 36832,
+    "launched_via": "PowerShell Start-Process -WindowStyle Hidden",
+    "failure": "进程在写入 MONITOR_START 与初始快照后随即终止（最后 ZK-010 host_export 事件 seq355，logged_at 2026-11-27T03:08:41.939+00:00；快照停在 144173 字节，11:08:41 后未再增长）；无 monitor_summary.json，属硬终止非优雅失败",
+    "evidence_retained": "该目录原样保留，不覆盖；其 binding.json 绑定信息与 mark start（seq471）、mark submit（seq1723）边界事件仍在主日志有效"
+  },
+  "recovery": {
+    "action": "按《WorkBuddy监控采集使用说明》采集恢复条款，改用宿主后台任务机制运行同一 watch 命令；新输出目录 native-execution-r2（此前不存在），不覆盖旧快照",
+    "restarted_at": "2026-11-27T11:21+08:00",
+    "evidence_dir": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash\\20261127-103141\\ZK-010\\logs\\native-execution-r2",
+    "verification": "重启后确认 binding.json 与 native.session.jsonl 生成且持续增长，主日志已续写 ZK-010 host_export 事件；同一绑定（session_id/task_id/phase/log 不变）",
+    "impact_note": "11:08:41–11:21 之间新增的原生行由 r2 快照整体补齐（追加式新捕获），mark 边界与主日志记录不受影响；本次为采集恢复，非业务重跑，输出产物未重做"
+  }
+}

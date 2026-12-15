@@ -1,0 +1,13 @@
+{
+ "tool_status": "读取与解析工具返回均为 success，无业务材料读取失败",
+ "failures": [],
+ "recovery": [
+  {
+   "issue": "首个隐藏后台监控进程（pid 19624）在读取任何业务材料前退出",
+   "action": "保留失败证据目录 failed-startup-native-execution，改用宿主后台任务机制重启同一 watch 命令并确认进程与 binding.json 可用",
+   "ref": "run.log seq 178 CORRECTION",
+   "business_rerun": false
+  }
+ ],
+ "note": "完整参数、返回与截图转录属证据附件，主日志只索引；未因采集恢复改变解题方法或增加业务要求"
+}

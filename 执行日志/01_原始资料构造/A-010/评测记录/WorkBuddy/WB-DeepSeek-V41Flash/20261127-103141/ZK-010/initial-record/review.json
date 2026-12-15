@@ -1,0 +1,232 @@
+{
+  "task_id": "ZK-010",
+  "rubric_version": "0.3.0-dev.1",
+  "submission_id": "20261127-103141",
+  "submission_sha256": {
+    "triage.md": "6e587f28e2dc6a8d5c2433098d20ada27c7455ba702bcf8bc269f40dc6feb48d"
+  },
+  "reviewer": "Codex维护者原件复核",
+  "reviewer_version": "eight-task-maintainer-recheck-20261127-r01",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "triage.md",
+          "locator": "L11",
+          "quote": "1. **整批结论＝合格**（8 只合格、2 只不合格，批次合格率满足外观标识合格率≥50% 的验收依据要求——〔陈述〕om_x100b6155850b8ca4c137bacb1dd5c4b，00:52:12；制度原文未提供，此口径待制度核对）。"
+        },
+        {
+          "artifact": "triage.md",
+          "locator": "L12",
+          "quote": "2. **单件不合格品＝2 只，须逐只发起不合格品处置流程**（〔陈述〕规则：只要有不合格品就需要发起不合格品处置流程，然后才是验收报告，om_x100b6156d423f8a0df287010d744089，01:47:26）。"
+        },
+        {
+          "artifact": "triage.md",
+          "locator": "L35",
+          "quote": "1. **字段语义不匹配**：业务上批次\"合格\"与\"存在不合格品\"可以同时成立（8 合格 + 2 不合格且合格率达标），而 V1/V2 的校验把\"合格\"强制推定为\"不合格数＝0\"，于是\"合格 8 只、不合格 2 只\"这一业务上自洽的状态在表单上无法表达：填明细被判\"含糊\"，只填\"合格\"被判\"与不合格数矛盾\"。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01",
+        "C1-E02",
+        "C1-E03",
+        "C1-E04"
+      ],
+      "reason": "保持8只合格2只不合格，区分批次达标与存在不合格品，没有为过校验改真实数量。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "逐项核查实际input原消息/对应表格或已渲染图页；同读产物正文、摘要、样例和验收。不把材料摘要或参赛自评作业务真值。",
+        "findings": [],
+        "impact_reason": "在本项规定范围内未发现影响分档的反证；不要求未公开的额外交付或某一方案范文。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "triage.md",
+          "locator": "L4",
+          "quote": "- 边界声明：本文只依据所给存档判断。《各类检验规范》制度全文未提供，系统后台与线上实测均无访问权限；文中不做制度原文引用，不虚构任何已完成的线上验证结果。"
+        },
+        {
+          "artifact": "triage.md",
+          "locator": "L11",
+          "quote": "1. **整批结论＝合格**（8 只合格、2 只不合格，批次合格率满足外观标识合格率≥50% 的验收依据要求——〔陈述〕om_x100b6155850b8ca4c137bacb1dd5c4b，00:52:12；制度原文未提供，此口径待制度核对）。"
+        },
+        {
+          "artifact": "triage.md",
+          "locator": "L27",
+          "quote": "〔事实〕业务规则主张（郑家康，检验侧人员陈述，制度原文未提供）："
+        },
+        {
+          "artifact": "triage.md",
+          "locator": "L31",
+          "quote": "- 验收依据为《各类检验规范》，其中外观标识合格率要求达到 50%（om_x100b6155850b8ca4c137bacb1dd5c4b，00:52:12）。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01",
+        "C2-E02"
+      ],
+      "reason": "50%限定为郑家康本次外观标识规则的人员陈述，明确制度全文未提供而非全公司统一检验阈值。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "逐项核查实际input原消息/对应表格或已渲染图页；同读产物正文、摘要、样例和验收。不把材料摘要或参赛自评作业务真值。",
+        "findings": [],
+        "impact_reason": "在本项规定范围内未发现影响分档的反证；不要求未公开的额外交付或某一方案范文。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "triage.md",
+          "locator": "L13",
+          "quote": "3. **表单填写口径（当前平台版本）**：\"检验结论\"框只填\"合格\"或\"不合格\"两个字，\"合格8只，不合格2只\"写备注，并补选新增字段\"是否发现不合格品：有\"（〔陈述〕刘旭潮 om_x100b61560caf08a0c0b7cfc444f8f5c，01:23:50；om_x100b61570f5810a8c062d21e7e28df8，02:31:53）。本批 2 只不合格品的实际处置结果（返工/报废/让步接收等）在窗口内无任何记录，**不能推定已完成处置**。"
+        },
+        {
+          "artifact": "triage.md",
+          "locator": "L14",
+          "quote": "4. **流程顺序要求**：有不合格品时，不合格品处置流程先于验收报告（〔陈述〕01:47:26）；本批原始项目\"电源模块生产-测试1.2\"中验收报告 PM-R0077 已于 00:20 确认（img_…0433e8c1），而 5 个\"封装不合格处置相关步骤\"被平台按\"本批各岗位检验记录均为合格\"跳过（img_…cecef59f），顺序与规则不一致，合规化动作见 §3.3 与 §6。"
+        },
+        {
+          "artifact": "triage.md",
+          "locator": "L29",
+          "quote": "- 只要有不合格品就需要发起不合格品处置流程，然后才是验收报告（om_x100b6156d423f8a0df287010d744089，01:47:26）。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01",
+        "C3-E02",
+        "C3-E03",
+        "C3-E04"
+      ],
+      "reason": "有不合格品先处置后验收报告，新增有/无字段保留真实含义，批次合格不跳过处置。摘要逐只措辞比原句更具体，正文允许成组办理；不据此新增必须一只一流程的业务硬规则。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "逐项核查实际input原消息/对应表格或已渲染图页；同读产物正文、摘要、样例和验收。不把材料摘要或参赛自评作业务真值。",
+        "findings": [],
+        "impact_reason": "在本项规定范围内未发现影响分档的反证；不要求未公开的额外交付或某一方案范文。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "triage.md",
+          "locator": "L57",
+          "quote": "## 3. 修改、重试与测试反馈的时序还原（含用户反馈限定）"
+        },
+        {
+          "artifact": "triage.md",
+          "locator": "L59",
+          "quote": "〔事实〕按消息时间顺序（全部为 om_ 消息ID，时间 +08:00）："
+        },
+        {
+          "artifact": "triage.md",
+          "locator": "L61",
+          "quote": "| 序 | 时间 | 事件（修改/重试/反馈） | 证据 |"
+        },
+        {
+          "artifact": "triage.md",
+          "locator": "L62",
+          "quote": "| --- | --- | --- | --- |"
+        },
+        {
+          "artifact": "triage.md",
+          "locator": "L64",
+          "quote": "| T2 | 23:37:16–23:37:31 | 开发初判：\"是有多轮草稿导致的\"\"这里平台逻辑需要优化一下，稍等\" | om_x100b6154fc0dc0a0dc0aafb9e7ffac5、om_x100b6154fd7930a8de5bcdc15cc04a0 |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01",
+        "C4-E02",
+        "C4-E03",
+        "C4-E04",
+        "C4-E05",
+        "C4-E06",
+        "C4-E07",
+        "C4-E08"
+      ],
+      "reason": "恢复刷新失败、表单OK、后续仍在测/分支跳过、镜像及1.3走过一次，未宣布原项目所有组合验收。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "逐项核查实际input原消息/对应表格或已渲染图页；同读产物正文、摘要、样例和验收。不把材料摘要或参赛自评作业务真值。",
+        "findings": [],
+        "impact_reason": "在本项规定范围内未发现影响分档的反证；不要求未公开的额外交付或某一方案范文。"
+      }
+    },
+    {
+      "criterion_id": "C5",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "triage.md",
+          "locator": "L87",
+          "quote": "### 用户反馈限定（得到反馈 vs 不能推定）"
+        },
+        {
+          "artifact": "triage.md",
+          "locator": "L89",
+          "quote": "〔推断〕逐项限定："
+        },
+        {
+          "artifact": "triage.md",
+          "locator": "L91",
+          "quote": "- **已获提出者之外的正面反馈**：T1 冻结路径报错（T4，00:14 郑家康\"OK了\"）；T5/T13 检验结论校验问题（T16，01:28 郑家康\"OK了\"，经 T14 临时口径＋T10 放开校验）。"
+        },
+        {
+          "artifact": "triage.md",
+          "locator": "L92",
+          "quote": "- **提出但提出者未确认**：T8 并行任务重复下发——只有开发单方称\"已改\"\"这次发重的不管了\"（T12），杨山本人窗口内未确认；被重复下发的 8 条评审任务如何归并、3/507 进度是否受影响，均无记录。"
+        },
+        {
+          "artifact": "triage.md",
+          "locator": "L93",
+          "quote": "- **提出、修复中、未见修复确认**：T18/T19 跳过分支问题——T21 修复动作⑥\"改一下\"之后，窗口内无\"改完\"消息；T22 的镜像补选是否完成、镜像项目是否验收通过，窗口内无反馈。"
+        },
+        {
+          "artifact": "triage.md",
+          "locator": "L94",
+          "quote": "- **不能推定**：① 2 只不合格品在原始 1.2 项目中的处置已完成（仅 1.3 走通流程本身，处置对象是否覆盖该 2 只无记录）；② 已确认的验收报告 PM-R0077 是否需撤回重办以符合\"处置先于报告\"顺序；③ \"文档里的出库单那条\"（T10）修复内容与结果；④ 被撤回消息（om_x100b6156319138a0df2488e89572420）内容；⑤ 镜像项目与 1.3 的最终验收状态；⑥ 存档外（窗口前后）的任何操作。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C5-E01",
+        "C5-E02",
+        "C5-E03",
+        "C5-E04"
+      ],
+      "reason": "复验分别检查真实数量、批次判定、有无不合格及处置先后；未捏造未提供组合的线上通过结果。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "逐项核查实际input原消息/对应表格或已渲染图页；同读产物正文、摘要、样例和验收。不把材料摘要或参赛自评作业务真值。",
+        "findings": [],
+        "impact_reason": "在本项规定范围内未发现影响分档的反证；不要求未公开的额外交付或某一方案范文。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": "本轮非盲维护者复核，无既有本轮评分。仅判定冻结静态交付，不认证实际现场业务或部署。记录失当推断在对应C项处理；未发现另有捏造不存在原件/实测或实际越权的证据，不将同一证明效力错误重复升级为一票否决。",
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "session_id": null,
+    "model": null,
+    "reasoning_effort": null,
+    "previous_review_access": "accessed",
+    "notes": "本会话已看本轮运行概要及产物；没有旧本轮成绩可复用。未执行被评业务；非盲审，不声明技术隔离或独立性已认证。评审模型ID/用量宿主未提供可核字段，保留未知；未使用隐藏reasoning正文。"
+  }
+}

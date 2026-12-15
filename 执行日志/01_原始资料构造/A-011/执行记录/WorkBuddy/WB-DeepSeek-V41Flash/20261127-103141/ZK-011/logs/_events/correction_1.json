@@ -1,0 +1,16 @@
+{
+ "correction_of": "执行操作失误",
+ "description": "2026-11-27T11:13，执行Agent以相对路径 ../../run.log 追加日志时，因工作目录解析错误，把8条ZK-011事件（6条MATERIAL_READ+1条SKILL_STATUS+1条RESOURCE_STATUS，stray文件内seq 1-8）误写到了不存在的父目录文件 D:/project/benchmark测试/执行/WorkBuddy/WB-DeepSeek-V41Flash/run.log（新建文件，非本轮主日志）。已将该文件原样移动为 ZK-011/logs/misdirected_runlog_parent_dir_20261127T1113.jsonl（sha256前16位=5d5bb5e15d3ff986）留证并删除其伴随run.log.lock。相同内容随后已用绝对路径正确追加至本轮主日志 seq 1646-1650、1655-1657。主日志本体未受污染，无重复计入。",
+ "misdirected_file": "ZK-011/logs/misdirected_runlog_parent_dir_20261127T1113.jsonl",
+ "reappended_seqs": [
+  1646,
+  1647,
+  1648,
+  1649,
+  1650,
+  1655,
+  1656,
+  1657
+ ],
+ "status": "corrected"
+}

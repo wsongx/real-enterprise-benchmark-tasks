@@ -1,0 +1,20 @@
+{
+ "section": "成果与验收 — 评分部分",
+ "score_recorded": false,
+ "self_review": false,
+ "evaluator_read": false,
+ "rubric_read": false,
+ "reason": "执行说明第3/8条与 task.md 第29行：独立评审在提交冻结后另行进行；本会话只执行业务任务，不读取旧答案、其它题产物或评分，不自评、不改题或评分规则",
+ "checkpoint_status": "not_defined",
+ "checkpoint_scores": [],
+ "missing_events": [
+  "EVAL_START",
+  "CRITERION_CHECK",
+  "SCORE_RECORDED",
+  "EVAL_END",
+  "ERROR_ANALYSIS"
+ ],
+ "unknown_reason": "本会话按指令不开展评审，故上述事件不适用；不为通过结构检查补造分数或过程检查点",
+ "planned_next": "Judge 在新上下文只读本题输入、冻结产物及本题 evaluator，先独立评分再分析轨迹，由调度者串行汇入同一 run.log",
+ "note": "日志记录完整性不等于业务正确或评分可靠"
+}

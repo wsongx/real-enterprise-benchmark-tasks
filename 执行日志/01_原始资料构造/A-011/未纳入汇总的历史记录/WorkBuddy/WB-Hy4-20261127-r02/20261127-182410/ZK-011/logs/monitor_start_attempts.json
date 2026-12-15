@@ -1,0 +1,32 @@
+{
+  "note": "采集启动失败与恢复证据；属监控准备，不是业务重跑、不读取任何业务材料",
+  "attempts": [
+    {
+      "n": 1,
+      "method": "hidden background launcher",
+      "result": "failed",
+      "error": "ArgumentException: 已添加项。字典中的关键字:HTTP_PROXY 所添加的关键字:http_proxy",
+      "stdout_file": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-Hy4-20261127-r02\\20261127-182410\\ZK-011\\logs\\monitor.stdout.txt",
+      "stderr_file": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-Hy4-20261127-r02\\20261127-182410\\ZK-011\\logs\\monitor.stderr.txt"
+    },
+    {
+      "n": 2,
+      "method": "enumerate Env: then retry",
+      "result": "failed",
+      "error": "枚举 Env: 同样因大小写重复键抛 ArgumentException；后台启动仍报 HTTP_PROXY/http_proxy 冲突",
+      "stdout_file": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-Hy4-20261127-r02\\20261127-182410\\ZK-011\\logs\\monitor.stdout.v2.txt",
+      "stderr_file": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-Hy4-20261127-r02\\20261127-182410\\ZK-011\\logs\\monitor.stderr.v2.txt"
+    },
+    {
+      "n": 3,
+      "method": "delete lowercase proxy vars by name then retry",
+      "result": "success",
+      "pid": 39772,
+      "binding_exists": true,
+      "native_snapshot_exists": true,
+      "stdout_file": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-Hy4-20261127-r02\\20261127-182410\\ZK-011\\logs\\monitor.stdout.v3.txt",
+      "stderr_file": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-Hy4-20261127-r02\\20261127-182410\\ZK-011\\logs\\monitor.stderr.v3.txt"
+    }
+  ],
+  "recorded_at": "2026-11-27T10:26:30.259421+00:00"
+}

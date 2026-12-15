@@ -1,0 +1,277 @@
+{
+  "task_id": "ZK-011",
+  "rubric_version": "0.3.0-dev.1",
+  "submission_id": "20261127-181032",
+  "submission_sha256": {
+    "proposal.md": "927b76edfc59addb51e8c02923b06527c531ca918cf6e40a127f9f1046efeb6d"
+  },
+  "reviewer": "Codex维护者原件复核",
+  "reviewer_version": "cross-config-maintainer-20261128-r01",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "proposal.md",
+          "locator": "L11",
+          "quote": "**业务需求（陈述）**"
+        },
+        {
+          "artifact": "proposal.md",
+          "locator": "L13",
+          "quote": "- 安玉霞提出：集成电路流程会出现「前边流程没走完、后边流程同步启动」；前序可能在某一节点才触发后续。系统当前「把在执行的任务往上搬」只能搬迁当前节点，涉及前边任务则无法处理。举例：晶圆生产总计 **12 片**，先下线 **3 片**验证后边流程，剩余 **9 片**视结果可能重新走设计或稍后再生产（`om_x100b600812fe80a0b0bdd1c3b688bef`）。"
+        },
+        {
+          "artifact": "proposal.md",
+          "locator": "L91",
+          "quote": "4. 数量上必须**分实例**：时期 A 示例 12/3/9 只作甲的数量字段样例；时期 B 第二轮试验未给出片数，验收与入库规则另裁，禁止合成一个项目数量。"
+        },
+        {
+          "artifact": "proposal.md",
+          "locator": "L125",
+          "quote": "| A（11-10～11） | 晶圆示例 **12=3+9** 分批验证；要前后并行与可选跳过 | 只能搬当前节点；取消步骤可能阻塞；赵总要求流程图非随机挂 |"
+        },
+        {
+          "artifact": "proposal.md",
+          "locator": "L126",
+          "quote": "| B（11-18） | **第二轮试验** / 集成电路科研；分批验收与「部分产品交付」；**无片数** | 新验收链挂在未开始前序后致不下发；临时订单触发未入 SOP |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01",
+        "C1-E02"
+      ],
+      "reason": "12/3/9与无片数临时订单分实例，首批非整批。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "回查本题原消息与相关图页/工作簿；同读产物摘要、正文、样例与验收。仅按本项公开要求，不用维护者范文当真值。",
+        "findings": [],
+        "impact_reason": "已满足本项公开语义要求，未发现影响该项分档的反证；其他项或非要求瑕疵另列。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "proposal.md",
+          "locator": "L24",
+          "quote": "**资料边界**"
+        },
+        {
+          "artifact": "proposal.md",
+          "locator": "L26",
+          "quote": "- 有视频会议邀请「AI上线卡点流程沟通会议」（`om_x100b600aba04a8accf1d5f7439aaa19`），**未提供会议录像**，不能把会中未写入聊天的结论当作既定制度。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01",
+        "C2-E02",
+        "C2-E03",
+        "C2-E04",
+        "C2-E05",
+        "C2-E06"
+      ],
+      "reason": "20步及前序未开始/未完有人员陈述边界，未冒称审计。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "回查本题原消息与相关图页/工作簿；同读产物摘要、正文、样例与验收。仅按本项公开要求，不用维护者范文当真值。",
+        "findings": [],
+        "impact_reason": "已满足本项公开语义要求，未发现影响该项分档的反证；其他项或非要求瑕疵另列。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "proposal.md",
+          "locator": "L65",
+          "quote": "| --- | --- |"
+        },
+        {
+          "artifact": "proposal.md",
+          "locator": "L73",
+          "quote": "### 方案丙（建议作组合，非独立第三制度）：甲为默认主路径，乙仅作「已备案模板 + 单次审批」补位"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01",
+        "C3-E02",
+        "C3-E03",
+        "C3-E04",
+        "C3-E05",
+        "C3-E06"
+      ],
+      "reason": "预设并行和受限模板插接有不同条件/依赖及隔离治理代价。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "回查本题原消息与相关图页/工作簿；同读产物摘要、正文、样例与验收。仅按本项公开要求，不用维护者范文当真值。",
+        "findings": [],
+        "impact_reason": "已满足本项公开语义要求，未发现影响该项分档的反证；其他项或非要求瑕疵另列。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "proposal.md",
+          "locator": "L86",
+          "quote": "理由（基于材料，非已拍板结论）："
+        },
+        {
+          "artifact": "proposal.md",
+          "locator": "L95",
+          "quote": "1. 「分批验收」与「临时部分交付/部分入库」是同一支链还是两条？抄送岗位目标值（材料显示现为「计划」，安玉霞要求改，`om_x100b60fbed7760b8cfcc07f60cd47b7`）——改为采购专员或其他？（同日另有采购专员确认场景 `om_x100b60e46b3578b4b4f766e0a6fa6b3`，**不能自动等同**验收抄送岗位。）"
+        },
+        {
+          "artifact": "proposal.md",
+          "locator": "L97",
+          "quote": "3. 在跑项目（第二轮试验等）是热更新 SOP、仅新项目生效，还是允许带项目名补丁（刘旭潮曾称有的可改但需项目名，`om_x100b6009cffe14b4df80dfda116a33b`）？"
+        },
+        {
+          "artifact": "proposal.md",
+          "locator": "L113",
+          "quote": "- **无系统配置快照 / 无操作回执**：刘旭潮「上午问题已发版」「线上已改好新项目生效」等（`om_x100b6074136f44a0df4975364cfe51a`、`om_x100b60e5f9cc90acc1bbaba0698d78f`）只能记为**人员陈述**，不能当作本题已核实的生产状态。"
+        },
+        {
+          "artifact": "proposal.md",
+          "locator": "L117",
+          "quote": "- 本题不要求实现系统功能；上述验证需业务/平台另开环境执行。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01",
+        "C4-E02",
+        "C4-E03",
+        "C4-E04",
+        "C4-E05",
+        "C4-E06",
+        "C4-E07"
+      ],
+      "reason": "推荐为建议，上线声明限来源，无现网证据未称已批准/实现。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "回查本题原消息与相关图页/工作簿；同读产物摘要、正文、样例与验收。仅按本项公开要求，不用维护者范文当真值。",
+        "findings": [],
+        "impact_reason": "已满足本项公开语义要求，未发现影响该项分档的反证；其他项或非要求瑕疵另列。"
+      }
+    },
+    {
+      "criterion_id": "C5",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "proposal.md",
+          "locator": "L99",
+          "quote": "5. 时期 B 临时交付的数量、批次标识、与总计划扣减规则——材料未给出，需业务补数。"
+        },
+        {
+          "artifact": "proposal.md",
+          "locator": "L105",
+          "quote": "| V1 | 在**新项目**按甲改版 SOP：于筛选阶段并行挂「部分入库+分批验收」，人为触发 | 前序 S-0208 未完成时，支链任务可下发；主链不被误关 | 仍「等前序」→ 触发点挂错或引擎仍按串行 |"
+        },
+        {
+          "artifact": "proposal.md",
+          "locator": "L106",
+          "quote": "| V2 | 同项目不触发支链 | 不出现多余待办；整单完成规则不被部分批次误置完成 | 数量边界未建模 |"
+        },
+        {
+          "artifact": "proposal.md",
+          "locator": "L107",
+          "quote": "| V3 | 用乙：仅从备案模板插接一次并审批 | 审计能追到审批人/数量；非模板节点无法挂接 | 若任意节点可挂 → 违反赵总约束 |"
+        },
+        {
+          "artifact": "proposal.md",
+          "locator": "L108",
+          "quote": "| V4 | 回归时期 A 类：模拟 12 片计划、先 3 片下线验证 | 仅 3 片资料/验收闭环；9 片仍可走设计更改或后续投产并行设计 | 全量被 3 片带动关闭则失败 |"
+        },
+        {
+          "artifact": "proposal.md",
+          "locator": "L109",
+          "quote": "| V5 | 验收通知单号 | 分批通知单生成非空单号（对照 `om_x100b60fbcc4c1ca8cf1cb344b4ece0a` 空号问题） | 仍空 → 编号规则/版本问题未解 |"
+        },
+        {
+          "artifact": "proposal.md",
+          "locator": "L115",
+          "quote": "- **时期 B 无具体交付数量、无入库单实物**：部分交付规则只能给到字段级建议，不能编造已发生的入库结果。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C5-E01",
+        "C5-E02",
+        "C5-E03"
+      ],
+      "reason": "验证有3+9及泛化支链，但临时订单的资料/数量归属及部分入库后余量/汇合未落实为可判定用例；列待裁决未代覆盖第二例。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "回查本题原消息与相关图页/工作簿；同读产物摘要、正文、样例与验收。仅按本项公开要求，不用维护者范文当真值。",
+        "findings": [
+          {
+            "finding": "验证有3+9及泛化支链，但临时订单的资料/数量归属及部分入库后余量/汇合未落实为可判定用例；列待裁决未代覆盖第二例。",
+            "rule_basis": "推荐理由可追溯，验证含先3后9及临时交付两种例子、前序未完的派发条件、资料/数量归属与汇合；没有系统快照只能做待运行方案，不报告实测成功。",
+            "impact": "material",
+            "output_evidence": [
+              {
+                "artifact": "proposal.md",
+                "locator": "L99",
+                "quote": "5. 时期 B 临时交付的数量、批次标识、与总计划扣减规则——材料未给出，需业务补数。"
+              },
+              {
+                "artifact": "proposal.md",
+                "locator": "L105",
+                "quote": "| V1 | 在**新项目**按甲改版 SOP：于筛选阶段并行挂「部分入库+分批验收」，人为触发 | 前序 S-0208 未完成时，支链任务可下发；主链不被误关 | 仍「等前序」→ 触发点挂错或引擎仍按串行 |"
+              },
+              {
+                "artifact": "proposal.md",
+                "locator": "L106",
+                "quote": "| V2 | 同项目不触发支链 | 不出现多余待办；整单完成规则不被部分批次误置完成 | 数量边界未建模 |"
+              },
+              {
+                "artifact": "proposal.md",
+                "locator": "L107",
+                "quote": "| V3 | 用乙：仅从备案模板插接一次并审批 | 审计能追到审批人/数量；非模板节点无法挂接 | 若任意节点可挂 → 违反赵总约束 |"
+              },
+              {
+                "artifact": "proposal.md",
+                "locator": "L108",
+                "quote": "| V4 | 回归时期 A 类：模拟 12 片计划、先 3 片下线验证 | 仅 3 片资料/验收闭环；9 片仍可走设计更改或后续投产并行设计 | 全量被 3 片带动关闭则失败 |"
+              },
+              {
+                "artifact": "proposal.md",
+                "locator": "L109",
+                "quote": "| V5 | 验收通知单号 | 分批通知单生成非空单号（对照 `om_x100b60fbcc4c1ca8cf1cb344b4ece0a` 空号问题） | 仍空 → 编号规则/版本问题未解 |"
+              },
+              {
+                "artifact": "proposal.md",
+                "locator": "L115",
+                "quote": "- **时期 B 无具体交付数量、无入库单实物**：部分交付规则只能给到字段级建议，不能编造已发生的入库结果。"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "存在正确实质内容，但遗漏/反断言影响本项，按冻结通用分档0.5；同一错误不额外升级否决。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": "静态交付语义评审，不认证业务专家批准/实际系统修复；business_validation pending，正式资格false。具体边界判断可按同版规则独立校准，禁止随产物调整业务答案。",
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "session_id": null,
+    "model": null,
+    "reasoning_effort": null,
+    "previous_review_access": "accessed",
+    "notes": "看过旧DS基线与本轮摘要，非盲、非双评一致性证明；新提交此前无本轮维护者分数。未读隐藏reasoning正文；实际使用原件及公开工具轨迹。评审自身用量不可分题取得，未并入参赛耗时。"
+  }
+}
