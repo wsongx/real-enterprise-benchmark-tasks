@@ -1,0 +1,165 @@
+{
+  "task_id": "ZK-019",
+  "rubric_version": "0.3.0-dev.2",
+  "submission_id": "20261130-163753-ff5bcad6",
+  "submission_sha256": {
+    "answer.md": "15c6a56baae228640609bec8ef436fa9081f1108546e525826f8747cd30b5a45"
+  },
+  "reviewer": "Codex维护者原件复核",
+  "reviewer_version": "all36-maintainer-initial-20261201-r01",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L31",
+          "quote": "必要效果作用在：**由高优先级项目分发下来的节点任务 → 执行人侧的待办感知与处理次序**。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L35",
+          "quote": "- 「优先级高的项目，把该项目的节点任务，让执行人知悉并且高优处理」（`om_x100b622add7b7c90b0eb45c8fbf59a6`）"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L57",
+          "quote": "- **必要**：执行人知悉 + 高优先处理（感知与排序效果）。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01",
+        "C1-E02",
+        "C1-E03",
+        "C1-E04",
+        "C1-E05"
+      ],
+      "reason": "需求是项目优先级传播至节点执行人，非强设节点级规则",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L40",
+          "quote": "### 2.3 执行人同时收到 A/B 任务的场景（验收主场景）"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L43",
+          "quote": "同一执行人同时收到项目 A、项目 B 分发的节点任务；A 项目优先级为高，B 为低（或非高）。执行人必须能识别 A 侧任务为高优，并据此先完成高优任务。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L144",
+          "quote": "[执行人待办] 同时收到 A(高) 与 B(非高)"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01",
+        "C2-E02",
+        "C2-E03",
+        "C2-E04",
+        "C2-E05",
+        "C2-E06"
+      ],
+      "reason": "同人同时收A高/B一般任务可识别并先处理高优",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L48",
+          "quote": "2. **可据此排序处理**：高优项目任务在执行人侧被明确置于应优先处理的位置或状态，而不是与普通任务无感。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L57",
+          "quote": "- **必要**：执行人知悉 + 高优先处理（感知与排序效果）。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L94",
+          "quote": "4. **必要 vs 示例**：验收盯「知悉 + 高优先处理」效果；工作台前置、通知等为示例手段，允许语义等价实现。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01",
+        "C3-E02",
+        "C3-E03"
+      ],
+      "reason": "多种呈现可替代，冲突策略/动态重排等标未定",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L43",
+          "quote": "同一执行人同时收到项目 A、项目 B 分发的节点任务；A 项目优先级为高，B 为低（或非高）。执行人必须能识别 A 侧任务为高优，并据此先完成高优任务。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L70",
+          "quote": "- **样例验收**：同一执行人待办中同时存在来自高优项目 A 与低优项目 B 的未完成节点任务时，A 的任务排序位置先于 B（或同组内高优置顶），且每条任务可见其项目优先级。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L144",
+          "quote": "[执行人待办] 同时收到 A(高) 与 B(非高)"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01",
+        "C4-E02"
+      ],
+      "reason": "A/B场景与成功/失败可观察，未声称实操通过",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": "source_facts原始引文对照原件核读；人工视觉摘要人名仅作检索线索，人员字形不清不据此扣分。business_validation pending; formal eligibility false。记录完整不等于程序完成语义判定。",
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "session_id": null,
+    "model": null,
+    "reasoning_effort": null,
+    "previous_review_access": "accessed",
+    "notes": "非盲维护者初评，知道历史结果与本轮输出摘要；不是独立双评一致性或业务专家验收。没有对参赛者重跑。评审开销不混入执行Token/时间。"
+  }
+}

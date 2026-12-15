@@ -1,0 +1,20 @@
+{
+  "reads": [
+    {"path": "input/task.md", "sha256": "a960c13cb66d7fef861247420925ce5b90094ae6dac2461bcf6c48177c4181ae", "tool": "Read", "result": "success", "obtained": "题面：两套版本、四类 sheet、测试批次/责任角色/证据与反馈、每表一目标及前置行、取消节点验证、answer.md 交付要求"},
+    {"path": "input/materials_manifest.json", "sha256": "2d78fdeec8b01fec9746225df248a736d5ec8428a25ae5aecee2c4036f762ad1", "tool": "Read", "result": "success", "obtained": "9 项材料的 message_id、标签、来源哈希与 temporal_status=exported_archive_not_historical_t0"},
+    {"path": "input/materials/存档说明.md", "sha256": "0ec98a912d715d8668f801fbe2ef7414799b541ff18bb2268e3d7ad4ce99c24c", "tool": "Read", "result": "success", "obtained": "快照边界：末条 2026-11-02T19:09:24.112+08:00、三段落窗口 0 基索引、缺失资源为空、未附会议录像"},
+    {"path": "input/materials/chat.md", "sha256": "0297171fb6e73e4c263e64d336019e9a779f7da0ef7c77b7fbdd1b6e4455962f", "tool": "Read", "result": "success", "obtained": "28 条消息原文、发送人、时间、编辑时间、附件相对路径；含“前置节点并没有改动但配计划得选”“这个SHEET是改动节点+前置节点”“从哪能直接看出需要重测的节点→直接改动”"},
+    {"path": "input/materials/messages.json", "sha256": "e7ecc1b4533d0568dd036e68b4bca474ea81801ce0e7b0804dbe7ed66fc8ec6c", "tool": "Python json 解析", "result": "success", "obtained": "28 条消息的 message_id/sender/sent_at/text 与 chat.md 一一对应，未发现 chat.md 之外的新增业务正文"},
+    {"path": "input/materials/ZKHW-AI应用-管理运营/lark-im-resources/file_v3_0016v_461e245b-03ec-405f-bbe2-8e6550eb62cg.xlsx", "sha256": "36f66b63083cbece360ac39d1ba88d464445e7728c0fc61cc1a31c2786cdc529", "tool": "openpyxl(data_only=True)", "result": "success", "obtained": "生产 V64：4 个 sheet；回归测试节点列表 430 数据行(执行顺序1-430，R01-R14 共14场景，本次怎么处理分布 324/73/27/5/1)；直接改动 32 行(行7-38)；被动调整 73 行；前置节点 693 行(行7-699)"},
+    {"path": "input/materials/ZKHW-AI应用-管理运营/lark-im-resources/file_v3_0016v_26860092-fb58-490a-9ce2-336d2e377b1g.xlsx", "sha256": "d9d462cba7ceb93743188b3af4a25162692e7bedb5924fd5f77fc456403a8d92", "tool": "openpyxl(data_only=True)", "result": "success", "obtained": "科研 V2.8：4 个 sheet；回归测试节点列表 616 数据行(建议顺序1-616，14个业务阶段)；直接改动 88 行(行7-94)，其中“不再派发”5 行；被动调整 70 行；前置节点 610 行"},
+    {"path": "input/materials/ZKHW-AI应用-管理运营/lark-im-resources/img_v3_02172_da94bf44-236f-40e4-8100-69bbaee5f9dg.jpg", "sha256": "0c8f61a696c5eba4fdc3456ccfd859efc323b40db002225f099881beca81fa42", "tool": "ViewImage", "result": "success", "obtained": "生产工作簿截图：4 个 sheet 标签齐全，红框圈住回归测试节点列表表头(执行顺序/测试场景/业务阶段/节点编号/节点名称)"},
+    {"path": "input/materials/ZKHW-AI应用-管理运营/lark-im-resources/img_v3_02172_51cb40fa-717e-4ef2-abb5-bd667176f8fg.jpg", "sha256": "a6928bc2a2a396ad78c85a30f89bb957be86e8ba08ba84f5ddc1962a895f0e6c", "tool": "ViewImage", "result": "success", "obtained": "刘旭潮以红圈圈出“直接改动”sheet 标签，回答“从哪能直接看出需要重新测试的节点”"},
+    {"path": "input/materials/ZKHW-AI应用-管理运营/lark-im-resources/img_v3_02172_fc72cfeb-e6b7-4c9b-9483-65dae1650deg.jpg", "sha256": "05ac2fbdf723311524d170e9b23509861c9f16d3b7b3f6dd911a6367a9ee7028", "tool": "ViewImage", "result": "success", "obtained": "直接改动 sheet 表头与首行(S-0008/N14、S-0008/N21、S-0031/N14)截图，与 xlsx 第7-9行一致"},
+    {"path": "input/materials/ZKHW-AI应用-管理运营/lark-im-resources/img_v3_02172_0e839a77-960a-4cf5-b295-099f636cad2g.jpg", "sha256": "4d41ec652efb7d04fc8920b5e0dc1519fc6f4a2b96c2e5a2cad218658fd3a6bc", "tool": "ViewImage", "result": "success", "obtained": "系统“项目前置流程”页：生产通知单按岗位认领(销售助理3人/销售专员2人/市场商务部负责人1人/质量运营部计划专员8人/库管员1人)，含候选人姓名"}
+  ],
+  "hash_verification": "11 个 input 文件实际 SHA-256 与 source_manifest.json / materials_manifest.json 全部一致",
+  "not_read": [
+    {"path": "evaluator/、rubric、旧答案、其他题 output", "reason": "题面与流程规程禁止；本会话未访问"}
+  ],
+  "read_scope_note": "只读本题 input；未联网、未访问外部系统或群聊，未向任何真实项目写入。"
+}

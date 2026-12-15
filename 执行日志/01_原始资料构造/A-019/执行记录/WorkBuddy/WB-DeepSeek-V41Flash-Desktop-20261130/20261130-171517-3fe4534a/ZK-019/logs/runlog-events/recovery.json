@@ -1,0 +1,17 @@
+{
+  "scope": "collection_recovery_not_business_rerun",
+  "problem": "前两次以 Start-Process -WindowStyle Hidden 启动的监控进程随启动它的工具 shell 退出被终止，未留下 monitor_summary.json",
+  "attempts": [
+    {"attempt": 1, "pid": 34924, "started_local": "2026-11-30T17:28:37+08:00", "evidence_dir": "ZK-019\\logs\\native-execution.attempt1-killed-172837", "snapshot_bytes": 208954, "log_seq_monitor_start": 950, "status": "killed_with_launcher_shell"},
+    {"attempt": 2, "pid": 23624, "started_local": "2026-11-30T17:32:00+08:00", "evidence_dir": "ZK-019\\logs\\native-execution.attempt2-killed-1732", "snapshot_bytes": 605105, "status": "killed_with_launcher_shell"}
+  ],
+  "blocked_alternative": "尝试用 WMI Win32_Process.Create 脱离进程树，被宿主安全策略拒绝（WMI/CIM process creation is equivalent to Start-Process），未执行",
+  "resolution": "改用宿主提供的后台任务机制运行同一 watch 命令（未改任何监控参数），证据目录恢复为 ZK-019\\logs\\native-execution，binding 已复核：task_id=ZK-019、request_id=01a22bc7e67771c2b26a3451d6d02958、dedicated_session_declared=true",
+  "coverage_gap": {
+    "interval_local": "2026-11-30T17:28:37 — 2026-11-30T17:32:00",
+    "effect": "该区间没有连续的增量监控；此后的监控会对整份原生 JSONL 做全量快照，因此区间内的原生行仍被捕获，但『实时增量』存在空档",
+    "task_boundaries_unaffected": "TASK_START(seq 1034) 与 OUTPUT_SUBMITTED(seq 1269) 由外部 mark 直接写入 run.log，与监控进程生命周期无关"
+  },
+  "business_impact": "none；未重做题目、未改动 output、未改模型或思考设置",
+  "stop_plan": "仍由 --stop-after-response 在最终回复与 usage 落盘后自动停止；备用 stop 命令保留"
+}

@@ -1,0 +1,17 @@
+{
+  "path": "D:/project/benchmark测试/执行/WorkBuddy/WB-DeepSeek-V41Flash-Desktop-20261130/20261130-171517-3fe4534a/ZK-018/input/materials_manifest.json",
+  "purpose": "核对输入身份：清单条目数、逐文件哈希、与磁盘实测哈希一致性",
+  "scope": "全文30条（25 jpg + 2 png + 2 md + 1 json）",
+  "sha256": "f3454b01bc3d2d4b29e80393dbea84d865e4c84f58d8b4098759bfccfe1f9d9a",
+  "read_result": "ok",
+  "cross_check": {
+    "manifest_entries": 30,
+    "disk_files_under_input_total": 32,
+    "disk_materials_files": 30,
+    "disk_materials_images": 27,
+    "disk_input_root_files": 2,
+    "mismatch_found": false,
+    "note": "清单30条与 materials 目录30个文件一一对应（27图片+chat.md+messages.json+存档说明.md）；input根另有 materials_manifest.json 与 task.md 两个文件不在清单条目内"
+  },
+  "boundary": "清单与哈希只证明输入身份，不代替业务依据；answer.md 的事实主张均指向消息ID或截图区域"
+}

@@ -1,0 +1,15 @@
+{
+  "error_id": "ENV-01",
+  "stage": "monitor_launch_before_task_read",
+  "tool": "PowerShell Start-Process",
+  "symptom": "Start-Process 报『已添加项。字典中的关键字:“http_proxy”所添加的关键字:“HTTP_PROXY”』，进程未启动，PID 为空",
+  "cause": "宿主环境同时存在 http_proxy/HTTP_PROXY、https_proxy/HTTPS_PROXY 大小写重复键，PowerShell 复制环境块时字典冲突；同会话 Get-ChildItem Env: 亦报同一异常",
+  "impact": "首次隐藏启动失败；此时尚未读取任何本题业务材料，TASK_START 未写入，业务边界未受影响",
+  "recovery": "在当前 PowerShell 进程内移除小写重复键后，用同一 watch 参数重新隐藏启动；binding.json 与进程存活均复核通过后才 mark start",
+  "evidence": {
+    "empty_redirect_files_created": ["logs/monitor.stdout.txt", "logs/monitor.stderr.txt"],
+    "retry_pid": 33492,
+    "retry_binding_confirmed": true
+  },
+  "record_source": "agent_observed"
+}

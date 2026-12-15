@@ -1,0 +1,12 @@
+{
+  "explicitly_requested": null,
+  "explicit_request_note": "用户任务原文未点名任何 Skill，仅要求按 WorkBuddy 单题流程执行。",
+  "autonomous_selection": "none",
+  "selected_skill": null,
+  "host_routing_result": "未发生路由：本会话未调用 Skill 工具，无 SKILL_LOAD 事件。",
+  "load_attempted": false,
+  "load_entry_path": null,
+  "load_sha256": null,
+  "reason_not_selected": "本题为静态存档下的表格/证据阅读与排序写作任务，输入为本地 xlsx、md、json、jpg；直接用 Read/ViewImage 与本地 Python(openpyxl) 读取原件即可取得单元格级证据，无需加载业务技能。技能方法若携带旧产物或评分标准反而会污染执行上下文。",
+  "skill_absence_does_not_mean_not_read": "未加载技能不代表未读取材料；材料读取见 MATERIAL_READ 事件。"
+}

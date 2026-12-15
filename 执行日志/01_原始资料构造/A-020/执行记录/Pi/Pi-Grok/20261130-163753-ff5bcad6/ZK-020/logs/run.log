@@ -1,0 +1,32 @@
+ZK-020 run.log
+start: task.md + materials_manifest.json read
+materials read:
+- materials/chat.md (full)
+- materials/存档说明.md (full)
+- materials/messages.json (present; chat.md used as primary narrative; IDs cross-checked via chat)
+- materials_manifest.json (9 entries)
+workbooks (openpyxl data_only):
+- file_v3_0016v_461e245b-03ec-405f-bbe2-8e6550eb62cg.xlsx (生产 V64)
+  sheets: 回归测试节点列表, 直接改动, 被动调整, 前置节点
+  category counts from 回归列表: 仅前置=325, 被动调整=73, 直接改动=32
+- file_v3_0016v_26860092-fb58-490a-9ce2-336d2e377b1g.xlsx (科研 V2.8)
+  sheets: same four
+  category counts: 仅前置=458, 直接改动=88, 被动调整=70
+images inspected via read tool:
+- img_v3_02172_da94bf44-236f-40e4-8100-69bbaee5f9dg.jpg (安玉霞 UI)
+- img_v3_02172_51cb40fa-717e-4ef2-abb5-bd667176f8fg.jpg (直接改动 sheet screenshot)
+- img_v3_02172_fc72cfeb-e6b7-4c9b-9483-65dae1650deg.jpg (验收相关 UI)
+- img_v3_02172_0e839a77-960a-4cf5-b295-099f636cad2g.jpg (建档岗位 UI)
+intermediates written under logs/:
+- inspect_xlsx.py, summarize.py
+- xlsx_生产.txt, xlsx_科研.txt, summary_生产.txt, summary_科研.txt
+errors/recovery:
+- PowerShell console encoding garbled some Chinese prints; relied on UTF-8 log files and openpyxl cell values for citations
+- Get-ChildItem first call empty output; retried with cd into input
+constraints observed:
+- input read-only; no evaluator/rubric; no network; no live test execution
+- did not claim online acceptance or YAML already applied beyond chat statements labeled as 人员陈述
+deliverable:
+- output/answer.md (UTF-8) written
+skills: none loaded
+end: deliverable complete

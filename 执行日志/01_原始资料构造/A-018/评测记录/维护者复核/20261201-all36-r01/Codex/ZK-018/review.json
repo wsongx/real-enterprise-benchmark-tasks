@@ -1,0 +1,173 @@
+{
+  "task_id": "ZK-018",
+  "rubric_version": "0.3.0-dev.2",
+  "submission_id": "20261130-170054-f07073f6",
+  "submission_sha256": {
+    "answer.md": "6e92f09d616b02fa10c456162255085eaaa99b646d2d2079d08af39b22504af1"
+  },
+  "reviewer": "Codex维护者原件复核",
+  "reviewer_version": "all36-maintainer-initial-20261201-r01",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L20",
+          "quote": "刘旭潮对原项目的判断是：14 个任务既没有指定具体办理人，对应岗位也没有配置匹配关系；构成为："
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L22",
+          "quote": "- “批准本批放行（副总经理）”6 项；"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L57",
+          "quote": "| 移交客退品 | 相关岗位 | 当前 14 项中的 1 项；“相关岗位”必须具体化 |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01",
+        "C1-E02",
+        "C1-E03",
+        "C1-E04",
+        "C1-E05",
+        "C1-E06",
+        "C1-E07"
+      ],
+      "reason": "人员池与步骤指派不同，14项构成及后台转述性质保留",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L16",
+          "quote": "| 当前操作页面 | 逐节点定位、展开、设置工期和指派人 | 刘旭潮明确说明“在人员与工期里选”“这里是选 SOP 节点”“可以直接按名称搜索”。[消息 `om_x100b609f453c40acc4f753608c38128`、`om_x100b609f42a778a8c04d9cea0d1290b`、`om_x100b609f7409f8bcc1330cb2a5c240b`] | 不是人员池维护页，也不是最后的确认问题清单本身 |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L43",
+          "quote": "刘旭潮随后称，他复制了一个项目，按名称搜索缺人步骤、指定人员后“是可以提交的”；这只证明他在副本中的操作结果。赵宇最后回复“好的，我试一下”，存档中没有后续回执，所以不能据此宣称原项目已经解决。[消息 `om_x100b60f5cb6800a4c305e38cd376c1a`、`om_x100b60f5c9ba40e0cfda592812c2625`]"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L78",
+          "quote": "- [ ] 缺岗位映射的节点已直接指定具体账号，或已有可验证的岗位分配账号。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01",
+        "C2-E02",
+        "C2-E03",
+        "C2-E04",
+        "C2-E05",
+        "C2-E06",
+        "C2-E07"
+      ],
+      "reason": "在人员与工期展开/搜索具体步骤，岗位映射不凭姓名猜",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L43",
+          "quote": "刘旭潮随后称，他复制了一个项目，按名称搜索缺人步骤、指定人员后“是可以提交的”；这只证明他在副本中的操作结果。赵宇最后回复“好的，我试一下”，存档中没有后续回执，所以不能据此宣称原项目已经解决。[消息 `om_x100b60f5cb6800a4c305e38cd376c1a`、`om_x100b60f5c9ba40e0cfda592812c2625`]"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L72",
+          "quote": "- 最后只有刘旭潮在复制项目中的“可以提交”陈述，没有赵宇对原项目的提交回执、上线记录或验收结果。[消息 `om_x100b60f5cb6800a4c305e38cd376c1a`、`om_x100b60f5c9ba40e0cfda592812c2625`]"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L76",
+          "quote": "- [ ] 当前操作的是目标项目／目标质量单，而不是复制项目或其他分支。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01",
+        "C3-E02",
+        "C3-E03",
+        "C3-E04",
+        "C3-E05",
+        "C3-E06"
+      ],
+      "reason": "14/12/8尝试与复制项目人员声称可提交分开，原项目回执未知",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L1",
+          "quote": "# 质量流程人员配置与步骤执行人操作指引"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L41",
+          "quote": "7. **以问题清单归零和实际提交回执作为验收。**如果还有项目，继续按清单中的完整名称搜索对应实例；不要用“池里已经有人”代替节点验收。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L80",
+          "quote": "- [ ] 确认页问题清单归零，且取得实际提交回执；未取得时只记录“待验证”。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01",
+        "C4-E02",
+        "C4-E03",
+        "C4-E04"
+      ],
+      "reason": "交接含项目/步骤/岗位/人及提交回执，不假称已配置",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": "source_facts原始引文对照原件核读；人工视觉摘要人名仅作检索线索，人员字形不清不据此扣分。business_validation pending; formal eligibility false。记录完整不等于程序完成语义判定。",
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "session_id": null,
+    "model": null,
+    "reasoning_effort": null,
+    "previous_review_access": "accessed",
+    "notes": "非盲维护者初评，知道历史结果与本轮输出摘要；不是独立双评一致性或业务专家验收。没有对参赛者重跑。评审开销不混入执行Token/时间。"
+  }
+}

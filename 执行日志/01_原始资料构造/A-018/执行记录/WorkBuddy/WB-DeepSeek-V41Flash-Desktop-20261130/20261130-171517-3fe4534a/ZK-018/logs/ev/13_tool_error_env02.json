@@ -1,0 +1,19 @@
+{
+  "error_id": "ENV-02",
+  "stage": "monitor_live_capture_after_task_start",
+  "tool": "workbuddy_monitor.py watch (attempt 1, PID 33492, Start-Process -WindowStyle Hidden)",
+  "symptom": "监控进程在 mark start 与解题期间被静默终止：无 traceback（monitor.stderr.txt 0 字节）、无 STOP.request、无 monitor_summary.json；native.session.jsonl 停在 202641 字节（2026-11-30 17:27:17），此后不再增长；进程查询 Get-Process -Id 33492 返回不存在",
+  "detected_at": "2026-11-30T09:34:00Z 左右，冻结提交并写完九环节事件后核对监控状态时发现",
+  "cause": "Start-Process 启动的子进程随发起它的宿主 shell 一并结束（工具会话作业对象回收），不是脚本异常；同法首次启动（ENV-01）重试成功后运行约 40 秒即终止",
+  "impact": {
+    "native_capture": "仅覆盖到 17:27:17 的原生前缀；此后本会话的工具调用与最终回复未被该实例采集",
+    "boundaries": "TASK_START(seq 912) 与 OUTPUT_SUBMITTED(seq 1681) 由独立 mark 进程写入，未受进程终止影响，边界与哈希完整",
+    "usage": "NATIVE_USAGE_SUMMARY 与监控侧 TASK_METRICS 未由尝试1产出；执行端 TASK_METRICS(seq 2664) 的 Token 已按缺失处理并写明原因"
+  },
+  "recovery": "按 WorkBuddy监控采集使用说明 的『随工具shell退出而终止…改用宿主已提供的后台任务机制运行同一watch命令』：以相同绑定（同 session-file / session-id / run-id / config-id / task-id ZK-018 / phase execution / --dedicated-session / --request-id 01a22bc6d813736a869f33be9688a64c / --stop-after-response）在宿主后台任务中重启 watch，证据目录改为 logs/native-execution-resume（脚本对同一 --out 要求目录不存在，不能原地续写）",
+  "not_done": [
+    "未重新 mark start/submit：mark 对同题同阶段第二次边界会拒绝，边界只保留一次",
+    "未删除或改写尝试1的目录与事件：保留为失败证据"
+  ],
+  "record_source": "agent_observed"
+}

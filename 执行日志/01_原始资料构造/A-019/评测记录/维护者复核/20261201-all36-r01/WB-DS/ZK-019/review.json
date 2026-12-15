@@ -1,0 +1,165 @@
+{
+  "task_id": "ZK-019",
+  "rubric_version": "0.3.0-dev.2",
+  "submission_id": "20261130-171517-3fe4534a",
+  "submission_sha256": {
+    "answer.md": "c2685f5bb189f1a02993f746962e3f169304592db4a05b5d736fcfee7d065be5"
+  },
+  "reviewer": "Codex维护者原件复核",
+  "reviewer_version": "all36-maintainer-initial-20261201-r01",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L40",
+          "quote": "- **F6** 王凡说效果：「是的，优先级高的项目，把该项目的节点任务，让执行人知悉并且高优处理。」（`om_x100b622add7b7c90b0eb45c8fbf59a6`，17:07:07）"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L64",
+          "quote": "### 3.2 传播对象：该项目的节点任务 → 执行人待办"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L72",
+          "quote": "- 执行人同一时段收到两个项目的节点任务：A（所属项目优先级高）、B（所属项目优先级一般/低）。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01",
+        "C1-E02",
+        "C1-E03",
+        "C1-E04",
+        "C1-E05"
+      ],
+      "reason": "需求是项目优先级传播至节点执行人，非强设节点级规则",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L70",
+          "quote": "### 3.3 执行人同时收到 A/B 任务的场景（F7 原话还原）"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L72",
+          "quote": "- 执行人同一时段收到两个项目的节点任务：A（所属项目优先级高）、B（所属项目优先级一般/低）。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L106",
+          "quote": "| AC3 | 同一执行人待办中，A（高）与 B（非高）同时存在时，A 位于 B 之前或处于更高优先分组 | 用 A/B 两项目各分发一条任务构造样例复现 |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01",
+        "C2-E02",
+        "C2-E03",
+        "C2-E04",
+        "C2-E05",
+        "C2-E06"
+      ],
+      "reason": "同人同时收A高/B一般任务可识别并先处理高优",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L1",
+          "quote": "# ZK-019 项目优先级：执行人可感知的待办要求（需求确认稿）"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L116",
+          "quote": "- 把优先级做成必填字段，但只存文字、不产生任何排序/提示差异。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L127",
+          "quote": "| U3 | 变更优先级后，已分发的任务是否重排、是否重新提醒 | 决定 AC3 的判定时点（分发时 vs 变更后） |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01",
+        "C3-E02",
+        "C3-E03"
+      ],
+      "reason": "多种呈现可替代，冲突策略/动态重排等标未定",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L72",
+          "quote": "- 执行人同一时段收到两个项目的节点任务：A（所属项目优先级高）、B（所属项目优先级一般/低）。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L106",
+          "quote": "| AC3 | 同一执行人待办中，A（高）与 B（非高）同时存在时，A 位于 B 之前或处于更高优先分组 | 用 A/B 两项目各分发一条任务构造样例复现 |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L128",
+          "quote": "| U4 | 排序作用域：同一执行人的全局待办，还是单项目内；跨项目如何比较 | 决定 AC3 的判定域；若只在项目内排序，A/B 跨项目场景无法满足 N2 |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01",
+        "C4-E02"
+      ],
+      "reason": "A/B场景与成功/失败可观察，未声称实操通过",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": "source_facts原始引文对照原件核读；人工视觉摘要人名仅作检索线索，人员字形不清不据此扣分。business_validation pending; formal eligibility false。记录完整不等于程序完成语义判定。",
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "session_id": null,
+    "model": null,
+    "reasoning_effort": null,
+    "previous_review_access": "accessed",
+    "notes": "非盲维护者初评，知道历史结果与本轮输出摘要；不是独立双评一致性或业务专家验收。没有对参赛者重跑。评审开销不混入执行Token/时间。"
+  }
+}

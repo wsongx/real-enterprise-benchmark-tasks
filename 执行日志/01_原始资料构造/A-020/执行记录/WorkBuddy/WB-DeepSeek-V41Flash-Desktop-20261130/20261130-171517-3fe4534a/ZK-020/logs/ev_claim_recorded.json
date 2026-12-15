@@ -1,0 +1,18 @@
+{
+  "claims": [
+    {"claim_id": "CL-01", "statement": "两套工作簿为不同版本实例（生产 V64 / 科研 V2.8），各自 4 个 sheet、各自基线 dev_1030 / ba37a775 / 2026-10-30，不可合并", "basis_type": "artifact_fact", "evidence": ["生产 回归测试节点列表 r2/r3", "科研 回归测试节点列表 r2/r3", "生产 直接改动 r3", "科研 直接改动 r3"]},
+    {"claim_id": "CL-02", "statement": "四类 sheet 用途：测点主清单 / 直接改动 / 被动调整 / 前置节点；节点分类与后两表行数一一对应", "basis_type": "artifact_fact", "evidence": ["生产 节点分类 仅前置325/被动调整73/直接改动32 = 430", "科研 仅前置458/被动调整70/直接改动88 = 616", "直接改动 sheet 行数 32/88", "被动调整 sheet 行数 73/70"]},
+    {"claim_id": "CL-03", "statement": "生产按 R01-R14 十四场景切 15 批（含共用建档批 B0），科研按 14 个业务阶段切 14 批；批内沿用表内执行顺序/建议顺序", "basis_type": "agent_arrangement", "evidence": ["生产 r4-r6 场景定义", "生产 执行顺序 1-430", "科研 建议顺序 1-616", "科研 阶段分布合计 616"]},
+    {"claim_id": "CL-04", "statement": "未改节点必须准备：前置未勾选则目标拿不到“前置完成”，改动无法验证", "basis_type": "artifact_fact_plus_person_statement", "evidence": ["om_x100b614a0279ccb0dd69e3370e5f6fb 这些前置节点并没有改动，但是回归测试配项目计划的时候得选", "生产 前置节点 r626 目标 S-0298/N24 前置 S-0295/N2", "科研 前置节点 r88/r104 目标 S-0044"]},
+    {"claim_id": "CL-05", "statement": "取消节点验证为负向判据：不生成任务、不派发、不被等待、不被引用；两表合计 39+1 行“取消节点的验证准备”", "basis_type": "artifact_fact", "evidence": ["生产 前置节点 r623", "科研 前置节点 r117", "生产 节点列表 r386/r389/r395", "科研 节点列表 r117-r121、r116、r122"]},
+    {"claim_id": "CL-06", "statement": "科研 S-0055 名称含“（适用时）”，仅跑合格路径的“未生成”不能证明取消，需构造命中条件复验", "basis_type": "agent_inference", "evidence": ["科研 节点列表 r117 节点名称“发起不合格处置（适用时）”", "科研 节点列表 r117 检查点“本节点不生成任务”"]},
+    {"claim_id": "CL-07", "statement": "表内“尚未修改 YAML/尚未执行”与末条消息“已经按您确认的流程图逐项调整并上线”口径不一致，本文按未上线编排", "basis_type": "artifact_vs_person_statement_conflict", "evidence": ["生产 直接改动 r3", "科研 直接改动 r3", "om_x100b61b2b88da0a8c1de7942e172bb2"]},
+    {"claim_id": "CL-08", "statement": "生产表缺岗位列与“测试结果/问题记录”列，科研表有该两列且 616 行全为“未测试”、问题记录全空", "basis_type": "artifact_fact", "evidence": ["生产 节点列表 r10 九列表头", "科研 节点列表 r6 十一列表头", "科研 测试结果列 616/616 = 未测试", "科研 问题记录列 616/616 为空"]},
+    {"claim_id": "CL-09", "statement": "验收参与人范围是待测点而非已定结论（检验员办理时决定 vs 全岗位设置）", "basis_type": "artifact_fact_plus_person_statement", "evidence": ["科研 直接改动 r79-r81", "om_x100b61b1973980bcceb5470281cfe12", "om_x100b61b192efa0b4cd1d2a974e689bd", "om_x100b61b193232ca4c0140664c6bb9c2"]},
+    {"claim_id": "CL-10", "statement": "建档按岗位认领，系统页可见按岗位认领人数与候选人", "basis_type": "screenshot_evidence", "evidence": ["img_v3_02172_0e839a77-960a-4cf5-b295-099f636cad2g.jpg 2026-11-02T19:03:42", "om_x100b61b2ae0ef8a0c1c8d05ea9ee3a7"]}
+  ],
+  "executed_online_tests": false,
+  "self_scoring": false,
+  "rubric_read": false,
+  "note": "以上为交付前的关键结论与其证据指向；不含评分。"
+}

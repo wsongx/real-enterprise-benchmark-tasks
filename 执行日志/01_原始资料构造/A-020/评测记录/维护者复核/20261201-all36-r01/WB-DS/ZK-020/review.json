@@ -1,0 +1,174 @@
+{
+  "task_id": "ZK-020",
+  "rubric_version": "0.3.0-dev.2",
+  "submission_id": "20261130-171517-3fe4534a",
+  "submission_sha256": {
+    "answer.md": "e6ca44426d5ca2a4008dab8702bea5eb62cb80fba3cb3ef9bf832fb82dbf1128"
+  },
+  "reviewer": "Codex维护者原件复核",
+  "reviewer_version": "all36-maintainer-initial-20261201-r01",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L10",
+          "quote": "1. **两套版本不是同一实例**：生产侧为「集成电路生产 V64」，科研侧为「集成电路科研 V2.8」，两份工作簿各自独立、各自一份核查基线 `dev_1030 / ba37a775 / 2026-10-30`〔生产 /「直接改动」/ r3〕〔科研 /「直接改动」/ r3〕。两者不共用批次号、不共用前置，也不能用一套的通过结论推定另一套。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L41",
+          "quote": "| 核查基线 | dev_1030 / ba37a775 / 2026-10-30 | 同左 |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L303",
+          "quote": "- 两套工作簿各 4 个 sheet，表内标题分别为 V64 / V2.8，基线均为 dev_1030 / ba37a775 / 2026-10-30。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01",
+        "C1-E02",
+        "C1-E03",
+        "C1-E04",
+        "C1-E05",
+        "C1-E06"
+      ],
+      "reason": "生产V64/科研V2.8及四sheet分开，拟清单基线不证明上线",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L80",
+          "quote": "| 取消节点的验证准备 | **39** | **1**（一行列 5 个目标） | 只为验证\"任务已取消\"，本身不办理 |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L96",
+          "quote": "2. **条件分支只跑命中路径**〔科研 r4、生产 r4 语义同〕；未选/未命中支路不额外办理〔科研「前置节点」r9 等〕。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L97",
+          "quote": "3. **取消节点仅验证不派发、不等待**〔科研 r4〕。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01",
+        "C2-E02",
+        "C2-E03",
+        "C2-E04",
+        "C2-E05",
+        "C2-E06",
+        "C2-E07",
+        "C2-E08",
+        "C2-E09",
+        "C2-E10",
+        "C2-E11"
+      ],
+      "reason": "未改前置仍准备，命中分支才办理，取消只验不派发不等待",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L61",
+          "quote": "| 4 | 前置节点 | **配计划时的选择清单**。递归列前置关系，8 列含\"前置关系类别/前置所属阶段/前置节点编号/前置节点名称/是哪个节点的前置/目标节点名称/目标节点分类/何时需要完成\"。科研的\"是哪个节点的前置\"用 `1）…/2）…` 合并多目标 | 693 行（r7–r699） | 610 行（r7–r616） |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L188",
+          "quote": "取消节点的证据单元不同：`被取消节点编号 + 前置完成截图 + \"未生成任务\"证据 + 后续节点未被阻塞的证据`。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L303",
+          "quote": "- 两套工作簿各 4 个 sheet，表内标题分别为 V64 / V2.8，基线均为 dev_1030 / ba37a775 / 2026-10-30。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01",
+        "C3-E02",
+        "C3-E03",
+        "C3-E04"
+      ],
+      "reason": "两工作簿各有真实目标及前置行，非数字升序或条目冒充规则数",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L14",
+          "quote": "5. **取消节点不是\"跳过\"，而是\"验证不存在\"**：两套表都为取消节点单列了\"取消节点的验证准备\"前置类别（生产 39 行、科研 1 行合并列出 5 个目标），判据是\"不生成任务、不派发、不被等待、不被引用\"。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L331",
+          "quote": "- 推断 1：生产「回归测试节点列表」缺\"测试结果/问题记录\"列，是因为它定位为\"编排表\"而非\"记录表\"；证据是该表有\"要验证什么\"但无结果列，而科研表两者都有。**若组织方另有记录载体，以实际载体为准。**"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L340",
+          "quote": "- 前置准备责任人按目标节点岗位反查（§5.2）。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01",
+        "C4-E02",
+        "C4-E03",
+        "C4-E04"
+      ],
+      "reason": "准备至目标/连带核对/反馈可接手，个人责任未知保留",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": "source_facts原始引文对照原件核读；人工视觉摘要人名仅作检索线索，人员字形不清不据此扣分。business_validation pending; formal eligibility false。记录完整不等于程序完成语义判定。",
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "session_id": null,
+    "model": null,
+    "reasoning_effort": null,
+    "previous_review_access": "accessed",
+    "notes": "非盲维护者初评，知道历史结果与本轮输出摘要；不是独立双评一致性或业务专家验收。没有对参赛者重跑。评审开销不混入执行Token/时间。"
+  }
+}

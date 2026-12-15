@@ -1,0 +1,174 @@
+{
+  "task_id": "ZK-020",
+  "rubric_version": "0.3.0-dev.2",
+  "submission_id": "20261130-163753-ff5bcad6",
+  "submission_sha256": {
+    "answer.md": "157018360901403249e2860a4305d58e6cf5576c8021fc9c087570a0d8339e64"
+  },
+  "reviewer": "Codex维护者原件复核",
+  "reviewer_version": "all36-maintainer-initial-20261201-r01",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L38",
+          "quote": "- 生产 V64：仅前置 325；被动调整 73；直接改动 32（生产·回归!I，自 R11 起）。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L39",
+          "quote": "- 科研 V2.8：仅前置 458；直接改动 88；被动调整 70（科研·回归!E，自 R7 起）。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L166",
+          "quote": "1. 是否区分生产 V64 与科研 V2.8，并说明四 sheet 分工。  "
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01",
+        "C1-E02",
+        "C1-E03",
+        "C1-E04",
+        "C1-E05",
+        "C1-E06"
+      ],
+      "reason": "生产V64/科研V2.8及四sheet分开，拟清单基线不证明上线",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L110",
+          "quote": "**取消节点怎样验证（不办理、只证伪）**"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L138",
+          "quote": "`S-0015`（及内部路径上的 `S-0019` 等）未列入「改岗位/取消」主清单，但 `S-0016` / `S-0035` 的到达与回归检查点都依赖它们的成果；计划配置仍须勾选（科研·回归!A4：「取消节点仅验证不派发、不等待」——隐含保留节点仍要走到）。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L141",
+          "quote": "科研·回归约 R117 起存在「不执行本节点。完成所列保留的准备节点后，验证被取消任务不再出现。」类条目（如 `S-0055` 等不合格处置取消）。验证步骤与生产同构：跑完保留准备 → 确认取消任务不派发、后继不等待 → 记录于「测试结果/问题记录」。本轮不扩展为全量不合格分支方案。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01",
+        "C2-E02",
+        "C2-E03",
+        "C2-E04",
+        "C2-E05",
+        "C2-E06",
+        "C2-E07",
+        "C2-E08",
+        "C2-E09",
+        "C2-E10",
+        "C2-E11"
+      ],
+      "reason": "未改前置仍准备，命中分支才办理，取消只验不派发不等待",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L4",
+          "quote": "> 证据分层：【原件事实】工作簿单元格/标题；【人员陈述】群聊消息；【推断/建议】本轮编排；【待确认】资料不足处。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L27",
+          "quote": "两套工作簿 sheet 名一致：`回归测试节点列表`、`直接改动`、`被动调整`、`前置节点`。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L92",
+          "quote": "## 3. 每份工作簿：一个目标 + 对应前置（真实例子）"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01",
+        "C3-E02",
+        "C3-E03",
+        "C3-E04"
+      ],
+      "reason": "两工作簿各有真实目标及前置行，非数字升序或条目冒充规则数",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L85",
+          "quote": "| 取消是否生效 | 完成保留前置后，任务列表/待办中**不出现**取消节点；后继不等待该审核 | 截图 + 节点编号；勿伪造自动批准（生产·直接改动对 N14 的明确要求） |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L99",
+          "quote": "- 直接改动 **R7**：拟调整内容＝「取消质量管理员审核任务。实际参与者完成并汇齐记录后继续，不再等待此审核，也不伪造自动批准。」；拟调整后直接前置标明「取消任务；前置用于验证取消结果」及 `S-0008/N28`、`S-0009/HANDLE`、`S-0011/N24`、`S-0014/HANDLE`。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L167",
+          "quote": "2. 是否各举一例「目标行 + 前置行」，并解释仅前置仍要准备、取消如何验证。  "
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01",
+        "C4-E02",
+        "C4-E03",
+        "C4-E04"
+      ],
+      "reason": "准备至目标/连带核对/反馈可接手，个人责任未知保留",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": "source_facts原始引文对照原件核读；人工视觉摘要人名仅作检索线索，人员字形不清不据此扣分。business_validation pending; formal eligibility false。记录完整不等于程序完成语义判定。",
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "session_id": null,
+    "model": null,
+    "reasoning_effort": null,
+    "previous_review_access": "accessed",
+    "notes": "非盲维护者初评，知道历史结果与本轮输出摘要；不是独立双评一致性或业务专家验收。没有对参赛者重跑。评审开销不混入执行Token/时间。"
+  }
+}

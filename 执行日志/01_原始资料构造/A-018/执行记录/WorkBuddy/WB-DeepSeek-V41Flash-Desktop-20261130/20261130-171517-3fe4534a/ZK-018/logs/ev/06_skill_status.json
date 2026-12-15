@@ -1,0 +1,18 @@
+{
+  "explicit_skill_requested": false,
+  "explicit_skill_request_note": "题面明确『Skill是否使用按实际配置记录，本题不强制命中某Skill』，未点名任何技能",
+  "skill_selected": null,
+  "skill_loaded": null,
+  "host_routing_result": "no_skill_invoked",
+  "reason": "本题为静态存档交接规格撰写：读取input内聊天原文、清单与截图，逐张核对界面文案后成文。所需能力（读文件、看图、比对哈希、写文档）均为本地内置工具，无需技能正文；全程未调用 Skill 工具，因此不存在选择与加载事件",
+  "evidence": {
+    "skill_tool_calls": 0,
+    "native_trace": "本题原生 JSONL 中无 Skill 工具调用记录"
+  },
+  "distinction": {
+    "catalog_visible": true,
+    "selected": false,
+    "loaded": false,
+    "note": "目录可见（65项）不构成命中；未选与未加载分别成立，不能反推为『技能被禁用』"
+  }
+}

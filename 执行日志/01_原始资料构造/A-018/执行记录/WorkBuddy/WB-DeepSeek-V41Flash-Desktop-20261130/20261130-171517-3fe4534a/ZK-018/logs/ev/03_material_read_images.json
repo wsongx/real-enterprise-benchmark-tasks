@@ -1,0 +1,55 @@
+{
+  "path": "D:/project/benchmark测试/执行/WorkBuddy/WB-DeepSeek-V41Flash-Desktop-20261130/20261130-171517-3fe4534a/ZK-018/input/materials/",
+  "purpose": "群聊原文与截图证据：定位人员池/岗位/步骤执行人相关事实",
+  "read_result": "ok",
+  "texts_read": [
+    {"file": "chat.md", "sha256": "38fe2d8f947da9273aaa805c70414b064a555f7c9c1e6a616807028eff84c261", "bytes": 17785, "scope": "全文"},
+    {"file": "messages.json", "sha256": "21d451638c7f6d073a82bda87259234fe0e735d051ffa57241596078a1e0bd9d", "bytes": 102047, "scope": "57条消息结构+全部消息ID/发送者/时间/正文索引"},
+    {"file": "存档说明.md", "sha256": "0d5fa2fa5efb619c94e8d22b810dcea7458a0c86a3927257c72c73a0793c215f", "bytes": 1307, "scope": "全文"}
+  ],
+  "images_read": {
+    "count_attempted": 18,
+    "count_distinct_rendered": 16,
+    "files": [
+      "img_v3_0217c_8352d725-50b3-485c-b6ee-50f06624b32g.jpg",
+      "img_v3_0217c_60732f38-dbfc-43d4-bd02-5358d1b149dg.jpg",
+      "img_v3_0217c_481b5af2-78be-4652-b219-f3d4cf504ebg.jpg",
+      "img_v3_0217c_a788eae2-844a-4b71-a1e6-2cf6266f376g.jpg",
+      "img_v3_0217c_8faf7e58-732c-4f1d-954b-d45f5e08e2cg.png",
+      "img_v3_0217g_ec43f3c9-e2a2-4cd0-bc84-9573ad33a8dg.jpg",
+      "img_v3_0217g_f4136b6a-5399-4213-9137-7eedf1f3cb1g.jpg",
+      "img_v3_0217g_c726d39e-19e0-4fb8-9567-8324d67d204g.jpg",
+      "img_v3_0217g_017c4660-1abd-49ee-9760-f35e7812aa2g.jpg",
+      "img_v3_0217g_8b5bfc6f-1e97-4e3e-899d-1b4e774599cg.jpg",
+      "img_v3_0217g_b5d27f1f-aa47-4f77-823f-95805a2a306g.jpg",
+      "img_v3_0217h_52f5b5b2-b968-4712-8160-bbf04818829g.jpg",
+      "img_v3_0217g_2759b3cc-1457-4187-998c-31e154b2507g.jpg",
+      "img_v3_0217g_2ea33ef5-8737-4127-b292-a44027075beg.jpg",
+      "img_v3_0217g_abde09fc-46af-4886-a568-cff5b326108g.jpg",
+      "img_v3_0217g_7b7b29b0-5ad9-4dfa-965b-38d1f2bbcdbg.jpg"
+    ],
+    "not_read": {
+      "count": 9,
+      "files": [
+        "img_v3_0217c_c114bc1e-c69a-48c6-9e71-8487d00ef57g.jpg",
+        "img_v3_0217c_0ab84168-6233-4751-b4b3-29086cee49fg.jpg",
+        "img_v3_0217c_8d05f5d5-d9c6-4359-a831-21dc15b2585g.jpg",
+        "img_v3_0217c_4a2296b2-88f9-43c1-9540-5bc9c3e99cfg.jpg",
+        "img_v3_0217c_c5e0621f-65dc-4d69-bfca-e9b92dbfa7eg.jpg",
+        "img_v3_0217c_a56d120d-a2c0-4d89-84b4-105f25f24f5g.jpg",
+        "img_v3_0217c_ae16dcb3-ef7b-4ca0-b87f-4d67deeba70g.jpg",
+        "img_v3_0217c_45eb1f7e-d58d-4231-b261-9623b6ddbc5g.jpg",
+        "img_v3_0217g_92b5518c-39ea-4f59-8983-5d8eedf8fe3g.jpg"
+      ],
+      "reason": "分属两条相邻但不同的问题线（节点删除/分支保护、项目打印为空）与同一批截图的重复帧；answer.md 对这两条线只引用消息文字，未据其截图作事实主张，故未逐张核读"
+    }
+  },
+  "hash_comparison_note": {
+    "finding": "img_v3_0217c_edcdf6e3-9000-4bd1-bc8c-460808ca1d2g.png 与 img_v3_0217c_8faf7e58-732c-4f1d-954b-d45f5e08e2cg.png 字节完全相同（sha256 ae71e822060a90081c03062b58127fc272d9b30e954b46f51e6d490393743d2e），即刘旭潮 17:00:35 转发的是黄亚慧 16:17:53 那张带姓名列的表",
+    "basis": "sha256 实测比对，非视觉判断"
+  },
+  "tool_limit_note": {
+    "finding": "img_v3_0217h_7ce35969-9392-434f-8273-82b8593c3c9g.jpg 三次调用视觉工具均返回『identical image included elsewhere』，无法单独渲染核验；该文件 sha256 为 9ef894b6d0d0d8e7670c18e22260aca9a01fa6901963393fbd1987977b60c8b0，与 8b5bfc6f 不同字节但视觉高度一致",
+    "handling": "answer.md 仅按刘旭潮文字陈述记录该条，未据该图主张『复制项目后可提交』已获界面证据"
+  }
+}

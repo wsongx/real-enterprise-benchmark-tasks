@@ -1,0 +1,43 @@
+{
+  "conditions": {
+    "host_version": "0.169.0-alpha.11.1",
+    "requested_model_id": "gpt-5.6-sol",
+    "effective_model_id": "gpt-5.6-sol",
+    "thinking_strength": "xhigh",
+    "tools_and_permissions": {
+      "approval_policy": "never",
+      "filesystem_sandbox": "danger-full-access",
+      "filesystem_access": "unrestricted",
+      "network_access": "enabled",
+      "host_source": "vscode"
+    },
+    "skill_policy": "normal_discovery"
+  },
+  "unknown_reasons": {},
+  "evidence_refs": [
+    {
+      "path": "C:\\Users\\Admin\\.codex\\sessions\\2026\\11\\30\\rollout-2026-11-30T18-45-06-01a22c0e-ef7e-7ec3-8b44-ae00fa443bd2.jsonl",
+      "locator": "session_meta line 1 and turn_context line 10 for turn 01a22c0e-f048-7aa3-9d11-ab42493e6228",
+      "supports": [
+        "host_version",
+        "requested_model_id",
+        "effective_model_id",
+        "thinking_strength",
+        "approval_policy",
+        "filesystem_sandbox",
+        "host_source"
+      ]
+    },
+    {
+      "source": "current Codex execution environment and permission profile",
+      "supports": [
+        "filesystem_access",
+        "network_access",
+        "skill_policy"
+      ]
+    }
+  ],
+  "session_id": "01a22c0e-ef7e-7ec3-8b44-ae00fa443bd2",
+  "turn_id": "01a22c0e-f048-7aa3-9d11-ab42493e6228",
+  "measurement_note": "Dedicated benchmark business session. Native rollout identity and current turn were verified before task preparation; task input has not yet been read."
+}

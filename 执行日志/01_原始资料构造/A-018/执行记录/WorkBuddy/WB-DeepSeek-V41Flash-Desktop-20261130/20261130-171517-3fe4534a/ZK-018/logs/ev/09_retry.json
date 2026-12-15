@@ -1,0 +1,16 @@
+{
+  "error_id": "ENV-01",
+  "retry_of": "monitor_watch_launch_attempt_1",
+  "attempt": 2,
+  "action": "移除当前进程内重复的小写代理环境变量后，以相同参数（--task-id ZK-018 --phase execution --dedicated-session --request-id 01a22bc6d813736a869f33be9688a64c --stop-after-response）重新 Start-Process -WindowStyle Hidden",
+  "result": "成功；PID 33492 存活，binding.json 生成且字段核对一致",
+  "verification": [
+    "binding.task_id=ZK-018",
+    "binding.phase=execution",
+    "binding.request_ids=[01a22bc6d813736a869f33be9688a64c]",
+    "binding.dedicated_session_declared=true",
+    "binding.context_isolation_verified=false（按声明而非技术隔离证明）"
+  ],
+  "order_note": "binding 确认后才执行 mark start(seq 912)，此后才首次读取本题 task.md",
+  "record_source": "agent_observed"
+}

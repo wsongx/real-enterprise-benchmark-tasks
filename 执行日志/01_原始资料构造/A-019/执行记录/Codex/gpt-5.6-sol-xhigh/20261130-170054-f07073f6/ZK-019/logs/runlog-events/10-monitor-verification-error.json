@@ -1,0 +1,8 @@
+{
+  "operation": "pre-start monitor binding verification",
+  "observed_stage": "before TASK_START and before any ZK-019 task input read",
+  "error": "Initial verifier expected stop_after_response to be serialized in binding.json, but this monitor version does not store that launch flag in binding.json.",
+  "impact": "No business input had been read; monitor process remained running and the binding itself was intact. TASK_START was not marked until recovery verification succeeded.",
+  "output_modified": false,
+  "recovery_ref": "subsequent process command-line verification plus binding session/request checks"
+}

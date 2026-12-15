@@ -1,0 +1,50 @@
+{
+  "execution": {
+    "elapsed_seconds": {
+      "value": 286.063,
+      "source": {"path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\run.log", "locator": "OUTPUT_SUBMITTED seq 3082; start_seq 2988"},
+      "scope": "first task input operation after TASK_START through frozen output submit",
+      "missing_reason": null
+    },
+    "input_tokens": {
+      "value": null,
+      "source": {"path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\ZK-019\\logs\\native-execution", "locator": "final NATIVE_USAGE_SUMMARY pending"},
+      "scope": "dedicated bound turn including setup, logs and final reply",
+      "missing_reason": "The bound turn is still active; final reply, task_complete and terminal usage have not yet been written, so provisional per-response records are not reported as final totals."
+    },
+    "output_tokens": {
+      "value": null,
+      "source": {"path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\ZK-019\\logs\\native-execution", "locator": "final NATIVE_USAGE_SUMMARY pending"},
+      "scope": "dedicated bound turn including setup, logs and final reply",
+      "missing_reason": "Terminal usage cannot exist until this turn's final reply is persisted."
+    },
+    "cached_input_tokens": {
+      "value": null,
+      "source": {"path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\ZK-019\\logs\\native-execution", "locator": "final NATIVE_USAGE_SUMMARY pending"},
+      "scope": "cached input subset of bound-turn input",
+      "missing_reason": "Terminal usage cannot exist until this turn's final reply is persisted."
+    },
+    "measurement_note": "Elapsed time ends at output freeze; native Token scope begins earlier with monitor/config preparation and ends after the final reply, so time and Token scopes differ."
+  },
+  "evaluation": {
+    "elapsed_seconds": {"value": null, "source": null, "scope": "task_evaluation", "missing_reason": "No evaluation performed in this execution session."},
+    "input_tokens": {"value": null, "source": null, "scope": "task_evaluation", "missing_reason": "No evaluation performed in this execution session."},
+    "output_tokens": {"value": null, "source": null, "scope": "task_evaluation", "missing_reason": "No evaluation performed in this execution session."}
+  },
+  "skill_stats": {
+    "catalog_visible": 12,
+    "selected": 0,
+    "loaded": 0,
+    "skill_tool_calls": 0,
+    "skill_failures": 0,
+    "policy": "normal_discovery"
+  },
+  "platform_tool_calls": {
+    "value": null,
+    "missing_reason": "Bound turn is still active; final native call inventory will be saved by auto-stop."
+  },
+  "retries": {
+    "setup_monitor_verification": 1,
+    "business_execution": 0
+  }
+}

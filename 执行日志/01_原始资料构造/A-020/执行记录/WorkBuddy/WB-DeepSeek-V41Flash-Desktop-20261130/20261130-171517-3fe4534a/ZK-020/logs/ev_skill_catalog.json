@@ -1,0 +1,15 @@
+{
+  "observed_at_stage": "任务开始后、首次读取 input 之前（同一会话）",
+  "catalog_visibility": "宿主在会话启动时注入技能清单，本会话未主动遍历磁盘目录",
+  "groups": [
+    {"scope": "user_level: C:\\Users\\Admin\\.workbuddypro\\skills", "count": 7, "names": ["competitive-situation-assessment", "workbuddy-book-to-skill", "workbuddy-ceo-commitments", "workbuddy-meeting-followup", "workbuddy-work-memory", "workflow-data-package-update", "ym-computer-use"]},
+    {"scope": "builtin: workbuddy-builtin", "count": null, "names_note": "含 library、workbuddy-sheetagent、workbuddy-docx、workbuddy-pptx、tencent-xmind、workbuddy-pdf、workbuddy-office-routing 等；数量按宿主注入清单可见，未逐项计数"},
+    {"scope": "plugin_cache: feishu connector skills", "count": null, "names_note": "lark-doc、lark-sheets、lark-base、lark-im、lark-calendar 等飞书系列；本会话未使用"},
+    {"scope": "plugin_cache: find-skills", "count": 1, "names": ["find-skills"]}
+  ],
+  "versions_and_package_hashes": null,
+  "missing_reason": "宿主技能清单只暴露名称与 description 摘要，未暴露每项版本号与包哈希；本会话未读取技能目录文件，故不填具体版本。",
+  "enablement_scope_verified": false,
+  "enablement_note": "清单可见不等于当时可加载；本会话未触发任何技能加载，故未进一步验证启用范围。",
+  "resolver_errors": []
+}

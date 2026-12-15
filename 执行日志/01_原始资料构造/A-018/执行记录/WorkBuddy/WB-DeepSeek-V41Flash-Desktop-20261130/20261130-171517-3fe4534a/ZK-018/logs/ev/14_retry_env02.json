@@ -1,0 +1,19 @@
+{
+  "error_id": "ENV-02",
+  "retry_of": "monitor_watch_attempt_1_pid33492",
+  "attempt": 2,
+  "launch_mechanism": "宿主后台任务（Bash run_in_background），非 Start-Process",
+  "out_dir": "D:/project/benchmark测试/执行/WorkBuddy/WB-DeepSeek-V41Flash-Desktop-20261130/20261130-171517-3fe4534a/ZK-018/logs/native-execution-resume",
+  "result": "启动成功；binding.json 已生成且与尝试1绑定一致；native.session.jsonl 首次快照 1054062 字节（覆盖会话全文），进程在启动后 17 秒仍为 running",
+  "verification": [
+    "binding.task_id=ZK-018、phase=execution、request_ids=[01a22bc6d813736a869f33be9688a64c]、dedicated_session_declared=true",
+    "后台任务状态 running，stdout 出现 'Monitoring explicit session' 一行"
+  ],
+  "duplication_warning": {
+    "what": "恢复实例从会话文件起始处重新解析，会再次发出该前缀的 NATIVE_EVENT / TOOL_RESULT / MODEL_USAGE 事件，与尝试1已发出的同源事件重复",
+    "how_to_aggregate": "按原生 record_id / conversation_request_id 去重，只用一份快照汇总；恢复实例的快照是尝试1的超集，取它即可",
+    "do_not": "不得把两份快照的 MODEL_USAGE 相加，也不得把重复事件计为额外工具调用"
+  },
+  "auto_stop": "仍启用 --stop-after-response：待本次最终回复（含 usage）落盘后自动停止并写 monitor_summary.json；执行端未手动 stop",
+  "record_source": "agent_observed"
+}

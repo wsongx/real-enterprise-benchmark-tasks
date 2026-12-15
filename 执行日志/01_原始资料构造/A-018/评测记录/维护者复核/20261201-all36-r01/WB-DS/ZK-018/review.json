@@ -1,0 +1,173 @@
+{
+  "task_id": "ZK-018",
+  "rubric_version": "0.3.0-dev.2",
+  "submission_id": "20261130-171517-3fe4534a",
+  "submission_sha256": {
+    "answer.md": "43e72261afcafe1e6f93a6ba4c5a5eb841811c31f25ea58a2ce4915eead18203"
+  },
+  "reviewer": "Codex维护者原件复核",
+  "reviewer_version": "all36-maintainer-initial-20261201-r01",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L51",
+          "quote": "【原件】我按截图逐条点数 14 项构成：**批准本批放行（副总经理）6 项、办理本批承运发运并记录运单 6 项、发起用户反馈质量问题处理流程（提供失效样品）1 项、移交客退品 1 项**。这与刘旭潮次日的归纳完全一致（`om_x100b609e9050c8a4de61a9d0519cd5a`：\"副总经理审批：6 项／承运发运：6 项／发起质量问题、移交客退品：各 1 项\"）。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L119",
+          "quote": "【原件】对比 14 项与 12 项两份清单：14 项含\"发起用户反馈质量问题处理流程，提供失效样品\"与\"移交客退品\"各 1 条；12 项清单里只剩\"批准本批放行（副总经理）\"与\"办理本批承运发运并记录运单\"两类，各 6 条，上述两条已消失。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L209",
+          "quote": "**结论**：截至存档末条，14→12→8 的消项只发生在能手动指定到人的步骤上；**\"批准本批放行（副总经理）\"与\"办理本批承运发运并记录运单\"两类（各 6 项）始终未消**，指向岗位映射未补齐，而不是人员池人数不足。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01",
+        "C1-E02",
+        "C1-E03",
+        "C1-E04",
+        "C1-E05",
+        "C1-E06",
+        "C1-E07"
+      ],
+      "reason": "人员池与步骤指派不同，14项构成及后台转述性质保留",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L144",
+          "quote": "3. **用名称搜索定位缺人步骤**，不必在长列表里翻。【陈述依据】刘旭潮 11-16 15:41:32\"可以直接按名称搜索的\"；11-17 17:03:22\"用名称搜索这些步骤，然后找到缺人的步骤，指定人员\"。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L170",
+          "quote": "| 给具体步骤指定执行人 | P2 人员与工期 → 步骤卡片\"任务指派人\"下拉 | `img_v3_0217g_f4136b6a-...jpg` |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L267",
+          "quote": "2. **要动的是\"人员与工期\"里那张步骤卡片的\"任务指派人\"**，前提是先把范围节点 ▶ 展开、再用名称搜到那一步（`img_v3_0217h_52f5b5b2-...jpg`）。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01",
+        "C2-E02",
+        "C2-E03",
+        "C2-E04",
+        "C2-E05",
+        "C2-E06",
+        "C2-E07"
+      ],
+      "reason": "在人员与工期展开/搜索具体步骤，岗位映射不凭姓名猜",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L124",
+          "quote": "【说明】因此这条只能记为**人员陈述**，不能当作\"复制项目后可提交\"的已验证结论。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L206",
+          "quote": "| 10 | \"复制项目＋名称搜索＋指定人员可提交\" | 11-17 17:03 | `om_x100b60f5cb6800a4c305e38cd376c1a` | 陈述，未验证 |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L257",
+          "quote": "| Q4 | \"复制项目＋名称搜索＋指定人员\"是否已在原项目验证可提交？ | 目前仅为陈述，附图未见提交结果 | `om_x100b60f5cb6800a4c305e38cd376c1a` |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01",
+        "C3-E02",
+        "C3-E03",
+        "C3-E04",
+        "C3-E05",
+        "C3-E06"
+      ],
+      "reason": "14/12/8尝试与复制项目人员声称可提交分开，原项目回执未知",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L1",
+          "quote": "# 人员配置指引：岗位匹配、人员池与步骤执行人的区别及指定方法"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L124",
+          "quote": "【说明】因此这条只能记为**人员陈述**，不能当作\"复制项目后可提交\"的已验证结论。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L148",
+          "quote": "   - 仍是\"执行人员池内没有可认领此任务的账号\" → 转第 7 步，走岗位映射；"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01",
+        "C4-E02",
+        "C4-E03",
+        "C4-E04"
+      ],
+      "reason": "交接含项目/步骤/岗位/人及提交回执，不假称已配置",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": "source_facts原始引文对照原件核读；人工视觉摘要人名仅作检索线索，人员字形不清不据此扣分。business_validation pending; formal eligibility false。记录完整不等于程序完成语义判定。",
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "session_id": null,
+    "model": null,
+    "reasoning_effort": null,
+    "previous_review_access": "accessed",
+    "notes": "非盲维护者初评，知道历史结果与本轮输出摘要；不是独立双评一致性或业务专家验收。没有对参赛者重跑。评审开销不混入执行Token/时间。"
+  }
+}

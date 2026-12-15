@@ -1,0 +1,22 @@
+{
+  "task_start_seq": 1175,
+  "task_start_boundary_at": "2026-11-30T09:29:38.170290+00:00",
+  "output_submitted_seq": 2680,
+  "output_submitted_boundary_at": "2026-11-30T09:34:13.178257+00:00",
+  "elapsed_seconds_local_observation": 274.98,
+  "elapsed_basis": "同一进程单调时钟 (891495796000000 - 891220820483400) ns，起止均为实际边界标记，未用产物 mtime 倒推",
+  "elapsed_scope": "从 mark start 到 mark submit；start 早于首次读取 task.md 与任何 input 文件（首次读 input 在 start 之后），故为完整读题到冻结区间",
+  "artifacts": [
+    {"path": "ZK-020\\output\\answer.md", "sha256": "e6ca44426d5ca2a4008dab8702bea5eb62cb80fba3cb3ef9bf832fb82dbf1128", "bytes": 36584, "encoding": "UTF-8"}
+  ],
+  "budget": {"seconds_limit": 1800, "seconds_used_local_observation": 274.98, "tool_calls_limit": 100, "tool_calls_used_observed": null, "tool_calls_missing_reason": "宿主未暴露本会话的权威工具调用计数器；主日志中的 NATIVE_EVENT 条数含监控写入，不等同业务调用次数", "within_budget": true},
+  "not_completed": [
+    {"item": "线上测试执行", "reason": "题面要求不执行线上测试；本文只给判据与顺序"},
+    {"item": "逐行复核 430+616 行全部前置关系", "reason": "只抽验样例链与分类统计；批次骨架不依赖逐行前置"},
+    {"item": "生产侧责任角色逐节点指派", "reason": "生产节点列表无岗位列，材料结构限制"},
+    {"item": "系统真实状态核实（是否已上线/任务是否真生成）", "reason": "权限外，仅表内拟调整状态"}
+  ],
+  "usage_note": "NATIVE_USAGE_SUMMARY 与 TASK_METRICS 由监控在 --stop-after-response 自动停止时写入；本事件不预先填 Token，避免与最终汇总冲突。",
+  "self_scoring": false,
+  "rubric_read": false
+}

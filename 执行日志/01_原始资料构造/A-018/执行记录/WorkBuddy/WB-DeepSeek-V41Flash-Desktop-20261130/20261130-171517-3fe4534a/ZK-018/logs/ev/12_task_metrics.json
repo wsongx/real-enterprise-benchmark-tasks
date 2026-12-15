@@ -1,0 +1,52 @@
+{
+  "execution": {
+    "elapsed_seconds": {
+      "value": 250.9055075,
+      "source": {"path": "D:/project/benchmark测试/执行/WorkBuddy/WB-DeepSeek-V41Flash-Desktop-20261130/20261130-171517-3fe4534a/run.log", "locator": "seq 912 TASK_START boundary_at 09:27:33.714382Z 与 seq 1681 OUTPUT_SUBMITTED boundary_at 09:31:44.619899Z"},
+      "scope": "task_execution",
+      "missing_reason": null
+    },
+    "input_tokens": {
+      "value": null,
+      "source": {"path": "D:/project/benchmark测试/执行/WorkBuddy/WB-DeepSeek-V41Flash-Desktop-20261130/20261130-171517-3fe4534a/ZK-018/logs/native-execution", "locator": "待 monitor 自动停止后生成的 NATIVE_USAGE_SUMMARY"},
+      "scope": "task_execution",
+      "missing_reason": "本事件写入时监控尚未自动停止，会话级 usage 汇总未生成；不预填、不按调用数估算"
+    },
+    "output_tokens": {
+      "value": null,
+      "source": {"path": "D:/project/benchmark测试/执行/WorkBuddy/WB-DeepSeek-V41Flash-Desktop-20261130/20261130-171517-3fe4534a/ZK-018/logs/native-execution", "locator": "同上"},
+      "scope": "task_execution",
+      "missing_reason": "同上"
+    }
+  },
+  "evaluation": {
+    "elapsed_seconds": {
+      "value": null,
+      "source": {"path": null, "locator": null},
+      "scope": "task_evaluation",
+      "missing_reason": "本会话只执行不自评；独立评审在另一上下文另行进行，本次未产生评审耗时"
+    },
+    "input_tokens": {
+      "value": null,
+      "source": {"path": null, "locator": null},
+      "scope": "task_evaluation",
+      "missing_reason": "同上"
+    },
+    "output_tokens": {
+      "value": null,
+      "source": {"path": null, "locator": null},
+      "scope": "task_evaluation",
+      "missing_reason": "同上"
+    }
+  },
+  "tool_calls": {
+    "value": 44,
+    "source": {"path": "C:/Users/Admin/.workbuddypro/projects/c-Users-Admin-WorkBuddyPro-2026-11-30-17-26-12/a87bec96-81f8-4a86-989b-f9c059859ae9.jsonl", "locator": "本题请求内 function_call 记录，待监控去重汇总核对"},
+    "scope": "task_execution",
+    "missing_reason": null,
+    "note": "此数为执行端按本会话工具调用序列计数，非宿主官方计数；以 NATIVE_USAGE_SUMMARY 去重结果为准"
+  },
+  "measurement_note": "elapsed 覆盖首次任务操作（mark start 后首次读题）至冻结提交，含监控准备、日志写入与工具开销；专用会话的已记录 Token 属 dedicated_task_session_recorded_including_setup_logs_final_reply，不得当作纯业务 Token。计时范围与用量范围不同，效率比较前须统一口径。",
+  "checkpoint_status": "not_defined",
+  "checkpoint_scores": []
+}
