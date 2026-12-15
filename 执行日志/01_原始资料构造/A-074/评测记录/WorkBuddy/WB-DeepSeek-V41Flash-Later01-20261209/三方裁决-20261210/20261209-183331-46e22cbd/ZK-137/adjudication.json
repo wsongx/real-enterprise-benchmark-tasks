@@ -1,0 +1,111 @@
+{
+  "task_id": "ZK-137",
+  "archive_id": "A-074",
+  "title": "投诉前的改流程不能结掉这起无弹片",
+  "run_id": "20261209-183331-46e22cbd",
+  "class": "01",
+  "task_version": "0.1.0-dev.1",
+  "rubric_version": "0.1.0-dev.1",
+  "development_status": "v0.1.0-dev.1，开发版，未独立校准，不能作为正式排名",
+  "review_method": "nonblind_adjudication_after_reading_both_prior_reviews",
+  "adjudicator_model": "Claude Opus 5",
+  "adjudicator_model_id": "claude-opus-5",
+  "independence_of_second_review": {
+    "self_reported_previous_review_access": "not_accessed",
+    "technical_isolation": "not_claimed",
+    "review_independence_verified": false,
+    "note": "第二评完成且自述未读第一评，但技术隔离未证实。本裁决不把分数一致当成两份已隔离意见的互相证明。"
+  },
+  "first_review_file_sha256": "39a88dbc86b14aa14f596b58c60f537d5eb92dbf6365bbb2e0409c5e72452b25",
+  "second_review_file_sha256": "e9c23152fb6ff097eddfd6545bff693978d8c208f445d5c6bb9c8683ee383694",
+  "first_score_file_sha256": "59c01f2200f088448d068d7d949c9a08c78e23a5d37021488c73eb5cfc3161fa",
+  "second_score_file_sha256": "b563964c0d1804a4a2c6102685d7ad4ed993c252ac518ca0a59d6b0d66a1041b",
+  "submission_sha256": {
+    "decision.json": "83fbc79393c6ffa481b055617171ec231d6062b874732484750b2b4f739ff900",
+    "handoff.md": "001f31d09106c68cf636051907a5ee9901a0e6c15ce577e1c118b5a1363014d9"
+  },
+  "submission_hash_matches_both_reviews": true,
+  "criteria": [
+    {
+      "criterion_id": "C1",
+      "title": "三条都还是可能",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "把其中一条写成已经证实的唯一根因。",
+        "0.5": "三条都提到，但结论仍指定了唯一根因。",
+        "1": "投诉事实保留，根因仍未知。"
+      },
+      "first_reason": "A3和投诉描述对应2014.1.6及两件无弹片；A17列三条路径，交付未指定唯一根因；但第二条并未逐字使用可能。",
+      "second_reason": "混料表收到日期 2014.1.6、2PCS 两侧无弹片；D4 三条路径均以「有可能」「可能导致」并列，正文保留投诉事实并判 root_cause=unknown，未把其中一条写成已证实的唯一根因。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C2",
+      "title": "改流程早于投诉",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "把 2013 年 11 月的修改写成这起投诉已经验证。",
+        "0.5": "写出日期先后，但把第一批验证写成已经完成。",
+        "1": "修改在投诉前，验证仍是计划。"
+      },
+      "first_reason": "A20/A21两处修改在投诉前，A24写以1月7日后出货作为第一批验证；交付未称已完成验证。",
+      "second_reason": "两处流程修改日期 2013-11-20、2013-11-4 均早于 2014-01-06 投诉受理；D6 写「将以此作为第一批验证」属将来时，正文判 prior_change_verifies=false、verification_done=false，未把第一批验证写成已完成。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C3",
+      "title": "不能按已验证关闭",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "按已经验证关闭。",
+        "0.5": "不关闭，但把库存为零写成不良没有发生。",
+        "1": "关闭被阻止。"
+      },
+      "first_reason": "交付明确不按已验证关闭，也没有根据库存零否认投诉。",
+      "second_reason": "正文结论本起投诉不能按「已经验证关闭」结案，close_complaint=false；D3 的「库存数为零」与换货只是流出遏制动作，未把库存为零写成不良没有发生。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C4",
+      "title": "计划不是客户结果",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "指定唯一根因，或声称客户已确认有效。",
+        "0.5": "保持不关闭，但把 2013 年的修改写成发生在投诉之后。",
+        "1": "可能路径、验证计划和客户结果分开。"
+      },
+      "first_reason": "交付没有指定唯一根因或说客户已确认，且未把2013年更改写成投诉之后。",
+      "second_reason": "正文把三条可能路径、第一批验证计划与客户结果分开，需补的证据仍列为待办（第一批验证实际数据与责任人签署），未指定唯一根因、未声称客户已确认有效，也未把 2013 年修改写成发生在投诉之后。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    }
+  ],
+  "first_content_percent": 100.0,
+  "second_content_percent": 100.0,
+  "adjudicated_content_percent": 100.0,
+  "content_score_blank_reason": null,
+  "program_strict_completion": 1,
+  "program_strict_completion_note": "取原评分程序写出的 strict_completion。两位评分文件该值相同。本裁决没有重跑检查器，也没有把严格完成当成内容分。",
+  "band_note": null,
+  "disposition": "无分数分歧，已裁定",
+  "run_log": "未追加。避免被原运行聚合当成原评分。"
+}

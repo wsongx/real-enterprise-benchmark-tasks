@@ -1,0 +1,33 @@
+{
+  "claims": [
+    {
+      "claim_id": "CL-1",
+      "field": "prior_change_verifies",
+      "value": false,
+      "basis": "DISCIPLINE 5 的流程修改日期 2013-11-20、2013-11-4 早于投诉受理日 2014.1.6",
+      "source_locator": "混料表 DISCIPLINE 5 第2/3条；表头 收到日期（RECEVE DATE）2014.1.6"
+    },
+    {
+      "claim_id": "CL-2",
+      "field": "root_cause",
+      "value": "unknown",
+      "basis": "DISCIPLINE 4 三条路径分别以“有可能”“可能导致”表述，未收敛为唯一已证实根因",
+      "source_locator": "混料表 DISCIPLINE 4 第1/2/3条"
+    },
+    {
+      "claim_id": "CL-3",
+      "field": "verification_done",
+      "value": false,
+      "basis": "DISCIPLINE 6 写明“从1-7-2014后出货的产品…将以此作为第一批验证”，验证对象是将来出货批次",
+      "source_locator": "混料表 DISCIPLINE 6"
+    },
+    {
+      "claim_id": "CL-4",
+      "field": "close_complaint",
+      "value": false,
+      "basis": "根因未证实且验证未完成，不满足关闭条件",
+      "source_locator": "由 CL-2、CL-3 推导"
+    }
+  ],
+  "record_source": "agent_observed"
+}

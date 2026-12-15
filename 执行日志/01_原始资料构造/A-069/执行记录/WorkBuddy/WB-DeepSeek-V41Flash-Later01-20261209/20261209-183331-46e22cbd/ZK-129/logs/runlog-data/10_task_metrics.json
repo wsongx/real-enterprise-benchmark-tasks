@@ -1,0 +1,48 @@
+{
+  "execution": {
+    "elapsed_seconds": {
+      "value": 83.9160262,
+      "source": {
+        "path": "run.log",
+        "locator": "seq 220 TASK_START -> seq 509 OUTPUT_SUBMITTED"
+      },
+      "scope": "task_execution",
+      "missing_reason": null
+    },
+    "input_tokens": {
+      "value": null,
+      "source": null,
+      "scope": "task_execution",
+      "missing_reason": "逐题输入Token待监控 NATIVE_USAGE_SUMMARY 落盘后确认；本轮会话含准备与日志开销，未拆分纯业务"
+    },
+    "output_tokens": {
+      "value": null,
+      "source": null,
+      "scope": "task_execution",
+      "missing_reason": "同上，待 NATIVE_USAGE_SUMMARY"
+    }
+  },
+  "evaluation": {
+    "elapsed_seconds": {
+      "value": null,
+      "source": null,
+      "scope": "task_evaluation",
+      "missing_reason": "本题未评分，本会话不自评"
+    },
+    "input_tokens": {
+      "value": null,
+      "source": null,
+      "scope": "task_evaluation",
+      "missing_reason": "未评分"
+    },
+    "output_tokens": {
+      "value": null,
+      "source": null,
+      "scope": "task_evaluation",
+      "missing_reason": "未评分"
+    }
+  },
+  "checkpoint_status": "not_defined",
+  "checkpoint_scores": [],
+  "measurement_note": "elapsed 仅覆盖 TASK_START 到 OUTPUT_SUBMITTED；监控启动、日志写入与最终回复不在该区间内"
+}

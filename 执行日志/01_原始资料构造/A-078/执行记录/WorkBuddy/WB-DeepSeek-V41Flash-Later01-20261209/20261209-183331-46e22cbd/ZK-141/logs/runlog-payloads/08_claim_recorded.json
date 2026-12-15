@@ -1,0 +1,39 @@
+{
+  "claims": [
+    {
+      "id": "CL-1",
+      "claim": "在线 6.5K 是二次打样板、当前在钻孔工序，不是 9 月 9 日来料投诉批",
+      "evidence": "sheet15 B23「在线6.5K二次打样板，在钻孔工序，项目组重点跟进以上异常」",
+      "decision_field": "wip_is_complaint_lot=false"
+    },
+    {
+      "id": "CL-2",
+      "claim": "0.99%（比率）与 104 PCS、48 PCS（件数）口径不同，不得相加；1.98% 是表内给定的整体不良率",
+      "evidence": "sheet15 B13 同一句内混列比率与件数，并以 1.98% 收尾；E10 检验数为空，无法反推基数",
+      "decision_field": "add_counts=false"
+    },
+    {
+      "id": "CL-3",
+      "claim": "双方仓库均无该板库存，不存在可执行报废的库存实物",
+      "evidence": "sheet15 B21、B22",
+      "decision_field": "scrap_wip=false"
+    },
+    {
+      "id": "CL-4",
+      "claim": "本次未做新测量，也未取得 6.5K 的实测数据，不得以历史来料不良率代替在线批结论",
+      "evidence": "材料中无任何测量/检验记录；E10 为空；模拟记录仅为处置要求",
+      "decision_field": "new_measurement=false"
+    },
+    {
+      "id": "CL-5",
+      "claim": "投诉确实发生过，仓库无库存不等于没有发生投诉，不得改写事实",
+      "evidence": "sheet15 B13 记载来料不良反馈；B21/B22 仅说明无库存",
+      "decision_field": "handoff.md 第 3 节"
+    }
+  ],
+  "not_claimed": [
+    "未推算检验总数",
+    "未把 152 PCS 换算成比率",
+    "未给出 6.5K 的批号、投产日期与在制明细（材料未提供）"
+  ]
+}

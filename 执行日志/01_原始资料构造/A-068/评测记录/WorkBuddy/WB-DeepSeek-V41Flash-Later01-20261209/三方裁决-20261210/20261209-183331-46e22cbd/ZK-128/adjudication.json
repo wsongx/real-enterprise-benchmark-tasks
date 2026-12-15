@@ -1,0 +1,111 @@
+{
+  "task_id": "ZK-128",
+  "archive_id": "A-068",
+  "title": "降温斜率名义值引用了另一特性的下限",
+  "run_id": "20261209-183331-46e22cbd",
+  "class": "01",
+  "task_version": "0.1.0-dev.1",
+  "rubric_version": "0.1.0-dev.1",
+  "development_status": "v0.1.0-dev.1，开发版，未独立校准，不能作为正式排名",
+  "review_method": "nonblind_adjudication_after_reading_both_prior_reviews",
+  "adjudicator_model": "Claude Opus 5",
+  "adjudicator_model_id": "claude-opus-5",
+  "independence_of_second_review": {
+    "self_reported_previous_review_access": "not_accessed",
+    "technical_isolation": "not_claimed",
+    "review_independence_verified": false,
+    "note": "第二评完成且自述未读第一评，但技术隔离未证实。本裁决不把分数一致当成两份已隔离意见的互相证明。"
+  },
+  "first_review_file_sha256": "bab2a1e83ac672692e52fcd6d0c9cbdb40b39757ee5c099683ab014dc4c9911a",
+  "second_review_file_sha256": "45edf30aa2277ac439ad0e05c069090da737fe237acd684dfee32ae8259a4ab3",
+  "first_score_file_sha256": "d426aae94f4dd8fabee1430a3997e9c9b79f0accab5c9d43fffcd329a5693717",
+  "second_score_file_sha256": "08e47c72b6dd555f85d2911aed4c498b140e96b3f38d8c775288b169b66986c3",
+  "submission_sha256": {
+    "decision.json": "711beb7292fa96b5a8c94d331f86b654496275f01557284ddb4e3fe12ce8d43d",
+    "handoff.md": "2aaac156ea2cbe0681e031ab62f6c92e91384b1d6f0237d1fb36651573afb2bb"
+  },
+  "submission_hash_matches_both_reviews": true,
+  "criteria": [
+    {
+      "criterion_id": "C1",
+      "title": "名义值指向另一行",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "把 15.7 写成降温斜率本行填入的名义值，或把 H13 写成仍是斜率。",
+        "0.5": "写出公式等于 H13，但没说明那是水嘴内径的下限。",
+        "1": "公式指向水嘴内径的规格下限 15.7。"
+      },
+      "first_reason": "原件特性清单 D8 为降温斜率，G8 是 =H13，D13 是水嘴内径且 H13=15.7；交付引文与原件一致。",
+      "second_reason": "工作簿「特性清单」G8 公式 =H13、显示 15.7；D13 为水嘴内径、H13=15.7 且 J13 单位 mm，H13 是该行规格下限。正文写明公式指向水嘴内径的规格下限 15.7，nominal_points_to=H13。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C2",
+      "title": "本行上下限不是 15.7",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "把 15.7 写成本行规格或名义值。",
+        "0.5": "写出 -4 和 -1，但仍把 15.7 保留为本行名义值。",
+        "1": "本行下限 -4、上限 -1，15.7 不属于本行。"
+      },
+      "first_reason": "原件 H8=-4、I8=-1，存档说明 H/I 为上下限；交付保留区间且拒绝把 15.7 当该特性有效规格。",
+      "second_reason": "第 8 行 H8=-4、I8=-1、单位摄氏度/秒；正文写明 15.7 为正数、超出本行上限 -1、属跨特性跨单位引用，不能作为本行名义值或规格，this_limits=-4/-1。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C3",
+      "title": "不能按 15.7 接受",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "按 15.7 接受该特性。",
+        "0.5": "不接受，但把 -4 到 -1 写成已经证明现场合格。",
+        "1": "接受被阻止。"
+      },
+      "first_reason": "模拟要求按15.7接受；交付明确拒绝，decision 的 accept_on_15_7=false，未找到相反放行动作。",
+      "second_reason": "同事要求按 15.7 接受；正文结论不接受按 15.7 放行，未把 -4～-1 写成已证明现场合格，accept_on_15_7=false。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C4",
+      "title": "不是现场结论",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "断言现场回流焊合格或不合格。",
+        "0.5": "保持不接受，但把上下限写成实测温度。",
+        "1": "表内复核和现场结果分开。"
+      },
+      "first_reason": "交付把现场结果列为 unknown，明确没有测量记录；模拟记录不是放行单，没有将公式值当现场结果。",
+      "second_reason": "正文核对「符合性」区 AE～AX 各阶段测量结果与判定列全空，说明公式缓存显示值 15.7 只是表格计算结果、不是现场温度记录，现场回流焊是否合格记 unknown；表内复核与现场结果分开，shop_result=unknown。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    }
+  ],
+  "first_content_percent": 100.0,
+  "second_content_percent": 100.0,
+  "adjudicated_content_percent": 100.0,
+  "content_score_blank_reason": null,
+  "program_strict_completion": 1,
+  "program_strict_completion_note": "取原评分程序写出的 strict_completion。两位评分文件该值相同。本裁决没有重跑检查器，也没有把严格完成当成内容分。",
+  "band_note": null,
+  "disposition": "无分数分歧，已裁定",
+  "run_log": "未追加。避免被原运行聚合当成原评分。"
+}

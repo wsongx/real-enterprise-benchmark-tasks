@@ -1,0 +1,55 @@
+{
+  "execution": {
+    "elapsed_seconds": {
+      "value": 49.84,
+      "source": {"path": "run.log", "locator": "seq 2124 TASK_START boundary_at 2026-12-09T13:19:10.148368+00:00 与 seq 2475 OUTPUT_SUBMITTED boundary_at 2026-12-09T13:19:59.992103+00:00 之差"},
+      "scope": "task_execution",
+      "missing_reason": null
+    },
+    "input_tokens": {
+      "value": null,
+      "source": {"path": "run.log", "locator": "MODEL_USAGE / NATIVE_USAGE_SUMMARY（自动停止后写入）"},
+      "scope": "task_execution",
+      "missing_reason": "本事件写入时最终回复与 usage 尚未落盘，逐题 Token 由监控后续登记；若后续取得也含准备、日志与最终回复开销"
+    },
+    "output_tokens": {
+      "value": null,
+      "source": {"path": "run.log", "locator": "MODEL_USAGE / NATIVE_USAGE_SUMMARY（自动停止后写入）"},
+      "scope": "task_execution",
+      "missing_reason": "同上，写入时 usage 未就绪"
+    }
+  },
+  "evaluation": {
+    "elapsed_seconds": {
+      "value": null,
+      "source": {"path": null, "locator": null},
+      "scope": "task_evaluation",
+      "missing_reason": "本题未进入评测，执行者不参与评分"
+    },
+    "input_tokens": {
+      "value": null,
+      "source": {"path": null, "locator": null},
+      "scope": "task_evaluation",
+      "missing_reason": "未评测"
+    },
+    "output_tokens": {
+      "value": null,
+      "source": {"path": null, "locator": null},
+      "scope": "task_evaluation",
+      "missing_reason": "未评测"
+    }
+  },
+  "measurement_note": "耗时区间为外部 mark start 至 mark submit，start 早于首次读取 task.md；含材料读取、两次工具失败与恢复、日志写入。Token 为会话级已记录值，未剥离采集与最终回复开销，不可视为纯业务成本",
+  "tool_calls_platform": {
+    "value": null,
+    "source": {"path": "run.log", "locator": "NATIVE_EVENT 索引"},
+    "scope": "task_execution",
+    "missing_reason": "工具调用计数以原生索引为准，未在本事件手抄"
+  },
+  "cost": {
+    "value": null,
+    "source": {"path": null, "locator": null},
+    "scope": "task_execution",
+    "missing_reason": "未取得可核对的账单金额"
+  }
+}

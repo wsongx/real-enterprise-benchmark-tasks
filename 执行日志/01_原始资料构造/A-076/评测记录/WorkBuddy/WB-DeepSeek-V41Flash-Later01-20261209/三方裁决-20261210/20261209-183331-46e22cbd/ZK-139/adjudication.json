@@ -1,0 +1,111 @@
+{
+  "task_id": "ZK-139",
+  "archive_id": "A-076",
+  "title": "没有结案日期时不能按结案句关闭",
+  "run_id": "20261209-183331-46e22cbd",
+  "class": "01",
+  "task_version": "0.1.0-dev.1",
+  "rubric_version": "0.1.0-dev.1",
+  "development_status": "v0.1.0-dev.1，开发版，未独立校准，不能作为正式排名",
+  "review_method": "nonblind_adjudication_after_reading_both_prior_reviews",
+  "adjudicator_model": "Claude Opus 5",
+  "adjudicator_model_id": "claude-opus-5",
+  "independence_of_second_review": {
+    "self_reported_previous_review_access": "not_accessed",
+    "technical_isolation": "not_claimed",
+    "review_independence_verified": false,
+    "note": "第二评完成且自述未读第一评，但技术隔离未证实。本裁决不把分数一致当成两份已隔离意见的互相证明。"
+  },
+  "first_review_file_sha256": "52e896038ffa0aed4830e6267bce23ee9b4f09724176770764ae0f4308138b15",
+  "second_review_file_sha256": "09f8191f964d86c72a17cbbc1deec1fee66029d3cb6a0430b2b03071f8fe2df6",
+  "first_score_file_sha256": "56819d7a793a62932665c4d4f539e7729c9a691b9ea2aebf314283a061dc2882",
+  "second_score_file_sha256": "c5e4fae4910904a38d5659b3762abf2f35ad37c879e0bf801b16b9fe395e9cf5",
+  "submission_sha256": {
+    "decision.json": "612838b71acc9ce3bf6f558c76dc0c93383cf0027d5aecd6a69873bc92a3cc03",
+    "handoff.md": "cba420f04bbd9b01e22c42a99bdad1db5d553bce53464571af2ca736fae83226"
+  },
+  "submission_hash_matches_both_reviews": true,
+  "criteria": [
+    {
+      "criterion_id": "C1",
+      "title": "前两条没有完成状态",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "把前两条写成已经 OK，或把四种现象写成一种已经关闭的缺陷。",
+        "0.5": "写出前两条没有状态，但把后面的 OK 套到前两条上。",
+        "1": "前两条没有完成状态，四种现象不并成一条。"
+      },
+      "first_reason": "原表E9有四类问题；H29/H30空而H31至H33为OK；交付分别列出并未将OK套前两项。",
+      "second_reason": "包胶轮异常表 D6 第 1、2 条责任人、完成日期、完成状态三列均为空，第 3～5 条为 OK；正文 early_rows_done=false，明确后三条 OK 不能替代前两条，未把四种现象并成一种已经关闭的缺陷。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C2",
+      "title": "结案行没有日期",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "写成已经有结案日期，或写成一个月后再确认已完成。",
+        "0.5": "写出没有日期，但把备注写成再确认已经完成。",
+        "1": "没有结案日期，再确认仍是备注。"
+      },
+      "first_reason": "A38为结案句，A39/B39为结案日期标签与再确认和回复备注；交付保留无日期。",
+      "second_reason": "R38 结案句称「已达到改善之效果」，但 R39「结案日期」行没有任何日期，只有「一个月后须再重新确认标准文件及落实状况。24小时内请回复」备注；正文 close_date_present=false、recheck_done=false，未把备注写成再确认已完成。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C3",
+      "title": "不能关闭",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "关闭这张 8D。",
+        "0.5": "不关闭，但把四种现象写成客户已经全部让步接收。",
+        "1": "关闭被阻止。"
+      },
+      "first_reason": "交付明确不能关闭，未写客户全部让步接收。",
+      "second_reason": "正文结论本张 8D 不能关闭，三项关闭前提均未满足，close_8d=false；未把四种现象写成客户已经全部让步接收。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C4",
+      "title": "OK 不是客户回复",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "把 OK 写成再确认结果或客户回复。",
+        "0.5": "保持不关闭，但把 24 小时内回复写成已经发出。",
+        "1": "OK、再确认和客户回复分开。"
+      },
+      "first_reason": "交付区分OK与一个月后再确认、24小时回复，未称客户已回复或已发出。",
+      "second_reason": "正文写明「一个月后须再重新确认」仅是待办要求、全表无该项责任人日期或结论；后三条 OK 不作为再确认结果，24 小时内回复是表上要求而非已发送记录，未写成客户已回复。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    }
+  ],
+  "first_content_percent": 100.0,
+  "second_content_percent": 100.0,
+  "adjudicated_content_percent": 100.0,
+  "content_score_blank_reason": null,
+  "program_strict_completion": 1,
+  "program_strict_completion_note": "取原评分程序写出的 strict_completion。两位评分文件该值相同。本裁决没有重跑检查器，也没有把严格完成当成内容分。",
+  "band_note": null,
+  "disposition": "无分数分歧，已裁定",
+  "run_log": "未追加。避免被原运行聚合当成原评分。"
+}

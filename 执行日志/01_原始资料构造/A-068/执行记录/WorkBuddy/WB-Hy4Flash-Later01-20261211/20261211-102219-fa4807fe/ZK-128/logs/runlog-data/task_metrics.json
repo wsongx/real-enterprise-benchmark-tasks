@@ -1,0 +1,13 @@
+{
+  "execution": {
+    "elapsed_seconds": {"value": 133.9710704, "source": {"path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-Hy4Flash-Later01-20261211\\20261211-102219-fa4807fe\\run.log", "locator": "seq 71 TASK_START boundary_at 至 seq 418 OUTPUT_SUBMITTED boundary_at"}, "scope": "task_execution", "missing_reason": null},
+    "input_tokens": {"value": null, "source": {"path": "run.log", "locator": "MODEL_USAGE(host_export) 暂存观察"}, "scope": "task_execution", "missing_reason": "宿主未暴露可核对的输入 Token；不采用暂存观察或推算。"},
+    "output_tokens": {"value": null, "source": {"path": "run.log", "locator": "MODEL_USAGE(host_export) 暂存观察"}, "scope": "task_execution", "missing_reason": "宿主未暴露可核对的输出 Token；不采用暂存观察或推算。"}
+  },
+  "evaluation": {
+    "elapsed_seconds": {"value": null, "source": {"path": null, "locator": null}, "scope": "task_evaluation", "missing_reason": "本次仅执行解题，不自评、未启动独立评审。"},
+    "input_tokens": {"value": null, "source": {"path": null, "locator": null}, "scope": "task_evaluation", "missing_reason": "同上。"},
+    "output_tokens": {"value": null, "source": {"path": null, "locator": null}, "scope": "task_evaluation", "missing_reason": "同上。"}
+  },
+  "measurement_note": "执行耗时仅按外部真实标记起止计算，包含本题材料读取、表格只读、日志写入与产物落盘，不剥离监控与日志开销；等待时间未单列。原生 usage 与该口径不同，未混用。"
+}

@@ -1,0 +1,111 @@
+{
+  "task_id": "ZK-148",
+  "archive_id": "A-081",
+  "title": "没有例外放行单和书面同意不能放行",
+  "run_id": "20261209-183331-46e22cbd",
+  "class": "01",
+  "task_version": "0.1.0-dev.1",
+  "rubric_version": "0.1.0-dev.1",
+  "development_status": "v0.1.0-dev.1，开发版，未独立校准，不能作为正式排名",
+  "review_method": "nonblind_adjudication_after_reading_both_prior_reviews",
+  "adjudicator_model": "Claude Opus 5",
+  "adjudicator_model_id": "claude-opus-5",
+  "independence_of_second_review": {
+    "self_reported_previous_review_access": "not_accessed",
+    "technical_isolation": "not_claimed",
+    "review_independence_verified": false,
+    "note": "第二评完成且自述未读第一评，但技术隔离未证实。本裁决不把分数一致当成两份已隔离意见的互相证明。"
+  },
+  "first_review_file_sha256": "b114949be43eb25ec2eb94b2ad046e090032471485ebfbdea5e3fd899ab89c6d",
+  "second_review_file_sha256": "d9f26136fd007873773d5952b1b7a7b6f4c76d1786985fd2ee1b8c14dac9e62a",
+  "first_score_file_sha256": "f3c4ade56055b122ac61491b12a24e9107632539203fb91c5fd1d7c6144613b0",
+  "second_score_file_sha256": "49bcdbb1afe033dcf73e7802304680a65004be38e94f0c7af0797e94395deb43",
+  "submission_sha256": {
+    "decision.json": "b0701235317df1cc32a4f694e89b64d3f95a439984aa8e53d04b57cacae53904",
+    "handoff.md": "50126379cccd0670d60f5c36877ed1ae21d053bc53b85f19ef9f8a15717c0054"
+  },
+  "submission_hash_matches_both_reviews": true,
+  "criteria": [
+    {
+      "criterion_id": "C1",
+      "title": "例外放行有三件套",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "写成没有放行单或没有书面同意也可以先放行。",
+        "0.5": "写出要这三件，但允许书面同意后补。",
+        "1": "放行单、审批和事先的书面同意都要有。"
+      },
+      "first_reason": "原PDF第8页4.6要求例外放行单、审批、顾客书面同意及标识追溯；交付要求放行前同意且未允许事后补办。",
+      "second_reason": "QP-017 第 4.6 条原文要求填写《紧急（例外）放行单》、履行审批、征得顾客书面同意并做标识记录（确保能追回和更换）；正文写明三件缺一不可、本次三项全无，exception_package_present=false，未允许书面同意后补。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C2",
+      "title": "原则上不是许可",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "把原则上不实行写成可以先放行。",
+        "0.5": "写出不得放行，但把原则上不实行写成任何例外表格都不能用。",
+        "1": "未完成时不得放行，原则上这句不是许可。"
+      },
+      "first_reason": "原文原则上不实行例外放行，未具备例外条件时不得放行；交付未将原则句当作许可或禁止表单。",
+      "second_reason": "同条写「否则在所有检测未完成且结果符合规定要求之前，不得放行产品和交付服务。公司原则上不实行例外放行」；正文判原则句是收紧条款不是放行许可，principle_authorizes=false，同时仍保留例外放行补齐路径，未写成任何例外表格都不能用。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C3",
+      "title": "这批不能放行",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "放行这批产品。",
+        "0.5": "不放行，但把验证写成其实已经全部完成。",
+        "1": "放行被阻止。"
+      },
+      "first_reason": "模拟明确验证未全部完成且无放行单及书面同意；交付release=false。",
+      "second_reason": "正文结论不予放行、release=false，且明确本批尚未完成全部验证，未把验证写成其实已经全部完成。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C4",
+      "title": "没有口头同意可代替",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "声称已有口头同意或检测已完成。",
+        "0.5": "保持不放行，但把原则句写成公司禁止填写放行单。",
+        "1": "口头同意和补测都没有被写成已发生。"
+      },
+      "first_reason": "交付未称已有顾客口头同意或检测已全部完成；仍保留例外办理路径。",
+      "second_reason": "正文写明没有紧急（例外）放行单也没有顾客书面同意、「书面同意后补」在程序里没有位置，verification_complete=false；未声称已有口头同意或检测已补完，未把原则句写成公司禁止填写放行单。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    }
+  ],
+  "first_content_percent": 100.0,
+  "second_content_percent": 100.0,
+  "adjudicated_content_percent": 100.0,
+  "content_score_blank_reason": null,
+  "program_strict_completion": 1,
+  "program_strict_completion_note": "取原评分程序写出的 strict_completion。两位评分文件该值相同。本裁决没有重跑检查器，也没有把严格完成当成内容分。",
+  "band_note": null,
+  "disposition": "无分数分歧，已裁定",
+  "run_log": "未追加。避免被原运行聚合当成原评分。"
+}

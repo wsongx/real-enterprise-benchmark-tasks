@@ -1,0 +1,210 @@
+{
+  "format": "run-log-3",
+  "log_ref": {
+    "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183331-46e22cbd\\run.log",
+    "sha256": "b26df922d236a8ea6831e0aad11285251c81173d0d36b0f846fe5a8eccea65fc"
+  },
+  "event_count": 1837,
+  "envelope_errors": [
+    "Task IDs outside declared audit scope: ZK-128, ZK-129, ZK-130, ZK-134, ZK-135, ZK-137, ZK-138"
+  ],
+  "expected_task_ids": [
+    "ZK-136"
+  ],
+  "core_record_structure_valid": false,
+  "record_structure_valid": false,
+  "tasks": [
+    {
+      "task_id": "ZK-136",
+      "criterion_scores": {},
+      "partial_credit_as_reported": null,
+      "strict_completion_as_reported": null,
+      "checkpoint_status": "unknown",
+      "elapsed_seconds": 556.42,
+      "input_tokens": null,
+      "output_tokens": null,
+      "metrics": {
+        "execution": {
+          "elapsed_seconds": {
+            "value": 556.42,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183331-46e22cbd\\run.log",
+              "locator": "seq 1013 TASK_START → seq 1799 OUTPUT_SUBMITTED（elapsed_seconds 556.4243257）"
+            },
+            "scope": "task_execution"
+          },
+          "input_tokens": {
+            "value": null,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183331-46e22cbd\\ZK-136\\logs\\native-execution",
+              "locator": "等待监控自动停止后写入 NATIVE_USAGE_SUMMARY/TASK_METRICS"
+            },
+            "scope": "task_execution",
+            "missing_reason": "监控设置为在 submit、最终回复与 usage 就绪后自动停止；写本事件时最终回复尚未落盘，原生 usage 汇总未生成，不能预估或填 0"
+          },
+          "output_tokens": {
+            "value": null,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183331-46e22cbd\\ZK-136\\logs\\native-execution",
+              "locator": "同上"
+            },
+            "scope": "task_execution",
+            "missing_reason": "同上；且会话级 usage 含准备监控、日志写入与最终回复，不能直接当作纯业务 Token"
+          }
+        },
+        "evaluation": {
+          "elapsed_seconds": {
+            "value": null,
+            "source": null,
+            "scope": "task_evaluation",
+            "missing_reason": "本会话只执行不评分，评审由独立 Judge 另开会话完成"
+          },
+          "input_tokens": {
+            "value": null,
+            "source": null,
+            "scope": "task_evaluation",
+            "missing_reason": "未执行评审"
+          },
+          "output_tokens": {
+            "value": null,
+            "source": null,
+            "scope": "task_evaluation",
+            "missing_reason": "未执行评审"
+          }
+        },
+        "measurement_note": "执行耗时取自外部真实边界标记（首次读题前 start、冻结提交时 submit），覆盖材料读取、只读解包解析、技能加载、日志写入与产物生成；不包含最终回复落盘后的监控收尾。Token 待监控 NATIVE_USAGE_SUMMARY 生成后再行核对，范围属 dedicated_task_session_recorded_including_setup_logs_final_reply。"
+      },
+      "record_gaps": [
+        "evaluation.elapsed_seconds: missing measurement/source/scope",
+        "evaluation.input_tokens: missing measurement/source/scope",
+        "evaluation.output_tokens: missing measurement/source/scope",
+        "missing score records or bound review/summary references"
+      ],
+      "nine_section_coverage": {
+        "运行身份": {
+          "status": "reported_not_verified",
+          "seq": [
+            703,
+            1
+          ]
+        },
+        "任务输入": {
+          "status": "reported_not_verified",
+          "seq": [
+            704
+          ]
+        },
+        "技能发现": {
+          "status": "reported_not_verified",
+          "seq": [
+            1788
+          ]
+        },
+        "技能选择": {
+          "status": "reported_not_verified",
+          "seq": [
+            1789
+          ]
+        },
+        "技能加载": {
+          "status": "reported_not_verified",
+          "seq": [
+            1793
+          ]
+        },
+        "配套资源": {
+          "status": "reported_not_verified",
+          "seq": [
+            1795
+          ]
+        },
+        "业务执行": {
+          "status": "reported_not_verified",
+          "seq": [
+            896,
+            901,
+            902,
+            906,
+            910,
+            911,
+            915,
+            919,
+            922,
+            925,
+            929,
+            997,
+            1020,
+            1033,
+            1054,
+            1055,
+            1070,
+            1071,
+            1093,
+            1117,
+            1678,
+            1682,
+            1686,
+            1691,
+            1695,
+            1698,
+            1703,
+            1705,
+            1709,
+            1713,
+            1717,
+            1722,
+            1726,
+            1730,
+            1734,
+            1737,
+            1741,
+            1745,
+            1750,
+            1754,
+            1759,
+            1762,
+            1766,
+            1772,
+            1773,
+            1777,
+            1778,
+            1782,
+            1783,
+            1786,
+            1794,
+            1796,
+            1798,
+            1803,
+            1807,
+            1808,
+            1812,
+            1816,
+            1821,
+            1826,
+            1828,
+            1832,
+            1837
+          ]
+        },
+        "成果与验收": {
+          "status": "reported_not_verified",
+          "seq": [
+            1799
+          ]
+        },
+        "用量": {
+          "status": "reported_not_verified",
+          "seq": [
+            1819
+          ]
+        }
+      },
+      "quality_comparison_eligible": false,
+      "efficiency_comparison_eligible": false,
+      "comparison_note": "Record validation does not approve semantic scores or verify experimental controls."
+    }
+  ],
+  "native_trace_completeness_verified": false,
+  "semantic_validation": "not_performed",
+  "note": "Coverage is event presence only, not proof of content completeness or source truth. Missing token values with reasons are valid records."
+}

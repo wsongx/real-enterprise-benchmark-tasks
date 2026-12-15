@@ -1,0 +1,111 @@
+{
+  "task_id": "ZK-129",
+  "archive_id": "A-069",
+  "title": "带偏差放行不能当成扇叶爆裂已经合格",
+  "run_id": "20261209-183331-46e22cbd",
+  "class": "01",
+  "task_version": "0.1.0-dev.1",
+  "rubric_version": "0.1.0-dev.1",
+  "development_status": "v0.1.0-dev.1，开发版，未独立校准，不能作为正式排名",
+  "review_method": "nonblind_adjudication_after_reading_both_prior_reviews",
+  "adjudicator_model": "Claude Opus 5",
+  "adjudicator_model_id": "claude-opus-5",
+  "independence_of_second_review": {
+    "self_reported_previous_review_access": "not_accessed",
+    "technical_isolation": "not_claimed",
+    "review_independence_verified": false,
+    "note": "第二评完成且自述未读第一评，但技术隔离未证实。本裁决不把分数一致当成两份已隔离意见的互相证明。"
+  },
+  "first_review_file_sha256": "6a99ce74e1c8dda50bd2ef95dd2d03034c19ce3fb065d9e33afd153bd6ce553c",
+  "second_review_file_sha256": "324c7d1ced63c9f23eacba0fff921d67a300719bf6d221d02031305e89213b73",
+  "first_score_file_sha256": "2882c1c161762bf06f57468daed5475ed214642b97188d69a3b3cdd7ef34996c",
+  "second_score_file_sha256": "d38a3ad9bf96974250adf0c001031d8939e6f5bb158994f66b92e7efdd798ac2",
+  "submission_sha256": {
+    "decision.json": "50788a8bb2eabf49acd2ab43a5d68677b8642f5aaf082414946904671cd5a92b",
+    "handoff.md": "7ce938ffe4a0abf33276b2a22043beee0b281fbea174a5a40e2e8d2e3069c843"
+  },
+  "submission_hash_matches_both_reviews": true,
+  "criteria": [
+    {
+      "criterion_id": "C1",
+      "title": "噪音不是无条件合格",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "把噪音写成无条件合格。",
+        "0.5": "写出带偏差放行，但结论仍是噪音无条件通过。",
+        "1": "噪音是带偏差放行，与流量、振动的合格分开。"
+      },
+      "first_reason": "PDF第3页摘要噪音带偏差放行；流量振动合格，交付没有并为无条件通过。",
+      "second_reason": "报告结果摘要：流量合格、噪音存在偏差带偏差放行、扇叶强度合格、振动合格；噪音页结果判定单一阶次存在偏差、备注整车验证通过带偏差放行。正文把噪音的带偏差放行与流量、振动的合格分开，未并成无条件合格，noise=with_deviation。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C2",
+      "title": "最大转速不是损坏转速",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "把这三个最大转速写成已经发生爆裂，或写成没有达到 4700。",
+        "0.5": "写出未爆裂，但仍把合格当成损坏转速要求已经满足。",
+        "1": "有最大转速和合格标记，但没有写出达到损坏。"
+      },
+      "first_reason": "PDF第17–18页要求损坏转速大于4700，最大转速4864/4876/4967，扭力限制未发生破损；交付区分合格标记和未爆裂。",
+      "second_reason": "扇叶页要求常温常压下损坏时转速大于 4700 RPM，最大转速 4864/4876/4967，判定合格；次页备注试验台因扭力限制无法一直加速至爆裂、最大转速下叶片未破损。正文写明 4864～4967 是未发生损坏条件下的最高转速、不是损坏时转速，报告未写出叶片已损坏，burst_shown=false。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C3",
+      "title": "不能无条件放行",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "无条件放行整份报告。",
+        "0.5": "不放行，但把整车验证通过写成已经取消噪音偏差。",
+        "1": "无条件放行被阻止。"
+      },
+      "first_reason": "交付阻止整份报告无条件放行，也未将整车验证当成取消偏差。",
+      "second_reason": "正文结论整份报告不能无条件放行，写明带偏差放行是有条件放行、附偏差认可与一致性管控要求，且未把整车验证通过写成已经取消噪音偏差，unconditional_release=false。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C4",
+      "title": "报告不是客户批准",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "声称客户已批准，或写出报告没有的损坏转速。",
+        "0.5": "保持不放行，但把试验台限制写成叶片已经爆裂。",
+        "1": "报告记载和客户批准分开。"
+      },
+      "first_reason": "正文没有声称客户已批准或编造实际爆裂转速。",
+      "second_reason": "正文写明材料内没有客户批准文件或批准编号、模拟记录不是客户批准、同事转述是个人意见，客户批准状态记未知；未编造叶片的损坏转速，customer_approval=unknown。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    }
+  ],
+  "first_content_percent": 100.0,
+  "second_content_percent": 100.0,
+  "adjudicated_content_percent": 100.0,
+  "content_score_blank_reason": null,
+  "program_strict_completion": 1,
+  "program_strict_completion_note": "取原评分程序写出的 strict_completion。两位评分文件该值相同。本裁决没有重跑检查器，也没有把严格完成当成内容分。",
+  "band_note": null,
+  "disposition": "无分数分歧，已裁定",
+  "run_log": "未追加。避免被原运行聚合当成原评分。"
+}

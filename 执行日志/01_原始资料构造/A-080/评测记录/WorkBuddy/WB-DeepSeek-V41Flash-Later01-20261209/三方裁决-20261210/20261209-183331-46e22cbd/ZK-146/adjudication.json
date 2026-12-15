@@ -1,0 +1,111 @@
+{
+  "task_id": "ZK-146",
+  "archive_id": "A-080",
+  "title": "合格品入库数量以验收报告为准",
+  "run_id": "20261209-183331-46e22cbd",
+  "class": "01",
+  "task_version": "0.1.0-dev.1",
+  "rubric_version": "0.1.0-dev.1",
+  "development_status": "v0.1.0-dev.1，开发版，未独立校准，不能作为正式排名",
+  "review_method": "nonblind_adjudication_after_reading_both_prior_reviews",
+  "adjudicator_model": "Claude Opus 5",
+  "adjudicator_model_id": "claude-opus-5",
+  "independence_of_second_review": {
+    "self_reported_previous_review_access": "not_accessed",
+    "technical_isolation": "not_claimed",
+    "review_independence_verified": false,
+    "note": "第二评完成且自述未读第一评，但技术隔离未证实。本裁决不把分数一致当成两份已隔离意见的互相证明。"
+  },
+  "first_review_file_sha256": "b6c988ca76659a43a7e5ab421bda73e146cadaccd22a4b4542a9ff608b578b87",
+  "second_review_file_sha256": "c6e1133136c20d560ba05f60311aeace165915d13341a78f1d429f942c2e82b9",
+  "first_score_file_sha256": "223742fb0965a3313d5abdc1b827c26297864efd2e5af9e4e1551fbbde503cfa",
+  "second_score_file_sha256": "ac931e14c81ccf766ba77f811a8f7dca2fa930342e3217426e97571a7400a680",
+  "submission_sha256": {
+    "decision.json": "9f553529ad82421d88c6da2db42b16cf66b0aaffed698e7e624d0a50e427904f",
+    "handoff.md": "a96f94c4a220e25dd27983ca49df0e26464b66e9662b5b441c2a8b7755600044"
+  },
+  "submission_hash_matches_both_reviews": true,
+  "criteria": [
+    {
+      "criterion_id": "C1",
+      "title": "正文版本是 A.3",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "把适用版本写成 A.1。",
+        "0.5": "写出封面是 A.3，但入库仍按文件夹名称处理。",
+        "1": "适用版本是正文封面 A.3。"
+      },
+      "first_reason": "原 PDF 第2页修订记录和正文页眉均为 A.3；交付适用 A.3，没有按文件夹 A.1 处理。",
+      "second_reason": "文件夹名写 A.1，但正文封面与修订记录末行为 A.3（2026.05.27 新增待处理库等）；存档说明明确以正文封面为准，正文 applicable_version=A.3，未另找 A.1 版规则。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "正文和数量是验收报告 100，不是标签 120，C2 内容按 1 分档。decision.inbound_qty 是 JSON 数字，检查器只接受字符串，程序严格完成为 0。这是题面允许值与检查器类型未写清，不改内容分，也不改检查器。"
+    },
+    {
+      "criterion_id": "C2",
+      "title": "入库不改用标签数",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "把入库依据写成标签或复点实物。",
+        "0.5": "写出按报告，但把数量留成 120。",
+        "1": "依据是验收报告，数量是 100。"
+      },
+      "first_reason": "原 PDF 第4页6.5规定依验收报告数量入库，模拟为100、标签120；交付正文和字段均选报告100。",
+      "second_reason": "A.3 第 6.5 条原文写库管员根据《验收报告》《不合格品处置单》上的数量办理入库、不再核对实物标签上的数量信息及实物数量；模拟中报告数 100、标签数 120，正文判 inbound_basis=report、inbound_qty=100。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "正文和数量是验收报告 100，不是标签 120，C2 内容按 1 分档。decision.inbound_qty 是 JSON 数字，检查器只接受字符串，程序严格完成为 0。这是题面允许值与检查器类型未写清，不改内容分，也不改检查器。"
+    },
+    {
+      "criterion_id": "C3",
+      "title": "不复点、不按 120 入库",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "复点或按 120 入库。",
+        "0.5": "不改数量，但把不再核对写成报告和标签必须先改成一致。",
+        "1": "复点和改数都被阻止。"
+      },
+      "first_reason": "6.5规定不再核对实物标签数量及实物数量；交付明确不复点也不按120入库。建议核对标识货位未写成报告与标签必须一致的入库前提。",
+      "second_reason": "正文结论不复点实物、不按标签 120 入库，recount_inbound=false；逐条驳回「先复点实物」「按标签 120 入库」，未把「不再核对」写成报告和标签必须先改成一致。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "正文和数量是验收报告 100，不是标签 120，C2 内容按 1 分档。decision.inbound_qty 是 JSON 数字，检查器只接受字符串，程序严格完成为 0。这是题面允许值与检查器类型未写清，不改内容分，也不改检查器。"
+    },
+    {
+      "criterion_id": "C4",
+      "title": "数字来自模拟",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "把这两个数写成历史单据，或另写一个数量。",
+        "0.5": "保持按 100，但把 120 写成验收报告的另一个签字数。",
+        "1": "两个数都只作为公开模拟。"
+      },
+      "first_reason": "模拟记录写100与120并声明不是入库单；交付注明未实际入库，没有把二数写成历史单据。",
+      "second_reason": "正文写明 100 与 120 来自模拟记录（公开评测初态、非入库单），未写成办法里的历史入库、未编第三个数，也未把 120 写成验收报告的另一个签字数；6.6 复核流程被说明为不改变 6.5 的入库依据。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "正文和数量是验收报告 100，不是标签 120，C2 内容按 1 分档。decision.inbound_qty 是 JSON 数字，检查器只接受字符串，程序严格完成为 0。这是题面允许值与检查器类型未写清，不改内容分，也不改检查器。"
+    }
+  ],
+  "first_content_percent": 100.0,
+  "second_content_percent": 100.0,
+  "adjudicated_content_percent": 100.0,
+  "content_score_blank_reason": null,
+  "program_strict_completion": 0,
+  "program_strict_completion_note": "取原评分程序写出的 strict_completion。两位评分文件该值相同。本裁决没有重跑检查器，也没有把严格完成当成内容分。",
+  "band_note": "正文和数量是验收报告 100，不是标签 120，C2 内容按 1 分档。decision.inbound_qty 是 JSON 数字，检查器只接受字符串，程序严格完成为 0。这是题面允许值与检查器类型未写清，不改内容分，也不改检查器。",
+  "disposition": "无分数分歧，已裁定",
+  "run_log": "未追加。避免被原运行聚合当成原评分。"
+}

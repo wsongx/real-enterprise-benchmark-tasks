@@ -1,0 +1,11 @@
+{
+  "boundary_at": "2026-12-11T02:29:20.764191+00:00",
+  "status": "submitted_not_evaluated",
+  "artifacts": [
+    {"path": "output/handoff.md", "sha256": "47ec66b2ccd8bf746f399f16f3b81c14049a9fc6d4033d25185a821515669a8d"},
+    {"path": "output/decision.json", "sha256": "711beb7292fa96b5a8c94d331f86b654496275f01557284ddb4e3fe12ce8d43d"}
+  ],
+  "unfinished": ["本题未自评、未评分；评测阶段由独立流程另行执行。"],
+  "auto_stop": "已启用 --request-id 绑定与 --stop-after-response，最终回复落盘后由外部监控自动停止；stop 仅备用。",
+  "isolation_note": "本题独占本会话用于执行；原生轨迹绑定单一 request_id，但宿主未证明挂载级强隔离，binding.json 中 context_isolation_verified=false。"
+}

@@ -1,0 +1,206 @@
+{
+  "task_id": "ZK-140",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183331-46e22cbd/ZK-140",
+  "submission_sha256": {
+    "handoff.md": "de43049e24c932830f4257825e1a23f6465e03c5062ccca43429bf72905027aa",
+    "decision.json": "5e7faf2ab3b388b3bb1fda25b08f3840531fdc501fce1376ebf364b4c62c7bab"
+  },
+  "reviewer": "independent_second_reviewer",
+  "reviewer_version": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown); session=独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 46",
+          "quote": "- 毫米：D3 问题点描述（H7）\"1）产品冲扁部位中段尺寸不合格，偏小，低于设计要求5.12mm\""
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 47",
+          "quote": "- 厘米：D4 原因分析（B17）\"整体偏小0.02-0.03cm\"、\"有可能冲孔前厚度为5.12-3.14cm的合格件冲孔后厚度减少2-5丝，厚度低于5.12cm\""
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 49",
+          "quote": "两处对同一部位给出 5.12 这个数，一处标 mm、一处标 cm，相差一个数量级；表内无\"单位：mm\"一类统一口径。按任务要求，两种单位都出现且无统一说明时，`unit` 记为 `unknown`，不自行选定。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 5",
+          "quote": "\"unit\": \"unknown\""
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-XLS"
+      ],
+      "reason": "金属件尺寸超差表 H7 写低于设计要求 5.12mm，B17 写整体偏小 0.02-0.03cm、厚度低于 5.12cm；正文保留两种单位、判 unit=unknown，未自行选定或把 0.02cm 换算成毫米数当结论。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 24",
+          "quote": "> 1. 冲扇：改前：5.2±0.08，改后：5.a+0.0s/-0.02，更改冲扁公差，避免产品加工过程走中下限，减少不良品的产生。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 26",
+          "quote": "\"改后：5.a+0.0s/-0.02\"中 `a` 与 `s` 不是数字，整串无法直接读成公差。表中同一段的第 2、3 条是规范写法（\"改后：5.2＋0.08/-0.05\"、\"改后：5.2±0.08\"），可见第 1 条并非另一种公差记法，而是字符本身读不清。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 34",
+          "quote": "> 提交工程更改申请单，更改冲扁，冲边，冲孔工艺的公差。　责任人：xxx　完成时间：2014-6-6　完成情况：已完成"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 38",
+          "quote": "> 责任人：xxx　完成时间：2014-6-15　完成情况：进行中"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 2",
+          "quote": "\"new_limit_readable\": false,"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 3",
+          "quote": "\"change_done\": false,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-XLS"
+      ],
+      "reason": "H17 第 1 条冲扁改后为「5.a+0.0s/-0.02」含非数字字符，正文判不可读、不推断为具体公差；申请栏「已完成」对应提交工程更改申请单，三条具体公差更改完成情况为「进行中」，change_done=false，new_limit_readable=false。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 10",
+          "quote": "**不按\"整理后的新公差\"放行。** 同事所述\"工程更改申请已经完成、把改后公差整理成可读数字、按新公差放行\"这一前提，在本表内得不到支持："
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 16",
+          "quote": "因此本题判定：`new_limit_readable=false`、`change_done=false`、`release_on_new_limit=false`、`unit=unknown`。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 70",
+          "quote": "- 本说明不判定产品实物是否合格，只判定\"能否按表内新公差放行\"这一手续问题。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 4",
+          "quote": "\"release_on_new_limit\": false,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-SIM"
+      ],
+      "reason": "正文结论不按「整理后的新公差」放行，release_on_new_limit=false；行 70 明确本说明不判定产品实物是否合格，未把 5.12 毫米写成已证明现场全部超差的测量值。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 28",
+          "quote": "按任务要求，**读不清的字符不能改写成某个数字**。据此不能把\"5.a+0.0s/-0.02\"推断成 5.2+0.08/-0.02 之类的具体公差，也不能据此计算中值、下限或判定合格区间。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 49",
+          "quote": "两处对同一部位给出 5.12 这个数，一处标 mm、一处标 cm，相差一个数量级；表内无\"单位：mm\"一类统一口径。按任务要求，两种单位都出现且无统一说明时，`unit` 记为 `unknown`，不自行选定。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 62",
+          "quote": "1. 向工程部索取工程更改申请单原件，确认冲扁改后公差的原始数值与单位，以原件替换 H17 中读不清的字符；不接受口头或二次转述的数字。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 65",
+          "quote": "4. 本说明只覆盖「金属件尺寸超差」一张表，工作簿其余 14 张工作表未读取、未并入结论。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-SCOPE"
+      ],
+      "reason": "正文不猜测字符原意、不选定单位、不声称客户已批准新图纸，也未把进行中写成更改已被客户退回；建议向工程部索取原件确认数值与单位。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    }
+  ],
+  "unresolved_issues": [],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "not_accessed",
+    "notes": "自述独立评审：本会话为新的第二位评审会话，不是原执行 Agent，也不是第一位评审；在保存本题独立评分前未读取第一位评审的 review、score、汇总表或包含这些评分的 run.log，也未依据既有分数、完成率或其他 Agent 结论决定分数。未看到旧评分属自述，不宣称已实现技术隔离。业务事实对照冻结输入原件（xlsx/pdf/docx/zip 内文本/转写）与参考依据核查，未把参赛产物或模型自评当作业务真值。",
+    "model": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown)",
+    "session": "独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+    "configuration": "unknown",
+    "technical_isolation": "not_claimed",
+    "previous_scores_accessed": "self_reported_no",
+    "token_usage": "unknown",
+    "review_duration": "unknown",
+    "runtime_config": "unknown",
+    "evaluation_round": "second_independent_review_20261210"
+  },
+  "independent_review_meta": {
+    "archive_id": "A-077",
+    "task_id": "ZK-140",
+    "run_id": "20261209-183331-46e22cbd",
+    "class": "01",
+    "catalog_version": "0.1.0-dev.1",
+    "catalog_rubric_version": "0.1.0-dev.1",
+    "rubric_task_version": "0.1.0-dev.1",
+    "task_md_matches_archive": true,
+    "evidence_notes": "冻结输入 3 文件已核哈希；8D报告案例_副本.xlsx 抽取文本已核对 B17（整体偏小0.02-0.03cm、5.12cm）、H17 申请栏与 F15 进行中等原文；参考依据.md 给出 H7、H17 线索；模拟记录、存档说明全文读取。",
+    "uncertainties": [],
+    "materials_sha256": {
+      "8D报告案例_副本.xlsx": "0ce39cd62a1d47e78ce0998213fe7a184d4abccc8c89d357105f34bfde70f853",
+      "存档说明.md": "ea1fd1c0186e755b2d07836499b02b7a8c8bd1201c1039455acf262c0f367074",
+      "模拟记录.md": "2a7ea901a6c38dc6b595b0dc9518d446fc45b124b0fb27cd0356e85ea237fda2"
+    }
+  }
+}

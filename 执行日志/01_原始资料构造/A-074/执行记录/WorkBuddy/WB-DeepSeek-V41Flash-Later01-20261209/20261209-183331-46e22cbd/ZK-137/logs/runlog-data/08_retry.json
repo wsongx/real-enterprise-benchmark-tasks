@@ -1,0 +1,8 @@
+{
+  "retry_id": "R1",
+  "after_error_ref": "07_tool_error.json",
+  "action": "切换执行通道至 local editor_sdk，按品类调用 sheet_get_cell_data",
+  "result": "成功，取得混料表 26×4 区域原文",
+  "attempts_total": 2,
+  "note": "另有一次 openpyxl 直读尝试因宿主无该模块而未采用；未以此替代表格通道"
+}

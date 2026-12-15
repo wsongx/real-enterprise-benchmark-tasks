@@ -1,0 +1,23 @@
+{
+  "errors": [
+    {
+      "error_id": "ERR-TOOL-01",
+      "tool": "Bash + python openpyxl",
+      "stage": "读取 xlsx 工作表清单",
+      "symptom": "ModuleNotFoundError: No module named 'openpyxl'；同命令被沙箱安全策略拦截",
+      "impact": "无法用 openpyxl 读取，未产生任何数据改动",
+      "recovery": "改用 MCP 表格工具，再失败后改用标准库 zipfile+ElementTree 解析 xlsx",
+      "recovered": true
+    },
+    {
+      "error_id": "ERR-TOOL-02",
+      "tool": "mcp__sheetagent__resolve_local_excel",
+      "stage": "MCP 表格工具打开本地工作簿",
+      "symptom": "三次传参均被拒：反斜杠盘符路径报 INVALID_LOCAL_PATH；/d/... 被解析为 c:\\d\\... 报 LOCAL_PATH_NOT_FOUND；D:/... 仍报 INVALID_LOCAL_PATH（服务端要求以 / 开头的绝对路径，与 Windows 盘符不兼容）",
+      "impact": "该 MCP 通道不可用于本题，未打开或修改文件",
+      "recovery": "改用 python 标准库直接解析 xlsx 的 OOXML 结构",
+      "recovered": true
+    }
+  ],
+  "retry_policy_note": "仅重试读取方式，未改动材料与题目；所有失败均保留在本次日志"
+}

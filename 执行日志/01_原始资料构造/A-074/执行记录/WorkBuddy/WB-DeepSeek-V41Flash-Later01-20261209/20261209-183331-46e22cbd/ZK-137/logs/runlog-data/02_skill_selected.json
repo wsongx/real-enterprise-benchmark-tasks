@@ -1,0 +1,8 @@
+{
+  "selections": [
+    {"skill": "zkhw-enterprise-data", "explicit": true, "reason": "用户级自定义指令：每次会话都需要调用 Zkhw企业规范", "routing": "agent_direct"},
+    {"skill": "workbuddy-sheetagent", "explicit": false, "reason": "读取 xlsx 工作簿属表格任务，按路由规则进入表格入口", "routing": "host_auto"},
+    {"skill": "workbuddy-local-office-edit", "explicit": false, "reason": "表格引擎未挂载工作簿（No workbook open），改走本地 editor_sdk 只读通道", "routing": "agent_fallback_after_error"}
+  ],
+  "not_selected": [{"skill": "workbuddy-office-routing", "reason": "任务链路已由 sheetagent 与 local-office-edit 覆盖"}]
+}

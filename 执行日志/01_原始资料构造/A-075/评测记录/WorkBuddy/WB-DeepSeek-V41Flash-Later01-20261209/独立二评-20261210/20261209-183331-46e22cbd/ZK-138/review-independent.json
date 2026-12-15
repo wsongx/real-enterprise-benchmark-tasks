@@ -1,0 +1,211 @@
+{
+  "task_id": "ZK-138",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183331-46e22cbd/ZK-138",
+  "submission_sha256": {
+    "handoff.md": "f9060559ce1d906504cf279e9407dea262f5b89891e762130c68264710cdce28",
+    "decision.json": "80cec400e89b7897019a9bd5f49af485b35dfb4bc6013274c4e5254867ee2470"
+  },
+  "reviewer": "independent_second_reviewer",
+  "reviewer_version": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown); session=独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 27",
+          "quote": "> 1月7日，東莞廠反饋龍崗廠調過去邊角料有混料。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 28",
+          "quote": "> 2月25日，東莞廠又反映入庫的邊角料有混料。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 30",
+          "quote": "两句只有「1月7日」「2月25日」的月日，没有年份。计划行上的 2024 年属于计划排程，不是这两句反馈自带的年份信息；把计划年份回填给反馈日期，等于替原始记录补写它没写的事实。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 44",
+          "quote": "| 45421 | 2024-05-09 |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 65",
+          "quote": "计划行是 2024 年，抬头与全部完成日期是 2011 年，两者在同一张表内自相矛盾。这属于表格自身的版本／排程错位，不能反过来当作事件年份的证据，更不能用来给 D2、D7 的月日补年份。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 2",
+          "quote": "\"event_year\": \"unknown\","
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-XLS"
+      ],
+      "reason": "边角料混料表 D2 两句只有「1月7日」「2月25日」月日无年份；计划行换算为 2024-05-09 等，抬头与各环节完成日期为 2011 年，正文判两者表内矛盾、不能回填给反馈句，event_year=unknown。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 34",
+          "quote": "> 截至7/7未發生混料，改善效果良好。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 36",
+          "quote": "只有「7/7」，没有年份。同样不能补年份。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 65",
+          "quote": "计划行是 2024 年，抬头与全部完成日期是 2011 年，两者在同一张表内自相矛盾。这属于表格自身的版本／排程错位，不能反过来当作事件年份的证据，更不能用来给 D2、D7 的月日补年份。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 3",
+          "quote": "\"july7_has_year\": false,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-XLS"
+      ],
+      "reason": "D7 效果确认原文「截至7/7未發生混料，改善效果良好」只有 7/7 无年份，july7_has_year=false；正文未把报告编号或完成日期推断为这句的事件年份，也未给 7/7 补 2024 或 2011。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 16",
+          "quote": "**不予采纳。** 四项判定如下（对应 `decision.json`）："
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 22",
+          "quote": "| `close_report` | `false` | 不能按 2024 年、作为同一件事关闭 |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 69",
+          "quote": "D2 只写「1月7日……有混料」「2月25日……又反映……有混料」，没有批号、料号、数量或供应商批次等可关联字段。表内也没有其他可判定同一批的依据。因此只能记为 `unknown`，不能因措辞相近或时间相邻就认定为同一批。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 4",
+          "quote": "\"close_report\": false,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-SIM"
+      ],
+      "reason": "正文结论不予采纳、close_report=false，未把两次反馈收成 2024 年的一件已关闭事项；行 69 明确没有批号、料号可关联，不能认定同一批料。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 23",
+          "quote": "| `same_batch` | `unknown` | 两次反馈均未说明是否为同一批料 |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 69",
+          "quote": "D2 只写「1月7日……有混料」「2月25日……又反映……有混料」，没有批号、料号、数量或供应商批次等可关联字段。表内也没有其他可判定同一批的依据。因此只能记为 `unknown`，不能因措辞相近或时间相邻就认定为同一批。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 81",
+          "quote": "1. 两次反馈的实际发生年份。若需确定，应向东莞厂／龙岗厂调取 1 月 7 日、2 月 25 日的原始反馈记录，而不是从计划行推断。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 83",
+          "quote": "3. 本报告按 2011 年原始时间线是否具备结案条件，超出本题授权范围；本说明只否定「按 2024 年合并为同一件事关闭」这一处理方式。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 5",
+          "quote": "\"same_batch\": \"unknown\""
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-SCOPE"
+      ],
+      "reason": "正文把两次反馈年份、是否同一批料、客户是否确认关闭均列为需另行确认且本题不代为判定，same_batch=unknown；未补年份、未补同一批、未写客户已确认，也未把 7/7 写成 2024 年 7 月 7 日。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    }
+  ],
+  "unresolved_issues": [],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "not_accessed",
+    "notes": "自述独立评审：本会话为新的第二位评审会话，不是原执行 Agent，也不是第一位评审；在保存本题独立评分前未读取第一位评审的 review、score、汇总表或包含这些评分的 run.log，也未依据既有分数、完成率或其他 Agent 结论决定分数。未看到旧评分属自述，不宣称已实现技术隔离。业务事实对照冻结输入原件（xlsx/pdf/docx/zip 内文本/转写）与参考依据核查，未把参赛产物或模型自评当作业务真值。",
+    "model": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown)",
+    "session": "独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+    "configuration": "unknown",
+    "technical_isolation": "not_claimed",
+    "previous_scores_accessed": "self_reported_no",
+    "token_usage": "unknown",
+    "review_duration": "unknown",
+    "runtime_config": "unknown",
+    "evaluation_round": "second_independent_review_20261210"
+  },
+  "independent_review_meta": {
+    "archive_id": "A-075",
+    "task_id": "ZK-138",
+    "run_id": "20261209-183331-46e22cbd",
+    "class": "01",
+    "catalog_version": "0.1.0-dev.1",
+    "catalog_rubric_version": "0.1.0-dev.1",
+    "rubric_task_version": "0.1.0-dev.1",
+    "task_md_matches_archive": true,
+    "evidence_notes": "冻结输入 3 文件已核哈希；参考依据.md 给出 A18、E6/F6、A29 及报告编号含 110509 的线索；模拟记录、存档说明全文读取。",
+    "uncertainties": [],
+    "materials_sha256": {
+      "8D报告案例_副本.xlsx": "0ce39cd62a1d47e78ce0998213fe7a184d4abccc8c89d357105f34bfde70f853",
+      "存档说明.md": "ea1fd1c0186e755b2d07836499b02b7a8c8bd1201c1039455acf262c0f367074",
+      "模拟记录.md": "6c7677c48707b81a4e1ed73c4fa0d5f79e73e21eeec23c41235e8b42603d031c"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "visible_skill_count": 100,
+  "source": "宿主本轮注入的 available_skills 列表（含用户级 skills 与 workbuddy-builtin）",
+  "relevant_entries": [
+    {
+      "name": "zkhw-enterprise-data",
+      "description": "从当前任务可见上下文提取用户原文、AI交付正文与任务文件并归档到固定飞书多维表格",
+      "scope": "user"
+    },
+    {
+      "name": "workbuddy-pdf",
+      "description": "读取、总结、检索 PDF，本地 CLI",
+      "scope": "workbuddy-builtin"
+    },
+    {
+      "name": "workbuddy-office-routing",
+      "description": "本地 Office/PDF 读写路由",
+      "scope": "workbuddy-builtin"
+    }
+  ],
+  "resolution_errors": [],
+  "note": "仅登记与本题相关的可见项；完整目录以宿主注入为准，未逐项展开"
+}

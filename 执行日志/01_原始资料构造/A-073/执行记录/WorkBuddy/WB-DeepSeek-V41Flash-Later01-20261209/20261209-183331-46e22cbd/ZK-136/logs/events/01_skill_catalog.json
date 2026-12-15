@@ -1,0 +1,15 @@
+{
+  "visible_sources": [
+    "user: C:\\Users\\Admin\\.workbuddypro\\skills（11 个条目）",
+    "builtin: workbuddy-builtin（含 workbuddy-sheetagent、workbuddy-office-routing 等）",
+    "connector plugin caches: feishu、lexiang"
+  ],
+  "candidates_relevant_to_task": [
+    "workbuddy-sheetagent（表格统一入口）",
+    "zkhw-enterprise-data（用户级自定义指令要求每轮加载）",
+    "workbuddy-office-routing（文档类路由，本题未命中）"
+  ],
+  "resolution_errors": [],
+  "basis": "宿主本次会话注入的 available_skills 清单，未额外遍历磁盘目录",
+  "limitation": "清单只证明当时可见候选，不证明路由内部判定过程"
+}

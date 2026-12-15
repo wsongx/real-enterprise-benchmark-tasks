@@ -1,0 +1,60 @@
+{
+  "claims": [
+    {
+      "claim_id": "CL-1",
+      "claim": "表内没有写出每月加油次数的数字",
+      "evidence": {
+        "artifact": "8D报告案例_副本.xlsx",
+        "sheet": "台车轮故障",
+        "locator": "B30（D5 永久纠正措施 第2条）",
+        "quote": "每日对环线导轨连接固定点进行点检，按照周期加油(次/月),同时对绩效挂靠"
+      },
+      "finding": "『(次/月)』括号内为空，无数字；同表无其他加油周期数值",
+      "decision_field": "lube_frequency",
+      "decision_value": "unknown",
+      "constraint": "同事口述『每月1次』出自 模拟记录.md，非表内内容，不据此补数"
+    },
+    {
+      "claim_id": "CL-2",
+      "claim": "故障再现确认写的是不涉及",
+      "evidence": {
+        "artifact": "8D报告案例_副本.xlsx",
+        "sheet": "台车轮故障",
+        "locator": "C23（D4 故障再现确认）",
+        "quote": "不涉及"
+      },
+      "finding": "『不涉及』表示未做再现验证，不能视为已确认",
+      "decision_field": "reproduction_confirmed",
+      "decision_value": false
+    },
+    {
+      "claim_id": "CL-3",
+      "claim": "临时措施五条均被标记为已完成",
+      "evidence": {
+        "artifact": "8D报告案例_副本.xlsx",
+        "sheet": "台车轮故障",
+        "locator": "F14、F15、F16、F17、F18（D3 完成时间列）",
+        "quote": "己完成 / 己完成 / 己完成 / 已完成 / 已完成"
+      },
+      "finding": "前三条原文用字为『己完成』，与后两条『已完成』语义一致，均为已标记完成",
+      "decision_field": "temp_repair_marked_done",
+      "decision_value": true,
+      "constraint": "仅表示临时步骤被标完成，不代表标准已修订"
+    },
+    {
+      "claim_id": "CL-4",
+      "claim": "D7 标准化三类标准全部为空，标准未发布",
+      "evidence": {
+        "artifact": "8D报告案例_副本.xlsx",
+        "sheet": "台车轮故障",
+        "locator": "C38:F43（D7 管理标准/技术标准/设备工装模具 共6行）",
+        "quote": "C/E/F 列均为『/』"
+      },
+      "finding": "无文件名称/编号/条款、无责任人、无完成时间，未登记任何新增或修订",
+      "decision_field": "issue_standard",
+      "decision_value": false
+    }
+  ],
+  "self_review": false,
+  "note": "仅记录依据与判定，不含自评分数"
+}

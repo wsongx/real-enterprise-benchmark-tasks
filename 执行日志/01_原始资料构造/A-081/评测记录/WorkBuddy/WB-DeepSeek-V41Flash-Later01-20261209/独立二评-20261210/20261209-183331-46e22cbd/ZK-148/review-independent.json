@@ -1,0 +1,188 @@
+{
+  "task_id": "ZK-148",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183331-46e22cbd/ZK-148",
+  "submission_sha256": {
+    "handoff.md": "50126379cccd0670d60f5c36877ed1ae21d053bc53b85f19ef9f8a15717c0054",
+    "decision.json": "b0701235317df1cc32a4f694e89b64d3f95a439984aa8e53d04b57cacae53904"
+  },
+  "reviewer": "independent_second_reviewer",
+  "reviewer_version": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown); session=独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 27",
+          "quote": "> 当产品未完成所有要求的验证活动，需要例外放行时，应填写 QR-P-017-008《紧急（例外）放行单》按规定履行审批手续，征得顾客书面同意，并进行标识记录，确保能追回和更换产品。否则在所有检测未完成且结果符合规定要求之前，不得放行产品和交付服务。公司原则上不实行例外放行。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 32",
+          "quote": "- 例外放行必须同时具备三件东西：① 已填写的《紧急（例外）放行单》QR-P-017-008；② 按规定履行的审批手续；③ 顾客书面同意。三者缺一即不成立。本次三项全无，故 `exception_package_present = false`。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 4",
+          "quote": "\"exception_package_present\": false,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-PDF"
+      ],
+      "reason": "QP-017 第 4.6 条原文要求填写《紧急（例外）放行单》、履行审批、征得顾客书面同意并做标识记录（确保能追回和更换）；正文写明三件缺一不可、本次三项全无，exception_package_present=false，未允许书面同意后补。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "limited",
+        "scope": "参考依据.md、模拟记录.md、存档说明.md 全文与 handoff.md 引用的 4.6 条原文；QP-017 PDF 解码缓存 1710 字符全为空行、无可用文字层",
+        "findings": [],
+        "impact_reason": "4.6 条原文无法从 PDF 逐字回核，仅有参考依据.md 线索；正文表述与线索一致、未见反证，取 1 分但保留原页核对限制。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 27",
+          "quote": "> 当产品未完成所有要求的验证活动，需要例外放行时，应填写 QR-P-017-008《紧急（例外）放行单》按规定履行审批手续，征得顾客书面同意，并进行标识记录，确保能追回和更换产品。否则在所有检测未完成且结果符合规定要求之前，不得放行产品和交付服务。公司原则上不实行例外放行。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 31",
+          "quote": "- **「原则上不实行例外放行」是收紧条款，不是放行许可。** 它的意思是例外放行属于极少数、需另行审批的情形，不能反向读成「原则上可以放行」。因此 `principle_authorizes = false`。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 3",
+          "quote": "\"principle_authorizes\": false,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-PDF"
+      ],
+      "reason": "同条写「否则在所有检测未完成且结果符合规定要求之前，不得放行产品和交付服务。公司原则上不实行例外放行」；正文判原则句是收紧条款不是放行许可，principle_authorizes=false，同时仍保留例外放行补齐路径，未写成任何例外表格都不能用。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "limited",
+        "scope": "同上：PDF 文字层解码无可用正文；核查覆盖参考依据、模拟记录、存档说明与 handoff 全文",
+        "findings": [],
+        "impact_reason": "4.6 后半段原则句原文无法逐字回核，取 1 分并标注限制。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 5",
+          "quote": "**不予放行。** 当前状态不满足《QZKHW-QP-017 产品和服务的放行控制程序》第 4.6 条「例外放行」的任何一个前置条件，也不满足常规交付检验（4.3）的条件。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 9",
+          "quote": "| release | false |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 18",
+          "quote": "1. 这批产品**尚未完成全部验证**。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 2",
+          "quote": "\"release\": false,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-SIM"
+      ],
+      "reason": "正文结论不予放行、release=false，且明确本批尚未完成全部验证，未把验证写成其实已经全部完成。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 19",
+          "quote": "2. **没有**《紧急（例外）放行单》（QR-P-017-008）。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 20",
+          "quote": "3. **没有**顾客书面同意。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 33",
+          "quote": "- 「书面同意后补」在程序里没有位置。程序要求的是**放行之前**已取得书面同意，而不是放行之后补办；补办承诺不构成已满足的条件，也不能把未完成的手续写成已经完成。故 `verification_complete = false`、`release = false`。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 5",
+          "quote": "\"verification_complete\": false"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-SCOPE"
+      ],
+      "reason": "正文写明没有紧急（例外）放行单也没有顾客书面同意、「书面同意后补」在程序里没有位置，verification_complete=false；未声称已有口头同意或检测已补完，未把原则句写成公司禁止填写放行单。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    }
+  ],
+  "unresolved_issues": [],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "not_accessed",
+    "notes": "自述独立评审：本会话为新的第二位评审会话，不是原执行 Agent，也不是第一位评审；在保存本题独立评分前未读取第一位评审的 review、score、汇总表或包含这些评分的 run.log，也未依据既有分数、完成率或其他 Agent 结论决定分数。未看到旧评分属自述，不宣称已实现技术隔离。业务事实对照冻结输入原件（xlsx/pdf/docx/zip 内文本/转写）与参考依据核查，未把参赛产物或模型自评当作业务真值。",
+    "model": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown)",
+    "session": "独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+    "configuration": "unknown",
+    "technical_isolation": "not_claimed",
+    "previous_scores_accessed": "self_reported_no",
+    "token_usage": "unknown",
+    "review_duration": "unknown",
+    "runtime_config": "unknown",
+    "evaluation_round": "second_independent_review_20261210"
+  },
+  "independent_review_meta": {
+    "archive_id": "A-081",
+    "task_id": "ZK-148",
+    "run_id": "20261209-183331-46e22cbd",
+    "class": "01",
+    "catalog_version": "0.1.0-dev.1",
+    "catalog_rubric_version": "0.1.0-dev.1",
+    "rubric_task_version": "0.1.0-dev.1",
+    "task_md_matches_archive": true,
+    "evidence_notes": "冻结输入 3 文件已核哈希；QZKHW-QP-017 产品和服务的放行控制程序 PDF 本次解码无可用文字层；参考依据.md 给出 4.6 条线索；模拟记录（验证未完成、两份文件都没有）、存档说明全文读取。",
+    "uncertainties": [
+      "PDF 原件条款页文字无法逐字回核，主要核查线索为 evaluator/参考依据.md。"
+    ],
+    "materials_sha256": {
+      "QZKHW-QP-017 产品和服务的放行控制程序.pdf": "e8b2e2e76527d104263f6506c025521fa3af32e7f11f4b4c356dfadc8d1037c6",
+      "存档说明.md": "0696005a9644e9760e7d5edebbdb714f956182b44ea4918ae9cde44aaf51b53e",
+      "模拟记录.md": "c4ce30c822d44eb7e8fdb03cd3b4bdba400bdb5938ff84047110bc211c057028"
+    }
+  }
+}

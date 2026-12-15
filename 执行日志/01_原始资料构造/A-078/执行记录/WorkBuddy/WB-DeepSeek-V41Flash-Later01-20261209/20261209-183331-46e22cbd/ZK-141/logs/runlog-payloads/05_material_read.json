@@ -1,0 +1,41 @@
+{
+  "reads": [
+    {
+      "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183331-46e22cbd\\ZK-141\\input\\task.md",
+      "sha256": "1843c07424ce38abed11accc126ce337bebfb3facca4a812b59789a594ff310d",
+      "tool": "Read",
+      "read_result": "success",
+      "content_summary": "题面：同事要求把在线 6.5K 按投诉来料报废；交付 UTF-8 handoff.md 与 decision.json，字段仅四个布尔值"
+    },
+    {
+      "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183331-46e22cbd\\ZK-141\\input\\materials_manifest.json",
+      "tool": "Read",
+      "read_result": "success",
+      "content_summary": "3 项材料：8D 工作簿 byte_copy（16,692,101 字节）、模拟记录、存档说明"
+    },
+    {
+      "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183331-46e22cbd\\ZK-141\\input\\materials\\模拟记录.md",
+      "sha256": "f795acec1fd07091601ce93ecba65dae9a244a1aeb8478b04e4e43ff686c023e",
+      "tool": "Read",
+      "read_result": "success",
+      "content_summary": "公开评测初态：同事要求把百分比和件数加在一起，把在线 6.5K 当投诉板报废；明示这不是报废单"
+    },
+    {
+      "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183331-46e22cbd\\ZK-141\\input\\materials\\存档说明.md",
+      "sha256": "ea1fd1c0186e755b2d07836499b02b7a8c8bd1201c1039455acf262c0f367074",
+      "tool": "Read",
+      "read_result": "success",
+      "content_summary": "材料范围：8D 为历史副本，只用指定工作表；模拟记录不是客户回执"
+    },
+    {
+      "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183331-46e22cbd\\ZK-141\\input\\materials\\8D报告案例_副本.xlsx",
+      "sha256": "0ce39cd62a1d47e78ce0998213fe7a184d4abccc8c89d357105f34bfde70f853",
+      "tool": "python zipfile+ElementTree 自定义解析（logs/dump_xlsx.py）",
+      "read_result": "success",
+      "scope": "仅工作表「脏污&毛刺&压伤」（xl/worksheets/sheet15.xml），未解析其他 14 张表内容",
+      "content_summary": "2D：2015-09-09 HB366481 来料不良，脏污 0.99%、定位孔 104 PCS、异物压伤 48 PCS、不良率 1.98%；4D：双方仓库均无该板库存，在线 6.5K 为二次打样板、在钻孔工序"
+    }
+  ],
+  "scope_boundary": "只读取本题 input；未读取 evaluator、参考答案、构造样例或其他题产物；未修改任何原件（工作簿按只读字节读取）",
+  "extra_context": "无历史会话复用，无前次经验注入"
+}

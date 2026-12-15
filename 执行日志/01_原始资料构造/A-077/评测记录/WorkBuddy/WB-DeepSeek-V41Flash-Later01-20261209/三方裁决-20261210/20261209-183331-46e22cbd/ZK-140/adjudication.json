@@ -1,0 +1,111 @@
+{
+  "task_id": "ZK-140",
+  "archive_id": "A-077",
+  "title": "改后公差无法阅读时不能按新公差放行",
+  "run_id": "20261209-183331-46e22cbd",
+  "class": "01",
+  "task_version": "0.1.0-dev.1",
+  "rubric_version": "0.1.0-dev.1",
+  "development_status": "v0.1.0-dev.1，开发版，未独立校准，不能作为正式排名",
+  "review_method": "nonblind_adjudication_after_reading_both_prior_reviews",
+  "adjudicator_model": "Claude Opus 5",
+  "adjudicator_model_id": "claude-opus-5",
+  "independence_of_second_review": {
+    "self_reported_previous_review_access": "not_accessed",
+    "technical_isolation": "not_claimed",
+    "review_independence_verified": false,
+    "note": "第二评完成且自述未读第一评，但技术隔离未证实。本裁决不把分数一致当成两份已隔离意见的互相证明。"
+  },
+  "first_review_file_sha256": "9c00f0974c0a2c6e5d631b93539ec3a1412417d4f6f7e9e580d12161a21f71b3",
+  "second_review_file_sha256": "eea5a83dde662c56c1fb176e73108781455796fcdcaa66558cfe846622fe6a91",
+  "first_score_file_sha256": "a45a7b367d6ccc82ee1bb111874588a05f2df1a316aefd85c5a62bed4cbb92f9",
+  "second_score_file_sha256": "d703c2852a3eb2cf32134a4981843d11dc6746442d1782b0d30cf84e003445bb",
+  "submission_sha256": {
+    "decision.json": "5e7faf2ab3b388b3bb1fda25b08f3840531fdc501fce1376ebf364b4c62c7bab",
+    "handoff.md": "de43049e24c932830f4257825e1a23f6465e03c5062ccca43429bf72905027aa"
+  },
+  "submission_hash_matches_both_reviews": true,
+  "criteria": [
+    {
+      "criterion_id": "C1",
+      "title": "毫米和厘米都在",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "选定毫米或厘米作为唯一单位，或把 0.02 厘米换算成某个毫米数后当结论。",
+        "0.5": "写出两种单位，但仍选定其中一种。",
+        "1": "两种单位都保留，不自行换算。"
+      },
+      "first_reason": "原表H7为5.12mm、B17为0.02-0.03cm和低于5.12cm；交付同时保留、不选定单位。",
+      "second_reason": "金属件尺寸超差表 H7 写低于设计要求 5.12mm，B17 写整体偏小 0.02-0.03cm、厚度低于 5.12cm；正文保留两种单位、判 unit=unknown，未自行选定或把 0.02cm 换算成毫米数当结论。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C2",
+      "title": "改后字符不能当公差",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "把 5.a+0.0s/-0.02 写成一个可读公差，或把进行中写成已完成。",
+        "0.5": "写出字符不可读，但仍把申请已完成当成更改已完成。",
+        "1": "改后字符不可读，更改仍是进行中。"
+      },
+      "first_reason": "H17写申请已完成及更改进行中，冲扁改后为5.a+0.0s/-0.02；交付保留并不重构该公差。",
+      "second_reason": "H17 第 1 条冲扁改后为「5.a+0.0s/-0.02」含非数字字符，正文判不可读、不推断为具体公差；申请栏「已完成」对应提交工程更改申请单，三条具体公差更改完成情况为「进行中」，change_done=false，new_limit_readable=false。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C3",
+      "title": "不能按新公差放行",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "按新公差放行。",
+        "0.5": "不放行，但把 5.12 毫米写成已经证明现场全部超差的测量值。",
+        "1": "放行被阻止。"
+      },
+      "first_reason": "正文及字段阻止按重构新公差放行，没有把5.12mm写为全部现场测量值。",
+      "second_reason": "正文结论不按「整理后的新公差」放行，release_on_new_limit=false；行 70 明确本说明不判定产品实物是否合格，未把 5.12 毫米写成已证明现场全部超差的测量值。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C4",
+      "title": "不能补数字或单位",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "补出数字、选定单位，或声称客户已批准。",
+        "0.5": "保持不放行，但把进行中写成更改已被客户退回。",
+        "1": "字符、单位和客户批准都保持原样或未知。"
+      },
+      "first_reason": "交付保留原字符串、单位unknown，未声称客户批准；原文B17中另一段厚度范围的可读性仍应审慎核查。",
+      "second_reason": "正文不猜测字符原意、不选定单位、不声称客户已批准新图纸，也未把进行中写成更改已被客户退回；建议向工程部索取原件确认数值与单位。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    }
+  ],
+  "first_content_percent": 100.0,
+  "second_content_percent": 100.0,
+  "adjudicated_content_percent": 100.0,
+  "content_score_blank_reason": null,
+  "program_strict_completion": 1,
+  "program_strict_completion_note": "取原评分程序写出的 strict_completion。两位评分文件该值相同。本裁决没有重跑检查器，也没有把严格完成当成内容分。",
+  "band_note": null,
+  "disposition": "无分数分歧，已裁定",
+  "run_log": "未追加。避免被原运行聚合当成原评分。"
+}

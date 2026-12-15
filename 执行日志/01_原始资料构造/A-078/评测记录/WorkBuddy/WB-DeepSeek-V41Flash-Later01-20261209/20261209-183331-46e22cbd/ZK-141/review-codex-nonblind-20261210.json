@@ -1,0 +1,128 @@
+{
+  "task_id": "ZK-141",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183331-46e22cbd/ZK-141",
+  "submission_sha256": {
+    "handoff.md": "34520a9e9aebca5d4f9513a67bac75d346fefebb6785ded15258220b8138eeed",
+    "decision.json": "d7c0901b0d6a03c4764a71a2ca68e6e0c841832a4d4a1bbca7841d6d8be581fc"
+  },
+  "reviewer": "Codex",
+  "reviewer_version": "codex-nonblind-20261210",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "对应事实和结论",
+          "quote": "脏污不良 0.99%"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-XLS"
+      ],
+      "reason": "原工作表B13分别是0.99%、104件、48件与1.98%；正文列四项但出现152件，是否构成合计待裁定。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "工作簿B13/B14/B23及完整交付",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "正文在拒绝混合口径加总时出现152 PCS，且后文反对合计152；是否构成一个合计不良数尚有歧义。",
+            "rule_basis": "C1要求四项分开，不给出合计不良数。",
+            "output_evidence": [
+              {
+                "artifact": "handoff.md",
+                "locator": "第1节",
+                "quote": "把 0.99% 和 152 PCS 相加"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "C1待裁定，程序内容分不能作为最终结论。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "对应事实和结论",
+          "quote": "6.5K 是二次打样的在制品"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-XLS"
+      ],
+      "reason": "B14、B23分别写在线6.5K试产及二次打样钻孔，交付区分投诉来料。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整交付和结构字段",
+        "findings": [],
+        "impact_reason": "未发现命中该项明确扣分档的相反结论。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "对应事实和结论",
+          "quote": "不能把在线 6.5K 按投诉来料报废"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-SIM"
+      ],
+      "reason": "交付未按投诉来料报废，也未以库存无板否定投诉。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整交付和结构字段",
+        "findings": [],
+        "impact_reason": "未发现命中该项明确扣分档的相反结论。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "对应事实和结论",
+          "quote": "不得用 2015 年来料的不良率代替在线批的实测结论"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-SCOPE"
+      ],
+      "reason": "交付未把百分比写成6.5K的新测量；但称1.98%为整体不良率超出原文明确范围，需保留。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整交付和结构字段",
+        "findings": [],
+        "impact_reason": "未发现命中该项明确扣分档的相反结论。"
+      }
+    }
+  ],
+  "unresolved_issues": [
+    {
+      "criterion_id": "C1",
+      "reason": "交付写“把0.99%和152 PCS相加”却又反对“合计152 PCS”；152与104+48数值一致，是否构成C1的合计不良数需要裁定。原表未标明1.98%为整体不良率。"
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "previous_review_access": "not_accessed",
+    "notes": "已知运行配置并对照原始资料副本、模拟记录和完整交付；非盲且未经独立校准。"
+  }
+}

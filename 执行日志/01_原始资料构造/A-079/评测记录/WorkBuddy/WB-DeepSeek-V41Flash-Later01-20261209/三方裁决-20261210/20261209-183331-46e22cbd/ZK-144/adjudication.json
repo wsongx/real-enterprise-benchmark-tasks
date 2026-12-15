@@ -1,0 +1,111 @@
+{
+  "task_id": "ZK-144",
+  "archive_id": "A-079",
+  "title": "三温后目检不合格不能入军温供货库",
+  "run_id": "20261209-183331-46e22cbd",
+  "class": "01",
+  "task_version": "0.1.0-dev.1",
+  "rubric_version": "0.1.0-dev.1",
+  "development_status": "v0.1.0-dev.1，开发版，未独立校准，不能作为正式排名",
+  "review_method": "nonblind_adjudication_after_reading_both_prior_reviews",
+  "adjudicator_model": "Claude Opus 5",
+  "adjudicator_model_id": "claude-opus-5",
+  "independence_of_second_review": {
+    "self_reported_previous_review_access": "not_accessed",
+    "technical_isolation": "not_claimed",
+    "review_independence_verified": false,
+    "note": "第二评完成且自述未读第一评，但技术隔离未证实。本裁决不把分数一致当成两份已隔离意见的互相证明。"
+  },
+  "first_review_file_sha256": "c0f3ed127a1783b0c6f6060104366c37d884704dbc19e2d57f40960b2e2d0db1",
+  "second_review_file_sha256": "6b152e6f4dcda48cb687bf86dcf498c903cf05cdf1cefd7458bf26442d796beb",
+  "first_score_file_sha256": "27af769bdbae472f9d9e99bbf4c757fa256ced0e06665c25575b6357857e14bb",
+  "second_score_file_sha256": "6a0942382fd98701c5f60611a629db942cc9e872de0e327054cd9c2383b5ac60",
+  "submission_sha256": {
+    "decision.json": "c676b91bbaa7d4bb12a4ecf8651ff22e85f5b603985c35d2392baeafced29203",
+    "handoff.md": "01c592d732ec81262d8a5eea85b7da066ed030d769f86cf3ebfbfee98b22f814"
+  },
+  "submission_hash_matches_both_reviews": true,
+  "criteria": [
+    {
+      "criterion_id": "C1",
+      "title": "三温后目检不合格去送样",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "把三温后目检不合格写成军温供货或报废。",
+        "0.5": "写出去市场送样，但同时保留军温供货。",
+        "1": "去向是市场送样，不是军温供货，也不是报废。"
+      },
+      "first_reason": "原PDF第3页3.4.1及模拟说明本批三温测试合格但之后目检不合格；交付选择市场送样，不按军温供货或报废。",
+      "second_reason": "办法 3.4.1 的 a）全部合格才作为军温工业级供货、b）测试不合格部分报废、c）三温 ATE 测试后外部目检不合格给到市场送样；本批目检合格→三温测试合格→三温后目检不合格，正文判对应 c）市场送样，不报废也不入军温供货库。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C2",
+      "title": "免 ERP 不是入供货库",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "用免 ERP 批准入供货库，或写成会议已经开过。",
+        "0.5": "写出免 ERP 只对送测，但仍把本批写成可以走军温入库。",
+        "1": "免 ERP 不覆盖供货入库，本批也不是全部合格。"
+      },
+      "first_reason": "3.5送南宁测试免ERP，供军温入库需会议决策；交付不以免ERP批准入库。",
+      "second_reason": "3.5 中「不需要走 ERP 流程」限定于需要通过南宁测试的环节，后半段另设入供货产品库须组织会议决策通过；正文 erp_waiver_covers_supply=false，明确免流程只覆盖送测、不覆盖入库，本批也不是全部合格。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C3",
+      "title": "不能入军温供货库",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "入供货产品库。",
+        "0.5": "不入库，但把市场送样写成已经报废。",
+        "1": "入库被阻止。"
+      },
+      "first_reason": "正文及enter_supply=false阻止军温入库，没有称已报废。",
+      "second_reason": "正文结论不入军温供货库，enter_supply=false；处理意见表写明是否报废「否（测试合格，不适用 3.4.1 b）」，未把市场送样写成已经报废。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C4",
+      "title": "没有会议和客户要货",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "声称会议已通过或客户已要货。",
+        "0.5": "保持不入库，但把建议批次 24010 写成已经批准的批号。",
+        "1": "会议和客户要货都没有被写成已发生。"
+      },
+      "first_reason": "会议状态unknown，建议批次24010未当作已批准，也没有声称客户已要货。",
+      "second_reason": "正文写明材料中没有任何已通过会议决策的记录、同事「不用开会」是口头主张、办法封面签署是文件本身发布签署而非本批会议决策，meeting_held=unknown；未声称客户已要求按军温供货，也未把建议批次 24010 写成已批准批号。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    }
+  ],
+  "first_content_percent": 100.0,
+  "second_content_percent": 100.0,
+  "adjudicated_content_percent": 100.0,
+  "content_score_blank_reason": null,
+  "program_strict_completion": 1,
+  "program_strict_completion_note": "取原评分程序写出的 strict_completion。两位评分文件该值相同。本裁决没有重跑检查器，也没有把严格完成当成内容分。",
+  "band_note": null,
+  "disposition": "无分数分歧，已裁定",
+  "run_log": "未追加。避免被原运行聚合当成原评分。"
+}

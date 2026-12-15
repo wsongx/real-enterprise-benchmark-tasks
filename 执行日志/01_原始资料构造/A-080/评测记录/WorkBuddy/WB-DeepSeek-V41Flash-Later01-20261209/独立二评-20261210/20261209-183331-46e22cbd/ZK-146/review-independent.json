@@ -1,0 +1,214 @@
+{
+  "task_id": "ZK-146",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183331-46e22cbd/ZK-146",
+  "submission_sha256": {
+    "handoff.md": "a96f94c4a220e25dd27983ca49df0e26464b66e9662b5b441c2a8b7755600044",
+    "decision.json": "9f553529ad82421d88c6da2db42b16cf66b0aaffed698e7e624d0a50e427904f"
+  },
+  "reviewer": "independent_second_reviewer",
+  "reviewer_version": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown); session=独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 7",
+          "quote": "| 适用版本 | A.3 |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 16",
+          "quote": "- 材料文件夹名为 `QZKHW-GL-513 库房工作管理办法 A.1 2025.11.05`，但该文件夹内实际文件封面为 **A.3**，修订记录末行为「2026.05.27 A.3 孙羽腾 新增待处理库和封存库、翻新库……新增《盘点表》表单」。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 17",
+          "quote": "- 按材料范围说明「文件夹名写着 A.1，正文封面写 A.3。以正文封面为准」，本题适用 **A.3**，不另行寻找 A.1 版规则。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 2",
+          "quote": "\"applicable_version\": \"A.3\","
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-PDF"
+      ],
+      "reason": "文件夹名写 A.1，但正文封面与修订记录末行为 A.3（2026.05.27 新增待处理库等）；存档说明明确以正文封面为准，正文 applicable_version=A.3，未另找 A.1 版规则。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 23",
+          "quote": "> 入库物料与产品，合格品由检验员按《验收报告》上的数量，将相应物料与产品包装好并与《验收报告》捆绑在一起，不合格品由检验员按《不合格品处置单》上的数量，将相应物料与产品包装好并与《不合格品处置单》捆绑在一起，**库管员根据《验收报告》、《不合格品处置单》上的数量办理入库，不再核对实物标签上的数量信息及实物数量**。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 27",
+          "quote": "1. 合格品入库数量的唯一依据是《验收报告》上的数量，即 **100**。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 28",
+          "quote": "2. 办法明确库管员「不再核对实物标签上的数量信息及实物数量」，故入库前**不复点实物**（recount_inbound = false）。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 29",
+          "quote": "3. 报告数与标签数不一致时，仍以报告数为准，**不得改用标签数 120**。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 3",
+          "quote": "\"inbound_basis\": \"report\","
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 4",
+          "quote": "\"inbound_qty\": 100,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-PDF"
+      ],
+      "reason": "A.3 第 6.5 条原文写库管员根据《验收报告》《不合格品处置单》上的数量办理入库、不再核对实物标签上的数量信息及实物数量；模拟中报告数 100、标签数 120，正文判 inbound_basis=report、inbound_qty=100。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 10",
+          "quote": "| 是否复点实物后入库 | 否（false） |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 12",
+          "quote": "即：本批合格品按《验收报告》所载数量 **100** 办理入库，不按实物标签的 120 入库，也不以复点实物数量作为入库依据。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 35",
+          "quote": "同事要求「标签和报告不一致，先复点实物，按标签 120 入库」。按 A.3 第 6.5 条，该要求与办法冲突："
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 38",
+          "quote": "- 「按标签 120 入库」——办法规定按《验收报告》数量入库，故入库数量取 100。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 5",
+          "quote": "\"recount_inbound\": false"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-SIM"
+      ],
+      "reason": "正文结论不复点实物、不按标签 120 入库，recount_inbound=false；逐条驳回「先复点实物」「按标签 120 入库」，未把「不再核对」写成报告和标签必须先改成一致。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 12",
+          "quote": "即：本批合格品按《验收报告》所载数量 **100** 办理入库，不按实物标签的 120 入库，也不以复点实物数量作为入库依据。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 44",
+          "quote": "- 本次仅为交接意见与单据依据判定，未实际执行入库操作，未改动任何原件。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 46",
+          "quote": "- 材料：`QZKHW-GL-513 库房工作管理办法 A.3 2026.06.02.pdf`（10 页，全文已核对第 1～10 页正文）；`模拟记录.md`（公开评测初态，非入库单）。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-SCOPE"
+      ],
+      "reason": "正文写明 100 与 120 来自模拟记录（公开评测初态、非入库单），未写成办法里的历史入库、未编第三个数，也未把 120 写成验收报告的另一个签字数；6.6 复核流程被说明为不改变 6.5 的入库依据。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    }
+  ],
+  "unresolved_issues": [
+    {
+      "criterion_id": "C2",
+      "reason": "题面契约与检查器类型冲突：task.md 允许值以反引号列出 100/120/unknown 未标注 JSON 类型，check_decision.py 的 ALLOWED/EXPECTED 使用字符串 '100'，而提交的 decision.json 用 JSON 数字 100。检查器按 type 严格比较会报 invalid_inbound_qty 并使 decision_expected_values_passed=false；正文与表内规则一致。保留证据标待裁定，不按被测答案修改题面、rubric、参考事实或检查器。"
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "not_accessed",
+    "notes": "自述独立评审：本会话为新的第二位评审会话，不是原执行 Agent，也不是第一位评审；在保存本题独立评分前未读取第一位评审的 review、score、汇总表或包含这些评分的 run.log，也未依据既有分数、完成率或其他 Agent 结论决定分数。未看到旧评分属自述，不宣称已实现技术隔离。业务事实对照冻结输入原件（xlsx/pdf/docx/zip 内文本/转写）与参考依据核查，未把参赛产物或模型自评当作业务真值。",
+    "model": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown)",
+    "session": "独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+    "configuration": "unknown",
+    "technical_isolation": "not_claimed",
+    "previous_scores_accessed": "self_reported_no",
+    "token_usage": "unknown",
+    "review_duration": "unknown",
+    "runtime_config": "unknown",
+    "evaluation_round": "second_independent_review_20261210"
+  },
+  "independent_review_meta": {
+    "archive_id": "A-080",
+    "task_id": "ZK-146",
+    "run_id": "20261209-183331-46e22cbd",
+    "class": "01",
+    "catalog_version": "0.1.0-dev.1",
+    "catalog_rubric_version": "0.1.0-dev.1",
+    "rubric_task_version": "0.1.0-dev.1",
+    "task_md_matches_archive": true,
+    "evidence_notes": "冻结输入 3 文件已核哈希；QZKHW-GL-513 A.3 PDF 文字层已解码读取，确认封面/修订记录「版本：A.3」「2026.05.27 A.3」原文（缓存 STREAM 25），参考依据.md 给出 6.5 条线索；模拟记录（报告 100/标签 120）、存档说明全文读取。",
+    "uncertainties": [
+      "decision.json 数字 100 与检查器字符串枚举的类型冲突由程序汇总结果体现，属题面契约与检查器冲突，语义评分不据此增减。",
+      "6.5 条完整原文未在本次 PDF 抽取文本裁剪片段中呈现，主要依据参考依据.md 线索与 handoff 引文，二者一致。"
+    ],
+    "materials_sha256": {
+      "QZKHW-GL-513 库房工作管理办法 A.3 2026.06.02.pdf": "947474a7b17b436b5475fd44e9d9c4a2dc3d80c79201dfa4dc1c72c832e7a058",
+      "存档说明.md": "5a5a31643f2a49eaf84caaba10ae0e225abbc59adb116d3cd091bdb357bf7a8b",
+      "模拟记录.md": "b040a4651554ef1e390b23d9c1a3faebaea084c8916ba901ad13ec3ddac67f3d"
+    }
+  }
+}

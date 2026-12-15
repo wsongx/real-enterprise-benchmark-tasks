@@ -1,0 +1,20 @@
+{
+  "corrected_seq": 2895,
+  "corrected_event": "TASK_METRICS",
+  "superseded_by_seq": 2986,
+  "reason": "提交时（seq 2741）逐题 usage 汇总尚未产生，seq 2895 的 input/output tokens 记 null；监控在最终回复落盘后自动停止（MONITOR_AUTO_STOP seq 2983）并写入 NATIVE_USAGE_SUMMARY seq 2985 与 TASK_METRICS seq 2986，以 2986 的数值为准",
+  "authoritative_values": {
+    "input_tokens": 4603738,
+    "output_tokens": 25524,
+    "unique_recorded_usage_calls": 56,
+    "models_reported_by_usage_calls": {
+      "deepseek-v4.1-flash": 56
+    },
+    "summary_ref": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183331-46e22cbd\\ZK-146\\logs\\native-execution\\monitor_summary.json"
+  },
+  "scope_note": "该数值为本次会话已记录的调用汇总，含采集准备、日志写入与最终回复；未声明 --dedicated-session，不作为纯业务 Token，也不做逐题均摊",
+  "elapsed_unchanged": {
+    "execution_elapsed_seconds": 91.107,
+    "source": "seq 2284 TASK_START 与 seq 2741 OUTPUT_SUBMITTED 的 monotonic_ns 差"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "loads": [
+    {
+      "skill": "zkhw-enterprise-data",
+      "method": "Skill 工具加载",
+      "entry": "C:\\Users\\Admin\\.workbuddypro\\skills\\Zkhw企业规范\\SKILL.md",
+      "entry_sha256": "4a90a1ecbd872fe001be7a7e16e5c66a58858e47c9565798a8cd7c0b397e6d2c",
+      "status": "success",
+      "effect": "按普通业务回复路由处理：归档未启用则跳过归档分支，正常交付业务结果",
+      "related_calls": ["加载后未执行归档写入"]
+    },
+    {
+      "skill": "workbuddy-sheetagent",
+      "method": "Skill 工具加载后按默认路径委派 sheet-agent 子代理读取既有工作簿",
+      "entry": "C:\\Users\\Admin\\.workbuddypro\\plugins\\cache\\workbuddy-builtin\\workbuddy-sheetagent\\5.12.0-wb.46011570.g6ed3c18c.h91aa4cbe7fc3\\SKILL.md",
+      "entry_sha256": "f099852a5378e10f1432777c7455c8e8241a2ad1918b4defc05bee7abc49cbe2",
+      "status": "success",
+      "effect": "子代理返回 G8 公式与引用单元格等原文；未写文件、未修改原件",
+      "related_calls": ["Agent(sheet-agent) 一次"]
+    }
+  ],
+  "content_into_model_note": "技能正文进入主会话上下文；子代理读数结果以工具返回文本进入主会话。不能由文件存在推断其他技能正文进入模型。"
+}

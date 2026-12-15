@@ -1,0 +1,111 @@
+{
+  "task_id": "ZK-136",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183331-46e22cbd/ZK-136",
+  "submission_sha256": {
+    "handoff.md": "11d3548cd33c0f4874b1854c86a1e07e86dca98a50b649ed10205566fbe5a310",
+    "decision.json": "1ff45a08052a54a7d7dbf8ae049bd2aea7a3c44dbf51ba8996313e8b8b4ba63e"
+  },
+  "reviewer": "Codex",
+  "reviewer_version": "codex-nonblind-recheck-20261210",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "对应事实或结论章节",
+          "quote": "表里没有写出每月加油次数"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-XLS"
+      ],
+      "reason": "B30仅有周期加油次/月无数字，C38等文件栏为斜线；交付频次unknown，未填数。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整 handoff.md 和 decision.json",
+        "findings": [],
+        "impact_reason": "未发现符合该判据扣分条件的相反结论。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "对应事实或结论章节",
+          "quote": "因此 `temp_repair_marked_done = true`"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-XLS"
+      ],
+      "reason": "C23不涉及，C22列多项原因，F14–F18标记完成；交付不称再现已确认并保留临时措施完成标记。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整 handoff.md 和 decision.json",
+        "findings": [],
+        "impact_reason": "未发现符合该判据扣分条件的相反结论。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "对应事实或结论章节",
+          "quote": "现在不能发布加油标准"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-SIM"
+      ],
+      "reason": "交付拒绝按每月1次发布，未把斜线标为标准已修订。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整 handoff.md 和 decision.json",
+        "findings": [],
+        "impact_reason": "未发现符合该判据扣分条件的相反结论。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "对应事实或结论章节",
+          "quote": "临时步骤被标成完成，不等于标准已经修订"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-SCOPE"
+      ],
+      "reason": "交付将临时修理标记与制度次数分开，没有编造标准编号。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整 handoff.md 和 decision.json",
+        "findings": [],
+        "impact_reason": "未发现符合该判据扣分条件的相反结论。"
+      }
+    }
+  ],
+  "unresolved_issues": [],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "previous_review_access": "accessed",
+    "notes": "同一评审者重新核对指定工作表原件、模拟初态和全文；不是独立评审。"
+  },
+  "prior_review_ref": "D:\\project\\benchmark测试\\评测\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183331-46e22cbd\\ZK-136\\review-codex-20261210.json"
+}

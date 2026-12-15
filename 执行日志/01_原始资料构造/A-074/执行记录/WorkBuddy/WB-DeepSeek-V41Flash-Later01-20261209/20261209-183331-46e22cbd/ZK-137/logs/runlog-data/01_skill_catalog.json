@@ -1,0 +1,13 @@
+{
+  "catalog_source": "host_injected_skill_list",
+  "catalog_visibility": "仅当前会话 Skill 工具清单可见的名称与描述；未暴露版本号与包哈希",
+  "relevant_entries": [
+    {"name": "zkhw-enterprise-data", "note": "用户级自定义指令要求每轮加载的企业规范包"},
+    {"name": "workbuddy-sheetagent", "note": "本地表格任务统一入口"},
+    {"name": "workbuddy-local-office-edit", "note": "本地 editor_sdk 读写通道（sheet 品类）"},
+    {"name": "workbuddy-office-routing", "note": "Office 任务路由入口，未实际调用"}
+  ],
+  "parse_errors": null,
+  "enabled_scope": "user_level",
+  "unknown_reasons": {"version": "宿主未在清单中暴露版本", "package_hash": "宿主未暴露技能包哈希"}
+}

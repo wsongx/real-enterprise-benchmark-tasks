@@ -1,0 +1,226 @@
+{
+  "format": "run-log-3",
+  "log_ref": {
+    "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183331-46e22cbd\\run.log",
+    "sha256": "6db026e93a6a7da0172a72f9257cdfb51eab01b9d80988f391e1e8b9ef427ca7"
+  },
+  "event_count": 3023,
+  "envelope_errors": [
+    "Task IDs outside declared audit scope: ZK-128, ZK-129, ZK-130, ZK-134, ZK-135, ZK-136, ZK-137, ZK-138, ZK-139, ZK-140, ZK-141, ZK-146"
+  ],
+  "expected_task_ids": [
+    "ZK-144"
+  ],
+  "core_record_structure_valid": false,
+  "record_structure_valid": false,
+  "tasks": [
+    {
+      "task_id": "ZK-144",
+      "criterion_scores": {},
+      "partial_credit_as_reported": null,
+      "strict_completion_as_reported": null,
+      "checkpoint_status": "unknown",
+      "elapsed_seconds": 173.8,
+      "input_tokens": null,
+      "output_tokens": null,
+      "metrics": {
+        "execution": {
+          "elapsed_seconds": {
+            "value": 173.8,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183331-46e22cbd\\run.log",
+              "locator": "TASK_START logged_at=2026-12-09T13:19:10.695942+00:00 至 output 冻结"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "input_tokens": {
+            "value": null,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183331-46e22cbd\\ZK-144\\logs\\native-execution",
+              "locator": "monitor_summary.json 待自动停止后生成"
+            },
+            "scope": "task_execution",
+            "missing_reason": "会话级原生 usage 由监控器在自动停止后汇总；执行时点尚不可得，未用估算值填充"
+          },
+          "output_tokens": {
+            "value": null,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183331-46e22cbd\\ZK-144\\logs\\native-execution",
+              "locator": "monitor_summary.json 待自动停止后生成"
+            },
+            "scope": "task_execution",
+            "missing_reason": "同上"
+          }
+        },
+        "evaluation": {
+          "elapsed_seconds": {
+            "value": null,
+            "source": {
+              "path": null,
+              "locator": null
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "尚未评审"
+          },
+          "input_tokens": {
+            "value": null,
+            "source": {
+              "path": null,
+              "locator": null
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "尚未评审"
+          },
+          "output_tokens": {
+            "value": null,
+            "source": {
+              "path": null,
+              "locator": null
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "尚未评审"
+          }
+        },
+        "measurement_note": "elapsed 为外部标记到产物冻结；若会话 usage 含监控准备、日志写入与最终回复，则不能当作纯业务 Token"
+      },
+      "record_gaps": [
+        "missing score records or bound review/summary references"
+      ],
+      "nine_section_coverage": {
+        "运行身份": {
+          "status": "reported_not_verified",
+          "seq": [
+            1876,
+            1
+          ]
+        },
+        "任务输入": {
+          "status": "reported_not_verified",
+          "seq": [
+            1877
+          ]
+        },
+        "技能发现": {
+          "status": "reported_not_verified",
+          "seq": [
+            2969,
+            2995
+          ]
+        },
+        "技能选择": {
+          "status": "reported_not_verified",
+          "seq": [
+            2970,
+            2996
+          ]
+        },
+        "技能加载": {
+          "status": "reported_not_verified",
+          "seq": [
+            2973,
+            2997
+          ]
+        },
+        "配套资源": {
+          "status": "reported_not_verified",
+          "seq": [
+            2974,
+            2975,
+            2998,
+            2999
+          ]
+        },
+        "业务执行": {
+          "status": "reported_not_verified",
+          "seq": [
+            2027,
+            2030,
+            2033,
+            2036,
+            2039,
+            2042,
+            2045,
+            2048,
+            2051,
+            2055,
+            2060,
+            2063,
+            2066,
+            2072,
+            2106,
+            2114,
+            2148,
+            2207,
+            2209,
+            2240,
+            2253,
+            2272,
+            2285,
+            2303,
+            2316,
+            2331,
+            2339,
+            2358,
+            2381,
+            2445,
+            2459,
+            2478,
+            2488,
+            2503,
+            2540,
+            2567,
+            2591,
+            2610,
+            2632,
+            2670,
+            2697,
+            2713,
+            2745,
+            2756,
+            2784,
+            2802,
+            2820,
+            2839,
+            2856,
+            2870,
+            2902,
+            2919,
+            2927,
+            2955,
+            2962,
+            2977,
+            2980,
+            2990,
+            3001,
+            3006,
+            3011,
+            3015,
+            3018,
+            3023
+          ]
+        },
+        "成果与验收": {
+          "status": "reported_not_verified",
+          "seq": [
+            2979,
+            2984,
+            3003
+          ]
+        },
+        "用量": {
+          "status": "reported_not_verified",
+          "seq": [
+            3005
+          ]
+        }
+      },
+      "quality_comparison_eligible": false,
+      "efficiency_comparison_eligible": false,
+      "comparison_note": "Record validation does not approve semantic scores or verify experimental controls."
+    }
+  ],
+  "native_trace_completeness_verified": false,
+  "semantic_validation": "not_performed",
+  "note": "Coverage is event presence only, not proof of content completeness or source truth. Missing token values with reasons are valid records."
+}

@@ -1,0 +1,61 @@
+{
+  "execution": {
+    "elapsed_seconds": {
+      "value": 91.107,
+      "source": {
+        "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183331-46e22cbd\\run.log",
+        "locator": "seq 2284 TASK_START 与 seq 2741 OUTPUT_SUBMITTED 的 monotonic_ns 差"
+      },
+      "scope": "task_execution",
+      "missing_reason": null
+    },
+    "input_tokens": {
+      "value": null,
+      "source": {
+        "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183331-46e22cbd\\ZK-146\\logs\\native-execution",
+        "locator": "monitor_summary.json / NATIVE_USAGE_SUMMARY"
+      },
+      "scope": "task_execution",
+      "missing_reason": "usage 汇总由监控在最终回复落盘后自动停止时写入，冻结提交时尚未取得；且该会话用量含准备、日志与最终回复，不能视为纯业务 Token"
+    },
+    "output_tokens": {
+      "value": null,
+      "source": {
+        "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183331-46e22cbd\\ZK-146\\logs\\native-execution",
+        "locator": "monitor_summary.json / NATIVE_USAGE_SUMMARY"
+      },
+      "scope": "task_execution",
+      "missing_reason": "同上"
+    }
+  },
+  "evaluation": {
+    "elapsed_seconds": {
+      "value": null,
+      "source": {
+        "path": null,
+        "locator": null
+      },
+      "scope": "task_evaluation",
+      "missing_reason": "本会话未进行评分"
+    },
+    "input_tokens": {
+      "value": null,
+      "source": {
+        "path": null,
+        "locator": null
+      },
+      "scope": "task_evaluation",
+      "missing_reason": "本会话未进行评分"
+    },
+    "output_tokens": {
+      "value": null,
+      "source": {
+        "path": null,
+        "locator": null
+      },
+      "scope": "task_evaluation",
+      "missing_reason": "本会话未进行评分"
+    }
+  },
+  "measurement_note": "执行计时取自外部 start/submit 标记的单调时钟差，未含最终回复落盘；会话级原生 usage 含采集准备与日志写入，口径不同，不并入逐题业务成本"
+}

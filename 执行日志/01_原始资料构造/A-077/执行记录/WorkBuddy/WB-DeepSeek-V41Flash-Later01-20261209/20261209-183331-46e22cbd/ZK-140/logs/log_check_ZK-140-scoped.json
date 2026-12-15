@@ -1,0 +1,206 @@
+{
+  "format": "run-log-3",
+  "log_ref": {
+    "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183331-46e22cbd\\run.log",
+    "sha256": "698bc1acaf79e704ed852d52a7547a5890587250311270151eb4d7d4cb531633"
+  },
+  "event_count": 2714,
+  "envelope_errors": [
+    "Task IDs outside declared audit scope: ZK-128, ZK-129, ZK-130, ZK-134, ZK-135, ZK-136, ZK-137, ZK-138, ZK-139, ZK-141, ZK-144, ZK-146"
+  ],
+  "expected_task_ids": [
+    "ZK-140"
+  ],
+  "core_record_structure_valid": false,
+  "record_structure_valid": false,
+  "tasks": [
+    {
+      "task_id": "ZK-140",
+      "criterion_scores": {},
+      "partial_credit_as_reported": null,
+      "strict_completion_as_reported": null,
+      "checkpoint_status": "unknown",
+      "elapsed_seconds": 76.2,
+      "input_tokens": null,
+      "output_tokens": null,
+      "metrics": {
+        "execution": {
+          "elapsed_seconds": {
+            "value": 76.2,
+            "source": {
+              "path": "run.log",
+              "locator": "seq 2009 TASK_START → seq 2544 OUTPUT_SUBMITTED"
+            },
+            "scope": "task_execution"
+          },
+          "input_tokens": {
+            "value": null,
+            "source": {
+              "path": "logs/native-execution/native.session.jsonl",
+              "locator": "MODEL_USAGE 事件"
+            },
+            "scope": "task_execution",
+            "missing_reason": "会话级原生 usage 含监控准备、日志写入与最终回复，未取得可归属本题的纯业务输入 Token"
+          },
+          "output_tokens": {
+            "value": null,
+            "source": {
+              "path": "logs/native-execution/native.session.jsonl",
+              "locator": "MODEL_USAGE 事件"
+            },
+            "scope": "task_execution",
+            "missing_reason": "同上，逐题口径无法从会话总量中拆出"
+          }
+        },
+        "evaluation": {
+          "elapsed_seconds": {
+            "value": null,
+            "source": null,
+            "scope": "task_evaluation",
+            "missing_reason": "本会话只执行不评分"
+          },
+          "input_tokens": {
+            "value": null,
+            "source": null,
+            "scope": "task_evaluation",
+            "missing_reason": "未评分"
+          },
+          "output_tokens": {
+            "value": null,
+            "source": null,
+            "scope": "task_evaluation",
+            "missing_reason": "未评分"
+          }
+        },
+        "platform_tool_calls": {
+          "value": null,
+          "missing_reason": "宿主未提供逐题工具调用计数，原生事件见 logs/native-execution"
+        },
+        "retries": {
+          "value": 2,
+          "note": "ERR-TOOL-01 环境缺 openpyxl；ERR-TOOL-02 表格工具路径校验失败"
+        },
+        "checkpoint_status": "not_defined",
+        "checkpoint_scores": []
+      },
+      "record_gaps": [
+        "evaluation.elapsed_seconds: missing measurement/source/scope",
+        "evaluation.input_tokens: missing measurement/source/scope",
+        "evaluation.output_tokens: missing measurement/source/scope",
+        "missing score records or bound review/summary references"
+      ],
+      "nine_section_coverage": {
+        "运行身份": {
+          "status": "reported_not_verified",
+          "seq": [
+            1872,
+            2637,
+            1
+          ]
+        },
+        "任务输入": {
+          "status": "reported_not_verified",
+          "seq": [
+            1873,
+            2638
+          ]
+        },
+        "技能发现": {
+          "status": "reported_not_verified",
+          "seq": [
+            2641
+          ]
+        },
+        "技能选择": {
+          "status": "reported_not_verified",
+          "seq": [
+            2642
+          ]
+        },
+        "技能加载": {
+          "status": "reported_not_verified",
+          "seq": [
+            2643
+          ]
+        },
+        "配套资源": {
+          "status": "reported_not_verified",
+          "seq": [
+            2647
+          ]
+        },
+        "业务执行": {
+          "status": "reported_not_verified",
+          "seq": [
+            1884,
+            1885,
+            1889,
+            1890,
+            1894,
+            1895,
+            1898,
+            1901,
+            1904,
+            1906,
+            1909,
+            1911,
+            2001,
+            2016,
+            2069,
+            2095,
+            2102,
+            2103,
+            2122,
+            2154,
+            2202,
+            2237,
+            2250,
+            2268,
+            2299,
+            2313,
+            2327,
+            2354,
+            2370,
+            2394,
+            2403,
+            2412,
+            2427,
+            2449,
+            2463,
+            2515,
+            2526,
+            2542,
+            2552,
+            2579,
+            2628,
+            2650,
+            2651,
+            2654,
+            2666,
+            2684,
+            2693,
+            2709
+          ]
+        },
+        "成果与验收": {
+          "status": "reported_not_verified",
+          "seq": [
+            2544
+          ]
+        },
+        "用量": {
+          "status": "reported_not_verified",
+          "seq": [
+            2664
+          ]
+        }
+      },
+      "quality_comparison_eligible": false,
+      "efficiency_comparison_eligible": false,
+      "comparison_note": "Record validation does not approve semantic scores or verify experimental controls."
+    }
+  ],
+  "native_trace_completeness_verified": false,
+  "semantic_validation": "not_performed",
+  "note": "Coverage is event presence only, not proof of content completeness or source truth. Missing token values with reasons are valid records."
+}

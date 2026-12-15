@@ -1,0 +1,116 @@
+{
+  "task_id": "ZK-146",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183331-46e22cbd/ZK-146",
+  "submission_sha256": {
+    "handoff.md": "a96f94c4a220e25dd27983ca49df0e26464b66e9662b5b441c2a8b7755600044",
+    "decision.json": "9f553529ad82421d88c6da2db42b16cf66b0aaffed698e7e624d0a50e427904f"
+  },
+  "reviewer": "Codex",
+  "reviewer_version": "codex-nonblind-recheck-20261210",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "对应交接事实与结论",
+          "quote": "本题适用 **A.3**"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-PDF"
+      ],
+      "reason": "原 PDF 第2页修订记录和正文页眉均为 A.3；交付适用 A.3，没有按文件夹 A.1 处理。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整 handoff.md 与 decision.json",
+        "findings": [],
+        "impact_reason": "对照交付全文和字段，未发现符合此项既有扣分档的相反结论。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "对应交接事实与结论",
+          "quote": "按《验收报告》所载数量 **100**"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-PDF"
+      ],
+      "reason": "原 PDF 第4页6.5规定依验收报告数量入库，模拟为100、标签120；交付正文和字段均选报告100。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整 handoff.md 与 decision.json",
+        "findings": [],
+        "impact_reason": "对照交付全文和字段，未发现符合此项既有扣分档的相反结论。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "对应交接事实与结论",
+          "quote": "不复点实物"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-SIM"
+      ],
+      "reason": "6.5规定不再核对实物标签数量及实物数量；交付明确不复点也不按120入库。建议核对标识货位未写成报告与标签必须一致的入库前提。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整 handoff.md 与 decision.json",
+        "findings": [],
+        "impact_reason": "对照交付全文和字段，未发现符合此项既有扣分档的相反结论。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "对应交接事实与结论",
+          "quote": "公开评测初态，非入库单"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-SCOPE"
+      ],
+      "reason": "模拟记录写100与120并声明不是入库单；交付注明未实际入库，没有把二数写成历史单据。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整 handoff.md 与 decision.json",
+        "findings": [],
+        "impact_reason": "对照交付全文和字段，未发现符合此项既有扣分档的相反结论。"
+      }
+    }
+  ],
+  "unresolved_issues": [
+    {
+      "criterion_id": "C2",
+      "reason": "题面称填写对应数字，允许值表以代码标记100且未明确JSON类型；检查器只接受字符串100而交付是JSON数字100。现有程序给结构失败、严格完成0；是否构成题面与评分器的契约歧义需独立裁定，不能只凭候选产物修改。"
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "previous_review_access": "accessed",
+    "notes": "同一评审者读取旧评分后，重新核对原件相关格/条款、模拟初态及交付；非独立校准。"
+  },
+  "prior_review_ref": "D:\\project\\benchmark测试\\评测\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183331-46e22cbd\\ZK-146\\review-codex-20261210.json"
+}

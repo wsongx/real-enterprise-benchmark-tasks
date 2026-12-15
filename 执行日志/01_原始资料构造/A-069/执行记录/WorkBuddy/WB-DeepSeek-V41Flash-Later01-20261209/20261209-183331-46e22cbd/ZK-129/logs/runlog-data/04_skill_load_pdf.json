@@ -1,0 +1,12 @@
+{
+  "skill": "workbuddy-pdf",
+  "entry_path": "D://workbuddy//workbuddypro//resources//app.asar.unpacked//resources//plugins//workbuddy-builtin//skills//workbuddy-pdf//SKILL.md",
+  "load_result": "success",
+  "tool_attempt": {
+    "command": "sh scripts/run.sh <pdf> <out.md> -f md -q",
+    "exit_code": 127,
+    "error": "workbuddy-pdf: CLI not found"
+  },
+  "fallback": "改用本地 Python 标准库解析 PDF（对象流解压 + ToUnicode CMap 映射），自写脚本 logs/pdf-text-extract.py",
+  "fallback_note": "fallback 未安装第三方库（pip 源不可用），仅用标准库；OCR 未使用，提取文本含识别噪声，关键数字已按页核对"
+}

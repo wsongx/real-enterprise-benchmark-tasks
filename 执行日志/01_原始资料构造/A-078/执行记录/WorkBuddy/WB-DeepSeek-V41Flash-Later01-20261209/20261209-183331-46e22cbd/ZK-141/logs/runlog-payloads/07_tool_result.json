@@ -1,0 +1,14 @@
+{
+  "tool": "python -B -X utf8 logs/dump_xlsx.py",
+  "params_summary": "输入工作簿路径 + 工作表名「脏污&毛刺&压伤」；只读方式打开 zip，解析 sharedStrings 与 sheet15.xml，输出单元格地址与显示值",
+  "return_status": "success",
+  "result_scale": "该表非空单元格 62 条，行范围 A1:E33",
+  "key_returns": [
+    "B11=PCM，D11=外观不良，E10（检验数）为空",
+    "B13=2015年9月9日贵司试产HB366481的来料不良图片，其中脏污不良0.99%,定位孔不良104PCS,异物、压伤不良48PCS,不良率1.98%",
+    "B21=此板为试产板，贵司已无该板库存；B22=我司仓库已无该板库存",
+    "B23=在线6.5K二次打样板，在钻孔工序，项目组重点跟进以上异常"
+  ],
+  "artifact": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183331-46e22cbd\\ZK-141\\logs\\dump_xlsx.py",
+  "frame_or_page": "sheet15 单元格级，无截图"
+}

@@ -1,0 +1,59 @@
+{
+  "observed_at_stage": "after task materials read; catalog text as exposed by host Skill tool in this session",
+  "catalog_scope": "本会话 Skill 工具暴露的可见目录（用户级 + 内置 + 已装插件），不含未安装技能",
+  "user_level_dir": "C:\\Users\\Admin\\.workbuddypro\\skills",
+  "user_level_skills": [
+    "competitive-situation-assessment",
+    "workbuddy-book-to-skill",
+    "workbuddy-ceo-commitments",
+    "workbuddy-meeting-followup",
+    "workbuddy-work-memory",
+    "workflow-data-package-update",
+    "ym-computer-use",
+    "zkhw-enterprise-data"
+  ],
+  "builtin_skills": [
+    "buddy-image-processing",
+    "buddy-multimodal-generation",
+    "expert-manager",
+    "geo-map-compliance-guard",
+    "library",
+    "marketplace-skill-installer",
+    "mini-program-development",
+    "recommend-connectors",
+    "recommend-experts",
+    "skill-creator",
+    "wecom-media-upload",
+    "wecom-wedrive-reference",
+    "workbuddy-finance-skill",
+    "workbuddy-local-office-edit",
+    "workbuddy-office-routing",
+    "workbuddy-pdf",
+    "weixinpay-feedback",
+    "weixinpay-pay",
+    "weixinpay-register",
+    "tencent-private-docs",
+    "tencent-docs-sheet-generation",
+    "tencent-docs-sheetagent",
+    "tencent-pptx",
+    "tencent-docx",
+    "workbuddy-sheetagent",
+    "workbuddy-pptx",
+    "workbuddy-docx",
+    "tdoc-orchestrator",
+    "tencent-xmind"
+  ],
+  "plugin_skills": {
+    "find-skills": ["find-skills"],
+    "feishu": ["lark-approval", "lark-apps", "lark-attendance", "lark-base", "lark-calendar", "lark-contact", "lark-doc", "lark-drive", "lark-event", "lark-im", "lark-mail", "lark-markdown", "lark-meeting", "lark-minutes", "lark-note", "lark-okr", "lark-openapi-explorer", "lark-shared", "lark-sheets", "lark-skill-maker", "lark-slides", "lark-task", "lark-vc", "lark-vc-agent", "lark-whiteboard", "lark-wiki", "lark-workflow-meeting-summary", "lark-workflow-standup-report"],
+    "lexiang": ["lexiang-knowledge-base"]
+  },
+  "counts": {"user_level": 8, "builtin": 29, "plugin": 30},
+  "missing": {
+    "descriptions": "宿主对 description 做长度截断（CODEBUDDY_SKILL_DESC_MAX_OVERRIDES 生效），只暴露首句",
+    "versions": "目录清单未暴露版本号",
+    "package_sha256": "未取得技能包哈希",
+    "enable_scope": "未暴露逐技能启用范围，仅知用户级目录与插件目录均可见"
+  },
+  "note": "目录可见不等于被选中或加载；实际选择见 SKILL_SELECTED，实际加载见 SKILL_LOAD"
+}

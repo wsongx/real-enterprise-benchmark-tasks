@@ -1,0 +1,13 @@
+{
+  "scope": "task_execution",
+  "input_tokens": null,
+  "output_tokens": null,
+  "cache_tokens": null,
+  "input_missing_reason": "本会话宿主未向 Agent 暴露可归属的输入 Token；监控器按原生调用写入的 MODEL_USAGE 为暂存观察，尚未形成可核对汇总，不在此猜值。",
+  "output_missing_reason": "同上，宿主未暴露本次请求最终输出 Token 的可核对数值。",
+  "cache_missing_reason": "宿主未暴露缓存 Token 细分。",
+  "native_trace_note": "原生调用、返回与 usage 由 workbuddy_monitor.py 以 host_export 事件索引到同一 run.log，附件为 logs/native-execution/native.session.jsonl；本条不与之相加。",
+  "cost": null,
+  "cost_missing_reason": "无可用费用口径。",
+  "retry_count": 0
+}

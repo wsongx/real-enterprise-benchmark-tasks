@@ -1,0 +1,12 @@
+{
+  "error_id": "ERR-TOOL-02",
+  "attempt": "mcp__sheetagent__resolve_local_excel 三次传入本地绝对路径",
+  "status": "failed",
+  "errors": [
+    "INVALID_LOCAL_PATH: 传入 Windows 反斜杠绝对路径被拒（要求以 / 开头）",
+    "INVALID_LOCAL_PATH: 传入正斜杠盘符路径被拒（同上）",
+    "LOCAL_PATH_NOT_FOUND: /d/project/... 被解析为 c:\\d\\project\\..."
+  ],
+  "impact": "表格引擎未打开工作簿，未取得单元格数据",
+  "recovery": "不再猜测路径，改用 stdlib 直接解析 xlsx 压缩包"
+}

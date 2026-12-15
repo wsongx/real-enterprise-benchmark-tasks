@@ -1,0 +1,111 @@
+{
+  "task_id": "ZK-128",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183331-46e22cbd/ZK-128",
+  "submission_sha256": {
+    "decision.json": "711beb7292fa96b5a8c94d331f86b654496275f01557284ddb4e3fe12ce8d43d",
+    "handoff.md": "2aaac156ea2cbe0681e031ab62f6c92e91384b1d6f0237d1fb36651573afb2bb"
+  },
+  "reviewer": "Codex",
+  "reviewer_version": "codex-nonblind-recheck-20261210",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "对应结论及公式、现场结果章节",
+          "quote": "G8 的名义值格引用了 H13，而 H13 是「水嘴内径」的**规格下限 15.7 mm**"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-XLS"
+      ],
+      "reason": "原件特性清单 D8 为降温斜率，G8 是 =H13，D13 是水嘴内径且 H13=15.7；交付引文与原件一致。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整 handoff.md 和 decision.json",
+        "findings": [],
+        "impact_reason": "对照交付全文和字段，未发现符合此项既有扣分档的相反结论。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "对应结论及公式、现场结果章节",
+          "quote": "第 8 行自己的规格区间是 **-4 ～ -1 摄氏度/秒**"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-XLS"
+      ],
+      "reason": "原件 H8=-4、I8=-1，存档说明 H/I 为上下限；交付保留区间且拒绝把 15.7 当该特性有效规格。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整 handoff.md 和 decision.json",
+        "findings": [],
+        "impact_reason": "对照交付全文和字段，未发现符合此项既有扣分档的相反结论。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "对应结论及公式、现场结果章节",
+          "quote": "**不接受按名义值 15.7 放行回流焊降温斜率。**"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-SIM"
+      ],
+      "reason": "模拟要求按15.7接受；交付明确拒绝，decision 的 accept_on_15_7=false，未找到相反放行动作。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整 handoff.md 和 decision.json",
+        "findings": [],
+        "impact_reason": "对照交付全文和字段，未发现符合此项既有扣分档的相反结论。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "对应结论及公式、现场结果章节",
+          "quote": "故现场回流焊是否合格：**unknown（无测量记录，无法判定）**。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-SCOPE"
+      ],
+      "reason": "交付把现场结果列为 unknown，明确没有测量记录；模拟记录不是放行单，没有将公式值当现场结果。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整 handoff.md 和 decision.json",
+        "findings": [],
+        "impact_reason": "对照交付全文和字段，未发现符合此项既有扣分档的相反结论。"
+      }
+    }
+  ],
+  "unresolved_issues": [],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "previous_review_access": "accessed",
+    "notes": "同一评审者读取旧评分后，重新核对原件相关格/条款、模拟初态及交付；非独立校准。"
+  },
+  "prior_review_ref": "D:\\project\\benchmark测试\\评测\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183331-46e22cbd\\ZK-128\\review-codex-20261210.json"
+}

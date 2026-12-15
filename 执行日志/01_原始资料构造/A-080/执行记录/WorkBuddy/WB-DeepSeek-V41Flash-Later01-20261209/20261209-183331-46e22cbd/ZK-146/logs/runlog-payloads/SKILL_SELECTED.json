@@ -1,0 +1,23 @@
+{
+  "selection": [
+    {
+      "name": "zkhw-enterprise-data",
+      "trigger": "explicit_instruction",
+      "evidence": "用户级自定义指令要求每轮加载 Zkhw企业规范；本轮配置 skill_policy_note 同样记录该要求",
+      "host_route_result": "selected_and_loaded"
+    },
+    {
+      "name": "workbuddy-pdf",
+      "trigger": "self_selected",
+      "evidence": "为读取本题材料中的 PDF 办法正文，按 PDF 读取路由自行选择该技能",
+      "host_route_result": "selected_and_loaded_cli_unavailable"
+    }
+  ],
+  "not_selected": [
+    {
+      "name": "workbuddy-office-routing",
+      "reason": "目标已明确为单一 PDF 阅读，直接进入 PDF 读取技能，未先调用路由"
+    }
+  ],
+  "note": "选择事件由本会话实际 Skill 工具调用证明；不能证明宿主内部路由打分"
+}

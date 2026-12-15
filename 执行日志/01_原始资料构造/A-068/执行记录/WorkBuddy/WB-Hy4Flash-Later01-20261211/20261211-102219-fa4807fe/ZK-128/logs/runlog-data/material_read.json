@@ -1,0 +1,14 @@
+{
+  "material_locator": "FSD部件-产品过程CCSC特性管理清单.xlsx，第 8 行与第 13 行",
+  "claims": [
+    {"cell": "D8", "value": "回流焊温度：降温斜率"},
+    {"cell": "G8", "value": "=H13", "kind": "formula", "display_value_reported": "15.7"},
+    {"cell": "H13", "value": "15.7", "context": "D13=水嘴内径，H13 为该行规格下限，J13=mm"},
+    {"cell": "H8", "value": "-4"},
+    {"cell": "I8", "value": "-1"},
+    {"cell": "J8", "value": "摄氏度/秒"},
+    {"cell_range": "AD:AX rows 3-22", "value": "PPV/PP/P/SOP/SOP+1 测量结果/结果判定列均为空"}
+  ],
+  "tool_summary": "通过 workbuddy-sheetagent 委派 sheet-agent 只读读取既有工作簿，返回公式原文与引用单元格；无失败重试。",
+  "conclusion_recorded": "G8 名义值公式指向另一特性（水嘴内径）的规格下限 H13；本行规格为 -4 ~ -1 摄氏度/秒；现场无实测记录。"
+}

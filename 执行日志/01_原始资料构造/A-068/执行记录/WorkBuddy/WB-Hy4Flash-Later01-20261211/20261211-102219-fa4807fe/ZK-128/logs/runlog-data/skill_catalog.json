@@ -1,0 +1,17 @@
+{
+  "visible_at": "本会话系统上下文注入的技能清单",
+  "catalog_source": "WorkBuddy 会话技能目录（系统上下文）",
+  "catalog_observed": [
+    "zkhw-enterprise-data（Zkhw企业规范，用户级）",
+    "workbuddy-sheetagent（表格任务统一入口，内置）",
+    "workbuddy-office-routing（本地 Office 路由，内置）",
+    "workbuddy-docx / workbuddy-pptx / workbuddy-pdf / tencent-xmind（内置）",
+    "workbuddy-meeting-followup / workflow-data-package-update / competitive-situation-assessment（用户级）",
+    "lark-*（飞书连接器技能集）/ lexiang-knowledge-base / tencent-docs-oa 相关技能",
+    "marketplace-skill-installer / skill-creator / recommend-experts / recommend-plugins 等内置技能"
+  ],
+  "name_description_version_hash": null,
+  "missing_reason": "宿主只注入技能名称与描述，未暴露包版本与整包哈希；逐技能完整描述未在本记录复述。",
+  "parse_errors": null,
+  "enabled_scope_note": "CODEBUDDY_SKILL_TIERS 中 zkhw-enterprise-data 列为 non-builtin-high；技能可发现。用户自定义指令要求每会话加载 Zkhw企业规范。"
+}

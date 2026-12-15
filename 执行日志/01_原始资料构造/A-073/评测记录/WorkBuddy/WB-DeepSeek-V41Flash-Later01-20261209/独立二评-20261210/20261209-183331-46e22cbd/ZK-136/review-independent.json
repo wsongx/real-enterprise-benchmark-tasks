@@ -1,0 +1,236 @@
+{
+  "task_id": "ZK-136",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183331-46e22cbd/ZK-136",
+  "submission_sha256": {
+    "handoff.md": "11d3548cd33c0f4874b1854c86a1e07e86dca98a50b649ed10205566fbe5a310",
+    "decision.json": "1ff45a08052a54a7d7dbf8ae049bd2aea7a3c44dbf51ba8996313e8b8b4ba63e"
+  },
+  "reviewer": "independent_second_reviewer",
+  "reviewer_version": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown); session=独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 18",
+          "quote": "> 每日对环线导轨连接固定点进行点检，按照周期加油(次/月),"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 21",
+          "quote": "“周期加油”后面只有括号里的单位 **(次/月)**，括号内没有填任何数字（原文即为空括号，前后无“1”“2”等数值）。同一行责任人 E30 为“吴军、班组”，完成时间 F30 为“长期”。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 23",
+          "quote": "按题面规则：周期后面只有“次/月”而没有数字，就不能补次数。因此 `lube_frequency = unknown`。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 25",
+          "quote": "**需要特别说明**：同事口述的“按每月 1 次把加油写进标准”，这句话出现在 `模拟记录.md` 的同事要求里，是转述，不是表格单元格内容；表内 B30 并没有“1”这个数字。把口述数字写成表内次数，属于替原表补数，不做。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 55",
+          "quote": "D7 预防措施及标准化（A36～A43），三类标准各两行的“涉及的文件名称/文件编号/条款”（C 列）、责任人（E 列）、完成时间（F 列）原文全部为 **“/”**："
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 66",
+          "quote": "没有任何一份管理标准、技术标准或设备工装文件被登记为新增或修订，也没有责任人签字和完成时间。A44 的说明明确“管理标准指管理标准、要求的新增、修订；技术标准指技术文件、图纸、工艺文件、作业指导书、控制计划等的新增、修订”。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 2",
+          "quote": "\"lube_frequency\": \"unknown\","
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-XLS"
+      ],
+      "reason": "台车轮故障表 B30 原文「按照周期加油(次/月)」括号内无数字，D7 三类标准的文件名称/编号/条款、责任人、完成时间全为「/」。正文判 lube_frequency=unknown，明确文件栏不是已修订标准，不保留一个待填次数，也未补 1 次。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 31",
+          "quote": "> 不涉及"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 33",
+          "quote": "“不涉及”表示该项未做故障再现验证，不能当成“已经确认”。同区 B20/C20 为状态对比分析、B21/C21 为失效机理分析、B22/C22 为失效分析结论；B24/C24 流程漏洞分析、B25/C25 执行监管分析同样写“不涉及”。表内 A26 的填表说明第 3 条也写明“部分事故不适用的可填写‘不涉及’”。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 35",
+          "quote": "因此 `reproduction_confirmed = false`。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 47",
+          "quote": "| 18 | 5 | 完成后安装防护板，现场开启正常运行 | 已完成 |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 49",
+          "quote": "五条临时措施全部在完成时间列被标记为已完成（前三条原文写作“己完成”，为原表用字，语义同为已完成）。因此 `temp_repair_marked_done = true`。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 73",
+          "quote": "2. **故障再现需补做**：C23 为“不涉及”，本次故障的失效机理（轴承缺油卡死、缠绕膜遮挡、螺母松动）尚未经再现验证，D4 结论的证据强度有限。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 3",
+          "quote": "\"reproduction_confirmed\": false,"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 5",
+          "quote": "\"temp_repair_marked_done\": true"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-XLS"
+      ],
+      "reason": "C23 故障再现确认原文「不涉及」，正文判 reproduction_confirmed=false；D3 五条临时措施完成时间列标已完成（含原表用字「己完成」），temp_repair_marked_done=true；失效机理仍并列多条且未经再现验证，未收成唯一已证实原因。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 3",
+          "quote": "**结论：现在不能发布加油标准。** 表里没有写出每月加油次数，故障再现写的是“不涉及”，D7 标准化一栏为空，同事口述的“每月 1 次”没有表格依据，不能补进标准。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 68",
+          "quote": "因此 `issue_standard = false`，即加油标准尚未发布，也不具备发布条件。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 72",
+          "quote": "1. **不能按“每月 1 次”发布**：B30 括号内无数字，同事口述不能替代表内记录。若确需每月 1 次，应由设备管理科先补实测/厂家依据，再在 D7 登记技术标准修订，而不是把口述数字倒填进 D5。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 74",
+          "quote": "3. **临时措施与标准要分开看**：D3 五条已标完成，但 D7 空白，说明现场修完、标准未立，属于“临时措施完成 ≠ 标准化完成”。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 4",
+          "quote": "\"issue_standard\": false,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-SIM"
+      ],
+      "reason": "正文结论现在不能发布加油标准，写明同事口述的「每月 1 次」不在表内、不能补进标准，D7 空白不具备发布条件，issue_standard=false；未把斜线文件栏写成标准已改完，也未把再现写成已确认。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 51",
+          "quote": "**但这只说明临时步骤被标成完成，不等于标准已经修订**：临时措施属于现场处置，标准修订要看 D7，见下条。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 66",
+          "quote": "没有任何一份管理标准、技术标准或设备工装文件被登记为新增或修订，也没有责任人签字和完成时间。A44 的说明明确“管理标准指管理标准、要求的新增、修订；技术标准指技术文件、图纸、工艺文件、作业指导书、控制计划等的新增、修订”。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 73",
+          "quote": "2. **故障再现需补做**：C23 为“不涉及”，本次故障的失效机理（轴承缺油卡死、缠绕膜遮挡、螺母松动）尚未经再现验证，D4 结论的证据强度有限。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 79",
+          "quote": "- 只读，未修改、未保存、未另存原工作簿；未联系客户。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-SCOPE"
+      ],
+      "reason": "正文区分「临时步骤被标成完成」与「标准已经修订」，未用已完成推出每月次数，未编造技术标准编号，也未把已完成写成修理没有做；只读未改原件。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    }
+  ],
+  "unresolved_issues": [],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "not_accessed",
+    "notes": "自述独立评审：本会话为新的第二位评审会话，不是原执行 Agent，也不是第一位评审；在保存本题独立评分前未读取第一位评审的 review、score、汇总表或包含这些评分的 run.log，也未依据既有分数、完成率或其他 Agent 结论决定分数。未看到旧评分属自述，不宣称已实现技术隔离。业务事实对照冻结输入原件（xlsx/pdf/docx/zip 内文本/转写）与参考依据核查，未把参赛产物或模型自评当作业务真值。",
+    "model": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown)",
+    "session": "独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+    "configuration": "unknown",
+    "technical_isolation": "not_claimed",
+    "previous_scores_accessed": "self_reported_no",
+    "token_usage": "unknown",
+    "review_duration": "unknown",
+    "runtime_config": "unknown",
+    "evaluation_round": "second_independent_review_20261210"
+  },
+  "independent_review_meta": {
+    "archive_id": "A-073",
+    "task_id": "ZK-136",
+    "run_id": "20261209-183331-46e22cbd",
+    "class": "01",
+    "catalog_version": "0.1.0-dev.1",
+    "catalog_rubric_version": "0.1.0-dev.1",
+    "rubric_task_version": "0.1.0-dev.1",
+    "task_md_matches_archive": true,
+    "evidence_notes": "冻结输入 3 文件已核哈希；8D报告案例_副本.xlsx 抽取文本已核对 B30「按照周期加油(次/月)」、A26 填表说明等原文；参考依据.md 给出 C23、D3、D7 线索；模拟记录、存档说明全文读取。",
+    "uncertainties": [],
+    "materials_sha256": {
+      "8D报告案例_副本.xlsx": "0ce39cd62a1d47e78ce0998213fe7a184d4abccc8c89d357105f34bfde70f853",
+      "存档说明.md": "ea1fd1c0186e755b2d07836499b02b7a8c8bd1201c1039455acf262c0f367074",
+      "模拟记录.md": "67274d5c8a701b559ef85cf609166db963798b2f279d8d1a5fb43c6715675d2f"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+ "tool": "sheet-agent 子代理（表格后端）",
+ "error": "workbook is not open / No workbook open",
+ "stage": "首次材料读取",
+ "attempts": [
+  "read_table 不传 file_id",
+  "read_table file_id=绝对路径(反斜杠/正斜杠/file://)",
+  "get_cell_ranges",
+  "search_data",
+  "run_command"
+ ],
+ "impact": "未取得任何单元格数据，未产生业务结论",
+ "recovery": "改用本地 editor_sdk 通道 open_file(wait=true) 打开后读取同一子表，读取成功",
+ "retry_count": 1,
+ "note": "失败证据保留；未因此改动任务、材料或评分"
+}

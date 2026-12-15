@@ -1,0 +1,8 @@
+{
+  "tool": "mcp__sheetagent__read_table / get_cell_ranges / search_data / run_command",
+  "error": "MCP error -32603: No workbook open / workbook is not open",
+  "attempts": 5,
+  "effect": "表格引擎未挂载工作簿，绝对路径与 file:// 形式均无法打开",
+  "recovery": "改用 workbuddy-local-office-edit 的 editor_sdk open_file + sheet_get_cell_data 只读读取，未修改原件",
+  "business_impact": "无，材料内容最终取得"
+}

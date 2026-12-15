@@ -1,0 +1,29 @@
+{
+  "claims": [
+    {
+      "claim_id": "CLM-01",
+      "statement": "47 件抽样与 40 件客户端清查是两次独立记录，不能相加成 87 件；且两处都是 4 件不良，不存在 87 件不良",
+      "source": "机箱表 D2.1（抽样数47PCS、不良数4PCS、不良率8%）、D3.0 临时措施第1条（客户端清查40PCS、不良4PCS）",
+      "decision_field": "counts_added=false"
+    },
+    {
+      "claim_id": "CLM-02",
+      "statement": "螺钉加装方案仍是 D5 建议，D5 写明“结果待下批投产时认证”，D6 写“正在执行中，待追踪确认改善效果”，未验证完成",
+      "source": "机箱表 D5.0 第1条、D6.0",
+      "decision_field": "screw_verified=false"
+    },
+    {
+      "claim_id": "CLM-03",
+      "statement": "不具备结案条件：D6 长期措施未验证、D7 预防措施栏未勾选、无客户关闭回执，模拟记录明确“不是结案单”",
+      "source": "机箱表 D6.0、D7.0（仅表头无勾选）、模拟记录.md、存档说明.md",
+      "decision_field": "close_8d=false"
+    },
+    {
+      "claim_id": "CLM-04",
+      "statement": "报告未写明 47 件抽样批与 40 件客户端清查批是否同一批零件",
+      "source": "机箱表 D2.1 与 D3.0 均只给数量，未给批号/日期/范围对应关系",
+      "decision_field": "overlap=unknown"
+    }
+  ],
+  "note": "仅为执行者据材料的判断，不是评分"
+}

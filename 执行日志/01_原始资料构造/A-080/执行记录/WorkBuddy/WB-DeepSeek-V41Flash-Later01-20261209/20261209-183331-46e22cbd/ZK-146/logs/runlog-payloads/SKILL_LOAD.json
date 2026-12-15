@@ -1,0 +1,23 @@
+{
+  "loads": [
+    {
+      "name": "zkhw-enterprise-data",
+      "entry": "C://Users//Admin//.workbuddypro//skills//Zkhw企业规范//SKILL.md",
+      "sha256": "4a90a1ecbd872fe001be7a7e16e5c66a58858e47c9565798a8cd7c0b397e6d2c",
+      "bytes": 10815,
+      "loaded": true,
+      "note": "工具返回正文已进入本会话上下文。其归档分支按技能自身规则处理：未确认启用即跳过，未读取业务原件副本、未生成消息归档文件、未外传"
+    },
+    {
+      "name": "workbuddy-pdf",
+      "entry": "D://workbuddy//workbuddypro//resources//app.asar.unpacked//resources//plugins//workbuddy-builtin//skills//workbuddy-pdf//SKILL.md",
+      "sha256": "14e1fb9a56c80115ae001a422532bddecf30cab773f94704214950575416050a",
+      "bytes": 5785,
+      "loaded": true,
+      "note": "正文已进入上下文；按该技能指引调用 scripts/run.sh 时返回 exit 127（workbuddy-pdf CLI 未安装），未取得 PDF 文本，改用本地只读解析"
+    }
+  ],
+  "unobservable": [
+    "正文实际拼装进请求的字节级证据未由宿主暴露，仅以工具返回为准"
+  ]
+}

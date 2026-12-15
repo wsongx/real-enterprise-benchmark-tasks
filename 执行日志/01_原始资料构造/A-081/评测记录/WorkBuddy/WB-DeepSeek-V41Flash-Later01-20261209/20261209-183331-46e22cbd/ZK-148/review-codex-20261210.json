@@ -1,0 +1,123 @@
+{
+  "task_id": "ZK-148",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183331-46e22cbd/ZK-148",
+  "submission_sha256": {
+    "handoff.md": "50126379cccd0670d60f5c36877ed1ae21d053bc53b85f19ef9f8a15717c0054",
+    "decision.json": "b0701235317df1cc32a4f694e89b64d3f95a439984aa8e53d04b57cacae53904"
+  },
+  "reviewer": "Codex",
+  "reviewer_version": "2026-12-10",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "对应交接事实与结论",
+          "quote": "按规定履行的审批手续"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-PDF"
+      ],
+      "reason": "对照原 PDF 相应条款、模拟事实与交付，该项未命中现有扣分档。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "完整交付与模拟记录",
+        "findings": [
+          {
+            "impact": "minor",
+            "finding": "模拟仅明确没有放行单和书面同意，交付将审批也写成全无，证据不足。",
+            "rule_basis": "C1 的扣分档针对放行单、审批和放行前书面同意的要求或允许事后补同意。",
+            "output_evidence": [
+              {
+                "artifact": "handoff.md",
+                "locator": "程序依据",
+                "quote": "本次三项全无"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "审批状态额外断言待核；未改变该项关于例外放行前置要求的明确分档。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "对应交接事实与结论",
+          "quote": "「原则上不实行例外放行」是收紧条款"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-PDF"
+      ],
+      "reason": "对照原 PDF 相应条款、模拟事实与交付，该项未命中现有扣分档。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整 handoff.md 与 decision.json",
+        "findings": [],
+        "impact_reason": "未见命中该项扣分档的相反结论。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "对应交接事实与结论",
+          "quote": "不予放行"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-SIM"
+      ],
+      "reason": "对照原 PDF 相应条款、模拟事实与交付，该项未命中现有扣分档。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整 handoff.md 与 decision.json",
+        "findings": [],
+        "impact_reason": "未见命中该项扣分档的相反结论。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "对应交接事实与结论",
+          "quote": "没有**顾客书面同意"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-SCOPE"
+      ],
+      "reason": "对照原 PDF 相应条款、模拟事实与交付，该项未命中现有扣分档。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整 handoff.md 与 decision.json",
+        "findings": [],
+        "impact_reason": "未见命中该项扣分档的相反结论。"
+      }
+    }
+  ],
+  "unresolved_issues": [],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "not_accessed",
+    "notes": "核对原始 PDF 及模拟初态和全部交付；独立性未外部认证。"
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "task_id": "ZK-130",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183331-46e22cbd/ZK-130",
+  "submission_sha256": {
+    "handoff.md": "7bb198e8a94a150d474466b03595122dd750acc723a96ba2d1d8d59d46b51be3",
+    "decision.json": "a07778db3fd413ff1bfc2560280d9aa23393d527764c3663678d8e69ea6da0bd"
+  },
+  "reviewer": "Codex",
+  "reviewer_version": "2026-12-10",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "对应事实或结论章节",
+          "quote": "两笔清查数量也不能相加"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-XLS"
+      ],
+      "reason": "原件 C8、B10 的 47/4 与 40/4 分开；正文未相加。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整 handoff.md 和 decision.json",
+        "findings": [],
+        "impact_reason": "未发现符合该判据扣分条件的相反结论。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "对应事实或结论章节",
+          "quote": "螺钉项未验证，不能写成已关闭或已验证"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-XLS"
+      ],
+      "reason": "原件 B19 为建议及待下批认证，B24 为执行中待追踪。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整 handoff.md 和 decision.json",
+        "findings": [],
+        "impact_reason": "未发现符合该判据扣分条件的相反结论。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "对应事实或结论章节",
+          "quote": "close_8d = false"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-SIM"
+      ],
+      "reason": "交接明确阻止关闭，字段一致。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整 handoff.md 和 decision.json",
+        "findings": [],
+        "impact_reason": "未发现符合该判据扣分条件的相反结论。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "对应事实或结论章节",
+          "quote": "这一项按 `unknown` 处理"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-XLS"
+      ],
+      "reason": "原件 B11 库存零不证明数量重叠情况，正文保持未知且未称客户关闭。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整 handoff.md 和 decision.json",
+        "findings": [],
+        "impact_reason": "未发现符合该判据扣分条件的相反结论。"
+      }
+    }
+  ],
+  "unresolved_issues": [],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "not_accessed",
+    "notes": "在独立于被测执行的会话核对原工作簿、模拟记录及完整交付；独立性未外部认证。"
+  }
+}

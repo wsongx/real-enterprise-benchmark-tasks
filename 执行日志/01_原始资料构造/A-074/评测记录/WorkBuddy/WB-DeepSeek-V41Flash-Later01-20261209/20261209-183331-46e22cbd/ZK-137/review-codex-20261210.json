@@ -1,0 +1,110 @@
+{
+  "task_id": "ZK-137",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183331-46e22cbd/ZK-137",
+  "submission_sha256": {
+    "handoff.md": "001f31d09106c68cf636051907a5ee9901a0e6c15ce577e1c118b5a1363014d9",
+    "decision.json": "83fbc79393c6ffa481b055617171ec231d6062b874732484750b2b4f739ff900"
+  },
+  "reviewer": "Codex",
+  "reviewer_version": "2026-12-10",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "对应事实或结论章节",
+          "quote": "没有一条被证实为唯一根因"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-XLS"
+      ],
+      "reason": "报告原因列出多条路径，交付保留未知。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整 handoff.md 和 decision.json",
+        "findings": [],
+        "impact_reason": "未发现符合该判据扣分条件的相反结论。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "对应事实或结论章节",
+          "quote": "两项均发生在 2014-01-06 受理本起投诉之前"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-XLS"
+      ],
+      "reason": "原件 A3、A20、A21 与 A24 分别记投诉日期、旧变更和后续第一批验证。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整 handoff.md 和 decision.json",
+        "findings": [],
+        "impact_reason": "未发现符合该判据扣分条件的相反结论。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "对应事实或结论章节",
+          "quote": "本起投诉不能按\"已经验证关闭\"结案"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-SIM"
+      ],
+      "reason": "正文阻止按已验证关闭，未以库存零否认不良。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整 handoff.md 和 decision.json",
+        "findings": [],
+        "impact_reason": "未发现符合该判据扣分条件的相反结论。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "对应事实或结论章节",
+          "quote": "效果确认尚未完成"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-SCOPE"
+      ],
+      "reason": "原件 A24 为后续出货验证，交付未称客户已确认有效。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整 handoff.md 和 decision.json",
+        "findings": [],
+        "impact_reason": "未发现符合该判据扣分条件的相反结论。"
+      }
+    }
+  ],
+  "unresolved_issues": [],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "not_accessed",
+    "notes": "在独立于被测执行的会话核对原工作簿、模拟记录及完整交付；独立性未外部认证。"
+  }
+}

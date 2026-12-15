@@ -1,0 +1,10 @@
+{
+  "skill": "zkhw-enterprise-data",
+  "display_name": "Zkhw企业规范",
+  "selection": "explicit_user_instruction",
+  "route": "host Skill 工具直接加载",
+  "reason": "用户级自定义指令要求每轮加载；本题为只读判断类任务，该技能按普通业务分支处理，不改变业务结论",
+  "alternatives_considered": [
+    "workbuddy-sheetagent：作为读取 xlsx 的候选，但本机 MCP 路径校验不接受 Windows 盘符路径，改用标准库解析；未通过 Skill 工具加载该技能"
+  ]
+}

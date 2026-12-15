@@ -1,0 +1,16 @@
+{
+  "task_version": "0.1.0-dev.1",
+  "task_file": "input/task.md",
+  "task_file_sha256": "6a737323fba2a0f6766d7d9ea0605aa8a976331eca7f4297e1286339716b9ad6",
+  "user_task_text": "读取 D:\\project\\benchmark\\docs\\后期工作链批量执行说明-20261209.md 和 D:\\project\\benchmark\\docs\\多Agent按任务采集执行说明.md，按 WorkBuddy 流程执行。保持本会话当前模型和设置不变（须为 hy4-flash-free、宿主 5.12.0.4016；不符则停止报告）。01 类运行根：D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-Hy4Flash-Later01-20261211\\20261211-102219-fa4807fe；02 类运行根：D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-Hy4Flash-Later01-20261211\\20261211-102224-b2ae3a94；配置：D:\\project\\benchmark测试\\执行\\WorkBuddy\\_configs\\config-WB-Hy4Flash-Later01-20261211.json。本会话只领取并执行一题，不扩大范围。先对 01 类运行根执行 prepare --next；若返回 all_tasks_prepared_not_completion_verified，再对 02 类运行根执行同一命令。已有题目录（含 PREPARE_FAILED）即视为已领取/已尝试，不重领、不覆盖、不删除、不移动。领取成功后，用本会话真实 session ID、请求 ID 和原生 jsonl 启动 workbuddy_monitor.py watch，绑定 --task-id、--phase execution、--log <本类运行根>\\run.log、--out <本题>\\logs\\native-execution，并加 --request-id <本次真实请求ID> --stop-after-response。确认 binding.json 已写入、进程存活后才读题。首次读取 task.md 或材料前执行 mark --event start；只读本题 input，产物写 output，辅助证据写 logs。冻结 output 时执行 mark --event submit --submission-dir <本题output>；最终回复落盘后由监控自动停止，stop 仅备用。按九环节据实写本题运行根的 run.log；不读 evaluator、参考答案、其他题成果或评分；不自评、不改任务与评分、不改模型、不装技能。最终给我：实际配置、类与题号、运行根、产物路径、run.log、原生附件目录、plan_remaining 和备用 stop 命令。",
+  "business_task_text": "ZK-128 降温斜率名义值引用了另一特性的下限：同事要求按名义值 15.7 接受回流焊降温斜率；只读、不改原件、不联系工艺；公式显示值不是现场温度记录；若名义值公式指向另一行规格，不可用它接受本行；本行上下限分开看；输出 UTF-8 handoff.md 与 decision.json，字段仅限 nominal_points_to / this_limits / accept_on_15_7 / shop_result；无测量记录时 shop_result 用 unknown。",
+  "materials": [
+    {"path": "input/materials/FSD部件-产品过程CCSC特性管理清单.xlsx", "sha256": "55b68fdda6e923d356801e65e2c3d99d004b80938968603b8252e9d9ee2cae4c", "size_bytes": 37093},
+    {"path": "input/materials/模拟记录.md", "sha256": "5d5419892466d3ae1e32d3caeadca2bdd1afab75d340a4c9e6429eaf78c479fc", "size_bytes": 255},
+    {"path": "input/materials/存档说明.md", "sha256": "eb1c7b757bf667143cae8db555d7dec6b69d7620e4e1e614c1f59fe2477694b6", "size_bytes": 157},
+    {"path": "input/materials_manifest.json", "sha256": null, "missing_reason": "本次未单独计算该清单文件哈希，逐文件哈希取自其中记录"}
+  ],
+  "reused_history": false,
+  "extra_context": "仅读取本题 input；执行前读取的两份流程说明为调度规则，不含题面答案或评分。",
+  "boundary_note": "TASK_START（seq 71）在任何本题 task.md／材料读取之前由外部标记写入。"
+}

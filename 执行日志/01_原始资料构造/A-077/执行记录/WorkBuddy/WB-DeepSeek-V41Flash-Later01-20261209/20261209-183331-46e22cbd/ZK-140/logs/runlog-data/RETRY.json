@@ -1,0 +1,15 @@
+{
+  "retry_of": [
+    "ERR-TOOL-01",
+    "ERR-TOOL-02"
+  ],
+  "strategy": "stdlib zipfile + xml.etree.ElementTree 只读解析",
+  "steps": [
+    "读 xl/workbook.xml 定位 sheet name=金属件尺寸超差 → r:id=rId8 → worksheets/sheet8.xml",
+    "读 xl/sharedStrings.xml 还原共享字符串",
+    "按行导出非空单元格，得到 A1:O20 共 20 行"
+  ],
+  "result": "ok",
+  "artifact": "临时解析脚本（未写入 output，仅辅助证据）",
+  "note": "全程只读，未修改原件；未使用任何写操作。"
+}

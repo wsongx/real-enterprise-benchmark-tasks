@@ -1,0 +1,28 @@
+{
+ "source": "host_injected_available_skills",
+ "catalog_scope": "会话启动时宿主注入的技能清单（user-level / workbuddy-builtin / connector plugins）",
+ "relevant_entries": [
+  {
+   "name": "zkhw-enterprise-data",
+   "scope": "user-level",
+   "note": "用户级自定义指令要求每轮加载"
+  },
+  {
+   "name": "workbuddy-sheetagent",
+   "scope": "builtin",
+   "note": "表格任务统一入口"
+  },
+  {
+   "name": "workbuddy-office-routing",
+   "scope": "builtin"
+  },
+  {
+   "name": "workbuddy-local-office-edit",
+   "scope": "builtin",
+   "note": "经 editor_sdk 读写本机 Office 文件"
+  }
+ ],
+ "catalog_hash": null,
+ "missing_reason": "宿主仅以文本清单注入技能名与描述，未提供目录包哈希；未逐条解析全部条目的版本与包哈希",
+ "visibility_note": "清单可见不等于路由必然命中；本事件只证明当时清单中存在这些条目"
+}

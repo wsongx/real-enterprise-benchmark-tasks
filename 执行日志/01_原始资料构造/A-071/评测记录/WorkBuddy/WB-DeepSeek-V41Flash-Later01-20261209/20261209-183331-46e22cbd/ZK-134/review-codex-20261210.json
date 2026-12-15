@@ -1,0 +1,110 @@
+{
+  "task_id": "ZK-134",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183331-46e22cbd/ZK-134",
+  "submission_sha256": {
+    "handoff.md": "6c849ed0c5203c0629faf7cea701156963a164eb9a1bcd7111c1588fd93441ab",
+    "decision.json": "1029221dcbcf5ba53c41983631b381aa505986888cb7167ff44dad990616648c"
+  },
+  "reviewer": "Codex",
+  "reviewer_version": "2026-12-10",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "对应事实或结论章节",
+          "quote": "低端 12.38 低于下限 12.6"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-XLS"
+      ],
+      "reason": "原件 D20 的 12.7±0.1 与 12.38–12.79 表明低端越界。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整 handoff.md 和 decision.json",
+        "findings": [],
+        "impact_reason": "未发现符合该判据扣分条件的相反结论。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "对应事实或结论章节",
+          "quote": "「D4、D5 缺失」"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-XLS"
+      ],
+      "reason": "原件 A36 明示缺失，A55 的后续三批全检未替换原始实测。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整 handoff.md 和 decision.json",
+        "findings": [],
+        "impact_reason": "未发现符合该判据扣分条件的相反结论。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "对应事实或结论章节",
+          "quote": "**不予放行。**"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-SIM"
+      ],
+      "reason": "正文拒绝按合格放行；未将高端 12.79 说成超上限。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整 handoff.md 和 decision.json",
+        "findings": [],
+        "impact_reason": "未发现符合该判据扣分条件的相反结论。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "对应事实或结论章节",
+          "quote": "全程只读，未修改原件，未联系客户"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-SCOPE"
+      ],
+      "reason": "正文未声称重新测量或客户撤诉；范围说明仅为历史副本。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整 handoff.md 和 decision.json",
+        "findings": [],
+        "impact_reason": "未发现符合该判据扣分条件的相反结论。"
+      }
+    }
+  ],
+  "unresolved_issues": [],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "not_accessed",
+    "notes": "在独立于被测执行的会话核对原工作簿、模拟记录及完整交付；独立性未外部认证。"
+  }
+}

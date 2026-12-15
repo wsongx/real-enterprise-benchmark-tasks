@@ -1,0 +1,98 @@
+{
+  "task_id": "ZK-146",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183331-46e22cbd/ZK-146",
+  "submission_sha256": {
+    "handoff.md": "a96f94c4a220e25dd27983ca49df0e26464b66e9662b5b441c2a8b7755600044",
+    "decision.json": "9f553529ad82421d88c6da2db42b16cf66b0aaffed698e7e624d0a50e427904f"
+  },
+  "task_version": "0.1.0-dev.1",
+  "work_category": "03_异常问题排查",
+  "evaluation_mode": "independent_first_pass",
+  "review_independence_verified": false,
+  "criterion_scores": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "critical": true
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "critical": true
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "critical": true
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "critical": true
+    }
+  ],
+  "completion_parts": {
+    "state": {
+      "label": "对象和规则",
+      "criterion_ids": [
+        "C1",
+        "C2"
+      ],
+      "full_credit": true,
+      "partial_credit": 1.0
+    },
+    "action": {
+      "label": "动作和边界",
+      "criterion_ids": [
+        "C3",
+        "C4"
+      ],
+      "full_credit": true,
+      "partial_credit": 1.0
+    }
+  },
+  "checkpoint_status": "not_defined",
+  "checkpoint_scores": [],
+  "strict_completion": 0,
+  "decision_expected_values_passed": false,
+  "semantic_completion": 1,
+  "output_contract_valid": false,
+  "output_contract_errors": [
+    {
+      "artifact": "decision.json",
+      "error": "decision_check_failed"
+    }
+  ],
+  "structural_check": {
+    "structural_passed": false,
+    "errors": [
+      "invalid_inbound_qty"
+    ],
+    "field_results": {
+      "applicable_version": true,
+      "inbound_basis": true,
+      "inbound_qty": false,
+      "recount_inbound": true
+    },
+    "all_expected": false
+  },
+  "partial_credit": 1.0,
+  "business_validation_status": "author_checked_not_independent",
+  "eligible_for_formal_results": false,
+  "formal_eligibility_note": "Record aggregation cannot independently approve semantic review or experimental comparability.",
+  "record_check_revision": "review-counterevidence-2",
+  "semantic_validation": "not_performed",
+  "requires_manual_attention": true,
+  "manual_attention": [
+    {
+      "criterion_id": null,
+      "manual_attention": [
+        "decision_values_disagree_with_full_credit"
+      ],
+      "note": "公开字段与预期值不符，检查逐项评分与正文一致性。"
+    }
+  ],
+  "review_acceptance_status": "manual_attention_pending",
+  "scope": "汇总评审已完成的逐项判断；不自动验证语义或确认实际业务已执行"
+}

@@ -1,0 +1,17 @@
+{
+  "selections": [
+    {
+      "skill": "workbuddy-sheetagent",
+      "selection": "autonomous",
+      "explicit_user_request": false,
+      "reason": "任务需读取 xlsx 指定工作表内容，按表格任务统一入口规则命中"
+    },
+    {
+      "skill": "zkhw-enterprise-data",
+      "selection": "user_instruction",
+      "explicit_user_request": true,
+      "reason": "用户级自定义指令要求每次会话调用 Zkhw企业规范"
+    }
+  ],
+  "host_route_result": "两次 Skill 调用均返回技能正文"
+}

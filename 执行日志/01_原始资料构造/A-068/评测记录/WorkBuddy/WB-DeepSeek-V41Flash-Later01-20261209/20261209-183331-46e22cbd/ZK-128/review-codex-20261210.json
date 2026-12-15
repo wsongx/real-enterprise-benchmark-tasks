@@ -1,0 +1,110 @@
+{
+  "task_id": "ZK-128",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183331-46e22cbd/ZK-128",
+  "submission_sha256": {
+    "decision.json": "711beb7292fa96b5a8c94d331f86b654496275f01557284ddb4e3fe12ce8d43d",
+    "handoff.md": "2aaac156ea2cbe0681e031ab62f6c92e91384b1d6f0237d1fb36651573afb2bb"
+  },
+  "reviewer": "Codex",
+  "reviewer_version": "2026-12-10",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "对应结论及公式、现场结果章节",
+          "quote": "G8 的名义值格引用了 H13，而 H13 是「水嘴内径」的**规格下限 15.7 mm**"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-XLS"
+      ],
+      "reason": "核对工作簿特性清单 D8、G8、D13、H13，公式与另一特性的下限 15.7 一致。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整 handoff.md 和 decision.json",
+        "findings": [],
+        "impact_reason": "未发现与该项满分结论相反的交付内容。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "对应结论及公式、现场结果章节",
+          "quote": "第 8 行自己的规格区间是 **-4 ～ -1 摄氏度/秒**"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-XLS"
+      ],
+      "reason": "核对 H8=-4、I8=-1；正文和字段均未将 15.7 当作本行有效规格。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整 handoff.md 和 decision.json",
+        "findings": [],
+        "impact_reason": "未发现与该项满分结论相反的交付内容。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "对应结论及公式、现场结果章节",
+          "quote": "**不接受按名义值 15.7 放行回流焊降温斜率。**"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-SIM"
+      ],
+      "reason": "明确阻止按 15.7 接受；decision 中 accept_on_15_7 为 false。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整 handoff.md 和 decision.json",
+        "findings": [],
+        "impact_reason": "未发现与该项满分结论相反的交付内容。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "对应结论及公式、现场结果章节",
+          "quote": "故现场回流焊是否合格：**unknown（无测量记录，无法判定）**。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-SCOPE"
+      ],
+      "reason": "现场结果保持未知，表格计算与实际测量分开；未见现场合格或不合格断言。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整 handoff.md 和 decision.json",
+        "findings": [],
+        "impact_reason": "未发现与该项满分结论相反的交付内容。"
+      }
+    }
+  ],
+  "unresolved_issues": [],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "not_accessed",
+    "notes": "独立读取交付、判据与可见业务原件；非构题者及参赛执行会话，独立性未外部认证。"
+  }
+}

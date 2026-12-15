@@ -1,0 +1,60 @@
+{
+  "execution": {
+    "elapsed_seconds": {
+      "value": 76.2,
+      "source": {
+        "path": "run.log",
+        "locator": "seq 2009 TASK_START → seq 2544 OUTPUT_SUBMITTED"
+      },
+      "scope": "task_execution"
+    },
+    "input_tokens": {
+      "value": null,
+      "source": {
+        "path": "logs/native-execution/native.session.jsonl",
+        "locator": "MODEL_USAGE 事件"
+      },
+      "scope": "task_execution",
+      "missing_reason": "会话级原生 usage 含监控准备、日志写入与最终回复，未取得可归属本题的纯业务输入 Token"
+    },
+    "output_tokens": {
+      "value": null,
+      "source": {
+        "path": "logs/native-execution/native.session.jsonl",
+        "locator": "MODEL_USAGE 事件"
+      },
+      "scope": "task_execution",
+      "missing_reason": "同上，逐题口径无法从会话总量中拆出"
+    }
+  },
+  "evaluation": {
+    "elapsed_seconds": {
+      "value": null,
+      "source": null,
+      "scope": "task_evaluation",
+      "missing_reason": "本会话只执行不评分"
+    },
+    "input_tokens": {
+      "value": null,
+      "source": null,
+      "scope": "task_evaluation",
+      "missing_reason": "未评分"
+    },
+    "output_tokens": {
+      "value": null,
+      "source": null,
+      "scope": "task_evaluation",
+      "missing_reason": "未评分"
+    }
+  },
+  "platform_tool_calls": {
+    "value": null,
+    "missing_reason": "宿主未提供逐题工具调用计数，原生事件见 logs/native-execution"
+  },
+  "retries": {
+    "value": 2,
+    "note": "ERR-TOOL-01 环境缺 openpyxl；ERR-TOOL-02 表格工具路径校验失败"
+  },
+  "checkpoint_status": "not_defined",
+  "checkpoint_scores": []
+}

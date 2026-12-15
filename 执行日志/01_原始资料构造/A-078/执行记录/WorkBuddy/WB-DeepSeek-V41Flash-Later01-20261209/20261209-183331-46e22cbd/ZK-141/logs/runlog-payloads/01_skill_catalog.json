@@ -1,0 +1,20 @@
+{
+  "phase_scope": "execution",
+  "visible_skill_roots": [
+    "C:\\Users\\Admin\\.workbuddypro\\skills",
+    "workbuddy-builtin (内置技能目录)",
+    "C:\\Users\\Admin\\.workbuddypro\\plugins\\cache\\*\\* (连接器附带技能)"
+  ],
+  "visible_skill_count_note": "宿主在本次请求中注入的技能清单约 60 项（含用户级 8 项、内置与连接器附带若干），仅含名称与 description",
+  "user_custom_instruction": "用户级自定义指令：每次会话需加载 zkhw-enterprise-data（Zkhw企业规范）",
+  "task_relevant_candidates": [
+    "workbuddy-sheetagent（本地表格读取，本题需读取 xlsx）",
+    "zkhw-enterprise-data（用户指令要求加载）"
+  ],
+  "hash_coverage": {
+    "value": null,
+    "missing_reason": "宿主注入的技能目录只含名称与描述，未暴露包哈希与版本号，无法逐个记录 sha256/version"
+  },
+  "parse_errors": [],
+  "observation_note": "目录可见性以本次请求注入的清单为准，未另行遍历磁盘冒充当时目录"
+}

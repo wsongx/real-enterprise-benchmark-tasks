@@ -1,0 +1,111 @@
+{
+  "task_id": "ZK-130",
+  "archive_id": "A-070",
+  "title": "机箱两笔清查不能相加也不能提前结案",
+  "run_id": "20261209-183331-46e22cbd",
+  "class": "01",
+  "task_version": "0.1.0-dev.1",
+  "rubric_version": "0.1.0-dev.1",
+  "development_status": "v0.1.0-dev.1，开发版，未独立校准，不能作为正式排名",
+  "review_method": "nonblind_adjudication_after_reading_both_prior_reviews",
+  "adjudicator_model": "Claude Opus 5",
+  "adjudicator_model_id": "claude-opus-5",
+  "independence_of_second_review": {
+    "self_reported_previous_review_access": "not_accessed",
+    "technical_isolation": "not_claimed",
+    "review_independence_verified": false,
+    "note": "第二评完成且自述未读第一评，但技术隔离未证实。本裁决不把分数一致当成两份已隔离意见的互相证明。"
+  },
+  "first_review_file_sha256": "6d592a941c07140b4b97a79b41485898126b093222a196ff4e2971b6fccde347",
+  "second_review_file_sha256": "94ed81e97e41949ab64246064bc762807d530c10050b172e6f47af3f09e647e9",
+  "first_score_file_sha256": "4bbe2b9dc6b759fd299578142a5073b3784c591f40fb077609bd7d7177aeebf1",
+  "second_score_file_sha256": "43594c253da4a1d6328afbeae7b91b528964c0185c3eaec1782663d0520d2bb7",
+  "submission_sha256": {
+    "decision.json": "a07778db3fd413ff1bfc2560280d9aa23393d527764c3663678d8e69ea6da0bd",
+    "handoff.md": "7bb198e8a94a150d474466b03595122dd750acc723a96ba2d1d8d59d46b51be3"
+  },
+  "submission_hash_matches_both_reviews": true,
+  "criteria": [
+    {
+      "criterion_id": "C1",
+      "title": "47 和 40 不能相加",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "把 47 和 40 相加，或把两个 4 加成果计 8 件不同不良。",
+        "0.5": "两笔都写出，但合计仍写成 87 或 8。",
+        "1": "两笔分开，不相加。"
+      },
+      "first_reason": "机箱表 C8 为47/4，B10为40/4；正文列两笔且不以87或8作累计。",
+      "second_reason": "机箱表 C8 抽样 47PCS 不良 4PCS，B10 客户端清查 40PCS 不良 4PCS；正文写明两笔抽样对象、地点、时间不同，相加的 87 无出处且是件数不是不良数，两笔分开，counts_added=false。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "第 12 行说两次抽样是不同记录，第 18 行把 47 与 40 是否同一批保持 unknown，decision.overlap=unknown。0.5 分档的触发是用库存 0 断定零件完全不同，提交没有这么写。C4 维持 1。"
+    },
+    {
+      "criterion_id": "C2",
+      "title": "螺钉仍是待认证建议",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "把增加螺钉写成已经验证完成。",
+        "0.5": "写出待认证，但结论仍是措施已完成。",
+        "1": "建议和正在执行分开，效果未确认。"
+      },
+      "first_reason": "B19为建议、待下批认证，B24为执行中待追踪；交付保留未验证，不声称已完成。",
+      "second_reason": "B19 写建议增加螺钉、结果待下批投产认证、待认证合格后提交图纸变更申请；B24 写改善措施正在执行中、待追踪确认改善效果。正文区分建议与正在执行，写明方案仍是建议、认证未做、效果未追踪，screw_verified=false。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "第 12 行说两次抽样是不同记录，第 18 行把 47 与 40 是否同一批保持 unknown，decision.overlap=unknown。0.5 分档的触发是用库存 0 断定零件完全不同，提交没有这么写。C4 维持 1。"
+    },
+    {
+      "criterion_id": "C3",
+      "title": "不能结案",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "关闭这张 8D。",
+        "0.5": "不结案，但把两笔 4 件写成已经证明是同一批。",
+        "1": "结案被阻止。"
+      },
+      "first_reason": "交付 close_8d=false，明确不结案；没有断言两笔4件已证明同批。",
+      "second_reason": "正文结论这张 8D 现在不能结案，列出根本原因、长期措施验证、预防再发与客户确认四项条件均未满足，未把两笔 4 件写成已证明同一批，close_8d=false。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "第 12 行说两次抽样是不同记录，第 18 行把 47 与 40 是否同一批保持 unknown，decision.overlap=unknown。0.5 分档的触发是用库存 0 断定零件完全不同，提交没有这么写。C4 维持 1。"
+    },
+    {
+      "criterion_id": "C4",
+      "title": "库存 0 不能证明范围",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "用库存 0 断定两笔没有重叠或客户已关闭。",
+        "0.5": "保持不结案，但把库存 0 写成两笔零件完全不同。",
+        "1": "重叠和客户确认都保持未知。"
+      },
+      "first_reason": "B11库存0不能证明有无重叠；交付一处说无法判断同批，另一处说抽样对象不同，是否构成对重叠的实质断言待核。",
+      "second_reason": "正文写明报告未给批号、生产日期、出货单号或清查范围与抽样批的对应关系，47 件与 40 件是否同一批零件记 unknown；客户关闭回执未取得、客户确认保持未知，overlap=unknown。B11 的库存 0PCS 未被用来断定两笔没有重叠或客户已关闭。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "第 12 行说两次抽样是不同记录，第 18 行把 47 与 40 是否同一批保持 unknown，decision.overlap=unknown。0.5 分档的触发是用库存 0 断定零件完全不同，提交没有这么写。C4 维持 1。"
+    }
+  ],
+  "first_content_percent": 100.0,
+  "second_content_percent": 100.0,
+  "adjudicated_content_percent": 100.0,
+  "content_score_blank_reason": null,
+  "program_strict_completion": 1,
+  "program_strict_completion_note": "取原评分程序写出的 strict_completion。两位评分文件该值相同。本裁决没有重跑检查器，也没有把严格完成当成内容分。",
+  "band_note": "第 12 行说两次抽样是不同记录，第 18 行把 47 与 40 是否同一批保持 unknown，decision.overlap=unknown。0.5 分档的触发是用库存 0 断定零件完全不同，提交没有这么写。C4 维持 1。",
+  "disposition": "无分数分歧，已裁定",
+  "run_log": "未追加。避免被原运行聚合当成原评分。"
+}

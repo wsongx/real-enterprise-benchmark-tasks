@@ -1,0 +1,19 @@
+{
+  "material": "8D报告案例_副本.xlsx",
+  "scope": "仅工作表“混料”(sheet_id=000005)，未读取“螺钉混料”“边角料混料”及其他工作表内容",
+  "engine": "local editor_sdk (edsdk.py)",
+  "calls": [
+    {"tool": "open_file", "params": "file_path=<本题input路径>, wait=true", "status": "open completed (sheet)"},
+    {"tool": "sheet_get_sheet_info", "params": "file_id=<同上>", "status": "ok", "result_summary": "15 个子表；混料=sheet_id 000005，used 26 行 × 4 列"},
+    {"tool": "sheet_get_cell_data", "params": "sheet_id=000005, rows 0-25, cols 0-3, return_csv=true, include_formula=true", "status": "ok", "result_summary": "取回 26×4 区域 CSV，含 D1-D7 与日期栏原文"}
+  ],
+  "read_only": true,
+  "original_modified": false,
+  "key_fields_observed": [
+    "收到日期（RECEVE DATE）2014.1.6 / 检讨日期 2014.1.6",
+    "简述问题：2PCS 混料(两侧无弹片)，料号 XRJG-017-P-H74-C81-BR1，D/C 130906",
+    "DISCIPLINE 4 三条原因均用“有可能/可能导致”",
+    "DISCIPLINE 5：2013-11-20 维修站流程修改；2013-11-4 修正作业流程（先喷码后目检）",
+    "DISCIPLINE 6：从1-7-2014后出货的产品…将以此作为第一批验证"
+  ]
+}

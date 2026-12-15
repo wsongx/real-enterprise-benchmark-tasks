@@ -1,0 +1,26 @@
+{
+  "selections": [
+    {
+      "skill": "zkhw-enterprise-data",
+      "explicit": true,
+      "reason": "用户级自定义指令：每次会话都需要调用 Zkhw企业规范",
+      "routing": "agent_direct"
+    },
+    {
+      "skill": "workbuddy-sheetagent",
+      "explicit": false,
+      "reason": "读取 xlsx 工作簿属表格任务，按路由规则尝试表格入口（仅调用其 MCP 工具，未加载技能正文）",
+      "routing": "host_auto_then_fallback"
+    }
+  ],
+  "not_selected": [
+    {
+      "skill": "workbuddy-office-routing",
+      "reason": "交付物为 md/json，非 Office 文件"
+    },
+    {
+      "skill": "workbuddy-local-office-edit",
+      "reason": "本题只读，不需编辑工作簿"
+    }
+  ]
+}

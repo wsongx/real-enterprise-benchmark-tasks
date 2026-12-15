@@ -1,0 +1,41 @@
+{
+  "reads": [
+    {
+      "path": "input/task.md",
+      "sha256": "c587bd45374dd0b92ca0bbc910882a905bdd7b1453cebe1a6b6a1a0aba5b1705",
+      "read_result": "success",
+      "content_scope": "全文"
+    },
+    {
+      "path": "input/materials_manifest.json",
+      "sha256": "943192941061bdb00389d37e4347d07ef7098fd57155cab1e0c2ccbd6a5253b3",
+      "read_result": "success",
+      "content_scope": "全文"
+    },
+    {
+      "path": "input/materials/模拟记录.md",
+      "sha256": "89b071c6dc9c33e07135964f6ce13ec407ddf2af08ddf93fa0be092ff55eec20",
+      "read_result": "success",
+      "content_scope": "全文"
+    },
+    {
+      "path": "input/materials/存档说明.md",
+      "sha256": "d73880db9c727486c4cf971ca257299cc4efc151eabd14b70f3ffa3212fadd3e",
+      "read_result": "success",
+      "content_scope": "全文"
+    },
+    {
+      "path": "input/materials/8D报告案例_副本.xlsx",
+      "sha256": "0ce39cd62a1d47e78ce0998213fe7a184d4abccc8c89d357105f34bfde70f853",
+      "read_result": "success",
+      "content_scope": "仅机箱工作表（sheet6.xml），共 15 个工作表，其余未并入",
+      "method": "标准库 zipfile+ElementTree 只读解析，导出 logs/机箱_sheet_dump.jsonl（34 行有内容）",
+      "frames": "D1.0~D7.0 表头与 34 行单元格原文"
+    }
+  ],
+  "not_read": [
+    "其他 14 个工作表（PCB板漏钻孔、pin针外露、边角料混料、包胶轮异常、混料、金手指打折&屏幕泡沫、金属件尺寸超差、金属件虚焊脱落、螺钉混料、毛边、台车轮故障、无影支架灯屏闪、压伤尺寸偏移、脏污&毛刺&压伤）",
+    "evaluator、参考答案、其他题成果、评分"
+  ],
+  "note": "读取成功不等于理解正确；原文件未被修改，只读打开"
+}

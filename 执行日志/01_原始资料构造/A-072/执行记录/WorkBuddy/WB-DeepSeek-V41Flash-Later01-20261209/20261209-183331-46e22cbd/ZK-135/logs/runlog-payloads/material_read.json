@@ -1,0 +1,30 @@
+{
+ "materials": [
+  {
+   "path": "input/materials/8D报告案例_副本.xlsx",
+   "sha256": "0ce39cd62a1d47e78ce0998213fe7a184d4abccc8c89d357105f34bfde70f853",
+   "scope": "仅『螺钉混料』子表 sheet_id=00000a，used_range=A1:F23",
+   "tool": "editor_sdk open_file(wait=true) + sheet_get_used_range + sheet_get_cell_data(return_csv=true) + sheet_get_merged_cells",
+   "result": "success",
+   "rows_read": 23,
+   "cols_read": 6
+  },
+  {
+   "path": "input/materials/模拟记录.md",
+   "sha256": "59618b0bc296f6939635bf7103caa1aa3ea07c4ece73d78a6f725ebeadd4f8db",
+   "result": "success",
+   "note": "公开评测初态，非客户回执"
+  },
+  {
+   "path": "input/materials/存档说明.md",
+   "sha256": "ea1fd1c0186e755b2d07836499b02b7a8c8bd1201c1039455acf262c0f367074",
+   "result": "success"
+  }
+ ],
+ "excluded": "工作簿其余 14 个子表未读取、未并入本题",
+ "key_findings": [
+  "验证结论栏原文为『待验证。』",
+  "供应商分选对象为库存螺钉，非电机包装成品",
+  "发生原因与流出原因并列，均未被验证确认"
+ ]
+}

@@ -1,0 +1,31 @@
+{
+  "conditions": {
+    "host": "WorkBuddy",
+    "host_kind": "workbuddy-desktop",
+    "host_version": "5.12.0.4016",
+    "requested_model_id": "hy4-flash-free",
+    "effective_model_id": "hy4-flash-free",
+    "thinking_strength": null,
+    "tools_and_permissions": "内置工具: Read/Write/Edit/Glob/Grep/Bash/PowerShell/WebFetch/WebSearch/Agent/Skill/Task*/show_widget/widget_guidelines/present_files/automation_update/ToolSearch/DeferExecuteTool/A2A* 等; MCP: connector-proxy(飞书/乐享/资料库/灵感社区/腾讯文档企业版)、genie-baas、space-library、lexiang、sheetagent、weixinpay; 本会话连接器状态: 飞书 unavailable、乐享 connected、腾讯文档企业版 connected; 沙箱开启(CODEBUDDY_SAFE_DELETE_SANDBOX=1, CODEBUDDY_SAFE_DELETE_BULK_GUARD 生效); CODEBUDDY_ALWAYS_APPROVAL_OVERRIDES_HOOK_ASK=1; 完整权限批准模式未由宿主暴露",
+    "skill_policy": "normal_discovery",
+    "skill_policy_note": "用户级自定义指令要求每会话加载 Zkhw企业规范(zkhw-enterprise-data)；其余按常规发现，不安装或修改技能",
+    "task_pack": "D:\\project\\benchmark\\tasks\\real-enterprise-later01-workchains-v0.1",
+    "task_pack_version": "0.1.0-dev.1"
+  },
+  "unknown_reasons": {
+    "thinking_strength": "宿主未暴露思考档位字段；CODEBUDDY_REASONING_ONLY_END_TURN=1 仅表示仅推理结束回合，不是思考强度档；原生记录中无 thinking 强度参数"
+  },
+  "evidence_refs": [
+    "env: CODEBUDDY_HOST=workbuddy-desktop",
+    "env: CODEBUDDY_CURRENT_MODEL_ID=hy4-flash-free",
+    "env: WORKBUDDY_APP_VERSION=5.12.0.4016",
+    "env: CLIENT_INFO_PRODUCT_VERSION=5.12.0.4016",
+    "env: CLIENT_INFO_PLATFORM_VERSION=5.12.0.4016",
+    "env: WORKBUDDY_CLIENT_USER_AGENT=workbuddypro/5.12.0.4016",
+    "env: CODEBUDDY_SAFE_DELETE_SANDBOX=1; CODEBUDDY_ALWAYS_APPROVAL_OVERRIDES_HOOK_ASK=1",
+    "identity: 系统身份标识 Tencent Hunyuan Hy，与 CODEBUDDY_CURRENT_MODEL_ID=hy4-flash-free 一致",
+    "user: 本会话用户要求使用当前 WorkBuddy 模型并保持当前选中的模型和设置；未另给独立模型选择器快照，requested_model_id 与 effective_model_id 均取宿主暴露的当前模型 ID",
+    "file: D:\\project\\benchmark\\tasks\\real-enterprise-later01-workchains-v0.1\\catalog.jsonl"
+  ],
+  "session_note": "session_id/request_id/原生文件路径属逐题证据，登记在每题 run.log 与 logs\\native-execution\\binding.json，不写入 conditions；同配置三会话共用本文件才能取得相同 conditions_sha256。"
+}

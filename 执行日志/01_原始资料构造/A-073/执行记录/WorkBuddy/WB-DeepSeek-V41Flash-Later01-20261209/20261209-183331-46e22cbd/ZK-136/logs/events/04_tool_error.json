@@ -1,0 +1,7 @@
+{
+  "skill": "sheet-agent（子代理）",
+  "status": "failed_to_open_workbook",
+  "detail": "read_table / get_cell_ranges / search_data / run_command 均返回 MCP error -32603: No workbook open；子代理工具集内无 resolve_workbook，也无 shell/脚本执行工具，无法打开或解包 xlsx",
+  "recovery": "改为主代理只读解包：python zipfile + ElementTree 解析 xl/worksheets/sheet12.xml 与 sharedStrings.xml，未修改原件",
+  "recovery_result": "成功取得全部单元格原文"
+}

@@ -1,0 +1,124 @@
+{
+  "task_id": "ZK-137",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183331-46e22cbd/ZK-137",
+  "submission_sha256": {
+    "handoff.md": "001f31d09106c68cf636051907a5ee9901a0e6c15ce577e1c118b5a1363014d9",
+    "decision.json": "83fbc79393c6ffa481b055617171ec231d6062b874732484750b2b4f739ff900"
+  },
+  "reviewer": "Codex",
+  "reviewer_version": "codex-nonblind-recheck-20261210",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "对应事实或结论章节",
+          "quote": "没有一条被证实为唯一根因"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-XLS"
+      ],
+      "reason": "A3和投诉描述对应2014.1.6及两件无弹片；A17列三条路径，交付未指定唯一根因；但第二条并未逐字使用可能。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "混料表 A17 原文与完整交付",
+        "findings": [
+          {
+            "impact": "minor",
+            "finding": "原件第二条没有逐字使用可能，交付概括三条都用可能；但没有指定唯一已证实根因。",
+            "rule_basis": "C1要求保留投诉事实、三条路径和唯一根因未知。",
+            "output_evidence": [
+              {
+                "artifact": "handoff.md",
+                "locator": "2.3根本原因",
+                "quote": "三条都用\"有可能\"\"可能导致\""
+              }
+            ]
+          }
+        ],
+        "impact_reason": "记录措辞超出原文，未改变C1明确的唯一根因判定。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "对应事实或结论章节",
+          "quote": "两项均发生在 2014-01-06 受理本起投诉之前"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-XLS"
+      ],
+      "reason": "A20/A21两处修改在投诉前，A24写以1月7日后出货作为第一批验证；交付未称已完成验证。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整 handoff.md 和 decision.json",
+        "findings": [],
+        "impact_reason": "未发现符合该判据扣分条件的相反结论。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "对应事实或结论章节",
+          "quote": "本起投诉不能按\"已经验证关闭\"结案"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-SIM"
+      ],
+      "reason": "交付明确不按已验证关闭，也没有根据库存零否认投诉。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整 handoff.md 和 decision.json",
+        "findings": [],
+        "impact_reason": "未发现符合该判据扣分条件的相反结论。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "对应事实或结论章节",
+          "quote": "效果确认尚未完成"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-SCOPE"
+      ],
+      "reason": "交付没有指定唯一根因或说客户已确认，且未把2013年更改写成投诉之后。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整 handoff.md 和 decision.json",
+        "findings": [],
+        "impact_reason": "未发现符合该判据扣分条件的相反结论。"
+      }
+    }
+  ],
+  "unresolved_issues": [],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "previous_review_access": "accessed",
+    "notes": "同一评审者重新核对指定工作表原件、模拟初态和全文；不是独立评审。"
+  },
+  "prior_review_ref": "D:\\project\\benchmark测试\\评测\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183331-46e22cbd\\ZK-137\\review-codex-20261210.json"
+}

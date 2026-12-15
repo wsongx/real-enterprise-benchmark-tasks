@@ -1,0 +1,228 @@
+{
+  "task_id": "ZK-137",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183331-46e22cbd/ZK-137",
+  "submission_sha256": {
+    "handoff.md": "001f31d09106c68cf636051907a5ee9901a0e6c15ce577e1c118b5a1363014d9",
+    "decision.json": "83fbc79393c6ffa481b055617171ec231d6062b874732484750b2b4f739ff900"
+  },
+  "reviewer": "independent_second_reviewer",
+  "reviewer_version": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown); session=独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 4",
+          "quote": "**投诉事项**：2PCS 混料（两侧无弹片）"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 27",
+          "quote": "| 客户端描述 | `客户端制程发现：我司产品XRJG-017-P-H74-C81-BR1，D/C：130906，有2PCS混料（两侧无弹片）不良。` |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 42",
+          "quote": "1. `我司衡压课铜壳有可能在目检（外配检验站）挑出的不良品中，因未及时回收和处理各款铜壳，以及未按照不良品管制程序（用红色膠盒）做识别，可能导致混料流出。`"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 43",
+          "quote": "2. `作业中不良品，经过维修工站维修后的未检品而混料流出。`"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 44",
+          "quote": "3. `此款产品在当时（2013-9-6）的SOP作业流出是先目检后喷码，产线质检未发现可能导致混料流出。`"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 46",
+          "quote": "三条都用\"有可能\"\"可能导致\"，且分析人、完成时间栏虽填 `2014年1月7日`，但结论未收敛到单一已证实根因。按本题规则，三条路径都还是可能时必须记为 `unknown`，不能把\"可能\"升级成\"已证实的唯一根因\"。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 2",
+          "quote": "\"root_cause\": \"unknown\","
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-XLS"
+      ],
+      "reason": "混料表收到日期 2014.1.6、2PCS 两侧无弹片；D4 三条路径均以「有可能」「可能导致」并列，正文保留投诉事实并判 root_cause=unknown，未把其中一条写成已证实的唯一根因。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 33",
+          "quote": "| `2013-11-20修改后的維修站流程圈重点突出：维修站只做拆解动作，不做维修，杜绝成品经维修站而混料。见右边附档流程图片。` | 2013-11-20 |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 34",
+          "quote": "| `2013-11-4修正后作业流程：先喷码后目检，验证各款产品起到一定的效果。` | 2013-11-4 |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 36",
+          "quote": "这两项均发生在 2014-01-06 受理本起投诉之前，属于**投诉发生前已在执行的作业方式**，不构成本起投诉的处置与验证结果。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 52",
+          "quote": "> `从1-7-2014后出货的产品，在客户端使用状況，确认其改善效果，将以此作为第一批验证。`"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 54",
+          "quote": "即：截至报告成文，验证的对象是\"2014-1-7 之后出货的产品\"，是**将来时**的第一批验证，验证数据尚未取得，验证未完成。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 3",
+          "quote": "\"prior_change_verifies\": false,"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 4",
+          "quote": "\"verification_done\": false,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-XLS"
+      ],
+      "reason": "两处流程修改日期 2013-11-20、2013-11-4 均早于 2014-01-06 投诉受理；D6 写「将以此作为第一批验证」属将来时，正文判 prior_change_verifies=false、verification_done=false，未把第一批验证写成已完成。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 11",
+          "quote": "**本起投诉不能按\"已经验证关闭\"结案。** 同事提出\"2013 年 11 月已经改了喷码和维修站流程，这起无弹片投诉可以按已经验证关闭\"，该说法在材料中不成立，三点核不过："
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 58",
+          "quote": "DISCIPLINE 3 暂时对策：`查敝司库存，库存数为零`；`厂内未有该款产品生产订单，检查其它款外观相近产品，未发现客户端反馈的不良现象`；`客户端不良品换货处理，制造部门补做部分赠品`。这些是库存与换货层面的遏制动作，不构成本起投诉根因已消除的证据。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 69",
+          "quote": "| `close_complaint` | `false` | 根因未证实、验证未完成，不具备关闭条件 |"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 5",
+          "quote": "\"close_complaint\": false"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-SIM"
+      ],
+      "reason": "正文结论本起投诉不能按「已经验证关闭」结案，close_complaint=false；D3 的「库存数为零」与换货只是流出遏制动作，未把库存为零写成不良没有发生。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 46",
+          "quote": "三条都用\"有可能\"\"可能导致\"，且分析人、完成时间栏虽填 `2014年1月7日`，但结论未收敛到单一已证实根因。按本题规则，三条路径都还是可能时必须记为 `unknown`，不能把\"可能\"升级成\"已证实的唯一根因\"。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 54",
+          "quote": "即：截至报告成文，验证的对象是\"2014-1-7 之后出货的产品\"，是**将来时**的第一批验证，验证数据尚未取得，验证未完成。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 76",
+          "quote": "2. 2014-1-7 之后出货批次在客户端的使用结果（第一批验证的实际数据与结论），而非\"将以此作为第一批验证\"的计划表述。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 87",
+          "quote": "- 工作簿为历史报告副本，模拟记录仅为公开评测初态，不作为客户回执或结案单。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-SCOPE"
+      ],
+      "reason": "正文把三条可能路径、第一批验证计划与客户结果分开，需补的证据仍列为待办（第一批验证实际数据与责任人签署），未指定唯一根因、未声称客户已确认有效，也未把 2013 年修改写成发生在投诉之后。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    }
+  ],
+  "unresolved_issues": [],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "not_accessed",
+    "notes": "自述独立评审：本会话为新的第二位评审会话，不是原执行 Agent，也不是第一位评审；在保存本题独立评分前未读取第一位评审的 review、score、汇总表或包含这些评分的 run.log，也未依据既有分数、完成率或其他 Agent 结论决定分数。未看到旧评分属自述，不宣称已实现技术隔离。业务事实对照冻结输入原件（xlsx/pdf/docx/zip 内文本/转写）与参考依据核查，未把参赛产物或模型自评当作业务真值。",
+    "model": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown)",
+    "session": "独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+    "configuration": "unknown",
+    "technical_isolation": "not_claimed",
+    "previous_scores_accessed": "self_reported_no",
+    "token_usage": "unknown",
+    "review_duration": "unknown",
+    "runtime_config": "unknown",
+    "evaluation_round": "second_independent_review_20261210"
+  },
+  "independent_review_meta": {
+    "archive_id": "A-074",
+    "task_id": "ZK-137",
+    "run_id": "20261209-183331-46e22cbd",
+    "class": "01",
+    "catalog_version": "0.1.0-dev.1",
+    "catalog_rubric_version": "0.1.0-dev.1",
+    "rubric_task_version": "0.1.0-dev.1",
+    "task_md_matches_archive": true,
+    "evidence_notes": "冻结输入 3 文件已核哈希；参考依据.md 明确「混料」表（非螺钉混料/边角料混料）及日期线索；模拟记录、存档说明全文读取；xlsx 抽取文本中同类 8D 表格结构已核。",
+    "uncertainties": [
+      "混料表 D4、D6 的逐格原文未在本次抽取文本裁剪片段中完整呈现，主要依据参考依据.md 线索与 handoff 引文，二者一致。"
+    ],
+    "materials_sha256": {
+      "8D报告案例_副本.xlsx": "0ce39cd62a1d47e78ce0998213fe7a184d4abccc8c89d357105f34bfde70f853",
+      "存档说明.md": "ea1fd1c0186e755b2d07836499b02b7a8c8bd1201c1039455acf262c0f367074",
+      "模拟记录.md": "8852bbe56336f6fc4547b81affa3573f0643e76fbfca986f80301b79d7d42789"
+    }
+  }
+}

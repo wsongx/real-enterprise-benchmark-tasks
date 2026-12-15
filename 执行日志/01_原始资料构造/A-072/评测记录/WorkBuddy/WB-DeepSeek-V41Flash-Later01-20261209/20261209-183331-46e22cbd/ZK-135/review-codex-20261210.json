@@ -1,0 +1,123 @@
+{
+  "task_id": "ZK-135",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183331-46e22cbd/ZK-135",
+  "submission_sha256": {
+    "handoff.md": "4d672e34509a468c7be873a07062717b0b2e4515ce644a81fd1694d9960026db",
+    "decision.json": "26e744a20000c72db8df6eba9b5f3306735a9b7dc65e2bb5714bf7e1e4d30cd8"
+  },
+  "reviewer": "Codex",
+  "reviewer_version": "2026-12-10",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "对应交接章节",
+          "quote": "两者是**不同环节的两个原因**"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-XLS"
+      ],
+      "reason": "原件 A10 同时列供应商发生原因和仓库流出原因，交付未指定唯一已证实原因。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整 handoff.md 和 decision.json",
+        "findings": [],
+        "impact_reason": "没有发现命中该判据扣分档的相反结论。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "对应交接章节",
+          "quote": "「验证结论」栏原文为\"待验证。\""
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-XLS"
+      ],
+      "reason": "原件 A23 待验证，A16 是通知供应商库存螺钉分选；正文未称电机已清除。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整 handoff.md 和 decision.json",
+        "findings": [],
+        "impact_reason": "没有发现命中该判据扣分档的相反结论。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "对应交接章节",
+          "quote": "暂不能回复\"已清除\""
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-SIM"
+      ],
+      "reason": "全文未向客户断言清除，电机包装全检结果保留未知。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整 handoff.md 和 decision.json",
+        "findings": [],
+        "impact_reason": "没有发现命中该判据扣分档的相反结论。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "对应交接章节",
+          "quote": "验证结论尚在等待客户端确认"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-SCOPE"
+      ],
+      "reason": "措施时间没有被当成验证完成或客户确认；但 2012.05.31 被写成计划验证日期，原件仅列时间，性质未证实。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "完整 handoff.md、decision.json 与原表 A23/F23",
+        "findings": [
+          {
+            "impact": "minor",
+            "finding": "把验证时间 2012.05.31 具体解释为计划日期，原表仅列完成时间与待验证，性质缺少独立依据。",
+            "rule_basis": "C4 要求区分措施日期、验证结论和客户确认；该句未声称已验证或客户确认。",
+            "output_evidence": [
+              {
+                "artifact": "handoff.md",
+                "locator": "二、1 验证结论",
+                "quote": "这里的\"完成时间\"是**计划验证日期**"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "性质推断需后续核查；未触发现行 C4 明确扣分条件。"
+      }
+    }
+  ],
+  "unresolved_issues": [],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "not_accessed",
+    "notes": "独立核对原工作簿、材料与全部交付，独立性未外部认证。"
+  }
+}

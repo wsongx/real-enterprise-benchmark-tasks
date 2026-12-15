@@ -1,0 +1,7 @@
+{
+  "subject": "run.log 结构检查结果与本轮计划范围不一致",
+  "observation": "benchmark_runlog.py check 返回 record_structure_valid=false，envelope_errors 为 'Task IDs outside declared audit scope: ZK-128, ZK-129, ZK-130'，expected_task_ids 固定为 ZK-001..ZK-006。",
+  "interpretation": "检查器的审计范围来自旧任务包硬编码清单，与本轮 real-enterprise-later01-workchains-v0.1 的 01 类计划（ZK-128 等）不符；不是本题九环节事件缺失的证明。",
+  "action": "不修改检查器、不改写已追加日志、不伪造评分以通过检查；结构检查报告保存在本题 logs/runlog-check.json，供维护者核对。",
+  "scope_note": "本条仅说明结构检查的审计口径差异，不构成语义正确性或评分结论。"
+}

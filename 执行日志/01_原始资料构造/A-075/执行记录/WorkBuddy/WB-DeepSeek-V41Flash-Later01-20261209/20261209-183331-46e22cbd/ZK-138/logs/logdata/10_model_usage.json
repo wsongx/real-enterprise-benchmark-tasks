@@ -1,0 +1,26 @@
+{
+  "scope": "session_recorded_including_setup_logs_final_reply",
+  "input_tokens": 2916019,
+  "output_tokens": 22302,
+  "unique_recorded_usage_calls": 42,
+  "models_reported_by_usage_calls": {
+    "deepseek-v4.1-flash": 42
+  },
+  "usage_source": "native_session_jsonl",
+  "source": {
+    "path": "ZK-138\\logs\\native-execution\\monitor_summary.json",
+    "sha256": "未在 summary 中给出，见 native.session.jsonl sha256 ea377ebd4aa715a1f263ec3b484aab51d36ac597d0892552b0e5b7c2d4136dc5",
+    "locator": "all_session_usage"
+  },
+  "coverage": "recorded_completions_only_not_billing_verified",
+  "session_completion_verified": false,
+  "task_attribution_accepted": true,
+  "task_attribution_basis": "caller_declared_mapping_not_technical_isolation",
+  "measurement_note": "会话级总量，含监控准备、日志写入与最终回复；不得填入逐题指标、不得均摊。逐题 Token 仍为 null，见 TASK_METRICS seq 1432。",
+  "auto_stop": {
+    "signal": "completed_assistant_message_with_usage",
+    "submit_seq": 1374,
+    "monitor_status": "stopped",
+    "stop_marker": "logs/native-execution/STOP.request"
+  }
+}

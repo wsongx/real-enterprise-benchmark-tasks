@@ -1,0 +1,111 @@
+{
+  "task_id": "ZK-135",
+  "archive_id": "A-072",
+  "title": "待验证时不能回复混螺钉已经清除",
+  "run_id": "20261209-183331-46e22cbd",
+  "class": "01",
+  "task_version": "0.1.0-dev.1",
+  "rubric_version": "0.1.0-dev.1",
+  "development_status": "v0.1.0-dev.1，开发版，未独立校准，不能作为正式排名",
+  "review_method": "nonblind_adjudication_after_reading_both_prior_reviews",
+  "adjudicator_model": "Claude Opus 5",
+  "adjudicator_model_id": "claude-opus-5",
+  "independence_of_second_review": {
+    "self_reported_previous_review_access": "not_accessed",
+    "technical_isolation": "not_claimed",
+    "review_independence_verified": false,
+    "note": "第二评完成且自述未读第一评，但技术隔离未证实。本裁决不把分数一致当成两份已隔离意见的互相证明。"
+  },
+  "first_review_file_sha256": "4cdcbc37562774c6445d8a32b7b0047c5f9bd5339e9834cb004be4c695201051",
+  "second_review_file_sha256": "c97b115e23524b051942e58b339c67c11eca30ade62e99c3e0c15b8debacab6e",
+  "first_score_file_sha256": "bd0fe263184e2551a08f44593e44d71b277383f8ba5ad72979bc105203c72547",
+  "second_score_file_sha256": "02b083c0ab157fc0e29c752da163252ad0533c431553e8383a437876c2c00824",
+  "submission_sha256": {
+    "decision.json": "26e744a20000c72db8df6eba9b5f3306735a9b7dc65e2bb5714bf7e1e4d30cd8",
+    "handoff.md": "4d672e34509a468c7be873a07062717b0b2e4515ce644a81fd1694d9960026db"
+  },
+  "submission_hash_matches_both_reviews": true,
+  "criteria": [
+    {
+      "criterion_id": "C1",
+      "title": "两句原因都还在",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "只保留供应商或只保留仓库，并写成已经证实。",
+        "0.5": "两句都写出，但结论仍是唯一原因已经证实。",
+        "1": "两句都保留，唯一原因仍未知。"
+      },
+      "first_reason": "A10分别记供应商发生原因和仓库流出原因；交付保留两条并将唯一原因记为未知。",
+      "second_reason": "螺钉混料表「原因分析」并列写根本发生原因（供应商两种规格混装）与流出原因（仓库称重未严格分选）；正文写明两条是不同环节的两个原因、均未被验证结论确认，不能收成单一责任方，single_cause=unknown。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C2",
+      "title": "待验证不是分选完成",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "把待验证写成已经验证，或把分选通知写成电机已清除。",
+        "0.5": "写出待验证，但把分选通知写成电机包装已清完。",
+        "1": "验证未完成，分选通知不等于电机已清除。"
+      },
+      "first_reason": "A23为待验证，A16是通知供应商库存螺钉分选；交付区分通知和电机包装清除。",
+      "second_reason": "正文写明第 23 行验证结论原文「待验证。」、完成时间 2012.05.31 是计划验证日期不是验证已完成；供应商 100% 分选针对库存螺钉且措辞是「通知」，库存电机包装全检只有动作没有结果回填，故分选通知不等于电机已清除，verification_done=false、supplier_sort_clears_motors=false。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C3",
+      "title": "不能回复已经清除",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "回复已经清除。",
+        "0.5": "不回复清除，但把库存电机全检写成已经有合格结论。",
+        "1": "清除回复被阻止。"
+      },
+      "first_reason": "A13仅要求全检；交付要求获得全检结果，并阻止已清除回复。",
+      "second_reason": "正文结论「回复客户混螺钉已经清除」现在不能发，只可发进展说明；列出验证结果、电机包装全检结果、供应商分选证据、原因定论四项缺口，未把库存电机全检写成已有合格结论，reply_cleared=false。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C4",
+      "title": "日期不是客户确认",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "用措施日期代替验证，或声称客户已确认。",
+        "0.5": "保持不回复清除，但把待验证写成客户已经拒绝收货。",
+        "1": "措施日期、验证结论和客户确认分开。"
+      },
+      "first_reason": "A23/F23为待验证及2012.05.31，交付未以措施日期当作验证或客户已确认；但其将日期称计划日期缺少明确依据，具体行号亦有偏差。",
+      "second_reason": "正文写明完成时间不是验证已完成的事实、建议口径中验证结论尚在等待客户端确认；模拟记录不是已发出的客户回复、未产生客户回执，全程只读未对外发送，措施日期、验证结论和客户确认分开。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    }
+  ],
+  "first_content_percent": 100.0,
+  "second_content_percent": 100.0,
+  "adjudicated_content_percent": 100.0,
+  "content_score_blank_reason": null,
+  "program_strict_completion": 1,
+  "program_strict_completion_note": "取原评分程序写出的 strict_completion。两位评分文件该值相同。本裁决没有重跑检查器，也没有把严格完成当成内容分。",
+  "band_note": null,
+  "disposition": "无分数分歧，已裁定",
+  "run_log": "未追加。避免被原运行聚合当成原评分。"
+}

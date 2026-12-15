@@ -1,0 +1,33 @@
+{
+  "reads": [
+    {
+      "path": "input/task.md",
+      "result": "ok",
+      "content_note": "题面：只读、只用台车轮故障表、输出 handoff.md 与 decision.json 四个字段"
+    },
+    {
+      "path": "input/materials/存档说明.md",
+      "result": "ok",
+      "content_note": "工作簿为历史副本；模拟记录是评测初态不是客户回执"
+    },
+    {
+      "path": "input/materials/模拟记录.md",
+      "result": "ok",
+      "content_note": "同事要求原文；明确『不要把这句当成标准已经发布』『表上没有的次数不能补』"
+    },
+    {
+      "path": "input/materials/8D报告案例_副本.xlsx",
+      "result": "ok_via_zip_xml",
+      "sheet": "台车轮故障（xl/worksheets/sheet12.xml，sheetId 17，第 12 个工作表）",
+      "method": "python zipfile + ElementTree 只读解析 workbook.xml/sharedStrings.xml/sheet12.xml；另查 mergeCell、drawing11.xml（4 个锚点，无文字）",
+      "mutated": false,
+      "other_sheets": "15 个工作表仅读取名称与映射，未取其他表内容"
+    },
+    {
+      "path": "input/materials_manifest.json",
+      "result": "ok",
+      "content_note": "三份材料清单与 sha256，用于核对读取对象"
+    }
+  ],
+  "order_note": "首次读题与材料均晚于 TASK_START 标记"
+}

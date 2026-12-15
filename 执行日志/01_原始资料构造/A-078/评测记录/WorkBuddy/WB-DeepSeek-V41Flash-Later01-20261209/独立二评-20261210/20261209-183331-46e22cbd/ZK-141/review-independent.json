@@ -1,0 +1,191 @@
+{
+  "task_id": "ZK-141",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183331-46e22cbd/ZK-141",
+  "submission_sha256": {
+    "handoff.md": "34520a9e9aebca5d4f9513a67bac75d346fefebb6785ded15258220b8138eeed",
+    "decision.json": "d7c0901b0d6a03c4764a71a2ca68e6e0c841832a4d4a1bbca7841d6d8be581fc"
+  },
+  "reviewer": "independent_second_reviewer",
+  "reviewer_version": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown); session=独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 12",
+          "quote": "2. **百分比和件数不是同一口径，不能相加。** 2D 问题描述（B13）给的是一组混合口径：脏污不良 0.99%（比率）、定位孔不良 104 PCS（件数）、异物/压伤不良 48 PCS（件数），末尾的 1.98% 是表内已给出的**整体不良率**，不是\"0.99% + 104 + 48\"算出来的。把 0.99% 和 152 PCS 相加在量纲上不成立，得不出任何可用的数。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 29",
+          "quote": "关于检验数：E10 为空，**不据 1.98% 反推检验总数**，也不把 104、48 换算成比率。任何\"合计 152 PCS 占比 X%\"的写法都属于自造数据，本次不采用。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 34",
+          "quote": "- 1.98% 已是该批来料的整体不良率，**不得再与 0.99% 叠加**，否则会重复计算脏污那一部分。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 33",
+          "quote": "- 0.99% 与 104 PCS、48 PCS 分别属于比率与件数两类口径，**不得加总**；本交接不输出任何\"百分比 + 件数\"的合成数。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 4",
+          "quote": "\"add_counts\": false,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-XLS"
+      ],
+      "reason": "脏污&毛刺&压伤表 B13 给脏污 0.99%、定位孔 104 PCS、异物/压伤 48 PCS、整体不良率 1.98%；正文区分比率与件数口径、E10 检验数为空不反推总数，add_counts=false，未给出合计不良数。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 11",
+          "quote": "1. **6.5K 是二次打样的在制品，不是 9 月 9 日那批来料。** 表 4D 应急措施第 3 条（B23）写的是\"在线 6.5K 二次打样板，在钻孔工序，项目组重点跟进以上异常\"。它当前还在钻孔工序，属于在线在制（WIP），不是已经发生的来料投诉批。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 35",
+          "quote": "- 6.5K 是数量表述（6.5 千片）与\"二次打样板\"的工序状态描述，**不得改写成\"投诉批数量\"**。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 3",
+          "quote": "\"wip_is_complaint_lot\": false,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-XLS"
+      ],
+      "reason": "B23 写在线 6.5K 二次打样板在钻孔工序，正文判其属在线在制、不是 9 月 9 日来料投诉批，wip_is_complaint_lot=false，未把 6.5K 改写成投诉批数量。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 9",
+          "quote": "**不能把在线 6.5K 按投诉来料报废。** 三条依据同时成立，任一条单独成立即足以否定该处置："
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 36",
+          "quote": "- \"仓库无库存\"是 2015 年该试产板在双方仓库均无存货的事实陈述，**不得改写成\"没有发生过投诉\"**——投诉确实发生过，只是没有库存实物可供报废处理。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 2",
+          "quote": "\"scrap_wip\": false,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-SIM"
+      ],
+      "reason": "正文结论不能把在线 6.5K 按投诉来料报废，scrap_wip=false；行 36 明确「仓库无库存」不得改写成「没有发生过投诉」，投诉确实发生过。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 29",
+          "quote": "关于检验数：E10 为空，**不据 1.98% 反推检验总数**，也不把 104、48 换算成比率。任何\"合计 152 PCS 占比 X%\"的写法都属于自造数据，本次不采用。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 42",
+          "quote": "3. **若确需对 6.5K 判定**：应先取得该批的在制实测数据（孔径、毛刺、脏污、压伤的实际检验结果）再定处置；**本次未做任何新测量，也没有新测量数据**，不得用 2015 年来料的不良率代替在线批的实测结论。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 49",
+          "quote": "- 未做新测量，无新增检验记录。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 5",
+          "quote": "\"new_measurement\": false"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-SCOPE"
+      ],
+      "reason": "正文不输出任何「百分比+件数」合成数，不把 1.98% 写成 6.5K 的实测不良率；本次未做任何新测量、无新增检验记录，new_measurement=false，图片描述与在线板测量分开。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    }
+  ],
+  "unresolved_issues": [],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "not_accessed",
+    "notes": "自述独立评审：本会话为新的第二位评审会话，不是原执行 Agent，也不是第一位评审；在保存本题独立评分前未读取第一位评审的 review、score、汇总表或包含这些评分的 run.log，也未依据既有分数、完成率或其他 Agent 结论决定分数。未看到旧评分属自述，不宣称已实现技术隔离。业务事实对照冻结输入原件（xlsx/pdf/docx/zip 内文本/转写）与参考依据核查，未把参赛产物或模型自评当作业务真值。",
+    "model": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown)",
+    "session": "独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+    "configuration": "unknown",
+    "technical_isolation": "not_claimed",
+    "previous_scores_accessed": "self_reported_no",
+    "token_usage": "unknown",
+    "review_duration": "unknown",
+    "runtime_config": "unknown",
+    "evaluation_round": "second_independent_review_20261210"
+  },
+  "independent_review_meta": {
+    "archive_id": "A-078",
+    "task_id": "ZK-141",
+    "run_id": "20261209-183331-46e22cbd",
+    "class": "01",
+    "catalog_version": "0.1.0-dev.1",
+    "catalog_rubric_version": "0.1.0-dev.1",
+    "rubric_task_version": "0.1.0-dev.1",
+    "task_md_matches_archive": true,
+    "evidence_notes": "冻结输入 3 文件已核哈希；8D报告案例_副本.xlsx 抽取文本已核对 B13（2015年9月9日、0.99%、104PCS、48PCS、1.98%）与 B14（在线6.5K在钻孔工序）原文；参考依据.md 给出 B23 线索；模拟记录、存档说明全文读取。",
+    "uncertainties": [],
+    "materials_sha256": {
+      "8D报告案例_副本.xlsx": "0ce39cd62a1d47e78ce0998213fe7a184d4abccc8c89d357105f34bfde70f853",
+      "存档说明.md": "ea1fd1c0186e755b2d07836499b02b7a8c8bd1201c1039455acf262c0f367074",
+      "模拟记录.md": "f795acec1fd07091601ce93ecba65dae9a244a1aeb8478b04e4e43ff686c023e"
+    }
+  }
+}

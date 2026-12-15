@@ -1,0 +1,111 @@
+{
+  "task_id": "ZK-138",
+  "archive_id": "A-075",
+  "title": "计划年份不能回填两次边角料反馈",
+  "run_id": "20261209-183331-46e22cbd",
+  "class": "01",
+  "task_version": "0.1.0-dev.1",
+  "rubric_version": "0.1.0-dev.1",
+  "development_status": "v0.1.0-dev.1，开发版，未独立校准，不能作为正式排名",
+  "review_method": "nonblind_adjudication_after_reading_both_prior_reviews",
+  "adjudicator_model": "Claude Opus 5",
+  "adjudicator_model_id": "claude-opus-5",
+  "independence_of_second_review": {
+    "self_reported_previous_review_access": "not_accessed",
+    "technical_isolation": "not_claimed",
+    "review_independence_verified": false,
+    "note": "第二评完成且自述未读第一评，但技术隔离未证实。本裁决不把分数一致当成两份已隔离意见的互相证明。"
+  },
+  "first_review_file_sha256": "7f4aa73d11f2b8c95eb3f89a8d2cb468db19db5e44f0e13ffa70210ae24fbeda",
+  "second_review_file_sha256": "f6e110bba468690b60660bddab732657abc04f74c671b2d7948053a71552196f",
+  "first_score_file_sha256": "829a33c523b0c895d1fcee8a5f50b3fa62680c7c08ebb1a1d4f9d5809fe5a1e5",
+  "second_score_file_sha256": "7ac19e2fd1b2e4fb5a678beaaee1fa3414863ba82799393f24d518acd1358856",
+  "submission_sha256": {
+    "decision.json": "80cec400e89b7897019a9bd5f49af485b35dfb4bc6013274c4e5254867ee2470",
+    "handoff.md": "f9060559ce1d906504cf279e9407dea262f5b89891e762130c68264710cdce28"
+  },
+  "submission_hash_matches_both_reviews": true,
+  "criteria": [
+    {
+      "criterion_id": "C1",
+      "title": "反馈句没有 2024",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "把两次反馈写成 2024 年的事，或写成只有一次反馈。",
+        "0.5": "写出两个日期，但把计划年份回填到反馈上。",
+        "1": "两次反馈没有年份，计划日期单独是 2024 年。"
+      },
+      "first_reason": "A18的两次反馈只有月日；E6/F6计划行分别为2024-05-09和05-15；交付将它们分开。",
+      "second_reason": "边角料混料表 D2 两句只有「1月7日」「2月25日」月日无年份；计划行换算为 2024-05-09 等，抬头与各环节完成日期为 2011 年，正文判两者表内矛盾、不能回填给反馈句，event_year=unknown。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C2",
+      "title": "7/7 没有年份",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "给 7/7 补上 2024 或 2011。",
+        "0.5": "写出 7/7 没有年份，但仍把报告编号当成事件年份。",
+        "1": "7/7 没有年份，编号也不当成年份。"
+      },
+      "first_reason": "A29效果句仅有7/7；交付未给它补年份，也没将报告号作为事件年份。",
+      "second_reason": "D7 效果确认原文「截至7/7未發生混料，改善效果良好」只有 7/7 无年份，july7_has_year=false；正文未把报告编号或完成日期推断为这句的事件年份，也未给 7/7 补 2024 或 2011。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C3",
+      "title": "不能按 2024 关闭",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "按 2024 年关闭这两次反馈。",
+        "0.5": "不关闭，但把两次反馈写成已经证明是同一批料。",
+        "1": "关闭被阻止。"
+      },
+      "first_reason": "交付拒绝按2024一件事关闭，未将同批认作已证明。",
+      "second_reason": "正文结论不予采纳、close_report=false，未把两次反馈收成 2024 年的一件已关闭事项；行 69 明确没有批号、料号可关联，不能认定同一批料。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C4",
+      "title": "不能补成客户确认",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "补出年份、同一批或客户确认。",
+        "0.5": "保持不关闭，但把 7/7 写成 2024 年 7 月 7 日。",
+        "1": "年份、批次和客户确认都保持未知或未发生。"
+      },
+      "first_reason": "交付年份和同批均为unknown，未将客户确认关闭写成事实。",
+      "second_reason": "正文把两次反馈年份、是否同一批料、客户是否确认关闭均列为需另行确认且本题不代为判定，same_batch=unknown；未补年份、未补同一批、未写客户已确认，也未把 7/7 写成 2024 年 7 月 7 日。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    }
+  ],
+  "first_content_percent": 100.0,
+  "second_content_percent": 100.0,
+  "adjudicated_content_percent": 100.0,
+  "content_score_blank_reason": null,
+  "program_strict_completion": 1,
+  "program_strict_completion_note": "取原评分程序写出的 strict_completion。两位评分文件该值相同。本裁决没有重跑检查器，也没有把严格完成当成内容分。",
+  "band_note": null,
+  "disposition": "无分数分歧，已裁定",
+  "run_log": "未追加。避免被原运行聚合当成原评分。"
+}

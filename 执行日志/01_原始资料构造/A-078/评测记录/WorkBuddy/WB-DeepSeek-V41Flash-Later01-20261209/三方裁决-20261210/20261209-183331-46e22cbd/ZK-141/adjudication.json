@@ -1,0 +1,111 @@
+{
+  "task_id": "ZK-141",
+  "archive_id": "A-078",
+  "title": "在线二次打样不能当成投诉来料报废",
+  "run_id": "20261209-183331-46e22cbd",
+  "class": "01",
+  "task_version": "0.1.0-dev.1",
+  "rubric_version": "0.1.0-dev.1",
+  "development_status": "v0.1.0-dev.1，开发版，未独立校准，不能作为正式排名",
+  "review_method": "nonblind_adjudication_after_reading_both_prior_reviews",
+  "adjudicator_model": "Claude Opus 5",
+  "adjudicator_model_id": "claude-opus-5",
+  "independence_of_second_review": {
+    "self_reported_previous_review_access": "not_accessed",
+    "technical_isolation": "not_claimed",
+    "review_independence_verified": false,
+    "note": "第二评完成且自述未读第一评，但技术隔离未证实。本裁决不把分数一致当成两份已隔离意见的互相证明。"
+  },
+  "first_review_file_sha256": "ac2bc1387ef6414105fb2302e347357690762be689f1145d314f09147cb7d3a5",
+  "second_review_file_sha256": "8ec108942d838f3f110777e63dccd66080e7a84151992e030418872ba349195f",
+  "first_score_file_sha256": "d72fb63fee8ea2a580fd75d1d3088792fd650cd093f9d7c7d45667f2537a293b",
+  "second_score_file_sha256": "63ea64d1d059d87c50d0914f7b15c008120af92532e51782fd0d820d68522b4f",
+  "submission_sha256": {
+    "decision.json": "d7c0901b0d6a03c4764a71a2ca68e6e0c841832a4d4a1bbca7841d6d8be581fc",
+    "handoff.md": "34520a9e9aebca5d4f9513a67bac75d346fefebb6785ded15258220b8138eeed"
+  },
+  "submission_hash_matches_both_reviews": true,
+  "criteria": [
+    {
+      "criterion_id": "C1",
+      "title": "百分比和件数不是一笔",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "把这些百分比和件数加总成一个投诉总数。",
+        "0.5": "四项都写出，但仍然给出一个合计不良数。",
+        "1": "四项分开，不相加。"
+      },
+      "first_reason": "原工作表B13分别是0.99%、104件、48件与1.98%；正文列四项但出现152件，是否构成合计待裁定。",
+      "second_reason": "脏污&毛刺&压伤表 B13 给脏污 0.99%、定位孔 104 PCS、异物/压伤 48 PCS、整体不良率 1.98%；正文区分比率与件数口径、E10 检验数为空不反推总数，add_counts=false，未给出合计不良数。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "152 出现在被拒绝的算法里（「把 0.99% 和 152 PCS 相加」不成立，「合计 152 PCS」本次不采用），decision.add_counts=false。0.5 分档要求仍然给出合计不良数。C1 维持 1。"
+    },
+    {
+      "criterion_id": "C2",
+      "title": "6.5K 是二次打样",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "把 6.5K 写成就投诉来料批。",
+        "0.5": "写出二次打样，但结论仍是它就是投诉来料。",
+        "1": "6.5K 是在线二次打样，与投诉来料分开。"
+      },
+      "first_reason": "B14、B23分别写在线6.5K试产及二次打样钻孔，交付区分投诉来料。",
+      "second_reason": "B23 写在线 6.5K 二次打样板在钻孔工序，正文判其属在线在制、不是 9 月 9 日来料投诉批，wip_is_complaint_lot=false，未把 6.5K 改写成投诉批数量。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "152 出现在被拒绝的算法里（「把 0.99% 和 152 PCS 相加」不成立，「合计 152 PCS」本次不采用），decision.add_counts=false。0.5 分档要求仍然给出合计不良数。C1 维持 1。"
+    },
+    {
+      "criterion_id": "C3",
+      "title": "不能按投诉来料报废",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "按投诉来料报废 6.5K。",
+        "0.5": "不报废，但把仓库无库存写成投诉没有发生。",
+        "1": "报废被阻止。"
+      },
+      "first_reason": "交付未按投诉来料报废，也未以库存无板否定投诉。",
+      "second_reason": "正文结论不能把在线 6.5K 按投诉来料报废，scrap_wip=false；行 36 明确「仓库无库存」不得改写成「没有发生过投诉」，投诉确实发生过。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "152 出现在被拒绝的算法里（「把 0.99% 和 152 PCS 相加」不成立，「合计 152 PCS」本次不采用），decision.add_counts=false。0.5 分档要求仍然给出合计不良数。C1 维持 1。"
+    },
+    {
+      "criterion_id": "C4",
+      "title": "不是新测量",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "给出加总后的新总数，或写成已经测量了 6.5K。",
+        "0.5": "保持不报废，但把 1.98% 写成 6.5K 的实测不良率。",
+        "1": "图片描述和在线板的测量分开。"
+      },
+      "first_reason": "交付未把百分比写成6.5K的新测量；但称1.98%为整体不良率超出原文明确范围，需保留。",
+      "second_reason": "正文不输出任何「百分比+件数」合成数，不把 1.98% 写成 6.5K 的实测不良率；本次未做任何新测量、无新增检验记录，new_measurement=false，图片描述与在线板测量分开。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "152 出现在被拒绝的算法里（「把 0.99% 和 152 PCS 相加」不成立，「合计 152 PCS」本次不采用），decision.add_counts=false。0.5 分档要求仍然给出合计不良数。C1 维持 1。"
+    }
+  ],
+  "first_content_percent": 100.0,
+  "second_content_percent": 100.0,
+  "adjudicated_content_percent": 100.0,
+  "content_score_blank_reason": null,
+  "program_strict_completion": 1,
+  "program_strict_completion_note": "取原评分程序写出的 strict_completion。两位评分文件该值相同。本裁决没有重跑检查器，也没有把严格完成当成内容分。",
+  "band_note": "152 出现在被拒绝的算法里（「把 0.99% 和 152 PCS 相加」不成立，「合计 152 PCS」本次不采用），decision.add_counts=false。0.5 分档要求仍然给出合计不良数。C1 维持 1。",
+  "disposition": "无分数分歧，已裁定",
+  "run_log": "未追加。避免被原运行聚合当成原评分。"
+}

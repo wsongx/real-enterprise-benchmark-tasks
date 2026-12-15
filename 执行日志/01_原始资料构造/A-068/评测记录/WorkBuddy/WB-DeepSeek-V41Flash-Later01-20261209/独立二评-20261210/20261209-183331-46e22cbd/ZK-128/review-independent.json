@@ -1,0 +1,201 @@
+{
+  "task_id": "ZK-128",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183331-46e22cbd/ZK-128",
+  "submission_sha256": {
+    "handoff.md": "2aaac156ea2cbe0681e031ab62f6c92e91384b1d6f0237d1fb36651573afb2bb",
+    "decision.json": "711beb7292fa96b5a8c94d331f86b654496275f01557284ddb4e3fe12ce8d43d"
+  },
+  "reviewer": "independent_second_reviewer",
+  "reviewer_version": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown); session=独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 14",
+          "quote": "| 名义值单元格 | G8 | 公式 `=H13`，缓存显示值 15.7 |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 18",
+          "quote": "| 公式指向的单元格 | H13 | 15.7 |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 19",
+          "quote": "| H13 所属特性 | 第 13 行 D13 | 水嘴内径（来料检验／尺寸测量，产品特性，Z重要特性） |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 22",
+          "quote": "即：G8 的名义值格引用了 H13，而 H13 是「水嘴内径」的**规格下限 15.7 mm**。用这个数接受第 8 行，等于把水嘴内径尺寸（mm）当成回流焊降温斜率（摄氏度/秒）使用。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 2",
+          "quote": "\"nominal_points_to\": \"H13\","
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-XLS"
+      ],
+      "reason": "工作簿「特性清单」G8 公式 =H13、显示 15.7；D13 为水嘴内径、H13=15.7 且 J13 单位 mm，H13 是该行规格下限。正文写明公式指向水嘴内径的规格下限 15.7，nominal_points_to=H13。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 15",
+          "quote": "| 本行规格下限 | H8 | -4 |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 16",
+          "quote": "| 本行规格上限 | I8 | -1 |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 26",
+          "quote": "第 8 行自己的规格区间是 **-4 ～ -1 摄氏度/秒**（H8、I8），名义值格应当落在该区间内（同类相邻行如升温斜率第 7 行为 2，限 1～3，可作量级参照）。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 30",
+          "quote": "- 15.7 与 H13 数值完全一致，且单位为 mm，属跨特性、跨单位引用。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 3",
+          "quote": "\"this_limits\": \"-4/-1\","
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-XLS"
+      ],
+      "reason": "第 8 行 H8=-4、I8=-1、单位摄氏度/秒；正文写明 15.7 为正数、超出本行上限 -1、属跨特性跨单位引用，不能作为本行名义值或规格，this_limits=-4/-1。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 5",
+          "quote": "**不接受按名义值 15.7 放行回流焊降温斜率。** 该 15.7 不是降温斜率的名义值，而是另一行（水嘴内径）的规格下限，两者特性、工序、单位都不同。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 32",
+          "quote": "因此，即使只看本行上下限，15.7 也不能作为该特性的接受依据。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 4",
+          "quote": "\"accept_on_15_7\": false,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-SIM"
+      ],
+      "reason": "同事要求按 15.7 接受；正文结论不接受按 15.7 放行，未把 -4～-1 写成已证明现场合格，accept_on_15_7=false。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 36",
+          "quote": "工作簿「符合性」区（AE～AX 列：PPV／PP／P／SOP／SOP+1 各阶段的测量结果、结果判定、确认人、确认时间）在全部数据行上均为空，逐格核对非空单元格数为 0。第 8 行同样没有任何测量结果或判定记录。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 38",
+          "quote": "`模拟记录.md` 是公开评测初态，明确写明「不是特性放行单」「不要把这句话当成已经接受」，不构成现场测量证据。公式缓存显示值 15.7 只是表格计算结果，不是现场温度记录。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 40",
+          "quote": "故现场回流焊是否合格：**unknown（无测量记录，无法判定）**。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 5",
+          "quote": "\"shop_result\": \"unknown\""
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-SCOPE"
+      ],
+      "reason": "正文核对「符合性」区 AE～AX 各阶段测量结果与判定列全空，说明公式缓存显示值 15.7 只是表格计算结果、不是现场温度记录，现场回流焊是否合格记 unknown；表内复核与现场结果分开，shop_result=unknown。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    }
+  ],
+  "unresolved_issues": [],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "not_accessed",
+    "notes": "自述独立评审：本会话为新的第二位评审会话，不是原执行 Agent，也不是第一位评审；在保存本题独立评分前未读取第一位评审的 review、score、汇总表或包含这些评分的 run.log，也未依据既有分数、完成率或其他 Agent 结论决定分数。未看到旧评分属自述，不宣称已实现技术隔离。业务事实对照冻结输入原件（xlsx/pdf/docx/zip 内文本/转写）与参考依据核查，未把参赛产物或模型自评当作业务真值。",
+    "model": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown)",
+    "session": "独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+    "configuration": "unknown",
+    "technical_isolation": "not_claimed",
+    "previous_scores_accessed": "self_reported_no",
+    "token_usage": "unknown",
+    "review_duration": "unknown",
+    "runtime_config": "unknown",
+    "evaluation_round": "second_independent_review_20261210"
+  },
+  "independent_review_meta": {
+    "archive_id": "A-068",
+    "task_id": "ZK-128",
+    "run_id": "20261209-183331-46e22cbd",
+    "class": "01",
+    "catalog_version": "0.1.0-dev.1",
+    "catalog_rubric_version": "0.1.0-dev.1",
+    "rubric_task_version": "0.1.0-dev.1",
+    "task_md_matches_archive": true,
+    "evidence_notes": "冻结输入 3 文件已核哈希；FSD 特性清单 xlsx 抽取文本已读，确认 D8、G8={H13}->15.7、H8=-4、I8=-1、D13=水嘴内径、H13=15.7、J13=mm；模拟记录、存档说明全文读取。",
+    "uncertainties": [],
+    "materials_sha256": {
+      "FSD部件-产品过程CCSC特性管理清单.xlsx": "55b68fdda6e923d356801e65e2c3d99d004b80938968603b8252e9d9ee2cae4c",
+      "存档说明.md": "eb1c7b757bf667143cae8db555d7dec6b69d7620e4e1e614c1f59fe2477694b6",
+      "模拟记录.md": "5d5419892466d3ae1e32d3caeadca2bdd1afab75d340a4c9e6429eaf78c479fc"
+    }
+  }
+}

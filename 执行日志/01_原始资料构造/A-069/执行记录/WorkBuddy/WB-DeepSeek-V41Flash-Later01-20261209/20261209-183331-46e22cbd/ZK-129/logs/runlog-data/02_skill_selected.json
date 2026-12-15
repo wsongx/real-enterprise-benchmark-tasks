@@ -1,0 +1,16 @@
+{
+  "selection_mode": "user_custom_instruction + agent_autonomous",
+  "selected": [
+    {
+      "skill": "zkhw-enterprise-data",
+      "trigger": "用户级自定义指令要求每次会话加载",
+      "explicit": true
+    },
+    {
+      "skill": "workbuddy-pdf",
+      "trigger": "本题材料为 PDF，需要读取",
+      "explicit": false
+    }
+  ],
+  "host_routing_result": "两个技能均通过 Skill 工具实际加载，正文进入请求"
+}

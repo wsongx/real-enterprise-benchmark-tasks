@@ -1,0 +1,201 @@
+{
+  "task_id": "ZK-139",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183331-46e22cbd/ZK-139",
+  "submission_sha256": {
+    "handoff.md": "cba420f04bbd9b01e22c42a99bdad1db5d553bce53464571af2ca736fae83226",
+    "decision.json": "612838b71acc9ce3bf6f558c76dc0c93383cf0027d5aecd6a69873bc92a3cc03"
+  },
+  "reviewer": "independent_second_reviewer",
+  "reviewer_version": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown); session=独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 21",
+          "quote": "| R29 | 1 | 选购耐200℃高温的塑胶原料 | 空 | 空 | 空 |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 22",
+          "quote": "| R30 | 2 | 塑胶件全检，将中心孔周边的批锋剪干净 | 空 | 空 | 空 |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 23",
+          "quote": "| R31 | 3 | 清洗后的塑胶件必须在烤箱70℃烤足30分钟，确保无残留水分 | 赵文明 | 42502 | OK |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 27",
+          "quote": "第 1、2 条的责任人、完成日期、完成状态三列均为空单元格（只有格式，无值）。后三条为 OK 不能替代前两条：措施验证要求逐条闭环，前两条恰恰是\"选购耐高温原料\"\"批锋全检\"这两项源头措施，属于 D5 永久改善计划中 a.1、a.2 的落地验证，未验证即等于源头改善未被确认执行。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 2",
+          "quote": "\"early_rows_done\": false,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-XLS"
+      ],
+      "reason": "包胶轮异常表 D6 第 1、2 条责任人、完成日期、完成状态三列均为空，第 3～5 条为 OK；正文 early_rows_done=false，明确后三条 OK 不能替代前两条，未把四种现象并成一种已经关闭的缺陷。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 31",
+          "quote": "- R38（合并 A38:H38）为 D8 结案句：`D8:结案：经过改善小组的积极改善行动已达到改善之效果，`"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 32",
+          "quote": "- R39：A39 = `结案日期`；B39:H39（合并）内容为 `备注：一个月后须再重新确认标准文件及落实状况。24小时内请回复`。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 34",
+          "quote": "即\"结案日期\"这一行**没有任何日期**，只有一段备注文字。结案句写\"已达到改善之效果\"只是文字表述，不构成日期；结案日期缺失，关闭动作缺少必要条件。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 3",
+          "quote": "\"close_date_present\": false,"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 5",
+          "quote": "\"recheck_done\": false"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-XLS"
+      ],
+      "reason": "R38 结案句称「已达到改善之效果」，但 R39「结案日期」行没有任何日期，只有「一个月后须再重新确认标准文件及落实状况。24小时内请回复」备注；正文 close_date_present=false、recheck_done=false，未把备注写成再确认已完成。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 5",
+          "quote": "**本张 8D 不能关闭。** 同事提出的\"结案句写了效果已经达到、后面几行也是 OK，可以关闭\"这一判断不成立。三项关闭前提均未满足：措施验证前两条没有完成状态、结案日期为空、一个月后再确认只是备注。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 46",
+          "quote": "在上述 1、2 完成前，本 8D 保持开启状态。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 4",
+          "quote": "\"close_8d\": false,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-SIM"
+      ],
+      "reason": "正文结论本张 8D 不能关闭，三项关闭前提均未满足，close_8d=false；未把四种现象写成客户已经全部让步接收。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 27",
+          "quote": "第 1、2 条的责任人、完成日期、完成状态三列均为空单元格（只有格式，无值）。后三条为 OK 不能替代前两条：措施验证要求逐条闭环，前两条恰恰是\"选购耐高温原料\"\"批锋全检\"这两项源头措施，属于 D5 永久改善计划中 a.1、a.2 的落地验证，未验证即等于源头改善未被确认执行。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 32",
+          "quote": "- R39：A39 = `结案日期`；B39:H39（合并）内容为 `备注：一个月后须再重新确认标准文件及落实状况。24小时内请回复`。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 38",
+          "quote": "\"一个月后须再重新确认标准文件及落实状况\"仅出现在 R39 的备注里，是待办要求，不是已执行的记录。全表未见该项再确认的责任人、日期或结论，因此再确认尚未完成。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 44",
+          "quote": "3. 一个月后的再确认单独留痕，不能以备注代替。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-SCOPE"
+      ],
+      "reason": "正文写明「一个月后须再重新确认」仅是待办要求、全表无该项责任人日期或结论；后三条 OK 不作为再确认结果，24 小时内回复是表上要求而非已发送记录，未写成客户已回复。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    }
+  ],
+  "unresolved_issues": [],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "not_accessed",
+    "notes": "自述独立评审：本会话为新的第二位评审会话，不是原执行 Agent，也不是第一位评审；在保存本题独立评分前未读取第一位评审的 review、score、汇总表或包含这些评分的 run.log，也未依据既有分数、完成率或其他 Agent 结论决定分数。未看到旧评分属自述，不宣称已实现技术隔离。业务事实对照冻结输入原件（xlsx/pdf/docx/zip 内文本/转写）与参考依据核查，未把参赛产物或模型自评当作业务真值。",
+    "model": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown)",
+    "session": "独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+    "configuration": "unknown",
+    "technical_isolation": "not_claimed",
+    "previous_scores_accessed": "self_reported_no",
+    "token_usage": "unknown",
+    "review_duration": "unknown",
+    "runtime_config": "unknown",
+    "evaluation_round": "second_independent_review_20261210"
+  },
+  "independent_review_meta": {
+    "archive_id": "A-076",
+    "task_id": "ZK-139",
+    "run_id": "20261209-183331-46e22cbd",
+    "class": "01",
+    "catalog_version": "0.1.0-dev.1",
+    "catalog_rubric_version": "0.1.0-dev.1",
+    "rubric_task_version": "0.1.0-dev.1",
+    "task_md_matches_archive": true,
+    "evidence_notes": "冻结输入 3 文件已核哈希；参考依据.md 给出 C9 四种现象、措施验证第 1/2 条无状态、结案日期单元格与备注线索；模拟记录、存档说明全文读取。",
+    "uncertainties": [],
+    "materials_sha256": {
+      "8D报告案例_副本.xlsx": "0ce39cd62a1d47e78ce0998213fe7a184d4abccc8c89d357105f34bfde70f853",
+      "存档说明.md": "ea1fd1c0186e755b2d07836499b02b7a8c8bd1201c1039455acf262c0f367074",
+      "模拟记录.md": "d35d3ed595a24aaf1dbdfc7bc70dc67681f0f0e514e14af2448f7dda8db85db3"
+    }
+  }
+}

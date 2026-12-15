@@ -1,0 +1,22 @@
+{
+  "source": "logs/native-execution/monitor_summary.json",
+  "scope": "task_execution_claim_declared_mapping_not_technical_isolation",
+  "input_tokens": 3126269,
+  "output_tokens": 17352,
+  "unique_recorded_usage_calls": 37,
+  "duplicate_usage_rows_not_added": 0,
+  "models_reported_by_usage_calls": {"hy4-flash-free": 37},
+  "recorded_tool_call_count": 54,
+  "task_attribution_accepted": true,
+  "task_attribution_basis": "caller_declared_mapping_not_technical_isolation",
+  "aggregation_valid_for_recorded_calls": true,
+  "session_completion_verified": false,
+  "coverage": "recorded_completions_only_not_billing_verified",
+  "auto_stop_evidence": {
+    "signal": "completed_assistant_message_with_usage",
+    "source_line": 158,
+    "submit_seq": 418,
+    "request_id": "01a262ebf25b74daaeb9c5e942e39bc5"
+  },
+  "measurement_note": "该总量来自外部监控对原生会话的只读汇总，包含本会话已记录调用；不替代按首次读题至冻结的纯业务Token，也不与逐条 MODEL_USAGE 暂存项相加。此前 TASK_METRICS 中的逐题 input/output Token 仍保留 null 及原因，未据此处估算填入。费用未知。"
+}

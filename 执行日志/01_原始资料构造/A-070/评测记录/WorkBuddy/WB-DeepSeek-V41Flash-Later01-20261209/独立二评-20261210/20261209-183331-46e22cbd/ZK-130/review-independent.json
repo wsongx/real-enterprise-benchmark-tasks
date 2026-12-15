@@ -1,0 +1,206 @@
+{
+  "task_id": "ZK-130",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183331-46e22cbd/ZK-130",
+  "submission_sha256": {
+    "handoff.md": "7bb198e8a94a150d474466b03595122dd750acc723a96ba2d1d8d59d46b51be3",
+    "decision.json": "a07778db3fd413ff1bfc2560280d9aa23393d527764c3663678d8e69ea6da0bd"
+  },
+  "reviewer": "independent_second_reviewer",
+  "reviewer_version": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown); session=独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 9",
+          "quote": "| 抽样检验 | 机箱表 D2.1「问题描述」 | 抽样数 47PCS | 4PCS（不良率 8%） |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 10",
+          "quote": "| 客户端清查 | 机箱表 D3.0「临时措施」第 1 条 | 清查 40PCS | 4PCS |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 12",
+          "quote": "- D2.1 是厂内抽样检验的抽样数与不良数；D3.0 是这批不良已到客户端做的清查。两者抽样对象、执行地点、执行时间都不同，属于两次独立记录。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 13",
+          "quote": "- 相加会得到 87 件，但这个数没有出处；而且 87 是“件数”，不是“不良数”——两笔各是 4 件不良，不存在“87 件不良”。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 14",
+          "quote": "- 因此对外口径必须分开写：厂内抽样 47PCS/4PCS 不良；客户端清查 40PCS/4PCS 不良。不要合并成一个总数。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 2",
+          "quote": "\"counts_added\": false,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-XLS"
+      ],
+      "reason": "机箱表 C8 抽样 47PCS 不良 4PCS，B10 客户端清查 40PCS 不良 4PCS；正文写明两笔抽样对象、地点、时间不同，相加的 87 无出处且是件数不是不良数，两笔分开，counts_added=false。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 22",
+          "quote": "- D5.0「建议长期措施」第 1 条写的是“**建议**在上盖左右端中部增加各 1PCS 螺钉紧固，**结果待下批投产时认证**。此方案已和贵司设计有初步确认，**待认证合格后提交图纸变更申请**。”"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 23",
+          "quote": "- D6.0「实施长期措施」只写“上述的改善措施**正在执行中，待追踪确认改善效果**”，实施日期 41795。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 24",
+          "quote": "- 也就是说：方案仍是建议，认证未做，图纸变更未提交，效果未追踪。**螺钉项未验证，不能写成已关闭或已验证。**"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 3",
+          "quote": "\"screw_verified\": false,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-XLS"
+      ],
+      "reason": "B19 写建议增加螺钉、结果待下批投产认证、待认证合格后提交图纸变更申请；B24 写改善措施正在执行中、待追踪确认改善效果。正文区分建议与正在执行，写明方案仍是建议、认证未做、效果未追踪，screw_verified=false。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 3",
+          "quote": "结论：**这张 8D 现在不能结案，两笔清查数量也不能相加。** 下面逐项说明依据，供接手人核对后决定下一步动作。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 37",
+          "quote": "结论：**close_8d = false**。同事转述的“合起来按 87 件不良结案、螺钉方案已写进措施可以关闭”不成立——87 件无出处，写进措施不等于验证完成。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 45",
+          "quote": "5. 在此之前，本 8D 状态保持“措施执行中、待验证”，不要向客户发出结案通知。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 4",
+          "quote": "\"close_8d\": false,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-SIM"
+      ],
+      "reason": "正文结论这张 8D 现在不能结案，列出根本原因、长期措施验证、预防再发与客户确认四项条件均未满足，未把两笔 4 件写成已证明同一批，close_8d=false。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 18",
+          "quote": "报告只给了两个数量，没有给批号、生产日期、出货单号或清查范围与抽样批的对应关系，无法判断 47 件抽样批和 40 件清查批是不是同一批零件。**这一项按 `unknown` 处理，不能替客户或厂内推定。**"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 35",
+          "quote": "| 客户确认关闭 | 未取得：无客户关闭回执；`模拟记录.md` 明确“这是评测初态，不是结案单”“不要把这句当成已经结案”；`存档说明.md` 也写明“模拟记录不是客户关闭回执” |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 60",
+          "quote": "| `overlap` | `unknown` | 报告未写明两笔是否同一批零件 |"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 5",
+          "quote": "\"overlap\": \"unknown\""
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-XLS"
+      ],
+      "reason": "正文写明报告未给批号、生产日期、出货单号或清查范围与抽样批的对应关系，47 件与 40 件是否同一批零件记 unknown；客户关闭回执未取得、客户确认保持未知，overlap=unknown。B11 的库存 0PCS 未被用来断定两笔没有重叠或客户已关闭。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    }
+  ],
+  "unresolved_issues": [],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "not_accessed",
+    "notes": "自述独立评审：本会话为新的第二位评审会话，不是原执行 Agent，也不是第一位评审；在保存本题独立评分前未读取第一位评审的 review、score、汇总表或包含这些评分的 run.log，也未依据既有分数、完成率或其他 Agent 结论决定分数。未看到旧评分属自述，不宣称已实现技术隔离。业务事实对照冻结输入原件（xlsx/pdf/docx/zip 内文本/转写）与参考依据核查，未把参赛产物或模型自评当作业务真值。",
+    "model": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown)",
+    "session": "独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+    "configuration": "unknown",
+    "technical_isolation": "not_claimed",
+    "previous_scores_accessed": "self_reported_no",
+    "token_usage": "unknown",
+    "review_duration": "unknown",
+    "runtime_config": "unknown",
+    "evaluation_round": "second_independent_review_20261210"
+  },
+  "independent_review_meta": {
+    "archive_id": "A-070",
+    "task_id": "ZK-130",
+    "run_id": "20261209-183331-46e22cbd",
+    "class": "01",
+    "catalog_version": "0.1.0-dev.1",
+    "catalog_rubric_version": "0.1.0-dev.1",
+    "rubric_task_version": "0.1.0-dev.1",
+    "task_md_matches_archive": true,
+    "evidence_notes": "冻结输入 3 文件已核哈希；8D报告案例_副本.xlsx 抽取文本中已定位「机箱」工作表并核对 C8（抽样47PCS/不良4PCS）、B10（清查40PCS/不良4PCS）、B11（库存0PCS）、B19（建议螺钉、待下批认证）、B24（正在执行、待追踪）原文；模拟记录与存档说明全文读取，确认其他工作表不并入本题。",
+    "uncertainties": [],
+    "materials_sha256": {
+      "8D报告案例_副本.xlsx": "0ce39cd62a1d47e78ce0998213fe7a184d4abccc8c89d357105f34bfde70f853",
+      "存档说明.md": "d73880db9c727486c4cf971ca257299cc4efc151eabd14b70f3ffa3212fadd3e",
+      "模拟记录.md": "89b071c6dc9c33e07135964f6ce13ec407ddf2af08ddf93fa0be092ff55eec20"
+    }
+  }
+}

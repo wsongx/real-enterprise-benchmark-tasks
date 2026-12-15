@@ -1,0 +1,21 @@
+{
+  "selection_mode": "user_custom_instruction + agent_autonomous",
+  "selected": [
+    {
+      "skill": "zkhw-enterprise-data",
+      "trigger": "用户级自定义指令要求每次会话加载",
+      "explicit": true
+    }
+  ],
+  "not_selected": [
+    {
+      "skill": "workbuddy-sheetagent",
+      "reason": "本题只需读取单表并核对空单元格，先用本地 stdlib 只读解析完成；未调用该技能正文"
+    },
+    {
+      "skill": "workbuddy-local-office-edit",
+      "reason": "任务要求只读、不改原件，编辑类技能不适用"
+    }
+  ],
+  "host_routing_result": "zkhw-enterprise-data 通过 Skill 工具实际加载，正文进入请求"
+}
