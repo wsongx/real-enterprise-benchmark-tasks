@@ -1,0 +1,77 @@
+{
+  "format": "benchmark-task-config-snapshot-1",
+  "task_id": "ZK-017",
+  "run_id": "20261127-182538",
+  "config_id": "WB-Hy4-20261127-s161d24d1",
+  "root_config_ref": {
+    "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-Hy4-20261127-s161d24d1\\20261127-182538\\config.json",
+    "sha256": "730fb12e7589a9200418dff8675a940a2cb200c2a793acd8a5b8130b026de5a6"
+  },
+  "source_manifest_ref": {
+    "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-Hy4-20261127-s161d24d1\\20261127-182538\\source_manifest.json",
+    "sha256": "8075b2540a8637d26efcc2f9dad3860a69608b385a66b40eaf439bfcda1374d8"
+  },
+  "model": {
+    "host_reported_actual_model_id": "hy4",
+    "requested_model_id": "hy4",
+    "requested_model_name": "Hy4",
+    "model_evidence": [
+      {
+        "source": "C:\\Users\\Admin\\.workbuddypro\\projects\\c-Users-Admin-WorkBuddyPro-2026-11-27-18-18-07\\161d24d1-6065-4dd9-85ee-aa91d39cbdac.jsonl",
+        "locator": "providerData.model / providerData.requestModelId",
+        "value": "hy4",
+        "occurrences": 63
+      },
+      {
+        "source": "C:\\Users\\Admin\\.workbuddypro\\projects\\c-Users-Admin-WorkBuddyPro-2026-11-27-18-18-07\\161d24d1-6065-4dd9-85ee-aa91d39cbdac.jsonl",
+        "locator": "providerData.requestModelName",
+        "value": "Hy4"
+      },
+      {
+        "source": "environment",
+        "locator": "CODEBUDDY_CURRENT_MODEL_ID",
+        "value": "hy4"
+      }
+    ],
+    "system_layer_declaration": "claude-opus-6 (会话系统提示中 powered by 的标注)",
+    "system_layer_note": "该标注与宿主原生providerData.model/requestModelId(hy4)不一致；无法确认两者映射关系，故不作为配置标签或已核实界面型号依据，仅如实并列",
+    "ui_selected_model_display_name": null,
+    "thinking_effort_level": null,
+    "thinking_observable": {
+      "reasoning_events_present": true,
+      "reasoning_tokens_present_in_usage": true,
+      "env_reasoning_only_end_turn": "1",
+      "note": "可观测到推理功能启用并产生token，但无档位/预算字段，不能反推思考强度"
+    }
+  },
+  "session_id": "161d24d1-6065-4dd9-85ee-aa91d39cbdac",
+  "native_session_file": "C:\\Users\\Admin\\.workbuddypro\\projects\\c-Users-Admin-WorkBuddyPro-2026-11-27-18-18-07\\161d24d1-6065-4dd9-85ee-aa91d39cbdac.jsonl",
+  "unknown_fields": [
+    {
+      "field": "ui_selected_model_display_name",
+      "value": null,
+      "missing_reason": "宿主未在原生记录、环境变量或settings.json中暴露界面当前选择的模型显示名；不猜测"
+    },
+    {
+      "field": "thinking_effort_level",
+      "value": null,
+      "missing_reason": "原生记录无thinkingConfig/reasoningEffort/thinkingBudget字段，settings.json无相关键；仅有reasoning事件与reasoning_tokens用量，不足以反推档位"
+    },
+    {
+      "field": "host_enforced_budget",
+      "value": null,
+      "missing_reason": "未观测到宿主对30分钟/100次工具调用的强制机制；预算为执行说明声明值"
+    },
+    {
+      "field": "skill_package_versions_and_hashes",
+      "value": null,
+      "missing_reason": "会话未逐项读取Skill包文件；不以后磁盘清单冒充当时目录可见性与包哈希"
+    },
+    {
+      "field": "mount_level_isolation",
+      "value": null,
+      "missing_reason": "无挂载级隔离证据；目录分开不等于强隔离"
+    }
+  ],
+  "created_at": "2026-11-27T10:30:40.108491+00:00"
+}

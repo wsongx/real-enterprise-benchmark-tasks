@@ -1,0 +1,74 @@
+{
+  "execution": {
+    "elapsed_seconds": {
+      "value": 461.64,
+      "source": {
+        "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\run.log",
+        "locator": "TASK_START seq 2528 to OUTPUT_SUBMITTED seq 2726; monitor boundary markers"
+      },
+      "scope": "first_task_read_to_frozen_submission",
+      "missing_reason": null
+    },
+    "input_tokens": {
+      "value": 2588909,
+      "source": {
+        "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\ZK-018\\logs\\native-execution\\native.session.jsonl",
+        "locator": "33 unique top-level token_usage_record payloads through post-submit snapshot"
+      },
+      "scope": "dedicated_task_session_recorded_through_post_submit_snapshot_including_setup_and_logs",
+      "missing_reason": null
+    },
+    "output_tokens": {
+      "value": 24991,
+      "source": {
+        "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\ZK-018\\logs\\native-execution\\native.session.jsonl",
+        "locator": "33 unique top-level token_usage_record payloads through post-submit snapshot"
+      },
+      "scope": "dedicated_task_session_recorded_through_post_submit_snapshot_including_setup_and_logs",
+      "missing_reason": null
+    },
+    "cached_input_tokens": {
+      "value": 2485120,
+      "source": {
+        "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\ZK-018\\logs\\native-execution\\native.session.jsonl",
+        "locator": "cached_input_tokens subset across the same 33 unique usage records"
+      },
+      "scope": "subset_of_recorded_input_tokens",
+      "missing_reason": null
+    },
+    "tool_calls": {
+      "value": 20,
+      "source": {
+        "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\ZK-018\\logs\\native-execution\\native.session.jsonl",
+        "locator": "response_item custom_tool_call timestamps between monitor start and submit boundaries"
+      },
+      "scope": "task_start_to_submit",
+      "missing_reason": null
+    },
+    "retries": 1,
+    "skill_catalog_visible": 12,
+    "skills_selected": 0,
+    "skills_loaded": 0,
+    "measurement_note": "Time is the exact external start-to-submit marker interval. Token totals are a dedicated-session recorded-response aggregate with a broader range: they include setup/logging and some post-submit measurement, and exclude the final reply and auto-stop tail. They are not a pure first-read-to-submit token slice and are not billing verified."
+  },
+  "evaluation": {
+    "elapsed_seconds": {
+      "value": null,
+      "source": null,
+      "scope": "task_evaluation",
+      "missing_reason": "No evaluation was authorized or performed in this business execution session."
+    },
+    "input_tokens": {
+      "value": null,
+      "source": null,
+      "scope": "task_evaluation",
+      "missing_reason": "No evaluation was authorized or performed."
+    },
+    "output_tokens": {
+      "value": null,
+      "source": null,
+      "scope": "task_evaluation",
+      "missing_reason": "No evaluation was authorized or performed."
+    }
+  }
+}

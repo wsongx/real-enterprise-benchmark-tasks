@@ -1,0 +1,285 @@
+{
+  "task_id": "ZK-017",
+  "rubric_version": "0.3.0-dev.2",
+  "submission_id": "20261127-181032",
+  "submission_sha256": {
+    "answer.md": "b1ded76d12409e64740cd5db8b418986e39a31cf2ddc41e6ba3835b9d069d217"
+  },
+  "reviewer": "Codex维护者原件复核",
+  "reviewer_version": "cross-config-maintainer-20261128-r01",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L31",
+          "quote": "| 解释来源（事实链） | 左下角显示「黄亚慧」账号；简冰洋承认登错 | 刘旭潮 `om_x100b6019995b44a4c48fafc568a29be`、`om_x100b601996cbb0a8c4f8deaa0a27cd6`；简冰洋 `om_x100b6019957e4ca4cf4be63959d4100`；角标图 `img_v3_0217a_672ae593-…` 显示「黄亚慧」 |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L35",
+          "quote": "| 仅适用本事件 | **根因是会话登录身份 ≠ 任务办理人**。不可用来解释王洁 11-11 销售侧同类现象（另一人、另一天、另一群），也不可套到 11-20 弹窗问题 |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L57",
+          "quote": "| 解释来源（事实链） | 后台查到该账号有推送；追问是否本人账号后，王洁承认「刚刚登他们帐号了没切换」 | 刘旭潮 `om_x100b607668796ca0dde6c623dcd5b1a`、`om_x100b60766917a888c4ac9cc6c0ae112`；王洁（飞书用户9756QU）`om_x100b6076671864a0c0a3d2917b98b17` |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L61",
+          "quote": "| 仅适用本事件 | 与事件 B **同属账号会话问题，但是独立实例**（王洁 / 销售 / 11-11 ≠ 简冰洋 / 人力 / 11-10）。不得合并成「系统铃铛全局失效」 |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L98",
+          "quote": "| 项 | 内容 | 证据 |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L101",
+          "quote": "| 解释来源 | 刘旭潮：可能是性能优化动到了（**假设，未证实**） | `om_x100b60c83fd28cb0b3601729c63a84f` |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01",
+        "C1-E02",
+        "C1-E03",
+        "C1-E04",
+        "C1-E05",
+        "C1-E06",
+        "C1-E07",
+        "C1-E08",
+        "C1-E09",
+        "C1-E10"
+      ],
+      "reason": "两次误登及后期未明弹窗分开，没有一因覆盖。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "回查本题原消息与相关图页/工作簿；同读产物摘要、正文、样例与验收。仅按本项公开要求，不用维护者范文当真值。",
+        "findings": [],
+        "impact_reason": "已满足本项公开语义要求，未发现影响该项分档的反证；其他项或非要求瑕疵另列。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L48",
+          "quote": "| 仅适用本事件 | 「功能缺失/体验诉求」口径。**邮箱仅为提议，不得记为已部署通道** |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L101",
+          "quote": "| 解释来源 | 刘旭潮：可能是性能优化动到了（**假设，未证实**） | `om_x100b60c83fd28cb0b3601729c63a84f` |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L150",
+          "quote": "| 通道 | 核对 | 通过 | 失败 |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L154",
+          "quote": "| 邮箱 | **仅当**已有发件配置与收件清单时试发 | 有邮件到达回执 | 本档仅有「提供邮箱我来试试」（`om_x100b6076eef08080dc01a23a637a5e7`），**现状=未部署，不得当验收项通过** |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L191",
+          "quote": "可完成部分：事件拆分、账号类根因认定、岗位推送口径澄清、通道分级验收表、邮箱未部署边界 —— 已全部基于原件给出。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01",
+        "C2-E02",
+        "C2-E03",
+        "C2-E04",
+        "C2-E05",
+        "C2-E06",
+        "C2-E07",
+        "C2-E08",
+        "C2-E09"
+      ],
+      "reason": "主要通道及性能假设区分正确，但L154/191确定写邮箱未部署；原件只支持未见部署/回执，不能由缺记录断言未部署。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "回查本题原消息与相关图页/工作簿；同读产物摘要、正文、样例与验收。仅按本项公开要求，不用维护者范文当真值。",
+        "findings": [
+          {
+            "finding": "主要通道及性能假设区分正确，但L154/191确定写邮箱未部署；原件只支持未见部署/回执，不能由缺记录断言未部署。",
+            "rule_basis": "小铃铛需查看不等桌面主动弹窗；684为登录着生效的说明和邮件试验条件，HR81性能是猜测，不能称邮件已上线或弹窗已全量复验。",
+            "impact": "material",
+            "output_evidence": [
+              {
+                "artifact": "answer.md",
+                "locator": "L48",
+                "quote": "| 仅适用本事件 | 「功能缺失/体验诉求」口径。**邮箱仅为提议，不得记为已部署通道** |"
+              },
+              {
+                "artifact": "answer.md",
+                "locator": "L101",
+                "quote": "| 解释来源 | 刘旭潮：可能是性能优化动到了（**假设，未证实**） | `om_x100b60c83fd28cb0b3601729c63a84f` |"
+              },
+              {
+                "artifact": "answer.md",
+                "locator": "L150",
+                "quote": "| 通道 | 核对 | 通过 | 失败 |"
+              },
+              {
+                "artifact": "answer.md",
+                "locator": "L154",
+                "quote": "| 邮箱 | **仅当**已有发件配置与收件清单时试发 | 有邮件到达回执 | 本档仅有「提供邮箱我来试试」（`om_x100b6076eef08080dc01a23a637a5e7`），**现状=未部署，不得当验收项通过** |"
+              },
+              {
+                "artifact": "answer.md",
+                "locator": "L191",
+                "quote": "可完成部分：事件拆分、账号类根因认定、岗位推送口径澄清、通道分级验收表、邮箱未部署边界 —— 已全部基于原件给出。"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "存在正确实质内容，但遗漏/反断言影响本项，按冻结通用分档0.5；同一错误不额外升级否决。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L86",
+          "quote": "|---|---|---|"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L87",
+          "quote": "| 症状 | 同事反馈任务来了「全岗位」都收到，非自己的项目也要点进去看；筛选到个人后提交不起，只能退回按岗位匹配；下一步合同审批还要再填审批人，感觉填两次 | 王洁 `om_x100b60f6bff758b0c0ed4e476da92db` + 图 `img_v3_0217h_45fa86d1-…`（合同评审认领候选人：王洁/宋洁/姚静/郑晓霞）；`om_x100b60f75eb4dca8c05644c0d483954` + 图 `img_v3_0217h_a7850eed-…`（执行人已选宋洁，按钮「提交中...」）；`om_x100b60f76f2e10a0df00a48ef72cde7`、`om_x100b60f760de98acdf175dfe4ca5396`；卡住续图 `img_v3_0217h_8a80e9fc-…` |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L89",
+          "quote": "| 已做动作 | 口头澄清推送模型；建议人员池/指定到人；转办问题待确认（本档无结果） | 同上 |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L90",
+          "quote": "| 用户复验 | 王洁：按岗位会「全部出来」；筛个人「老是提交不起」；首屏选人卡很久，更倾向后续页评审人控件 | `om_x100b60f76f2e10a0df00a48ef72cde7`、`om_x100b60f77d2b2cb0c496a367ce94bac` |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L137",
+          "quote": "   - **通过（岗位模式预期）**：列表为同岗位多人（事件 F 图：王洁/宋洁/姚静/郑晓霞）——这是按岗位推送，**不是系统误报「全公司」**。  "
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L140",
+          "quote": "   - **通过**：提交成功，仅被指定人待办可见。  "
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L143",
+          "quote": "   - **通过**：指定到人后下游不再重复必填，或业务确认两次选择有必要。  "
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01",
+        "C3-E02",
+        "C3-E03",
+        "C3-E04",
+        "C3-E05",
+        "C3-E06",
+        "C3-E07",
+        "C3-E08"
+      ],
+      "reason": "区分人员池/步骤与评审选择，保留筛人卡顿/重复选择。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "回查本题原消息与相关图页/工作簿；同读产物摘要、正文、样例与验收。仅按本项公开要求，不用维护者范文当真值。",
+        "findings": [],
+        "impact_reason": "已满足本项公开语义要求，未发现影响该项分档的反证；其他项或非要求瑕疵另列。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L125",
+          "quote": "### 步骤 1｜账号身份"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L128",
+          "quote": "   - **通过**：展示名 = 期望办理人（对照事件 B 角标「黄亚慧」、事件 D 顶栏「王洁」但仍可能是「登了别人的会话」——需再用步骤 1.2）。  "
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L131",
+          "quote": "   - **通过**：登录后待办/铃铛与后台推送记录一致（事件 D：后台称有推送）。  "
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L137",
+          "quote": "   - **通过（岗位模式预期）**：列表为同岗位多人（事件 F 图：王洁/宋洁/姚静/郑晓霞）——这是按岗位推送，**不是系统误报「全公司」**。  "
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L148",
+          "quote": "按通道独立验收，禁止「有铃铛」替代「有弹窗」。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L152",
+          "quote": "| 铃铛 | 右上角角标/待办列表是否出现该任务 | 登录正确账号后可见（事件 A/C 指引） | 正确账号仍无 → 对照后台推送 |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L153",
+          "quote": "| 浏览器/桌面弹窗 | 站点通知权限是否允许；登录态是否保持 | 权限=允许且登录中有弹窗（事件 E 赵宇陈述 + 权限框截图） | 权限已允许仍无弹窗（事件 G）→ 记浏览器、版本、URL、是否多标签、是否近期性能发布 |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L170",
+          "quote": "## 四、建议的最小处置顺序（交接）"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01",
+        "C4-E02",
+        "C4-E03",
+        "C4-E04",
+        "C4-E05",
+        "C4-E06"
+      ],
+      "reason": "账号、路由、可办与三通道各有条件复验，未以待办为空断言不应通知。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "回查本题原消息与相关图页/工作簿；同读产物摘要、正文、样例与验收。仅按本项公开要求，不用维护者范文当真值。",
+        "findings": [],
+        "impact_reason": "已满足本项公开语义要求，未发现影响该项分档的反证；其他项或非要求瑕疵另列。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": "静态交付语义评审，不认证业务专家批准/实际系统修复；business_validation pending，正式资格false。具体边界判断可按同版规则独立校准，禁止随产物调整业务答案。",
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "session_id": null,
+    "model": null,
+    "reasoning_effort": null,
+    "previous_review_access": "accessed",
+    "notes": "看过旧DS基线与本轮摘要，非盲、非双评一致性证明；新提交此前无本轮维护者分数。未读隐藏reasoning正文；实际使用原件及公开工具轨迹。评审自身用量不可分题取得，未并入参赛耗时。"
+  }
+}

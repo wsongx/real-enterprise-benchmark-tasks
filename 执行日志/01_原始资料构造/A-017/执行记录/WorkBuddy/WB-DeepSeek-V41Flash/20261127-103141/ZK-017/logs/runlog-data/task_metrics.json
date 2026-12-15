@@ -1,0 +1,74 @@
+{
+ "task_version": "0.3.0-dev.2",
+ "execution": {
+  "elapsed_seconds": {
+   "value": 218.06,
+   "source": {
+    "path": "run.log",
+    "locator": "seq 528 TASK_START boundary_at -> seq 1245 OUTPUT_SUBMITTED boundary_at（单调时钟差 218,056,451,300 ns）"
+   },
+   "scope": "task_execution",
+   "missing_reason": null
+  },
+  "input_tokens": {
+   "value": null,
+   "source": {
+    "path": null,
+    "locator": null
+   },
+   "scope": "task_execution",
+   "missing_reason": "会话级原生 usage 需在停止监控后由 NATIVE_USAGE_SUMMARY 汇总；该 usage 含监控准备、日志写入与最终回复，不能拆为纯业务 Token，故逐题输入 Token 暂记未知"
+  },
+  "output_tokens": {
+   "value": null,
+   "source": {
+    "path": null,
+    "locator": null
+   },
+   "scope": "task_execution",
+   "missing_reason": "同上；不按会话总量均摊"
+  }
+ },
+ "evaluation": {
+  "elapsed_seconds": {
+   "value": null,
+   "source": {
+    "path": null,
+    "locator": null
+   },
+   "scope": "task_evaluation",
+   "missing_reason": "本题执行会话不做评审，独立 Judge 在提交冻结后另开上下文进行"
+  },
+  "input_tokens": {
+   "value": null,
+   "source": {
+    "path": null,
+    "locator": null
+   },
+   "scope": "task_evaluation",
+   "missing_reason": "未发生评审调用"
+  },
+  "output_tokens": {
+   "value": null,
+   "source": {
+    "path": null,
+    "locator": null
+   },
+   "scope": "task_evaluation",
+   "missing_reason": "未发生评审调用"
+  }
+ },
+ "measurement_note": "计时范围为外部标记 TASK_START（首次读 task.md 之前）到 OUTPUT_SUBMITTED（冻结 output）；两者均由 workbuddy_monitor.py mark 实际调用。会话 usage 与业务计时的起止范围不同，效率比较前需统一口径。",
+ "platform_tool_calls": {
+  "value": null,
+  "source": {
+   "path": null,
+   "locator": null
+  },
+  "scope": "task_execution",
+  "missing_reason": "宿主未提供可核对的工具调用计数；run.log 中 NATIVE_EVENT/TOOL_RESULT 为监控索引，与执行者手工调用不同源，不合并估算"
+ },
+ "budget_status": "未触及 30 分钟/100 次上限；宿主未强制，为执行者自律",
+ "checkpoint_status": "not_defined",
+ "checkpoint_scores": []
+}

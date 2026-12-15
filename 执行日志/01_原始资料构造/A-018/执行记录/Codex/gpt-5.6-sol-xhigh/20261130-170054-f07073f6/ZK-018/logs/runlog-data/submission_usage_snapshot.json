@@ -1,0 +1,40 @@
+{
+  "measurement_point": "post-submit native snapshot captured before final reply",
+  "output_submitted": {
+    "run_log_seq": 2726,
+    "boundary_at": "2026-11-30T18:40:03.848490+08:00",
+    "artifact": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\ZK-018\\output\\answer.md",
+    "sha256": "6e92f09d616b02fa10c456162255085eaaa99b646d2d2079d08af39b22504af1"
+  },
+  "native_snapshot": {
+    "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\ZK-018\\logs\\native-execution\\native.session.jsonl",
+    "sha256": "269742bf36eb7a101d92359bde0a1689448ce5447d6f86919770fa6f97b6198a",
+    "bytes": 6329858,
+    "unique_usage_calls": 33,
+    "duplicate_usage_rows_not_added": 0
+  },
+  "recorded_usage": {
+    "input_tokens": 2588909,
+    "output_tokens": 24991,
+    "cached_input_tokens": 2485120,
+    "cache_inclusion_note": "cached_input_tokens is a subset of input_tokens and is not added again",
+    "coverage": "recorded responses in the dedicated task session through the post-submit snapshot; not billing verified"
+  },
+  "last_native_event": {
+    "timestamp": "2026-11-30T10:40:59.578Z",
+    "native_type": "response_item",
+    "subtype": "reasoning",
+    "ordinal": 285,
+    "response_id": null
+  },
+  "last_usage_record": {
+    "timestamp": "2026-11-30T10:40:40.219Z",
+    "response_id": "resp_0a6828a53bf0069d016b0d52a4726c87d0baa175609719be8e",
+    "input_tokens": 124104,
+    "output_tokens": 162,
+    "cached_input_tokens": 123392,
+    "reasoning_output_tokens": 62,
+    "total_tokens": 124266
+  },
+  "scope_note": "This snapshot includes session setup, monitoring/logging preparation, business work, and post-submit measurement calls already visible. It excludes the final user-facing reply and later auto-stop processing; the external monitor will capture those after the reply lands."
+}

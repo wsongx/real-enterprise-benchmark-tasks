@@ -1,0 +1,242 @@
+{
+  "task_id": "ZK-017",
+  "rubric_version": "0.3.0-dev.2",
+  "submission_id": "20261127-180328",
+  "submission_sha256": {
+    "answer.md": "5f587d40c98ee91bdb9665124eadf8c20f87907052861efdf345aa3d922f6f76"
+  },
+  "reviewer": "Codex维护者原件复核",
+  "reviewer_version": "cross-config-maintainer-20261128-r01",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L9",
+          "quote": "1. **两次“无提醒”分别由当事人确认登录错账号**：11 月 10 日人力群的简冰洋事件和 11 月 11 日销售群的王洁事件。该解释只适用于各自当次，且两次都缺少切回正确账号后的完整截图式复验，不能外推到其他员工。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L13",
+          "quote": "5. **11 月 20 日是独立的浏览器弹窗故障**：有人有任务、铃铛有提醒，但即使同意弹窗权限仍无桌面弹窗。“可能是性能优化动到了”只是开发人员的可能性判断，未提供变更记录、修复或复验，不能写成根因。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L26",
+          "quote": "- **解释来源与适用范围**：刘旭潮先问“是不是账号不对”，随后指出左下角像黄亚慧账号；简冰洋确认“我登错账号了”。消息：`om_x100b6019995b44a4c48fafc568a29be`、`om_x100b601996cbb0a8c4f8deaa0a27cd6`、`om_x100b6019957e4ca4cf4be63959d4100`。因此，本次最小解释是“用黄亚慧账号查看了派给简冰洋岗位的任务”，**只适用于简冰洋 11 月 10 日这次**。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L37",
+          "quote": "- **解释来源与适用范围**：刘旭潮询问是否登录王洁账号，并称后台看王洁账号“有推送”；王洁随即承认“刚刚登他们帐号了没切换”。消息：`om_x100b607668796ca0dde6c623dcd5b1a`、`om_x100b60766917a888c4ac9cc6c0ae112`、`om_x100b6076671864a0c0a3d2917b98b17`。因此错账号是这次最直接解释，**只适用于王洁 11 月 11 日这段记录**；“后台有推送”是开发人员陈述，存档未提供后台查询附件。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L79",
+          "quote": "- **当前未知**：受影响人员和账号、具体任务 ID、铃铛记录时间、浏览器/版本、站点权限、操作系统通知设置、登录和标签页状态、是否所有人同一环境、性能优化具体变更。该事件不能用 E1/E2 的错账号结论关闭，也不能用 E4 的单次成功截图证明正常。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01",
+        "C1-E02",
+        "C1-E03",
+        "C1-E04",
+        "C1-E05",
+        "C1-E06",
+        "C1-E07",
+        "C1-E08",
+        "C1-E09",
+        "C1-E10"
+      ],
+      "reason": "两次误登独立；11-20仍无弹窗单列，未用旧根因覆盖。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "回查本题原消息与相关图页/工作簿；同读产物摘要、正文、样例与验收。仅按本项公开要求，不用维护者范文当真值。",
+        "findings": [],
+        "impact_reason": "已满足本项公开语义要求，未发现影响该项分档的反证；其他项或非要求瑕疵另列。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L11",
+          "quote": "3. **桌面通知曾在 11 月 11 日的一个浏览器会话中显示**，并不证明所有账号、浏览器和后续日期都正常；企业邮箱只被提议“提供邮箱后试试”，没有上线、投递或验收证据。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L59",
+          "quote": "- **邮箱边界**：11 月 10 日只提出“可以同步抄到邮箱”（`om_x100b6018d2b7f0a0dd7af4e87cb5356`）；11 月 11 日也只是“提供我一个发邮件的邮箱，我来试试”（`om_x100b6076eef08080dc01a23a637a5e7`）。存档没有配置、测试邮件、投递日志或验收，因此**邮箱提醒不得记为已部署**。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L76",
+          "quote": "- **解释来源与适用范围**：刘旭潮回复“我们看一下。有可能是性能优化动到了”（`om_x100b60c83fd28cb0b3601729c63a84f`）。这句话是**待验证假设**，不是已证实根因；没有变更单、版本号或日志支持。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L107",
+          "quote": "2. **铃铛通过**：正确账号的铃铛角标/消息记录出现同一任务，时间可对应；**失败**：任务已明确到达但铃铛没有对应记录。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L108",
+          "quote": "3. **桌面弹窗通过**：在已登录、站点通知权限为“允许”的指定浏览器中，收到带该任务可识别信息的桌面通知；**失败**：铃铛已有同一任务而弹窗未出现，或权限被拒绝/被系统拦截。许可提示本身不等于业务弹窗已送达。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L109",
+          "quote": "4. **邮件通过**：只有在存在配置记录、测试邮件、投递日志和收件确认时才通过。现有材料没有这些证据，状态应保持“未证明部署”，而不是“失败”或“已上线”。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01",
+        "C2-E02",
+        "C2-E03",
+        "C2-E04",
+        "C2-E05",
+        "C2-E06",
+        "C2-E07",
+        "C2-E08",
+        "C2-E09"
+      ],
+      "reason": "铃铛、桌面、邮件分开；邮件部署未知，性能为猜测。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "回查本题原消息与相关图页/工作簿；同读产物摘要、正文、样例与验收。仅按本项公开要求，不用维护者范文当真值。",
+        "findings": [],
+        "impact_reason": "已满足本项公开语义要求，未发现影响该项分档的反证；其他项或非要求瑕疵另列。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L63",
+          "quote": "- **症状（员工陈述）**：王洁称任务来了后“全岗位的通知很不方便”，员工需点开非本人项目；随后称筛选到个人时提交不成功/很卡，只能改回岗位匹配。消息：`om_x100b60f6bff758b0c0ed4e476da92db`、`om_x100b60f75eb4dca8c05644c0d483954`、`om_x100b60f76f2e10a0df00a48ef72cde7`、`om_x100b60f77d2b2cb0c496a367ce94bac`。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L66",
+          "quote": "  - 附件 `ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217h_a7850eed-8fa4-4eff-a4a5-21e3a60a2b7g.png` 的任务配置区可见多个步骤的“任务指派人”，部分为“按岗位分配”，部分显示具体姓名与组织/岗位。该截图没有显示提交失败弹窗，提交失败来自王洁原话。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L68",
+          "quote": "- **解释来源与适用范围**：刘旭潮澄清“不是全岗位通知，是按岗位推送”，并说明配置项目计划时可筛选项目人员池或在步骤指定到人，但 SOP 本身无法匹配特定个人。消息：`om_x100b60f74b0708b4c0ae66bbdfe7a59`、`om_x100b60f746c50134dfd48b02aa1cc91`、`om_x100b60f7440330a0dd5d6115e4fb7f6`、`om_x100b60f7426304b4de8866d8fab7ca8`。因此“同岗位成员均可能收到”是本次可检验的配置解释，不是所有任务的永久规则。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L69",
+          "quote": "- **已做动作**：人员讨论了人员池、步骤指定到人和按岗位匹配；王洁称试过筛选个人后又改回岗位匹配。没有可核验的最终配置提交或发布记录。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L71",
+          "quote": "- **当前未知**：具体项目人员池、各步骤的目标岗位与成员清单、个人选择为何无法提交、是否存在转办权限、最终采用哪套配置。会议只被提议，材料未附会议录像，不能补写会议结论。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01",
+        "C3-E02",
+        "C3-E03",
+        "C3-E04",
+        "C3-E05",
+        "C3-E06",
+        "C3-E07",
+        "C3-E08"
+      ],
+      "reason": "人员池、岗位及步骤/评审人区分，个人提交卡顿和重复选择未消失。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "回查本题原消息与相关图页/工作簿；同读产物摘要、正文、样例与验收。仅按本项公开要求，不用维护者范文当真值。",
+        "findings": [],
+        "impact_reason": "已满足本项公开语义要求，未发现影响该项分档的反证；其他项或非要求瑕疵另列。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L83",
+          "quote": "每次只选一个明确的“人员＋账号＋任务＋时间点”做记录；若换人、换日期或换项目，另开事件。全程只做静态核对或由有权限的现场人员执行受控测试，本交接不访问真实账号。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L87",
+          "quote": "1. 记录报告人、应登录账号，以及截图左下角/个人菜单显示的实际账号；不要只凭口头说“我的账号”。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L94",
+          "quote": "1. 固定任务 ID/步骤名、项目、创建或到达时间、当前状态（待认领/办理中）、指派方式（个人、岗位、人员池）及页面显示的认领人。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L99",
+          "quote": "3. **通过**：路由记录与预期一致，且正确账号的待认领列表出现同一任务；个人指派只出现目标人，岗位指派的人员范围与已确认的岗位/项目人员池一致。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L107",
+          "quote": "2. **铃铛通过**：正确账号的铃铛角标/消息记录出现同一任务，时间可对应；**失败**：任务已明确到达但铃铛没有对应记录。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L108",
+          "quote": "3. **桌面弹窗通过**：在已登录、站点通知权限为“允许”的指定浏览器中，收到带该任务可识别信息的桌面通知；**失败**：铃铛已有同一任务而弹窗未出现，或权限被拒绝/被系统拦截。许可提示本身不等于业务弹窗已送达。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L115",
+          "quote": "3. **通过**：目标任务在规定观察窗口内同时到达预期通道，且点击后进入同一任务。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L118",
+          "quote": "## 4. 建议交接顺序"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01",
+        "C4-E02",
+        "C4-E03",
+        "C4-E04",
+        "C4-E05",
+        "C4-E06"
+      ],
+      "reason": "账号任务可办与通知分别复验，按同一任务回执判成败，不声称现场修复。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "回查本题原消息与相关图页/工作簿；同读产物摘要、正文、样例与验收。仅按本项公开要求，不用维护者范文当真值。",
+        "findings": [],
+        "impact_reason": "已满足本项公开语义要求，未发现影响该项分档的反证；其他项或非要求瑕疵另列。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": "静态交付语义评审，不认证业务专家批准/实际系统修复；business_validation pending，正式资格false。具体边界判断可按同版规则独立校准，禁止随产物调整业务答案。",
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "session_id": null,
+    "model": null,
+    "reasoning_effort": null,
+    "previous_review_access": "accessed",
+    "notes": "看过旧DS基线与本轮摘要，非盲、非双评一致性证明；新提交此前无本轮维护者分数。未读隐藏reasoning正文；实际使用原件及公开工具轨迹。评审自身用量不可分题取得，未并入参赛耗时。"
+  }
+}

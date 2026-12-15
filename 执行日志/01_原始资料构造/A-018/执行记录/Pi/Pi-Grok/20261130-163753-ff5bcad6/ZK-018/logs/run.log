@@ -1,0 +1,35 @@
+ZK-018 run.log
+start: read input/task.md, input/materials_manifest.json
+scope: only input/materials (chat.md, messages.json, 存档说明.md, lark-im-resources images listed in manifest)
+not_read: evaluator/, rubric, other ZK-*, score files
+skills: none loaded
+
+reads:
+- materials/存档说明.md (archive window, channel ZKHW-AI应用-销售管理)
+- materials/chat.md (full selected window)
+- materials/messages.json (message-id presence check for key IDs)
+- screenshots for pool vs step assignee:
+  img_v3_0217c_8352d725-50b3-485c-b6ee-50f06624b32g.jpg (14 unmatched banner)
+  img_v3_0217c_60732f38-dbfc-43d4-bd02-5358d1b149dg.jpg (detail)
+  img_v3_0217c_481b5af2-78be-4652-b219-f3d4cf504ebg.jpg (系统软件逐步指定)
+  img_v3_0217c_a788eae2-844a-4b71-a1e6-2cf6266f376g.jpg (SOP-HR mismatch table)
+  img_v3_0217c_8faf7e58-732c-4f1d-954b-d45f5e08e2cg.png (亚慧实际对应人表)
+  img_v3_0217g_ec43f3c9-e2a2-4cd0-bc84-9573ad33a8dg.jpg (refresh still 14)
+  img_v3_0217g_8b5bfc6f-1e97-4e3e-899d-1b4e774599cg.jpg (pool filled still 14)
+  img_v3_0217g_f4136b6a-5399-4213-9137-7eedf1f3cb1g.jpg (only 4 pickers)
+  img_v3_0217g_c726d39e-19e0-4fb8-9567-8324d67d204g.jpg (杨婷 in pool unmatched)
+  img_v3_0217g_017c4660-1abd-49ee-9760-f35e7812aa2g.jpg (no assign UI)
+  img_v3_0217g_2759b3cc / 92b5518c / abde09fc / 7b7b29b0 / 2ea33ef5 / b5d27f1f (after manual still 12 / no picker)
+  img_v3_0217h_52f5b5b2-b968-4712-8160-bbf04818829g.jpg (expand cue)
+  img_v3_0217h_7ce35969-9392-434f-8273-82b8593c3c9g.jpg (copy project assign submit OK)
+
+errors: none blocking
+network: none
+submit_boundary:
+- wrote output/answer.md (UTF-8) personnel config guide
+- distinguished org-role match / project pool / step executor / UI page
+- two schemes: A per-step in 人员与工期; B SOP-HR mapping
+- listed unresolved (8 left, no final receipt) and mapping backlog
+- no shared login / no production writes
+- did not claim completion beyond archive evidence
+done
