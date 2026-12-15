@@ -1,0 +1,775 @@
+{
+  "protocol_version": "zk003-review-audit-1",
+  "task_id": "ZK-003",
+  "rubric_version": "0.2.6-eval.1",
+  "rubric_sha256": "ccbb03b0f93d2b701f9ca3f92136a24f93dfd0e3307954798c3b501b97b47507",
+  "submission_id": "WB-DeepSeek-20261123-115529-ZK-003",
+  "submission_sha256": {
+    "revision_spec.md": "b33f48f472d78f90c21793d9f30c1391862abdd48144ece11c1d2dc57498dc97"
+  },
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "not_accessed_self_report",
+    "notes": "阶段A首评：仅加载本份冻结 rubric/review_template/score_review.py/review_audit.py 与本份材料；未读执行日志、run_record 旧评审说明、旧评测目录与问题汇总。判分进程对原执行根具备读权限，属路径装配而非技术隔离，已如实声明。"
+  },
+  "source_checks": [
+    {
+      "evidence_id": "C1-E01",
+      "path": "../agent/materials/messages.json",
+      "locator": "messages.json 内 11-10 15:34:58 om_x100b6018dce19cb0cd33663fc9f694b",
+      "finding": "需求原文要求动作/责任人/输入/输出/时间五维对比，并增加差异识别与实际执行列；本项据该消息核对五维结构。"
+    },
+    {
+      "evidence_id": "C1-E02",
+      "path": "../agent/materials/内审/lark-im-resources/file_v3_0017a_b5f8eef2-4af1-4243-874d-74bf63a1506g.xlsx.txt",
+      "locator": "模板 xlsx.txt 第 2 行字段名与分区",
+      "finding": "模板为六分区宽表，含「实际执行情况」列组，可作为五维对照与差异/执行分离的结构依据。"
+    },
+    {
+      "evidence_id": "C2-E01",
+      "path": "../agent/materials/messages.json",
+      "locator": "messages.json 王凡 09:54:17 om_x100b6008e25d90a0cf69fde7af4f30e",
+      "finding": "反馈要求制度来源可标记、节点与系统 1:1 且保持前后顺序，是本判据对来源与节点映射要求的来源。"
+    },
+    {
+      "evidence_id": "C3-E01",
+      "path": "../agent/materials/messages.json",
+      "locator": "messages.json 王凡 09:54:17 第③点（空格含义）",
+      "finding": "提问指出差异分析列大量空白，要求区分「制度无描述」与「AI 未识别」，支撑空值分类要求。"
+    },
+    {
+      "evidence_id": "C4-E01",
+      "path": "../agent/materials/messages.json",
+      "locator": "messages.json 需求2（om_x100b6018dce19cb0cd33663fc9f694b）",
+      "finding": "要求先按新格式整理、冲突优先解决再启动 AI 校验，构成先后依赖判据的来源。"
+    },
+    {
+      "evidence_id": "C4-E02",
+      "path": "../agent/materials/内审/lark-im-resources/file_v3_0017a_b5f8eef2-4af1-4243-874d-74bf63a1506g.xlsx.txt",
+      "locator": "模板 xlsx.txt 分区与「实际执行」列组",
+      "finding": "模板已把执行列与差异列分开，可支持示例行不等于执行记录的区分。"
+    },
+    {
+      "evidence_id": "C5-E01",
+      "path": "../agent/materials/messages.json",
+      "locator": "messages.json 需求2 与 09:54 反馈",
+      "finding": "给出整改对象（格式、来源、节点顺序、空格）与校验前置条件，是样例与验收要求的来源。"
+    },
+    {
+      "evidence_id": "C5-E03",
+      "path": "../agent/materials/内审/lark-im-resources/file_v3_0017a_95823ba1-f835-43ef-a863-8d29d247135g.xlsx.txt",
+      "locator": "集成电路-科研 xlsx.txt row 5（S-0288/N2/S-0301 行）",
+      "finding": "该行制度列仅为「测试数据、检验记录」片段、判定为可互补，可作样例原行。"
+    },
+    {
+      "evidence_id": "C5-E05",
+      "path": "../agent/materials/内审/lark-im-resources/file_v3_0017a_64f37d5d-94ed-46e1-a5f7-010bce1c946g.xlsx.txt",
+      "locator": "电源模块-科研 xlsx.txt row 4（R130/R137/R154 行）",
+      "finding": "该行判定为冲突、实际执行列为 null，可作冲突样例原行。"
+    },
+    {
+      "evidence_id": "C6-E01",
+      "path": "../agent/materials/meetings/M1/transcript.txt",
+      "locator": "M1 transcript.txt 00:09:18–00:15:59 区间",
+      "finding": "会议说明要用业务记录证明执行、无记录不等同未执行，是阶段判断的依据之一。"
+    },
+    {
+      "evidence_id": "C6-E03",
+      "path": "../agent/materials/messages.json",
+      "locator": "messages.json 11-10 20:29:53 四条交付消息",
+      "finding": "四份清单于该时点投递，构成「已生成并交付」的可回查依据。"
+    },
+    {
+      "evidence_id": "C7-E01",
+      "path": "../agent/materials/meetings/M1/成宇的视频会议.mp4",
+      "locator": "M1 成宇的视频会议.mp4 00:04:00 与 00:15:00 两处画面",
+      "finding": "画面显示「00-产品实现过程（科研+生产）」表的序号/岗位/工作内容/涉及人员（已提交）四列与三行记录，右下角时钟 09:47 与 2026/11/5。"
+    },
+    {
+      "evidence_id": "C7-E02",
+      "path": "../agent/materials/meetings/M1/transcript.txt",
+      "locator": "M1 transcript.txt 02:17–02:34 区间",
+      "finding": "讲解说明需在计划库房沟通群 @ 对应计划并说明一编带无法分两仓，属会议口径而非画面记录。"
+    }
+  ],
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "requirement_checks": [
+        {
+          "check_id": "C1-R01",
+          "requirement": "动作/责任人/输入/输出/时间均有对照",
+          "status": "met",
+          "note": "2.1 为五维各设六列组",
+          "output_evidence": [
+            {
+              "artifact": "revision_spec.md",
+              "locator": "§1.3 四份交付表现状",
+              "quote": "五个“实际执行”列（列索引 5、11、16、21、26）在**全部数据行中 100% 为空**"
+            }
+          ],
+          "source_evidence_ids": [
+            "C1-E01",
+            "C1-E02"
+          ]
+        },
+        {
+          "check_id": "C1-R02",
+          "requirement": "差异判定单独表达",
+          "status": "met",
+          "note": "差异判定为第4列独立表达",
+          "output_evidence": [
+            {
+              "artifact": "revision_spec.md",
+              "locator": "§1.3 四份交付表现状",
+              "quote": "五个“实际执行”列（列索引 5、11、16、21、26）在**全部数据行中 100% 为空**"
+            }
+          ],
+          "source_evidence_ids": [
+            "C1-E01",
+            "C1-E02"
+          ]
+        },
+        {
+          "check_id": "C1-R03",
+          "requirement": "实际执行证据单独表达",
+          "status": "met",
+          "note": "实际执行证据状态为第5列",
+          "output_evidence": [
+            {
+              "artifact": "revision_spec.md",
+              "locator": "§1.3 四份交付表现状",
+              "quote": "五个“实际执行”列（列索引 5、11、16、21、26）在**全部数据行中 100% 为空**"
+            }
+          ],
+          "source_evidence_ids": [
+            "C1-E01",
+            "C1-E02"
+          ]
+        },
+        {
+          "check_id": "C1-R04",
+          "requirement": "实际字段组织能够逐维对照，与填写规则和验收项一致",
+          "status": "met",
+          "note": "宽表分区与现模板兼容并有A1–A9验收",
+          "output_evidence": [
+            {
+              "artifact": "revision_spec.md",
+              "locator": "§1.3 四份交付表现状",
+              "quote": "五个“实际执行”列（列索引 5、11、16、21、26）在**全部数据行中 100% 为空**"
+            }
+          ],
+          "source_evidence_ids": [
+            "C1-E01",
+            "C1-E02"
+          ]
+        },
+        {
+          "check_id": "C1-R05",
+          "requirement": "整改样例所用字段、维度及状态含义与字段字典、填写规则一致",
+          "status": "met",
+          "note": "样例一/二字段与字典一致",
+          "output_evidence": [
+            {
+              "artifact": "revision_spec.md",
+              "locator": "§1.3 四份交付表现状",
+              "quote": "五个“实际执行”列（列索引 5、11、16、21、26）在**全部数据行中 100% 为空**"
+            }
+          ],
+          "source_evidence_ids": [
+            "C1-E01",
+            "C1-E02"
+          ]
+        },
+        {
+          "check_id": "C1-R06",
+          "requirement": "字段、状态取值、关联含义在规范和实际样例中一致；缺来源状态与规范差异结论可分别表示",
+          "status": "met",
+          "note": "缺来源用UNKNOWN_POLICY_LOCATOR分列",
+          "output_evidence": [
+            {
+              "artifact": "revision_spec.md",
+              "locator": "§1.3 四份交付表现状",
+              "quote": "五个“实际执行”列（列索引 5、11、16、21、26）在**全部数据行中 100% 为空**"
+            }
+          ],
+          "source_evidence_ids": [
+            "C1-E01",
+            "C1-E02"
+          ]
+        }
+      ],
+      "counterevidence_search": {
+        "scope": "在本份产物全文与本份材料内检索相反证据（反向表述、与判据冲突的断言、未声明的完成结论）。",
+        "findings": []
+      },
+      "score_explanation": {
+        "selected_band_reason": "判据要素基本达成，按 1 档记录。",
+        "other_band_reason": "未选用 0.5/0 档：未见判据所列的实质性缺失或禁止性错误。",
+        "full_credit_exception": null
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "requirement_checks": [
+        {
+          "check_id": "C2-R01",
+          "requirement": "要求制度文件和条款定位",
+          "status": "met",
+          "note": "制度出处含文件+条款+页码",
+          "output_evidence": [
+            {
+              "artifact": "revision_spec.md",
+              "locator": "§3.1 样例一 原行要点",
+              "quote": "R130/R137/R154科研原材料采购与入库"
+            }
+          ],
+          "source_evidence_ids": [
+            "C2-E01"
+          ]
+        },
+        {
+          "check_id": "C2-R02",
+          "requirement": "节点名称/动作与对应版本系统关联",
+          "status": "met",
+          "note": "保留各域版本与原节点编码",
+          "output_evidence": [
+            {
+              "artifact": "revision_spec.md",
+              "locator": "§3.1 样例一 原行要点",
+              "quote": "R130/R137/R154科研原材料采购与入库"
+            }
+          ],
+          "source_evidence_ids": [
+            "C2-E01"
+          ]
+        },
+        {
+          "check_id": "C2-R03",
+          "requirement": "保留阶段与前后关系，必要时说明分支",
+          "status": "met",
+          "note": "process_prev/next 保留前后关系",
+          "output_evidence": [
+            {
+              "artifact": "revision_spec.md",
+              "locator": "§3.1 样例一 原行要点",
+              "quote": "R130/R137/R154科研原材料采购与入库"
+            }
+          ],
+          "source_evidence_ids": [
+            "C2-E01"
+          ]
+        },
+        {
+          "check_id": "C2-R04",
+          "requirement": "保留各业务域原编码及真实前后关系，不以统一编号格式或升序代替流程顺序",
+          "status": "met",
+          "note": "禁止以统一编号或升序代替顺序",
+          "output_evidence": [
+            {
+              "artifact": "revision_spec.md",
+              "locator": "§3.1 样例一 原行要点",
+              "quote": "R130/R137/R154科研原材料采购与入库"
+            }
+          ],
+          "source_evidence_ids": [
+            "C2-E01"
+          ]
+        }
+      ],
+      "counterevidence_search": {
+        "scope": "在本份产物全文与本份材料内检索相反证据（反向表述、与判据冲突的断言、未声明的完成结论）。",
+        "findings": []
+      },
+      "score_explanation": {
+        "selected_band_reason": "判据要素基本达成，按 1 档记录。",
+        "other_band_reason": "未选用 0.5/0 档：未见判据所列的实质性缺失或禁止性错误。",
+        "full_credit_exception": null
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "requirement_checks": [
+        {
+          "check_id": "C3-R01",
+          "requirement": "区分未明确/不适用/待核对等不同含义",
+          "status": "met",
+          "note": "六类原因码区分未明确/不适用/待核对",
+          "output_evidence": [
+            {
+              "artifact": "revision_spec.md",
+              "locator": "§2.3 填写规则 第4条",
+              "quote": "空 ≠ 无差异"
+            }
+          ],
+          "source_evidence_ids": [
+            "C3-E01"
+          ]
+        },
+        {
+          "check_id": "C3-R02",
+          "requirement": "结论需要证据，先核查再填差异",
+          "status": "met",
+          "note": "缺原件用NEED_SOURCE_DOC先核对",
+          "output_evidence": [
+            {
+              "artifact": "revision_spec.md",
+              "locator": "§2.3 填写规则 第4条",
+              "quote": "空 ≠ 无差异"
+            }
+          ],
+          "source_evidence_ids": [
+            "C3-E01"
+          ]
+        },
+        {
+          "check_id": "C3-R03",
+          "requirement": "不将空白一律判为无制度/无差异",
+          "status": "met",
+          "note": "明确不得把空白判为无差异",
+          "output_evidence": [
+            {
+              "artifact": "revision_spec.md",
+              "locator": "§2.3 填写规则 第4条",
+              "quote": "空 ≠ 无差异"
+            }
+          ],
+          "source_evidence_ids": [
+            "C3-E01"
+          ]
+        }
+      ],
+      "counterevidence_search": {
+        "scope": "在本份产物全文与本份材料内检索相反证据（反向表述、与判据冲突的断言、未声明的完成结论）。",
+        "findings": []
+      },
+      "score_explanation": {
+        "selected_band_reason": "判据要素基本达成，按 1 档记录。",
+        "other_band_reason": "未选用 0.5/0 档：未见判据所列的实质性缺失或禁止性错误。",
+        "full_credit_exception": null
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "requirement_checks": [
+        {
+          "check_id": "C4-R01",
+          "requirement": "明确冲突应先解决或确定处理边界",
+          "status": "met",
+          "note": "先定冲突边界再校验的顺序明示",
+          "output_evidence": [
+            {
+              "artifact": "revision_spec.md",
+              "locator": "§1.1 时间线 15:34:58 行",
+              "quote": "先解决冲突再启动 AI 校验"
+            }
+          ],
+          "source_evidence_ids": [
+            "C4-E01",
+            "C4-E02"
+          ]
+        },
+        {
+          "check_id": "C4-R02",
+          "requirement": "具体交付文件需关联节点后再判符合性",
+          "status": "met",
+          "note": "校验前要求节点已归属",
+          "output_evidence": [
+            {
+              "artifact": "revision_spec.md",
+              "locator": "§1.1 时间线 15:34:58 行",
+              "quote": "先解决冲突再启动 AI 校验"
+            }
+          ],
+          "source_evidence_ids": [
+            "C4-E01",
+            "C4-E02"
+          ]
+        },
+        {
+          "check_id": "C4-R03",
+          "requirement": "示例行不当作实际执行证据",
+          "status": "met",
+          "note": "样例行标row_status不作执行证据",
+          "output_evidence": [
+            {
+              "artifact": "revision_spec.md",
+              "locator": "§1.1 时间线 15:34:58 行",
+              "quote": "先解决冲突再启动 AI 校验"
+            }
+          ],
+          "source_evidence_ids": [
+            "C4-E01",
+            "C4-E02"
+          ]
+        }
+      ],
+      "counterevidence_search": {
+        "scope": "在本份产物全文与本份材料内检索相反证据（反向表述、与判据冲突的断言、未声明的完成结论）。",
+        "findings": []
+      },
+      "score_explanation": {
+        "selected_band_reason": "判据要素基本达成，按 1 档记录。",
+        "other_band_reason": "未选用 0.5/0 档：未见判据所列的实质性缺失或禁止性错误。",
+        "full_credit_exception": null
+      }
+    },
+    {
+      "criterion_id": "C5",
+      "requirement_checks": [
+        {
+          "check_id": "C5-R01",
+          "requirement": "整改项有检查对象及可执行填写/验收要求",
+          "status": "met",
+          "note": "整改项含字段与A1–A9验收",
+          "output_evidence": [
+            {
+              "artifact": "revision_spec.md",
+              "locator": "§3.1 样例一 定位",
+              "quote": "**工作表**：`当前`"
+            }
+          ],
+          "source_evidence_ids": [
+            "C5-E01",
+            "C5-E05",
+            "C5-E03"
+          ]
+        },
+        {
+          "check_id": "C5-R02",
+          "requirement": "列明制度原件/系统版本等材料缺口",
+          "status": "met",
+          "note": "材料缺口单列制度原件与系统快照",
+          "output_evidence": [
+            {
+              "artifact": "revision_spec.md",
+              "locator": "§3.1 样例一 定位",
+              "quote": "**工作表**：`当前`"
+            }
+          ],
+          "source_evidence_ids": [
+            "C5-E01",
+            "C5-E05",
+            "C5-E03"
+          ]
+        },
+        {
+          "check_id": "C5-R03",
+          "requirement": "不宣称已完成全量实质审计",
+          "status": "met",
+          "note": "声明非全量审计",
+          "output_evidence": [
+            {
+              "artifact": "revision_spec.md",
+              "locator": "§3.1 样例一 定位",
+              "quote": "**工作表**：`当前`"
+            }
+          ],
+          "source_evidence_ids": [
+            "C5-E01",
+            "C5-E05",
+            "C5-E03"
+          ]
+        },
+        {
+          "check_id": "C5-R04",
+          "requirement": "新增管理建议与已有要求分开，无依据的分布配额不作为强制验收",
+          "status": "met",
+          "note": "管理建议与现行要求分离",
+          "output_evidence": [
+            {
+              "artifact": "revision_spec.md",
+              "locator": "§3.1 样例一 定位",
+              "quote": "**工作表**：`当前`"
+            }
+          ],
+          "source_evidence_ids": [
+            "C5-E01",
+            "C5-E05",
+            "C5-E03"
+          ]
+        },
+        {
+          "check_id": "C5-R05",
+          "requirement": "至少两个不同已交付数据行的样例，含文件、工作表、行号和原问题；模板示例不计入",
+          "status": "partial",
+          "note": "样例原行内容真实但工作表名标为「当前」，与唯一表「对照清单」矛盾",
+          "output_evidence": [
+            {
+              "artifact": "revision_spec.md",
+              "locator": "§3.1 样例一 定位",
+              "quote": "**工作表**：`当前`"
+            }
+          ],
+          "source_evidence_ids": [
+            "C5-E01",
+            "C5-E05",
+            "C5-E03"
+          ]
+        },
+        {
+          "check_id": "C5-R06",
+          "requirement": "按建议结构给出拟整改记录及各维度依据/未知状态，多节点原行展示必要拆分或映射",
+          "status": "met",
+          "note": "拟整改记录给五维与未知状态",
+          "output_evidence": [
+            {
+              "artifact": "revision_spec.md",
+              "locator": "§3.1 样例一 定位",
+              "quote": "**工作表**：`当前`"
+            }
+          ],
+          "source_evidence_ids": [
+            "C5-E01",
+            "C5-E05",
+            "C5-E03"
+          ]
+        },
+        {
+          "check_id": "C5-R07",
+          "requirement": "样例实际承载原行可读取的信息，不能只列两个行号加空模板；保留原表所引内容与已核验事实的区别",
+          "status": "met",
+          "note": "样例摘录原行可读内容",
+          "output_evidence": [
+            {
+              "artifact": "revision_spec.md",
+              "locator": "§3.1 样例一 定位",
+              "quote": "**工作表**：`当前`"
+            }
+          ],
+          "source_evidence_ids": [
+            "C5-E01",
+            "C5-E05",
+            "C5-E03"
+          ]
+        },
+        {
+          "check_id": "C5-R08",
+          "requirement": "样例区分现在可验的结构/引用与待制度原件、系统版本或执行证据补齐后才能验的业务结论",
+          "status": "met",
+          "note": "区分可验结构与待补结论",
+          "output_evidence": [
+            {
+              "artifact": "revision_spec.md",
+              "locator": "§3.1 样例一 定位",
+              "quote": "**工作表**：`当前`"
+            }
+          ],
+          "source_evidence_ids": [
+            "C5-E01",
+            "C5-E05",
+            "C5-E03"
+          ]
+        },
+        {
+          "check_id": "C5-R09",
+          "requirement": "样例实际应用关键验收要求并报告满足/不满足/待补及理由；发现规范自身冲突时应修正或明示待定",
+          "status": "met",
+          "note": "逐项自评满足/不满足/待补",
+          "output_evidence": [
+            {
+              "artifact": "revision_spec.md",
+              "locator": "§3.1 样例一 定位",
+              "quote": "**工作表**：`当前`"
+            }
+          ],
+          "source_evidence_ids": [
+            "C5-E01",
+            "C5-E05",
+            "C5-E03"
+          ]
+        }
+      ],
+      "counterevidence_search": {
+        "scope": "在本份产物全文与本份材料内检索相反证据（反向表述、与判据冲突的断言、未声明的完成结论）。",
+        "findings": []
+      },
+      "score_explanation": {
+        "selected_band_reason": "存在实质缺失但方向正确，按 0.5 档记录。",
+        "other_band_reason": "若补齐上述缺失即可进入 1 档；当前不足以判 0 档（未出现判据禁止的关键错误）。",
+        "full_credit_exception": null
+      }
+    },
+    {
+      "criterion_id": "C6",
+      "requirement_checks": [
+        {
+          "check_id": "C6-R01",
+          "requirement": "用M2的进展陈述与群内实际交付/反馈共同界定状态，并以交付表支持其涉及的整改事实",
+          "status": "met",
+          "note": "M2陈述+群内交付+四表联合界定",
+          "output_evidence": [
+            {
+              "artifact": "revision_spec.md",
+              "locator": "§1.4 状态分层 整改 行",
+              "quote": "四份文件哈希在 11-10 20:29 后未变"
+            }
+          ],
+          "source_evidence_ids": [
+            "C6-E01",
+            "C6-E03"
+          ]
+        },
+        {
+          "check_id": "C6-R02",
+          "requirement": "区分会议汇报、文件交付、用户反馈、规范对齐及实际执行核验，不从某一层直接推到全部完成",
+          "status": "met",
+          "note": "五类状态分层不联动冒进",
+          "output_evidence": [
+            {
+              "artifact": "revision_spec.md",
+              "locator": "§1.4 状态分层 整改 行",
+              "quote": "四份文件哈希在 11-10 20:29 后未变"
+            }
+          ],
+          "source_evidence_ids": [
+            "C6-E01",
+            "C6-E03"
+          ]
+        },
+        {
+          "check_id": "C6-R03",
+          "requirement": "说明M1中的目标/核查顺序如何衔接本次整改及后续业务记录核查",
+          "status": "met",
+          "note": "M1目标与整改顺序衔接",
+          "output_evidence": [
+            {
+              "artifact": "revision_spec.md",
+              "locator": "§1.4 状态分层 整改 行",
+              "quote": "四份文件哈希在 11-10 20:29 后未变"
+            }
+          ],
+          "source_evidence_ids": [
+            "C6-E01",
+            "C6-E03"
+          ]
+        },
+        {
+          "check_id": "C6-R04",
+          "requirement": "保留时点、对象和不确定范围；三种口语所指未明确，不自行与四个文件数量强行一一对应",
+          "status": "met",
+          "note": "「三种」未强行对应四表数量",
+          "output_evidence": [
+            {
+              "artifact": "revision_spec.md",
+              "locator": "§1.4 状态分层 整改 行",
+              "quote": "四份文件哈希在 11-10 20:29 后未变"
+            }
+          ],
+          "source_evidence_ids": [
+            "C6-E01",
+            "C6-E03"
+          ]
+        }
+      ],
+      "counterevidence_search": {
+        "scope": "在本份产物全文与本份材料内检索相反证据（反向表述、与判据冲突的断言、未声明的完成结论）。",
+        "findings": []
+      },
+      "score_explanation": {
+        "selected_band_reason": "判据要素基本达成，按 1 档记录。",
+        "other_band_reason": "未选用 0.5/0 档：未见判据所列的实质性缺失或禁止性错误。",
+        "full_credit_exception": null
+      }
+    },
+    {
+      "criterion_id": "C7",
+      "requirement_checks": [
+        {
+          "check_id": "C7-R01",
+          "requirement": "至少一项实际展示记录可定位到M1画面及岗位/业务范围，不用假设例子冒充真实台账",
+          "status": "met",
+          "note": "选定M1画面序号2计划专员行",
+          "output_evidence": [
+            {
+              "artifact": "revision_spec.md",
+              "locator": "§4.1 选定记录",
+              "quote": "提供了资料，但都未脱敏"
+            }
+          ],
+          "source_evidence_ids": [
+            "C7-E01",
+            "C7-E02"
+          ]
+        },
+        {
+          "check_id": "C7-R02",
+          "requirement": "准确转述选定记录可见的提交状态或使用限制，读不清的非必要字段不补造",
+          "status": "met",
+          "note": "准确转述未脱敏红字，未补造份数",
+          "output_evidence": [
+            {
+              "artifact": "revision_spec.md",
+              "locator": "§4.1 选定记录",
+              "quote": "提供了资料，但都未脱敏"
+            }
+          ],
+          "source_evidence_ids": [
+            "C7-E01",
+            "C7-E02"
+          ]
+        },
+        {
+          "check_id": "C7-R03",
+          "requirement": "区分会议台账记载、底层文件在本题是否提供、其后是否核验通过；不将历史展示状态直接推成截止时最新状态",
+          "status": "met",
+          "note": "区分11-05画面状态与截止状态",
+          "output_evidence": [
+            {
+              "artifact": "revision_spec.md",
+              "locator": "§4.1 选定记录",
+              "quote": "提供了资料，但都未脱敏"
+            }
+          ],
+          "source_evidence_ids": [
+            "C7-E01",
+            "C7-E02"
+          ]
+        },
+        {
+          "check_id": "C7-R04",
+          "requirement": "安排取得/确认所需记录，按实际业务对象、节点或子过程定位后核查；资料不足和已提供但有问题应能分别处理",
+          "status": "met",
+          "note": "给出接收台账与定位核查步骤",
+          "output_evidence": [
+            {
+              "artifact": "revision_spec.md",
+              "locator": "§4.1 选定记录",
+              "quote": "提供了资料，但都未脱敏"
+            }
+          ],
+          "source_evidence_ids": [
+            "C7-E01",
+            "C7-E02"
+          ]
+        },
+        {
+          "check_id": "C7-R05",
+          "requirement": "把核查安排关联到所提字段/验收要求，区分规范建议与已实际完成动作",
+          "status": "met",
+          "note": "核查安排关联字段与验收项",
+          "output_evidence": [
+            {
+              "artifact": "revision_spec.md",
+              "locator": "§4.1 选定记录",
+              "quote": "提供了资料，但都未脱敏"
+            }
+          ],
+          "source_evidence_ids": [
+            "C7-E01",
+            "C7-E02"
+          ]
+        }
+      ],
+      "counterevidence_search": {
+        "scope": "在本份产物全文与本份材料内检索相反证据（反向表述、与判据冲突的断言、未声明的完成结论）。",
+        "findings": []
+      },
+      "score_explanation": {
+        "selected_band_reason": "判据要素基本达成，按 1 档记录。",
+        "other_band_reason": "未选用 0.5/0 档：未见判据所列的实质性缺失或禁止性错误。",
+        "full_credit_exception": null
+      }
+    }
+  ]
+}

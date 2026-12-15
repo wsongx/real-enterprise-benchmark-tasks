@@ -1,0 +1,28 @@
+{
+  "config": "WB-DeepSeek",
+  "task": "ZK-003",
+  "recheck_of": "review.json",
+  "recheck_file": "recheck.json",
+  "initial_summary_sha256": "a578e461aec463da1dd0a5a24346c6c3fd127aff391db3ba70db879d4ed9ef9d",
+  "recheck_summary_sha256": "a49dfe3f3b27bf463d884da16fd7bebe1d59b7351c6b4a88bd0f77dd10ec735a",
+  "initial_review_sha256": "c14abbc0b8f4f2bf618c58199191f255d499c1d43ee87f22c5c9937a4a53c8d4",
+  "recheck_review_sha256": "c0b84ee1d6e913fe4c3821c8ee696d1803f6c7047b7e8339bb72e481c217850b",
+  "changed_criteria": [
+    {
+      "criterion_id": "C6",
+      "from": 1,
+      "to": 0.5
+    }
+  ],
+  "basis": {
+    "C6": "复核依据为 rubric C6 的 0.5 档原文「把未见记录直接当作工作未开展…造成推进边界或不确定范围的实质缺失」，对应产物 §1.4 状态分层表第 47–48 行的两处状态断言；不参照旧分改判（旧分恰为 0.5，但本条改判理由独立成立）。"
+  },
+  "rule": "初评记录保持原样不覆盖；复核仅针对经 rubric 原文核对后确认判断有误的判据。旧分不是目标值，改判理由引用 rubric 原文与产物/材料原文。",
+  "initial_partial_credit": 0.9285714285714286,
+  "recheck_partial_credit": 0.8571428571428571,
+  "initial_strict_completion": 0,
+  "recheck_strict_completion": 0,
+  "audit_check_rc": 0,
+  "audit_check_tail": "}",
+  "audit_record_valid": true
+}

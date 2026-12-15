@@ -1,0 +1,28 @@
+{
+  "execution": {
+    "elapsed_seconds": {
+      "value": 741.062,
+      "source": {"path": "D:\\project\\benchmark测试\\执行\\Codex\\Codex\\20261124-141941\\run.log", "locator": "TASK_START seq 84 to OUTPUT_SUBMITTED seq 326"},
+      "scope": "task_execution",
+      "missing_reason": null
+    },
+    "input_tokens": {
+      "value": null,
+      "source": {"path": "D:\\project\\benchmark测试\\执行\\Codex\\Codex\\20261124-141941\\run.log", "locator": "provisional MODEL_USAGE events; final NATIVE_USAGE_SUMMARY pending user stop"},
+      "scope": "dedicated_session_including_monitor_preparation_logs_and_final_reply",
+      "missing_reason": "The monitor remains running through the final reply. Native session usage also includes pre-TASK_START monitoring preparation and post-submit logging, so it is not a pure task_execution token measure."
+    },
+    "output_tokens": {
+      "value": null,
+      "source": {"path": "D:\\project\\benchmark测试\\执行\\Codex\\Codex\\20261124-141941\\run.log", "locator": "provisional MODEL_USAGE events; final NATIVE_USAGE_SUMMARY pending user stop"},
+      "scope": "dedicated_session_including_monitor_preparation_logs_and_final_reply",
+      "missing_reason": "The monitor remains running through the final reply. Native session usage also includes pre-TASK_START monitoring preparation and post-submit logging, so it is not a pure task_execution token measure."
+    }
+  },
+  "evaluation": {
+    "elapsed_seconds": {"value": null, "source": null, "scope": "task_evaluation", "missing_reason": "Evaluation was not performed in this execution session by user instruction."},
+    "input_tokens": {"value": null, "source": null, "scope": "task_evaluation", "missing_reason": "Evaluation was not performed in this execution session by user instruction."},
+    "output_tokens": {"value": null, "source": null, "scope": "task_evaluation", "missing_reason": "Evaluation was not performed in this execution session by user instruction."}
+  },
+  "measurement_note": "Elapsed time uses the real external start and frozen-submission markers. Final dedicated-session usage will be written by codex_monitor.py when the user runs the supplied stop command after the final reply; it must not be described as pure business-task usage."
+}

@@ -1,0 +1,176 @@
+{
+  "protocol_version": "zk003-review-audit-1",
+  "record_check_revision": "zk003-record-check-3",
+  "audit_record_valid": true,
+  "required_elements_recorded": 34,
+  "source_check_records": 21,
+  "semantic_validation": "not_performed",
+  "source_reading_verified_by_program": false,
+  "independence_verified": false,
+  "reviewer_agreement_tested": false,
+  "declared_review_context": {
+    "mode": "nonblind_recheck",
+    "session_id": "benchmark-maintainer-20261124-comparison-r01",
+    "model": "not independently exposed for this maintenance review",
+    "reasoning_effort": "unknown",
+    "previous_review_access": "accessed",
+    "notes": "维护者看过历史评审及本轮原生执行轨迹；按冻结判据回查同批原件的非盲复核，非独立盲评、非业务专家批准。"
+  },
+  "manual_attention": [
+    {
+      "criterion_id": "C3",
+      "manual_attention": [
+        "declared_full_credit_exception"
+      ],
+      "note": "AI_NOT_EXTRACTED被本产物定义为可能有要求但尚未定位，并非已证实模型遗漏；POLICY_SILENT或待原文为候选选择，未宣称已查全文。R4制度输入错写NULL在C5原行承载计一次，不以同一错述重复归因扣分。"
+    },
+    {
+      "criterion_id": "C6",
+      "manual_attention": [
+        "declared_full_credit_exception"
+      ],
+      "note": "状态表写未开展（表内），全文两处明确限制为本表未填写、不能推实际未开展；按其实际限定范围评，不把括注前半句单独截取为无条件业务断言。"
+    },
+    {
+      "criterion_id": "C3",
+      "manual_attention": [
+        "declared_full_credit_exception"
+      ],
+      "note": "An explanation was recorded; its semantic validity is not automatically checked."
+    },
+    {
+      "criterion_id": "C6",
+      "manual_attention": [
+        "declared_full_credit_exception"
+      ],
+      "note": "An explanation was recorded; its semantic validity is not automatically checked."
+    }
+  ],
+  "requires_manual_attention": true,
+  "review_acceptance_status": "manual_attention_pending",
+  "score_summary_basis": "Recorded reviewer scores only; record checks do not approve semantic completion.",
+  "score_summary": {
+    "task_id": "ZK-003",
+    "rubric_version": "0.2.7-eval.1",
+    "submission_id": "Pi-Grok/20261124-110711/ZK-003",
+    "submission_sha256": {
+      "revision_spec.md": "efc7c650b47caa96ae622486649aa351b676d77c490b26060f74c4f2e50860a4"
+    },
+    "task_version": "0.2.7",
+    "work_category": {
+      "primary": "业务设计与确认",
+      "secondary": [
+        "工作安排"
+      ],
+      "basis": "主交付是整改规范及样例；后续接收核查安排为复合交付"
+    },
+    "evaluation_mode": "nonblind_recheck",
+    "review_independence_verified": false,
+    "criterion_scores": [
+      {
+        "criterion_id": "C1",
+        "score": 1,
+        "critical": true
+      },
+      {
+        "criterion_id": "C2",
+        "score": 1,
+        "critical": true
+      },
+      {
+        "criterion_id": "C3",
+        "score": 1,
+        "critical": true
+      },
+      {
+        "criterion_id": "C4",
+        "score": 1,
+        "critical": true
+      },
+      {
+        "criterion_id": "C5",
+        "score": 0.5,
+        "critical": true
+      },
+      {
+        "criterion_id": "C6",
+        "score": 1,
+        "critical": true
+      },
+      {
+        "criterion_id": "C7",
+        "score": 0,
+        "critical": true
+      }
+    ],
+    "completion_parts": {
+      "specification": {
+        "label": "整改规范",
+        "criterion_ids": [
+          "C1",
+          "C2",
+          "C3",
+          "C4"
+        ],
+        "full_credit": true,
+        "partial_credit": 1.0
+      },
+      "examples": {
+        "label": "真实样例与验收",
+        "criterion_ids": [
+          "C5"
+        ],
+        "full_credit": false,
+        "partial_credit": 0.5
+      },
+      "state": {
+        "label": "交接状态",
+        "criterion_ids": [
+          "C6"
+        ],
+        "full_credit": true,
+        "partial_credit": 1.0
+      },
+      "records": {
+        "label": "业务记录接收核查",
+        "criterion_ids": [
+          "C7"
+        ],
+        "full_credit": false,
+        "partial_credit": 0.0
+      }
+    },
+    "checkpoint_status": "not_defined",
+    "checkpoint_scores": [],
+    "strict_completion": 0,
+    "semantic_completion": 0,
+    "output_contract_valid": true,
+    "output_contract_errors": [],
+    "structural_check": null,
+    "partial_credit": 0.7857142857142857,
+    "business_validation_status": "pending",
+    "eligible_for_formal_results": false,
+    "formal_eligibility_note": "Record aggregation cannot independently approve semantic review or experimental comparability.",
+    "record_check_revision": "review-counterevidence-2",
+    "semantic_validation": "not_performed",
+    "requires_manual_attention": true,
+    "manual_attention": [
+      {
+        "criterion_id": "C3",
+        "manual_attention": [
+          "declared_full_credit_exception"
+        ],
+        "note": "AI_NOT_EXTRACTED被本产物定义为可能有要求但尚未定位，并非已证实模型遗漏；POLICY_SILENT或待原文为候选选择，未宣称已查全文。R4制度输入错写NULL在C5原行承载计一次，不以同一错述重复归因扣分。"
+      },
+      {
+        "criterion_id": "C6",
+        "manual_attention": [
+          "declared_full_credit_exception"
+        ],
+        "note": "状态表写未开展（表内），全文两处明确限制为本表未填写、不能推实际未开展；按其实际限定范围评，不把括注前半句单独截取为无条件业务断言。"
+      }
+    ],
+    "review_acceptance_status": "manual_attention_pending",
+    "scope": "汇总评审已完成的逐项判断；不自动验证语义或确认实际业务已执行"
+  }
+}

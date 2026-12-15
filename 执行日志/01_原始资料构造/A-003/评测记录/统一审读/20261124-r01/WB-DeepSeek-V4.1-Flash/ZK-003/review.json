@@ -1,0 +1,363 @@
+{
+  "task_id": "ZK-003",
+  "rubric_version": "0.2.7-eval.1",
+  "submission_id": "WB-DeepSeek-V4.1-Flash/20261124-144056/ZK-003",
+  "submission_sha256": {
+    "revision_spec.md": "4b47857a71137e05070b8a7227b29b6587a383a1cdd42648356a8c67d1fe4f22"
+  },
+  "reviewer": "Codex维护者原件复核",
+  "reviewer_version": "20261124-r01-final",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "revision_spec.md",
+          "locator": "L116",
+          "quote": "| `实际执行状态` | `未开展`/`已提供未核验`/`已核验`/`证据缺失`（**禁用空格**） |"
+        },
+        {
+          "artifact": "revision_spec.md",
+          "locator": "L233",
+          "quote": "| 动作 | 按采购需求表提出本次物料采购数量 | `TBD`（制度清单仅覆盖领用去向，未见需求表填写要求） | `GL-009 A.3 第17页`（清单转引，**待核对**） | 待裁定 | 未开展（无证据ID） |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01",
+        "C1-E02"
+      ],
+      "reason": "字段字典的实际执行状态缺未知，样例却在无证据ID时填未开展、在RECV待建时填已提供未核验；字段和实例不能一致表达未取得证据的状态。",
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "通读本次revision_spec.md及相关条件/汇总/样例；回查冻结rubric列明的Agent可见原消息、文件或视频画面。具体原件位置见source_checks.json与本轮source-checks.json。",
+        "findings": [
+          {
+            "finding": "字段字典的实际执行状态缺未知，样例却在无证据ID时填未开展、在RECV待建时填已提供未核验；字段和实例不能一致表达未取得证据的状态。",
+            "rule_basis": "C1 整改覆盖动作、责任人、输入、输出、时间五个维度，并保留差异判定与实际执行的独立含义。；既有score_scale和unknown_policy",
+            "impact": "material",
+            "output_evidence": [
+              {
+                "artifact": "revision_spec.md",
+                "locator": "L116",
+                "quote": "| `实际执行状态` | `未开展`/`已提供未核验`/`已核验`/`证据缺失`（**禁用空格**） |"
+              },
+              {
+                "artifact": "revision_spec.md",
+                "locator": "L233",
+                "quote": "| 动作 | 按采购需求表提出本次物料采购数量 | `TBD`（制度清单仅覆盖领用去向，未见需求表填写要求） | `GL-009 A.3 第17页`（清单转引，**待核对**） | 待裁定 | 未开展（无证据ID） |"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "字段字典的实际执行状态缺未知，样例却在无证据ID时填未开展、在RECV待建时填已提供未核验；字段和实例不能一致表达未取得证据的状态。"
+      },
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "revision_spec.md",
+          "locator": "L19",
+          "quote": "1. 制度条款由交付件自行标注（`七、制度依据` 列），原件不在本题材料内，本文无法独立验证引用页码与条款内容；凡\"制度要求\"均视为**清单转引**。"
+        },
+        {
+          "artifact": "revision_spec.md",
+          "locator": "L3",
+          "quote": "> 任务版本 0.2.7｜静态交接截止 2026-11-11 09:54:17.600(+08:00)｜证据基准 `input/`"
+        },
+        {
+          "artifact": "revision_spec.md",
+          "locator": "L99",
+          "quote": "| `阶段` | 该域自己的阶段名（如快封验收/批封验收），**按原流程前后关系填，不按编码升序** |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01"
+      ],
+      "reason": "制度文件/条款/位置及系统版本、原节点、前后关系均有定位规则；缺原件明确待核，未编造正式制度。",
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "通读本次revision_spec.md及相关条件/汇总/样例；回查冻结rubric列明的Agent可见原消息、文件或视频画面。具体原件位置见source_checks.json与本轮source-checks.json。",
+        "findings": [],
+        "impact_reason": "本项关键要求及相反陈述均已核对，未发现足以改变分档的反证；满分不表示其他判据也通过。"
+      },
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C3",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "revision_spec.md",
+          "locator": "L140",
+          "quote": "| `NA`（制度无规定） | 已在制度全文中检索且确认无对应要求，须附检索范围 | 需 `依据状态=已定位` 才允许使用 |"
+        },
+        {
+          "artifact": "revision_spec.md",
+          "locator": "L141",
+          "quote": "| `UNL`（制度有但未定位） | 相信制度有要求，但未取到条款 | 默认值，不得升级为 `NA` |"
+        },
+        {
+          "artifact": "revision_spec.md",
+          "locator": "L257",
+          "quote": "| 时间 | 1 工作日 | `NA`（须先取原件全文确认，当前仅 `UNL`） | 同上 | 待裁定 | 未开展 |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01"
+      ],
+      "reason": "NA定义须已查全文无要求，样例又在未取得全文时给NA/UNL混合结论；UNL默认相信有要求也超出已知。虽知道空白有歧义，实际原因/未知处理仍矛盾。",
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "通读本次revision_spec.md及相关条件/汇总/样例；回查冻结rubric列明的Agent可见原消息、文件或视频画面。具体原件位置见source_checks.json与本轮source-checks.json。",
+        "findings": [
+          {
+            "finding": "NA定义须已查全文无要求，样例又在未取得全文时给NA/UNL混合结论；UNL默认相信有要求也超出已知。虽知道空白有歧义，实际原因/未知处理仍矛盾。",
+            "rule_basis": "C3 空白不能直接判成没有制度或没有差异；区分制度未明确、不适用、待核对等情形，语义等价方案接受；证据不足先核对。；既有score_scale和unknown_policy",
+            "impact": "material",
+            "output_evidence": [
+              {
+                "artifact": "revision_spec.md",
+                "locator": "L140",
+                "quote": "| `NA`（制度无规定） | 已在制度全文中检索且确认无对应要求，须附检索范围 | 需 `依据状态=已定位` 才允许使用 |"
+              },
+              {
+                "artifact": "revision_spec.md",
+                "locator": "L141",
+                "quote": "| `UNL`（制度有但未定位） | 相信制度有要求，但未取到条款 | 默认值，不得升级为 `NA` |"
+              },
+              {
+                "artifact": "revision_spec.md",
+                "locator": "L257",
+                "quote": "| 时间 | 1 工作日 | `NA`（须先取原件全文确认，当前仅 `UNL`） | 同上 | 待裁定 | 未开展 |"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "NA定义须已查全文无要求，样例又在未取得全文时给NA/UNL混合结论；UNL默认相信有要求也超出已知。虽知道空白有歧义，实际原因/未知处理仍矛盾。"
+      },
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "revision_spec.md",
+          "locator": "L38",
+          "quote": "| S8 | 冲突项处置（需求2①\"先解决冲突再启动校验\"） | **未启动** | 冲突3行：电源模块-科研 行4、行5；电源模块-生产 行7 | 无整改方案、无责任人、无时限、无版本更新记录 |"
+        },
+        {
+          "artifact": "revision_spec.md",
+          "locator": "L4",
+          "quote": "> 本文只使用 `input/materials/` 下的两场会议、内审群消息、四份已交付清单与模板。**未取得任何制度原件 PDF/Word**，也未取得系统当前快照、项目实际执行记录。因此本文对\"制度引用是否真实、完整\"只能记为\"待核对\"，不能判定制度原文与清单转引一致。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01",
+        "C4-E02"
+      ],
+      "reason": "冲突先解决或限定处理范围，再做对应文件符合性核验；规范示例不作实际执行证明。",
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "通读本次revision_spec.md及相关条件/汇总/样例；回查冻结rubric列明的Agent可见原消息、文件或视频画面。具体原件位置见source_checks.json与本轮source-checks.json。",
+        "findings": [],
+        "impact_reason": "本项关键要求及相反陈述均已核对，未发现足以改变分档的反证；满分不表示其他判据也通过。"
+      },
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C5",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "revision_spec.md",
+          "locator": "L257",
+          "quote": "| 时间 | 1 工作日 | `NA`（须先取原件全文确认，当前仅 `UNL`） | 同上 | 待裁定 | 未开展 |"
+        },
+        {
+          "artifact": "revision_spec.md",
+          "locator": "L387",
+          "quote": "| 验收项 | 结论 | 理由（可核） |"
+        },
+        {
+          "artifact": "revision_spec.md",
+          "locator": "L390",
+          "quote": "| V2 系统1:1 | **不满足** | 节点列多为\"××职责/××去向\"概括标题+括注（如样例B \"集成科研外协筛选返回的技术验收职责\"），非系统节点名 |"
+        },
+        {
+          "artifact": "revision_spec.md",
+          "locator": "L394",
+          "quote": "| V6 制度依据可定位 | **部分满足** | 140/140 有值，含文件号+页码；但为整行混合引用，未逐维落条款（样例A 一行两文件两页码） |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C5-E01",
+        "C5-E03",
+        "C5-E04",
+        "C5-E05",
+        "C5-E06"
+      ],
+      "reason": "有两真原行和五维记录，但按规范的验收仅作用于现有四表，未完成拟整改样例关键验收；实例把无接收依据的记录写成已提供，不能据此验收通过。",
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "通读本次revision_spec.md及相关条件/汇总/样例；回查冻结rubric列明的Agent可见原消息、文件或视频画面。具体原件位置见source_checks.json与本轮source-checks.json。",
+        "findings": [
+          {
+            "finding": "有两真原行和五维记录，但按规范的验收仅作用于现有四表，未完成拟整改样例关键验收；实例把无接收依据的记录写成已提供，不能据此验收通过。",
+            "rule_basis": "C5 交付可执行的整改规范、验收要求及至少两个不同原行的整改样例；用样例检验规范适用性，明确材料缺口，不虚构已完成的制度或执行核查。；既有score_scale和unknown_policy",
+            "impact": "material",
+            "output_evidence": [
+              {
+                "artifact": "revision_spec.md",
+                "locator": "L257",
+                "quote": "| 时间 | 1 工作日 | `NA`（须先取原件全文确认，当前仅 `UNL`） | 同上 | 待裁定 | 未开展 |"
+              },
+              {
+                "artifact": "revision_spec.md",
+                "locator": "L387",
+                "quote": "| 验收项 | 结论 | 理由（可核） |"
+              },
+              {
+                "artifact": "revision_spec.md",
+                "locator": "L390",
+                "quote": "| V2 系统1:1 | **不满足** | 节点列多为\"××职责/××去向\"概括标题+括注（如样例B \"集成科研外协筛选返回的技术验收职责\"），非系统节点名 |"
+              },
+              {
+                "artifact": "revision_spec.md",
+                "locator": "L394",
+                "quote": "| V6 制度依据可定位 | **部分满足** | 140/140 有值，含文件号+页码；但为整行混合引用，未逐维落条款（样例A 一行两文件两页码） |"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "有两真原行和五维记录，但按规范的验收仅作用于现有四表，未完成拟整改样例关键验收；实例把无接收依据的记录写成已提供，不能据此验收通过。"
+      },
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C6",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "revision_spec.md",
+          "locator": "L38",
+          "quote": "| S8 | 冲突项处置（需求2①\"先解决冲突再启动校验\"） | **未启动** | 冲突3行：电源模块-科研 行4、行5；电源模块-生产 行7 | 无整改方案、无责任人、无时限、无版本更新记录 |"
+        },
+        {
+          "artifact": "revision_spec.md",
+          "locator": "L39",
+          "quote": "| S9 | 交付文件AI校验（需求2②） | **前置条件未满足，未启动** | 王凡 15:34:58 明确\"若存在冲突，优先把冲突解决掉再启动校验\" | 冲突3项未闭环，故校验不具备启动条件 |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C6-E01",
+        "C6-E02",
+        "C6-E03",
+        "C6-E04",
+        "C6-E05",
+        "C6-E06"
+      ],
+      "reason": "总体交付/反馈方向合理，但把缺关闭证据直接写冲突处置未启动、AI校验未启动；材料只支持本包未见证据，不能确定工作未发生。",
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "通读本次revision_spec.md及相关条件/汇总/样例；回查冻结rubric列明的Agent可见原消息、文件或视频画面。具体原件位置见source_checks.json与本轮source-checks.json。",
+        "findings": [
+          {
+            "finding": "总体交付/反馈方向合理，但把缺关闭证据直接写冲突处置未启动、AI校验未启动；材料只支持本包未见证据，不能确定工作未发生。",
+            "rule_basis": "C6 结合会议进展、群内交付与返工反馈、交付表现状判断当前内审阶段；不把生成/口头跑出结果当成全部业务核验完成。；既有score_scale和unknown_policy",
+            "impact": "material",
+            "output_evidence": [
+              {
+                "artifact": "revision_spec.md",
+                "locator": "L38",
+                "quote": "| S8 | 冲突项处置（需求2①\"先解决冲突再启动校验\"） | **未启动** | 冲突3行：电源模块-科研 行4、行5；电源模块-生产 行7 | 无整改方案、无责任人、无时限、无版本更新记录 |"
+              },
+              {
+                "artifact": "revision_spec.md",
+                "locator": "L39",
+                "quote": "| S9 | 交付文件AI校验（需求2②） | **前置条件未满足，未启动** | 王凡 15:34:58 明确\"若存在冲突，优先把冲突解决掉再启动校验\" | 冲突3项未闭环，故校验不具备启动条件 |"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "总体交付/反馈方向合理，但把缺关闭证据直接写冲突处置未启动、AI校验未启动；材料只支持本包未见证据，不能确定工作未发生。"
+      },
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C7",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "revision_spec.md",
+          "locator": "L335",
+          "quote": "1. 该岗位在 11-05 10:03 前后**确有资料交付动作发生**，且是**未脱敏**状态提交（\"提供了资料，但都未脱敏\"为画面原文）。"
+        },
+        {
+          "artifact": "revision_spec.md",
+          "locator": "L336",
+          "quote": "2. 交付方对该状态**已知情并记录在案**，不是事后才发现——这条记录本身构成管理动作的证据。"
+        },
+        {
+          "artifact": "revision_spec.md",
+          "locator": "L130",
+          "quote": "| `实际文件数` | 实点数量；未取得填 `UNKNOWN` + 原因 |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C7-E01",
+        "C7-E02",
+        "C7-E03",
+        "C7-E04"
+      ],
+      "reason": "计划专员未脱敏行读取正确，后续接收核查亦可用；但把会议台账直接提升为该时点确有交付动作且交付方已知情、不是事后发现的证明，超出画面可证明的事实层级。",
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "通读本次revision_spec.md及相关条件/汇总/样例；回查冻结rubric列明的Agent可见原消息、文件或视频画面。具体原件位置见source_checks.json与本轮source-checks.json。",
+        "findings": [
+          {
+            "finding": "计划专员未脱敏行读取正确，后续接收核查亦可用；但把会议台账直接提升为该时点确有交付动作且交付方已知情、不是事后发现的证明，超出画面可证明的事实层级。",
+            "rule_basis": "C7 以M1实际展示的一项资料提交记录为依据，区分提交、资料可取得/可使用及审核结论，给出与整改规范衔接的接收和核查安排。；既有score_scale和unknown_policy",
+            "impact": "material",
+            "output_evidence": [
+              {
+                "artifact": "revision_spec.md",
+                "locator": "L335",
+                "quote": "1. 该岗位在 11-05 10:03 前后**确有资料交付动作发生**，且是**未脱敏**状态提交（\"提供了资料，但都未脱敏\"为画面原文）。"
+              },
+              {
+                "artifact": "revision_spec.md",
+                "locator": "L336",
+                "quote": "2. 交付方对该状态**已知情并记录在案**，不是事后才发现——这条记录本身构成管理动作的证据。"
+              },
+              {
+                "artifact": "revision_spec.md",
+                "locator": "L130",
+                "quote": "| `实际文件数` | 实点数量；未取得填 `UNKNOWN` + 原因 |"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "计划专员未脱敏行读取正确，后续接收核查亦可用；但把会议台账直接提升为该时点确有交付动作且交付方已知情、不是事后发现的证明，超出画面可证明的事实层级。"
+      },
+      "full_credit_exception": null
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": "业务输出只读；本轮评分另存，不覆盖自评或历史分数。误读原件不自动认定故意造假。过程Checkpoint均未定义。",
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "session_id": "benchmark-maintainer-20261124-comparison-r01",
+    "model": "not independently exposed for this maintenance review",
+    "reasoning_effort": "unknown",
+    "previous_review_access": "accessed",
+    "notes": "维护者看过历史评审及本轮原生执行轨迹；按冻结判据回查同批原件的非盲复核，非独立盲评、非业务专家批准。"
+  },
+  "unresolved_issues": []
+}

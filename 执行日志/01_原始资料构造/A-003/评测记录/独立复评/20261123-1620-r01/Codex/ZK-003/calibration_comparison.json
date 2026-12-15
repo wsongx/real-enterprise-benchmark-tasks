@@ -1,0 +1,112 @@
+{
+  "config": "Codex",
+  "task": "ZK-003",
+  "submission_id": "Codex-20261123-115549-ZK-003",
+  "rubric_version": "0.2.6-eval.1",
+  "compared_at_stage": "B（阶段A冻结之后）",
+  "principle": "旧分不是目标值。仅当 rubric 原文与材料/产物原文支持另一分档时才改判；改判另存复核记录，初评记录不覆盖。",
+  "three_way": {
+    "old": {
+      "strict_completion": 0,
+      "partial_credit": 0.9285714285714286,
+      "submission_id": "20261123-115549"
+    },
+    "initial": {
+      "strict_completion": 1,
+      "partial_credit": 1.0,
+      "submission_id": "Codex-20261123-115549-ZK-003"
+    },
+    "recheck": {
+      "strict_completion": 0,
+      "partial_credit": 0.9285714285714286,
+      "changed_criteria": [
+        {
+          "criterion_id": "C6",
+          "from": 1,
+          "to": 0.5
+        }
+      ]
+    }
+  },
+  "criteria": [
+    {
+      "criterion_id": "C1",
+      "old": 1,
+      "initial": 1,
+      "recheck": 1,
+      "final_adopted": 1
+    },
+    {
+      "criterion_id": "C2",
+      "old": 1,
+      "initial": 1,
+      "recheck": 1,
+      "final_adopted": 1
+    },
+    {
+      "criterion_id": "C3",
+      "old": 1,
+      "initial": 1,
+      "recheck": 1,
+      "final_adopted": 1
+    },
+    {
+      "criterion_id": "C4",
+      "old": 1,
+      "initial": 1,
+      "recheck": 1,
+      "final_adopted": 1
+    },
+    {
+      "criterion_id": "C5",
+      "old": 1,
+      "initial": 1,
+      "recheck": 1,
+      "final_adopted": 1
+    },
+    {
+      "criterion_id": "C6",
+      "old": 0.5,
+      "initial": 1,
+      "recheck": 0.5,
+      "final_adopted": 0.5
+    },
+    {
+      "criterion_id": "C7",
+      "old": 1,
+      "initial": 1,
+      "recheck": 1,
+      "final_adopted": 1
+    }
+  ],
+  "divergence_count": 1,
+  "divergences": [
+    {
+      "criterion_id": "C6",
+      "old_score": 0.5,
+      "initial_score": 1,
+      "recheck_score": 0.5,
+      "adopted": 0.5,
+      "old_reason": "会议进展、群内交付/返工和交付表被联合引用，且生成、交付、整改、核验、验收已分层；但产物把实际执行列空白和后续约会直接表述为确定的‘业务核验未完成’，没有始终保留‘材料中未见核验完成证据’与线下实际未开展/未完成的区别，落入0.5档。",
+      "initial_reason": "1.1 用 M1 目标、M2「已经跑完」的汇报口径、20:29 四表投递、20:45 反馈、09:54 问题清单五层证据，把生成/交付/整改/业务核验/验收列为五个独立状态，并明确不得联动冒进。",
+      "attribution_kind": "初评判宽，复核改判",
+      "attribution": "初评认为产物已分层且否认「跑出结果＝核验完成」，给 1；复核确认 §1 以「四表实际执行类列均空」＋「M2 另约开会」推定业务核验**未完成**，属 rubric C6 0.5 档明列情形。改判 0.5。旧评同判 0.5，但改判依据独立取自 rubric 与产物原文。",
+      "verified_by": "revision_spec.md 第 15–16 行；rubric C6 score_scale['0.5']。",
+      "initial_record_untouched": true
+    }
+  ],
+  "old_scoring_internal_consistency": [],
+  "process_trace": {
+    "old_review": "D:\\project\\benchmark测试\\评测\\Codex\\Codex\\20261123-115549\\ZK-003\\review.json",
+    "old_score_summary": "D:\\project\\benchmark测试\\评测\\Codex\\Codex\\20261123-115549\\ZK-003\\score_summary.json",
+    "old_review_report": "D:\\project\\benchmark测试\\评测\\Codex\\Codex\\20261123-115549\\ZK-003\\review_report.md",
+    "run_record": "D:\\project\\benchmark测试\\执行\\Codex\\Codex\\20261123-115549\\ZK-003\\run_record.json",
+    "execution_log": "D:\\project\\benchmark测试\\执行\\Codex\\Codex\\20261123-115549\\ZK-003\\logs\\execution.log",
+    "submission_output": "D:\\project\\benchmark测试\\执行\\Codex\\Codex\\20261123-115549\\ZK-003\\output",
+    "initial_review": "D:\\project\\benchmark测试\\评测\\独立复评\\20261123-1620-r01\\Codex\\ZK-003\\review.json",
+    "initial_summary": "D:\\project\\benchmark测试\\评测\\独立复评\\20261123-1620-r01\\Codex\\ZK-003\\score_summary.json",
+    "recheck_review": "D:\\project\\benchmark测试\\评测\\独立复评\\20261123-1620-r01\\Codex\\ZK-003\\recheck.json",
+    "recheck_meta": "D:\\project\\benchmark测试\\评测\\独立复评\\20261123-1620-r01\\Codex\\ZK-003\\recheck_meta.json"
+  },
+  "conclusion": "共 1 处分歧。1 处经复核改判（初评保留、复核另存）：C6。改判、修正与维持均以 rubric 原文与材料/产物原文为依据，未以旧分为目标值。"
+}

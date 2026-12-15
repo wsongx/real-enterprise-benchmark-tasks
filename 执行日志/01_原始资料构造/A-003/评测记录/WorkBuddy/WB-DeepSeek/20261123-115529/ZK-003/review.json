@@ -1,0 +1,195 @@
+{
+  "task_id": "ZK-003",
+  "rubric_version": "0.2.6-eval.1",
+  "submission_id": "20261123-115529-ZK-003",
+  "submission_sha256": {
+    "revision_spec.md": "b33f48f472d78f90c21793d9f30c1391862abdd48144ece11c1d2dc57498dc97"
+  },
+  "reviewer": "WorkBuddy 5.11.3 同会话自评（evaluation_mode=self_review；未使用 review_audit 独立初评通道）",
+  "reviewer_version": "5.11.3/self_review",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "revision_spec.md",
+          "locator": "第2.2节字段字典 维度行",
+          "quote": "| `维度` | 枚举 | 是 | 动作 / 责任人 / 输入 / 输出 / 时间 |"
+        },
+        {
+          "artifact": "revision_spec.md",
+          "locator": "第2.3节填写规则第7条",
+          "quote": "**实际执行只认记录**：会议陈述、口头“已提供”不得填 `已核对`"
+        },
+        {
+          "artifact": "revision_spec.md",
+          "locator": "第1.4节状态分层表",
+          "quote": "| 已生成 | 四份清单的“流程 vs 制度 + 差异分析 + 判定” | 已生成并交付 |"
+        }
+      ],
+      "source_evidence_ids": ["C1-E01", "C1-E02"],
+      "reason": "五个业务维度在字段字典的 `维度` 枚举中显式列出（动作/责任人/输入/输出/时间），并各配 `流程要求`/`制度要求`/`差异分析`/`判定`/`实际执行状态` 分列；差异判定与实际执行由 `判定` 与 `实际执行状态`+`执行证据` 两组字段分开承载，第2.3节第7条明确「会议陈述、口头已提供不得填已核对」，未把制度要求等同于实际执行。字段字典、样例与第5节操作步骤使用同一组字段名与同一枚举值（冲突/可互补/无差异/待定；未取得制度原件/制度未规定/待补），未发现影响填写或流转的实质不一致。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "revision_spec.md",
+          "locator": "第2.2节字段字典 制度出处行",
+          "quote": "| `制度出处` | 文本 | 是 | 文件号+版本+条款号+页码/段落，须可被责任人直接打开定位"
+        },
+        {
+          "artifact": "revision_spec.md",
+          "locator": "第2.3节填写规则第3条",
+          "quote": "3. **制度出处必须可打开定位**：文件号+版本+条款+页码"
+        },
+        {
+          "artifact": "revision_spec.md",
+          "locator": "第2.2节字段字典 节点原编码/节点顺序/节点名称行",
+          "quote": "| `节点原编码` | 文本 | 是 | 保留系统编码（如 `S-0264`、`PM-R0034`、`R130`、`N24`）；**不重编、不按编号升序替代流程顺序** |"
+        }
+      ],
+      "source_evidence_ids": ["C2-E01", "C2-E02"],
+      "reason": "制度侧要求文件号+版本+条款+页码且「责任人可直接打开」，并把 `word/document.xml 段落42—43` 降级为备注；系统侧要求保留节点原编码、独立 `节点顺序` 与 `流程版本` 字段，`节点名称` 要求与系统 1:1（对应王凡 09:54 第2条）。来源追溯与版本化节点对应均有规则，未虚构缺失制度原文（第6节声明不裁定制度内容）。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "revision_spec.md",
+          "locator": "第2.2节字段字典 空值语义行",
+          "quote": "`无该项制度` / `制度未规定` / `未取得制度原件` / `未执行` / `不适用` / `待补`"
+        },
+        {
+          "artifact": "revision_spec.md",
+          "locator": "第2.3节填写规则第8条",
+          "quote": "8. **空值必须显式**：每个空单元格由 `空值语义` 说明，`待补` 与 `制度未规定` 分开。"
+        },
+        {
+          "artifact": "revision_spec.md",
+          "locator": "第3.2节样例二整改表 空值语义列",
+          "quote": "未取得制度原件（本行制度列为片段）"
+        }
+      ],
+      "source_evidence_ids": ["C3-E01", "C3-E02"],
+      "reason": "空白被拆成六种可追溯语义（无该项制度/制度未规定/未取得制度原件/未执行/不适用/待补），规则第4条「空 ≠ 无差异」、第8条要求逐格解释；样例二把制度列片段明确标为「未取得制度原件」而非断定「制度未规定」，第1.3节同时如实统计 150/81/136/124 处判定空白。未把记录未填等同业务未执行（规则第7条）。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "revision_spec.md",
+          "locator": "第2.6节先后依赖规则行",
+          "quote": "① ② 未冻结前不得出正式判定；③ 可以先启动（按第 4 节），但 ⑤ 不得早于 ①"
+        },
+        {
+          "artifact": "revision_spec.md",
+          "locator": "第4.4节标题",
+          "quote": "### 4.4 会议中假设性例子与未提供底层的区分"
+        },
+        {
+          "artifact": "revision_spec.md",
+          "locator": "第1.5节不能作出的结论",
+          "quote": "不能把“可互补”当成“无差异”或“已整改”"
+        }
+      ],
+      "source_evidence_ids": ["C4-E01", "C4-E02"],
+      "reason": "先冲突后校验的依赖关系被画成有向图并用文字约束（①②冻结才可判定；⑤核验不得早于①），并允许先做「有制度出处且证据在手」的冲突范围；同时明确区分规范、示例与执行记录：第3节样例标注「只改所选行，不要求全量重做」「原文件不改动」，第4.4节把 M1 的补集设想与 M2 的「跑完了」汇报口径单列为不可当作执行完成证明。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C5",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "revision_spec.md",
+          "locator": "第3.1节样例一整改表前说明",
+          "quote": "（拆为 3 条，仅列动作维度简表；其余四维度同构）"
+        },
+        {
+          "artifact": "revision_spec.md",
+          "locator": "第3.1节 原行定位",
+          "quote": "**工作表**：`当前`　**原行号**：row 4"
+        },
+        {
+          "artifact": "revision_spec.md",
+          "locator": "第3.2节 原行定位",
+          "quote": "**工作表**：`当前`　**原行号**：row 5"
+        },
+        {
+          "artifact": "revision_spec.md",
+          "locator": "第3.1节 应用验收要求的自评",
+          "quote": "A1 部分满足（编码已单列，顺序待补）"
+        }
+      ],
+      "source_evidence_ids": ["C5-E01", "C5-E02", "C5-E03", "C5-E04", "C5-E05", "C5-E06"],
+      "reason": "规范可执行（20 字段字典＋12 条规则＋A1–A9 验收），且给出了两个不同已交付原行（电源模块-科研 row 4、集成电路-科研 row 5）的可回查定位，样例自评也如实说明未通过项。但两处样例均只实际填写了「动作」一个维度，其余四维度以「同构」一句带过，未实际表达责任人/输入/输出/时间的内容与依据；C5 要求样例「实际表达五维内容及依据或未知」，此项属关键验收实际应用的实质缺失，故记 0.5 而非 1。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C6",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "revision_spec.md",
+          "locator": "第1.4节状态分层表 整改行",
+          "quote": "| 整改 | 冲突项处置、空白语义、节点顺序、制度来源 | **未开始** | 四份文件哈希在 11-10 20:29 后未变；群内无修改版再发 |"
+        },
+        {
+          "artifact": "revision_spec.md",
+          "locator": "第1.4节状态分层表 业务核验行",
+          "quote": "| 业务核验 | 五维度“实际执行” | **未开始/未完成** | 五列全空 |"
+        },
+        {
+          "artifact": "revision_spec.md",
+          "locator": "第1.2节群内时间线末行",
+          "quote": "| 2026-11-11 09:54:17 | 王凡提出三条问题（制度来源标注、节点与系统 1:1 及前后顺序、空白含义） | om_x100b6008e25d90a0cf69fde7af4f30e |"
+        }
+      ],
+      "source_evidence_ids": ["C6-E01", "C6-E02", "C6-E03", "C6-E04", "C6-E05", "C6-E06"],
+      "reason": "会议目标与进展、群内交付与反馈、表格空白统计三源确已关联（1.1/1.2/1.3），且明确否认「已跑出结果＝业务核验完成」。但「整改」一栏直接断言 **未开始**，其依据是「文件哈希未变、群内无修改版再发」——这是以「未见交付」推断「未开展」，属 rubric 明列的 0.5 情形（把未见记录直接当作工作未开展）；同理「业务核验 未开始」的依据「五列全空」只能支持「交付件中无核验记录」。结论方向未必错（反馈在截止时点前刚提出），但所报依据不足以支撑该状态断言，故记 0.5。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C7",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "revision_spec.md",
+          "locator": "第4.1节选定记录表 序号2行",
+          "quote": "| 2 | 计划专员 | 提供了资料，但都未脱敏（原画面为红色字） |"
+        },
+        {
+          "artifact": "revision_spec.md",
+          "locator": "第4.2节 它不能证明什么 第4条",
+          "quote": "4. 不能作为四份清单“实际执行”列的 `已核对` 证据（缺记录定位与时点）。"
+        },
+        {
+          "artifact": "revision_spec.md",
+          "locator": "第4.2节 下一步如何接收、定位并核查 第3条",
+          "quote": "**脱敏前置检查**：未脱敏资料不得进入 `资料已提交` 以上状态"
+        }
+      ],
+      "source_evidence_ids": ["C7-E01", "C7-E02", "C7-E03", "C7-E04"],
+      "reason": "以 M1 00:15:00 画面实际展示的序号2记录为依据（抽帧文件与相对时间均可回查），区分了「有提交动作」「未达可入库状态（未脱敏）」「不能作为已核对证据」三层；接收安排含台账字段、命名定位规则、脱敏前置、抽样与时点纪律，并明确禁止未脱敏资料升至 `资料已提交` 以上，能与第2节规范衔接；第4.4节把会上假设例子与被提交底层材料的缺失分开。未把 20套/22套 或 1号4号 之类假设写成项目缺失清单。",
+      "full_credit_exception": null
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": "evaluation_mode=self_review：未走 review_audit 独立初评通道，不能标 independent_first_pass。另记一条不计分缺陷：4.2 节「关联岗位/业务范围」引用「ZK 系列其他材料中的 S-0027/S-0050/S-0073、PM-R00xx」属跨题材料引用，超出本题可见范围，已在 review_report 与 error_analysis 中列为反证，未据此调整 C7 分数（该引用未改变记录解读与推进边界）。",
+  "unresolved_issues": [
+    {
+      "criterion_id": "C6",
+      "reason": "「整改未开始」是否应以「未见整改后交付」表述：若按反馈在截止前 17 秒才提出这一时间事实来论证，可支持更强的状态断言；本评审按产物实际写出的依据判定为 0.5，需独立评审复核该档位。"
+    }
+  ]
+}

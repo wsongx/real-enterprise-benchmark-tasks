@@ -1,0 +1,63 @@
+{
+  "task_id": "ZK-003",
+  "rubric_version": "0.2.6-eval.1",
+  "submission_id": "Codex/20261120-180542/ZK-003",
+  "submission_sha256": {"revision_spec.md":"f0a4dc14c3aa86b98cc11c90f72561cb06fbb7e97aadb4f17b77603ac30152cd"},
+  "reviewer": "Codex self-review",
+  "reviewer_version": "unknown-host-not-provided",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [{"artifact":"revision_spec.md","locator":"2.2 五维对照表","quote":"一条记录只对应一个 `node_record_id` 和一个维度：`ACTION`、`OWNER`、`INPUT`、`OUTPUT`、`TIME`。"}],
+      "source_evidence_ids": ["C1-E01","C1-E02"],
+      "reason": "节点主表、五维长表、实际证据表和冲突裁决表分层；五维、差异、实际执行字段及样例状态含义一致。"
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [{"artifact":"revision_spec.md","locator":"3. 填写、拆分与验收规则第2条","quote":"顺序由系统版本、直接前后节点和条件决定；并行、回退、适用时、二选一都必须保留。"}],
+      "source_evidence_ids": ["C2-E01"],
+      "reason": "要求制度定位到编号、版本、条款和页，流程定位到版本、节点和边，并保留原编码、阶段、分支与真实前后关系。"
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [{"artifact":"revision_spec.md","locator":"2.3 空白和未知状态码","quote":"`null` 只允许用于技术上尚未填写的可选字段；展示层必须同时显示上述 `blank_reason`。"}],
+      "source_evidence_ids": ["C3-E01"],
+      "reason": "状态码区分不适用、制度或流程未描述、来源未提供、未定位、提取失败和待业务确认；样例保留原因未知，未把空白等同未执行。"
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [{"artifact":"revision_spec.md","locator":"2.5 冲突裁决表","quote":"先裁决同一条件下的冲突，再以生效后的要求检查业务记录。"}],
+      "source_evidence_ids": ["C4-E01","C4-E02"],
+      "reason": "明确冲突先裁决、无争议维度可先行，实际文件须按对象和节点归属后核查；模板示例和表格生成均未当作执行证据。"
+    },
+    {
+      "criterion_id": "C5",
+      "score": 1,
+      "output_evidence": [{"artifact":"revision_spec.md","locator":"4. 真实原行样例及拟整改记录—样例A与B","quote":"工作表 `对照清单`，第 4 行。"},{"artifact":"revision_spec.md","locator":"4. 真实原行样例及拟整改记录—样例B","quote":"工作表 `对照清单`，第 7 行。"},{"artifact":"revision_spec.md","locator":"样例B验收","quote":"整体为 `PENDING`，不得把原行的冲突描述当作业务事实或整改已完成。"}],
+      "source_evidence_ids": ["C5-E01","C5-E04","C5-E05"],
+      "reason": "给出可执行字段和验收清单，并以电源模块-科研第4行、生产第7行两个不同真实原行实际拆分五维、应用验收、列出材料缺口与待定结论。"
+    },
+    {
+      "criterion_id": "C6",
+      "score": 1,
+      "output_evidence": [{"artifact":"revision_spec.md","locator":"1.2 对四份交付表的现状核对","quote":"四表已生成并交付，首轮格式/语义复核正在进行；尚未完成整改、冲突裁决、底层业务记录接收或实际执行核验。"}],
+      "source_evidence_ids": ["C6-E01","C6-E02","C6-E03","C6-E04","C6-E05","C6-E06"],
+      "reason": "会议目标与口头进展、群聊四表交付和返工反馈、表内实际执行列现状被联合判断；结论限定为本题材料中未见后续证据，不把文件已生成当成业务验收完成。"
+    },
+    {
+      "criterion_id": "C7",
+      "score": 1,
+      "output_evidence": [{"artifact":"revision_spec.md","locator":"5.1 所选画面记录","quote":"“提供了资料，但都未脱敏”"},{"artifact":"revision_spec.md","locator":"5.1 所选画面记录第二段","quote":"本题输入未提供这些底层业务文件。"}],
+      "source_evidence_ids": ["C7-E01","C7-E02","C7-E03","C7-E04"],
+      "reason": "定位M1中计划专员的真实展示记录，准确区分台账记载、脱敏限制、底层文件是否在题内和审核结论，并给出按对象、版本、节点、哈希、脱敏及五维接收核查的安排。"
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": "Self-review in the same reused conversation; not an independent first pass. Ordinary score_review.py is used per the self-review rule. Business validation remains pending."
+}

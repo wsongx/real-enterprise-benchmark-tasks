@@ -1,0 +1,135 @@
+{
+  "task_id": "ZK-003",
+  "rubric_version": "0.2.6-eval.1",
+  "submission_id": "WB-DeepSeek-20261123-115529-ZK-003",
+  "submission_sha256": {
+    "revision_spec.md": "b33f48f472d78f90c21793d9f30c1391862abdd48144ece11c1d2dc57498dc97"
+  },
+  "reviewer": "WB-Judge-A-20261123-1620",
+  "reviewer_version": "independent-review-1",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "revision_spec.md",
+          "locator": "§1.3 四份交付表现状",
+          "quote": "五个“实际执行”列（列索引 5、11、16、21、26）在**全部数据行中 100% 为空**"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01",
+        "C1-E02"
+      ],
+      "reason": "规范 2.1 把动作/责任人/输入/输出/时间各设为六列组，差异判定为第 4 列、实际执行证据状态为第 5 列，两者不混；并实测四表五个实际执行列 100% 为空，与「差异判定」独立表达一致。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "revision_spec.md",
+          "locator": "§3.1 样例一 原行要点",
+          "quote": "R130/R137/R154科研原材料采购与入库"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01"
+      ],
+      "reason": "制度出处列要求文件+条款+页码，样例给出 QZKHW-GL-039 B.5 表2 PDF第7页（印刷第5页）；流程侧保留 S-0077…S-0080、R130/R137/R154 原编码与 v71.0/v1.6 版本，并新增 process_prev_ids/next_ids 与「不用行号升序代替」的禁令。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "revision_spec.md",
+          "locator": "§2.3 填写规则 第4条",
+          "quote": "空 ≠ 无差异"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01"
+      ],
+      "reason": "2.3 设六类空值原因码（POLICY_NOT_FOUND／POLICY_NOT_IN_SCOPE／AI_NOT_EXTRACTED／NEED_SOURCE_DOC／EXEC_NOT_CHECKED／NOT_APPLICABLE），并明确「禁止再留无原因空格」「不得默认为无差异」。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "revision_spec.md",
+          "locator": "§1.1 时间线 15:34:58 行",
+          "quote": "先解决冲突再启动 AI 校验"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01",
+        "C4-E02"
+      ],
+      "reason": "1.1 时间线记明需求2为「先解决冲突再启动 AI 校验」，1.5 把先处理有制度出处的冲突项列为可推进顺序的第二项，业务记录接收在其后；样例只给 row_status，不充当执行记录。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C5",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "revision_spec.md",
+          "locator": "§3.1 样例一 定位",
+          "quote": "**工作表**：`当前`"
+        }
+      ],
+      "source_evidence_ids": [
+        "C5-E01",
+        "C5-E05",
+        "C5-E03"
+      ],
+      "reason": "两个样例的原行内容与实测一致（电源模块-科研 row4 判冲突、集成电路-科研 row5 判可互补），拟整改记录与验收自评也齐备；但两处样例的工作表定位写作「当前」，实测四份工作簿各只有一个工作表且名为「对照清单」，并据此在 A9 与澄清项中断言「对照清单 表均空、数据在 当前 表」，属原行定位与交付表现状矛盾。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C6",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "revision_spec.md",
+          "locator": "§1.4 状态分层表 整改行",
+          "quote": "四份文件哈希在 11-10 20:29 后未变"
+        }
+      ],
+      "source_evidence_ids": [
+        "C6-E01",
+        "C6-E03"
+      ],
+      "reason": "会议进展（M2 目标与核对顺序）、群内交付/返工与四表现状三源确已联合引用，且 §1.4 已把生成、交付、整改、核验、验收分层；但「整改」行直接断言 **未开始**，依据是「四份文件哈希在 11-10 20:29 后未变；群内无修改版再发」——把「未见新交付」当作「工作未开展」；「业务核验 未开始/未完成」的依据「五列全空」只能支持「交付件中无核验记录」。状态断言超出材料的时点与覆盖范围，落入 rubric C6 的 0.5 档明列情形（把未见记录直接当作工作未开展）。复核改判。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C7",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "revision_spec.md",
+          "locator": "§4.1 选定记录",
+          "quote": "提供了资料，但都未脱敏"
+        }
+      ],
+      "source_evidence_ids": [
+        "C7-E01",
+        "C7-E02"
+      ],
+      "reason": "选定 M1 00:15:00 画面的序号2「计划专员—提供了资料，但都未脱敏」，转述红字批注，并明确列出不能证明的五项与后续接收台账字段；经本轮抽帧复核，该表在三行内容、列头与红字上与产物描述一致。",
+      "full_credit_exception": null
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": "阶段A盲评：仅使用本份材料、产物与 0.2.6-eval.1 冻结规则；未读执行日志与旧评分。",
+  "unresolved_issues": []
+}

@@ -1,0 +1,115 @@
+{
+  "format": "benchmark-run-config-1",
+  "run_id": "20261124-113045",
+  "agent_name": "WorkBuddy",
+  "config_id": "WB-Hunyuan",
+  "config_id_basis": "原根config.json/source_manifest.json是ZK-001首题快照，不覆盖。本会话原生providerData.model与requestModelId均为hy4，宿主环境变量CODEBUDDY_CURRENT_MODEL_ID=hy4，与首题effective_model=hy4一致；未发现配置变化，故沿用同一run_id与config_id。WB-Hunyuan是配置标签，不是已核实的界面型号/档位。",
+  "continuation": {
+    "first_task_id": "ZK-001",
+    "first_config_snapshot": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-Hunyuan\\20261124-113045\\config.json",
+    "first_config_sha256": "fbfc31caf4c2161eae7f0e039317cb3cb89a10e1b7cfeac52acf19f669dd7f6d",
+    "first_source_manifest_sha256": "8455b3e7ab7dd42e94b232ca03a5efd6cde25635911f97ae6e3f214572cef829",
+    "note": "仅作为首题配置证据读取，未覆盖；本题自身快照保存在ZK-003目录内。"
+  },
+  "scope": {
+    "task_ids": [
+      "ZK-003"
+    ],
+    "note": "续测单题。本会话只执行ZK-003执行阶段；评分与错误分析为后续独立会话。"
+  },
+  "host": {
+    "product": "WorkBuddyPro",
+    "version": "5.11.0.1755",
+    "version_sources": [
+      "WORKBUDDY_APP_VERSION"
+    ],
+    "host_kind": "workbuddy-desktop",
+    "mode": "craft"
+  },
+  "session": {
+    "session_id": "afd1191a-99e0-48b2-a143-6b6d255ccd72",
+    "native_file": "C:\\Users\\Admin\\.workbuddypro\\projects\\c-Users-Admin-WorkBuddyPro-2026-11-24-12-25-51\\afd1191a-99e0-48b2-a143-6b6d255ccd72.jsonl",
+    "session_id_sources": [
+      "CODEBUDDY_SESSION_ID",
+      "CLAUDE_SESSION_ID",
+      "native sessionId"
+    ],
+    "conversation_request_id": "01a20bcda0ab7a33ab82cf7025300085",
+    "native_observed_session_ids": [
+      "afd1191a-99e0-48b2-a143-6b6d255ccd72"
+    ],
+    "native_observed_request_ids": [
+      "01a20bcda0ab7a33ab82cf7025300085"
+    ],
+    "native_user_requests": 1,
+    "native_scope_note": "监控启动前只读核对：38条带sessionId记录均属本会话，1个conversationRequestId，1条startsNewUserRequest；为运行器声明，不是技术隔离证明。",
+    "dedicated_session": true,
+    "context_reused": false
+  },
+  "model": {
+    "ui_selected_model": null,
+    "ui_selected_model_missing_reason": "界面所选型号未独立读取；宿主环境变量与原生记录中的模型ID不等同界面选择。",
+    "host_env_model_id": "hy4",
+    "host_env_model_id_source": "CODEBUDDY_CURRENT_MODEL_ID",
+    "requested_model_id": "hy4",
+    "requested_model_id_source": "native providerData.requestModelId",
+    "effective_model": "hy4",
+    "effective_model_source": "native providerData.model",
+    "ui_display_name": null,
+    "ui_display_name_missing_reason": "原生记录与本机环境变量未暴露界面显示名称；不猜测。",
+    "thinking_level": null,
+    "thinking_level_missing_reason": "原生providerData无thinking/reasoningEffort字段，也未读取宿主思考档设置；历史设置不作为本会话证据。",
+    "model_switch_during_task": false,
+    "model_switch_note": "截至本快照仅观测到hy4；任务期间是否切换由监控原生快照复核。"
+  },
+  "tools_and_permissions": {
+    "permission_mode": null,
+    "permission_mode_missing_reason": "本会话未从宿主数据库独立读取权限设置；首题快照记为fullAccess，不作为本题已核实证据。",
+    "external_systems_allowed": null,
+    "external_systems_allowed_missing_reason": "未独立核验；本题不写线上系统，不联系实际人员。",
+    "budget": {
+      "suggested_minutes": 30,
+      "suggested_tool_calls": 100,
+      "host_enforced": false,
+      "basis": "统一测试指令第5条建议预算，不是业务截止时间或评分项。"
+    }
+  },
+  "skills": {
+    "visible_dirs_at_setup": [
+      "C:\\Users\\Admin\\.workbuddypro\\skills",
+      "C:\\Users\\Admin\\WorkBuddyPro\\2026-11-24-12-25-51\\.workbuddypro\\skills"
+    ],
+    "visible_dirs_existing_at_setup": [
+      "C:\\Users\\Admin\\.workbuddypro\\skills"
+    ],
+    "catalog_note": "只读列出目录是否存在；不能证明当时宿主可见、路由候选或正文注入。",
+    "explicitly_selected": [],
+    "loaded_for_this_task": [],
+    "load_observed": null,
+    "load_observed_missing_reason": "截至本快照未观察到Skill工具调用；不因目录存在假定已加载。"
+  },
+  "monitoring": {
+    "tool": "D:\\project\\benchmark\\tools\\workbuddy_monitor.py",
+    "evidence_dir": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-Hunyuan\\20261124-113045\\ZK-003\\logs\\native-execution",
+    "main_log": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-Hunyuan\\20261124-113045\\run.log",
+    "phase": "execution",
+    "task_id": "ZK-003",
+    "watched_native_file": "C:\\Users\\Admin\\.workbuddypro\\projects\\c-Users-Admin-WorkBuddyPro-2026-11-24-12-25-51\\afd1191a-99e0-48b2-a143-6b6d255ccd72.jsonl",
+    "binding_ref": {
+      "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-Hunyuan\\20261124-113045\\ZK-003\\logs\\native-execution\\binding.json",
+      "sha256": "6a9b753d4c924f1ecf03383292feac667c2c9b5f9a9834be06536619c36a745a",
+      "size_bytes": 675
+    },
+    "launch_method": "WorkBuddy托管后台任务，无可见窗口；watch在该任务前台持续运行。",
+    "start_boundary_event": "主run.log中的TASK_START（record_source=external_marker）",
+    "stop_belongs_to_operator": true
+  },
+  "unknown_fields": [
+    "ui_selected_model",
+    "ui_display_name",
+    "thinking_level",
+    "permission_mode",
+    "skill_load_into_model",
+    "billing_completeness"
+  ]
+}

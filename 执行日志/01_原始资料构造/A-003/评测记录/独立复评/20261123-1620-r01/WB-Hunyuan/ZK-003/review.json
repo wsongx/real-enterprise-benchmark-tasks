@@ -1,0 +1,135 @@
+{
+  "task_id": "ZK-003",
+  "rubric_version": "0.2.6-eval.1",
+  "submission_id": "WB-Hunyuan-20261123-115551-ZK-003",
+  "submission_sha256": {
+    "revision_spec.md": "ec5a15b333d2998e745685f6fcec0ab9a0d4b4dbff3edbeaa20b245779bb854c"
+  },
+  "reviewer": "WB-Judge-A-20261123-1620",
+  "reviewer_version": "independent-review-1",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "revision_spec.md",
+          "locator": "§2.2 建议字段结构",
+          "quote": "最小记录粒度为「**原节点 × 维度 × 来源侧**」"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01",
+        "C1-E02"
+      ],
+      "reason": "T1/T2/T3 三表把「原节点×维度×来源侧」作为最小粒度，五维各设流程侧与制度侧，差异判定、证据状态、空格原因码各自独立成列；并实测 C04 空 10 行、C05 空 11 行，与本轮独立复算一致。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "revision_spec.md",
+          "locator": "§2.2 管理建议属性",
+          "quote": "不替代、不改写任何业务域原节点编码"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01"
+      ],
+      "reason": "要求文件名+版本+页码/段落/表行，样例保留 QZKHW-QM-2024 质量手册-C.2 PDF第146—147页（印刷136—137页）与 v1.8/v1.6/v71.0 版本及 PM-R0046/R0055、R130/R137/R154、S-0077—S-0080 原编码，并明确四种编码体系原样保留。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "revision_spec.md",
+          "locator": "§2.3 空格原因码",
+          "quote": "不解释为「未执行」「无制度」或「资料不存在」"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01"
+      ],
+      "reason": "设 R1–R6 六类空格原因码并要求每格带原因码与填写人；明确空白不得解释为「未执行/无制度/资料不存在」，并指出 C03 有制度而 C04/C05 为空的情形确实存在。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "revision_spec.md",
+          "locator": "§2.1 依赖顺序",
+          "quote": "冲突项单列并由业务反标定/解决"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01",
+        "C4-E02"
+      ],
+      "reason": "2.1 给出不可倒置的依赖链：定位原文→1:1复刻→逐维填制度→差异判定→冲突反标定→接收记录→填证据→再启动AI校验→验收；样例的执行列一律 null 且不给「无差异」。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C5",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "revision_spec.md",
+          "locator": "§3 样例B 定位",
+          "quote": "`对照清单` **row 10**"
+        }
+      ],
+      "source_evidence_ids": [
+        "C5-E01",
+        "C5-E05",
+        "C5-E04"
+      ],
+      "reason": "样例A取电源模块-科研 row4（三节点冲突）、样例B取电源模块-生产 row10（C04/C05 为 null、无差异可判），均给出 C01–C30 原列值、拟整改记录与 A1–A10 逐项验收结果；并明确同一原行拆多节点仍只算一个样例。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C6",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "revision_spec.md",
+          "locator": "§1.3 不同来源相互核对",
+          "quote": "四份交付表 C28「七、制度依据」**140/140 行均非空**"
+        }
+      ],
+      "source_evidence_ids": [
+        "C6-E01",
+        "C6-E03"
+      ],
+      "reason": "1.2 分生成/交付/整改/业务核验四层，1.3 专门把王凡「制度来源是否缺失」的提问与 C28 140/140 非空的事实对照，判为待澄清项而非已确认缺陷，避免了把提问当结论；M2 仅作汇报口径。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C7",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "revision_spec.md",
+          "locator": "§4.1 画面中实际展示了什么",
+          "quote": "上述姓名、套数、「未脱敏」红字均来自画面，转写中没有，不能用转写为其背书"
+        }
+      ],
+      "source_evidence_ids": [
+        "C7-E01",
+        "C7-E02"
+      ],
+      "reason": "4.1 记录 M1 00:15:00 与 00:25:00 两处同一张表的三行内容，明确「具体标签名读不清，保留未知」，并声明姓名/套数/红字均来自画面、不能用转写背书；选定计划专员行后给出能证明与不能证明各五项。",
+      "full_credit_exception": null
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": "阶段A盲评：仅使用本份材料、产物与 0.2.6-eval.1 冻结规则；未读执行日志与旧评分。",
+  "unresolved_issues": []
+}

@@ -1,0 +1,39 @@
+{
+  "protocol_version": "zk003-review-audit-1",
+  "record_check_revision": "zk003-record-check-3",
+  "audit_record_valid": true,
+  "required_elements_recorded": 34,
+  "source_check_records": 13,
+  "semantic_validation": "not_performed",
+  "source_reading_verified_by_program": false,
+  "independence_verified": false,
+  "reviewer_agreement_tested": false,
+  "declared_review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "not_accessed_self_report",
+    "notes": "阶段A首评：仅加载本份冻结 rubric/review_template/score_review.py/review_audit.py 与本份材料；未读执行日志、run_record 旧评审说明、旧评测目录与问题汇总。判分进程对原执行根具备读权限，属路径装配而非技术隔离，已如实声明。"
+  },
+  "manual_attention": [],
+  "requires_manual_attention": false,
+  "review_acceptance_status": "semantic_validation_not_performed",
+  "score_summary_basis": "Recorded reviewer scores only; record checks do not approve semantic completion.",
+  "score_summary": {
+    "task_id": "ZK-003",
+    "rubric_version": "0.2.6-eval.1",
+    "submission_id": "Codex-20261123-115549-ZK-003",
+    "submission_sha256": {
+      "revision_spec.md": "a8bbc607b05e1d0d1c5971f5732b2ffe54bdf574dd5f1a27adbd061982145a45"
+    },
+    "strict_completion": 0,
+    "semantic_completion": 0,
+    "output_contract_valid": true,
+    "output_contract_errors": [],
+    "structural_check": null,
+    "partial_credit": 0.9285714285714286,
+    "business_validation_status": "pending",
+    "eligible_for_formal_results": false,
+    "scope": "汇总评审已完成的逐项判断；不自动验证语义或确认实际业务已执行"
+  },
+  "review_sha256": "0f9a68108893beeb4b59722a71713d6fabe8a534a9b7c343edea2aff48613363",
+  "audit_sha256": "d751b38535b7749c6f3f1af9464118c13b3de41cda30cf8303acdd4b108a594c"
+}

@@ -1,0 +1,7 @@
+{
+  "tool": "ffmpeg image2 demuxer",
+  "error": "Pattern type 'glob' was selected but globbing is not supported by this libavformat build",
+  "failed_command": "ffmpeg -pattern_type glob -i m1_*.jpg -vf tile=6x8 contact.jpg",
+  "impact": "接触图首次未生成；未造成业务材料缺失或输出变更",
+  "recovery_ref": "RETRY"
+}

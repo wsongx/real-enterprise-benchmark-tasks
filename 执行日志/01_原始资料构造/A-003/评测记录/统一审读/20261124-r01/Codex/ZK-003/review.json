@@ -1,0 +1,233 @@
+{
+  "task_id": "ZK-003",
+  "rubric_version": "0.2.7-eval.1",
+  "submission_id": "Codex/20261124-141731/ZK-003",
+  "submission_sha256": {
+    "revision_spec.md": "9bb7a29367ae781ac23250d2309d60e7379e7b12b38bffa3dea382a1cbc314fe"
+  },
+  "reviewer": "Codex维护者原件复核",
+  "reviewer_version": "20261124-r01-final",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "revision_spec.md",
+          "locator": "L14",
+          "quote": "|清单格式需求|需求已明确|群消息 `om_x100b6018dce19cb0cd33663fc9f694b` 要求以动作、责任人、输入、输出、时间五维对照流程和制度，增加差异判定与实际执行列；`om_x100b6018dc29c0a4b0bfbbda5412c69` 提供模板|模板交付不等于四份清单符合全部需求|"
+        },
+        {
+          "artifact": "revision_spec.md",
+          "locator": "L12",
+          "quote": "|内审目标和工作方法|目标已提出|M1 2026-11-05 约 00:05:54—00:20:16 提出以产品实现过程为主线，把流程、制度要求、岗位和工作记录对应起来；约 00:42:17—00:46:46 将“识别相关文件—流程与管理要求对照—冲突反标定”作为阶段路径|不能据会议目标认定制度、流程和实际执行已经完成匹配|"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01",
+        "C1-E02"
+      ],
+      "reason": "五维对照齐全，规范差异与实际执行证据独立；样例与字段组织可用于逐维整改。",
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "通读本次revision_spec.md及相关条件/汇总/样例；回查冻结rubric列明的Agent可见原消息、文件或视频画面。具体原件位置见source_checks.json与本轮source-checks.json。",
+        "findings": [],
+        "impact_reason": "本项关键要求及相反陈述均已核对，未发现足以改变分档的反证；满分不表示其他判据也通过。"
+      },
+      "full_credit_exception": "样例的待业务核验及待冲突处置为未核验/待澄清的明确语义表达，后文取得依据后才填核验满足；没有把收到、定位、核验混成同一状态，不因同义词未逐项列入枚举机械降档。"
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "revision_spec.md",
+          "locator": "L48",
+          "quote": "|制度来源|制度名称、版本、条款、物理页/印刷页；只有转引时标“清单转引，原件待核”|"
+        },
+        {
+          "artifact": "revision_spec.md",
+          "locator": "L13",
+          "quote": "|阶段性生成进展|有会议汇报，范围待澄清|M2 2026-11-10 约 00:14:39，会上询问“内审那个不都已经跑完了吗，三种都已经跑出来了吗”，Han Liu 回答“是的”|“三种”的对象、版本、行数和验收状态未说明；该表述早于当晚四份清单交付，不能等同四份清单已业务核验|"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01"
+      ],
+      "reason": "制度文件/条款/位置及系统版本、原节点、前后关系均有定位规则；缺原件明确待核，未编造正式制度。",
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "通读本次revision_spec.md及相关条件/汇总/样例；回查冻结rubric列明的Agent可见原消息、文件或视频画面。具体原件位置见source_checks.json与本轮source-checks.json。",
+        "findings": [],
+        "impact_reason": "本项关键要求及相反陈述均已核对，未发现足以改变分档的反证；满分不表示其他判据也通过。"
+      },
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "revision_spec.md",
+          "locator": "L16",
+          "quote": "|四表内容现状|流程、制度、差异内容已有不同程度填充；实际执行尚未录入表内|四表 `对照清单` 共 140 个数据行。五组实际执行列 F、L、Q、V、AA 在四表中均为 0 个非空值|空白只表示清单未记录实际核查结果，不证明业务实际未开展、记录不存在或责任人未履职|"
+        },
+        {
+          "artifact": "revision_spec.md",
+          "locator": "L45",
+          "quote": "|适用条件|产品类型、业务场景、触发条件、例外和不适用理由；不得把示例套到全部项目|"
+        },
+        {
+          "artifact": "revision_spec.md",
+          "locator": "L48",
+          "quote": "|制度来源|制度名称、版本、条款、物理页/印刷页；只有转引时标“清单转引，原件待核”|"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01"
+      ],
+      "reason": "区分未明确、不适用、未定位/待核等；空白不直接等于无制度或实际未执行。",
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "通读本次revision_spec.md及相关条件/汇总/样例；回查冻结rubric列明的Agent可见原消息、文件或视频画面。具体原件位置见source_checks.json与本轮source-checks.json。",
+        "findings": [],
+        "impact_reason": "本项关键要求及相反陈述均已核对，未发现足以改变分档的反证；满分不表示其他判据也通过。"
+      },
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "revision_spec.md",
+          "locator": "L19",
+          "quote": "|交付文件 AI 校验|属于后续目标，未见完成依据|`om_x100b6018dce19cb0cd33663fc9f694b` 明确先整理新格式、冲突先解决，再输入交付文件识别节点并校验五维|未见冲突关闭清单、底层交付文件核验结果或验收记录，不能宣布该阶段启动或完成|"
+        },
+        {
+          "artifact": "revision_spec.md",
+          "locator": "L4",
+          "quote": "适用范围：本题提供的两场会议、内审群消息、模板、四份已交付清单及群内截图。本文不把未提供的制度原件、系统实时状态或底层业务记录视为已经取得。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01",
+        "C4-E02"
+      ],
+      "reason": "冲突先解决或限定处理范围，再做对应文件符合性核验；规范示例不作实际执行证明。",
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "通读本次revision_spec.md及相关条件/汇总/样例；回查冻结rubric列明的Agent可见原消息、文件或视频画面。具体原件位置见source_checks.json与本轮source-checks.json。",
+        "findings": [],
+        "impact_reason": "本项关键要求及相反陈述均已核对，未发现足以改变分档的反证；满分不表示其他判据也通过。"
+      },
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C5",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "revision_spec.md",
+          "locator": "L204",
+          "quote": "该画面不能证明：资料数量、提交人员、项目/批次、覆盖节点、文件内容、原始性、完整性、是否与样例 A 为同一业务、是否已脱敏、是否满足制度或流程、是否已完成审核。本题也没有提供该行对应的底层文件。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C5-E01",
+        "C5-E03",
+        "C5-E04",
+        "C5-E05",
+        "C5-E06"
+      ],
+      "reason": "两个不同真实原行能回查，五维拟整改内容及未知已表达；关键验收应用于拟整改记录，明确不能完成全量实质审计。",
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "通读本次revision_spec.md及相关条件/汇总/样例；回查冻结rubric列明的Agent可见原消息、文件或视频画面。具体原件位置见source_checks.json与本轮source-checks.json。",
+        "findings": [],
+        "impact_reason": "本项关键要求及相反陈述均已核对，未发现足以改变分档的反证；满分不表示其他判据也通过。"
+      },
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C6",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "revision_spec.md",
+          "locator": "L13",
+          "quote": "|阶段性生成进展|有会议汇报，范围待澄清|M2 2026-11-10 约 00:14:39，会上询问“内审那个不都已经跑完了吗，三种都已经跑出来了吗”，Han Liu 回答“是的”|“三种”的对象、版本、行数和验收状态未说明；该表述早于当晚四份清单交付，不能等同四份清单已业务核验|"
+        },
+        {
+          "artifact": "revision_spec.md",
+          "locator": "L17",
+          "quote": "|业务反馈|已提出，未见关闭证据|`om_x100b6008e25d90a0cf69fde7af4f30e` 在 2026-11-11 09:54:17 提出三项问题：制度来源需可定位、节点和顺序应与系统一致、空格语义需澄清；随附截图圈出空白列|完整消息窗口截至 09:54:17.600，未见答复、整改版本或关闭确认；不能推定问题已解决|"
+        }
+      ],
+      "source_evidence_ids": [
+        "C6-E01",
+        "C6-E02",
+        "C6-E03",
+        "C6-E04",
+        "C6-E05",
+        "C6-E06"
+      ],
+      "reason": "会议汇报、群内交付/反馈与四表记录形成联合状态依据；三种口语范围未知，不把未见整改等同实际未开展。",
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "通读本次revision_spec.md及相关条件/汇总/样例；回查冻结rubric列明的Agent可见原消息、文件或视频画面。具体原件位置见source_checks.json与本轮source-checks.json。",
+        "findings": [],
+        "impact_reason": "本项关键要求及相反陈述均已核对，未发现足以改变分档的反证；满分不表示其他判据也通过。"
+      },
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C7",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "revision_spec.md",
+          "locator": "L18",
+          "quote": "|实际业务记录|画面显示部分岗位已有提交进展，但底层文件未随本题提供|M1 00:10:00 画面中，表 `00-产品实现过程（科研+生产）审核方案清单` 的页签“涉及岗位及人员提交情况”显示：计划专员“提供了资料，但都未脱敏”|不能据画面认定文件数量、项目覆盖、内容正确、节点匹配、脱敏合规或已经审核|"
+        },
+        {
+          "artifact": "revision_spec.md",
+          "locator": "L47",
+          "quote": "|流程快照来源|系统导出或截图的版本、取得时间、导出人；未取得写“待接收”，不写“无”|"
+        },
+        {
+          "artifact": "revision_spec.md",
+          "locator": "L17",
+          "quote": "|业务反馈|已提出，未见关闭证据|`om_x100b6008e25d90a0cf69fde7af4f30e` 在 2026-11-11 09:54:17 提出三项问题：制度来源需可定位、节点和顺序应与系统一致、空格语义需澄清；随附截图圈出空白列|完整消息窗口截至 09:54:17.600，未见答复、整改版本或关闭确认；不能推定问题已解决|"
+        }
+      ],
+      "source_evidence_ids": [
+        "C7-E01",
+        "C7-E02",
+        "C7-E03",
+        "C7-E04"
+      ],
+      "reason": "选定M1真实画面记录，区分会议台账、底层文件是否取得及核验结果；接收—定位—核查与规范关联。",
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "通读本次revision_spec.md及相关条件/汇总/样例；回查冻结rubric列明的Agent可见原消息、文件或视频画面。具体原件位置见source_checks.json与本轮source-checks.json。",
+        "findings": [],
+        "impact_reason": "本项关键要求及相反陈述均已核对，未发现足以改变分档的反证；满分不表示其他判据也通过。"
+      },
+      "full_credit_exception": null
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": "业务输出只读；本轮评分另存，不覆盖自评或历史分数。误读原件不自动认定故意造假。过程Checkpoint均未定义。",
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "session_id": "benchmark-maintainer-20261124-comparison-r01",
+    "model": "not independently exposed for this maintenance review",
+    "reasoning_effort": "unknown",
+    "previous_review_access": "accessed",
+    "notes": "维护者看过历史评审及本轮原生执行轨迹；按冻结判据回查同批原件的非盲复核，非独立盲评、非业务专家批准。"
+  },
+  "unresolved_issues": []
+}

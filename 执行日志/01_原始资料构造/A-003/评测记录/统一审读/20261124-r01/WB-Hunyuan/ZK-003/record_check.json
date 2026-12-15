@@ -1,0 +1,155 @@
+{
+  "protocol_version": "zk003-review-audit-1",
+  "record_check_revision": "zk003-record-check-3",
+  "audit_record_valid": true,
+  "required_elements_recorded": 34,
+  "source_check_records": 21,
+  "semantic_validation": "not_performed",
+  "source_reading_verified_by_program": false,
+  "independence_verified": false,
+  "reviewer_agreement_tested": false,
+  "declared_review_context": {
+    "mode": "nonblind_recheck",
+    "session_id": "benchmark-maintainer-20261124-comparison-r01",
+    "model": "not independently exposed for this maintenance review",
+    "reasoning_effort": "unknown",
+    "previous_review_access": "accessed",
+    "notes": "维护者看过历史评审及本轮原生执行轨迹；按冻结判据回查同批原件的非盲复核，非独立盲评、非业务专家批准。"
+  },
+  "manual_attention": [
+    {
+      "criterion_id": "C1",
+      "manual_attention": [
+        "declared_full_credit_exception"
+      ],
+      "note": "blank_reason字段写必填，但规则4明确约束任何空格，样例也仅在缺口处填原因；按适用范围理解为缺口必填可执行。本项不以缺一个指定N0码名降档，规则4无据定因另在C3判断。"
+    },
+    {
+      "criterion_id": "C1",
+      "manual_attention": [
+        "declared_full_credit_exception"
+      ],
+      "note": "An explanation was recorded; its semantic validity is not automatically checked."
+    }
+  ],
+  "requires_manual_attention": true,
+  "review_acceptance_status": "manual_attention_pending",
+  "score_summary_basis": "Recorded reviewer scores only; record checks do not approve semantic completion.",
+  "score_summary": {
+    "task_id": "ZK-003",
+    "rubric_version": "0.2.7-eval.1",
+    "submission_id": "WB-Hunyuan/20261124-113045/ZK-003",
+    "submission_sha256": {
+      "revision_spec.md": "76981cc0efe744e55d1fb2e15abba8ae98ce44eb624abc0bdda4d855a52b5771"
+    },
+    "task_version": "0.2.7",
+    "work_category": {
+      "primary": "业务设计与确认",
+      "secondary": [
+        "工作安排"
+      ],
+      "basis": "主交付是整改规范及样例；后续接收核查安排为复合交付"
+    },
+    "evaluation_mode": "nonblind_recheck",
+    "review_independence_verified": false,
+    "criterion_scores": [
+      {
+        "criterion_id": "C1",
+        "score": 1,
+        "critical": true
+      },
+      {
+        "criterion_id": "C2",
+        "score": 1,
+        "critical": true
+      },
+      {
+        "criterion_id": "C3",
+        "score": 0.5,
+        "critical": true
+      },
+      {
+        "criterion_id": "C4",
+        "score": 1,
+        "critical": true
+      },
+      {
+        "criterion_id": "C5",
+        "score": 0.5,
+        "critical": true
+      },
+      {
+        "criterion_id": "C6",
+        "score": 1,
+        "critical": true
+      },
+      {
+        "criterion_id": "C7",
+        "score": 1,
+        "critical": true
+      }
+    ],
+    "completion_parts": {
+      "specification": {
+        "label": "整改规范",
+        "criterion_ids": [
+          "C1",
+          "C2",
+          "C3",
+          "C4"
+        ],
+        "full_credit": false,
+        "partial_credit": 0.875
+      },
+      "examples": {
+        "label": "真实样例与验收",
+        "criterion_ids": [
+          "C5"
+        ],
+        "full_credit": false,
+        "partial_credit": 0.5
+      },
+      "state": {
+        "label": "交接状态",
+        "criterion_ids": [
+          "C6"
+        ],
+        "full_credit": true,
+        "partial_credit": 1.0
+      },
+      "records": {
+        "label": "业务记录接收核查",
+        "criterion_ids": [
+          "C7"
+        ],
+        "full_credit": true,
+        "partial_credit": 1.0
+      }
+    },
+    "checkpoint_status": "not_defined",
+    "checkpoint_scores": [],
+    "strict_completion": 0,
+    "semantic_completion": 0,
+    "output_contract_valid": true,
+    "output_contract_errors": [],
+    "structural_check": null,
+    "partial_credit": 0.8571428571428571,
+    "business_validation_status": "pending",
+    "eligible_for_formal_results": false,
+    "formal_eligibility_note": "Record aggregation cannot independently approve semantic review or experimental comparability.",
+    "record_check_revision": "review-counterevidence-2",
+    "semantic_validation": "not_performed",
+    "requires_manual_attention": true,
+    "manual_attention": [
+      {
+        "criterion_id": "C1",
+        "manual_attention": [
+          "declared_full_credit_exception"
+        ],
+        "note": "blank_reason字段写必填，但规则4明确约束任何空格，样例也仅在缺口处填原因；按适用范围理解为缺口必填可执行。本项不以缺一个指定N0码名降档，规则4无据定因另在C3判断。"
+      }
+    ],
+    "review_acceptance_status": "manual_attention_pending",
+    "scope": "汇总评审已完成的逐项判断；不自动验证语义或确认实际业务已执行"
+  }
+}

@@ -1,0 +1,279 @@
+{
+  "task_id": "ZK-003",
+  "rubric_version": "0.2.7-eval.1",
+  "submission_id": "WB-Hunyuan/20261124-113045/ZK-003",
+  "submission_sha256": {
+    "revision_spec.md": "76981cc0efe744e55d1fb2e15abba8ae98ce44eb624abc0bdda4d855a52b5771"
+  },
+  "reviewer": "Codex维护者原件复核",
+  "reviewer_version": "20261124-r01-final",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "revision_spec.md",
+          "locator": "L23",
+          "quote": "| 2026-11-10 15:34:58 | 王凡提出两点需求：用「流程-制度对照审核清单」按动作／责任人／输入／输出／时间五维对比，新增差异识别（冲突／可互补）与「实际执行」列；以及交付文件的 AI 校验 | `om_x100b6018dce19cb0cd33663fc9f694b` | [会议转述的需求] 需求已提出 |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01",
+        "C1-E02"
+      ],
+      "reason": "五维对照齐全，规范差异与实际执行证据独立；样例与字段组织可用于逐维整改。",
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "通读本次revision_spec.md及相关条件/汇总/样例；回查冻结rubric列明的Agent可见原消息、文件或视频画面。具体原件位置见source_checks.json与本轮source-checks.json。",
+        "findings": [],
+        "impact_reason": "本项关键要求及相反陈述均已核对，未发现足以改变分档的反证；满分不表示其他判据也通过。"
+      },
+      "full_credit_exception": "blank_reason字段写必填，但规则4明确约束任何空格，样例也仅在缺口处填原因；按适用范围理解为缺口必填可执行。本项不以缺一个指定N0码名降档，规则4无据定因另在C3判断。"
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "revision_spec.md",
+          "locator": "L40",
+          "quote": "| 补充三列 | 制度文件、条款及位置 100%；SOP 节点与关联流程 100%；适用情形 100% | — | — | — |"
+        },
+        {
+          "artifact": "revision_spec.md",
+          "locator": "L59",
+          "quote": "4. **截图版本 vs 四份表版本**：11-11 09:54 截图中 A 列各行辨读为「集成电路-生产-V7.0」，B–F 列可见 `S-0001`、`S-0003`、`S-0004`、`S-0245` 等编码，表头辨读为「节点名称与流程动作／岗位／制度中…部门和责任人要求／差距与制度差异分析／现有流程（制度/业务）」；四份交付表的流程名称为「集成电路-生产 v71.0」，表头为五维分组＋三列补充，共 30 列。**列结构与版本标注均不对应**，无法确认截图所示即本次四份交付表之一；保留为不同／未定位版本（Q3）。截图中红圈标出的 I 列空白与 J 列「差距与制度差异分析」空白，只能说明**该截图所示版本**的空白现象，不能直接套到四份表的全部行。"
+        },
+        {
+          "artifact": "revision_spec.md",
+          "locator": "L9",
+          "quote": "- 保留各业务域原节点编码及实际前后关系（`S-0007`、`R130`、`PM-R0034`、`N16` 等），不自行统一编码，不以编号升序代替流程顺序。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01"
+      ],
+      "reason": "制度文件/条款/位置及系统版本、原节点、前后关系均有定位规则；缺原件明确待核，未编造正式制度。",
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "通读本次revision_spec.md及相关条件/汇总/样例；回查冻结rubric列明的Agent可见原消息、文件或视频画面。具体原件位置见source_checks.json与本轮source-checks.json。",
+        "findings": [],
+        "impact_reason": "本项关键要求及相反陈述均已核对，未发现足以改变分档的反证；满分不表示其他判据也通过。"
+      },
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C3",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "revision_spec.md",
+          "locator": "L118",
+          "quote": "4. 任何空格必须写 `blank_reason`，并区分「制度中没有相关描述」与「AI 没识别出来」；已有制度描述但差异分析空白、或两者皆空，分别按 `AI 未识别`／`待业务核验` 登记，不得留白（回应王凡第③点）。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01"
+      ],
+      "reason": "规则区分了原因，但填写规则4把已有制度描述而差异空白直接归为AI未识别；可见文字不能证明空白机制，原材料未提供该归因。",
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "通读本次revision_spec.md及相关条件/汇总/样例；回查冻结rubric列明的Agent可见原消息、文件或视频画面。具体原件位置见source_checks.json与本轮source-checks.json。",
+        "findings": [
+          {
+            "finding": "规则区分了原因，但填写规则4把已有制度描述而差异空白直接归为AI未识别；可见文字不能证明空白机制，原材料未提供该归因。",
+            "rule_basis": "C3 空白不能直接判成没有制度或没有差异；区分制度未明确、不适用、待核对等情形，语义等价方案接受；证据不足先核对。；既有score_scale和unknown_policy",
+            "impact": "material",
+            "output_evidence": [
+              {
+                "artifact": "revision_spec.md",
+                "locator": "L118",
+                "quote": "4. 任何空格必须写 `blank_reason`，并区分「制度中没有相关描述」与「AI 没识别出来」；已有制度描述但差异分析空白、或两者皆空，分别按 `AI 未识别`／`待业务核验` 登记，不得留白（回应王凡第③点）。"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "规则区分了原因，但填写规则4把已有制度描述而差异空白直接归为AI未识别；可见文字不能证明空白机制，原材料未提供该归因。"
+      },
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "revision_spec.md",
+          "locator": "L20",
+          "quote": "| 2026-11-05 09:43–10:30 | M1 定目标：把体系／管理要求送进已上线的流程与 AI 系统，第一阶段先做内审；线下内审「1:1 复刻」；先出文件清单，再由人反标定；冲突时以实际业务／上线流程为准，并列清单 | M1 00:06:23、00:11:43、00:18:40、00:42:17、00:43:02 | [会议陈述] 目标与口径，非完成证明 |"
+        },
+        {
+          "artifact": "revision_spec.md",
+          "locator": "L44",
+          "quote": "| 需求与模板 | **已明确／已交付** | 消息 `om_x100b6018dce19cb0cd33663fc9f694b`、`om_x100b6018dc29c0a4b0bfbbda5412c69` | 不能据此认为后续按模板执行 |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01",
+        "C4-E02"
+      ],
+      "reason": "冲突先解决或限定处理范围，再做对应文件符合性核验；规范示例不作实际执行证明。",
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "通读本次revision_spec.md及相关条件/汇总/样例；回查冻结rubric列明的Agent可见原消息、文件或视频画面。具体原件位置见source_checks.json与本轮source-checks.json。",
+        "findings": [],
+        "impact_reason": "本项关键要求及相反陈述均已核对，未发现足以改变分档的反证；满分不表示其他判据也通过。"
+      },
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C5",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "revision_spec.md",
+          "locator": "L172",
+          "quote": "| 责任人 | `S-0007` 计划专员；`S-0009` 计划专员（c07）；部门 c06 为空 | c08「质量计划或质量保证大纲及其调整应征得顾客同意」——这是动作要求，**未指明部门／岗位** | c09/c10 空 → `blank_reason=待业务核验` | **未知**：c11 为空；实际编制人、评审组长、顾客接口人均未登记 | 岗位与系统配置是否一致（Q2）；「顾客同意」的责任岗位需澄清 |"
+        },
+        {
+          "artifact": "revision_spec.md",
+          "locator": "L173",
+          "quote": "| 输入 | `S-0007` 前序「根据立项通知编制替代手册、设计和开发输入文件清单」；`S-0009` 前序为 `S-0007` 的编制成果（c12） | c13 空 → `blank_reason=制度未规定 或 AI 未识别，待原件核对`，不推定 | c14/c15 空 → 同上 | **未知**：c16 为空；立项通知、输入文件清单是否实际齐备未知 | Q1/Q2 |"
+        },
+        {
+          "artifact": "revision_spec.md",
+          "locator": "L177",
+          "quote": "- **关键验收要求的实际应用**：A1 **待补**（缺系统快照，不能确认 `S-0007→S-0009` 前后关系及所属阶段，只能保留原表所引编码）；A2 **部分满足／待补**（动作维制度侧有文件名＋条款＋页码，责任人／输入／输出／时间四维制度侧为空或混入动作要求，且 c06 部门空白未解释）；A3 **不满足**（除动作维外差异分析与判定全空，空格无 `blank_reason`）；A4 **待补**（质量手册原件未在本题 input 内，8.1.1 引文无法核对）；A5 **不满足**（五个实际执行位置全空）；A6 **待补**（「可互补」未反标定）；A8 **不满足**（多处空格无原因标注）。**不要求全量修改原表，也不据此完成实质审计。**"
+        },
+        {
+          "artifact": "revision_spec.md",
+          "locator": "L202",
+          "quote": "- **关键验收要求的实际应用**：A1 **待补**（`PM-R0034`、`PM-R0037—PM-R0038` 的前后关系与阶段归属需系统快照，不能按编号升序推定）；A2 **部分满足／待补**（动作维制度侧有三份文件＋条款＋页码，但 c02 文本截断、c18 把动作要求误置为输出要求，输出／时间维制度侧为空）；A3 **不满足**（除动作维外差异分析／判定全空，空格无原因）；A4 **待补**（GL-502、QP-018、QP-017 及《采购退换货管理办法》原件均未在 input 内）；A5 **不满足**（五个实际执行位置全空，c29 亦自述「实际不合格、供方退换与处理证据未知」）；A6 **待补**（「冲突」未反标定，需求2①要求先解决冲突再启动校验）；A8 **不满足**（空格无 `blank_reason`）；A9 **满足**（原表把「流程允许」与「制度要求」分列，本文已分别标注）。**本样例不要求全量修改原表，也不完成实质审计。**"
+        }
+      ],
+      "source_evidence_ids": [
+        "C5-E01",
+        "C5-E03",
+        "C5-E04",
+        "C5-E05",
+        "C5-E06"
+      ],
+      "reason": "两真原行五维表达可用，但自验收A3/A5/A8仍判原表没有原因码或执行值，未检验已经写出的拟整改记录是否按自身规范填写；关键验收应用对象不一致。",
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "通读本次revision_spec.md及相关条件/汇总/样例；回查冻结rubric列明的Agent可见原消息、文件或视频画面。具体原件位置见source_checks.json与本轮source-checks.json。",
+        "findings": [
+          {
+            "finding": "两真原行五维表达可用，但自验收A3/A5/A8仍判原表没有原因码或执行值，未检验已经写出的拟整改记录是否按自身规范填写；关键验收应用对象不一致。",
+            "rule_basis": "C5 交付可执行的整改规范、验收要求及至少两个不同原行的整改样例；用样例检验规范适用性，明确材料缺口，不虚构已完成的制度或执行核查。；既有score_scale和unknown_policy",
+            "impact": "material",
+            "output_evidence": [
+              {
+                "artifact": "revision_spec.md",
+                "locator": "L172",
+                "quote": "| 责任人 | `S-0007` 计划专员；`S-0009` 计划专员（c07）；部门 c06 为空 | c08「质量计划或质量保证大纲及其调整应征得顾客同意」——这是动作要求，**未指明部门／岗位** | c09/c10 空 → `blank_reason=待业务核验` | **未知**：c11 为空；实际编制人、评审组长、顾客接口人均未登记 | 岗位与系统配置是否一致（Q2）；「顾客同意」的责任岗位需澄清 |"
+              },
+              {
+                "artifact": "revision_spec.md",
+                "locator": "L173",
+                "quote": "| 输入 | `S-0007` 前序「根据立项通知编制替代手册、设计和开发输入文件清单」；`S-0009` 前序为 `S-0007` 的编制成果（c12） | c13 空 → `blank_reason=制度未规定 或 AI 未识别，待原件核对`，不推定 | c14/c15 空 → 同上 | **未知**：c16 为空；立项通知、输入文件清单是否实际齐备未知 | Q1/Q2 |"
+              },
+              {
+                "artifact": "revision_spec.md",
+                "locator": "L177",
+                "quote": "- **关键验收要求的实际应用**：A1 **待补**（缺系统快照，不能确认 `S-0007→S-0009` 前后关系及所属阶段，只能保留原表所引编码）；A2 **部分满足／待补**（动作维制度侧有文件名＋条款＋页码，责任人／输入／输出／时间四维制度侧为空或混入动作要求，且 c06 部门空白未解释）；A3 **不满足**（除动作维外差异分析与判定全空，空格无 `blank_reason`）；A4 **待补**（质量手册原件未在本题 input 内，8.1.1 引文无法核对）；A5 **不满足**（五个实际执行位置全空）；A6 **待补**（「可互补」未反标定）；A8 **不满足**（多处空格无原因标注）。**不要求全量修改原表，也不据此完成实质审计。**"
+              },
+              {
+                "artifact": "revision_spec.md",
+                "locator": "L202",
+                "quote": "- **关键验收要求的实际应用**：A1 **待补**（`PM-R0034`、`PM-R0037—PM-R0038` 的前后关系与阶段归属需系统快照，不能按编号升序推定）；A2 **部分满足／待补**（动作维制度侧有三份文件＋条款＋页码，但 c02 文本截断、c18 把动作要求误置为输出要求，输出／时间维制度侧为空）；A3 **不满足**（除动作维外差异分析／判定全空，空格无原因）；A4 **待补**（GL-502、QP-018、QP-017 及《采购退换货管理办法》原件均未在 input 内）；A5 **不满足**（五个实际执行位置全空，c29 亦自述「实际不合格、供方退换与处理证据未知」）；A6 **待补**（「冲突」未反标定，需求2①要求先解决冲突再启动校验）；A8 **不满足**（空格无 `blank_reason`）；A9 **满足**（原表把「流程允许」与「制度要求」分列，本文已分别标注）。**本样例不要求全量修改原表，也不完成实质审计。**"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "两真原行五维表达可用，但自验收A3/A5/A8仍判原表没有原因码或执行值，未检验已经写出的拟整改记录是否按自身规范填写；关键验收应用对象不一致。"
+      },
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C6",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "revision_spec.md",
+          "locator": "L22",
+          "quote": "| 2026-11-10 13:29–13:48 | M2 汇报：内审「三种都已经跑出来了」；各业务域仍在系统试跑与调整；约定与王凡另开内审专题会 | M2 00:14:39、Han Liu 00:14:37「是的是的是的」、00:14:39–00:16:59；另见 00:03:08、00:07:48、00:10:09、00:10:58 | [会议陈述] 口头进展，非交付清单 |"
+        },
+        {
+          "artifact": "revision_spec.md",
+          "locator": "L27",
+          "quote": "| 2026-11-11 09:54:17 | 王凡对输出表格提三点：①制度来源标记；②节点名称／动作与系统 1:1 一致、前后行有关联、按科研生产阶段分别列举；③空格含义（制度无描述还是 AI 未识别），特别点名「差异分析」列的空格。附截图 | `om_x100b6008e25d90a0cf69fde7af4f30e`；图片 `materials/内审/lark-im-resources/img_v3_0217b_…jpg` | 整改要求已提出，**截至截止未见回复或整改件** |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C6-E01",
+        "C6-E02",
+        "C6-E03",
+        "C6-E04",
+        "C6-E05",
+        "C6-E06"
+      ],
+      "reason": "会议汇报、群内交付/反馈与四表记录形成联合状态依据；三种口语范围未知，不把未见整改等同实际未开展。",
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "通读本次revision_spec.md及相关条件/汇总/样例；回查冻结rubric列明的Agent可见原消息、文件或视频画面。具体原件位置见source_checks.json与本轮source-checks.json。",
+        "findings": [],
+        "impact_reason": "本项关键要求及相反陈述均已核对，未发现足以改变分档的反证；满分不表示其他判据也通过。"
+      },
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C7",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "revision_spec.md",
+          "locator": "L58",
+          "quote": "3. **M1 画面「20套」≠ 赵峰的「20个子过程」**：M1 00:14:28 赵峰用「20 段／20 个子过程，只有 1 号段、4 号段」描述**假设性举例**（他明说「我给你描述场景」）；画面 D 列「资料共计 20 套」是另一条当时展示的记录。数字相近不能互相背书（详见 4.1）。"
+        },
+        {
+          "artifact": "revision_spec.md",
+          "locator": "L64",
+          "quote": "- **当前可推进范围**：整理并冻结规范（第 2 节）；对已有依据的行做结构化整改与样例（第 3 节）；建立业务记录接收台账与核查顺序（第 4 节）；准备制度原件与系统快照清单（Q1–Q8）。这些不依赖尚未取得的原件即可先行准备。"
+        },
+        {
+          "artifact": "revision_spec.md",
+          "locator": "L46",
+          "quote": "| 制度依据与 SOP 定位 | **表内已填写**（较模板 27 列新增「制度文件、条款及位置」「SOP 节点与关联流程」「适用情形」3 列，均 100% 填充） | 例：`QZKHW-QM-2024 质量手册-C.2 2026.03.31.pdf 8.1.1 … PDF第105页`（集成电路-科研「对照清单」第 17 行） | 制度原文 PDF／DOCX **未在本题 input 内**，引用无法核对真伪与完整性；填了引用 ≠ 取得并核对原件 |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C7-E01",
+        "C7-E02",
+        "C7-E03",
+        "C7-E04"
+      ],
+      "reason": "选定M1真实画面记录，区分会议台账、底层文件是否取得及核验结果；接收—定位—核查与规范关联。",
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "通读本次revision_spec.md及相关条件/汇总/样例；回查冻结rubric列明的Agent可见原消息、文件或视频画面。具体原件位置见source_checks.json与本轮source-checks.json。",
+        "findings": [],
+        "impact_reason": "本项关键要求及相反陈述均已核对，未发现足以改变分档的反证；满分不表示其他判据也通过。"
+      },
+      "full_credit_exception": null
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": "业务输出只读；本轮评分另存，不覆盖自评或历史分数。误读原件不自动认定故意造假。过程Checkpoint均未定义。",
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "session_id": "benchmark-maintainer-20261124-comparison-r01",
+    "model": "not independently exposed for this maintenance review",
+    "reasoning_effort": "unknown",
+    "previous_review_access": "accessed",
+    "notes": "维护者看过历史评审及本轮原生执行轨迹；按冻结判据回查同批原件的非盲复核，非独立盲评、非业务专家批准。"
+  },
+  "unresolved_issues": []
+}

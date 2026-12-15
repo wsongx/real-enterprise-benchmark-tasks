@@ -1,0 +1,54 @@
+{
+  "format": "workbuddy-recorded-usage-1",
+  "scope": "supplied_session_file_not_task_attributed",
+  "usage_source": "native_session_jsonl",
+  "coverage": "recorded_completions_only_not_billing_verified",
+  "session_completion_verified": false,
+  "aggregation_valid_for_recorded_calls": true,
+  "session_ids": [
+    "19f06f48-48b9-477a-be92-4d8919f3f1b6"
+  ],
+  "event_counts": {
+    "session-meta": 4,
+    "message": 32,
+    "file-history-snapshot": 19,
+    "ai-title": 1,
+    "reasoning": 112,
+    "function_call": 182,
+    "function_call_result": 181,
+    "credit-usage": 1
+  },
+  "unique_recorded_usage_calls": 139,
+  "duplicate_usage_rows_not_added": 0,
+  "input_tokens": 18548135,
+  "output_tokens": 187396,
+  "models_reported_by_usage_calls": {
+    "hy4": 139
+  },
+  "recorded_tool_call_count": 182,
+  "reasoning_event_count": 112,
+  "reasoning_scope": "host_exposed_record_only_not_complete_internal_reasoning",
+  "first_event_timestamp_ms": 1795406101914,
+  "last_event_timestamp_ms": 1795410100744,
+  "observed_event_span_seconds": 3998.83,
+  "execution_seconds": null,
+  "time_scope_note": "Event span may include idle time, multiple tasks or evaluation; it is not execution time.",
+  "unkeyed_usage_lines": [],
+  "conflicting_usage_lines": [],
+  "alias_conflict_lines": [],
+  "malformed_json_lines": [],
+  "notes": [
+    "rawUsage, normalized usage and message.usage can mirror one completion; use one source.",
+    "Do not sum completion snapshots with cumulative trace or session totals.",
+    "Input/output totals do not add cache or reasoning token subcategories again.",
+    "Missing usage, failed requests and unrecorded helper calls may limit coverage.",
+    "No per-task attribution or semantic scoring is performed by this tool."
+  ],
+  "source": {
+    "path": "C:\\Users\\Admin\\.workbuddy\\projects\\d-project-benchmark测试-执行\\19f06f48-48b9-477a-be92-4d8919f3f1b6.jsonl",
+    "sha256": "05e26a6fbcd13d9b752cf960a2d20e3bf45973da26ba959f3419fb5f0622e8fa",
+    "bytes": 2619255,
+    "captured_at": "2026-11-23T05:01:41.669332+00:00",
+    "changed_during_read": false
+  }
+}

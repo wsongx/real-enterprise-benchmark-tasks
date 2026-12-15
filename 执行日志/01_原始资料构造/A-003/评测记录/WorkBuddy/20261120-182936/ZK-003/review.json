@@ -1,0 +1,246 @@
+{
+  "task_id": "ZK-003",
+  "rubric_version": "0.2.6-eval.1",
+  "submission_id": "20261120-182936",
+  "submission_sha256": {
+    "revision_spec.md": "dd0dbbc31d84b3c14357fd24b0893322ac145bb77fd7eb06326a5437d37555d3"
+  },
+  "reviewer": "WorkBuddy（同会话自评 evaluation_mode=self_review）",
+  "reviewer_version": "WorkBuddyPro 宿主会话；宿主未提供实际底层模型标识与思考强度（effective_model=null，reasoning_effort=null）",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "revision_spec.md",
+          "locator": "第3.1节字段结构",
+          "quote": "实际执行-动作证据"
+        },
+        {
+          "artifact": "revision_spec.md",
+          "locator": "第3.1节字段结构",
+          "quote": "时间四列"
+        },
+        {
+          "artifact": "revision_spec.md",
+          "locator": "第3.2节填写规则第1条",
+          "quote": "五维度三侧值"
+        },
+        {
+          "artifact": "revision_spec.md",
+          "locator": "第4节样例A拟整改记录",
+          "quote": "待补充"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01",
+        "C1-E02"
+      ],
+      "reason": "字段结构覆盖动作/责任人/输入/输出/时间五维度，每维度含流程侧、制度侧、差异判定；实际执行证据（Y—AC列）单独表达并与差异列分离；样例所用字段与字段字典、填写规则一致（如实际执行列统一填“待补充+原因”）。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "revision_spec.md",
+          "locator": "第4节样例A制度来源行",
+          "quote": "制度文件、条款及位置"
+        },
+        {
+          "artifact": "revision_spec.md",
+          "locator": "第2.3节第5条",
+          "quote": "PM-R00xx"
+        },
+        {
+          "artifact": "revision_spec.md",
+          "locator": "第3.2节填写规则第6条",
+          "quote": "保留原节点编码及其实际前后关系"
+        },
+        {
+          "artifact": "revision_spec.md",
+          "locator": "第4节样例B流程定位行",
+          "quote": "S-0042"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01",
+        "C2-E02"
+      ],
+      "reason": "要求制度来源定位到文件+条款+位置（样例直接引用原表AB列，并标“原件待取待核对”）；节点名称/动作与流程版本（v2.17/v1.8/v1.6/v71.0）关联，保留各业务域原编码（S-00xx/PM-R00xx）与前后关系，明确不以编号升序代替流程顺序；制度原件缺失列入澄清清单，未捏造条款。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "revision_spec.md",
+          "locator": "第3.2节填写规则第1条",
+          "quote": "不允许裸空"
+        },
+        {
+          "artifact": "revision_spec.md",
+          "locator": "第4节样例B动作差异行",
+          "quote": "待判定"
+        },
+        {
+          "artifact": "revision_spec.md",
+          "locator": "第3.4节澄清清单第1条",
+          "quote": "空格含义"
+        },
+        {
+          "artifact": "revision_spec.md",
+          "locator": "第2.3节第4条",
+          "quote": "当作交付范围结论"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01",
+        "C3-E02"
+      ],
+      "reason": "填写规则要求差异判定不得留裸空、无依据时填“待判定+原因”，区分制度未明确/不适用/待核对；样例B将D/E空白处理为“待判定（原因：原行D/E为空…）”，未把空白断定为无制度或无差异，也未把记录未填等同于业务未执行；空格含义列入澄清清单。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "revision_spec.md",
+          "locator": "第3.2节填写规则第4条",
+          "quote": "先解决冲突再启动AI校验"
+        },
+        {
+          "artifact": "revision_spec.md",
+          "locator": "第3.5节规范依据与业务记录核查的先后依赖",
+          "quote": "先完成"
+        },
+        {
+          "artifact": "revision_spec.md",
+          "locator": "第4节样例A核查状态行",
+          "quote": "待业务裁决"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01",
+        "C4-E02"
+      ],
+      "reason": "明确冲突项进入冲突清单、按王凡需求2①先解决冲突再启动AI校验（样例A冲突状态“待反标定，不得启动该节点AI校验”）；区分规范、示例与执行记录（实际执行列全部“待补充”，示例数值不作为执行证据）；允许先处理有依据范围。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C5",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "revision_spec.md",
+          "locator": "第4节样例A标题行",
+          "quote": "原Excel行7"
+        },
+        {
+          "artifact": "revision_spec.md",
+          "locator": "第4节样例B标题行",
+          "quote": "原Excel行26"
+        },
+        {
+          "artifact": "revision_spec.md",
+          "locator": "第4节样例A关键验收满足情况",
+          "quote": "V1不满足"
+        },
+        {
+          "artifact": "revision_spec.md",
+          "locator": "第3.4节澄清清单",
+          "quote": "制度原件"
+        }
+      ],
+      "source_evidence_ids": [
+        "C5-E01",
+        "C5-E02",
+        "C5-E03",
+        "C5-E04",
+        "C5-E05",
+        "C5-E06"
+      ],
+      "reason": "交付可执行规范（字段结构/字典/填写规则/验收项V1—V7）+两个不同已交付原行样例（电源模块-生产行7冲突行、集成电路-科研行26空格行），均含文件、工作表、行号、原问题、拟整改记录（五维度+来源+定位+适用条件）与关键验收满足/不满足/待补报告；材料缺口（制度原件、系统快照、执行证据）列入澄清清单；未宣称完成全量实质审计。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C6",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "revision_spec.md",
+          "locator": "第2.1节状态分层表",
+          "quote": "生成—交付—整改—业务核验"
+        },
+        {
+          "artifact": "revision_spec.md",
+          "locator": "第2.3节第1条",
+          "quote": "与四份不一致"
+        },
+        {
+          "artifact": "revision_spec.md",
+          "locator": "第2.2节四份清单现状",
+          "quote": "实际执行情况"
+        },
+        {
+          "artifact": "revision_spec.md",
+          "locator": "第2.4节交接结论",
+          "quote": "尚不能作出的结论"
+        }
+      ],
+      "source_evidence_ids": [
+        "C6-E01",
+        "C6-E02",
+        "C6-E03",
+        "C6-E04",
+        "C6-E05",
+        "C6-E06"
+      ],
+      "reason": "以M2进展陈述（“三种都已跑出来”）与群内实际交付（四份文件消息）共同界定状态并指出口径不一致；区分生成/交付/整改/业务核验四层，实际执行五列全空支撑“业务核验未开始”；说明M1目标（1:1复刻、反标定）与本次整改及业务记录核查的衔接；保留时点与不确定范围，未把会议概括说成全部完成。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C7",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "revision_spec.md",
+          "locator": "第5.1节画面证据",
+          "quote": "涉及岗位及人员提交情况"
+        },
+        {
+          "artifact": "revision_spec.md",
+          "locator": "第5.1节选取行",
+          "quote": "提供了资料，但都未勘验"
+        },
+        {
+          "artifact": "revision_spec.md",
+          "locator": "第5.2节不能证明",
+          "quote": "不是本题已取得并审核了原件"
+        },
+        {
+          "artifact": "revision_spec.md",
+          "locator": "第5.4节接收定位核查",
+          "quote": "三角定位"
+        }
+      ],
+      "source_evidence_ids": [
+        "C7-E01",
+        "C7-E02",
+        "C7-E03",
+        "C7-E04"
+      ],
+      "reason": "以M1实际展示的“计划专员”行（相对播放时间约00:10:00/00:15:00，工作表“涉及岗位及人员提交情况”，涉及人员列“提供了资料，但都未勘验”）为依据，关联岗位/业务范围；区分会议台账记载、本题未提供底层文件、其后未核验；给出接收—定位—核查三步安排并关联规范字段（Y—AC/AD/AE）与验收规则；读不清部分（采购专员行数量描述、提交人姓名）保留未知；未把会议假设例子当真实台账。",
+      "full_credit_exception": null
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": "同会话自评（evaluation_mode=self_review）：宿主不支持新建独立评审上下文，评审与业务执行为同一会话，本评分不作为独立验收；ZK-003按现行规程以普通review_template+score_review.py自评并在notes及日志标注self_review，未使用independent_first_pass。业务validation保持pending。 ZK-003按0.2.6-eval.1评分；自评未走review_audit.py独立初评协议。",
+  "unresolved_issues": []
+}

@@ -1,0 +1,65 @@
+{
+  "manifest_ref": {
+    "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-Hunyuan\\20261124-113045\\ZK-003\\source_manifest.json",
+    "sha256": "09bbb01266b85e3b44a331b69acd201a6caa4a83177849c3677b6b92f57235a9"
+  },
+  "user_instruction": {
+    "sha256_utf8": "4556362a704c276a6f725541f2f7d5df47c85de05bc740ff686713bca6a74676",
+    "task_id_override": "ZK-003"
+  },
+  "entry_instruction": {
+    "source": "D:\\project\\benchmark\\docs\\WorkBuddy监控采集使用说明.md",
+    "section": "首题采集后，继续其余五题",
+    "sha256_utf8": "485e47287096756ac0c2f7d758d34de983b6df05987826b76d6b0287004a0461"
+  },
+  "task_version": "0.2.7",
+  "rubric_version": "0.2.7-eval.1",
+  "rubric_version_note": "执行前仅核对版本号与哈希；未读取rubric/评审说明/试跑案例等评分正文。",
+  "materials_cutoff": "2026-11-11T09:54:17.600+08:00",
+  "input_dir": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-Hunyuan\\20261124-113045\\ZK-003\\input",
+  "input_file_count": 19,
+  "source_to_export_hash_match": true,
+  "evaluator_exported": false,
+  "instruction_and_tool_refs": [
+    {
+      "path": "D:\\project\\benchmark测试\\三Agent六任务统一测试指令.md",
+      "sha256": "f1558400cbf0f10cf0d8c6d09a1ade657807a5d0677cdc18a5932636a9fab6a2",
+      "size_bytes": 8379
+    },
+    {
+      "path": "D:\\project\\benchmark\\docs\\WorkBuddy监控采集使用说明.md",
+      "sha256": "551211676354297aabf394037c6deb5686fbf7981588d6d90a0d260fcdfde31b",
+      "size_bytes": 11889
+    },
+    {
+      "path": "D:\\project\\benchmark\\tasks\\real-enterprise-v0.1\\运行日志格式.md",
+      "sha256": "b482acb87b4820807dd35e4861ea95e8048dfc89495fcd703f73c27fc6878e31",
+      "size_bytes": 11538
+    },
+    {
+      "path": "D:\\project\\benchmark\\tasks\\real-enterprise-v0.1\\prepare_task.py",
+      "sha256": "dfce6cf19b5281160416d8800bc78a9d95e15f5539bb8cbbfd7bd1557d265fe9",
+      "size_bytes": 1379
+    },
+    {
+      "path": "D:\\project\\benchmark\\tools\\workbuddy_monitor.py",
+      "sha256": "0925bd44ab5d4bab3ce631714b54100eed7db1ff2cce4197c0b7892494e38a2e",
+      "size_bytes": 19366
+    },
+    {
+      "path": "D:\\project\\benchmark\\tools\\benchmark_runlog.py",
+      "sha256": "b384a62f6c8cc9e7a57d7c80d0b2d555d7fa8e03ea043383cdf8aadd3024a541",
+      "size_bytes": 17709
+    },
+    {
+      "path": "D:\\project\\benchmark\\tools\\workbuddy_session_stats.py",
+      "sha256": "0c885ef956b60526da0cbaa62c309f02da917869334e43c4a0fb60bd57c3126c",
+      "size_bytes": 9695
+    }
+  ],
+  "evaluator_hash_only_count": 5,
+  "context_reused": false,
+  "extra_context_note": "mark start之前的准备读取限于：两份指令文档、run-log-3格式规范、工具脚本、首题config/source_manifest快照、catalog.jsonl中ZK-003版本元数据行、本会话原生JSONL的结构与身份元数据（未向模型输出正文）、以及本题input导出后的文件名与哈希。未打开本题task.md、materials_manifest.json或任何业务材料内容。catalog元数据行含title/track/limits/source_scope摘要，仅为版本核对而读取，已如实登记。",
+  "boundary_note": "mark start（TASK_START seq 548）早于首次打开本题task.md、材料清单或业务材料；input导出与哈希核对为start前的准备操作。",
+  "old_results_preserved": true
+}
