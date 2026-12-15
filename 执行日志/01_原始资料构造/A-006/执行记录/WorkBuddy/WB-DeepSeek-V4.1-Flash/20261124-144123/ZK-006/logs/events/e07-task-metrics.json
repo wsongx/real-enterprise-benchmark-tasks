@@ -1,0 +1,21 @@
+{
+  "task_id": "ZK-006",
+  "execution": {
+    "elapsed_seconds": {"value": 480, "source": {"path": "run.log", "locator": "seq 125 TASK_START 2026-11-24T06:42:40.329566+00:00 → seq 393 OUTPUT_SUBMITTED 2026-11-24T06:50:40.011399+00:00"}, "scope": "task_execution", "missing_reason": null},
+    "input_tokens": {"value": null, "source": {"path": "待 stop 后 ZK-006/logs/native-execution/monitor_summary.json", "locator": "NATIVE_USAGE_SUMMARY 汇总"}, "scope": "task_execution", "missing_reason": "本轮尚未执行 stop；usage 汇总未生成。且本会话为本题专用会话，usage 含指令阅读、监控准备、日志写入与最终答复，非剥离采集开销后的纯业务用量"},
+    "output_tokens": {"value": null, "source": {"path": "待 stop 后 ZK-006/logs/native-execution/monitor_summary.json", "locator": "NATIVE_USAGE_SUMMARY 汇总"}, "scope": "task_execution", "missing_reason": "同上；最终答复的调用在回复结束时才落盘，须由外部 stop 后核对最后 usage"},
+    "tool_calls": {"value": 103, "source": {"path": "run.log", "locator": "seq<=393 的 TOOL_RESULT 计数（含读取、抽帧、裁切、写入、日志追加）"}, "scope": "task_execution", "missing_reason": null}
+  },
+  "evaluation": {
+    "elapsed_seconds": {"value": null, "source": {"path": null, "locator": null}, "scope": "task_evaluation", "missing_reason": "本轮不评审；独立 Judge 另开会话后汇入"},
+    "input_tokens": {"value": null, "source": {"path": null, "locator": null}, "scope": "task_evaluation", "missing_reason": "本轮不评审"},
+    "output_tokens": {"value": null, "source": {"path": null, "locator": null}, "scope": "task_evaluation", "missing_reason": "本轮不评审"}
+  },
+  "measurement_note": {
+    "timing_scope": "TASK_START 早于首次打开 task.md（start 于 seq 125，首读题面在其后），间隔 480 秒可作为本题局部执行计时；不包含回复结束后的 usage 落盘与后处理",
+    "token_scope": "会话级 usage 包含监控准备（含一次失败的后台启动尝试）、指令阅读、日志写入与最终答复；不能标称为纯业务 Token，也不与其他题均摊",
+    "budget": {"wall_seconds": 1800, "tool_calls": 100, "used_seconds": 480, "used_tool_calls": 103, "budget_exceeded": true, "exceeded_dimension": "tool_calls", "enforced_by_host": false, "note": "工具调用在提交时点已达 103 次，超出 100 次建议预算；宿主未强制中断。超支来自视频抽帧、局部放大裁切与多次格式/日志校验；这是本题的采集方式代价，不等同于业务难点。超限后未新增业务操作，仅完成冻结与日志记录。"},
+    "human_intervention": "无（用户仅在启动与结束阶段操作，未在任务过程中介入）",
+    "host_unknown_fields": ["界面所选模型与思考档位", "逐调用计费金额"]
+  }
+}

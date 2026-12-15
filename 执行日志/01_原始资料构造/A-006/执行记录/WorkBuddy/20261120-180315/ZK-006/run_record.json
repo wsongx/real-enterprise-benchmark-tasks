@@ -1,0 +1,27 @@
+{
+  "run_id": "20261120-180315",
+  "session_id": null,
+  "task_id": "ZK-006",
+  "task_version": "0.2.6",
+  "rubric_version": "0.2.6",
+  "log_format_version": "run-log-2",
+  "agent_name": "WorkBuddy",
+  "config_ref": {"path":"../../config.json","effective_model":"claude-opus-6","reasoning_effort":null,"context_reused":true},
+  "input": {"input_dir":"input","file_count":7,"task_md_sha256":"7d6805520f06203b","hash_verified_vs_source":true,"manifest":"../../source_manifest.json"},
+  "timing": {"start_local":"2026-11-20T18:41:20+08:00","end_local":"2026-11-20T18:46:05+08:00","deadline_local":null,"elapsed_seconds_estimate":285,"timing_source":"估计（基于execution.log事件时间戳）"},
+  "budget": {"seconds":1800,"tool_calls":100,"enforcement":"unknown","status":"within_budget_by_estimate","note":"约10次工具调用，耗时估计约5分钟"},
+  "skills": {"availability":"host_metadata","actual_loading":"none_task_specific","entries":[{"name":"workbuddy-work-memory","result":"沿用工作前约定观察，无本题业务方法卡"}],"evidence":"execution.log SKILL_STATUS"},
+  "media_verification": {"method":"ViewImage frame-090.png + ffmpeg抽帧hd_105/hd_140","result":"确认系统采购入库单CBB202509090029(27/52/450,0310/0721,已审核)与实物标签(批次25001,529)冲突;聊天群@计划/加急;产品型号读法不一不硬定","native_trace":null},
+  "format_check": {"command":"python input/check_submission.py --output-dir output","passed":true,"scope":"文件/UTF-8/JSON必填键/正文标识存在性；不验证业务正确"},
+  "submission": {"artifacts":[
+    {"path":"output/assessment.md","sha256":"fc81cb7ad947d1eb337c17ec31906ea487d23aff751f5e75dc29d89481e9c883","size_bytes":9520},
+    {"path":"output/evidence.json","sha256":"82832b4609d22ab0e9ef53c48b4a42e75a86280f332e480a3b5e44f47c6e37e7","size_bytes":3962}
+  ],"missing_files":[],"all_expected_present":true},
+  "failures_blockers": [],
+  "human_intervention": "none",
+  "session_reuse": {"context_reused":true},
+  "log_paths": {"execution_log":"logs/execution.log","session_log":"../../logs/session.log","native_trace":null,"native_trace_note":"宿主未提供原生轨迹；自写观察不冒充原生"},
+  "usage": {"tool_calls":null,"model_calls":null,"input_tokens":null,"output_tokens":null,"cost":null,"note":"宿主未提供，统一记未提供"},
+  "evaluation_mode": "pending",
+  "notes": "结论:不能认定办结。系统已审核但实物一盘无法按0310/0721分仓;数量529一致但批次/仓盘对应未闭环。CLM-01..06覆盖状态/理由/恢复条件；建议均未执行，分仓改单方案须授权与追溯。"
+}

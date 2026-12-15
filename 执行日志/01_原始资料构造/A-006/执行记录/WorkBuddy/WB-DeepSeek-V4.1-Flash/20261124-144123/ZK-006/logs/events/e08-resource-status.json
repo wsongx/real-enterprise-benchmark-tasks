@@ -1,0 +1,10 @@
+{
+  "task_id": "ZK-006",
+  "provided_resources": [
+    {"path": "ZK-006/input/evidence.template.json", "sha256": "a9cf1e5948d1302bdcfb2a077265e5d1b1ad8acdaeff7c4b52d80c6def84514b", "type": "空白格式模板", "read": false, "note": "未打开；按 task.md 说明的五个必填键直接生成产物，等价性由 check_submission.py 验证"},
+    {"path": "ZK-006/input/check_submission.py", "sha256": "cccf9b173e317da126944474d38f636c6fd370c3eeec3caadf13fe3b392e977a", "type": "格式自检脚本", "executed": true, "result": "passed=true, errors=[]"}
+  ],
+  "not_provided": ["本题未提供评审规程、评分细则或操作手册；按用户要求不读取任何 rubric/评分材料"],
+  "resource_status": "no_evaluator_rubric_in_execution_context",
+  "observability": "template 未读取属实际选择（信息已在 task.md 描述键名）；不读取 rubric 属本轮硬性边界，非不可观测"
+}

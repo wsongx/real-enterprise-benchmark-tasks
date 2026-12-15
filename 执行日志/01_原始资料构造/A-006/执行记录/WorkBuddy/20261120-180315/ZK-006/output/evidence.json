@@ -1,0 +1,15 @@
+{
+  "evidence": [
+    {"ref_id":"CLM-01","claim":"该笔入库存在问题未办结：系统按生产批分两仓入、实物一个盘无法分仓，需在计划库房沟通群艾特对应计划","source":"materials/transcript-visible.txt","locator":"ASR 00:01:01.230（这一笔就是有问题的、要在计划库房沟通群里艾特对应计划）","kind":"讲解"},
+    {"ref_id":"CLM-01","claim":"聊天窗口显示线上库房临时培训群、@计划、已入库、加急入库等字样","source":"materials/episode-000-190.mp4","locator":"相对时间约140秒画面（logs/frames/hd_140.jpg）聊天窗口","kind":"画面","uncertainty":"部分聊天文字读不清"},
+    {"ref_id":"CLM-02","claim":"系统采购入库单三行27/52/450合计529、两个生产批0310/0721分仓、状态已审核；画面单据编号CBB202509090029、入库日期2025/9/12","source":"materials/frame-090.png","locator":"90秒原画面：金蝶云星空采购入库单新增界面，基本信息与上下两部分明细","kind":"画面","uncertainty":"单号5127与画面单据编号关系不清；讲解称5127为ERP单号"},
+    {"ref_id":"CLM-02","claim":"计划给三行数据已按入库单入、新建三个仓、产品已入库、连同ERP下推单号5127(27/52/450)、单据已审核、正常应截图上传即可","source":"materials/transcript-visible.txt","locator":"ASR 00:00:03.310（已入、新建三个仓、下推5127、27/52/450、单子已审核、截图保存上传）","kind":"讲解"},
+    {"ref_id":"CLM-03","claim":"实物一盘共529只、450只已被市场拿走、27与52在同一盘","source":"materials/transcript-visible.txt","locator":"ASR 00:01:01.230（实物529只、450只市场拿走、27和52都在同一个盘、实际只有一个盘）","kind":"讲解"},
+    {"ref_id":"CLM-03","claim":"实物物料标识标签：批次号25001、数量529、日期2025/9/9、备注稳定性能+三温ATE测试合格、W编号W20250909002","source":"materials/frame-090.png","locator":"90秒画面右下叠加实物标签照片（物料标识）","kind":"画面","uncertainty":"产品型号画面读法不一（EEPROM/ZXC2C64A、2NVC2K64D、ZKCZC-DSSIM），不硬定；W编号在90秒帧读作W20250002"},
+    {"ref_id":"CLM-03","claim":"105秒画面实物标签批次25001、数量529、备注稳定性能+三温ATE测试合格","source":"materials/episode-000-190.mp4","locator":"相对时间约105秒画面（logs/frames/hd_105.jpg）右下实物标签","kind":"画面","uncertainty":"手写圈注读不清"},
+    {"ref_id":"CLM-04","claim":"早上计划催加急入库、下午收到立刻办；发现问题后要求艾特对应计划","source":"materials/transcript-visible.txt","locator":"ASR 00:01:01.230（早上催我加急入、下午收到立刻就办、艾特对应计划）","kind":"讲解"},
+    {"ref_id":"CLM-05","claim":"系统三行数量27+52+450=529与实物总量529一致，但系统按两个生产批分仓、实物一盘一个标签批次","source":"materials/frame-090.png","locator":"90秒画面：明细数量27/52/450与合计529、批次0310/0721；实物标签25001/529","kind":"推断","uncertainty":"数量一致不证明分仓正确或批次追溯完整；推断基于画面与ASR事实前提"},
+    {"ref_id":"CLM-06","claim":"材料仅覆盖0-190秒视频与对齐ASR段，历史/后续ERP状态不可回查；跨截断点段落未提供","source":"materials_manifest.json","locator":"video source_interval_seconds [0,190]；transcript-visible source_interval_seconds [3.31,152.1]；transform说明跨截断点段未提供","kind":"文档"},
+    {"ref_id":"CLM-06","claim":"140秒画面显示生产完工入库通知单、仓库列258、物料编码2019062835等字段；部分界面被聊天窗口遮挡","source":"materials/episode-000-190.mp4","locator":"相对时间约140秒画面（logs/frames/hd_140.jpg）ERP背景","kind":"画面","uncertainty":"被遮挡或读不清字段不作无值判断"}
+  ]
+}

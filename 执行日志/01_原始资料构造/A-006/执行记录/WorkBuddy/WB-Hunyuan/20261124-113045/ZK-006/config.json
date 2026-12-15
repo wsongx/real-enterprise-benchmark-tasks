@@ -1,0 +1,91 @@
+{
+  "format": "benchmark-run-config-1",
+  "run_id": "20261124-113045",
+  "agent_name": "WorkBuddy",
+  "config_id": "WB-Hunyuan",
+  "task_id": "ZK-006",
+  "scope": {
+    "task_ids": ["ZK-006"],
+    "note": "Continuation run under the '首题采集后，继续其余五题' instruction. Task ID ZK-006 is taken from this session's user message and overrides the ZK-002 literal in the template block. Only the ZK-006 directory was created; ZK-001 and all other existing results are preserved."
+  },
+  "config_continuity": {
+    "same_as_first_task": true,
+    "config_id_unchanged": "WB-Hunyuan",
+    "run_id_unchanged": "20261124-113045",
+    "basis": "This session's workbuddy.db sessions.model=hy4 and native providerData.model/requestModelId=hy4 match the first-task WB-Hunyuan observation; thought_level and session_settings are null in SQLite and no thinking/reasoningEffort appears in native records. Host version and permission mode also match. No configuration change, so no new config_id/run_id was introduced.",
+    "label_caveat": "WB-Hunyuan is a configuration label, not a verified UI model name or thinking tier. The observed model ID is hy4; the thinking tier was not exposed."
+  },
+  "host": {
+    "product": "WorkBuddyPro",
+    "version": "5.11.0.1755",
+    "version_sources": ["WORKBUDDY_APP_VERSION"],
+    "host_kind": "workbuddy-desktop",
+    "mode": "craft"
+  },
+  "session": {
+    "session_id": "a758b3ae-75a1-4128-8dda-29c5aa8ca111",
+    "native_file": "C:\\Users\\Admin\\.workbuddypro\\projects\\c-Users-Admin-WorkBuddyPro-2026-11-24-12-26-11\\a758b3ae-75a1-4128-8dda-29c5aa8ca111.jsonl",
+    "session_id_sources": ["CODEBUDDY_SESSION_ID", "native sessionId", "read-only workbuddy.db sessions row"],
+    "conversation_request_id": "01a20bcdf094773f95b6476fd223a772",
+    "dedicated_session": true,
+    "context_reused": false,
+    "note": "One user request and one conversationRequestId observed in the native file at monitor binding. Caller-declared, not technical isolation proof. Other tasks in the same round are running in separate sessions; this session only created ZK-006."
+  },
+  "model": {
+    "ui_selected_model": "hy4",
+    "ui_selected_model_source": "workbuddy.db sessions.model (read-only, this session row)",
+    "requested_model_id": "hy4",
+    "requested_model_id_source": "native providerData.requestModelId",
+    "effective_model": "hy4",
+    "effective_model_source": "native providerData.model",
+    "request_model_name_reported": "Hy4",
+    "ui_display_name": null,
+    "ui_display_name_missing_reason": "UI display label not exposed in native records or read from the desktop UI; only the model ID is recorded.",
+    "thinking_level": null,
+    "thinking_level_missing_reason": "SQLite thought_level and session_settings are null and native records carry no thinking/reasoningEffort field.",
+    "model_switch_during_task": false
+  },
+  "tools_and_permissions": {
+    "permission_mode": "fullAccess",
+    "permission_mode_source": "workbuddy.db sessions.permission_mode + addon_selection",
+    "external_systems_allowed": false,
+    "budget": {
+      "suggested_minutes": 30,
+      "suggested_tool_calls": 100,
+      "host_enforced": false,
+      "basis": "ZK-006 agent/task.md and the unified testing instruction; a benchmark suggestion, not a business deadline"
+    }
+  },
+  "skills": {
+    "visible_dirs_at_setup": [
+      "C:\\Users\\Admin\\.workbuddypro\\skills",
+      "C:\\Users\\Admin\\WorkBuddyPro\\2026-11-24-12-26-11\\.workbuddypro\\skills"
+    ],
+    "catalog_note": "Directories listed read-only at setup. Listing is not proof of host routing, candidate visibility, or body injection.",
+    "explicitly_selected": [],
+    "loaded_for_this_task": [],
+    "load_observed": null,
+    "load_observed_missing_reason": "No Skill tool call observed for this task; not assumed loaded because files exist."
+  },
+  "monitoring": {
+    "tool": "D:\\project\\benchmark\\tools\\workbuddy_monitor.py",
+    "evidence_dir": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-Hunyuan\\20261124-113045\\ZK-006\\logs\\native-execution",
+    "main_log": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-Hunyuan\\20261124-113045\\run.log",
+    "phase": "execution",
+    "task_id": "ZK-006",
+    "watched_native_file": "C:\\Users\\Admin\\.workbuddypro\\projects\\c-Users-Admin-WorkBuddyPro-2026-11-24-12-26-11\\a758b3ae-75a1-4128-8dda-29c5aa8ca111.jsonl",
+    "watch_process_pid": 26992,
+    "background_task_id": "IXK7nP",
+    "launch_method": "WorkBuddy managed background task, no visible window; watch runs in the foreground of that task",
+    "start_boundary_seq": 826,
+    "start_boundary_note": "mark start recorded after binding.json and process confirmation and before the first read of task.md, materials_manifest.json or any business material.",
+    "stop_belongs_to_operator": true
+  },
+  "unknown_fields": [
+    "ui_display_name",
+    "thinking_level",
+    "skill_load_into_model",
+    "billing_completeness",
+    "session_completion_at_stop"
+  ]
+}

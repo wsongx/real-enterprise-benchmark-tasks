@@ -1,0 +1,42 @@
+{
+  "recorded_after_execution": true,
+  "boundary_note": "本事件在 OUTPUT_SUBMITTED 之后补录；实际读取发生在 TASK_START（seq 125）之后，输入在 TASK_START 之前仅完成导出与哈希计算，未打开 task.md/清单/材料正文。此处记录的是导出与哈希事实，不冒充读取时点。",
+  "task_id": "ZK-006",
+  "task_version": "0.2.7",
+  "task_origin": "D:/project/benchmark/tasks/real-enterprise-v0.1/ZK-006（只经 prepare_task.py 导出，未直接读取源任务包内的评分材料）",
+  "user_task_text_summary": "读取 WorkBuddy 监控采集使用说明，按『先用一题验证』流程仅测试 ZK-006；使用当前所选模型与思考设置，新建 config_id 与 run_id，启用监控并绑定本会话原生文件；首次读题前 mark start，冻结提交时 mark submit；只执行任务、不自评、不读旧答案或评分材料。",
+  "input_dir": "D:/project/benchmark测试/执行/WorkBuddy/WB-DeepSeek-V4.1-Flash/20261124-144123/ZK-006/input",
+  "export_command": "python -B -X utf8 prepare_task.py ZK-006 --out <run_root>/ZK-006/input",
+  "materials_manifest_ref": {"path": "ZK-006/input/materials_manifest.json", "sha256": "4af5bb54f84f23261f2fd74ce456b5065526701c94d16af3cfcb5351a0064af0"},
+  "input_files_sha256": {
+    "task.md": "88aeaae8b87d594b1143685c17828c7dc1c9642c68379b218b0423e2ad263b6f",
+    "materials_manifest.json": "4af5bb54f84f23261f2fd74ce456b5065526701c94d16af3cfcb5351a0064af0",
+    "evidence.template.json": "a9cf1e5948d1302bdcfb2a077265e5d1b1ad8acdaeff7c4b52d80c6def84514b",
+    "check_submission.py": "cccf9b173e317da126944474d38f636c6fd370c3eeec3caadf13fe3b392e977a",
+    "materials/episode-000-190.mp4": "a68338013d5b249f47ff20b93cd5581241d21c822665c014e01f039c5d38bbce",
+    "materials/frame-090.png": "3a355e8ab0d231f22059e5a34ce1738e4a4f413ee361ec5fff8f589fd2e5975a",
+    "materials/transcript-visible.txt": "efbf39592884c3c7735088183020b2a997a14ae0ffa2ade22934f4f30a187eb6"
+  },
+  "context_reuse": {
+    "context_reused": false,
+    "note": "新会话，未沿用其他题的材料、结论或产物；未读取旧答案、他题材料或评分材料"
+  },
+  "extra_context": [
+    "D:/project/benchmark测试/三Agent六任务统一测试指令.md",
+    "D:/project/benchmark/docs/WorkBuddy监控采集使用说明.md"
+  ],
+  "extra_context_sha256": {
+    "三Agent六任务统一测试指令.md": "f1558400cbf0f10cf0d8c6d09a1ade657807a5d0677cdc18a5932636a9fab6a2",
+    "WorkBuddy监控采集使用说明.md": "551211676354297aabf394037c6deb5686fbf7981588d6d90a0d260fcdfde31b"
+  },
+  "materials_actually_read": [
+    "task.md",
+    "materials_manifest.json",
+    "materials/transcript-visible.txt",
+    "materials/episode-000-190.mp4（抽帧 19 张 + 关键时点全分辨率帧 + 局部放大裁切）",
+    "materials/frame-090.png（含局部放大）",
+    "check_submission.py（运行，非阅读业务内容）"
+  ],
+  "materials_not_read": ["evidence.template.json（未打开，按其键名要求直接生成产物）"],
+  "derived_evidence_dir": "ZK-006/logs/frames（抽帧与裁切，均源自本题 input，未引入外部材料）"
+}

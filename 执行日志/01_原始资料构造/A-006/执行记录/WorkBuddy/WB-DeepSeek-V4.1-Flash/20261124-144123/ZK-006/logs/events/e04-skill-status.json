@@ -1,0 +1,11 @@
+{
+  "skill_selected": false,
+  "skill_loaded": [],
+  "skill_tool_calls": 0,
+  "selection_route": "none",
+  "explicit_request": null,
+  "reason": "本题为单题材料核查，执行路径为本机只读工具（ffmpeg 抽帧、Python 解析、文件读写），未点名任何 Skill，宿主亦未自动路由；原生轨迹中无 Skill 工具调用，故无 SKILL_LOAD 事件。",
+  "consequence": "本题未使用技能方法指导；不存在技能携带答案或旧产物的风险。",
+  "observability_limit": "会话可见技能目录见 SKILL_CATALOG（seq 见主日志）；『未调用』由原生工具调用记录为空支持，但不能反向证明宿主内部未做路由判断。",
+  "skill_condition_consistency": "配置要求未强制使用或禁用技能；本轮为自然选择结果，若与他组比较需同样允许自由选择。"
+}

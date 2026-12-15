@@ -1,0 +1,23 @@
+{
+  "task_id": "ZK-006",
+  "submitted_files": [
+    {"path": "ZK-006/output/assessment.md", "sha256": "925d166da63c0ad5b9f9983dcdfa11993aa3cb5eb6086227c8e023bd2081cbdc", "bytes": 14370},
+    {"path": "ZK-006/output/evidence.json", "sha256": "5c21acb9614ff41abd2dbf99e9959b1dc90bfdf5e7b6748c2ee61781a6ea2f3b", "bytes": 9708}
+  ],
+  "frozen_at_local": "2026-11-24T14:50:34+08:00",
+  "frozen_at_seq": 393,
+  "format_check": {
+    "command": "python -B -X utf8 input/check_submission.py --output-dir output",
+    "passed": true,
+    "errors": [],
+    "scope": "文件、UTF-8、JSON 顶层对象、五个必填键、正文标识存在性；不验证语义、来源支持或业务完成"
+  },
+  "not_completed": [],
+  "incomplete_items_note": "产物按 task.md 要求交付两件；未提交澄清清单之外的文件，未执行任何 ERP 写入（本题不要求）",
+  "main_conclusion": "不能认定该笔入库事项办结：账务侧已审核入账（529 只分三行、半成品库三仓位 3246/3247/3248），实物为一条编带单标签（批次号 25001、529 只），按供应商批号拆出的三个仓位在实物上无法分别定位，任务完成比 0%、成果附件未上传，计划方截至 190 秒未答复拆分口径。",
+  "self_review": "none（按用户要求本轮不自评）",
+  "checkpoint_status": "not_defined",
+  "checkpoint_scores": [],
+  "business_validation": "pending",
+  "output_hash_after_submit": "见 submitted_files；评审前后应再次比对"
+}
