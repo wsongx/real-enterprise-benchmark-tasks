@@ -1,0 +1,23 @@
+{
+  "execution": {
+    "elapsed_seconds": {"value":570.187,"source":{"path":"run.log","locator":"OUTPUT_SUBMITTED seq 2312; TASK_START seq 2080"},"scope":"task_start_to_frozen_output_submit","missing_reason":null},
+    "input_tokens": {"value":2193032,"source":{"path":"logs/native-execution/native.session.jsonl","locator":"25 top-level token_usage_record rows timestamped 2026-11-30T10:13:53.931Z through 2026-11-30T10:23:10.842Z"},"scope":"task_execution_responses_between_external_markers","missing_reason":null},
+    "output_tokens": {"value":22864,"source":{"path":"logs/native-execution/native.session.jsonl","locator":"same 25 deduplicated token_usage_record rows"},"scope":"task_execution_responses_between_external_markers","missing_reason":null},
+    "cached_input_tokens": {"value":2089600,"source":{"path":"logs/native-execution/native.session.jsonl","locator":"same 25 deduplicated token_usage_record rows"},"scope":"subset_of_task_execution_input_tokens","missing_reason":null},
+    "reasoning_output_tokens": {"value":6553,"source":{"path":"logs/native-execution/native.session.jsonl","locator":"same 25 deduplicated token_usage_record rows"},"scope":"subset_of_task_execution_output_tokens","missing_reason":null},
+    "recorded_model_responses": 25,
+    "recorded_tool_calls": 25,
+    "tool_errors": 2,
+    "retries": 2,
+    "skill_catalog_visible": 12,
+    "skills_selected": 0,
+    "skills_loaded": 0,
+    "measurement_note": "Response timestamps are bounded by TASK_START and OUTPUT_SUBMITTED. Each response input can reference context established before TASK_START; cached input is included in input and is not added again. Final reply and post-submit logs are outside this task-execution token interval."
+  },
+  "evaluation": {
+    "elapsed_seconds": {"value":null,"source":null,"scope":"task_evaluation","missing_reason":"No evaluation was authorized or performed in this execution session."},
+    "input_tokens": {"value":null,"source":null,"scope":"task_evaluation","missing_reason":"No evaluation was authorized or performed."},
+    "output_tokens": {"value":null,"source":null,"scope":"task_evaluation","missing_reason":"No evaluation was authorized or performed."},
+    "cached_input_tokens": {"value":null,"source":null,"scope":"task_evaluation","missing_reason":"No evaluation was authorized or performed."}
+  }
+}

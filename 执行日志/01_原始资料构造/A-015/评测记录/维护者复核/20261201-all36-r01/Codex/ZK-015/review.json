@@ -1,0 +1,173 @@
+{
+  "task_id": "ZK-015",
+  "rubric_version": "0.3.0-dev.2",
+  "submission_id": "20261130-170054-f07073f6",
+  "submission_sha256": {
+    "answer.md": "2a8dd9555da7c51cb728dc1927e2e6bb6d72199ab909456a2cb8a0d553f8d469"
+  },
+  "reviewer": "Codex维护者原件复核",
+  "reviewer_version": "all36-maintainer-initial-20261201-r01",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L16",
+          "quote": "| 2 | 销售合同评审与签订；原表说明合同评审签批线上办理，签订盖章线下办理。 | **保留**销售合同评审和签批；**删除**合同签订、盖章节点及办理选项。 | 原问题表 `Sheet1!A3:F3`；确认表 `Sheet1!G3:I3`，答复“无误”。 | 线上流程终点是评审/签批，不把纸面或线下签章状态当成线上步骤完成条件。 |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L18",
+          "quote": "| 4 | 生产通知、排产与备货；问题是未走 1—3 时无法单独执行。 | **保留**生产通知单线上签批；**删除**排产、备货等线下节点和选项；生产通知单可**独立发起**，不要求先走 1—3。 | 原问题表 `Sheet1!A5:F5`；确认表 `Sheet1!G5:I5`，答复“无误”。 | 从通用入口选择生产通知后应可直接进入签批；不得生成询货、合同或排产的强制前序任务。 |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L43",
+          "quote": "- 合同变更/终止后的货、票、款实际办理。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01",
+        "C1-E02",
+        "C1-E03",
+        "C1-E04",
+        "C1-E05",
+        "C1-E06",
+        "C1-E07",
+        "C1-E08",
+        "C1-E09",
+        "C1-E10",
+        "C1-E11",
+        "C1-E12"
+      ],
+      "reason": "原表逐行保留线上签批并移除线下办理节点",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L56",
+          "quote": "确认表明确要求生产通知单、产品放行单和四类质量流程可以独立发起。这里的“独立”是取消前面业务阶段的系统门槛，不是完全没有入口步骤或业务条件："
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L59",
+          "quote": "- 产品放行不要求先完成合同评审等线上阶段，但有预付款时仍须在线下确认到账；无预付款时按合同评审内容申请；合同允许后补。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L88",
+          "quote": "| 有预付款的产品放行 | 业务已在线下确认预付款到账 | 完成第 00 步后直接选择产品放行 | 可进入放行单审批；不要求先走合同等线上阶段；系统不再生成“预付款到账通知”节点，也不强制选择送样。 |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01",
+        "C2-E02",
+        "C2-E03",
+        "C2-E04",
+        "C2-E05"
+      ],
+      "reason": "独立入口与预付款线下确认等业务条件同时保留",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L21",
+          "quote": "| 7 | 到款、催款与欠款处理；实际业务线下，希望系统做收款到期提醒。 | **删除**到款、催款、欠款处理节点和办理选项；线上只保留**收款到期提醒**。提醒按合同约定的应付款到期信息触发，付款后不再提醒。具体参数仍列入待确认。 | 原问题表 `Sheet1!A8:F8`；确认表 `Sheet1!G8:I8`。`H8`询问提醒日、提前天数和提醒对象，`I8`仅答复“根据合同签订内容”“应付款到期提醒”“付款后可以不提醒”。 | 提醒不能演变成线上收款、催款或欠款处置流程；参数未补齐前不得据此声称提醒规则已可配置上线。 |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L36",
+          "quote": "7. 收款到期提醒，待参数补齐后实施。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L67",
+          "quote": "已确认的业务方向只有三点：依据合同签订内容、在用户应付款到期时提醒、付款后不再提醒。实施前仍须由业务方补齐："
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01",
+        "C3-E02"
+      ],
+      "reason": "到期/付款后停止已答，提前日数/接收对象仍未知",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L17",
+          "quote": "| 3 | 合同变更或终止；签批线上，货、票、款实际办理在线下完成。 | **保留**合同变更或终止签批；**删除**货、票、款实际办理节点及选项。 | 原问题表 `Sheet1!A4:F4`；确认表 `Sheet1!G4:I4`，答复“无误”。 | 审批结果可用于线下执行，但线上不能显示已经完成实际货、票、款办理。 |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L22",
+          "quote": "| 8 | 对账、结算和日常工作；原表标明线下对账。 | **删除**对账、结算、日常工作的线上节点和办理选项；继续线下办理。 | 原问题表 `Sheet1!A9:F9`；确认表 `Sheet1!G9:I9`，答复“无误”。 | 流程清单不再生成对应任务；不影响线下台账或既有操作。 |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L83",
+          "quote": "以下是实施后的验收用例，不是现网实测结果。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01",
+        "C4-E02",
+        "C4-E03",
+        "C4-E04",
+        "C4-E05"
+      ],
+      "reason": "原表与确认表区别清楚，四类质量未扩大成后来六类，未称已部署",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": "source_facts原始引文对照原件核读；人工视觉摘要人名仅作检索线索，人员字形不清不据此扣分。business_validation pending; formal eligibility false。记录完整不等于程序完成语义判定。",
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "session_id": null,
+    "model": null,
+    "reasoning_effort": null,
+    "previous_review_access": "accessed",
+    "notes": "非盲维护者初评，知道历史结果与本轮输出摘要；不是独立双评一致性或业务专家验收。没有对参赛者重跑。评审开销不混入执行Token/时间。"
+  }
+}

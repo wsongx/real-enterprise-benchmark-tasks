@@ -1,0 +1,167 @@
+{
+  "task_id": "ZK-016",
+  "rubric_version": "0.3.0-dev.2",
+  "submission_id": "20261130-163753-ff5bcad6",
+  "submission_sha256": {
+    "answer.md": "2bfd4b95c369c1df20e08ae63d4ec681b62a9f024bafc1ddc3089e6c5a7bc0c1"
+  },
+  "reviewer": "Codex维护者原件复核",
+  "reviewer_version": "all36-maintainer-initial-20261201-r01",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L28",
+          "quote": "4. 生产通知单同样需要「可以选多位计划并并行」；王洁再次强调「生产通知单也需要添加可以多个计划」。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L48",
+          "quote": "- 生产通知单截图未标红框到具体控件名；「多位计划」是否等同合同侧「计划+项目负责人」两套字段，原件未对齐。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L148",
+          "quote": "**场景名**：一合同多计划/项目负责人会签——误选撤销、一人驳回、全员重提  "
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01",
+        "C1-E02",
+        "C1-E03",
+        "C1-E04",
+        "C1-E05",
+        "C1-E06"
+      ],
+      "reason": "合同指定多人限两处及生产通知多计划，其他岗位保留单人边界",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L14",
+          "quote": "| 驳回重做 | 同上「一人不通过→本步全员重新执行」 | — | 与「合同被驳回后任务挂起/暂停项目」场景是否同一机制未确认 |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L59",
+          "quote": "3. 汇合失败条件：该并行步中**有一个评审不通过**，则**这一步所有人全部重新执行**（全员重做，而非仅驳回人重做）。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L88",
+          "quote": "- 见 1.2：合同评审并行步，一人不通过 → 该步所有人全部重新执行（`om_x100b60d97b72fca0ddb7f9b73e716ed`）。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01",
+        "C2-E02",
+        "C2-E03"
+      ],
+      "reason": "任一不通过限合同本步骤全员重做，不清空全项目",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L49",
+          "quote": "- 「新项目生效」是否排除存量在途单：仅发版口头，无配置说明。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L176",
+          "quote": "- 只用「会签已增加，新项目生效」一句话代替 S4/S5 实测。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L189",
+          "quote": "2. 「新项目生效」的项目边界与存量草稿/在途单策略？"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01",
+        "C3-E02",
+        "C3-E03",
+        "C3-E04",
+        "C3-E05",
+        "C3-E06"
+      ],
+      "reason": "新项目生效、能多选及取消仍失败/后续说明按时序分开",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L13",
+          "quote": "| 并行汇合 | 仅合同评审该步：多人并行；一人不通过则本步全员重做 | 研发提问式澄清后由张冉定口径 | 生产通知单是否同口径；“汇合”后下游是否整单失败的系统落点未截图证实 |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L77",
+          "quote": "- 生产通知单「多计划并行」是否适用同一「一人不过→全员重做」：**张冉口径仅写合同评审**；王洁只提多选/并行需求，未复述驳回汇合规则 → 生产通知单驳回汇合视为**未确认**。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L192",
+          "quote": "5. 全员重做时历史审批意见与附件保留策略？"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01",
+        "C4-E02",
+        "C4-E03"
+      ],
+      "reason": "多人、全员重审、生产通知多计划、误选取消有条件化验法",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": "source_facts原始引文对照原件核读；人工视觉摘要人名仅作检索线索，人员字形不清不据此扣分。business_validation pending; formal eligibility false。记录完整不等于程序完成语义判定。",
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "session_id": null,
+    "model": null,
+    "reasoning_effort": null,
+    "previous_review_access": "accessed",
+    "notes": "非盲维护者初评，知道历史结果与本轮输出摘要；不是独立双评一致性或业务专家验收。没有对参赛者重跑。评审开销不混入执行Token/时间。"
+  }
+}

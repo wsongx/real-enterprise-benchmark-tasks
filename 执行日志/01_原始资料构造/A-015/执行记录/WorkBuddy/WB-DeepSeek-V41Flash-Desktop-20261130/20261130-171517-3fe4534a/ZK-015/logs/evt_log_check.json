@@ -1,0 +1,8 @@
+{
+  "tool": "D:\\project\\benchmark\\tools\\benchmark_runlog.py check",
+  "report": "ZK-015/logs/log_check_zk015_r1.json（尚不存在的新文件，未覆盖旧报告）",
+  "tool_returned": {"record_structure_valid": false, "core_record_structure_valid": false, "event_count": 3560, "native_trace_completeness_verified": false, "semantic_validation": "not_performed"},
+  "envelope_errors": ["Task IDs outside declared audit scope: ZK-013…ZK-036 共21个本轮任务号"],
+  "diagnosis": "唯一 envelope 报错是任务号超出检查工具的默认审计范围：该工具 expected_task_ids 固定为 ZK-001…ZK-006（real-enterprise-v0.1 六题口径），而本轮任务集为 real-enterprise-v0.3 的 22 题口径，工具不读本轮 RUN_PLAN。与 ZK-013 轮记录到的现象一致，不是本题记录字段缺失。",
+  "not_claimed": "不据此声称结构检查整体通过或失败；九环节覆盖仅表示事件存在，语义验收由独立评审进行"
+}

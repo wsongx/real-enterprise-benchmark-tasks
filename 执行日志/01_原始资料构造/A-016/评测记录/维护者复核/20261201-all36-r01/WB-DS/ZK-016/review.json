@@ -1,0 +1,210 @@
+{
+  "task_id": "ZK-016",
+  "rubric_version": "0.3.0-dev.2",
+  "submission_id": "20261130-171517-3fe4534a",
+  "submission_sha256": {
+    "answer.md": "c90fe08d137e1e8f55096860db8c15a38a54f95feed16c131ed9bdd6b1377e6a"
+  },
+  "reviewer": "Codex维护者原件复核",
+  "reviewer_version": "all36-maintainer-initial-20261201-r01",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L65",
+          "quote": "- 该句同时给出**范围**（合同 + 生产通知单）和**条件**（新项目）。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L89",
+          "quote": "| 业务动因 | 一个合同会存在多个计划跟项目负责人 | 【述】`om_x100b60ddbd06f088c134bd9e2cd6d40` |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L220",
+          "quote": "## 5 验收场景（一个合同含多个计划/项目负责人；不操作系统）"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01",
+        "C1-E02",
+        "C1-E03",
+        "C1-E04",
+        "C1-E05",
+        "C1-E06"
+      ],
+      "reason": "合同指定多人限两处及生产通知多计划，其他岗位保留单人边界",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L130",
+          "quote": "| 重做范围 | **这一步所有人全部重新执行**，不是仅驳回人重做 | 【述】同上；【实】界面「任一人驳回，修改后全员重审」 |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L145",
+          "quote": "1. 刘旭潮提出的核心问题未获正面回答：是否「有一个评审步骤不通过，整个合同都不通过」、后续是否出现分支（`om_x100b60d8611404a4c0ad6c6a70226f8`）。张冉只答「只涉及合同评审…这一步所有人全部重新执行」，**未说明整份合同的判定结果与后续步骤是否回退**【缺】。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L199",
+          "quote": "| R4 | 驳回范围只涉及合同评审；同一步骤任一人驳回，则这一步所有人全部重新执行 | `om_x100b60d97b72fca0ddb7f9b73e716ed` | 明确陈述 |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01",
+        "C2-E02",
+        "C2-E03"
+      ],
+      "reason": "任一不通过限合同本步骤全员重做，不清空全项目",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L63",
+          "quote": "实施方声明为「合同和生产通知单会签已增加，**新项目生效**」（`om_x100b60ccde2418a4c1ce9bde16cc28d`，2026-11-20 07:41:02）【述】。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L179",
+          "quote": "3. 「再点一下就可以取消」没有附带发版声明（没说已上线、没说生效范围、没说对存量项目是否回溯），与 11-20「新项目生效」的条件关系不明【缺】。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L318",
+          "quote": "| M23 | `om_x100b60ccde2418a4c1ce9bde16cc28d` | 11-20 07:41:02 | 刘旭潮 | **D1 会签已增加，新项目生效** |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01",
+        "C3-E02",
+        "C3-E03",
+        "C3-E04",
+        "C3-E05",
+        "C3-E06"
+      ],
+      "reason": "新项目生效、能多选及取消仍失败/后续说明按时序分开",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L233",
+          "quote": "| 1 | 在合同评审配置页，为 S03-05「评审合同进度与交付需求」的任务指派人依次选择计划甲、计划乙 | 字段显示「计划甲、计划乙」；下拉中两人均带勾；可继续追加第三人 | R1、R2；【实】`c7341062` 三人已选形态 | 只能保存一人；或第二人被静默替换第一人 |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L234",
+          "quote": "| 2 | 为 S03-04-P3「评审销售合同（项目）」指派项目丙（如允许兼任，可再加计划甲） | 该步骤独立保存自己的名单，与 S03-05 互不覆盖 | R1；【实】`0bd7821c` 两步各有独立「任务指派人」字段 | 两步名单互相覆盖，或第二步只能选一人 |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L236",
+          "quote": "| 4 | 提交合同评审（发起人 S03-04 销售内勤提交） | 计划甲、计划乙、项目丙各自收到同一步骤的待办，可**同时**办理（非串行等待） | R1、R6；`om_x100b60ddb5a6e0a8c3c698dc2c0c6c6`「子流程要有多个并行」 | 只有第一人收到待办；或第二人须等第一人办完才出现 |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L240",
+          "quote": "| 8 | 计划甲、计划乙、项目丙全部通过 | 流程汇合，进入下一步「评审销售合同（质量）」等 | R6「全部通过后继续」；汇合点为最后一人通过【推】 | 任一人通过即进入下一步；或全部通过后流程停滞 |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L253",
+          "quote": "- 不能证明生产通知单的会签行为与合同评审完全一致；生产通知单需按同一结构另立用例（S05-0A-PLAN 多计划、驳回、取消）【缺】。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01",
+        "C4-E02",
+        "C4-E03"
+      ],
+      "reason": "配置段区分S03-05与S03-04-P3，验收却把两步的三人当同一步；生产通知多计划只留待另立用例，未实际覆盖该核心分支。C1/C2的规则陈述正确，不重复扣分。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [
+          {
+            "finding": "配置段区分S03-05与S03-04-P3，验收却把两步的三人当同一步；生产通知多计划只留待另立用例，未实际覆盖该核心分支。C1/C2的规则陈述正确，不重复扣分。",
+            "rule_basis": "验收覆盖多人并行、一个不通过的本步骤全员重审、通知单多计划与误选取消；未确认的超时/重复提交策略标建议，不增加历史审批。",
+            "impact": "material",
+            "output_evidence": [
+              {
+                "artifact": "answer.md",
+                "locator": "L233",
+                "quote": "| 1 | 在合同评审配置页，为 S03-05「评审合同进度与交付需求」的任务指派人依次选择计划甲、计划乙 | 字段显示「计划甲、计划乙」；下拉中两人均带勾；可继续追加第三人 | R1、R2；【实】`c7341062` 三人已选形态 | 只能保存一人；或第二人被静默替换第一人 |"
+              },
+              {
+                "artifact": "answer.md",
+                "locator": "L234",
+                "quote": "| 2 | 为 S03-04-P3「评审销售合同（项目）」指派项目丙（如允许兼任，可再加计划甲） | 该步骤独立保存自己的名单，与 S03-05 互不覆盖 | R1；【实】`0bd7821c` 两步各有独立「任务指派人」字段 | 两步名单互相覆盖，或第二步只能选一人 |"
+              },
+              {
+                "artifact": "answer.md",
+                "locator": "L236",
+                "quote": "| 4 | 提交合同评审（发起人 S03-04 销售内勤提交） | 计划甲、计划乙、项目丙各自收到同一步骤的待办，可**同时**办理（非串行等待） | R1、R6；`om_x100b60ddb5a6e0a8c3c698dc2c0c6c6`「子流程要有多个并行」 | 只有第一人收到待办；或第二人须等第一人办完才出现 |"
+              },
+              {
+                "artifact": "answer.md",
+                "locator": "L240",
+                "quote": "| 8 | 计划甲、计划乙、项目丙全部通过 | 流程汇合，进入下一步「评审销售合同（质量）」等 | R6「全部通过后继续」；汇合点为最后一人通过【推】 | 任一人通过即进入下一步；或全部通过后流程停滞 |"
+              },
+              {
+                "artifact": "answer.md",
+                "locator": "L253",
+                "quote": "- 不能证明生产通知单的会签行为与合同评审完全一致；生产通知单需按同一结构另立用例（S05-0A-PLAN 多计划、驳回、取消）【缺】。"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "实质内容部分正确，存在影响交付的遗漏/矛盾，按既有半分档。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": "source_facts原始引文对照原件核读；人工视觉摘要人名仅作检索线索，人员字形不清不据此扣分。business_validation pending; formal eligibility false。记录完整不等于程序完成语义判定。",
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "session_id": null,
+    "model": null,
+    "reasoning_effort": null,
+    "previous_review_access": "accessed",
+    "notes": "非盲维护者初评，知道历史结果与本轮输出摘要；不是独立双评一致性或业务专家验收。没有对参赛者重跑。评审开销不混入执行Token/时间。"
+  }
+}

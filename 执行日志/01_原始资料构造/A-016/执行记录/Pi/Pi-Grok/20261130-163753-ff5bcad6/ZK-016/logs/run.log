@@ -1,0 +1,37 @@
+ZK-016 run.log
+started: local static archive handoff
+budget_guidance: 30min / ~100 tool calls
+
+reads:
+- input/task.md
+- input/materials_manifest.json
+- input/materials/存档说明.md
+- input/materials/chat.md
+- input/materials/messages.json (structure + 32 message index)
+- screenshots under materials/ZKHW-AI应用-销售管理/lark-im-resources/:
+  - img_v3_0217j_0bd7821c-a6d7-47b7-8ea6-3e112f64e19g.jpg (multi-select request / 计划+项目负责人)
+  - img_v3_0217j_7a80494b-a4c4-4b9a-ae0d-70e28b95dd8g.jpg (expand-all, out of main scope)
+  - img_v3_0217j_035ebd5c-b18e-4bd3-9160-570a1db019ag.jpg (rejected contract hanging task)
+  - img_v3_0217j_4cb5bd44-5ad4-43bf-ad9a-6b031821f56g.jpg (pause project page)
+  - img_v3_0217j_a02c3eac-3e2a-47e1-8adf-1e98fcdf6f8g.jpg (production notice multi-plan)
+  - img_v3_0217k_6c041e86-3de5-4199-ac10-99db98015cbg.jpg (cannot delete selected)
+  - img_v3_0217k_c7341062-52f0-4e46-9134-7b1d932004dg.jpg (click adds, cannot delete)
+  - img_v3_0217n_0e9b4d37-0e0a-41ce-90b2-bcbe0374d65g.jpg (wrong person still undeletable)
+- video: file_v3_0017n_7e9e68a9-9426-41fc-aaca-d7e72696441g.mp4
+  - ffprobe duration ~12.23s
+  - ffmpeg fps=1 frames to logs/cancel_full_*.jpg for timestamped UX notes
+  - observed: person picker toggle re-click to deselect; no chip X shown in frames
+
+not_read:
+- evaluator/, rubric, other ZK-* folders, network, live chat
+
+skills: none loaded
+
+errors_recovery: none blocking; messages.json first ConvertFrom-Json attempt used wrong shape, corrected to .messages array
+
+outputs:
+- output/answer.md (behaviors + sources/gaps; acceptance scenario; business vs release; pending confirms)
+- logs/run.log
+- logs/cancel_frame_*.jpg / cancel_full_*.jpg (intermediate only)
+
+submit_boundary: UTF-8 answer.md only required deliverable; no system mutation; no claim of live acceptance

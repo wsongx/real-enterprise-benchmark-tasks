@@ -1,0 +1,10 @@
+{
+  "reads": [
+    {"path": "input/materials/messages.json", "sha256": "0524f30091e1544437c44d2dd2f706a9c993f51eb878394ee96f85404092f6d9", "result": "ok", "extent": "26 条消息结构化记录（chat_name=ZKHW-AI应用-销售管理，含 message_id/create_time/deleted/mentions），逐条列出 message_id、时间、发送者与正文摘要"},
+    {"path": "input/materials/ZKHW-AI应用-销售管理/lark-im-resources/file_v3_00176_3051d9ff-07dd-4cea-8289-d684ce968bfg.xlsx", "sha256": "fa2b531c96174ff4ec81f3c5134e2ac592a835d41954d7799234e3016b530b10", "result": "ok", "extent": "版本A（王洁 10:06:29 发，om_x100b61e72c8118b0de63379d742c776）：Sheet1 共12行×6列（A-F），无合并单元格"},
+    {"path": "input/materials/ZKHW-AI应用-销售管理/lark-im-resources/file_v3_00176_3a9e2774-20d9-4c7b-97ab-bf64a95740dg.xlsx", "sha256": "1e29ecab5c07f0087f4a1b73569402b026146d709d7000ff4994b5156926e2a7", "result": "ok", "extent": "版本B（刘旭潮 10:33:56 发，om_x100b61e7878a6ca4dd6ede3e086df8c，编辑时间10:44:38）：Sheet1 共12行×9列（A-I，新增G=调整理解/H=需要老师补充/I=老师确认答复）"},
+    {"path": "input/materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_02176_82f6ce9e-9f9e-4cec-a2c1-9d0d53959b0g.jpg", "sha256": "138dc31d9f0ab0bf5eaa984df616719d022c1fadc916e3f3641f37040fd482cc", "result": "ok", "extent": "项目列表截图：测试培训（有“删除项目”按钮）、销售专员考核测试（该位置无删除按钮，红框标注）"},
+    {"path": "input/materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_02176_288046ea-7597-451e-8a06-cfa53ca79b8g.jpg", "sha256": "46f04e9e4bf002855995fc02d1fee01d294b141070f5d174d3c84595ed8e1d4a", "result": "ok", "extent": "流程模板截图（销售培训与考核，20个任务）：红框标注“00·办理入口与通用规则”（1个任务，含 SALES-0-1 选择本次办理环节并登记员工），下接 02·首次拜访等节点"}
+  ],
+  "cross_check": "版本A与版本B的 A1-F12 逐格比对结果：完全一致（差异仅在于版本B新增 G/H/I 三列）；I 列各行的确认答复文本已逐行提取"
+}

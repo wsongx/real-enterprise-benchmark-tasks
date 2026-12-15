@@ -1,0 +1,24 @@
+ZK-017 run.log
+start: local static archive handoff
+read_scope:
+  - input/task.md
+  - input/materials_manifest.json
+  - input/materials/存档说明.md
+  - input/materials/chat.md
+  - input/materials/messages.json (selected message_id lookups)
+  - input/materials/channels/HR/chat.md
+  - input/materials/channels/HR/messages.json (full sender/id listing)
+  - sales images: img_v3_0217b_fc956ad4, a60fc6d0, 028a44d1, e7b75de9, 71db0b66, 0217h_45fa86d1, a7850eed, 8a80e9fc
+  - HR images: img_v3_0217a_76f2c327, fa3a3306, 672ae593, 0c3e82a5
+not_read:
+  - evaluator/, rubric, other ZK-* folders, prior runs
+  - no network, no real account access
+actions:
+  - separated events by group/date/person (A–G)
+  - classified account-mismatch (B,D), feature request (C), desktop notify (E), role-scope+submit stall (F), popup regression report (G)
+  - wrote output/answer.md with evidence message_ids and image paths
+  - email channel marked proposal-only per刘旭潮 messages
+errors_recovery: none
+submit_boundary: output/answer.md only; input untouched
+skills_used: none
+done: yes

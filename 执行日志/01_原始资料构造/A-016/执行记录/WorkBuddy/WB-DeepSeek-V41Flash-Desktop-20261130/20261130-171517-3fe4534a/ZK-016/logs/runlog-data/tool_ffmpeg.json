@@ -1,0 +1,23 @@
+{
+ "tool": "ffmpeg/ffprobe",
+ "purpose": "视频抽帧与截图局部放大",
+ "commands_summary": [
+  "ffprobe 取 mp4 时长/分辨率/帧数",
+  "ffmpeg -ss <t> 抽 7 帧到 logs/video-frames/",
+  "ffmpeg crop+scale 放大 6c041e86 字段下红字、0e9b4d37 与 0bd7821c 对应区域"
+ ],
+ "status": "completed",
+ "outputs": [
+  "logs/video-frames/f_0.5s.jpg",
+  "logs/video-frames/f_2s.jpg",
+  "logs/video-frames/f_4s.jpg",
+  "logs/video-frames/f_6s.jpg",
+  "logs/video-frames/f_8s.jpg",
+  "logs/video-frames/f_10s.jpg",
+  "logs/video-frames/f_11.8s.jpg",
+  "logs/crops/6c041e86_hint.jpg",
+  "logs/crops/0e9b4d37_hint.jpg",
+  "logs/crops/0bd7821c_hint.jpg"
+ ],
+ "errors": "无；0bd7821c 放大区域未命中目标文字，属裁剪参数问题，不影响结论"
+}

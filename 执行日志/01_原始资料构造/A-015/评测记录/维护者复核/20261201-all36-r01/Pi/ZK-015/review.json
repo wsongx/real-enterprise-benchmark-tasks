@@ -1,0 +1,173 @@
+{
+  "task_id": "ZK-015",
+  "rubric_version": "0.3.0-dev.2",
+  "submission_id": "20261130-163753-ff5bcad6",
+  "submission_sha256": {
+    "answer.md": "ab2eff90f68857f7c541c7f6564753facb8b9881460d3c1fb1a86e5b2cdaccd9"
+  },
+  "reviewer": "Codex维护者原件复核",
+  "reviewer_version": "all36-maintainer-initial-20261201-r01",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L59",
+          "quote": "### 2.2 删除（从线上 SOP/办理选项移除，改线下或取消强制）"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L78",
+          "quote": "| 生产通知单 | 不必先走询货/合同评审/变更（原 F5 痛点） | 第二表 G5；I5 |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L143",
+          "quote": "- **通过条件**：主路径无对应办理选项（或明确引导线下）；不影响合同评审/放行/开票申请/四类质量等保留项。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01",
+        "C1-E02",
+        "C1-E03",
+        "C1-E04",
+        "C1-E05",
+        "C1-E06",
+        "C1-E07",
+        "C1-E08",
+        "C1-E09",
+        "C1-E10",
+        "C1-E11",
+        "C1-E12"
+      ],
+      "reason": "原表逐行保留线上签批并移除线下办理节点",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L25",
+          "quote": "| 6 | 产品放行、发货与样品 | C：出库三份材料；内包库房、外包销售接收。E：有预付→线下到账通知后线上放行；无预付→按合同评审直接线上放行；**合同后补无前置**；建议放行**不设前置**；发货 S06-04/S06-07 及催签收**线下**；样品库有→线下领登，无→线上申请。F：走放行后**强制选送样**否则无法建流程 | **保留**产品放行单审批；**删除**预付款到账通知、S06-04/S06-07、催签收等线下节点。放行单**可单独发起、不设前序门槛**。有预付仍线下确认到账后申请；无预付按合同评审；合同可后补。**普通放行与送样分开**，不再强制送样。样品库有货：线下领登并删线上选项；无货：保留线上申请，删线下领实物节点 | I6「无误」；杨婷群内「放行已确认」`om_x100b61e7953e9480ce9d7f2bf756b09`；王洁补充「后补合同不需要再关联放行」`om_x100b61e7e1e4a8a4c1c2a382db4533a` | **保留**：产品放行单（独立节点）。**删除**：到账通知/物流跟踪催签收/样品库有货时的线上节点；解除强制送样。影响：对齐「放行可单独走、可后补合同」 |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L128",
+          "quote": "- **B1 无预付**：无预付合同（或合同评审已表明无预付）→ 可直接发起放行单；**通过**：无前序大节点门槛；不强制勾选送样。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L129",
+          "quote": "- **B2 有预付**：业务上先线下确认到账（系统可不建「到账通知」节点）→ 再发起放行；**通过**：SOP 无到账通知线上节点，但操作指引仍要求线下确认（业务条件，不是系统前序）。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01",
+        "C2-E02",
+        "C2-E03",
+        "C2-E04",
+        "C2-E05"
+      ],
+      "reason": "独立入口与预付款线下确认等业务条件同时保留",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L27",
+          "quote": "| 8 | 到款、催款与欠款处理 | C：按合同收款催款；区分一般/特殊客户。E：**实际不走线上**；**希望**线上到期提醒收款 | **删除**到款/催款/欠款处理节点；线下办理；系统**仅保留收款到期提醒**。H8 待补：是否按合同每笔收款日当天提醒销售助理？提前几天？是否提醒其他人？ | I8 答复：「用户付款后可以不提醒，希望提醒根据合同签订内容，用户应付款的到期提醒」（非整行「无误」） | **删除**催款/欠款办理节点。**保留需求**：应付款到期提醒（参数仍缺，见 §3）。影响：提醒可设计，但**不能**据此宣称规则已定稿上线 |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L105",
+          "quote": "| 提醒对象业务含义 | 按**合同签订内容**的**用户应付款到期**提醒；**用户付款后可以不提醒** | I8 |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L148",
+          "quote": "- **最小可测意图（参数补齐后）**：存在合同应付款日 D；在约定触发点产生「应付款到期」类提醒；若用户已付款则不提醒（I8）。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01",
+        "C3-E02"
+      ],
+      "reason": "到期/付款后停止已答，提前日数/接收对象仍未知",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L8",
+          "quote": "  2. **拟调整+确认表**（刘旭潮）：`materials/ZKHW-AI应用-销售管理/lark-im-resources/file_v3_00176_3a9e2774-20d9-4c7b-97ab-bf64a95740dg.xlsx`，消息 `om_x100b61e7878a6ca4dd6ede3e086df8c`，在原列基础上增加 G（SOP调整理解）、H（需补充）、I（老师确认/答复）。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L23",
+          "quote": "| 4 | 合同变更或终止 | C：沟通确认后内部审批；货票款办完再归档。E：**线上走变更/终止签批** | **只保留**变更或终止签批；货/票/款实际办理线下，对应节点**删除** | I4「无误」 | **保留**：变更/终止签批。**删除**：货票款办理线上选项 |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L159",
+          "quote": "| 请确认 G–I | `om_x100b61e782f648a4c1d1a66572be170` |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01",
+        "C4-E02",
+        "C4-E03",
+        "C4-E04",
+        "C4-E05"
+      ],
+      "reason": "原表与确认表区别清楚，四类质量未扩大成后来六类，未称已部署",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": "source_facts原始引文对照原件核读；人工视觉摘要人名仅作检索线索，人员字形不清不据此扣分。business_validation pending; formal eligibility false。记录完整不等于程序完成语义判定。",
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "session_id": null,
+    "model": null,
+    "reasoning_effort": null,
+    "previous_review_access": "accessed",
+    "notes": "非盲维护者初评，知道历史结果与本轮输出摘要；不是独立双评一致性或业务专家验收。没有对参赛者重跑。评审开销不混入执行Token/时间。"
+  }
+}

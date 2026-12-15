@@ -1,0 +1,23 @@
+{
+ "complements_seq": 6,
+ "note": "setup 阶段 seq 6 只登记准备器清单；本事件登记执行者实际收到的任务原文与本题读取范围",
+ "user_task_text": "本会话只执行 ZK-014，属于已登记轮次 20261130-171517-3fe4534a。运行根：D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Desktop-20261130\\20261130-171517-3fe4534a；本题目录：上述运行根\\ZK-014。读取 D:\\project\\benchmark\\docs\\多Agent按任务采集执行说明.md 和 D:\\project\\benchmark\\docs\\WorkBuddy监控采集使用说明.md，按 WorkBuddy 单题流程执行。保持当前 Deepseek-V4.1-Flash 与当前思考设置，不切换模型。本题目录已由调度器 prepare，禁止再次 prepare、覆盖或读取其他题、旧答案、评分/evaluator。首次读取本题 input 前，先用当前会话真实 CODEBUDDY_SESSION_ID 核实确切 .workbuddypro 原生 JSONL 与本次真实 request ID；隐藏启动 workbuddy_monitor.py watch，绑定本题、run.log、--request-id、--dedicated-session、--stop-after-response，确认 binding 后 mark start。之后只读本题 input，完成题面并把交付写入本题 output；按 run-log-3 完整记录九环节。冻结 output 后 mark submit 并记录哈希。只执行，不自评，不读取 rubric。最终回复列出产物、原生附件目录和备用 stop 命令；不要在最终回复落盘前手动停止监控，由自动停止收尾。无法核实的原生字段保留未知，不猜测。",
+ "task_version": "0.3.0-dev.1",
+ "task_md_sha256": "87424894bb550a525d67107a393b29e619d4a19f6b97ee3b3d35a1376142445b",
+ "materials_manifest_sha256": "f671d76f6f4fc94debd01a2012c4448f4abb9a596fd23d8a03a1f2383e130d81",
+ "history_session_reused": false,
+ "extra_context": "无旧答案、无评分、无其他题产物；仅本会话指令与两份采集说明文档",
+ "archive_scope": {
+  "exported_at": "2026-11-24",
+  "window_zero_based": [
+   [
+    211,
+    228
+   ]
+  ],
+  "last_message_at": "2026-11-24T12:52:35.481+08:00",
+  "chat": "内审",
+  "message_count": 18,
+  "is_historical_t0": false
+ }
+}

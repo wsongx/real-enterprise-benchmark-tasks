@@ -1,0 +1,219 @@
+{
+  "format": "run-log-3",
+  "log_ref": {
+    "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Desktop-20261130\\20261130-171517-3fe4534a\\run.log",
+    "sha256": "a4c0c7579373970d0455d69eae760e482f5da8d881eef3f64754198a39471905"
+  },
+  "event_count": 1256,
+  "envelope_errors": [
+    "Task IDs outside declared audit scope: ZK-013, ZK-015, ZK-016, ZK-018, ZK-019, ZK-020, ZK-021, ZK-022, ZK-023, ZK-025, ZK-026, ZK-027, ZK-028, ZK-030, ZK-031, ZK-032, ZK-033, ZK-034, ZK-035, ZK-036"
+  ],
+  "expected_task_ids": [
+    "ZK-014"
+  ],
+  "core_record_structure_valid": false,
+  "record_structure_valid": false,
+  "tasks": [
+    {
+      "task_id": "ZK-014",
+      "criterion_scores": {},
+      "partial_credit_as_reported": null,
+      "strict_completion_as_reported": null,
+      "checkpoint_status": "unknown",
+      "elapsed_seconds": 266.3633203,
+      "input_tokens": null,
+      "output_tokens": null,
+      "metrics": {
+        "execution": {
+          "elapsed_seconds": {
+            "value": 266.3633203,
+            "source": {
+              "path": "D:/project/benchmark测试/执行/WorkBuddy/WB-DeepSeek-V41Flash-Desktop-20261130/20261130-171517-3fe4534a\\run.log",
+              "locator": "seq 493 TASK_START / seq 1171 OUTPUT_SUBMITTED"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "input_tokens": {
+            "value": null,
+            "source": {
+              "path": "D:/project/benchmark测试/执行/WorkBuddy/WB-DeepSeek-V41Flash-Desktop-20261130/20261130-171517-3fe4534a\\ZK-014\\logs\\native-execution\\monitor_summary.json",
+              "locator": "尚未生成：自动停止在本次最终回复落盘后执行"
+            },
+            "scope": "task_execution",
+            "missing_reason": "执行阶段写入时本次请求的 usage 尚未落盘，不猜测、不填0；由 monitor_summary.json 事后汇总"
+          },
+          "output_tokens": {
+            "value": null,
+            "source": {
+              "path": "D:/project/benchmark测试/执行/WorkBuddy/WB-DeepSeek-V41Flash-Desktop-20261130/20261130-171517-3fe4534a\\ZK-014\\logs\\native-execution\\monitor_summary.json",
+              "locator": "尚未生成：自动停止在本次最终回复落盘后执行"
+            },
+            "scope": "task_execution",
+            "missing_reason": "同上"
+          }
+        },
+        "evaluation": {
+          "elapsed_seconds": {
+            "value": null,
+            "source": {
+              "path": null,
+              "locator": null
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "本题未评分；执行者不自评，独立评审另行进行"
+          },
+          "input_tokens": {
+            "value": null,
+            "source": {
+              "path": null,
+              "locator": null
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "未评分"
+          },
+          "output_tokens": {
+            "value": null,
+            "source": {
+              "path": null,
+              "locator": null
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "未评分"
+          }
+        },
+        "measurement_note": "execution 耗时取自外部标记 seq493→seq1171，范围是首次读取本题 task.md 之前到 output 冻结提交；不含监控准备。逐题 Token 若可归属将在 monitor_summary.json 中给出，范围包含准备监控、写日志与最终回复，不是纯业务 Token。本题未评分，evaluation 全部为 null。",
+        "budget": {
+          "seconds": 1800,
+          "tool_calls_limit": 100,
+          "observed_enforcement": null
+        }
+      },
+      "record_gaps": [
+        "missing score records or bound review/summary references"
+      ],
+      "nine_section_coverage": {
+        "运行身份": {
+          "status": "reported_not_verified",
+          "seq": [
+            5,
+            1
+          ]
+        },
+        "任务输入": {
+          "status": "reported_not_verified",
+          "seq": [
+            6,
+            1141
+          ]
+        },
+        "技能发现": {
+          "status": "reported_not_verified",
+          "seq": [
+            1142
+          ]
+        },
+        "技能选择": {
+          "status": "reported_not_verified",
+          "seq": [
+            1143
+          ]
+        },
+        "技能加载": {
+          "status": "reported_not_verified",
+          "seq": [
+            1143
+          ]
+        },
+        "配套资源": {
+          "status": "reported_not_verified",
+          "seq": [
+            1146,
+            1147,
+            1148,
+            1149
+          ]
+        },
+        "业务执行": {
+          "status": "reported_not_verified",
+          "seq": [
+            425,
+            426,
+            431,
+            432,
+            436,
+            437,
+            440,
+            444,
+            447,
+            450,
+            453,
+            456,
+            459,
+            463,
+            466,
+            468,
+            489,
+            491,
+            497,
+            506,
+            513,
+            518,
+            519,
+            523,
+            527,
+            531,
+            542,
+            546,
+            550,
+            554,
+            558,
+            561,
+            565,
+            630,
+            661,
+            737,
+            738,
+            753,
+            763,
+            802,
+            806,
+            896,
+            900,
+            1032,
+            1139,
+            1150,
+            1151,
+            1152,
+            1161,
+            1169,
+            1173,
+            1178,
+            1189,
+            1193,
+            1196,
+            1250
+          ]
+        },
+        "成果与验收": {
+          "status": "reported_not_verified",
+          "seq": [
+            1171
+          ]
+        },
+        "用量": {
+          "status": "reported_not_verified",
+          "seq": [
+            1186
+          ]
+        }
+      },
+      "quality_comparison_eligible": false,
+      "efficiency_comparison_eligible": false,
+      "comparison_note": "Record validation does not approve semantic scores or verify experimental controls."
+    }
+  ],
+  "native_trace_completeness_verified": false,
+  "semantic_validation": "not_performed",
+  "note": "Coverage is event presence only, not proof of content completeness or source truth. Missing token values with reasons are valid records."
+}

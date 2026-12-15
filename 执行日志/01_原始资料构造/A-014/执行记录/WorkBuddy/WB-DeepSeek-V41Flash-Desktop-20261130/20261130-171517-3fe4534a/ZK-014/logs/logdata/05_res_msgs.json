@@ -1,0 +1,18 @@
+{
+ "purpose": "核对消息标识、时间与资源绑定",
+ "reads": [
+  {
+   "path": "input/materials/messages.json",
+   "sha256": "e1fb7b555c8c1922b790ac56c32d5caae91f8cc666b8a22039b7d5a238a7f440",
+   "range": "messages 数组 18 条（position 201、213-229）",
+   "result": "ok"
+  },
+  {
+   "path": "input/materials/chat.md",
+   "sha256": "ce0546dd6193bfe8fdd9f3fb90cbb7d1c223ae761e67c958e63b79c9cd055572",
+   "range": "全文 127 行",
+   "result": "ok"
+  }
+ ],
+ "findings": "18 条消息均 deleted=false；6 条有 edited_at 晚于 sent_at；资源键与 manifest 一一对应"
+}

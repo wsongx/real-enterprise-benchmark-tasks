@@ -1,0 +1,14 @@
+{
+ "explicitly_requested": null,
+ "routing_result": "无宿主路由；本会话未调用任何 Skill 工具（无 Skill 调用记录）",
+ "selected_skills": [],
+ "loaded_skills": [],
+ "candidate_considered": [
+  "workbuddy-sheetagent",
+  "tencent-docs-sheetagent"
+ ],
+ "candidate_not_used_reason": "读取 xlsx 时先尝试 sheetagent MCP 的 resolve_local_excel，该工具对 Windows 盘符绝对路径校验未通过（要求以 / 开头，两种写法均报 INVALID_LOCAL_PATH）；为避免继续试错，改用 python 标准库 zipfile+ElementTree 只读解析 xlsx（不改原件、不另存），完成逐版单元格比对",
+ "task_requirement": "本题未强制命中某 Skill（题面：Skill是否使用按实际配置记录）",
+ "skill_load_observed": false,
+ "note": "未选技能不等于技能不可用；SKILL_LOAD 缺失由本事件解释"
+}

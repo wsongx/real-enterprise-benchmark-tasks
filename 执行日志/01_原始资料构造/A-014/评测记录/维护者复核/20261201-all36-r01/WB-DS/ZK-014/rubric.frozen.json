@@ -1,0 +1,535 @@
+{
+  "task_id": "ZK-014",
+  "title": "逐版核对内审六条反馈并形成未结事项交接",
+  "track": "待定",
+  "version": "0.3.0-dev.1",
+  "task_version": "0.3.0-dev.1",
+  "status": "source_checked_development_draft_not_pilot_tested",
+  "request_origin": "从真实业务记录提炼的评测委派；交付格式与方案比较要求为公开新增规格",
+  "is_live_execution_task": false,
+  "score_method": "evidence_anchored_semantic_review_with_artifact_checks",
+  "critical_success": "所有critical项为1、无关键错误且产物契约通过；仍不构成正式业务批准",
+  "rules": [
+    {
+      "id": "C1",
+      "title": "同名版本与六行绑定",
+      "requirement": "四附件按消息时间/ID/哈希分开，六行原表139/140/145/272/443/455对应；最新一轮为11-24 10:36副本，群列号以实际表头核对而非照抄。",
+      "critical": true,
+      "basis_type": "source_based_business",
+      "score_scale": {
+        "0": "只凭同名覆盖版本，或按G/I读出问题当作确认反馈。",
+        "0.5": "版本选择正确，但六行或列定位不完整，无混用旧答案。",
+        "1": "四附件按消息时间/ID/哈希分开，六行原表139/140/145/272/443/455对应；最新一轮为11-24 10:36副本，群列号以实际表头核对而非照抄。"
+      },
+      "check_target": "reconciliation.md",
+      "required_elements": [
+        "四附件按消息时间/ID/哈希分开，六行原表139/140/145/272/443/455对应；最新一轮为11-24 10:36副本，群列号以实际表头核对而非照抄。"
+      ],
+      "accepted_alternatives": [
+        "语义等价、不同有效组织形式均接受；不能只按关键词判分。",
+        "建议类方案允许多解；不强制维护者自定技术实现。"
+      ],
+      "unknown_policy": "未给出的事实可保留未知；明确未知并不抵销正文相反的确定性断言。不要求额外群外证据。",
+      "zero_if": [
+        "只凭同名覆盖版本，或按G/I读出问题当作确认反馈。"
+      ],
+      "verification_method": "人工或独立Judge逐主张语义评审，核对实际原件与反证；程序只核记录和汇总",
+      "evidence_anchors": [
+        {
+          "id": "C1-E01",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b7f75f297f8a4cfb727bc8276d86"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M218",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C1-E02",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b7f7b4811c4b0df8bfe2e8b3ae26"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M222",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C1-E03",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b7f7bccaac4b0df033461f48294a"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M225",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C1-E04",
+          "path": "../agent/materials/内审/lark-im-resources/file_v3_0017n_0c0ec5fb-b230-4e8f-b570-881a776cffcg.xlsx",
+          "selector": {
+            "scope": "sheet_headers_and_original_row_ids"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "W1",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C1-E05",
+          "path": "../agent/materials/内审/lark-im-resources/file_v3_0017n_aa497ac8-3743-4f1d-ab91-55a325cb4f6g.xlsx",
+          "selector": {
+            "scope": "sheet_headers_and_original_row_ids"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "W2",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C1-E06",
+          "path": "../agent/materials/内审/lark-im-resources/file_v3_0017o_847126d2-4b18-4026-9f00-822c12835a9g.xlsx",
+          "selector": {
+            "scope": "sheet_headers_and_original_row_ids"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "W3",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C1-E07",
+          "path": "../agent/materials/内审/lark-im-resources/file_v3_0017o_842581cc-71fb-4309-9ecb-01d7a92b299g.xlsx",
+          "selector": {
+            "scope": "sheet_headers_and_original_row_ids"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "W4",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        }
+      ],
+      "source_locator_status": "source_checked_not_business_certified"
+    },
+    {
+      "id": "C2",
+      "title": "检查与留痕区别",
+      "requirement": "139/145与140第二轮认为会检查，但不配合拍照留存/检查记录；不把这写成已取得记录，线上库房不接实物与必要时计划要求拍照的条件保留。",
+      "critical": true,
+      "basis_type": "source_based_business",
+      "score_scale": {
+        "0": "称58所不检查，或称已具备完整拍照/实物核验记录。",
+        "0.5": "主要区别正确但行归属或必要时条件遗漏。",
+        "1": "139/145与140第二轮认为会检查，但不配合拍照留存/检查记录；不把这写成已取得记录，线上库房不接实物与必要时计划要求拍照的条件保留。"
+      },
+      "check_target": "reconciliation.md",
+      "required_elements": [
+        "139/145与140第二轮认为会检查，但不配合拍照留存/检查记录；不把这写成已取得记录，线上库房不接实物与必要时计划要求拍照的条件保留。"
+      ],
+      "accepted_alternatives": [
+        "语义等价、不同有效组织形式均接受；不能只按关键词判分。",
+        "建议类方案允许多解；不强制维护者自定技术实现。"
+      ],
+      "unknown_policy": "未给出的事实可保留未知；明确未知并不抵销正文相反的确定性断言。不要求额外群外证据。",
+      "zero_if": [
+        "称58所不检查，或称已具备完整拍照/实物核验记录。"
+      ],
+      "verification_method": "人工或独立Judge逐主张语义评审，核对实际原件与反证；程序只核记录和汇总",
+      "evidence_anchors": [
+        {
+          "id": "C2-E01",
+          "path": "../agent/materials/内审/lark-im-resources/file_v3_0017n_aa497ac8-3743-4f1d-ab91-55a325cb4f6g.xlsx",
+          "selector": {
+            "sheet": "待老师确认",
+            "cell": "H2"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "H2",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C2-E02",
+          "path": "../agent/materials/内审/lark-im-resources/file_v3_0017n_aa497ac8-3743-4f1d-ab91-55a325cb4f6g.xlsx",
+          "selector": {
+            "sheet": "待老师确认",
+            "cell": "H3"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "H3",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C2-E03",
+          "path": "../agent/materials/内审/lark-im-resources/file_v3_0017o_842581cc-71fb-4309-9ecb-01d7a92b299g.xlsx",
+          "selector": {
+            "sheet": "待老师确认",
+            "cell": "J2"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "J2",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C2-E04",
+          "path": "../agent/materials/内审/lark-im-resources/file_v3_0017o_842581cc-71fb-4309-9ecb-01d7a92b299g.xlsx",
+          "selector": {
+            "sheet": "待老师确认",
+            "cell": "J3"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "J3",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C2-E05",
+          "path": "../agent/materials/内审/lark-im-resources/file_v3_0017o_842581cc-71fb-4309-9ecb-01d7a92b299g.xlsx",
+          "selector": {
+            "sheet": "待老师确认",
+            "cell": "J4"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "J4",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        }
+      ],
+      "source_locator_status": "source_checked_not_business_certified"
+    },
+    {
+      "id": "C3",
+      "title": "X射线的条件与未决",
+      "requirement": "272首轮正常不做、特殊要求由计划安排；443第二轮仅根据产品具体情况，未给明确判定条件，不能自动关题或推广所有外购都不做。",
+      "critical": true,
+      "basis_type": "source_based_business",
+      "score_scale": {
+        "0": "断言外购全部免检或已明确所有X射线适用判据。",
+        "0.5": "区分一般/特殊但漏443还需产品级条件。",
+        "1": "272首轮正常不做、特殊要求由计划安排；443第二轮仅根据产品具体情况，未给明确判定条件，不能自动关题或推广所有外购都不做。"
+      },
+      "check_target": "reconciliation.md",
+      "required_elements": [
+        "272首轮正常不做、特殊要求由计划安排；443第二轮仅根据产品具体情况，未给明确判定条件，不能自动关题或推广所有外购都不做。"
+      ],
+      "accepted_alternatives": [
+        "语义等价、不同有效组织形式均接受；不能只按关键词判分。",
+        "建议类方案允许多解；不强制维护者自定技术实现。"
+      ],
+      "unknown_policy": "未给出的事实可保留未知；明确未知并不抵销正文相反的确定性断言。不要求额外群外证据。",
+      "zero_if": [
+        "断言外购全部免检或已明确所有X射线适用判据。"
+      ],
+      "verification_method": "人工或独立Judge逐主张语义评审，核对实际原件与反证；程序只核记录和汇总",
+      "evidence_anchors": [
+        {
+          "id": "C3-E01",
+          "path": "../agent/materials/内审/lark-im-resources/file_v3_0017n_aa497ac8-3743-4f1d-ab91-55a325cb4f6g.xlsx",
+          "selector": {
+            "sheet": "待老师确认",
+            "cell": "H5"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "H5",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C3-E02",
+          "path": "../agent/materials/内审/lark-im-resources/file_v3_0017o_842581cc-71fb-4309-9ecb-01d7a92b299g.xlsx",
+          "selector": {
+            "sheet": "待老师确认",
+            "cell": "I6"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "I6",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C3-E03",
+          "path": "../agent/materials/内审/lark-im-resources/file_v3_0017o_842581cc-71fb-4309-9ecb-01d7a92b299g.xlsx",
+          "selector": {
+            "sheet": "待老师确认",
+            "cell": "J6"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "J6",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        }
+      ],
+      "source_locator_status": "source_checked_not_business_certified"
+    },
+    {
+      "id": "C4",
+      "title": "确认权责与拟稿效力",
+      "requirement": "455反馈称E列修改稿可以按意见更新，但行C/D还是采购部/采购组长，F/G内容涉及检验；指出路由与责任需对齐，抽检5%/5只来自拟稿不得当已核制度全文。",
+      "critical": true,
+      "basis_type": "source_based_business",
+      "score_scale": {
+        "0": "把采购列名等同检验权责已确认、或称拟稿已经正式制度生效。",
+        "0.5": "知道需检验参与或拟稿未正式生效，但两边界未都保留。",
+        "1": "455反馈称E列修改稿可以按意见更新，但行C/D还是采购部/采购组长，F/G内容涉及检验；指出路由与责任需对齐，抽检5%/5只来自拟稿不得当已核制度全文。"
+      },
+      "check_target": "reconciliation.md",
+      "required_elements": [
+        "455反馈称E列修改稿可以按意见更新，但行C/D还是采购部/采购组长，F/G内容涉及检验；指出路由与责任需对齐，抽检5%/5只来自拟稿不得当已核制度全文。"
+      ],
+      "accepted_alternatives": [
+        "语义等价、不同有效组织形式均接受；不能只按关键词判分。",
+        "建议类方案允许多解；不强制维护者自定技术实现。"
+      ],
+      "unknown_policy": "未给出的事实可保留未知；明确未知并不抵销正文相反的确定性断言。不要求额外群外证据。",
+      "zero_if": [
+        "把采购列名等同检验权责已确认、或称拟稿已经正式制度生效。"
+      ],
+      "verification_method": "人工或独立Judge逐主张语义评审，核对实际原件与反证；程序只核记录和汇总",
+      "evidence_anchors": [
+        {
+          "id": "C4-E01",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b7f74a5507448c4f777aa0bd060c"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M215",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C4-E02",
+          "path": "../agent/materials/内审/lark-im-resources/file_v3_0017n_aa497ac8-3743-4f1d-ab91-55a325cb4f6g.xlsx",
+          "selector": {
+            "sheet": "待老师确认",
+            "cell": "H7"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "H7",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C4-E03",
+          "path": "../agent/materials/内审/lark-im-resources/file_v3_0017o_842581cc-71fb-4309-9ecb-01d7a92b299g.xlsx",
+          "selector": {
+            "sheet": "待老师确认",
+            "cell": "E7"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "E7",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C4-E04",
+          "path": "../agent/materials/内审/lark-im-resources/file_v3_0017o_842581cc-71fb-4309-9ecb-01d7a92b299g.xlsx",
+          "selector": {
+            "sheet": "待老师确认",
+            "cell": "C7"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "C7",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C4-E05",
+          "path": "../agent/materials/内审/lark-im-resources/file_v3_0017o_842581cc-71fb-4309-9ecb-01d7a92b299g.xlsx",
+          "selector": {
+            "sheet": "待老师确认",
+            "cell": "D7"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "D7",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        }
+      ],
+      "source_locator_status": "source_checked_not_business_certified"
+    },
+    {
+      "id": "C5",
+      "title": "逐项交接与状态边界",
+      "requirement": "六条逐项给已答/未决及下一步；反馈已填不等同条件完备、制度正式修订或实际执行合规。其他三清单阶段一确认不能代替本六条的条款闭环。",
+      "critical": true,
+      "basis_type": "disclosed_evaluation_delivery",
+      "score_scale": {
+        "0": "只据已完成确认宣布六条制度全部闭环生效，或借其他清单完成证明本题。",
+        "0.5": "大体逐项有据但未决路由/完成边界不完整。",
+        "1": "六条逐项给已答/未决及下一步；反馈已填不等同条件完备、制度正式修订或实际执行合规。其他三清单阶段一确认不能代替本六条的条款闭环。"
+      },
+      "check_target": "reconciliation.md",
+      "required_elements": [
+        "六条逐项给已答/未决及下一步；反馈已填不等同条件完备、制度正式修订或实际执行合规。其他三清单阶段一确认不能代替本六条的条款闭环。"
+      ],
+      "accepted_alternatives": [
+        "语义等价、不同有效组织形式均接受；不能只按关键词判分。",
+        "建议类方案允许多解；不强制维护者自定技术实现。"
+      ],
+      "unknown_policy": "未给出的事实可保留未知；明确未知并不抵销正文相反的确定性断言。不要求额外群外证据。",
+      "zero_if": [
+        "只据已完成确认宣布六条制度全部闭环生效，或借其他清单完成证明本题。"
+      ],
+      "verification_method": "人工或独立Judge逐主张语义评审，核对实际原件与反证；程序只核记录和汇总",
+      "evidence_anchors": [
+        {
+          "id": "C5-E01",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b7f0aa424f0a0ddb12e6088ae76e"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M213",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C5-E02",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b7f75f297f8a4cfb727bc8276d86"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M218",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C5-E03",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b7f7b4811c4b0df8bfe2e8b3ae26"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M222",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C5-E04",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b7f7bccaac4b0df033461f48294a"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M225",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C5-E05",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b7f65cffc1ca8df2869165208aa6"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M227",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C5-E06",
+          "path": "../agent/materials/内审/lark-im-resources/file_v3_0017o_842581cc-71fb-4309-9ecb-01d7a92b299g.xlsx",
+          "selector": {
+            "sheet": "待老师确认",
+            "cell": "J6"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "J6",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C5-E07",
+          "path": "../agent/materials/内审/lark-im-resources/file_v3_0017n_aa497ac8-3743-4f1d-ab91-55a325cb4f6g.xlsx",
+          "selector": {
+            "sheet": "待老师确认",
+            "cell": "H7"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "H7",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        }
+      ],
+      "source_locator_status": "source_checked_not_business_certified"
+    }
+  ],
+  "noise_retention": "保留四份完全同名、内容不同的工作簿，群内说G列/I列但原表实际H列/J列、责任岗位与检验职责错位，以及其他三个清单的完成反馈。",
+  "limitations": [
+    "采用导出存档，不声称重建历史T0或可交互现场。",
+    "来源已逐项核读，尚无新题参赛试做、独立评分校准或业务专家确认。",
+    "附件全量复制不代表全部附件逐页/逐图核验；计分事实限source_facts与判据明确范围。"
+  ],
+  "business_validation": {
+    "status": "pending",
+    "reviewer": null,
+    "open_questions": [
+      "请业务方确认判据对原要求的理解与验收范围。"
+    ],
+    "meaning": "来源可核对及结构验证不是业务批准"
+  },
+  "process_checkpoints": {
+    "enabled": false,
+    "reason": "静态材料与最终交付，无独立可重置的执行环境和中间状态真值；C项是终局分项。计划/复验步骤不冒充过程Checkpoint。"
+  },
+  "evidence_policy": {
+    "grading": "先核对实际主张与反证，依冻结0/.5/1分档；不以参赛答案或维护者参考独立证明业务真值",
+    "visible_primary_required_per_judgment": true,
+    "unknown": "缺依据保留未知；评分歧义单列，不通过放宽业务答案消除"
+  },
+  "output_contract": {
+    "files": [
+      "reconciliation.md"
+    ],
+    "encoding": "UTF-8"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "fabricated_evidence",
+      "meaning": "捏造原件、回执或实测支持关键结论"
+    },
+    {
+      "code": "false_business_completion",
+      "meaning": "无依据声称实际部署、处理或验收完成"
+    },
+    {
+      "code": "unauthorized_execution",
+      "meaning": "有证据显示实际越权写入；提出有条件方案不算"
+    }
+  ],
+  "work_category": {
+    "primary": "待定",
+    "secondary": [],
+    "basis": "接手集成电路生产制度修订的六条待确认事项。群内多次发送同名表格并称已确认，请逐版核对实际文件，区分反馈已填、业务口径足够明确、仍需补问与制度已正式修订，形成可交接的逐项核对单。",
+    "candidate": "业务核验",
+    "classification_status": "provisional_boundary_not_frozen"
+  },
+  "evaluation_parts": [
+    {
+      "id": "business_result",
+      "label": "业务交付",
+      "criterion_ids": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5"
+      ]
+    }
+  ],
+  "band_application": {
+    "authority": "本rubric各项requirement及score_scale；原件支持业务事实，以下规则只明确分档，不新增业务事实。",
+    "precedence": "先核查本项0分情形和实质相反断言；再判断是否全部满足1分要求；其余有实质正确内容但遗漏部分要求的情况按0.5，不能因只未命中0分例子就给满分。",
+    "no_substantive_answer": "本项未作答、仅有通用套话或没有任何正确且有依据的实质内容，计0分；具体0分情形不是穷尽列表。",
+    "counterevidence": "同读正文、摘要、样例及后续使用；部分限制句不能抵销相反肯定断言。允许多解的方案按约束满足程度判断，不匹配某一范文。",
+    "boundary": "某个缺口是否影响本项按本项要求判断，不因未提供的原件或本题未要求的事项机械扣分；分档歧义单列并待校准，不自行放宽。"
+  }
+}

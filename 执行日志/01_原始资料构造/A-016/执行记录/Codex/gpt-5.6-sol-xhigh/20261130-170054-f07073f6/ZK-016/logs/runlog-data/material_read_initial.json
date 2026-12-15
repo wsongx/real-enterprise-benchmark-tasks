@@ -1,0 +1,17 @@
+{
+  "reads": [
+    {"path":"input/task.md","sha256":"7a66b1c216f4b078a4d5ed2647c93644756172293343f03e742304d28eda6450","range":"complete","result":"success"},
+    {"path":"input/materials/chat.md","sha256":"86c4435d3205cbf454cd0c50825db7cbc68a5d3f8ce11e7ef0e409d9babf0cb9","range":"complete","result":"success"},
+    {"path":"input/materials/存档说明.md","sha256":"1777375162d0812e944b2d858ee163deb5b058a9a12168569c9de73a6116407a","range":"complete","result":"success"},
+    {"path":"input/materials_manifest.json","sha256":"0b0eb8bafd326711c58aacb6059cfe871c286251e67a44a3c8e94dd20fa23ddc","range":"complete","result":"success"},
+    {"path":"source_manifest.json","range":"complete","result":"success"},
+    {"path":"config.json","range":"complete","result":"success"}
+  ],
+  "key_findings": [
+    "Contract review requires parallel selection only in the marked scope; other reviews currently select one person.",
+    "A single rejection in contract review causes everyone in that step to execute again.",
+    "Production notice also requires multiple planners in parallel.",
+    "A release statement says contract and production-notice countersignature was added and applies to new projects.",
+    "Later messages report selected people could not be removed; the final message says clicking the same person again cancels the selection."
+  ]
+}

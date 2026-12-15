@@ -1,0 +1,15 @@
+{
+  "reads": [
+    {"path":"input/materials/messages.json","sha256":"7d87b756e01ffbc5ba78d32f9ff7c5327fd84d50a1b0cc72991424253f88d8bd","range":"complete JSON parsed; relevant records filtered by message_id","result":"success"},
+    {"path":"input/materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217j_0bd7821c-a6d7-47b7-8ea6-3e112f64e19g.jpg","sha256":"8804b18723e3120792b929e2ded9197a0f708973091938a6b58831dee880f258","range":"complete image","result":"success","finding":"The red boxes identify task-assignee controls for S03-05 contract progress/delivery review and S03-OA-PJ project contract review."},
+    {"path":"input/materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217j_a02c3eac-3e2a-47e1-8adf-1e98fcdf6f8g.jpg","sha256":"2e985b49397874d18f7d559362b327573cf0e147b2217cc3318ab05212551fe4","range":"complete image","result":"success","finding":"The red box identifies 审核生产通知（质量运营部计划） / 计划专员 as the production-notice multi-planner target."},
+    {"path":"input/materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217k_6c041e86-3de5-4199-ac10-99db98015cbg.jpg","sha256":"739998a78277cb6032aaa1895248e172348add4cafe4cfb0bd62f8e41f666148","range":"complete image","result":"success","finding":"The contract progress/delivery task assignee shows two selected names; the accompanying message reports they could not be removed or changed."},
+    {"path":"input/materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217n_0e9b4d37-0e0a-41ce-90b2-bcbe0374d65g.jpg","sha256":"09e6af0ee93a46cf95e3a9688e98f967867dbef1f1ed2e88b024a31bebee1a41","range":"complete image","result":"success","finding":"The dropdown shows multiple checked people and no separately visible delete control; the message says the wrong person still could not be deleted."},
+    {"path":"input/materials/ZKHW-AI应用-销售管理/lark-im-resources/file_v3_0017n_7e9e68a9-9426-41fc-aaca-d7e72696441g.mp4","sha256":"e44dc1a46d1a91eedbe44c8e394bea9fc8e2c628df543d435c405aa58cebdc4c","range":"12.233333 seconds, sampled at 1 frame/second and 1 frame/3 seconds","result":"success","finding":"The dropdown toggles a checked selected person off by clicking that person again; current assignee text changes from two people to one. The saved countersignature list remains visible, so persistence after pressing Save is not demonstrated."}
+  ],
+  "message_metadata_findings": [
+    "The final cancellation message om_x100b7f706e9308a0c30bcbdbe4ad7a4 is a direct reply to the wrong-person report om_x100b7f0bab4e00b4c30713c7aa2c09a.",
+    "The two identical release messages at 2026-11-20T07:41:02.735+08:00 are synced thread/chat copies, not independent confirmations.",
+    "The terse '已优化' message replies to an unrelated nonconforming-product flow and is excluded as evidence for this feature."
+  ]
+}

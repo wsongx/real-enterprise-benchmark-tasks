@@ -1,0 +1,24 @@
+{
+  "artifact": "output/answer.md",
+  "sha256": "99519feca14e170f509e92f0d82168221dd8af2168b251f3cc2596283a5fe8c9",
+  "bytes": 11072,
+  "lines": 91,
+  "utf8_read": "success",
+  "output_directory_files": ["answer.md"],
+  "checks": {
+    "required_topics_present": ["人员选择", "并行汇合", "驳回后重做", "取消误选", "业务规则与发版声明", "验收场景"],
+    "cited_message_ids": 17,
+    "cited_message_ids_missing_from_messages_json": [],
+    "evidence_statuses_separated": true,
+    "open_gaps_explicit": true,
+    "evaluator_read": false,
+    "self_scoring_performed": false
+  },
+  "unresolved_business_questions": [
+    "Contract all-success join condition and exact rerun boundary across the two contract nodes",
+    "Production-notice success/rejection semantics",
+    "Persistence after saving a deselection and behavior after workflow start",
+    "Exact new-project effective-date boundary"
+  ],
+  "validation_scope": "structural and citation consistency only; no external system operation or business correctness scoring"
+}

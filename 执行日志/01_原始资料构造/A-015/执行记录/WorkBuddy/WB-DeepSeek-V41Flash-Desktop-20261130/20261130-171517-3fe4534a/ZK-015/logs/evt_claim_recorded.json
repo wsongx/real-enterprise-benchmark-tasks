@@ -1,0 +1,12 @@
+{
+  "claims": [
+    {"claim": "两份同名《销售内勤SOP-上线.xlsx》A1-F12 逐格一致，版本B仅新增G/H/I三列", "support": "两文件 sha256 fa2b531c…/1e29ecab…，python 逐格比对结果（logs/dump_xlsx.py 输出）", "type": "fact_from_artifact"},
+    {"claim": "调整方案与确认结果以确认版G/I列为准：I2-I7、I9-I12=无误；I8为收款提醒部分答复", "support": "file_v3_00176_3a9e2774-…xlsx Sheet1 I列提取", "type": "fact_from_artifact"},
+    {"claim": "收敛后线上保留7项（K1-K7）、删除13项（D1-D13）、独立发起3项（I-1至I-3）、待确认3项（W1-W3）", "support": "逐行对照表第3节＋G列原文＋I列确认＋群消息佐证", "type": "inference_from_artifacts"},
+    {"claim": "独立发起口径已确认但现网验证未完成：王洁10:46:29报告同事实际发起不了，失败细节未获", "support": "om_x100b61e7b69ef4a4df23a43095f5a59、om_x100b61e04ed4b4a8c13c0f18ffdbae3、om_x100b61e04c7ec0a4dd7cd493591debb；存档末条om_x100b61e04bfbb0a0c481c5c9bbdc138（10:49:55）", "type": "statement_plus_archive_boundary"},
+    {"claim": "收款提醒四项参数中两项未答复、两项为I8答复引入的未定实现条件", "support": "版本B H8/I8原文对照（第6节表格）", "type": "fact_plus_inference"},
+    {"claim": "I列填写人归属未知，不声称每位老师逐行本人确认", "support": "xlsx无作者字段；群内仅杨婷om_x100b61e7953e9480ce9d7f2bf756b09与王洁om_x100b61e7bfdd7ca8df78d2bea28a2b3可对应", "type": "inference_uncertainty_kept"},
+    {"claim": "验收例子均为判定条件设计，本轮未操作现网，验收状态=未执行", "support": "存档说明.md权限边界＋材料内无现网回执", "type": "inference_from_archive_boundary"}
+  ],
+  "uncertainties_kept": ["独立发起失败的页面操作与提示细节", "收款提醒到期日取值来源与付款完成判定方式", "I列各格填写人", "撤回消息om_x100b61e72b5054a4c45cda4265322e1内容", "快照窗口后的群内后续答复"]
+}

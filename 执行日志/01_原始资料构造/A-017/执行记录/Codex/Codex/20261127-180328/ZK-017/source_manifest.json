@@ -1,0 +1,30 @@
+{
+  "schema": "benchmark-input-snapshot-v1",
+  "run_id": "20261127-180328",
+  "config_id": "Codex",
+  "task_id": "ZK-017",
+  "task_version": "0.3.0-dev.2",
+  "source_root": "D:\\project\\benchmark\\tasks\\real-enterprise-v0.3",
+  "exporter": {
+    "path": "D:\\project\\benchmark\\tasks\\real-enterprise-v0.3\\prepare_task.py",
+    "sha256": "1cd6fbad94f5ab75fb9fa2c55e09f32be99e00c129f88b18fc1c285161ca4699",
+    "command_scope": "ZK-017 only; Agent-visible input only"
+  },
+  "export_root": "D:\\project\\benchmark测试\\执行\\Codex\\Codex\\20261127-180328\\ZK-017\\input",
+  "identity_files": [
+    {"path":"task.md","sha256":"8b9e5b19a7b67e4bdce92f5c7ed3d95ec08e460a6b99d563a92d8ec03513cb23","size_bytes":2547},
+    {"path":"materials_manifest.json","sha256":"8619274d108290792e8c6e76595f17c312ccab3166c11b01b4037045aafb7889","size_bytes":14045},
+    {"path":"materials/存档说明.md","sha256":"a5622e4363b9ce33f75eeeda586939e614d3fef494aa5f706e63864c440fcd0b","size_bytes":1273},
+    {"path":"materials/chat.md","sha256":"1d178010890380886b218c91e53c239d7029be418d575b209d508a9840c2b231","size_bytes":16661},
+    {"path":"materials/messages.json","sha256":"b7cebad980846607e43ecf126eeb90494c357989560d1e616062432823861bda","size_bytes":114153},
+    {"path":"materials/channels/HR/chat.md","sha256":"16df435e9d754b214ff1615aa6669689e8108d6af82d259bc91e044591c9ad53","size_bytes":3329},
+    {"path":"materials/channels/HR/messages.json","sha256":"07c10a1ad2725deba91d8e4198968a2aaf96be17160ea451038882263d51fa11","size_bytes":28517}
+  ],
+  "material_file_count": 25,
+  "complete_material_hash_index": "input/materials_manifest.json",
+  "input_reuse": false,
+  "historical_context_reuse": false,
+  "evaluator_exported": false,
+  "scope_note": "仅导出并读取本题 input；未读取 evaluator、旧答案、其他题产物或评分。",
+  "user_instruction": "读取 D:\\project\\benchmark\\docs\\Codex监控采集使用说明.md，启用 codex_monitor.py。日志遵守 D:\\project\\benchmark\\tasks\\real-enterprise-v0.1\\运行日志格式.md。本次只执行 ZK-017；任务来源 D:\\project\\benchmark\\tasks\\real-enterprise-v0.3；使用该目录的 prepare_task.py，仅导出本题 Agent 可见 input；使用当前模型和思考设置，创建新 run，完整记录九环节，不自评、不读取旧答案、其他题产物或评分。"
+}

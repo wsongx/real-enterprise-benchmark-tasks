@@ -1,0 +1,83 @@
+{
+ "purpose": "四版附件逐版读取并逐单元格比对",
+ "reads": [
+  {
+   "version": "V1",
+   "message_id": "om_x100b7f0aa854ccb8df84ec0f6164515",
+   "sha256": "3016142f9c6970bb71ccb58ebbc13868b4dc149f2acc24b230b2858047b0fdde",
+   "sheet": "待老师确认",
+   "range": "A1:J7 全表",
+   "result": "ok"
+  },
+  {
+   "version": "V2",
+   "message_id": "om_x100b7f75f28144a4c0a7f9916463169",
+   "sha256": "0da09f5bdc3ac1d91cfc2b7dfac531aa7b82a0cedea5cb538b4c94f43ced54d6",
+   "sheet": "待老师确认",
+   "range": "A1:J7 全表",
+   "result": "ok"
+  },
+  {
+   "version": "V3",
+   "message_id": "om_x100b7f7b4f73f0a4df1d0fc552dadec",
+   "sha256": "955ac727ba15e044ed8391d0ba3730756e5d0f602d3a4a016b02d8e31b6426d3",
+   "sheet": "待老师确认",
+   "range": "A1:J7 全表",
+   "result": "ok"
+  },
+  {
+   "version": "V4",
+   "message_id": "om_x100b7f7bcc86447cb3aba95f5fce769",
+   "sha256": "cb494395588544d6fb3a29d894768e6fafc14b1d58a5741bbf129bf259524971",
+   "sheet": "待老师确认",
+   "range": "A1:J7 全表",
+   "result": "ok"
+  }
+ ],
+ "method": "zipfile + xml.etree 只读解析 sharedStrings 与 sheet XML，按 A1 地址取值，四版做集合差",
+ "diff_result": {
+  "v1_to_v2": {
+   "added": [
+    "H2",
+    "H3",
+    "H4",
+    "H5",
+    "H6",
+    "H7"
+   ],
+   "removed": [],
+   "changed": []
+  },
+  "v2_to_v3": {
+   "added": [
+    "I1",
+    "I2",
+    "I3",
+    "I4",
+    "I6",
+    "J1"
+   ],
+   "removed": [],
+   "changed": []
+  },
+  "v3_to_v4": {
+   "added": [
+    "J2",
+    "J3",
+    "J4",
+    "J6"
+   ],
+   "removed": [],
+   "changed": []
+  },
+  "A_to_G_identical_all_versions": true,
+  "row_keys_stable": [
+   "139",
+   "140",
+   "145",
+   "272",
+   "443",
+   "455"
+  ]
+ }
+}

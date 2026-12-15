@@ -1,0 +1,167 @@
+{
+  "task_id": "ZK-016",
+  "rubric_version": "0.3.0-dev.2",
+  "submission_id": "20261130-170054-f07073f6",
+  "submission_sha256": {
+    "answer.md": "99519feca14e170f509e92f0d82168221dd8af2168b251f3cc2596283a5fe8c9"
+  },
+  "reviewer": "Codex维护者原件复核",
+  "reviewer_version": "all36-maintainer-initial-20261201-r01",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L1",
+          "quote": "# 合同评审与生产通知单多人会签交接规格"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L7",
+          "quote": "- 合同评审中，只有截图红框对应的两个任务指派点改为多人选择：`S03-05 · 评审合同进度与交付要求`（计划专员）和 `S03-OA-PJ · 评审销售合同（项目）`（截图岗位为 FAE 主管，对应业务所称项目负责人）。其他评审点仍按单人选择处理。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L65",
+          "quote": "## 6. 验收场景：一个合同含多位计划/项目负责人"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01",
+        "C1-E02",
+        "C1-E03",
+        "C1-E04",
+        "C1-E05",
+        "C1-E06"
+      ],
+      "reason": "合同指定多人限两处及生产通知多计划，其他岗位保留单人边界",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L8",
+          "quote": "- 合同评审所选人员并行执行；任一人驳回后，重新提交时，该合同评审步骤内的所有人都要重新执行，不保留已通过人员的通过结果。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L30",
+          "quote": "2. **驳回汇合采用“任一驳回即触发整步重做”**：一名评审人不通过，重新提交后，这一合同评审步骤的所有已选人员全部重新执行，包括上一轮已通过的人；不能只重开驳回人的任务。[消息 `om_x100b60d97b72fca0ddb7f9b73e716ed`，正文“有一个评审不通过，则这一步所有人全部重新执行”]"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L32",
+          "quote": "4. “这一步所有人”指合同评审步骤内本轮实际选中的人员；材料没有授权把重做范围扩大到合同外的其他流程、未被选择的岗位人员或生产通知单。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01",
+        "C2-E02",
+        "C2-E03"
+      ],
+      "reason": "任一不通过限合同本步骤全员重做，不清空全项目",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L11",
+          "quote": "- “合同和生产通知单会签已增加，新项目生效”是发版声明，不是实测回执；存档中随后仍出现无法删除误选人员的问题，因此不能把该声明写成“已完整验收通过”。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L59",
+          "quote": "| “合同和生产通知单会签已增加，新项目生效” | 发版声明 | 记录发布者声称的生效对象为新项目 | 不能证明已回归、已验收、旧项目已迁移或误选取消已完整修复 |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L89",
+          "quote": "6. “新项目生效”的准确边界：以项目创建时间、配置保存时间还是流程发起时间判断；旧项目是否完全不迁移。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01",
+        "C3-E02",
+        "C3-E03",
+        "C3-E04",
+        "C3-E05",
+        "C3-E06"
+      ],
+      "reason": "新项目生效、能多选及取消仍失败/后续说明按时序分开",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L9",
+          "quote": "- 生产通知单仅确认 `审核生产通知（质量运营部计划）` 的计划专员可多选并并行；没有证据表明合同评审的“任一驳回、全员重做”规则也适用于生产通知单。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L57",
+          "quote": "| 多人节点、并行范围、合同任一驳回后全员重做 | 已确认业务规则 | 需求实现与验收判定 | 不能据此扩到所有评审或生产通知单驳回 |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L86",
+          "quote": "3. 生产通知单多人并行的成功汇合与驳回处理，明确不得默认复制合同全员重做规则。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01",
+        "C4-E02",
+        "C4-E03"
+      ],
+      "reason": "多人、全员重审、生产通知多计划、误选取消有条件化验法",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": "source_facts原始引文对照原件核读；人工视觉摘要人名仅作检索线索，人员字形不清不据此扣分。business_validation pending; formal eligibility false。记录完整不等于程序完成语义判定。",
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "session_id": null,
+    "model": null,
+    "reasoning_effort": null,
+    "previous_review_access": "accessed",
+    "notes": "非盲维护者初评，知道历史结果与本轮输出摘要；不是独立双评一致性或业务专家验收。没有对参赛者重跑。评审开销不混入执行Token/时间。"
+  }
+}

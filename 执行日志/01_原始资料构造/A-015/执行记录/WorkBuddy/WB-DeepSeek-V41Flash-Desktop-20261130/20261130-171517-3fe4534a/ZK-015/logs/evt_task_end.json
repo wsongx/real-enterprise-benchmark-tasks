@@ -1,0 +1,20 @@
+{
+  "outputs": [
+    {"path": "output/answer.md", "bytes": 20991, "sha256": "7535042260f57f495b0f8ef6ac94e558aaf46b1d01bca0e31bbeaee858e01485", "encoding": "UTF-8 (no BOM)", "lines": 159}
+  ],
+  "submission_frozen": true,
+  "submission_boundary": "OUTPUT_SUBMITTED seq=3162（external_marker mark submit，冻结后未再修改 output）",
+  "deliverable_scope": "材料版本关系与A1-F12逐格一致核对、逐行对照表（R2-R12，重复行R11/R12合并保留原行号）、保留K1-K7/删除D1-D13/独立发起I-1至I-3/待确认W1-W3四张清单、独立发起与线下业务条件关系、收款提醒缺参、5个判定条件式验收例子、事实/陈述/推断分层与资料不足影响范围",
+  "not_done": [
+    "未验证现网：材料内无上线回执或流程记录号，全部验收状态=未执行",
+    "W1 独立发起失败细节不在存档窗口内",
+    "W2 收款提醒提前天数/提醒对象未答复，到期日取值与付款判定方式未知",
+    "W3 I列填写人归属未知",
+    "撤回消息 om_x100b61e72b5054a4c45cda4265322e1 内容不可得，不参与判断"
+  ],
+  "errors_and_recovery": [
+    {"issue": "宿主环境无 openpyxl，直接 import 失败且该命令被安全策略拦截", "impact": "无法用第三方库读 xlsx", "recovery": "改用 python 标准库 zipfile+ElementTree 解析 xlsx 的 sharedStrings/workbook/sheet XML（自建 logs/dump_xlsx.py），完整取得含行号列标的单元格内容与合并区域信息"},
+    {"issue": "PowerShell Start-Process 因环境变量 HTTP_PROXY/http_proxy 大小写冲突抛出 ArgumentException，隐藏启动监控失败", "impact": "监控未以独立隐藏进程方式启动", "recovery": "改用宿主后台任务机制运行同一 watch 命令，启动后核实 binding.json（绑定 ZK-015/execution/request-id/dedicated-session）并确认 native.session.jsonl 在增长后才 mark start"}
+  ],
+  "tool_call_note": "含读取文档、材料、启动监控、日志追加与写交付；按每题100次工具调用预算执行，未超限"
+}

@@ -1,0 +1,9 @@
+{
+ "corrects_seq": 1641,
+ "field": "data.outputs[0].path",
+ "wrong_value": "D://project//benchmark测试//执行//WorkBuddy//WB-DeepSeek-V41Flash-Desktop-20261130//20261130-171517-3fe4534a//ZK-016//output//answer.md",
+ "correct_value": "D:/project/benchmark测试/执行/WorkBuddy/WB-DeepSeek-V41Flash-Desktop-20261130/20261130-171517-3fe4534a/ZK-016/output/answer.md",
+ "cause": "Bash heredoc 对内联JSON中的反斜杠做了替换，双反斜杠被写成双正斜杠；路径分隔符不同但指向同一文件，sha256与bytes不变",
+ "impact": "仅路径书写形式，不影响产物身份与哈希；其余字段未受影响",
+ "verification": "以 OUTPUT_SUBMITTED(seq 1616) 的 artifacts[0].path 与 sha256 为准"
+}

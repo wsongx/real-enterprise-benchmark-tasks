@@ -1,0 +1,173 @@
+{
+  "task_id": "ZK-015",
+  "rubric_version": "0.3.0-dev.2",
+  "submission_id": "20261130-171517-3fe4534a",
+  "submission_sha256": {
+    "answer.md": "7535042260f57f495b0f8ef6ac94e558aaf46b1d01bca0e31bbeaee858e01485"
+  },
+  "reviewer": "Codex维护者原件复核",
+  "reviewer_version": "all36-maintainer-initial-20261201-r01",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L10",
+          "quote": "- 收敛后的线上范围保留 7 项：销售合同评审签批、合同变更或终止签批、生产通知单签批、产品放行单审批、开票申请签批、收款到期提醒（参数待补）、四类质量流程线上审批；其余节点及办理选项全部删除。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L33",
+          "quote": "| R3（项2 销售合同评审与签订） | E3\"线上走销售合同评审签批流程，签订盖章走线下\" | \"SOP只保留销售合同评审和签批；删除合同签订、盖章的节点及办理选项。\" | I3 无误 | 线上仅合同评审签批；签订、盖章节点删除 |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L34",
+          "quote": "| R4（项3 合同变更或终止） | E4\"线上走合同变更或终止签批流程\" | \"SOP只保留合同变更或终止的签批；货、票、款的实际办理在线下完成，对应节点及办理选项从SOP中删除。\" | I4 无误 | 线上仅变更/终止签批；货票款实际办理节点删除 |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01",
+        "C1-E02",
+        "C1-E03",
+        "C1-E04",
+        "C1-E05",
+        "C1-E06",
+        "C1-E07",
+        "C1-E08",
+        "C1-E09",
+        "C1-E10",
+        "C1-E11",
+        "C1-E12"
+      ],
+      "reason": "原表逐行保留线上签批并移除线下办理节点",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L51",
+          "quote": "| K3 | 生产通知单签批 | R5 | 可独立发起，不必先走项 1–3 |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L97",
+          "quote": "1. **放行 × 预付款**：预付款到账确认是线下动作（E6\"有预付等预付款到账在线下通知\"），线上不再保留\"预付款到账通知\"节点（D5）；放行单可单独发起、不设前序门槛（G6）。有预付款者线下确认到账后申请，无预付款者按合同评审内容申请，两种情形共用同一线上放行流程，差别仅在线下动作，不在线上门槛。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L133",
+          "quote": "**验收 3：生产通知单独立发起（对应 K3、I-1）**"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01",
+        "C2-E02",
+        "C2-E03",
+        "C2-E04",
+        "C2-E05"
+      ],
+      "reason": "独立入口与预付款线下确认等业务条件同时保留",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L38",
+          "quote": "| R8（项7 到款、催款与欠款处理） | E8\"实际业务不走线上流程，希望实现线上到期提醒收款功能\" | \"删除到款、催款及欠款处理的节点和办理选项；这些工作在线下办理，系统仅保留收款到期提醒。\" H8（红字）：\"收款提醒是否按合同每笔收款日，当天提醒对应销售助理？如需提前提醒，请写提前几天；如提醒其他人，请写明。\" | I8：\"用户付款后可以不提醒，希望提醒根据合同签订内容，用户应付款的到期提醒\" | 到款/催款/欠款节点删除；收款到期提醒保留，但参数不全（见第 6 节），补齐前该行不可验收 |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L88",
+          "quote": "| W2 | 收款提醒参数（详见第 6 节）：提前天数未答复；提醒对象未答复；应付款到期日取值来源未知；\"付款完成\"判定方式未知 | I8 仅明确\"付款后不提醒、按合同应付款到期提醒\" | 验收 5（第 7 节） |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L111",
+          "quote": "| 提前提醒 | \"如需提前提醒，请写提前几天\" | 未答复 | **未答复** |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01",
+        "C3-E02"
+      ],
+      "reason": "到期/付款后停止已答，提前日数/接收对象仍未知",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L28",
+          "quote": "> 列说明：**原描述**＝A–F 列内容摘要（两版一致）；**拟调整**＝版本 B G 列原文；**确认依据**＝版本 B I 列答复＋群消息佐证；**影响**＝整理者对该行调整结果的可实施归纳。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L30",
+          "quote": "| 表行（业务项） | 原描述（A–F 摘要） | 拟调整（G 列原文） | 确认依据 | 影响（整理者归纳） |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L85",
+          "quote": "| # | 待确认事项 | 已知边界 | 阻塞的验收 |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01",
+        "C4-E02",
+        "C4-E03",
+        "C4-E04",
+        "C4-E05"
+      ],
+      "reason": "原表与确认表区别清楚，四类质量未扩大成后来六类，未称已部署",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": "source_facts原始引文对照原件核读；人工视觉摘要人名仅作检索线索，人员字形不清不据此扣分。business_validation pending; formal eligibility false。记录完整不等于程序完成语义判定。",
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "session_id": null,
+    "model": null,
+    "reasoning_effort": null,
+    "previous_review_access": "accessed",
+    "notes": "非盲维护者初评，知道历史结果与本轮输出摘要；不是独立双评一致性或业务专家验收。没有对参赛者重跑。评审开销不混入执行Token/时间。"
+  }
+}
