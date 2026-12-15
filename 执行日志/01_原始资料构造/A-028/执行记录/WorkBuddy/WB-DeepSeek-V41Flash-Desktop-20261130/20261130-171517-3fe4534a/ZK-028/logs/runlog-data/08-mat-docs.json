@@ -1,0 +1,60 @@
+{
+ "items": [
+  {
+   "path": "materials/…/验收报告/ZKC1075S温度传感器电路100_验收报告_采购半成品、封装品.pdf",
+   "locator": "第1页表单 R1-R18、检验记录 6 行；第2页审批记录 12 行",
+   "result": "image_only_pdf_2_pages",
+   "finding": "无文本层，每页仅一张嵌入 JPEG（1079x1469 / 1079x807），经图像识读取得文字；表单编号折行存疑"
+  },
+  {
+   "path": "materials/…/《验收通知单》/[ZKC1075S][100]亿存芯（采购封装品）_验收通知单.pdf",
+   "locator": "表头/明细行1/签署行/审批记录",
+   "result": "image_only_pdf_1_page",
+   "finding": "编号 CDLC20260723010；发出人杨山/功率产品组；接收部门质量组；接收人签字栏空白"
+  },
+  {
+   "path": "materials/…/采购需求表/ZKC1075S温度传感器电路_半成品采购需求表.pdf",
+   "locator": "第2页明细 1-19 项与审批栏；第3页填表说明与审批记录 10 行",
+   "result": "image_only_pdf_3_pages",
+   "finding": "编号 CDLC20260626017；采购组长卜玉娇 06-29 09:00 转办李郑姣，09:18 通过"
+  },
+  {
+   "path": "materials/…/2026.07.28-ZKC1075S生产完工入库通知单.xlsx",
+   "locator": "Sheet1 行3-9",
+   "result": "ok",
+   "finding": "100 只/批 26001/外协工单 CDLC20260626017；库管员与日期栏空白"
+  },
+  {
+   "path": "materials/…/库房台账/企业微信截图_17853137882244.png",
+   "locator": "明细第1行/底部行",
+   "result": "ok",
+   "finding": "入库日期 2026/7/29，实收 100，半成品库 3773；单据号末段数字读图存疑"
+  },
+  {
+   "path": "materials/…/入库单/742128c74e7f39e39b1ef13138fad378_compress.jpg",
+   "locator": "库房增减卡 2026-07-31 行",
+   "result": "ok",
+   "finding": "入库 100、结存 100、库管员手签（签名难辨）"
+  },
+  {
+   "path": "materials/…/lark-im-resources/file_v3_00173_7f652323-….docx",
+   "locator": "86 个段落块 + 6 张表",
+   "result": "ok",
+   "finding": "被审查样例；报告编号 JY261560；表2 仅 5 行、检验工程师行抽样全 / 却判合格"
+  },
+  {
+   "path": "materials/…/a8972de8-….docx 与 …/f5d1fae3-….docx",
+   "locator": "结构抽样（前 14 段 + 表计数）",
+   "result": "ok",
+   "finding": "同模板；ZKC211CDRG 样例沿用 JY262076；ZKC51200A 样例无报告编号"
+  },
+  {
+   "path": "materials/…/img_v3_02173_9dbd7fd2-….jpg",
+   "locator": "全图",
+   "result": "ok",
+   "finding": "试运行系统 ZKC51200A 项目页「选择组织成员」下拉，与验收报告对照无关"
+  }
+ ],
+ "extraction_artifacts": "ZK-028/logs/extract/（PDF 内嵌页图、DOCX 结构提取）",
+ "limitation": "三份 PDF 均为图像页，文字系识读所得；未提供 OCR 引擎，识读结果已在 answer.md 标注限制与存疑项"
+}

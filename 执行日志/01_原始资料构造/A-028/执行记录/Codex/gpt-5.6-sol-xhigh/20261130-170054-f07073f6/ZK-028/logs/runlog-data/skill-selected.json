@@ -1,0 +1,9 @@
+{
+  "explicitly_requested_by_user": [],
+  "selected": ["documents:documents", "pdf:pdf", "spreadsheets:Spreadsheets"],
+  "selection_basis": "ZK-028 requires read-only review of DOCX, scanned PDFs, and an XLSX attachment",
+  "not_selected": [
+    {"skill": "imagegen", "reason": "input screenshots required inspection, not image generation or editing"},
+    {"skill": "computer-use:computer-use", "reason": "no live application control was needed"}
+  ]
+}

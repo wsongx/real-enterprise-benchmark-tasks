@@ -1,0 +1,41 @@
+{
+ "conditions": {
+  "host_version": "5.11.0.1755",
+  "requested_model_id": "deepseek-v4.1-flash",
+  "effective_model_id": "deepseek-v4.1-flash",
+  "thinking_strength": null,
+  "tools_and_permissions": {
+   "observed_host": "workbuddy-desktop",
+   "permission_snapshot": null,
+   "permission_snapshot_missing_reason": "宿主界面未暴露可核验的完整权限/审批模式快照"
+  },
+  "skill_policy": "normal_discovery",
+  "budget_seconds_per_task": 1800,
+  "tool_call_limit_per_task": 100
+ },
+ "unknown_reasons": {
+  "thinking_strength": "界面与原生记录均未暴露思考档位字段，未猜测"
+ },
+ "evidence_refs": [
+  {
+   "field": "effective_model_id",
+   "path": "logs/usage-at-freeze/usage_summary.json",
+   "locator": "models_reported_by_usage_calls: deepseek-v4.1-flash 53/53"
+  },
+  {
+   "field": "host_version",
+   "path": "WORKBUDDY_APP_VERSION",
+   "locator": "5.11.0.1755"
+  },
+  {
+   "field": "session_id",
+   "path": "CODEBUDDY_SESSION_ID",
+   "locator": "dc2a8802-62c7-46eb-b41a-26837163d630"
+  },
+  {
+   "field": "request_id",
+   "path": "CODEBUDDY_CONVERSATION_REQUEST_ID",
+   "locator": "01a22bcd6f617231bc05f783fb6399f5"
+  }
+ ]
+}

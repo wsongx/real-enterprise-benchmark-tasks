@@ -1,0 +1,6 @@
+{
+ "error": "首次 watch 进程随启动它的 shell 退出而终止",
+ "detail": "Start-Process -WindowStyle Hidden 启动的监控进程在 17:34:35 写入 binding 与首份快照后退出，native.session.jsonl 停止增长；mark start/submit 已独立写入 run.log，未受影响",
+ "recovery": "改用宿主后台任务机制重启同一 watch 命令，输出至 logs/native-execution-live，绑定同一 session/request-id/task，从源文件头重新全量快照（167 行 / 714KB），未丢原生事件",
+ "not_business_rerun": true
+}

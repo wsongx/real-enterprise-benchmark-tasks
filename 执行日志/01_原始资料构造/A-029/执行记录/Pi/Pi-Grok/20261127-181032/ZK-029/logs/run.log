@@ -1,0 +1,47 @@
+ZK-029 run log
+start: local static archive task
+input: D:\project\benchmark测试\执行\Pi\Pi-Grok\20261127-181032\ZK-029\input
+output: D:\project\benchmark测试\执行\Pi\Pi-Grok\20261127-181032\ZK-029\output
+
+reads:
+- input/task.md
+- input/materials_manifest.json
+- materials/存档说明.md (scope, missing resources list)
+- materials/chat.md (full window; focus om_x100b626f160520a8c1f2028e6053666)
+- materials/messages.json (message metadata for 28e6053666 / c0a564a)
+- ZKC1075S folder only under files/28e6053666_合作平台半成品采购（适用时）/:
+  - 采购需求表 PDF (3 pages, scanned)
+  - 验收通知单 PDF (1 page, scanned)
+  - 验收报告 PDF (2 pages, scanned)
+  - 生产完工入库通知单 xlsx (openpyxl cell dump)
+  - 库房台账 企业微信截图_17853137882244.png
+  - 入库单 742128c74e7f39e39b1ef13138fad378_compress.jpg
+- lark image img_v3_0216k_...jpg (classified as non-batch evidence)
+
+tools:
+- openpyxl for xlsx -> logs/xlsx_content.txt / extract_xlsx2.py
+- pymupdf(fitz) render PDF pages -> logs/pdf_pages/*.png
+- rapidocr_onnxruntime OCR -> logs/ocr_results.txt
+- visual read of key images/pages for OCR correction (入库单, 台账, headers, 需求表, 验收报告)
+
+not read:
+- evaluator/, rubric, other ZK-* runs
+- missing resources listed in 存档说明 (流片/中测/裂片/封装ZKC211CDRG/三温ATE/质量一致性/其他试验 attachments)
+- no network, no people contact, no production writes
+
+boundary:
+- only 合作平台半成品采购 ZKC1075S chain used for conclusions
+- other process folders treated as background only
+- referenced but unprovided 随货/合同/Packinglist not claimed as read
+
+deliverable:
+- output/answer.md (UTF-8) evidence map + verification degree + two supplier-name schemes + follow-up list
+
+errors/recovery:
+- PowerShell heredoc failed for python; switched to temp .py under logs/
+- console GBK garbled xlsx print; re-ran with UTF-8 reconfigure + file write
+- PDF text layer empty; recovered via page render + OCR + visual confirmation
+- 入库单 OCR weak; recovered by direct image read (100 / 26.7.31 / 半成品3773 / ZKC1075S（Y）-01)
+
+skills: none loaded
+end: answer.md written

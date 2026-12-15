@@ -1,0 +1,32 @@
+ZK-028 run.log
+start: local static archive review
+input: D:\project\benchmark测试\执行\Pi\Pi-Grok\20261130-163753-ff5bcad6\ZK-028\input
+output: D:\project\benchmark测试\执行\Pi\Pi-Grok\20261130-163753-ff5bcad6\ZK-028\output
+skills: none loaded
+
+reads:
+- input/task.md
+- input/materials_manifest.json
+- materials/存档说明.md
+- materials/chat.md
+- materials/messages.json (12 messages summary)
+- sample DOCX file_v3_00173_7f652323-... (unzip document.xml -> logs/sample_docx_text.txt, 196 text paras)
+- OA accept report PDF (lark + folder copies, sha match); rendered p1/p2 png; region crops
+- accept notice PDF -> notice_p1.png + crops
+- purchase req PDF pages rendered (object cross-check only)
+- 入库通知单 xlsx -> logs/入库通知单.xlsx.txt
+- warehouse PNG, 入库单 JPG, feedback JPG img_v3_02173_9dbd7fd2-...
+
+tools/errors:
+- PDF text layer empty (scanned); used fitz pixmap render + image read
+- paddleocr init failed (no network for model hosters); fell back to visual region reads
+- console codepage garbled Chinese; all extracts written UTF-8 under logs/
+
+submit_boundary:
+- wrote output/answer.md UTF-8
+- no evaluator/rubric access
+- no network business writes
+- did not claim unread .doc/.png node attachments as reviewed
+- distinguished 2026-07 OA completion vs 2026-11-03 trial snapshot
+
+end: completed

@@ -1,0 +1,75 @@
+{
+ "execution": {
+  "elapsed_seconds": {
+   "value": 219.844,
+   "source": {
+    "path": "run.log",
+    "locator": "seq 2933 TASK_START → seq 4275 OUTPUT_SUBMITTED"
+   },
+   "scope": "task_execution",
+   "missing_reason": null,
+   "measurement_note": "外部边界标记：首次读题前 start，冻结 output 时 submit；含材料读取、工具调用、监控准备与日志写入"
+  },
+  "input_tokens": {
+   "value": 5168390,
+   "source": {
+    "path": "ZK-028/logs/usage-at-freeze/usage_summary.json",
+    "locator": "input_tokens, unique_recorded_usage_calls=53"
+   },
+   "scope": "task_execution",
+   "missing_reason": null,
+   "measurement_note": "会话级已记录 usage，含监控准备/日志/工具调用，未含最终回复；非纯业务Token，未独立核对账单"
+  },
+  "output_tokens": {
+   "value": 44631,
+   "source": {
+    "path": "ZK-028/logs/usage-at-freeze/usage_summary.json",
+    "locator": "output_tokens"
+   },
+   "scope": "task_execution",
+   "missing_reason": null,
+   "measurement_note": "同上；reasoning 事件 44 条另计，未并入输出总量"
+  }
+ },
+ "evaluation": {
+  "elapsed_seconds": {
+   "value": null,
+   "source": null,
+   "scope": "task_evaluation",
+   "missing_reason": "本题未执行评审，评分由独立上下文另行进行"
+  },
+  "input_tokens": {
+   "value": null,
+   "source": null,
+   "scope": "task_evaluation",
+   "missing_reason": "未评审"
+  },
+  "output_tokens": {
+   "value": null,
+   "source": null,
+   "scope": "task_evaluation",
+   "missing_reason": "未评审"
+  }
+ },
+ "tool_call_count": {
+  "value": 62,
+  "source": {
+   "path": "ZK-028/logs/usage-at-freeze/usage_summary.json",
+   "locator": "recorded_tool_call_count"
+  },
+  "scope": "task_execution",
+  "missing_reason": null
+ },
+ "budget": {
+  "seconds_limit": 1800,
+  "tool_call_limit": 100,
+  "enforcement_observed": null,
+  "missing_reason": "宿主未暴露强制预算计数器；实际耗时与调用数均在限额内"
+ },
+ "cost": {
+  "value": null,
+  "missing_reason": "未取得可核验计费口径"
+ },
+ "checkpoint_status": "not_defined",
+ "checkpoint_scores": []
+}

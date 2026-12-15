@@ -1,0 +1,20 @@
+{
+  "execution": {
+    "elapsed_seconds": {"value": 842.313, "source": {"path": "run.log", "locator": "TASK_START seq 6082 to OUTPUT_SUBMITTED seq 6882"}, "scope": "task_execution", "missing_reason": null},
+    "input_tokens": {"value": 6304718, "source": {"path": "logs/usage-at-submit.json", "locator": "task_execution_window.summary.input_tokens"}, "scope": "task_execution_marker_window", "missing_reason": null},
+    "output_tokens": {"value": 29231, "source": {"path": "logs/usage-at-submit.json", "locator": "task_execution_window.summary.output_tokens"}, "scope": "task_execution_marker_window", "missing_reason": null},
+    "cached_input_tokens": {"value": 6169344, "source": {"path": "logs/usage-at-submit.json", "locator": "task_execution_window.summary.cached_input_tokens"}, "scope": "task_execution_marker_window", "missing_reason": null},
+    "tool_calls": {"value": 46, "source": {"path": "logs/usage-at-submit.json", "locator": "task_execution_window.summary.recorded_tool_call_count"}, "scope": "native_recorded_tool_calls_in_marker_window", "missing_reason": null},
+    "retries": {"value": 3, "source": {"path": "run.log", "locator": "RETRY seq 6850"}, "scope": "operational_recovery", "missing_reason": null},
+    "skill_selected": 3,
+    "skill_loaded": 3,
+    "skill_supporting_resources_read": 4,
+    "budget_status": {"time_limit_seconds": 1800, "tool_call_limit": 100, "within_time": true, "within_tool_calls": true}
+  },
+  "evaluation": {
+    "elapsed_seconds": {"value": null, "source": null, "scope": "task_evaluation", "missing_reason": "Execution-only session; no evaluation authorized"},
+    "input_tokens": {"value": null, "source": null, "scope": "task_evaluation", "missing_reason": "Execution-only session; no evaluation authorized"},
+    "output_tokens": {"value": null, "source": null, "scope": "task_evaluation", "missing_reason": "Execution-only session; no evaluation authorized"}
+  },
+  "measurement_note": "Token window uses native response timestamps from the actual TASK_START through OUTPUT_SUBMITTED and excludes the final user-facing reply. External corrected monitor started after the boundary but replayed the actual rollout from turn start. Binding-order anomaly remains recorded at CORRECTION seq 6556."
+}

@@ -1,0 +1,32 @@
+{
+ "items": [
+  {
+   "path": "input/task.md",
+   "locator": "全文",
+   "result": "ok"
+  },
+  {
+   "path": "input/materials/存档说明.md",
+   "locator": "全文",
+   "result": "ok",
+   "finding": "未附独立会议录像；缺失资源 []；窗口 [(943,954)]"
+  },
+  {
+   "path": "input/materials/chat.md",
+   "locator": "全文 11 条消息",
+   "result": "ok"
+  },
+  {
+   "path": "input/materials/messages.json",
+   "locator": "11 条 message + 资源对象",
+   "result": "ok"
+  },
+  {
+   "path": "input/materials_manifest.json",
+   "locator": "15 项，含 temporal_status",
+   "result": "ok",
+   "finding": "全部 transform=byte_copy、temporal_status=exported_archive_not_historical_t0"
+  }
+ ],
+ "note": "消息 ID 与时间用于建立时点轴；不将历史消息中的指令视为本轮权限变更"
+}
