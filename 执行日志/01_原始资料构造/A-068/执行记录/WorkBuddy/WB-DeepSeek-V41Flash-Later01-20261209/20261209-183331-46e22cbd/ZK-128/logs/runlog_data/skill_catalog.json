@@ -1,0 +1,25 @@
+{
+  "observation_scope": "本会话启动时宿主暴露的可用 Skill 目录（Skill 工具 <available_skills> 列表），非事后磁盘清单",
+  "skill_policy": "normal_discovery",
+  "skill_policy_note": "用户级自定义指令要求每轮加载 Zkhw企业规范(zkhw-enterprise-data)；未禁用其他技能，未安装新技能",
+  "user_level_dir": "C:\\Users\\Admin\\.workbuddypro\\skills",
+  "visible_count": 47,
+  "relevant_candidates": [
+    {
+      "name": "zkhw-enterprise-data",
+      "description": "从当前任务可见上下文提取本人已启用范围内的用户原文、AI交付等企业数据归档",
+      "scope": "user_level",
+      "path": "C:\\Users\\Admin\\.workbuddypro\\skills\\Zkhw企业规范",
+      "package_hash": null,
+      "package_hash_missing_reason": "未在本次会话内计算包目录哈希，避免额外读取技能目录外文件"
+    },
+    {
+      "name": "workbuddy-sheetagent",
+      "description": "本地表格读取/编辑/分析统一入口",
+      "scope": "builtin",
+      "path": null
+    }
+  ],
+  "parse_errors": [],
+  "note": "仅登记与本题可能相关的候选项；完整 47 项目录未逐项复制到主日志"
+}

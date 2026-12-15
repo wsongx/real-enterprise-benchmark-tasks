@@ -1,0 +1,33 @@
+{
+  "reads": [
+    {
+      "path": "公司流程搬迁评估表.xlsx",
+      "sha256": "8cd6632e8b3a2663e1d3bca63c87c63dcbdfb6addb51e383e9e0cfe2f0d66306",
+      "locator": "Sheet2!A1:H46",
+      "method": "read-only typed openpyxl inspection",
+      "result": "45 process rows; 32 not-online rows; 13 already-online rows"
+    },
+    {
+      "path": "还未上线的流程.zip",
+      "sha256": "72f244976b4a966474a390ad63fda9830dc09e6d5a6c4f2340bee782bdfdccd3",
+      "locator": "central directory and supplied filename index",
+      "method": "read-only zip member enumeration",
+      "result": "33 members: 32 process originals plus one .ycache; every not-online table row maps by sequence and name"
+    },
+    {
+      "path": "FAE线上技术支持流程_原图渲染.png",
+      "sha256": "7b72b76c9289cce7634fb0eb3de305f2c4cb8e170ebeca0f71be1154c8556ee0",
+      "locator": "full image",
+      "method": "visual inspection",
+      "result": "roles, steps, outputs, 1-day and 7-day handling periods, and pause-function condition captured"
+    },
+    {
+      "path": "打标流程_原图渲染.png",
+      "sha256": "5f2b36e88170f07f10f152e7e72ed707a91bc55ed2282cc5721e58c3306ec1b9",
+      "locator": "full image",
+      "method": "visual inspection",
+      "result": "roles, steps 01-04 and 06-10, outputs, displayed handling periods, and first-item confirmation condition captured"
+    }
+  ],
+  "scope_limit": "The other 30 process originals were matched by filename only and were not page-reviewed, as allowed by the task."
+}

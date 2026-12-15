@@ -1,0 +1,16 @@
+{
+  "read_status": "completed",
+  "materials": [
+    {"path": "ZK-040/input/task.md", "result": "read", "finding": "Deliver role_change_spec.md; separate identity, HR roles, department/location, step roles, and existing assignees."},
+    {"path": "ZK-040/input/materials_manifest.json", "result": "read", "finding": "7 manifest entries: messages JSON, chat projection, archive note, and 4 provided images; two role-table screenshots share the same SHA-256."},
+    {"path": "ZK-040/input/materials/存档说明.md", "result": "read", "finding": "Static selected window ending 2026-11-26 14:52:51.656+08:00; missing background attachments are out of scope."},
+    {"path": "ZK-040/input/materials/chat.md", "result": "read", "finding": "Recovered role disagreement, separate Liu Yu task issue, scope restriction, and coordinator paraphrase."},
+    {"path": "ZK-040/input/materials/messages.json", "result": "read and structurally projected", "finding": "46 messages; parent/root relations show the 11:27 '没问题' replies to the Liu Yu account-deactivation question, not the Luo Min role proposal."},
+    {"path": "ZK-040/input/materials/ZKHW-AI应用-管理运营/lark-im-resources/img_v3_0217q_76162643-8497-4974-b284-9912a344bc0g.png", "result": "visually inspected", "finding": "Cropped table shows department 营销中心/营销支持部 and role 销售内勤 for visible steps."},
+    {"path": "ZK-040/input/materials/ZKHW-AI应用-管理运营/lark-im-resources/img_v3_0217q_f7e25181-1197-48f0-80db-22f0e96c829g.png", "result": "duplicate image verified by manifest SHA-256 and visually represented by identical-hash source", "finding": "Same SHA-256 as the preceding cropped table image."},
+    {"path": "ZK-040/input/materials/ZKHW-AI应用-管理运营/lark-im-resources/img_v3_0217q_df72fa60-595b-4d31-aeb1-97e7338e12ag.jpg", "result": "visually inspected", "finding": "Full table shows five visible rows 429, 489, 562, 621, 684 with S-0199/T23, S-0224/T23, S-0284, S-0332, S-0383; all display 营销中心/营销支持部/销售内勤."},
+    {"path": "ZK-040/input/materials/ZKHW-AI应用-管理运营/lark-im-resources/img_v3_0217q_4df0c7f1-365e-490a-a632-e02a3d18d65g.png", "result": "visually inspected", "finding": "Existing project view shows S-0063/ACK waiting for 采购助理, 按岗位认领: 刘雨, alongside other different-role steps."}
+  ],
+  "errors": [],
+  "network_used": false
+}

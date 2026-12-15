@@ -1,0 +1,169 @@
+{
+  "task_id": "ZK-035",
+  "rubric_version": "0.3.0-dev.2",
+  "submission_id": "20261130-170054-f07073f6",
+  "submission_sha256": {
+    "answer.md": "180cab1f019f0a1ca5a3fe35ef8e2957ee130bf3f4a7d629d4116b0922182251"
+  },
+  "reviewer": "Codex维护者原件复核",
+  "reviewer_version": "all36-maintainer-initial-20261201-r01",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L5",
+          "quote": "本轮应以 2026 年 11 月 19 日的后续确认为准：从“放行与交付”中移除内嵌的不合格品处置，保留一个可由目检、打标、出厂检等来源触发的“独立不合格品处置”大节点；检验人员只保留“发起不合格品流程”和“移交不合格品”两步，删除销售内勤中转。合格品继续按合格数量走主交付，不等待不合格品审批；不合格品在独立流程中完成处置与审批，审批完成的处置单及审批成果必须可完整打印、供下游查看，并随不合格实物移交。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L88",
+          "quote": "1. 合格品主交付与不合格品独立处置必须解耦，不合格审批周期不能卡住合格品交付。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L158",
+          "quote": "| 合格品继续交付 不合格品独立审批 | `om_x100b605d696900a8de1364707938d09`；确认回复 `om_x100b605d79958cacce3c06a2428a594` | 消息全文 |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01",
+        "C1-E02",
+        "C1-E03",
+        "C1-E04"
+      ],
+      "reason": "合格交付与不合格审批解耦，触发不只目检，三天不当整处置期限",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L27",
+          "quote": "| 11 月 19 日晚 | 检验只保留发起、移交两步，删除销售内勤；接收打印通知与不合格品实物移交合并到移交节点。 | 本稿最终流程口径。[消息 `om_x100b60d908fde8a0cf620945cb33451` 及三张随附截图]"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L90",
+          "quote": "3. 检验人员在独立流程中只保留“发起”和“移交”两步，销售内勤步骤删除。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L134",
+          "quote": "3. 检验只出现两个办理节点：发起、移交；销售内勤不出现待办。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01",
+        "C2-E02",
+        "C2-E03",
+        "C2-E04",
+        "C2-E05"
+      ],
+      "reason": "后期统一独立大节点/检验发起移交两步/删除销售与早期临时方式分开",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L48",
+          "quote": "   - 检验取得可完整打印的处置单及审批成果，核对实物与单据，再将不合格实物随单移交下一责任岗位。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L79",
+          "quote": "- 检验后所有需要继续下推的岗位都应能在流程中查看质量上传的处置单及审批成果。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L92",
+          "quote": "5. 审批成果需要随实例留存，完整打印后随不合格实物移交；下游岗位需要能查看成果。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01",
+        "C3-E02",
+        "C3-E03",
+        "C3-E04",
+        "C3-E05",
+        "C3-E06"
+      ],
+      "reason": "处置附件不代审批，审批附件完整打印随实物，下游可查看",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L44",
+          "quote": "   - 带入或关联来源工序、产品、批次和本次不合格数量，避免同一事项在内嵌流程和独立流程中重复办理。这里的“带入或关联”是目标接口建议；材料尚未确认具体字段、关联方式和必填规则。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L57",
+          "quote": "- **待确认接口**：不同来源工序由谁发起、发起后原工序如何继续、必须携带哪些产品/批次标识、一个来源事项与一个独立实例如何防重。杨婷确认删除内嵌流程和保留独立大节点，但对“来源工序、产品和批次”的关联含义明确表示未理解，并建议后续会上确认。[消息 `om_x100b60d246cfe0a0cf2754e76c022c7` 第 3 项；`om_x100b60d821ee4cb8ce49b969004d2a8`]"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L164",
+          "quote": "| 来源工序 产品 批次待确认 | `om_x100b60d246cfe0a0cf2754e76c022c7`；`om_x100b60d821ee4cb8ce49b969004d2a8` | 回复第 3 项及后续“可以再会上沟通” |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01",
+        "C4-E02",
+        "C4-E03",
+        "C4-E04",
+        "C4-E05"
+      ],
+      "reason": "来源工序/产品/批次关联仍未定，早期打印反馈不证后期两步已验收",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": "source_facts原始引文对照原件核读；人工视觉摘要人名仅作检索线索，人员字形不清不据此扣分。business_validation pending; formal eligibility false。记录完整不等于程序完成语义判定。",
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "session_id": null,
+    "model": null,
+    "reasoning_effort": null,
+    "previous_review_access": "accessed",
+    "notes": "非盲维护者初评，知道历史结果与本轮输出摘要；不是独立双评一致性或业务专家验收。没有对参赛者重跑。评审开销不混入执行Token/时间。"
+  }
+}

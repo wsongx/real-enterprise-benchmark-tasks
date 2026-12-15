@@ -1,0 +1,30 @@
+{
+  "results": [
+    {
+      "tool": "pdftoppm/pdfinfo",
+      "operation": "Render source PDF pages 5-8 at 180 DPI and inspect every rendered page",
+      "status": "success",
+      "outputs": ["logs/rendered-pdf/page-05.png", "logs/rendered-pdf/page-06.png", "logs/rendered-pdf/page-07.png", "logs/rendered-pdf/page-08.png"],
+      "finding": "Item ranges and cross-page continuations for 154 and 161 are visible; check marks and other distinct margin marks are present."
+    },
+    {
+      "tool": "python-docx with bundled Python",
+      "operation": "Extract all DOCX paragraphs and inspect run formatting",
+      "status": "success_after_utf8_retry",
+      "finding": "38 paragraphs, no tables, 3 explicit page breaks; paragraphs cover pages 5-8 and items 142-166."
+    },
+    {
+      "tool": "OOXML structural inspection",
+      "operation": "Inspect word/document.xml for highlight, shading and page-break tags",
+      "status": "success",
+      "finding": "0 highlight tags, 0 shading tags and 3 explicit page breaks."
+    },
+    {
+      "tool": "documents/render_docx.py",
+      "operation": "Pixel-render DOCX pages",
+      "status": "unavailable_after_first_failure",
+      "finding": "Bundled LibreOffice soffice.exe was not present/resolvable on PATH. The read-only review continued with full text extraction, OOXML structure and explicit page-break inspection; no claim depends on visual DOCX styling."
+    }
+  ],
+  "business_material_modified": false
+}

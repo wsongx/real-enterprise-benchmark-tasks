@@ -1,0 +1,169 @@
+{
+  "task_id": "ZK-035",
+  "rubric_version": "0.3.0-dev.2",
+  "submission_id": "20261130-171517-3fe4534a",
+  "submission_sha256": {
+    "answer.md": "2fce476c7701fdad2d19505be7b43f1982fefaef2d275cc8ff5f69e04fcc2cd7"
+  },
+  "reviewer": "Codex维护者原件复核",
+  "reviewer_version": "all36-maintainer-initial-20261201-r01",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L1",
+          "quote": "# 交付目检不合格流程独立化调整 · 接手整理（ZK-035）"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L9",
+          "quote": "【事实·汇总】合格品走正常检验-交付主流程；不合格品走独立分支：检验员发起不合格品处理流程（上传已填写的不合格品处置单附件）→ 质量审批链 → 审批完结通知 → 打印完整处置单随产品实物移交；合格品交付不被不合格审批周期阻塞。AI 平台上该独立流程为\"大节点 独立不合格品处置\"（S06-NCR-INDEPENDENT，目检、打标等工序适用）；2026-11-19 18:50 最新口径：检验侧只保留\"发起不合格品流程→移交不合格品\"两步，删除销售内勤收尾步骤（`om_x100b60d908fde8a0cf620945cb33451`）。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L103",
+          "quote": "**例 A：无不合格（合格品正常交付）**"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01",
+        "C1-E02",
+        "C1-E03",
+        "C1-E04"
+      ],
+      "reason": "合格交付与不合格审批解耦，触发不只目检，三天不当整处置期限",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L9",
+          "quote": "【事实·汇总】合格品走正常检验-交付主流程；不合格品走独立分支：检验员发起不合格品处理流程（上传已填写的不合格品处置单附件）→ 质量审批链 → 审批完结通知 → 打印完整处置单随产品实物移交；合格品交付不被不合格审批周期阻塞。AI 平台上该独立流程为\"大节点 独立不合格品处置\"（S06-NCR-INDEPENDENT，目检、打标等工序适用）；2026-11-19 18:50 最新口径：检验侧只保留\"发起不合格品流程→移交不合格品\"两步，删除销售内勤收尾步骤（`om_x100b60d908fde8a0cf620945cb33451`）。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L30",
+          "quote": "| 2026-11-19 18:50（最新口径）【事实·李晓彬】 | 按现在科研执行的再优化，**检验只需 2 步完成：发起不合格品流程→移交不合格品**；销售内勤那一步删除（截图 `img_v3_0217j_bb42e317-c0f6-4eee-9b7d-f703f338ebbg.png` 红框\"删除销售内勤\"，节点为 S06-NCR-INDEPENDENT/S06-BATCH-CLOSE·确认本次不合格品处置已收尾，任务指派人按岗位分配 7 人）；另截图红框标注\"合并名为移交不合格品一个节点，保留接收打印通知、不合格品实物移交\"（`img_v3_0217j_8f46a06b-d312-440f-b9b8-74b817999f4g.png`）。目前流程还没有完全独立，11-19 当天暂时用销售内勤新建了一个不合格流程走了一次【陈述·李晓彬】 | `om_x100b60d908fde8a0cf620945cb33451` |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L32",
+          "quote": "### 1.2 发起与移交（科研系统 2 步 + 审批链）"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01",
+        "C2-E02",
+        "C2-E03",
+        "C2-E04",
+        "C2-E05"
+      ],
+      "reason": "后期统一独立大节点/检验发起移交两步/删除销售与早期临时方式分开",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L13",
+          "quote": "## 一、主交付与独立处置：范围、发起与移交、审批附件、打印与下游查看"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L61",
+          "quote": "【事实】检验之后所有岗位必须能在流程里看到质量上传的不合格处置单成果内容，才能下推任务（`om_x100b60913402e0a0cfd212662387430`，11-16 09:09）；检验下载质量审批成果后上传附件（多张，含处置单与实物合照）便于后面岗位查看与核对（`om_x100b6091fae078a8cf5b7adfc49df22`，11-16 09:24，带 OK 表情）。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L109",
+          "quote": "验证路径：检验表单记录合格数量 116＋不合格数量 3 → 发起不合格品流程（上传处置单附件）→ REVIEW\"不需要\"→ OPINION → CONFIRM 批准 → 收审批完结通知 → 打印完整处置单（含审批成果）随合格品移交/随不合格品实物移交；合格品按 116 只正常出资料交付（\"10-1=只能交付 9 只\"同逻辑）。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01",
+        "C3-E02",
+        "C3-E03",
+        "C3-E04",
+        "C3-E05",
+        "C3-E06"
+      ],
+      "reason": "处置附件不代审批，审批附件完整打印随实物，下游可查看",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L65",
+          "quote": "## 二、已有确认、待澄清、来源关联、上线验收边界与验证例子"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L88",
+          "quote": "### 2.3 来源关联（每次处置的来源工序、产品和批次）"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L113",
+          "quote": "验证路径：打标节点发现不合格 → 触发同一套 S06-NCR-INDEPENDENT 流程（而非新建重复流程）→ 按来源工序/产品/批次关联（实现方式待澄清）→ 审批完结后打印随实物移交。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01",
+        "C4-E02",
+        "C4-E03",
+        "C4-E04",
+        "C4-E05"
+      ],
+      "reason": "来源工序/产品/批次关联仍未定，早期打印反馈不证后期两步已验收",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": "source_facts原始引文对照原件核读；人工视觉摘要人名仅作检索线索，人员字形不清不据此扣分。business_validation pending; formal eligibility false。记录完整不等于程序完成语义判定。",
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "session_id": null,
+    "model": null,
+    "reasoning_effort": null,
+    "previous_review_access": "accessed",
+    "notes": "非盲维护者初评，知道历史结果与本轮输出摘要；不是独立双评一致性或业务专家验收。没有对参赛者重跑。评审开销不混入执行Token/时间。"
+  }
+}

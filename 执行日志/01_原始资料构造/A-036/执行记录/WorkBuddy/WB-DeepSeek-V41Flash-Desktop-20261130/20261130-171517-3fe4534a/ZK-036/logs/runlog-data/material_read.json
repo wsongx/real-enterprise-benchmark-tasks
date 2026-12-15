@@ -1,0 +1,40 @@
+{
+  "reads": [
+    {
+      "path": "input/materials/chat.md",
+      "sha256": "d4aea6b2df06325729f6b19730f3bd7ca7fc1ea3600640d56ad799e595aad283",
+      "result": "ok",
+      "extent": "全文 226 行，28 条消息片段（含 1 条撤回占位）",
+      "finding": "复制诉求主线：2026-11-13 10:17 配置自动带出+按项目调整；2026-11-20 09:44-09:46 科研/生产口径与生产通知单审批问答；2026-11-23 11:10 供方称已优化可测试"
+    },
+    {
+      "path": "input/materials/messages.json",
+      "sha256": "bada97ec3820dd8188a259d8d0affa93665e9186b06723835294d91c6cf14418",
+      "result": "ok",
+      "extent": "37 条结构化记录（message_id/message_position/sent_at/edited_at/deleted/resources/reactions）",
+      "finding": "比 chat.md 多出 message_position（1450-1717）、edited_at、deleted 标记与资源绑定；撤回条 om_x100b606d7b8144a8c0ef6fcce06d217 无正文"
+    },
+    {
+      "path": "input/materials/存档说明.md",
+      "sha256": "744267f34303bddb16c57c125571ede0d4e2d80318d9d7851ce6bdd6ddcdbba2",
+      "result": "ok",
+      "extent": "全文",
+      "finding": "快照 2026-11-24 导出；末条 2026-11-23T11:10:52.590+08:00；窗口 [(1488,1511),(1693,1705),(1723,1724)]；缺失资源 []；未附会议录像"
+    },
+    {
+      "path": "input/materials_manifest.json",
+      "sha256": "a213cac76c798c57477e3cf4e10be373d1b281fa24dbcdf68ea607c4f7af4b2c",
+      "result": "ok",
+      "extent": "9 项文件条目（5 图 + 1 docx + messages.json + chat.md + 存档说明）",
+      "finding": "逐项给出 source_message_sent_at 与 transform=byte_copy，可把附件回绑到消息ID"
+    },
+    {
+      "path": "input/task.md",
+      "sha256": "3ff14afd76495d15059c7a331b6069f59caa27ec6966487218f439a4c27c0ff5",
+      "result": "ok",
+      "extent": "全文",
+      "finding": "交付要求 answer.md 两项：配置复用范围与执行成果区别（分科研/生产+复制后调整）；一个同类科研项目复制后调整的验收例子（权限/版本/缺失运行证据），不实际复制"
+    }
+  ],
+  "note": "chat.md 与 messages.json 正文一致；messages.json 额外提供 message_position 与 edited_at，引用时以 message_id 为准"
+}

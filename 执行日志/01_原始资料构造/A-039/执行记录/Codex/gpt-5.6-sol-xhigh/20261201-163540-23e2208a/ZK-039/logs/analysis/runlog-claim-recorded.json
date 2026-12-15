@@ -1,0 +1,22 @@
+{
+  "claims": [
+    {
+      "claim": "The receipt-path DOCX exists as a ZIP entry but contains zero bytes and no valid business content.",
+      "status": "confirmed_from_local_original",
+      "evidence": ["ZIP entry size/hash", "independent extraction/OOXML test", "message om_x100b7fba1d94d0acdf2fc9d5ece0414"]
+    },
+    {
+      "claim": "No exact/casefold duplicate path or over-128-MiB file was found in the supplied local ZIP.",
+      "status": "confirmed_for_local_archive_only",
+      "limitation": "Does not reveal server-side normalization or project/tenant deduplication scope."
+    },
+    {
+      "claim": "The 2026-11-26 timeout and 2026-11-27 composite validation concern different project identifiers and must not be merged into one confirmed root cause.",
+      "status": "confirmed_from_screenshots_and_messages"
+    },
+    {
+      "claim": "Server status, deduplication scope, record visibility cause and timeout recovery outcome remain unknown.",
+      "status": "unknown_by_evidence_boundary"
+    }
+  ]
+}

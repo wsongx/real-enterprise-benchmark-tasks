@@ -1,0 +1,28 @@
+{
+  "discovery_policy": "normal_discovery",
+  "catalog_source": "host-injected available-skills catalog at task start",
+  "visible_skills": [
+    "imagegen",
+    "openai-docs",
+    "skill-creator",
+    "skill-installer",
+    "context-reduce",
+    "computer-use:computer-use",
+    "documents:documents",
+    "pdf:pdf",
+    "presentations:Presentations",
+    "spreadsheets:Spreadsheets",
+    "spreadsheets:excel-live-control",
+    "template-creator:template-creator",
+    "visualize:visualize"
+  ],
+  "catalog_versions": {
+    "documents:documents": "26.1130.11929",
+    "pdf:pdf": "26.1130.11929",
+    "computer-use:computer-use": "26.1111.21308",
+    "visualize:visualize": "1.0.97"
+  },
+  "unversioned_catalog_entries_reason": "The host catalog did not expose a version field for those entries.",
+  "catalog_package_hash": null,
+  "catalog_package_hash_missing_reason": "The host catalog does not expose one authoritative hash for the injected multi-package catalog; selected entry files are hashed in SKILL_LOAD."
+}

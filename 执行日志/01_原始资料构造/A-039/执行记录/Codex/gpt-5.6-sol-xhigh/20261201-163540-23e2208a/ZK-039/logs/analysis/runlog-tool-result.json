@@ -1,0 +1,35 @@
+{
+  "operations": [
+    {
+      "operation": "ZIP inventory and per-entry SHA-256",
+      "status": "success",
+      "result": {
+        "zip_sha256": "0a8e758c24eec91ac771ef2fcc4a408a017e97b55916241ba5c1e3f3b2649d21",
+        "zip_size_bytes": 2554998,
+        "entry_count": 19,
+        "directory_count": 13,
+        "file_count": 6,
+        "total_uncompressed_bytes": 3079091,
+        "zero_file_count": 1,
+        "exact_duplicate_path_count": 0,
+        "casefold_duplicate_path_count": 0,
+        "over_128_mib_file_count": 0,
+        "path_traversal_or_absolute_count": 0,
+        "windows_invalid_character_path_count": 0
+      }
+    },
+    {
+      "operation": "Receipt DOCX extraction and structure test",
+      "status": "source defect confirmed",
+      "result": {
+        "entry_path": "ZKC32F030DIE_240606_01_WBLP/裂片(适用时)/减薄、裂片/《收货单》/新建 Microsoft Word 文档.docx",
+        "uncompressed_bytes": 0,
+        "compressed_bytes": 2,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "python_docx_result": "PackageNotFoundError",
+        "ooxml_render_result": "BadZipFile; no pages produced"
+      }
+    }
+  ],
+  "derived_evidence_dir": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261201-163540-23e2208a\\ZK-039\\logs\\analysis"
+}

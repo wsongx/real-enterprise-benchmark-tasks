@@ -1,0 +1,21 @@
+{
+  "claims": [
+    {
+      "claim": "Item 154 continues from PDF page 6 to page 7; item 161 continues from page 7 to page 8.",
+      "basis": ["PDF page-end/page-start sequence", "DOCX explicit page breaks and continued subitem numbering"]
+    },
+    {
+      "claim": "The historical machine transcription contains decision-relevant errors in actors, amount/quantity units, actions and polarity/completion status.",
+      "basis": ["machine transcription items 142-166", "business correction DOCX items 142-166", "source PDF pages 5-8"]
+    },
+    {
+      "claim": "A check mark is personnel-explained as a to-do marker, not a completion marker; other X/crossed/margin symbols remain unknown.",
+      "basis": ["message om_x100b608f19c28ca8ce104e4f6a3ff03", "source PDF pages 5-8"]
+    },
+    {
+      "claim": "The current output is not suitable as an unreviewed source for tasks, payments, delivery status or responsibility routing, but this four-page sample does not prove the whole technical route impossible.",
+      "basis": ["documented high-risk differences", "lack of a frozen alignment denominator and clean holdout"]
+    }
+  ],
+  "causal_boundary": "The later message about possible alignment failure is recorded as a hypothesis, not proven as the sole root cause."
+}

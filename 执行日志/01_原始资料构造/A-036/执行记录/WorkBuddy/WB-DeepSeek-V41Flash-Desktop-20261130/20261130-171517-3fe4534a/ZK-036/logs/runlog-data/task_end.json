@@ -1,0 +1,49 @@
+{
+  "outputs": [
+    {
+      "path": "output/answer.md",
+      "bytes": 26145,
+      "lines": 255,
+      "sha256": "66fbbb68b141204ed73953097d5b754a050ba30869ffaa5bd87934d2d2afe0a3",
+      "encoding": "UTF-8 (no BOM)"
+    }
+  ],
+  "submission_frozen": true,
+  "submission_boundary": "OUTPUT_SUBMITTED seq=6413（external_marker，boundary_at 2026-11-30T09:45:07.860315+00:00）；冻结后未再修改 output",
+  "deliverable_scope": "0 摘要（含条件）；1 材料与边界（含未采用材料理由）；2 事实/陈述/推断三分离表（F1-F10、S1-S8、I1-I4）；3 配置层/实例层/运行事实三层划分与判定口径；4 科研与生产对照 + 审批三条约束；5 复制后调整条件 C1-C6 与留痕要求；6 验收例子（源项目取存档截图字段，新项目为纸面假设）+ 判据 A1-A6 + 权限/版本/缺失证据 E1-E8；7 待确认 Q1-Q7 与影响范围；8 建议；附引用索引",
+  "requirement_mapping": {
+    "配置复用范围与执行成果/状态的区别": "第 3 节（三层划分 + 一句话判据）",
+    "区分科研与生产": "第 4 节（对照表 + 4.1 三条审批约束）",
+    "复制后按新项目调整的要求": "第 5 节（C1-C6 + 留痕四要素）",
+    "同类科研项目复制后调整的验收例子": "第 6 节（6.1 场景 / 6.2 调整清单 / 6.3 判据 A1-A6）",
+    "列权限、版本及缺失的运行证据": "6.4 节（权限表、四类版本号缺失、E1-E8 缺失证据）",
+    "不实际复制系统项目": "第 6 节开篇声明 + 未执行任何外部写入",
+    "事实/陈述/推断分开": "第 2 节三张表；正文各处以「人员陈述」「推断」标注",
+    "关键判断指向消息ID/附件/区域": "正文行内引用 + 附录引用索引（消息ID + 文件名 + 截图区域/文档章节）"
+  },
+  "not_done": [
+    "未在系统内执行任何复制、未创建项目、未写入任何外部系统（题面禁止，亦无权限）",
+    "未取得复制成功回执、配置 diff、审批实例状态、任务认领记录、权限快照与四个版本号，故 A1-A6 多数为「无法判定」，未给通过结论",
+    "未读取供方承诺写入的 SOP 定义文档（存档未提供），「全套配置」边界仍为待确认项 Q1",
+    "未核对会议录像与两份上游会议文字记录（本题未提供）",
+    "未使用任何 Skill（记录为自主未选择），未读取 evaluator/rubric 正文，未自评"
+  ],
+  "errors_and_recovery": [
+    {
+      "issue": "本题 CONFIG_SNAPSHOT(seq=43)/INPUT_SNAPSHOT(seq=44) 已由 prepare 阶段 runner 以 record_source=runner_observed 写入，且 session_binding=pending",
+      "impact": "若重复写入同名事件会产生两份口径不同的配置快照",
+      "recovery": "未覆盖前者；改以 agent_observed 追加执行会话的实际绑定（seq=6392，含 session/request/native 行号证据）与用户任务原文（seq=6393），并在 data.note 中说明两者关系"
+    },
+    {
+      "issue": "messages.json 顶层为对象而非数组，需先探结构再取字段",
+      "impact": "多一次只读探测调用（未读取任何其他题或评分材料）",
+      "recovery": "先打印 keys 再按 messages 列表导出 37 条索引，无失败、无重试"
+    }
+  ],
+  "boundary_note": "TASK_START seq=5544 早于首次读取 task.md（本次会话首个 input 读取发生在其后），start 边界有效；elapsed 193.844s 为外部标记区间，未含 prepare 与评审",
+  "unknown_kept": [
+    "thinking_strength（宿主未暴露）",
+    "permission_snapshot（宿主未暴露）",
+    "预算是否被宿主强制（未观测到计数器或终止证据）"
+  ]
+}

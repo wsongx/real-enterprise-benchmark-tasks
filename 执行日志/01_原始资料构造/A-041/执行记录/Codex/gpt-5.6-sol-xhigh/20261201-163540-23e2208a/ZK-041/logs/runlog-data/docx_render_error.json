@@ -1,0 +1,9 @@
+{
+  "tool": "documents/render_docx.py",
+  "operation": "Render the provided correction DOCX for page-by-page inspection",
+  "status": "failed",
+  "error_type": "FileNotFoundError",
+  "error": "LibreOffice soffice.exe was not found on PATH",
+  "business_material_modified": false,
+  "recovery_plan": "Locate the bundled LibreOffice executable from the resolved workspace dependency runtime, prepend its directory to PATH for this process only, and retry the same renderer."
+}

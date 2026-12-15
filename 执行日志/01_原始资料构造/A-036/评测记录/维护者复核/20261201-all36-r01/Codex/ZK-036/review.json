@@ -1,0 +1,162 @@
+{
+  "task_id": "ZK-036",
+  "rubric_version": "0.3.0-dev.2",
+  "submission_id": "20261130-170054-f07073f6",
+  "submission_sha256": {
+    "answer.md": "439ca731724369b69fca599de51113896366f1da13d7330ded7027ea6e900955"
+  },
+  "reviewer": "Codex维护者原件复核",
+  "reviewer_version": "all36-maintainer-initial-20261201-r01",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L7",
+          "quote": "生产通知单审批不属于这项科研复制需求，但这不等于科研项目免除所有审批，也不等于生产项目可以绕过审批。新项目如有适用的科研建档或其他审批，应以新实例重新发起；源项目的审批结论、处理记录和运行状态不得随配置复制。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L17",
+          "quote": "- 使用范围是科研项目；业务方明确“生产的没有”，科研流程长且重复配置耗时，科研“不涉及……生产通知单的事情”。[消息 `om_x100b60ce110c10b8b0e350a75595510`、`om_x100b60ce2b5dec54b09679d2e07bbd1`]"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L86",
+          "quote": "| AC-06 | 检查审批 | 不生成生产通知单审批；如 B 适用科研建档/变更审批，则生成全新的待处理实例；不适用时有明确规则判定 | 规则判定、目标审批实例 ID 或“不适用”记录 |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01",
+        "C1-E02",
+        "C1-E03",
+        "C1-E04"
+      ],
+      "reason": "同类科研复用不套生产通知审批，也不放开生产审批",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L1",
+          "quote": "# 科研项目全套配置复用需求与验收规格"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L5",
+          "quote": "本需求只面向**同类科研项目**：从一个已选定的科研项目复用配置基线，至少包括已明确的人员、阶段和计划配置；新项目创建后，项目团队仍可按本项目实际情况调整计划。复制对象是“怎么配置”，不是“原项目已经执行到哪里、产出了什么”。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L16",
+          "quote": "- 后续再次确认的目标是“复制某一个项目的全套配置”，然后根据新项目具体情况调整。[消息 `om_x100b60ce26782084b07d2c677b5e913`]"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01",
+        "C2-E02",
+        "C2-E03"
+      ],
+      "reason": "全套配置和新项目计划可调，执行成果/进度/审批结论不复制",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L1",
+          "quote": "# 科研项目全套配置复用需求与验收规格"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L60",
+          "quote": "## 5 同类科研项目复制后的验收例子"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L111",
+          "quote": "3. 哪些项目特征构成“同类科研项目”，由谁维护可选范围。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01",
+        "C3-E02",
+        "C3-E03",
+        "C3-E04"
+      ],
+      "reason": "可选项目问题及实现方发布陈述不等业务验收",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L23",
+          "quote": "下文对配置与执行数据的拆分、状态初始化、版本留痕和验收证据，是为消除“复制全套配置”的歧义而提出的验收规则，不冒称为历史聊天原话。凡未在材料中逐字段确认的配置，均须在实现前进入字段清单确认，不得用“全套”三个字自动扩大范围。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L35",
+          "quote": "| 任务实例、当前阶段、完成比例、待办状态、跳转/收回状态 | **禁止复制** | 目标项目全部从未开始或适用的初始态生成 | 属于执行状态，不是配置 |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L109",
+          "quote": "1. “全套配置”的正式字段清单：除人员、阶段、计划外，是否包含 SOP 引用、节点前置条件、分支规则、角色权限、通知规则及附件字段定义。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01",
+        "C4-E02"
+      ],
+      "reason": "复制后调整、配置对照和初始状态可验证，新增技术设计标建议",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": "source_facts原始引文对照原件核读；人工视觉摘要人名仅作检索线索，人员字形不清不据此扣分。business_validation pending; formal eligibility false。记录完整不等于程序完成语义判定。",
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "session_id": null,
+    "model": null,
+    "reasoning_effort": null,
+    "previous_review_access": "accessed",
+    "notes": "非盲维护者初评，知道历史结果与本轮输出摘要；不是独立双评一致性或业务专家验收。没有对参赛者重跑。评审开销不混入执行Token/时间。"
+  }
+}

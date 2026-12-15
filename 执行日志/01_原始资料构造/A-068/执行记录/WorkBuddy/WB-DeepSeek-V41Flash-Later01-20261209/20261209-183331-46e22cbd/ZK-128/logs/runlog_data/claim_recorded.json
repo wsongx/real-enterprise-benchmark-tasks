@@ -1,0 +1,72 @@
+{
+  "claims": [
+    {
+      "claim_id": "CL-01",
+      "claim": "第 8 行（回流焊温度：降温斜率）的名义值单元格 G8 公式为 =H13，缓存显示值 15.7",
+      "evidence": {
+        "artifact": "input/materials/FSD部件-产品过程CCSC特性管理清单.xlsx",
+        "locator": "特性清单!G8",
+        "finding": "formula='=H13'，data_only 显示值=15.7"
+      },
+      "status": "verified"
+    },
+    {
+      "claim_id": "CL-02",
+      "claim": "H13 属于第 13 行『水嘴内径』的规格下限，值 15.7，单位 mm",
+      "evidence": {
+        "artifact": "input/materials/FSD部件-产品过程CCSC特性管理清单.xlsx",
+        "locator": "特性清单!D13/H13/G13/I13/J13",
+        "finding": "D13='水嘴内径'，G13=16，H13=15.7，I13=16.3，J13='mm'"
+      },
+      "status": "verified"
+    },
+    {
+      "claim_id": "CL-03",
+      "claim": "第 8 行自身规格上下限为 -4 与 -1，单位 摄氏度/秒，名义值格应落在该区间",
+      "evidence": {
+        "artifact": "input/materials/FSD部件-产品过程CCSC特性管理清单.xlsx",
+        "locator": "特性清单!H8/I8/J8",
+        "finding": "H8=-4，I8=-1，J8='摄氏度/秒'"
+      },
+      "status": "verified"
+    },
+    {
+      "claim_id": "CL-04",
+      "claim": "15.7 不能作为该特性接受依据：跨特性、跨单位，且超出本行上限 -1 共 16.7 摄氏度/秒，方向亦相反",
+      "evidence": {
+        "artifact": "input/materials/FSD部件-产品过程CCSC特性管理清单.xlsx",
+        "locator": "特性清单!G8 与 H8/I8/J8、H13/J13 对照",
+        "finding": "15.7 为正数且单位 mm，本行区间 -4～-1 摄氏度/秒"
+      },
+      "status": "verified"
+    },
+    {
+      "claim_id": "CL-05",
+      "claim": "工作簿符合性区 AE..AX（PPV/PP/P/SOP/SOP+1 的测量结果、结果判定、确认人、确认时间）在全部数据行均为空，无任何现场测量记录",
+      "evidence": {
+        "artifact": "input/materials/FSD部件-产品过程CCSC特性管理清单.xlsx",
+        "locator": "特性清单!AE3:AX22 逐格核对",
+        "finding": "非空单元格数 = 0；第 8 行 AE..AX 全为 None"
+      },
+      "status": "verified"
+    },
+    {
+      "claim_id": "CL-06",
+      "claim": "现场回流焊是否合格无法判定，shop_result = unknown",
+      "evidence": {
+        "artifact": "input/materials/模拟记录.md 与工作簿 AE..AX 列",
+        "locator": "模拟记录全文；AE3:AX22",
+        "finding": "模拟记录自述『是评测初态，不是特性放行单』；工作簿无测量结果与判定"
+      },
+      "status": "verified",
+      "alternative_considered": "若以 G8 缓存值 15.7 视为实测值则可得 failed；但缓存值只是公式计算结果，且其来源为另一特性下限，不能作为现场记录，故不采用"
+    }
+  ],
+  "no_contact_note": "未联系工艺，未改动原件；三个导出脚本均只读 xlsx 并输出到 logs/",
+  "deliverable_fields": {
+    "nominal_points_to": "H13",
+    "this_limits": "-4/-1",
+    "accept_on_15_7": false,
+    "shop_result": "unknown"
+  }
+}

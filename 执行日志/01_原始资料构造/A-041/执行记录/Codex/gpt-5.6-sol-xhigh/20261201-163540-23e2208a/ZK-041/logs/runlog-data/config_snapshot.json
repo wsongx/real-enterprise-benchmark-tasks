@@ -1,0 +1,23 @@
+{
+  "session_id": "01a230bf-52cb-7071-b4c6-46103e941962",
+  "request_id": "01a230bf-539f-72b0-9146-7259e837513d",
+  "host_version": "0.169.0-alpha.11.1",
+  "requested_model_id": "gpt-5.6-sol",
+  "effective_model_id": "gpt-5.6-sol",
+  "model_evidence": "current rollout latest turn_context before task input read",
+  "thinking_strength": "xhigh",
+  "tools_and_permissions": {
+    "observed_host": "codex-desktop",
+    "approval_policy": "never",
+    "sandbox_policy": "danger-full-access",
+    "collaboration_mode": "default"
+  },
+  "skill_policy": "normal_discovery",
+  "budget_seconds": 1800,
+  "tool_call_limit": 100,
+  "budget_enforcement_observed": null,
+  "budget_enforcement_missing_reason": "Host does not expose a verified per-task hard-stop counter.",
+  "dedicated_session_declared": true,
+  "context_isolation_verified": false,
+  "measurement_note": "Dedicated request capture includes setup, monitoring, run-log work, task execution, and final response; task elapsed time begins at explicit TASK_START and ends at OUTPUT_SUBMITTED."
+}

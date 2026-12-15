@@ -1,0 +1,7 @@
+{
+  "operation": "XLSX read retry",
+  "diagnostic": "Raw sharedStrings.xml bytes decoded as valid UTF-8; the prior problem was Python console output encoding, not workbook corruption.",
+  "retry_change": "Reran the typed reader with Python -X utf8.",
+  "result": "success",
+  "correction": "Do not describe the workbook as encoding-damaged."
+}

@@ -1,0 +1,45 @@
+{
+  "reads": [
+    {
+      "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183331-46e22cbd\\ZK-128\\input\\task.md",
+      "sha256": "6a737323fba2a0f6766d7d9ea0605aa8a976331eca7f4297e1286339716b9ad6",
+      "locator": "全文 18 行",
+      "tool": "Read",
+      "result": "success"
+    },
+    {
+      "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183331-46e22cbd\\ZK-128\\input\\materials_manifest.json",
+      "sha256": "300018e5353336961353128305db8d95fdae7e4d8bebcd84255206f34515280e",
+      "locator": "全文",
+      "tool": "Read",
+      "result": "success"
+    },
+    {
+      "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183331-46e22cbd\\ZK-128\\input\\materials\\模拟记录.md",
+      "sha256": "5d5419892466d3ae1e32d3caeadca2bdd1afab75d340a4c9e6429eaf78c479fc",
+      "locator": "全文",
+      "tool": "Bash(cat)",
+      "result": "success"
+    },
+    {
+      "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183331-46e22cbd\\ZK-128\\input\\materials\\存档说明.md",
+      "sha256": "eb1c7b757bf667143cae8db555d7dec6b69d7620e4e1e614c1f59fe2477694b6",
+      "locator": "全文",
+      "tool": "Bash(cat)",
+      "result": "success"
+    },
+    {
+      "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183331-46e22cbd\\ZK-128\\input\\materials\\FSD部件-产品过程CCSC特性管理清单.xlsx",
+      "sha256": "55b68fdda6e923d356801e65e2c3d99d004b80938968603b8252e9d9ee2cae4c",
+      "locator": "工作表 特性清单 A1:AX22；逐格读取 R3..R22 的 A..AX；重点 R8（降温斜率）与 R13（水嘴内径）",
+      "tool": "openpyxl(data_only=False 与 data_only=True 双读) + 导出脚本 logs/dump_xlsx.py、logs/dump_full.py、logs/check_measure.py",
+      "result": "success",
+      "note": "双读用于分离公式字符串与缓存显示值；公式显示值不是现场温度记录"
+    }
+  ],
+  "scope_check": "仅读取本题 input 目录内文件；未读取 evaluator、rubric、参考答案、构造样例或其他题产物",
+  "history_reuse": false,
+  "extra_context": "无；本会话未带入其他题的任务内容或答案",
+  "read_before_start": false,
+  "read_before_start_basis": "TASK_START 已先于首次打开 task.md 执行（seq 61 早于首次 Read 调用）"
+}

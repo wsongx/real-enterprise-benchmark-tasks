@@ -1,0 +1,12 @@
+{
+  "selection_mode": "user_custom_instruction",
+  "explicitly_named": true,
+  "selected_skill": "zkhw-enterprise-data",
+  "display_name": "Zkhw企业规范",
+  "selection_reason": "用户级自定义指令要求每次会话调用该 Skill；非本题业务必需，也未从该 Skill 取得任何本题业务答案",
+  "host_routing_result": "Skill 工具直接加载成功，返回技能正文",
+  "task_specific_skill_selected": false,
+  "task_specific_note": "本题为只读工作簿公式核对，未选用 workbuddy-sheetagent；直接以 openpyxl 读取 xlsx 的公式与缓存值，以便同时取得公式字符串与显示值",
+  "skill_tool_call_id": null,
+  "skill_tool_call_id_missing_reason": "宿主未在可读工具返回中暴露该 Skill 调用的原生 tool_call_id"
+}

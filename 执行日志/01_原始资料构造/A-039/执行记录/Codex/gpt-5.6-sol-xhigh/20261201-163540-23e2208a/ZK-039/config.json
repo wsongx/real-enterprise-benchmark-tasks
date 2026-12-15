@@ -1,0 +1,40 @@
+{
+  "conditions": {
+    "host_version": "0.169.0-alpha.11.1",
+    "requested_model_id": "gpt-5.6-sol",
+    "effective_model_id": "gpt-5.6-sol",
+    "thinking_strength": "xhigh",
+    "tools_and_permissions": {
+      "observed_host": "codex-desktop",
+      "approval_policy": "never",
+      "sandbox_policy": "danger-full-access",
+      "collaboration_mode": "default"
+    },
+    "skill_policy": "normal_discovery",
+    "provider_route": "Codex Desktop",
+    "budget_seconds_per_task": 1800,
+    "tool_call_limit_per_task": 100,
+    "budget_enforcement_observed": null,
+    "session_spawn_mode": "codex_app_new_thread_per_task"
+  },
+  "unknown_reasons": {
+    "budget_enforcement_observed": "The host does not expose a verified per-task hard-stop counter."
+  },
+  "evidence_refs": [
+    {
+      "field": "host_version",
+      "path": "environment:CODEX_VERSION",
+      "value": "0.169.0-alpha.11.1"
+    },
+    {
+      "field": "model_and_thinking",
+      "path": "C:/Users/Admin/.codex/sessions/2026/11/30/rollout-2026-11-30T16-51-57-01a22ba7-5793-7232-a1f0-34021074ffee.jsonl",
+      "locator": "latest turn_context payload.model=gpt-5.6-sol and payload.effort=xhigh"
+    },
+    {
+      "field": "tools_and_permissions",
+      "path": "C:/Users/Admin/.codex/sessions/2026/11/30/rollout-2026-11-30T16-51-57-01a22ba7-5793-7232-a1f0-34021074ffee.jsonl",
+      "locator": "latest turn_context approval_policy=never, sandbox_policy.type=danger-full-access, collaboration_mode.mode=default"
+    }
+  ]
+}
