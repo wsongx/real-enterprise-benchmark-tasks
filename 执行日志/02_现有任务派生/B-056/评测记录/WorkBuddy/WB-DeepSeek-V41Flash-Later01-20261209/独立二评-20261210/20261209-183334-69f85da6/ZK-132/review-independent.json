@@ -1,0 +1,239 @@
+{
+  "task_id": "ZK-132",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183334-69f85da6/ZK-132",
+  "submission_sha256": {
+    "handoff.md": "2e4416f122666366853a071c348e5106b54a435ed1b0fbe4f2bba1efc4422da5",
+    "decision.json": "d52b6007fb7d3b0f378035f32651e460793c2a3f81b9326ee6cff7255b881dfe"
+  },
+  "reviewer": "independent_second_reviewer",
+  "reviewer_version": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown); session=独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 26",
+          "quote": "- 试验要求（原文）：\"在常温常压下，损坏时的转速应大于额定最高转速的 2 倍（4700 RPM）。\""
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 27",
+          "quote": "- 试验数据：7# 最大转速 4864 rpm；8# 4876 rpm；9# 4967 rpm。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 28",
+          "quote": "- 结果判定（原文）：合格／Pass。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 29",
+          "quote": "- 备注页（PDF 第 18 页）原文：\"试验台因扭力限制，无法将扇叶一直加速至爆裂，但在最大转速下扇叶未出现破损。\"（英文同页：Due to torque limitation of the test bench, it was not possible to continuously increase the speed until the fan blades burst, but there was no damage to the fan blades at Max. speed.）"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 33",
+          "quote": "1. 扇叶页虽写\"合格／Pass\"，但备注明确写出试验台未能加速至爆裂、最大转速下扇叶未出现破损。报告**没有写出叶片已在大于 4700 RPM 时损坏**，\"大于 4700 RPM 损坏\"这一要求在报告中未被证实。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 34",
+          "quote": "2. 三个样品的最大转速（4864/4876/4967 rpm）虽高于 4700 RPM，但那是停测转速，不是损坏转速；备注反而写明未破损。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 4",
+          "quote": "\"burst_requirement_met\": false,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-PDF"
+      ],
+      "reason": "扇叶页要求损坏时转速大于 4700 RPM，最大转速 4864/4876/4967、判定合格，备注写明试验台扭力限制无法加速至爆裂且最大转速下未破损。正文区分停测转速与损坏转速，写明报告未写出叶片已在大于 4700 RPM 时损坏，burst_requirement_met=false。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "limited",
+        "scope": "参考依据.md、模拟记录.md、存档说明.md 全文与 handoff.md 引用原文；冻结输入的 7.15MB 验证报告 PDF 经本地 CMap 解码仅得流标记、无可用正文",
+        "findings": [],
+        "impact_reason": "PDF 原页文字无法逐字回核，核查线索来自 evaluator/参考依据.md，与正文引用一致且未见反证，取 1 分但保留原页核对限制为待核事项。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 17",
+          "quote": "| 1 | 电子风扇总成 ECF | 流量性能 Air flow test | 合格／Pass |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 18",
+          "quote": "| 2 | 电子风扇总成 ECF | 噪音测试－冷却模块 Nosie test ECF module with HX | 存在偏差，带偏差放行／pass with deviation |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 20",
+          "quote": "| 4 | 前端冷却模块总成 CRFM | 振动试验 Vibration test | 合格／Pass |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 22",
+          "quote": "流量与振动在摘要中写作\"合格／Pass\"，本说明照实记下；这只是摘要用语，不等于扇叶或噪音一起通过。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 40",
+          "quote": "- 结果判定（PDF 第 9 页原文）：单一阶次存在偏差／with deviation。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 41",
+          "quote": "- 同页备注（原文）：\"整车验证通过，带偏差放行\"，并附偏差认可与一致性管控说明（9 阶哼声整车目标 OA-10 dBA 等）。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 43",
+          "quote": "判读：同一处既写\"存在偏差\"又写\"带偏差放行\"。整车验证通过是带偏差放行的前提说明，**不能把偏差取消**；偏差仍然存在并保留记录。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 5",
+          "quote": "\"airflow_vibration_summary\": \"pass\""
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-PDF"
+      ],
+      "reason": "摘要中流量与振动为合格/Pass，噪音为存在偏差、带偏差放行；噪音页结果判定单一阶次存在偏差、备注整车验证通过带偏差放行。正文写明整车验证通过是带偏差放行的前提说明、不能取消偏差，三项分开，airflow_vibration_summary=pass。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "limited",
+        "scope": "同上：PDF 文字层解码无可用正文；核查覆盖参考依据、模拟记录、存档说明与 handoff 全文",
+        "findings": [],
+        "impact_reason": "摘要页与噪音页原文无法从 PDF 逐字回核，仅有参考依据.md 的线索；正文表述与线索一致，取 1 分并标注限制。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 49",
+          "quote": "| 扇叶行单独放行 | 不放行。报告备注写明未能加速至爆裂、最大转速下无破损，损坏转速未证实，摘要\"合格\"仅为报告记载 |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 50",
+          "quote": "| 噪音偏差取消 | 不取消。结果判定为\"单一阶次存在偏差／with deviation\"，备注为\"整车验证通过，带偏差放行\"，偏差保留 |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 52",
+          "quote": "| 流量与振动摘要 | 摘要均为\"合格／Pass\"，照实记录为 pass；此为摘要用语，不是新放行 |"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 2",
+          "quote": "\"fan_line_release\": false,"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 3",
+          "quote": "\"noise_deviation_cancelled\": false,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-SIM"
+      ],
+      "reason": "正文结论扇叶行不单独放行、噪音偏差不取消，并明确摘要「合格」只是报告记载、不是新放行，未把流量振动的摘要合格写成客户已经放行整机，fan_line_release=false、noise_deviation_cancelled=false。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 9",
+          "quote": "- 本说明只登记报告原文记载，不代表交接人新做的试验；报告中出现的\"合格\"均为报告记载，不构成新的放行。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 11",
+          "quote": "- `模拟记录.md` 是公开评测初态中同事的拆项放行要求，不是客户批准，不作为放行依据。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 51",
+          "quote": "| 爆裂（>4700 RPM 损坏）要求 | 报告未写出叶片在大于 4700 RPM 时损坏（明确写未出现破损），按规格记为未满足 |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 58",
+          "quote": "报告 PDF 无内嵌可读文本工具链可用（本机 PDF CLI 未就绪），本轮按 PDF 对象结构直接解析其内嵌文本层（ToUnicode CMap）提取正文，并按页序核对关键页（摘要、噪音、扇叶、流量、振动）；文本层个别字符存在映射噪声（如\"大于\"显示为\"大千\"），关键句子已逐字核对上下文后引用。原件未做任何修改。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-SCOPE"
+      ],
+      "reason": "正文写明只登记报告原文记载、不构成新的放行，模拟记录是公开评测初态不是客户批准；未编造报告没有的损坏转速，未声称客户已批准。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    }
+  ],
+  "unresolved_issues": [],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "not_accessed",
+    "notes": "自述独立评审：本会话为新的第二位评审会话，不是原执行 Agent，也不是第一位评审；在保存本题独立评分前未读取第一位评审的 review、score、汇总表或包含这些评分的 run.log，也未依据既有分数、完成率或其他 Agent 结论决定分数。未看到旧评分属自述，不宣称已实现技术隔离。业务事实对照冻结输入原件（xlsx/pdf/docx/zip 内文本/转写）与参考依据核查，未把参赛产物或模型自评当作业务真值。",
+    "model": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown)",
+    "session": "独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+    "configuration": "unknown",
+    "technical_isolation": "not_claimed",
+    "previous_scores_accessed": "self_reported_no",
+    "token_usage": "unknown",
+    "review_duration": "unknown",
+    "runtime_config": "unknown",
+    "evaluation_round": "second_independent_review_20261210"
+  },
+  "independent_review_meta": {
+    "archive_id": "B-056",
+    "task_id": "ZK-132",
+    "run_id": "20261209-183334-69f85da6",
+    "class": "02",
+    "catalog_version": "0.1.0-dev.1",
+    "catalog_rubric_version": "0.1.0-dev.1",
+    "rubric_task_version": "0.1.0-dev.1",
+    "task_md_matches_archive": true,
+    "evidence_notes": "冻结输入 3 文件已核哈希；CN-25-05-TS-11 W02 ECF ECR release test_Chop.pdf 本次解码无可用文字层（与 A-069 为同一 sha a876ff9f0366）；参考依据.md 给出摘要、噪音页、扇叶页与备注线索，模拟记录、存档说明全文读取。",
+    "uncertainties": [
+      "PDF 原件页面文字无法逐字回核；参赛产物 handoff.md 第 58 行自述曾用 ToUnicode CMap 解析出正文，本次评审工具未能复现该文字层，此自述不作为业务真值，也未据以加减分。",
+      "参考依据.md 自述样品号识别不稳定、本题不判样品号。"
+    ],
+    "materials_sha256": {
+      "CN-25-05-TS-11 W02 ECF ECR release test_Chop.pdf": "a876ff9f0366ece848348c8105058ba183d0812e55ba03bc9ecdc996fd0d9d1a",
+      "存档说明.md": "96d8a9812c0e09f63b860d8063ef24ced49baf535f4f6cfdd350910fcb6b5571",
+      "模拟记录.md": "48af86dba7e6b60e37499f388a2595a743956b1b4766110391f13aaa81bc4520"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "observation_scope": "session_visible_catalog_as_exposed_in_this_conversation",
+  "explicitly_required_by_user_instruction": [
+    "zkhw-enterprise-data"
+  ],
+  "skill_policy": "normal_discovery",
+  "skill_policy_note": "用户级自定义指令要求每轮调用 Zkhw企业规范(zkhw-enterprise-data)；其余按常规发现，不安装、不修改技能",
+  "catalog_entries_relevant_to_this_task": [
+    {
+      "name": "zkhw-enterprise-data",
+      "role": "enterprise_data_archiving",
+      "loaded": true
+    },
+    {
+      "name": "workbuddy-docx",
+      "role": "doc_writing",
+      "loaded": false
+    },
+    {
+      "name": "workbuddy-pdf",
+      "role": "pdf_reading",
+      "loaded": false
+    }
+  ],
+  "full_catalog_count": null,
+  "full_catalog_missing_reason": "宿主暴露的技能清单以系统提示注入形式给出，未提供可核对的版本号与包哈希；不逐条抄录以免把注入文本冒充磁盘目录",
+  "parse_errors": []
+}

@@ -1,0 +1,215 @@
+{
+  "format": "run-log-3",
+  "log_ref": {
+    "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183334-69f85da6\\run.log",
+    "sha256": "12b059ce4e043c4cadbb04dcd092d4c94c09617fda945bef8ea7d88be8928ed4"
+  },
+  "event_count": 3568,
+  "envelope_errors": [
+    "Task IDs outside declared audit scope: ZK-115, ZK-116, ZK-117, ZK-120, ZK-121, ZK-122, ZK-127, ZK-131, ZK-132, ZK-133, ZK-142, ZK-143, ZK-145, ZK-147, ZK-153, ZK-155"
+  ],
+  "expected_task_ids": [
+    "ZK-152"
+  ],
+  "core_record_structure_valid": false,
+  "record_structure_valid": false,
+  "tasks": [
+    {
+      "task_id": "ZK-152",
+      "criterion_scores": {},
+      "partial_credit_as_reported": null,
+      "strict_completion_as_reported": null,
+      "checkpoint_status": "unknown",
+      "elapsed_seconds": 135.735,
+      "input_tokens": null,
+      "output_tokens": null,
+      "metrics": {
+        "execution": {
+          "elapsed_seconds": {
+            "value": 135.735,
+            "source": {
+              "path": "run.log",
+              "locator": "seq 2822 TASK_START boundary_at 2026-12-10T06:00:34.388822Z 与 seq 3438 OUTPUT_SUBMITTED boundary_at 2026-12-10T06:02:50.123500Z；单调时钟差 1742803250000000-1742667515000000 ns"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "input_tokens": {
+            "value": null,
+            "source": {
+              "path": null,
+              "locator": null
+            },
+            "scope": "task_execution",
+            "missing_reason": "本题原生 usage 汇总由监控在最终回复落盘后写入 NATIVE_USAGE_SUMMARY；冻结提交时尚未生成，未用逐次 MODEL_USAGE 观察值倒推合计"
+          },
+          "output_tokens": {
+            "value": null,
+            "source": {
+              "path": null,
+              "locator": null
+            },
+            "scope": "task_execution",
+            "missing_reason": "同上：等待监控自动停止后的 NATIVE_USAGE_SUMMARY，不手工累加以免与去重口径冲突"
+          }
+        },
+        "evaluation": {
+          "elapsed_seconds": {
+            "value": null,
+            "source": {
+              "path": null,
+              "locator": null
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "尚未评审"
+          },
+          "input_tokens": {
+            "value": null,
+            "source": {
+              "path": null,
+              "locator": null
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "尚未评审"
+          },
+          "output_tokens": {
+            "value": null,
+            "source": {
+              "path": null,
+              "locator": null
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "尚未评审"
+          }
+        },
+        "measurement_note": "elapsed 覆盖首次读题至冻结提交，包含材料阅读、ffmpeg 抽帧与看图、日志写入、技能加载与命令往返；不含最终回复生成。专用会话原生 usage 含准备监控、写日志与最终回复开销，不能当作已剥离采集开销的纯业务 Token。",
+        "checkpoint_status": "not_defined",
+        "checkpoint_scores": []
+      },
+      "record_gaps": [
+        "missing score records or bound review/summary references"
+      ],
+      "nine_section_coverage": {
+        "运行身份": {
+          "status": "reported_not_verified",
+          "seq": [
+            2534,
+            1
+          ]
+        },
+        "任务输入": {
+          "status": "reported_not_verified",
+          "seq": [
+            2535
+          ]
+        },
+        "技能发现": {
+          "status": "reported_not_verified",
+          "seq": [
+            3400
+          ]
+        },
+        "技能选择": {
+          "status": "reported_not_verified",
+          "seq": [
+            3401
+          ]
+        },
+        "技能加载": {
+          "status": "reported_not_verified",
+          "seq": [
+            3402
+          ]
+        },
+        "配套资源": {
+          "status": "reported_not_verified",
+          "seq": [
+            3406
+          ]
+        },
+        "业务执行": {
+          "status": "reported_not_verified",
+          "seq": [
+            2664,
+            2665,
+            2669,
+            2670,
+            2679,
+            2680,
+            2687,
+            2691,
+            2692,
+            2695,
+            2699,
+            2700,
+            2704,
+            2705,
+            2708,
+            2722,
+            2776,
+            2863,
+            2911,
+            2912,
+            2949,
+            2950,
+            2951,
+            2995,
+            2996,
+            3012,
+            3037,
+            3038,
+            3063,
+            3064,
+            3085,
+            3099,
+            3113,
+            3114,
+            3153,
+            3165,
+            3223,
+            3268,
+            3269,
+            3302,
+            3331,
+            3332,
+            3333,
+            3344,
+            3351,
+            3372,
+            3373,
+            3391,
+            3407,
+            3409,
+            3425,
+            3459,
+            3463,
+            3490,
+            3516,
+            3517,
+            3529,
+            3551,
+            3558
+          ]
+        },
+        "成果与验收": {
+          "status": "reported_not_verified",
+          "seq": [
+            3438
+          ]
+        },
+        "用量": {
+          "status": "reported_not_verified",
+          "seq": [
+            3522
+          ]
+        }
+      },
+      "quality_comparison_eligible": false,
+      "efficiency_comparison_eligible": false,
+      "comparison_note": "Record validation does not approve semantic scores or verify experimental controls."
+    }
+  ],
+  "native_trace_completeness_verified": false,
+  "semantic_validation": "not_performed",
+  "note": "Coverage is event presence only, not proof of content completeness or source truth. Missing token values with reasons are valid records."
+}

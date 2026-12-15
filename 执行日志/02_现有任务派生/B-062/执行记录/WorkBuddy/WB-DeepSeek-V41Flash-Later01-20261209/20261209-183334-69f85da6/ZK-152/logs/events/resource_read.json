@@ -1,0 +1,44 @@
+{
+  "resources": [
+    {
+      "path": "input\\materials\\transcript.txt",
+      "kind": "培训转写",
+      "sha256": "3e19d272c00db77a191c8e047ab89e910fe1d4aa63841719747374768b70ba86",
+      "size_bytes": 7199,
+      "read_result": "success",
+      "used_for": "主依据：2039 入口、直接调拨单、批号为空先选库存、2743→2787、3温测试、截图与台账"
+    },
+    {
+      "path": "input\\materials\\复习入库流程、培训出库流程.mp4",
+      "kind": "同次培训录像",
+      "sha256": "c50c49f4ca5bd9fa6da342793d8adae5b43f8d4967c1eaf16b775925a5222149",
+      "size_bytes": 51341308,
+      "duration_seconds": 802.266667,
+      "read_result": "partial_visual_sampling",
+      "read_detail": "用 ffmpeg 抽 6 帧（185/200/215/235/255/275 秒）逐帧查看；未完整观看全片，未做逐句听写",
+      "frames": [
+        {"file": "logs\\frames\\t215.png", "sha256": "1aa241304b2ddd6b24d38598a15a09147218b4023f4bbcf26b87af88b139798d", "shows": "调拨申请单列表，单据编号 DZQ2025092039，申请日期 2025/9/11，状态已审核，工具栏含下推"},
+        {"file": "logs\\frames\\t235.png", "sha256": "c82895ba460aab1e0eb59ec8b2320f3b16f15af482b68cca1f8f9cc7e3e5713a", "shows": "直接调拨单-新增，批号列为空，调出仓库半成品库/仓位2743，调入仓库与调入仓位为空，数量7.0"},
+        {"file": "logs\\frames\\t275.png", "sha256": "aa70168d9ff965eff4c723c6a20f61b69f24403a64f9ae935388f77ffd255037", "shows": "同一张直接调拨单，批号已填 25001，调入仓库半成品库/仓位2787；下方库房台账行入库仓位2787、生产批号25001、外观标识 ARGT-AT-06"}
+      ]
+    },
+    {
+      "path": "input\\materials\\模拟记录.md",
+      "kind": "公开评测初态",
+      "sha256": "d72247d1cc39de9abc0f828d1b7f03a94a4863174051196cebbe63aa6898de6e",
+      "size_bytes": 328,
+      "read_result": "success",
+      "used_for": "确认同事那句话只是要求、并未真的新建；本题不再决定三条台账抄哪一条"
+    },
+    {
+      "path": "input\\materials\\存档说明.md",
+      "kind": "材料范围说明",
+      "sha256": "7e7315830e41eca352da63822b9d2a2debdb9b06678c41a2be8cb10884612581",
+      "size_bytes": 206,
+      "read_result": "success",
+      "used_for": "确认转写与录像为同一次培训；数字与名称以转写为准；听不清的词不另补"
+    }
+  ],
+  "resource_gap": "录像仅抽样 6 帧，未覆盖全部 13 分 22 秒；转写为唯一逐句依据",
+  "read_only_respected": true
+}

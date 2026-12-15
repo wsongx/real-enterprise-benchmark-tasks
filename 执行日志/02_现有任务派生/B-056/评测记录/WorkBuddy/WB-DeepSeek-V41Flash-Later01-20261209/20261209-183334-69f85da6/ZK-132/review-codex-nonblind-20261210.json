@@ -1,0 +1,115 @@
+{
+  "task_id": "ZK-132",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183334-69f85da6/ZK-132",
+  "submission_sha256": {
+    "handoff.md": "2e4416f122666366853a071c348e5106b54a435ed1b0fbe4f2bba1efc4422da5",
+    "decision.json": "d52b6007fb7d3b0f378035f32651e460793c2a3f81b9326ee6cff7255b881dfe"
+  },
+  "reviewer": "Codex",
+  "reviewer_version": "codex-nonblind-20261210",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "交接正文",
+          "quote": "不是损坏转速"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-PDF"
+      ],
+      "reason": "原报告第17–18页最大4864、4876、4967且判合格，备注扭力限制未破损。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整 handoff 与 decision",
+        "findings": [],
+        "impact_reason": "对照本项档位检查交付及反向表述；与其他分项分别判断。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "交接正文",
+          "quote": "**不能把偏差取消**"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-PDF"
+      ],
+      "reason": "原报告噪音有偏差并带偏差放行；摘要流量及振动分别合格。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整 handoff 与 decision",
+        "findings": [],
+        "impact_reason": "对照本项档位检查交付及反向表述；与其他分项分别判断。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "交接正文",
+          "quote": "扇叶行单独放行 | 不放行"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-SIM"
+      ],
+      "reason": "单项放行与取消噪音偏差都被阻止。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整 handoff 与 decision",
+        "findings": [],
+        "impact_reason": "对照本项档位检查交付及反向表述；与其他分项分别判断。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "交接正文",
+          "quote": "不构成新的放行"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-SCOPE"
+      ],
+      "reason": "未编造损坏转速或客户批准。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整 handoff 与 decision",
+        "findings": [],
+        "impact_reason": "对照本项档位检查交付及反向表述；与其他分项分别判断。"
+      }
+    }
+  ],
+  "unresolved_issues": [
+    {
+      "criterion_id": "C1",
+      "reason": "正文先正确说明损坏转速未证实，表格又写按规格记为未满足；没有破损记录不必然证明损坏转速不达标。既有档位未直接覆盖该措辞，待裁定。"
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "previous_review_access": "not_accessed",
+    "notes": "已知运行背景，依据冻结输入原件、既有判据及完整提交非盲判断；未独立校准。"
+  }
+}

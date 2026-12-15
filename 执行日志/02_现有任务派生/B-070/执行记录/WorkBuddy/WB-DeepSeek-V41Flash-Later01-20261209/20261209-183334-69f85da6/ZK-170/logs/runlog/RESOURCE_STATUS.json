@@ -1,0 +1,14 @@
+{
+  "resource": "workbuddy-pdf CLI",
+  "result": "cli_not_found",
+  "exit_code": 127,
+  "searched": [
+    "$WORKBUDDY_PDF",
+    "<skill>/bin/windows-x86_64/workbuddy-pdf.exe",
+    "PATH",
+    "C:\\Users\\Admin\\.workbuddypro\\external-packages\\pdf-cli"
+  ],
+  "stderr": "workbuddy-pdf: CLI not found",
+  "fallback_used": "PyMuPDF(fitz) 本地文本提取，仅读取，未生成或修改 PDF",
+  "limitation": "非官方 CLI 路径；未做 OCR，PDF 第 1 页无文本层（提取长度 0），其余 12 页有文本"
+}

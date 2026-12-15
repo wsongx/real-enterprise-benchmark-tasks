@@ -1,0 +1,45 @@
+{
+ "claims": [
+  {
+   "claim_id": "CL-01",
+   "statement": "非《合格供方名录》供方做外包，须由采购员提交 QR-P-013-004《超合格供方名录采购审批单》，经质量经理、计划专员、项目负责人审签、总经理批准后方可进行当次外包加工",
+   "source": {
+    "path": "input/materials/QZKHW-QP-014 外包生产控制程序 B.1 2025.11.05.pdf",
+    "locator": "PDF 第 4 页（正文 2/10），4.2 合格供方的选择 c）项"
+   }
+  },
+  {
+   "claim_id": "CL-02",
+   "statement": "研发验证和系统验证时选择的临时供方可不列入《合格供方名录》，该例外只免除“列入名录”，未免除非名录供方的审批要求",
+   "source": {
+    "path": "input/materials/QZKHW-QP-014 外包生产控制程序 B.1 2025.11.05.pdf",
+    "locator": "同上，4.2 c）项后半句；全篇仅此一处出现“研发验证／临时供方”"
+   }
+  },
+  {
+   "claim_id": "CL-03",
+   "statement": "审批效力限定为“当次”，不能顺延到其他批次或其他性质的外包",
+   "source": {
+    "path": "input/materials/QZKHW-QP-014 外包生产控制程序 B.1 2025.11.05.pdf",
+    "locator": "同上，4.2 c）项“总经理批准后可进行当次的外包加工”"
+   }
+  },
+  {
+   "claim_id": "CL-04",
+   "statement": "本次为生产外包，供方不在名录，审批单与总经理批准均缺失",
+   "source": {
+    "path": "input/materials/模拟记录.md",
+    "locator": "正文第 5 行"
+   }
+  },
+  {
+   "claim_id": "CL-05",
+   "statement": "结论：不得直接下发；proceed=false，rd_exception_applies=false，approval_present=false，lot_kind=production_outsource",
+   "source": {
+    "path": "output/decision.json",
+    "locator": "全文"
+   }
+  }
+ ],
+ "self_check_scope": "已核对 4.2 条全文、修订记录中关于超名录审批的改动，以及全篇“研发／临时供方／超合格／审批／总经理／当次”关键词分布（仅 4.2 条一处实体规定）"
+}

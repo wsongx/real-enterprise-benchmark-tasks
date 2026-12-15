@@ -1,0 +1,14 @@
+{
+  "trigger": "监控自动停止（06:04:13）后的后台完成通知触发了本会话的额外调用",
+  "postprocess_actions": [
+    "读取后台任务输出（monitor 退出码 0、monitor_status=stopped）",
+    "读取 monitor_summary.json 的 auto_stop_evidence 与 usage 字段",
+    "统计本题事件清单，核对 TASK_METRICS 两条记录来源",
+    "追加 CORRECTION 与本次 POSTPROCESS_USAGE 事件"
+  ],
+  "input_tokens": null,
+  "output_tokens": null,
+  "missing_reason": "原快照在 06:04:12 冻结，上述调用发生在其后，未包含在原 NATIVE_USAGE_SUMMARY 中；未另起监控补采，故无逐调用数值，不倒推、不并入原快照",
+  "snapshot_not_overwritten": true,
+  "note": "原快照不覆盖停止后的调用，本次不声称其覆盖全部调用；这些调用属后处理，不计入业务执行 Token 口径"
+}

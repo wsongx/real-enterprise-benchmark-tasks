@@ -1,0 +1,12 @@
+{
+  "resource": "workbuddy-pdf CLI",
+  "status": "unavailable",
+  "evidence": "sh <skill_dir>/scripts/run.sh ... 返回退出码 127，stderr: CLI not found; looked for $WORKBUDDY_PDF, bin/windows-x86_64/workbuddy-pdf.exe, and workbuddy-pdf on PATH",
+  "attempted_paths": [
+    "$WORKBUDDY_PDF (unset)",
+    "skills/workbuddy-pdf/bin (目录不存在)",
+    "PATH 上的 workbuddy-pdf (不存在)"
+  ],
+  "fallback": "改用本机 Anaconda Python 的 PyMuPDF(fitz) 只读提取文本，未安装或下载任何新组件",
+  "fallback_scope_note": "PyMuPDF 为纯文本层提取，未做 OCR；本 PDF 文本层完整（16 页共 6851 字符），第 1 页无文本（封面图），不影响条款读取"
+}

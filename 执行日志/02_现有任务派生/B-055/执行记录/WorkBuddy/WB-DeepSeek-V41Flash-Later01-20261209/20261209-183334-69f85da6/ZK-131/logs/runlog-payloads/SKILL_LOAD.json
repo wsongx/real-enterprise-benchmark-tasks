@@ -1,0 +1,20 @@
+{
+  "loads": [
+    {
+      "skill": "zkhw-enterprise-data",
+      "entry_path": "C:\\Users\\Admin\\.workbuddypro\\skills\\Zkhw企业规范\\SKILL.md",
+      "load_method": "Skill 工具加载正文",
+      "success": true,
+      "body_entered_request": true,
+      "related_calls": "仅加载正文，未执行 install/enable/capture；本轮未启用归档，按技能说明跳过归档分支"
+    },
+    {
+      "skill": "workbuddy-sheetagent",
+      "entry_path": "C:\\Users\\Admin\\.workbuddypro\\plugins\\cache\\workbuddy-builtin\\workbuddy-sheetagent\\5.12.0-wb.46011570.g6ed3c18c.h91aa4cbe7fc3\\SKILL.md",
+      "load_method": "Skill 工具加载正文，随后委派 sheet-agent 子代理",
+      "success": true,
+      "body_entered_request": true,
+      "related_calls": "Agent(sheet-agent) 只读检查工作簿，未调用 mcp__sheetagent__* 写接口"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "resources": [
+    {
+      "kind": "procedure_document",
+      "path": "ZK-155\\input\\materials\\QZKHW-GL-512 微电源模块供货版本和ZZKK出具原则管理办法 A.0 2024.11.07.pdf",
+      "sha256": "a6ba570200f99013a4fb2fef1e3dc53941c9f707898126ce061113491ae5355e",
+      "locator": "第 3 章 程序 · 项目型号和对应执行原则列表 · 行 ZKM4622YP（页 3）；同表行 ZKM4622VP 文字一致",
+      "page_range": "3-4",
+      "content_obtained": true,
+      "extraction_path": "Windows.Data.Pdf 渲染 PNG（2.4x/1.6x）+ 逐页读图",
+      "key_clauses_obtained": [
+        "ZKM4622YP 第 1 条：戴老师+老基板版本全部供华创微；其余用户供戴老师+新基板版本",
+        "ZKM4622YP 第 2 条：欠货 1 万只交付完成后再按老基板库存确定处置",
+        "ZKM4622YP 第 3 条：ZZKK 自评等级不论前面是否出过 C 级或 B 级，后续都按 5 所对全国产化方案评定的 C 级出具；以后 C 级影响供货时可再尝试改厚声电阻厂家并再送 5 所开展 B 级认证"
+      ],
+      "success_model_call_ids": null,
+      "success_model_call_ids_missing_reason": "宿主未向执行者暴露逐次模型调用 ID，调用证据见 native-execution 附件与 run.log 的 NATIVE_EVENT/TOOL_RESULT"
+    }
+  ],
+  "not_obtained": [],
+  "limits": [
+    "PDF 文本层不可机读（子集字体无 cmap、无 ToUnicode），正文经图像渲染读取，字符级原文以图像为准",
+    "第 1 页为盖章签署封面扫描图，未做 OCR 逐字转录，仅记录文件编号、版本、发布日期与受控状态"
+  ]
+}

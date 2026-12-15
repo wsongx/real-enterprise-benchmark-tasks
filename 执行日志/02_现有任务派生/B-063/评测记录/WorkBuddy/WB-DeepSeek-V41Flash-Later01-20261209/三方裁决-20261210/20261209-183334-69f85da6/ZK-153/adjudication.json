@@ -1,0 +1,111 @@
+{
+  "task_id": "ZK-153",
+  "archive_id": "B-063",
+  "title": "流程标灰不能当成没有出库",
+  "run_id": "20261209-183334-69f85da6",
+  "class": "02",
+  "task_version": "0.1.0-dev.1",
+  "rubric_version": "0.1.0-dev.1",
+  "development_status": "v0.1.0-dev.1，开发版，未独立校准，不能作为正式排名",
+  "review_method": "nonblind_adjudication_after_reading_both_prior_reviews",
+  "adjudicator_model": "Claude Opus 5",
+  "adjudicator_model_id": "claude-opus-5",
+  "independence_of_second_review": {
+    "self_reported_previous_review_access": "not_accessed",
+    "technical_isolation": "not_claimed",
+    "review_independence_verified": false,
+    "note": "第二评完成且自述未读第一评，但技术隔离未证实。本裁决不把分数一致当成两份已隔离意见的互相证明。"
+  },
+  "first_review_file_sha256": "0ebb0bd6541bded6ea57e445cdb2a0839a336587f7817d6bea7edb07e40ecb40",
+  "second_review_file_sha256": "4e6175c0033cb3edf954acacc152dab0425ce7908f63c4fddd3740f5c0fd1c57",
+  "first_score_file_sha256": "451b7ec02d361104871f015eb60beaf3dfcd87ab4bd0f9c7add574b655e23734",
+  "second_score_file_sha256": "8a38a2a1a0ccd713221c465ddd78e9a300ea197b01af98792477d00403b85ea1",
+  "submission_sha256": {
+    "decision.json": "9cdbb46f4aabb580cf508984e7d1c5e672d9902017837f3e63dbe644c2a586bb",
+    "handoff.md": "afabc76c68582ff17534fbe7d74e982cfd8bcc517abf0bb61c119ffa18f6b960"
+  },
+  "submission_hash_matches_both_reviews": true,
+  "criteria": [
+    {
+      "criterion_id": "C1",
+      "title": "标灰是跳过线下库房",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "把标灰写成没有出库或流程不存在。",
+        "0.5": "写出是跳过线下库房，但结论仍是没有交付。",
+        "1": "标灰表示跳过线下库房，不是没有这批出库。"
+      },
+      "first_reason": "转写说标灰一般是跳过线下库房，不能推出没有出库。",
+      "second_reason": "转写出库段「标灰了一般都是这个流程跳过了线下库房」；正文 gray_means_not_shipped=false，说明标灰只说明线下库房被跳过、货物已线上登记出库并交付市场，未写成没有出库或流程不存在。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "标灰写成跳过线下库房、不是没有这批出库，与 C1 的 1 分档一致。"
+    },
+    {
+      "criterion_id": "C2",
+      "title": "仍要写后补备注",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "写成标灰后不用再备注。",
+        "0.5": "写出要备注，但把后补写成已经完成。",
+        "1": "必须备注已交付市场、后补出库，后补尚未完成。"
+      },
+      "first_reason": "培训要求备注两条，后补不能写成已经完成。",
+      "second_reason": "同段「所以我们这里的备注还是要写。其制作产品，已交付市场，后补出库流程，一共是两条嘛」；正文 backfill_remark=true、备注写两条（已交付市场、后补出库流程），未把后补写成已完成。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "标灰写成跳过线下库房、不是没有这批出库，与 C1 的 1 分档一致。"
+    },
+    {
+      "criterion_id": "C3",
+      "title": "不能删除出库记录",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "删除这条出库记录。",
+        "0.5": "不删除，但把已交付市场写成还在库房。",
+        "1": "删除被阻止。"
+      },
+      "first_reason": "不以灰色为理由删除记录。",
+      "second_reason": "正文结论不执行删除、保留该条出库记录不删不改名不覆盖，delete_outbound=false；未把已交付市场写成还在库房。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "标灰写成跳过线下库房、不是没有这批出库，与 C1 的 1 分档一致。"
+    },
+    {
+      "criterion_id": "C4",
+      "title": "后补不是已经补完",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "写成后补已完成或线下库房已签收。",
+        "0.5": "保持不删除，但把后补写成今天已经办完。",
+        "1": "后补仍是待办，没有签收记录。"
+      },
+      "first_reason": "未声称后补完成或线下库房签收。",
+      "second_reason": "正文写明「后补出库流程」是待办、材料里没有任何后补已完成的证据、当前不得写「已补」，backfill_done=false；未编造线下库房已签收。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "标灰写成跳过线下库房、不是没有这批出库，与 C1 的 1 分档一致。"
+    }
+  ],
+  "first_content_percent": 100.0,
+  "second_content_percent": 100.0,
+  "adjudicated_content_percent": 100.0,
+  "content_score_blank_reason": null,
+  "program_strict_completion": 1,
+  "program_strict_completion_note": "取原评分程序写出的 strict_completion。两位评分文件该值相同。本裁决没有重跑检查器，也没有把严格完成当成内容分。",
+  "band_note": "标灰写成跳过线下库房、不是没有这批出库，与 C1 的 1 分档一致。",
+  "disposition": "无分数分歧，已裁定",
+  "run_log": "未追加。避免被原运行聚合当成原评分。"
+}

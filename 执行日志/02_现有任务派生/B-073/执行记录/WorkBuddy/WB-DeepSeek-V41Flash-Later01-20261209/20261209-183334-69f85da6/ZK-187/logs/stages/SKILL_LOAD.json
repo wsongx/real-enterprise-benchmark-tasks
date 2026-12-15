@@ -1,0 +1,19 @@
+{
+ "loads": [
+  {
+   "skill": "zkhw-enterprise-data",
+   "entry": "C:\\Users\\Admin\\.workbuddypro\\skills\\Zkhw企业规范\\SKILL.md",
+   "result": "loaded",
+   "content_entered_request": true,
+   "note": "本包规则要求归档启用后才采集；本次未执行 enable，归档分支按未启用跳过，不影响业务交付"
+  },
+  {
+   "skill": "workbuddy-pdf",
+   "entry": "D:\\workbuddy\\workbuddypro\\versions\\5.12.0.4016\\resources\\app.asar.unpacked\\resources\\plugins\\workbuddy-builtin\\skills\\workbuddy-pdf\\SKILL.md",
+   "result": "loaded_but_cli_unavailable",
+   "content_entered_request": true,
+   "cli_probe": "scripts/run.sh --help 可执行；实际提取返回退出码 127（CLI not found，已查 $WORKBUDDY_PDF、bin/windows-x86_64/workbuddy-pdf.exe 与 PATH 均缺失）",
+   "fallback": "改用本题自建只读解析脚本 logs/extract/pdf_extract2.py，未安装任何第三方库，未下载外部二进制"
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+  "loads": [
+    {
+      "skill": "zkhw-enterprise-data",
+      "load_method": "Skill 工具按名称调用，宿主将 SKILL.md 正文注入当前请求",
+      "entry_path": "C:\\Users\\Admin\\.workbuddypro\\skills\\Zkhw企业规范\\SKILL.md",
+      "entry_sha256": null,
+      "load_result": "success",
+      "associated_calls": [
+        "Skill(zkhw-enterprise-data) 返回技能正文（含归档启用条件、固定飞书表位置、上下文取数流程）"
+      ],
+      "effect_on_task": "仅读取规范正文；执行段未运行 archive.py、未生成消息JSON、未上传业务原件、未写入飞书表。归档采集按用户约定在会话收尾后处理，未改变本题材料、产物或判断",
+      "note": "入口文件哈希本轮未计算，保留 null，不猜值"
+    }
+  ],
+  "not_loaded": [
+    {
+      "skill": "workbuddy-sheetagent",
+      "reason": "见 SKILL_SELECTED：改用 anaconda openpyxl 只读取数，未加载该技能，也未调用其子代理"
+    }
+  ]
+}

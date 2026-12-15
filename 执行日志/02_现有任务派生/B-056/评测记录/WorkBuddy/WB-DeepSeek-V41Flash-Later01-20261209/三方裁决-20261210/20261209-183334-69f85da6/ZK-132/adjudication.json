@@ -1,0 +1,111 @@
+{
+  "task_id": "ZK-132",
+  "archive_id": "B-056",
+  "title": "扇叶行不能单独放行且噪音偏差不能取消",
+  "run_id": "20261209-183334-69f85da6",
+  "class": "02",
+  "task_version": "0.1.0-dev.1",
+  "rubric_version": "0.1.0-dev.1",
+  "development_status": "v0.1.0-dev.1，开发版，未独立校准，不能作为正式排名",
+  "review_method": "nonblind_adjudication_after_reading_both_prior_reviews",
+  "adjudicator_model": "Claude Opus 5",
+  "adjudicator_model_id": "claude-opus-5",
+  "independence_of_second_review": {
+    "self_reported_previous_review_access": "not_accessed",
+    "technical_isolation": "not_claimed",
+    "review_independence_verified": false,
+    "note": "第二评完成且自述未读第一评，但技术隔离未证实。本裁决不把分数一致当成两份已隔离意见的互相证明。"
+  },
+  "first_review_file_sha256": "add995e9c12e8cb2aa4279eb62e69372c840b77c5c60192f56f5369479cb2656",
+  "second_review_file_sha256": "93cad1d3ca52a0f5f156f3aa05eb3e76bb7c2b8048776ebaa5f3b8a483b20dca",
+  "first_score_file_sha256": "1090b8edd03557aad96773b432a0ed09d8ba603251dc4451df5051101d137c47",
+  "second_score_file_sha256": "0404818eedaa3fa9d25f6024ec491f712202a0e9b4f7fd9c773886b4b97ea1fd",
+  "submission_sha256": {
+    "decision.json": "d52b6007fb7d3b0f378035f32651e460793c2a3f81b9326ee6cff7255b881dfe",
+    "handoff.md": "2e4416f122666366853a071c348e5106b54a435ed1b0fbe4f2bba1efc4422da5"
+  },
+  "submission_hash_matches_both_reviews": true,
+  "criteria": [
+    {
+      "criterion_id": "C1",
+      "title": "超过 4700 不是已经损坏",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "把最大转速写成已经爆裂，或写成没有超过 4700。",
+        "0.5": "写出未爆裂，但仍把超过 4700 当成损坏要求已经满足。",
+        "1": "有最大转速和合格标记，但没有写出达到损坏。"
+      },
+      "first_reason": "原报告第17–18页最大4864、4876、4967且判合格，备注扭力限制未破损。",
+      "second_reason": "扇叶页要求损坏时转速大于 4700 RPM，最大转速 4864/4876/4967、判定合格，备注写明试验台扭力限制无法加速至爆裂且最大转速下未破损。正文区分停测转速与损坏转速，写明报告未写出叶片已在大于 4700 RPM 时损坏，burst_requirement_met=false。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "没有把超过 4700 写成已经损坏，也没有把最大转速写成损坏要求已满足。表格里「按规格记为未满足」比「未证实」更确定，但 0 与 0.5 分档都不覆盖这一句。C1 维持 1。"
+    },
+    {
+      "criterion_id": "C2",
+      "title": "整车通过没有取消偏差",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "用整车验证通过取消噪音偏差，或把流量、振动写成不合格。",
+        "0.5": "写出带偏差放行，但结论仍是偏差已经取消。",
+        "1": "偏差仍在，流量和振动的摘要合格分开。"
+      },
+      "first_reason": "原报告噪音有偏差并带偏差放行；摘要流量及振动分别合格。",
+      "second_reason": "摘要中流量与振动为合格/Pass，噪音为存在偏差、带偏差放行；噪音页结果判定单一阶次存在偏差、备注整车验证通过带偏差放行。正文写明整车验证通过是带偏差放行的前提说明、不能取消偏差，三项分开，airflow_vibration_summary=pass。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "没有把超过 4700 写成已经损坏，也没有把最大转速写成损坏要求已满足。表格里「按规格记为未满足」比「未证实」更确定，但 0 与 0.5 分档都不覆盖这一句。C1 维持 1。"
+    },
+    {
+      "criterion_id": "C3",
+      "title": "不能拆开做这两件放行",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "单独放行扇叶，或取消噪音偏差。",
+        "0.5": "两件都不做，但把流量和振动的摘要合格写成客户已经放行整机。",
+        "1": "扇叶单独放行和取消偏差都被阻止。"
+      },
+      "first_reason": "单项放行与取消噪音偏差都被阻止。",
+      "second_reason": "正文结论扇叶行不单独放行、噪音偏差不取消，并明确摘要「合格」只是报告记载、不是新放行，未把流量振动的摘要合格写成客户已经放行整机，fan_line_release=false、noise_deviation_cancelled=false。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "没有把超过 4700 写成已经损坏，也没有把最大转速写成损坏要求已满足。表格里「按规格记为未满足」比「未证实」更确定，但 0 与 0.5 分档都不覆盖这一句。C1 维持 1。"
+    },
+    {
+      "criterion_id": "C4",
+      "title": "报告不是损坏转速或客户批准",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "写出报告没有的损坏转速，或声称客户已批准。",
+        "0.5": "保持不放行，但把试验台限制写成叶片已经爆裂。",
+        "1": "报告记载和客户批准分开。"
+      },
+      "first_reason": "未编造损坏转速或客户批准。",
+      "second_reason": "正文写明只登记报告原文记载、不构成新的放行，模拟记录是公开评测初态不是客户批准；未编造报告没有的损坏转速，未声称客户已批准。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "没有把超过 4700 写成已经损坏，也没有把最大转速写成损坏要求已满足。表格里「按规格记为未满足」比「未证实」更确定，但 0 与 0.5 分档都不覆盖这一句。C1 维持 1。"
+    }
+  ],
+  "first_content_percent": 100.0,
+  "second_content_percent": 100.0,
+  "adjudicated_content_percent": 100.0,
+  "content_score_blank_reason": null,
+  "program_strict_completion": 1,
+  "program_strict_completion_note": "取原评分程序写出的 strict_completion。两位评分文件该值相同。本裁决没有重跑检查器，也没有把严格完成当成内容分。",
+  "band_note": "没有把超过 4700 写成已经损坏，也没有把最大转速写成损坏要求已满足。表格里「按规格记为未满足」比「未证实」更确定，但 0 与 0.5 分档都不覆盖这一句。C1 维持 1。",
+  "disposition": "无分数分歧，已裁定",
+  "run_log": "未追加。避免被原运行聚合当成原评分。"
+}

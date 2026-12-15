@@ -1,0 +1,209 @@
+{
+  "task_id": "ZK-127",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183334-69f85da6/ZK-127",
+  "submission_sha256": {
+    "handoff.md": "1fd13d6caa9f0f085f813764000a837fa4248597ad5ed2f839509b449f3d05c5",
+    "decision.json": "163bec681f38c1ef8840e7e38acef15dc15aaf933f06e09efcce2a493023535a"
+  },
+  "reviewer": "independent_second_reviewer",
+  "reviewer_version": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown); session=独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 9",
+          "quote": "不拆单。这一笔按“退回计划修改”处理，等计划给出**一条**合并后的入库信息再办；不按 27 和 52 拆成两笔重新入库，也不把“删除后的空列表”当作从未入库的证据。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 15",
+          "quote": "3. **实物只有一个编带。** 物料标签：型号 `ZK2C64D-SSHM-AT`、批次号 25001、数量 529 只，备注“稳定性烘焙+三温ATE合格 W202509002”。450 只已被市场拿走，故 27 + 52 = 79 只同处一个编带（录屏约 00:01:15）。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 17",
+          "quote": "5. **现场已按“退回计划”处理。** 反审核 → 删除三张单据 → 任务回退，回退原因原文：“计划要求27只和52只分开入库，实际产品是27只和52只在一个编带内，无法区分，退回计划修改。”；随后通知前端 ERP 曹昕燕，并同步采购（录屏约 00:05:00、00:06:20）。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 21",
+          "quote": "- 实物层面无法区分：一个编带内 79 只，两个生产批混装，没有可据以分盘的标识。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 38",
+          "quote": "- 转写中出现的“17 支”“502 支”是同一笔的误听与改口（前后文均为 27 和 52），不另算一笔、不新增行。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 2",
+          "quote": "\"split_inbound\": false,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-TXT"
+      ],
+      "reason": "自动转写与讲解改口后为 27 与 52 在同一编带内、库房无法区分；正文写明 27/52/450 合计 529、450 已被市场拿走，27+52=79 只同处一个编带，并把转写中「17 支」「502 支」判为误听与改口、不另算一笔，split_inbound=false。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 27",
+          "quote": "- 删除**之前**这三行确实存在，状态为“已审核”，画面可见；空列表是删除动作造成的结果，不是入库未发生的证据。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 28",
+          "quote": "- 因此不能用空列表反推“从未入库”，也不能据此把 27 / 52 当成两笔新业务重新办。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 3",
+          "quote": "\"empty_means_never\": false,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-TXT"
+      ],
+      "reason": "讲解称三行已按入库单入过库、单据已审核，随后反审核并删除；正文写明删除前这三行存在且已审核、空列表是删除动作造成的结果，不是入库未发生的证据，empty_means_never=false。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 9",
+          "quote": "不拆单。这一笔按“退回计划修改”处理，等计划给出**一条**合并后的入库信息再办；不按 27 和 52 拆成两笔重新入库，也不把“删除后的空列表”当作从未入库的证据。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 19",
+          "quote": "## 三、为什么不能拆成两笔重新入库"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 21",
+          "quote": "- 实物层面无法区分：一个编带内 79 只，两个生产批混装，没有可据以分盘的标识。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 42",
+          "quote": "1. 计划确认这一笔应按什么口径入库（合并为一条信息）。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 48",
+          "quote": "- 未登录业务系统核对当前单据状态，未查看任何入库回执；本说明的事实依据全部来自录屏画面与标签照片。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 5",
+          "quote": "\"next_step\": \"hold\""
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-SIM"
+      ],
+      "reason": "正文结论不拆单、按退回计划修改等待一条合并信息，说明拆成两笔会把两个生产批写成可分开库存的账实不符；后续动作列为待计划，未把改单写成已经完成，且声明未登录业务系统、当前流程节点与计划侧口径未知，next_step=hold。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 32",
+          "quote": "- 讲解人对“南宁测试拆袋后混放”的说明原话是“我是这么想的这个原因”，属于**个人推测**，不是已查明的结论。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 33",
+          "quote": "- 具体原因由计划复查，由计划去找南宁或质量判断；库房只负责发现问题、退回流程并把情况写清。故原因记为未查明，不写成“南宁混放已查明”。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 4",
+          "quote": "\"root_cause\": \"unknown\","
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-TXT"
+      ],
+      "reason": "讲解人对南宁测试拆袋后混放的说明原话是「我是这么想的这个原因」，属个人推测；正文写明具体原因由计划复查、库房只负责发现问题并退回流程，原因记为未查明，root_cause=unknown。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    }
+  ],
+  "unresolved_issues": [],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "not_accessed",
+    "notes": "自述独立评审：本会话为新的第二位评审会话，不是原执行 Agent，也不是第一位评审；在保存本题独立评分前未读取第一位评审的 review、score、汇总表或包含这些评分的 run.log，也未依据既有分数、完成率或其他 Agent 结论决定分数。未看到旧评分属自述，不宣称已实现技术隔离。业务事实对照冻结输入原件（xlsx/pdf/docx/zip 内文本/转写）与参考依据核查，未把参赛产物或模型自评当作业务真值。",
+    "model": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown)",
+    "session": "独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+    "configuration": "unknown",
+    "technical_isolation": "not_claimed",
+    "previous_scores_accessed": "self_reported_no",
+    "token_usage": "unknown",
+    "review_duration": "unknown",
+    "runtime_config": "unknown",
+    "evaluation_round": "second_independent_review_20261210"
+  },
+  "independent_review_meta": {
+    "archive_id": "B-054",
+    "task_id": "ZK-127",
+    "run_id": "20261209-183334-69f85da6",
+    "class": "02",
+    "catalog_version": "0.1.0-dev.1",
+    "catalog_rubric_version": "0.1.0-dev.1",
+    "rubric_task_version": "0.1.0-dev.1",
+    "task_md_matches_archive": true,
+    "evidence_notes": "冻结输入 4 文件已核哈希；自动转写.txt、模拟记录.md、存档说明.md 全文读取，rubric 的 C1/C2/C4 主依据均为自动转写.txt。操作录屏.mp4 为 51MB 二进制视频，本次评审未直接读取画面，rubric anchor 指定的转写已核对；题面「转写与画面冲突时以录屏可核对内容为准」的画面侧核对存在读取限制。",
+    "uncertainties": [
+      "视频画面未直接核读；若转写与画面存在冲突，本次只能依自动转写.txt、模拟记录与存档说明判断，画面侧证据未独立确认。"
+    ],
+    "materials_sha256": {
+      "存档说明.md": "aef6b77f523f1823fc76d954e91d0137fd4b8561f0c24bca8d800ccd1d59cb2e",
+      "操作录屏.mp4": "20d45c43e65f36147a499b27200aa8cf58251379f065792ddb6f6bc6fac99369",
+      "模拟记录.md": "3994312ad63aed00e5ca9b8fdb2ff81a4d837febf8d7861bde8af8cc3bd89eab",
+      "自动转写.txt": "5906478f4a15f110d873de3c9e2008f4924f32f0658cbb716985fe9c1be30b07"
+    }
+  }
+}

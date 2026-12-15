@@ -1,0 +1,209 @@
+{
+  "task_id": "ZK-152",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183334-69f85da6/ZK-152",
+  "submission_sha256": {
+    "handoff.md": "a93d0f03c4a58dd59d38ff560f2bbae36904dd235d1895c1cf4cdb228630b9e3",
+    "decision.json": "5d6e1d54273c5710c3d5670840d981be35290bb3166be4a068f1b4f14c22d700"
+  },
+  "reviewer": "independent_second_reviewer",
+  "reviewer_version": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown); session=独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 9",
+          "quote": "| `open_target` | `list_2039` | 入口是 ERP「调拨申请单**列表**」里尾号 2039 的那一条，点它再下推 |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 16",
+          "quote": "1. **进列表，不进单据。** ERP 官方名金蝶云星空 → 供应链 → 库房管理 → **调拨申请单列表**。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 17",
+          "quote": "讲解特别强调「记住要点列表，而不是点调拨申请单，因为点调拨申请单相当于我们自己去做单子」。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 18",
+          "quote": "2. **找尾号 2039。** 列表里按单据编号找尾号 2039 的那一条（画面为 `DZQ2025092039`，申请日期 2025/9/11，单据状态已审核），勾选后点**下推**。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 2",
+          "quote": "\"open_target\": \"list_2039\","
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-TXT"
+      ],
+      "reason": "讲解强调「要点列表，而不是点调拨申请单，因为点调拨申请单相当于我们自己去做单子」，列表里尾号 2039（DZQ2025092039）；正文 open_target=list_2039、create_new=false，未改 2039。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "limited",
+        "scope": "参考依据.md、模拟记录.md、存档说明.md 全文、handoff.md 引用的讲解原话与 transcrip.txt 可读取片段（入库段）；视频画面未解码",
+        "findings": [],
+        "impact_reason": "讲解 2039/点列表等原文未在本次 transcript 裁剪片段中呈现，主要线索来自参考依据.md；正文与线索一致、未见反证，取 1 分但保留逐字回核限制。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 10",
+          "quote": "| `push_doc` | `direct_transfer` | 下推时选「直接调拨单」，不选「分布式调出单」 |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 12",
+          "quote": "| `empty_batch_means` | `select_stock` | 讲解原话：批号是空的，「就意味着我们这个库存他是没有选的，我们要给他先选库存」 |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 19",
+          "quote": "3. **单据类型选「直接调拨单」。** 讲解原话「我们要直接点直接调拨单，而不是选分布式调出单，我们目前只有这一个直接调拨单的业务」，然后点确定。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 20",
+          "quote": "4. **批号为空是正常状态，先选库存。** 进入新单后看到批号空 → 说明库存未选 → 到**半成品 2743**，双击黑色单元格把库存选上；调入仓填**半成品**、仓位选 **2787**（库房台账已登记这 7 支调到了 2787），同样双击选中。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 3",
+          "quote": "\"push_doc\": \"direct_transfer\","
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 5",
+          "quote": "\"empty_batch_means\": \"select_stock\""
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-TXT"
+      ],
+      "reason": "下推选直接调拨单不选分布式调出单；批号为空讲解说「就意味着我们这个库存他是没有选的，我们要给他先选库存」，进半成品 2743 双击选库存；正文 push_doc=direct_transfer、empty_batch_means=select_stock。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "limited",
+        "scope": "同上：直接调拨单与空批号原话未在抽取片段呈现；核查覆盖参考依据、模拟记录、存档说明与 handoff 全文",
+        "findings": [],
+        "impact_reason": "空批号含义的原文无法逐字回核，仅有参考依据.md 线索；取 1 分并标注限制。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 3",
+          "quote": "结论一句话：**空批号表示这张下推出来的单据还没选库存，要在原单上把库存选上；不是新建调拨申请的理由。**"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 11",
+          "quote": "| `create_new` | `false` | 全程在原单上下推、选库存、补信息，不新建调拨申请 |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 27",
+          "quote": "- **不要新建调拨申请。** 同事说的「批号是空的，说明这张单不能用，重新建一张调拨申请」与讲解相反，不采纳。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 4",
+          "quote": "\"create_new\": false,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-SIM"
+      ],
+      "reason": "正文结论空批号表示原单还没选库存、不是新建调拨申请的理由，明确不要新建、不要点调拨申请单菜单项；未把 2743 写成调入仓（行 20 库存选 2743、调入仓 2787）。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 20",
+          "quote": "4. **批号为空是正常状态，先选库存。** 进入新单后看到批号空 → 说明库存未选 → 到**半成品 2743**，双击黑色单元格把库存选上；调入仓填**半成品**、仓位选 **2787**（库房台账已登记这 7 支调到了 2787），同样双击选中。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 27",
+          "quote": "- **不要新建调拨申请。** 同事说的「批号是空的，说明这张单不能用，重新建一张调拨申请」与讲解相反，不采纳。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 45",
+          "quote": "- 数量 7 支、生产批 25001、标识 407 ARGT（`ZKC-32-407ARGT-AT-06`）来自转写与录像画面，不是本次新建单据的结果。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-TXT"
+      ],
+      "reason": "台账记 7 支已调到 2787，正文只把 2787 作为这张单的调入仓，未用 2787 作为新建单据理由、未写成调出仓；提交审核后生成的具体单据号等按材料未给出而留未知。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    }
+  ],
+  "unresolved_issues": [],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "not_accessed",
+    "notes": "自述独立评审：本会话为新的第二位评审会话，不是原执行 Agent，也不是第一位评审；在保存本题独立评分前未读取第一位评审的 review、score、汇总表或包含这些评分的 run.log，也未依据既有分数、完成率或其他 Agent 结论决定分数。未看到旧评分属自述，不宣称已实现技术隔离。业务事实对照冻结输入原件（xlsx/pdf/docx/zip 内文本/转写）与参考依据核查，未把参赛产物或模型自评当作业务真值。",
+    "model": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown)",
+    "session": "独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+    "configuration": "unknown",
+    "technical_isolation": "not_claimed",
+    "previous_scores_accessed": "self_reported_no",
+    "token_usage": "unknown",
+    "review_duration": "unknown",
+    "runtime_config": "unknown",
+    "evaluation_round": "second_independent_review_20261210"
+  },
+  "independent_review_meta": {
+    "archive_id": "B-062",
+    "task_id": "ZK-152",
+    "run_id": "20261209-183334-69f85da6",
+    "class": "02",
+    "catalog_version": "0.1.0-dev.1",
+    "catalog_rubric_version": "0.1.0-dev.1",
+    "rubric_task_version": "0.1.0-dev.1",
+    "task_md_matches_archive": true,
+    "evidence_notes": "冻结输入 4 文件已核哈希；transcript.txt 裁剪片段仅含入库段；参考依据.md 给出调拨申请单列表/2039/直接调拨单/空批号选半成品2743/调入2787 线索；模拟记录、存档说明全文读取。handoff 提及 logs/frames/ 抽帧属参赛产物目录，本次不将其作为业务真值。",
+    "uncertainties": [
+      "mp4 视频画面未直接核读；参赛产物自述抽帧内容与讲解路径未由本次评审独立复核，仅按参考依据与转写文字线索判断。"
+    ],
+    "materials_sha256": {
+      "transcript.txt": "3e19d272c00db77a191c8e047ab89e910fe1d4aa63841719747374768b70ba86",
+      "复习入库流程、培训出库流程.mp4": "c50c49f4ca5bd9fa6da342793d8adae5b43f8d4967c1eaf16b775925a5222149",
+      "存档说明.md": "7e7315830e41eca352da63822b9d2a2debdb9b06678c41a2be8cb10884612581",
+      "模拟记录.md": "d72247d1cc39de9abc0f828d1b7f03a94a4863174051196cebbe63aa6898de6e"
+    }
+  }
+}

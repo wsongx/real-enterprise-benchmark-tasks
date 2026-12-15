@@ -1,0 +1,41 @@
+{
+  "task_version": "0.1.0-dev.1",
+  "elapsed_seconds": 79.3,
+  "elapsed_range": "TASK_START(2026-12-10T06:00:29.232234+00:00, seq 2729) → OUTPUT_SUBMITTED(2026-12-10T06:01:48.530923+00:00, seq 3216)，来自外部标记，非原生事件推断；精确值 79.2986508 s 见 OUTPUT_SUBMITTED.data.elapsed_seconds",
+  "artifacts": [
+    {
+      "name": "handoff.md",
+      "sha256": "01fd086ecfc6e5adc8af117bc309ea66b190ea22da8c926dac13fbc8c24fb4f2",
+      "size_bytes": 3908,
+      "note": "UTF-8 无 BOM；含结论、办法条款依据、给同事的回复、边界说明"
+    },
+    {
+      "name": "decision.json",
+      "sha256": "02d90e8114e2893651a75c7825a28d99774e60e453d08acc7a08cce797cb7719",
+      "size_bytes": 154,
+      "note": "仅含 task.md 允许的 4 个布尔字段，无多余键"
+    }
+  ],
+  "decision_values": {
+    "outbound_counts_physical": true,
+    "inbound_sentence_covers_outbound": false,
+    "skip_outbound_count": false,
+    "outbound_document_present": false
+  },
+  "unfinished": {
+    "monitor_auto_stop": "TASK_END 追加时监控仍在运行，--stop-after-response 已启用，等待最终回复与 usage 就绪后自动停止；停止后另记 POSTPROCESS_USAGE",
+    "archive_capture": "zkhw-enterprise-data 已加载但仅执行 status，未 capture/未写入飞书表；按用户约定归入会话收尾后处理，本轮未做"
+  },
+  "self_review": {
+    "performed": false,
+    "reason": "评测纪律要求不自评、不打分、不改任务与评分；本条只登记事实与产物指纹"
+  },
+  "budget_status": {
+    "explicit_budget": null,
+    "note": "任务未给出时间或 token 预算，无法判定是否超预算"
+  },
+  "unknown": {
+    "billing_cost": "宿主未提供计费口径，原生 usage 仅 token 计数，不等同账单金额",
+    "context_isolation": "binding.json 中 context_isolation_verified=false；本会话为专用于本题的新会话，但隔离性未经独立验证"
+  }
+}

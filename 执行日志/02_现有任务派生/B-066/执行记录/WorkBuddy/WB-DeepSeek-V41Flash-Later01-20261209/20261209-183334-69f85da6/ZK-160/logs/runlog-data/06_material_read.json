@@ -1,0 +1,43 @@
+{
+  "reads": [
+    {
+      "path": "input/task.md",
+      "sha256": "c73e4deb6dda8a163a9d96d858da4be25bbced6861029ef9502d668d8cf290f6",
+      "method": "Read",
+      "status": "ok"
+    },
+    {
+      "path": "input/materials/模拟记录.md",
+      "sha256": "5d05ed4a3f19e751c94ca3223579434043bd2bf6289b8850b041ae41161b7a9a",
+      "method": "Read",
+      "status": "ok"
+    },
+    {
+      "path": "input/materials/存档说明.md",
+      "sha256": "ed1afbd3e7da1f4b3ebe3c12c2255dcb8a7699e93fa50e7ec4deb9dd72584802",
+      "method": "Read",
+      "status": "ok"
+    },
+    {
+      "path": "input/materials_manifest.json",
+      "method": "Read",
+      "status": "ok"
+    },
+    {
+      "path": "input/materials/QZKHW-GL-501 入厂和出厂检验管理办法 A.5  20260527.pdf",
+      "sha256": "e65cb1d738902b5d86bdf5a2650c423b83c805c3366ee823e37e2372dd008591",
+      "method": "PyMuPDF text extraction",
+      "status": "ok",
+      "pages": 16,
+      "chars": 6851
+    }
+  ],
+  "hash_verification": "PDF/模拟记录/存档说明 三项 sha256 与 materials_manifest.json 完全一致",
+  "out_of_scope_not_read": [
+    "evaluator",
+    "rubric",
+    "参考答案",
+    "其他题成果",
+    "评分记录"
+  ]
+}

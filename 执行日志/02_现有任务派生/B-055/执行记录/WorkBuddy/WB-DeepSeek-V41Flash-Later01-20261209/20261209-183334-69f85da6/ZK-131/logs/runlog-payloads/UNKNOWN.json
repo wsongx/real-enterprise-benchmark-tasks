@@ -1,0 +1,26 @@
+{
+  "unknowns": [
+    {
+      "field": "conditions.host_version",
+      "recorded_in_config": "5.11.0.1755",
+      "observed_in_session": "5.12.0.4016",
+      "reason": "配置文件的 conditions 在 2026-12-09 登记时为 5.11.0.1755；本会话环境变量 WORKBUDDY_APP_VERSION 实际为 5.12.0.4016。按用户指令保持现有设置，未修改配置与 conditions 指纹；差异如实登记，不覆盖原配置",
+      "impact": "本轮与同批其他会话若宿主版本不同，host_version 条件不再严格一致"
+    },
+    {
+      "field": "conditions.thinking_strength",
+      "value": null,
+      "reason": "宿主未暴露思考档位字段，原生记录中无 thinking 强度参数"
+    },
+    {
+      "field": "workbook.comments",
+      "value": null,
+      "reason": "本地 sheet API 不支持批注查询（sheetGetCommentAnchors not supported），批注有无不可判定"
+    },
+    {
+      "field": "skill_catalog.completeness",
+      "value": "partial_listing",
+      "reason": "会话可见技能条目过多，仅登记与本题路由相关条目，未穷举导出"
+    }
+  ]
+}

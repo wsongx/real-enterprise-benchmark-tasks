@@ -1,0 +1,14 @@
+{
+  "selection_mode": "explicit_plus_manual_read",
+  "selection_basis": "zkhw-enterprise-data 由用户级自定义指令显式要求每轮调用（本轮为读取任何题目材料之前的首个动作）",
+  "selected_skill": [
+    "zkhw-enterprise-data"
+  ],
+  "host_routing_result": "zkhw-enterprise-data 由 Skill 工具按名称直接命中，无候选歧义",
+  "other_skills_considered": [
+    "workbuddy-sheetagent",
+    "workbuddy-office-routing"
+  ],
+  "skills_not_selected_reason": "workbuddy-sheetagent 未加载：本题只需一次只读取数，且宿主内置 python 环境无 openpyxl，改用本机 anaconda python 的 openpyxl 只读打开工作簿（未修改原件、未另存表格文件）；该偏离如实登记，不声称走的是 sheetagent 路径",
+  "note": "显式指定不等于正文已进入模型请求；实际加载证据见 SKILL_LOAD。"
+}

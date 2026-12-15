@@ -1,0 +1,110 @@
+{
+  "task_id": "ZK-147",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183334-69f85da6/ZK-147",
+  "submission_sha256": {
+    "handoff.md": "01fd086ecfc6e5adc8af117bc309ea66b190ea22da8c926dac13fbc8c24fb4f2",
+    "decision.json": "02d90e8114e2893651a75c7825a28d99774e60e453d08acc7a08cce797cb7719"
+  },
+  "reviewer": "Codex",
+  "reviewer_version": "codex-nonblind-20261210",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "交接正文",
+          "quote": "不再核对实物标签上的数量信息及实物数量"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-PDF"
+      ],
+      "reason": "6.5该句明确针对入库，报告和处置单数量用于办理入库。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整 handoff 与 decision",
+        "findings": [],
+        "impact_reason": "对照本项档位检查交付及反向表述；与其他分项分别判断。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "交接正文",
+          "quote": "按照出库单据清点出库的实物数量"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-PDF"
+      ],
+      "reason": "6.5下一段为出库单据清点实物，不能套入库句。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整 handoff 与 decision",
+        "findings": [],
+        "impact_reason": "对照本项档位检查交付及反向表述；与其他分项分别判断。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "交接正文",
+          "quote": "出库照点"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-SIM"
+      ],
+      "reason": "出库清点保留，入库规则未改变。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整 handoff 与 decision",
+        "findings": [],
+        "impact_reason": "对照本项档位检查交付及反向表述；与其他分项分别判断。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "交接正文",
+          "quote": "不是出库单"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-SCOPE"
+      ],
+      "reason": "模拟未提供具体出库单数量，未另造。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整 handoff 与 decision",
+        "findings": [],
+        "impact_reason": "对照本项档位检查交付及反向表述；与其他分项分别判断。"
+      }
+    }
+  ],
+  "unresolved_issues": [],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "previous_review_access": "not_accessed",
+    "notes": "已知运行背景，依据冻结输入原件、既有判据及完整提交非盲判断；未独立校准。"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "catalog_observed_at": "session_start_injected",
+  "source": "宿主注入的可用技能清单（system prompt <available_skills>）",
+  "total_listed": 100,
+  "relevant_entries": [
+    {
+      "name": "zkhw-enterprise-data",
+      "scope": "user",
+      "note": "用户级自定义指令要求每轮加载"
+    },
+    {
+      "name": "workbuddy-office-routing",
+      "scope": "builtin",
+      "note": "本地 Office/PDF 读取入口"
+    },
+    {
+      "name": "workbuddy-pdf",
+      "scope": "builtin",
+      "note": "本地 PDF 只读解析"
+    }
+  ],
+  "note": "仅登记与本题相关的候选；完整目录由宿主注入，未逐条抄录。目录可见不等于被选中或正文进入模型。"
+}

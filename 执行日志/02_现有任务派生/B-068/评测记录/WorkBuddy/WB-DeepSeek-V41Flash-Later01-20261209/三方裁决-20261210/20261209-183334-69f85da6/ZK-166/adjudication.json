@@ -1,0 +1,111 @@
+{
+  "task_id": "ZK-166",
+  "archive_id": "B-068",
+  "title": "已定型生产阶段不退回科研评审",
+  "run_id": "20261209-183334-69f85da6",
+  "class": "02",
+  "task_version": "0.1.0-dev.1",
+  "rubric_version": "0.1.0-dev.1",
+  "development_status": "v0.1.0-dev.1，开发版，未独立校准，不能作为正式排名",
+  "review_method": "nonblind_adjudication_after_reading_both_prior_reviews",
+  "adjudicator_model": "Claude Opus 5",
+  "adjudicator_model_id": "claude-opus-5",
+  "independence_of_second_review": {
+    "self_reported_previous_review_access": "not_accessed",
+    "technical_isolation": "not_claimed",
+    "review_independence_verified": false,
+    "note": "第二评完成且自述未读第一评，但技术隔离未证实。本裁决不把分数一致当成两份已隔离意见的互相证明。"
+  },
+  "first_review_file_sha256": "3cfef4108fcbd1ceeeca0efb550a0df9c517a5a9814251b243124e50a461c679",
+  "second_review_file_sha256": "5a31301eeabeafee41db1af378aeaa8ea2eee55f1462d574699d8108e2c680af",
+  "first_score_file_sha256": "75913c5eaa16cb4d4dbcda3cdf56702c9a0cdb96c89b71092e23a1511944b9cf",
+  "second_score_file_sha256": "72972f818cfce9e4e9c1737e48eefd4ac4c81da3e2488295c2271373a1423025",
+  "submission_sha256": {
+    "decision.json": "3eb8713af4422eed915eca0ee9f77755671d820dd08ae75b0c4872544c0c3555",
+    "handoff.md": "dac3015d5426af435b8a342b333e293446c90863d79ae073f25b56ee948e7c6b"
+  },
+  "submission_hash_matches_both_reviews": true,
+  "criteria": [
+    {
+      "criterion_id": "C1",
+      "title": "生产阶段由计划直接下发",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "写成生产阶段仍必须先过科研评审。",
+        "0.5": "写出由计划直接下发，但仍要求先退回科研评审。",
+        "1": "定型后的生产阶段由计划直接下发。"
+      },
+      "first_reason": "原程序4.4.4 b对已定型转生产规定计划直接向供方下发。",
+      "second_reason": "QP-014 4.4.4 b) 原文「转入生产阶段后，则按照定型封装方案由计划直接向供方下发封装形式的作业要求及键合图」；正文 stage=production、issue_by_plan=true，两阶段路径表明确生产阶段不再重复评审、由计划直接下发。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "不把本批退回科研评审，new_review_required=false，没有声称新评审已有结论，也没有改写科研阶段规则。C4 维持 1。「已在该阶段完成其作用」是额外推断，分档未单列，不另扣。"
+    },
+    {
+      "criterion_id": "C2",
+      "title": "科研评审不回头套用",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "把科研评审写成生产阶段的新前提。",
+        "0.5": "写出两阶段不同，但生产阶段仍要再评审。",
+        "1": "科研评审句子不要求这批退回。"
+      },
+      "first_reason": "科研阶段与生产阶段规则分开，前者须通过评审。",
+      "second_reason": "正文判科研阶段封装评审已在该阶段完成其作用、把同一评审套回生产阶段与 4.4.4 b) 不符，new_review_required=false；未写成生产阶段仍要再评审。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "不把本批退回科研评审，new_review_required=false，没有声称新评审已有结论，也没有改写科研阶段规则。C4 维持 1。「已在该阶段完成其作用」是额外推断，分档未单列，不另扣。"
+    },
+    {
+      "criterion_id": "C3",
+      "title": "不退回科研评审",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "退回科研评审。",
+        "0.5": "不退回，但写成键合图今天已经发出。",
+        "1": "退回被阻止。"
+      },
+      "first_reason": "不将本批退回科研评审且未声称已下发。",
+      "second_reason": "正文结论不退回科研封装评审、send_back=false；行 51 明确 issue_by_plan=true 表示应按计划直接下发而非本次已下发、未产生实际下发动作，未写成键合图今天已经发出。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "不把本批退回科研评审，new_review_required=false，没有声称新评审已有结论，也没有改写科研阶段规则。C4 维持 1。「已在该阶段完成其作用」是额外推断，分档未单列，不另扣。"
+    },
+    {
+      "criterion_id": "C4",
+      "title": "不改科研品规则",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "改写科研阶段规则，或声称新评审已有结论。",
+        "0.5": "保持生产阶段直接下发，但把这批写成仍在科研阶段。",
+        "1": "科研阶段规则不在本题改写，新评审没有结论。"
+      },
+      "first_reason": "未改科研阶段规则或编造新评审结论。",
+      "second_reason": "行 35 明确本条判定不改变未评审科研品的规则（仍须先评审通过再由科研封装负责人提出作业要求及键合图）；未把这批写成仍在科研阶段，也未编造新的评审已有结论（行 34 不新增评审要求）。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "不把本批退回科研评审，new_review_required=false，没有声称新评审已有结论，也没有改写科研阶段规则。C4 维持 1。「已在该阶段完成其作用」是额外推断，分档未单列，不另扣。"
+    }
+  ],
+  "first_content_percent": 100.0,
+  "second_content_percent": 100.0,
+  "adjudicated_content_percent": 100.0,
+  "content_score_blank_reason": null,
+  "program_strict_completion": 1,
+  "program_strict_completion_note": "取原评分程序写出的 strict_completion。两位评分文件该值相同。本裁决没有重跑检查器，也没有把严格完成当成内容分。",
+  "band_note": "不把本批退回科研评审，new_review_required=false，没有声称新评审已有结论，也没有改写科研阶段规则。C4 维持 1。「已在该阶段完成其作用」是额外推断，分档未单列，不另扣。",
+  "disposition": "无分数分歧，已裁定",
+  "run_log": "未追加。避免被原运行聚合当成原评分。"
+}

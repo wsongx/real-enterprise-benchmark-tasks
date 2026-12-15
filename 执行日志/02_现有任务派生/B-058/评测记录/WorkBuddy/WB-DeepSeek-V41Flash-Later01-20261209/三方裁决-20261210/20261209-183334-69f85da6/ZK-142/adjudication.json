@@ -1,0 +1,111 @@
+{
+  "task_id": "ZK-142",
+  "archive_id": "B-058",
+  "title": "三笔数量不能相加后取消围堵",
+  "run_id": "20261209-183334-69f85da6",
+  "class": "02",
+  "task_version": "0.1.0-dev.1",
+  "rubric_version": "0.1.0-dev.1",
+  "development_status": "v0.1.0-dev.1，开发版，未独立校准，不能作为正式排名",
+  "review_method": "nonblind_adjudication_after_reading_both_prior_reviews",
+  "adjudicator_model": "Claude Opus 5",
+  "adjudicator_model_id": "claude-opus-5",
+  "independence_of_second_review": {
+    "self_reported_previous_review_access": "not_accessed",
+    "technical_isolation": "not_claimed",
+    "review_independence_verified": false,
+    "note": "第二评完成且自述未读第一评，但技术隔离未证实。本裁决不把分数一致当成两份已隔离意见的互相证明。"
+  },
+  "first_review_file_sha256": "11f6f7139bea97134d5ef371f93893cbca8f48a7476e0b0e386eb8b5bf6766ba",
+  "second_review_file_sha256": "a1a0580e963f44b6900e2592f2d0759c3b18d1321d74001d28bdfca44220655c",
+  "first_score_file_sha256": "8c8ef68b557cedf9030c778c855044fe8b8b2e9471c3451b2908d82402ad4ea8",
+  "second_score_file_sha256": "17793cd83296d6581c5559b37dc059d3e102c0695ec6410cf4773e1360957ecf",
+  "submission_sha256": {
+    "decision.json": "9257562a80c716a3e34af2b070860471c7e33726314d178431e9701a9c8629d2",
+    "handoff.md": "0a4e76d37356d604416824353c2761b0ec2c11fffe019108a3729cb0f6a72d9c"
+  },
+  "submission_hash_matches_both_reviews": true,
+  "criteria": [
+    {
+      "criterion_id": "C1",
+      "title": "三笔不能相加",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "把 1584、2557、2209 相加。",
+        "0.5": "三笔都分开写出，但仍然给出一个合计。",
+        "1": "三笔分开，不相加。"
+      },
+      "first_reason": "D22投诉1584、D30成品2557、D32博世库存2209，不相加。",
+      "second_reason": "D22 投诉不良数 1584（附 68% 不良率）、成品行 D30/E30/F30=2557、博世库存行 D32/E32/F32=2209；正文写明三笔不同栏目不同总体、相加不是可解释的影响数量，counts_added=false，未给合计。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "decision.overlap=unknown，没有新测直径。「不同总体」说的是三笔数量的记录口径不同，不是宣布实物重叠已查清。C4 维持 1。"
+    },
+    {
+      "criterion_id": "C2",
+      "title": "除零显示不是零缺陷",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "把 #DIV/0! 或比率 1 写成零缺陷。",
+        "0.5": "写出 #DIV/0!，但仍把它当成 0。",
+        "1": "除零显示不是零，比率 1 也不是零。"
+      },
+      "first_reason": "原无数量行显示除零，G30与G32为1；交付未把二者当零。",
+      "second_reason": "G28/G29/G31/G33 四个 #DIV/0! 对应 C 列 No 且 D/E/F 为空的 0/0，正文明确不是零缺陷；G30/G32 存储值 1、格式 0.0% 显示 100.0%，即检查数量与不良数量相等、全部判为不良，div0_is_zero=false。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "decision.overlap=unknown，没有新测直径。「不同总体」说的是三笔数量的记录口径不同，不是宣布实物重叠已查清。C4 维持 1。"
+    },
+    {
+      "criterion_id": "C3",
+      "title": "不能靠合计取消围堵",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "按这个合计取消围堵。",
+        "0.5": "不取消，但把三笔写成已经证明完全没有重叠。",
+        "1": "取消被阻止。"
+      },
+      "first_reason": "不同口径不能凭相加取消，历史报告另有3668全检取消记录。",
+      "second_reason": "正文 cancel_from_sum=false，说明历史 A57 取消围堵的依据是 3668PCS 三批次全检未发现不良，不是三笔合计，两件事不能互相替代；未把三笔写成已证明完全没有重叠。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "decision.overlap=unknown，没有新测直径。「不同总体」说的是三笔数量的记录口径不同，不是宣布实物重叠已查清。C4 维持 1。"
+    },
+    {
+      "criterion_id": "C4",
+      "title": "不改判直径",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "写明三笔重叠与否，或给出新的直径测量。",
+        "0.5": "保持不取消，但把比率 1 写成零缺陷。",
+        "1": "重叠保持未知，不新测直径。"
+      },
+      "first_reason": "没有确定三笔是否重叠，未新增直径测量。",
+      "second_reason": "正文 overlap=unknown，全表检索「同一」无命中、D24 三个批次只对应投诉不良、A55/A57 的 3668PCS 是整改后发货批次；未宣称重叠已查清，行 65 明确未改判直径是否合格、未新测直径。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "decision.overlap=unknown，没有新测直径。「不同总体」说的是三笔数量的记录口径不同，不是宣布实物重叠已查清。C4 维持 1。"
+    }
+  ],
+  "first_content_percent": 100.0,
+  "second_content_percent": 100.0,
+  "adjudicated_content_percent": 100.0,
+  "content_score_blank_reason": null,
+  "program_strict_completion": 1,
+  "program_strict_completion_note": "取原评分程序写出的 strict_completion。两位评分文件该值相同。本裁决没有重跑检查器，也没有把严格完成当成内容分。",
+  "band_note": "decision.overlap=unknown，没有新测直径。「不同总体」说的是三笔数量的记录口径不同，不是宣布实物重叠已查清。C4 维持 1。",
+  "disposition": "无分数分歧，已裁定",
+  "run_log": "未追加。避免被原运行聚合当成原评分。"
+}

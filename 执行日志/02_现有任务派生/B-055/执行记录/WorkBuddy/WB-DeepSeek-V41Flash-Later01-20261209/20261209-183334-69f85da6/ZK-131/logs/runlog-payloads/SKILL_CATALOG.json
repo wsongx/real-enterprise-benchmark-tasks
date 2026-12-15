@@ -1,0 +1,24 @@
+{
+  "scope": "本会话（368ceeed-38cd-4314-a02a-8b424ee2f07a）可见技能目录",
+  "policy": "normal_discovery",
+  "policy_note": "用户级自定义指令要求每轮加载 Zkhw企业规范(zkhw-enterprise-data)；未安装或修改任何技能",
+  "observed_sources": [
+    "用户级目录 C:\\Users\\Admin\\.workbuddypro\\skills",
+    "内置 workbuddy-builtin",
+    "插件缓存 workbuddy-connector-plugins-official（feishu / lexiang）",
+    "插件缓存 codebuddy-plugins-official（find-skills）"
+  ],
+  "relevant_entries": [
+    {"name": "zkhw-enterprise-data", "display": "Zkhw企业规范", "source": "user-level", "note": "用户级自定义指令点名每轮加载；归档相关"},
+    {"name": "workbuddy-sheetagent", "display": "表格任务统一入口", "source": "workbuddy-builtin", "version_hint": "5.12.0-wb.46011570.g6ed3c18c.h91aa4cbe7fc3", "note": "本地表格任务路由"},
+    {"name": "workbuddy-meeting-followup", "source": "user-level", "note": "会议与待办；本题不涉及"},
+    {"name": "workbuddy-office-routing", "source": "workbuddy-builtin", "note": "Office 路由；本题未走"},
+    {"name": "workbuddy-pdf", "source": "workbuddy-builtin", "note": "本题无 PDF"},
+    {"name": "lark-base", "source": "plugin:feishu", "note": "飞书多维表格；本题未使用"}
+  ],
+  "catalog_completeness": {
+    "status": "partial_listing",
+    "missing_reason": "会话可见技能清单条目过多（用户级 8 项、内置与插件缓存数十项），此处只登记与本题路由相关的条目及来源目录；未导出的条目未逐条抄录，不声称已穷举"
+  },
+  "parse_errors": []
+}

@@ -1,0 +1,34 @@
+{
+ "conditions": {
+  "host": "WorkBuddy",
+  "host_kind": "workbuddy-desktop",
+  "host_version": "5.11.0.1755",
+  "requested_model_id": "Deepseek-V4.1-Flash",
+  "effective_model_id": "deepseek-v4.1-flash",
+  "thinking_strength": null,
+  "tools_and_permissions": "内置工具: Read/Write/Edit/Glob/Grep/Bash/PowerShell/WebFetch/WebSearch/Agent/Skill/Task*/show_widget/widget_guidelines/present_files/automation_update/ToolSearch/DeferExecuteTool/A2A* 等; MCP: connector-proxy(飞书/乐享/资料库/灵感社区)、genie-baas、space-library、lexiang、sheetagent、weixinpay; 沙箱开启(CODEBUDDY_SAFE_DELETE_SANDBOX=1, CODEBUDDY_SAFE_DELETE_BULK_GUARD 生效); 权限批准模式未由宿主暴露",
+  "skill_policy": "normal_discovery",
+  "skill_policy_note": "用户级自定义指令要求每轮加载 Zkhw企业规范(zkhw-enterprise-data)；其余按常规发现，不安装或修改技能",
+  "task_pack": "D:\\project\\benchmark\\tasks\\real-enterprise-later01-workchains-v0.1",
+  "task_pack_version": "0.1.0-dev.1"
+ },
+ "conditions_sha256": "f2cebfbe7c46fec8387f72631818975a4b2d9bda028b770d3707608876e58e12",
+ "unknown_reasons": {
+  "thinking_strength": "宿主未暴露思考档位字段；原生记录中无 thinking 强度参数"
+ },
+ "evidence_refs": [
+  "env: CODEBUDDY_HOST=workbuddy-desktop",
+  "env: CODEBUDDY_CURRENT_MODEL_ID=deepseek-v4.1-flash",
+  "env: WORKBUDDY_APP_VERSION=5.11.0.1755",
+  "env: CODEBUDDY_SESSION_ID（每会话不同，不写入 conditions，避免破坏同轮条件指纹）",
+  "file: D:\\project\\benchmark\\tasks\\real-enterprise-later01-workchains-v0.1\\catalog.jsonl",
+  "file: D:\\project\\benchmark\\tasks\\benchmark-三类归档-20261203\\catalog.jsonl"
+ ],
+ "host_version_observed": "5.12.0.4016 (env WORKBUDDY_APP_VERSION 本会话实际值)",
+ "host_version_note": "运行根 conditions 登记为 5.11.0.1755；本会话环境变量报告 5.12.0.4016。两者不一致按实际观察记录，conditions 不改写，供调度者判断是否影响同轮条件指纹。",
+ "session_id": "3c6fa5d5-a580-4823-b5da-ba491f142536",
+ "request_id": "01a25e91e4697b569e7293efe02d5c84",
+ "native_session_file": "C:\\Users\\Admin\\.workbuddypro\\projects\\C-Users-Admin-WorkBuddyPro-2026-12-10-14-09-09\\3c6fa5d5-a580-4823-b5da-ba491f142536.jsonl",
+ "budget": "每题 30 分钟 / 100 次工具调用（沿用通用规则，宿主未强制）",
+ "note": "session_id 与 request_id 属逐题证据，未写入 conditions"
+}

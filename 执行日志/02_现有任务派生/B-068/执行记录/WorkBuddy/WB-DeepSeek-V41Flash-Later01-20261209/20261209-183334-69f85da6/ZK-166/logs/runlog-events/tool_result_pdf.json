@@ -1,0 +1,20 @@
+{
+ "calls": [
+  {
+   "tool": "workbuddy-pdf run.sh",
+   "args_summary": "PDF → md，-f md -q",
+   "status": "failed",
+   "exit_code": 127,
+   "message": "workbuddy-pdf: CLI not found; looked for $WORKBUDDY_PDF, .../bin/windows-x86_64/workbuddy-pdf.exe, and workbuddy-pdf on PATH"
+  },
+  {
+   "tool": "python (自写解析器)",
+   "args_summary": "logs/extract/pdf_text.py，FlateDecode 解压 + ToUnicode CMap + 坐标分行",
+   "status": "ok",
+   "exit_code": 0,
+   "result": "pages=12 chars=7156；文本写入 logs/extract/content.txt"
+  }
+ ],
+ "failure_recovery": "PDF 专用 CLI 缺失且本机无 pypdf/pymupdf/pdfplumber；改用标准库解析文本层，未安装任何第三方包",
+ "limitation": "纯图像页（封面图形、附录 1／2 流程图）无文本层；未做 OCR，未核对图像内容"
+}

@@ -1,0 +1,56 @@
+{
+  "execution": {
+    "elapsed_seconds": {
+      "value": 57.6156144,
+      "source": {
+        "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183334-69f85da6\\run.log",
+        "locator": "seq 6365 TASK_START 至 seq 6749 OUTPUT_SUBMITTED 的 monotonic_ns 差"
+      },
+      "scope": "task_execution",
+      "missing_reason": null
+    },
+    "input_tokens": {
+      "value": 3290280,
+      "source": {
+        "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183334-69f85da6\\ZK-193\\logs\\native-execution\\monitor_summary.json",
+        "locator": "input_tokens；43 次已记录调用；aggregation_valid_for_recorded_calls=true；同源 seq 7072 NATIVE_USAGE_SUMMARY"
+      },
+      "scope": "task_execution",
+      "scope_caveat": "dedicated_task_session_recorded_including_setup_logs_final_reply：包含准备监控、绑定、写日志与最终回复，不是已剥离采集开销的纯业务 Token",
+      "missing_reason": null
+    },
+    "output_tokens": {
+      "value": 26424,
+      "source": {
+        "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183334-69f85da6\\ZK-193\\logs\\native-execution\\monitor_summary.json",
+        "locator": "output_tokens；43 次已记录调用；同一份 monitor_summary.json"
+      },
+      "scope": "task_execution",
+      "scope_caveat": "同上；与 input_tokens 同一快照，不叠加预快照",
+      "missing_reason": null
+    }
+  },
+  "evaluation": {
+    "elapsed_seconds": {
+      "value": null,
+      "source": null,
+      "scope": "task_evaluation",
+      "missing_reason": "本会话为执行会话，未进行评审"
+    },
+    "input_tokens": {
+      "value": null,
+      "source": null,
+      "scope": "task_evaluation",
+      "missing_reason": "评审尚未开始"
+    },
+    "output_tokens": {
+      "value": null,
+      "source": null,
+      "scope": "task_evaluation",
+      "missing_reason": "评审尚未开始"
+    }
+  },
+  "measurement_note": "Token 为监控 --stop-after-response 自动停止后生成的 monitor_summary.json 定稿值，scope 为本题专用会话已记录调用，含准备监控、绑定、写日志与最终回复，不标成已剥离开销的纯业务 Token。session_completion_verified 仍为 false，不代表账单完整。预快照 logs\\usage-snapshot-prefinal 仅作提交前观察，不与定稿相加。elapsed_seconds 只由外部标记界定，不含监控准备阶段；监控进程实际运行 166.32 s，按 monitor_wall_is_task_elapsed=false 不当作任务耗时。",
+  "checkpoint_status": "not_defined",
+  "checkpoint_scores": []
+}

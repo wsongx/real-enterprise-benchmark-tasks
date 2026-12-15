@@ -1,0 +1,16 @@
+{
+ "scope": "post_stop_verification",
+ "trigger": "监控自动停止后的后台任务完成通知",
+ "what_ran": [
+  "读取 TaskOutput 与 monitor_summary.json 核对 auto_stop_evidence",
+  "重跑 benchmark_run.py check 另存 check_ZK-166_poststop.json",
+  "对比源 JSONL 与快照行数"
+ ],
+ "native_source_lines_at_snapshot": 207,
+ "native_source_lines_after_postprocess": 220,
+ "input_tokens": null,
+ "output_tokens": null,
+ "missing_reason": "后处理调用未由已核实的原生解析器单独聚合；不为补统计手工拆分会话累计用量",
+ "snapshot_not_extended": true,
+ "note": "原快照冻结于 source_line 204（auto_stop_evidence），不声称覆盖停止后的全部调用；本次不覆盖、不重算原 TASK_METRICS"
+}

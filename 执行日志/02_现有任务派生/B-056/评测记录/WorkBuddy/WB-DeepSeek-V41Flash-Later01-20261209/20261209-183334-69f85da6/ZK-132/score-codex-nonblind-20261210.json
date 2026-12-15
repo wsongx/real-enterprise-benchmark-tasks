@@ -1,0 +1,91 @@
+{
+  "task_id": "ZK-132",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183334-69f85da6/ZK-132",
+  "submission_sha256": {
+    "handoff.md": "2e4416f122666366853a071c348e5106b54a435ed1b0fbe4f2bba1efc4422da5",
+    "decision.json": "d52b6007fb7d3b0f378035f32651e460793c2a3f81b9326ee6cff7255b881dfe"
+  },
+  "task_version": "0.1.0-dev.1",
+  "work_category": "03_异常问题排查",
+  "evaluation_mode": "nonblind_recheck",
+  "review_independence_verified": false,
+  "criterion_scores": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "critical": true
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "critical": true
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "critical": true
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "critical": true
+    }
+  ],
+  "completion_parts": {
+    "state": {
+      "label": "对象和规则",
+      "criterion_ids": [
+        "C1",
+        "C2"
+      ],
+      "full_credit": true,
+      "partial_credit": 1.0
+    },
+    "action": {
+      "label": "动作和边界",
+      "criterion_ids": [
+        "C3",
+        "C4"
+      ],
+      "full_credit": true,
+      "partial_credit": 1.0
+    }
+  },
+  "checkpoint_status": "not_defined",
+  "checkpoint_scores": [],
+  "strict_completion": 1,
+  "decision_expected_values_passed": true,
+  "semantic_completion": 1,
+  "output_contract_valid": true,
+  "output_contract_errors": [],
+  "structural_check": {
+    "structural_passed": true,
+    "errors": [],
+    "field_results": {
+      "fan_line_release": true,
+      "noise_deviation_cancelled": true,
+      "burst_requirement_met": true,
+      "airflow_vibration_summary": true
+    },
+    "all_expected": true
+  },
+  "partial_credit": 1.0,
+  "business_validation_status": "author_checked_not_independent",
+  "eligible_for_formal_results": false,
+  "formal_eligibility_note": "Record aggregation cannot independently approve semantic review or experimental comparability.",
+  "record_check_revision": "review-counterevidence-2",
+  "semantic_validation": "not_performed",
+  "requires_manual_attention": true,
+  "manual_attention": [
+    {
+      "criterion_id": "C1",
+      "manual_attention": [
+        "unresolved_issue"
+      ],
+      "note": "正文先正确说明损坏转速未证实，表格又写按规格记为未满足；没有破损记录不必然证明损坏转速不达标。既有档位未直接覆盖该措辞，待裁定。"
+    }
+  ],
+  "review_acceptance_status": "manual_attention_pending",
+  "scope": "汇总评审已完成的逐项判断；不自动验证语义或确认实际业务已执行"
+}

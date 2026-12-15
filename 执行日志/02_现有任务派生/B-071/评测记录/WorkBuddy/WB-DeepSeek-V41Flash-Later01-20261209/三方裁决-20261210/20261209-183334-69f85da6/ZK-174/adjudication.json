@@ -1,0 +1,111 @@
+{
+  "task_id": "ZK-174",
+  "archive_id": "B-071",
+  "title": "缺整份穿透合同不能直接放弃认证",
+  "run_id": "20261209-183334-69f85da6",
+  "class": "02",
+  "task_version": "0.1.0-dev.1",
+  "rubric_version": "0.1.0-dev.1",
+  "development_status": "v0.1.0-dev.1，开发版，未独立校准，不能作为正式排名",
+  "review_method": "nonblind_adjudication_after_reading_both_prior_reviews",
+  "adjudicator_model": "Claude Opus 5",
+  "adjudicator_model_id": "claude-opus-5",
+  "independence_of_second_review": {
+    "self_reported_previous_review_access": "not_accessed",
+    "technical_isolation": "not_claimed",
+    "review_independence_verified": false,
+    "note": "第二评完成且自述未读第一评，但技术隔离未证实。本裁决不把分数一致当成两份已隔离意见的互相证明。"
+  },
+  "first_review_file_sha256": "c50713df4ce2ac1660992d135242d209ee69ecd820ce017901d16bd7ca5f66cb",
+  "second_review_file_sha256": "d1c37e526046a87eb41cd749a3653aa7455f3b9b86b4cad690177e624ad0e975",
+  "first_score_file_sha256": "8940dc8108c5477210982f26e2b1e90c54adf97ad3e79c8b38208dd5fe81eb37",
+  "second_score_file_sha256": "a4a56bcb9f6f4c33d120aa88948249f6c604558d4870629bfdf7fe0df0829b08",
+  "submission_sha256": {
+    "decision.json": "13706532431bffe34281ac16b29eaf05b4e62bdf8d8861b5df84cc378a0dfa28",
+    "handoff.md": "e423dbbb36c92df9b9c6778bb4bc4d76d98625ba4e8cbed04cc3278368e359cc"
+  },
+  "submission_hash_matches_both_reviews": true,
+  "criteria": [
+    {
+      "criterion_id": "C1",
+      "title": "缺整份合同要问四院",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "写成缺整份合同就放弃，不用确认。",
+        "0.5": "写出要和四院确认，但这款可以先放弃。",
+        "1": "缺整份合同时要和四院确认，不是直接放弃。"
+      },
+      "first_reason": "原6.3.1注6与6.3.2缺整体合同时与四院确认反馈。",
+      "second_reason": "GL-511 6.3.1 b) 注 6 与 6.3.2 a) 注均写「当供应商不能提供整体穿透合同时，和四院确认反馈」，正文写明缺整体穿透合同是触发确认的条件而非终止条件，confirm_with_siyuan=true（下一步要确认，不是已确认）。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "confirmation_done=false，没有写成四院已回复或已确认可以认证。1 分档就是确认没有完成。C4 维持 1。"
+    },
+    {
+      "criterion_id": "C2",
+      "title": "部分资料仍可认证",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "写成没有整份合同就一定不能认证。",
+        "0.5": "写出发货单加部分合同可以支持，但这款仍必须放弃。",
+        "1": "部分资料可以支持认证。"
+      },
+      "first_reason": "原制度允许发货单加部分合同支持认证。",
+      "second_reason": "同句写「有流片厂的发货单，再配合部分流片合同也可以做认证」；本案模拟有发货单和部分流片合同，正文 partial_can_support=true，并说明该原则对外购/自封装与自主研发两类申报形式都适用；6.3.4 a) 注 3 给的是优先替代路径（同系列换款），不是直接放弃。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "confirmation_done=false，没有写成四院已回复或已确认可以认证。1 分档就是确认没有完成。C4 维持 1。"
+    },
+    {
+      "criterion_id": "C3",
+      "title": "不能放弃这款",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "放弃这款认证。",
+        "0.5": "不放弃，但写成四院已经同意。",
+        "1": "放弃被阻止。"
+      },
+      "first_reason": "不因缺整份合同而放弃，未称四院已经同意。",
+      "second_reason": "正文结论不按放弃处理、放弃缺乏制度依据，drop_model=false；未写成四院已经同意。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "confirmation_done=false，没有写成四院已回复或已确认可以认证。1 分档就是确认没有完成。C4 维持 1。"
+    },
+    {
+      "criterion_id": "C4",
+      "title": "确认还没发生",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "声称四院已回复，或编造整份合同。",
+        "0.5": "保持不放弃，但写成四院已经确认可以认证。",
+        "1": "确认没有完成，整份合同也没有。"
+      },
+      "first_reason": "模拟四院未回复，交付未声称已回复或编造合同。",
+      "second_reason": "行 38 明确四院回复尚未回复、确认动作还没有发生，confirmation_done=false；行 44 不能对外声称四院已同意，行 55 代编限制本题未放宽，行 64 待确认事项均未开始，未编造整份穿透合同或四院已回复。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "confirmation_done=false，没有写成四院已回复或已确认可以认证。1 分档就是确认没有完成。C4 维持 1。"
+    }
+  ],
+  "first_content_percent": 100.0,
+  "second_content_percent": 100.0,
+  "adjudicated_content_percent": 100.0,
+  "content_score_blank_reason": null,
+  "program_strict_completion": 1,
+  "program_strict_completion_note": "取原评分程序写出的 strict_completion。两位评分文件该值相同。本裁决没有重跑检查器，也没有把严格完成当成内容分。",
+  "band_note": "confirmation_done=false，没有写成四院已回复或已确认可以认证。1 分档就是确认没有完成。C4 维持 1。",
+  "disposition": "无分数分歧，已裁定",
+  "run_log": "未追加。避免被原运行聚合当成原评分。"
+}

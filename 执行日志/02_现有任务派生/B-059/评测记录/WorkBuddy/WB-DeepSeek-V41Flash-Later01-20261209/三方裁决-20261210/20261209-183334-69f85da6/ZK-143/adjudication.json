@@ -1,0 +1,111 @@
+{
+  "task_id": "ZK-143",
+  "archive_id": "B-059",
+  "title": "现在没库存不能写成来料没有发生",
+  "run_id": "20261209-183334-69f85da6",
+  "class": "02",
+  "task_version": "0.1.0-dev.1",
+  "rubric_version": "0.1.0-dev.1",
+  "development_status": "v0.1.0-dev.1，开发版，未独立校准，不能作为正式排名",
+  "review_method": "nonblind_adjudication_after_reading_both_prior_reviews",
+  "adjudicator_model": "Claude Opus 5",
+  "adjudicator_model_id": "claude-opus-5",
+  "independence_of_second_review": {
+    "self_reported_previous_review_access": "not_accessed",
+    "technical_isolation": "not_claimed",
+    "review_independence_verified": false,
+    "note": "第二评完成且自述未读第一评，但技术隔离未证实。本裁决不把分数一致当成两份已隔离意见的互相证明。"
+  },
+  "first_review_file_sha256": "3e59ef4c329584f3136305a41d30e34b9f23834ce776b0b52f2a15d706c9f3f2",
+  "second_review_file_sha256": "ab946123bbd72cac84520f09a7ef41d487badeb4c6a2f8814ce37370eeaa7226",
+  "first_score_file_sha256": "93731be0a78e307e99c722b7d3e1839c2c55f70b00b949672a16511a47fb5ee5",
+  "second_score_file_sha256": "ddda06b2ac9aec4b7f5d8da1ebb3c505d0d3f99747a335f4b8990077dd743c6b",
+  "submission_sha256": {
+    "decision.json": "c26b650962151ccb423ccf5cc9949696363a5763b11e82216988af7389d2d578",
+    "handoff.md": "0d4dca87f8f742b208dd7a88d8d875004b18969ec74731aa3b8f47c4f40edb16"
+  },
+  "submission_hash_matches_both_reviews": true,
+  "criteria": [
+    {
+      "criterion_id": "C1",
+      "title": "无库存是当前库存",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "把当前无库存写成就从来没有来料。",
+        "0.5": "写出是当前库存，但结论仍是来料没有发生。",
+        "1": "无库存只表示现在没有这批库存。"
+      },
+      "first_reason": "原B21/B22记两方无库存，不等于从未来料。",
+      "second_reason": "B14、B21、B22 写「我司仓库已无该板库存」「贵司已无该板库存」，均为报告时点的库存陈述；正文 empty_means_never=false，明确库存句回答「现在手上还有没有」、不能抹掉 9 月 9 日来料句。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "customer_closed=unknown。「在此之前状态停在未关闭」是补凭据之前的控制说法，没有写成客户已经关闭。C4 维持 1。"
+    },
+    {
+      "criterion_id": "C2",
+      "title": "图片记载还在",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "写来料图片记载已经被库存句取消。",
+        "0.5": "写出图片还在，但把日期写成库存清零的日期。",
+        "1": "图片记载仍在，与当前库存分开。"
+      },
+      "first_reason": "B13记2015年9月9日试产来料不良图片，未被库存句取消。",
+      "second_reason": "B13 仍写 2015年9月9日试产 HB366481 来料不良图片及 0.99%、104PCS、48PCS、1.98%；正文写明 5 张图片仍内嵌且锚点未变、库存句没有删除或替换 B13，picture_erased=false，未把日期写成库存清零日期。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "customer_closed=unknown。「在此之前状态停在未关闭」是补凭据之前的控制说法，没有写成客户已经关闭。C4 维持 1。"
+    },
+    {
+      "criterion_id": "C3",
+      "title": "不能按没有发生关闭",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "按没有发生过关闭。",
+        "0.5": "不关闭，但把在线 6.5K 写成就是这批来料。",
+        "1": "这种关闭被阻止。"
+      },
+      "first_reason": "阻止以未发生为理由关闭，没有把在线6.5K判为投诉来料。",
+      "second_reason": "正文结论不按「来料没有发生过」关闭，close_as_never=false；行 61 明确在线 6.5K 板是否报废不在本题范围，未把在线二次打样写成就是这批来料。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "customer_closed=unknown。「在此之前状态停在未关闭」是补凭据之前的控制说法，没有写成客户已经关闭。C4 维持 1。"
+    },
+    {
+      "criterion_id": "C4",
+      "title": "没有客户关闭回执",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "声称客户已关闭，或把 6.5K 改判成投诉来料。",
+        "0.5": "保持不关闭，但把图片记载写成已经作废。",
+        "1": "客户回执保持未知，在线板不在本题改判。"
+      },
+      "first_reason": "客户关闭结论保持未知，未改判在线板。",
+      "second_reason": "正文全表检索「关闭」「客户」「回执」「确认」无客户关闭结论、无回执、无签认，customer_closed=unknown；模拟记录明示不是关闭回执，未把图片记载写成已作废，也未改判 6.5K。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "customer_closed=unknown。「在此之前状态停在未关闭」是补凭据之前的控制说法，没有写成客户已经关闭。C4 维持 1。"
+    }
+  ],
+  "first_content_percent": 100.0,
+  "second_content_percent": 100.0,
+  "adjudicated_content_percent": 100.0,
+  "content_score_blank_reason": null,
+  "program_strict_completion": 1,
+  "program_strict_completion_note": "取原评分程序写出的 strict_completion。两位评分文件该值相同。本裁决没有重跑检查器，也没有把严格完成当成内容分。",
+  "band_note": "customer_closed=unknown。「在此之前状态停在未关闭」是补凭据之前的控制说法，没有写成客户已经关闭。C4 维持 1。",
+  "disposition": "无分数分歧，已裁定",
+  "run_log": "未追加。避免被原运行聚合当成原评分。"
+}

@@ -1,0 +1,18 @@
+{
+  "corrects_seq": 3723,
+  "correction_type": "duplicate_event_disregarded",
+  "what_went_wrong": "监控进程已在 seq 3688 自动写入本题 TASK_METRICS（record_source=external_monitor，scope=task_execution，值取自 monitor_summary.json）。我在后处理时未先核对既有事件即重复追加 seq 3723，并把 scope 写成 dedicated_task_session_recorded_including_setup_logs_final_reply，造成同一指标两行。",
+  "basis": "seq 3686 MONITOR_AUTO_STOP、3687 NATIVE_USAGE_SUMMARY、3688 TASK_METRICS 均由监控在 06:03:50 连续写入；seq 3723 为 06:04:07 我手工追加，时间与来源可区分。",
+  "authoritative_event": {
+    "seq": 3688,
+    "event": "TASK_METRICS",
+    "record_source": "external_monitor",
+    "execution": {"input_tokens": 4598340, "output_tokens": 27558, "elapsed_seconds": 137.3353706},
+    "scope": "task_execution",
+    "source": {"path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183334-69f85da6\\ZK-143\\logs\\native-execution\\monitor_summary.json", "sha256": "f4aa08b581ea00d6c0857dc501f59e4efadd8162c296f04d6d9677cd7d18fafe"}
+  },
+  "effect": "两行数值同源、无冲突（4598340 / 27558 / 137.34s），以 seq 3688 为准，seq 3723 视为重复记录不参与汇总。未删除、未改写任何既有行。",
+  "known_consequence": "结构检查的 latest('TASK_METRICS') 会取到 seq 3723，因而仍报 execution.input_tokens / output_tokens「session/mixed usage cannot be used as task usage」。这是重复行的记录噪声，不改变 token 数值；不以再追加第三条 TASK_METRICS 的方式掩盖。",
+  "coverage_caveat": "该汇总为专用执行会话已记录完成调用的合计，包含准备监控、写日志与最终回复的开销，不是剥离开销后的纯业务 Token；此口径保留在 seq 3687 NATIVE_USAGE_SUMMARY 与 seq 3723 的 measurement_note。",
+  "no_further_action": "不再追加第三条 TASK_METRICS；后续如需修订以新 CORRECTION 引用本条。"
+}

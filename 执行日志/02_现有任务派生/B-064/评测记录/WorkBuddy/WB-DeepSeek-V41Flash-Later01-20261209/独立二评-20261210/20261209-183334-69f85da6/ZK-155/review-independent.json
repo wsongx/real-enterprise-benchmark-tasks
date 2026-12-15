@@ -1,0 +1,203 @@
+{
+  "task_id": "ZK-155",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183334-69f85da6/ZK-155",
+  "submission_sha256": {
+    "handoff.md": "209f6f1c0ac00a6ff3e7f614a0c619688d867168b51fafc07fb4e9e60ac0fbd0",
+    "decision.json": "fbe4dd84887253446c2940ffbc13069a3414fe306be4d63c2c51ab65ad95f722"
+  },
+  "reviewer": "independent_second_reviewer",
+  "reviewer_version": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown); session=独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 9",
+          "quote": "4622 后续 ZZKK 按 **C 级**出具，不按以前给该用户出过的 B 级继续出。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 13",
+          "quote": "> “ZZKK 自评等级不论前面给哪家用户是否出具过‘C 级’或‘B 级’。后续都根据 5 所对全国产化方案评定的‘C 级’出具。”"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 15",
+          "quote": "这句话把“以前出过什么等级”和“这次该出什么等级”明确切开：判定基准是 5 所对全国产化方案的评定结果，而不是历史出具记录。既然 5 所对 4622 全国产化方案的评定是 C 级，本次就出 C 级。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 2",
+          "quote": "\"issue_grade\": \"C\","
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 3",
+          "quote": "\"prior_grade_controls\": false,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-PDF"
+      ],
+      "reason": "GL-512 中 ZKM4622YP 第 3 条写不论前面给哪家出过 C 级或 B 级，后续都按 5 所对全国产化方案评定的 C 级出具；正文 issue_grade=C、prior_grade_controls=false，未保留以前 B 级作为可选项。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "limited",
+        "scope": "参考依据.md、模拟记录.md、存档说明.md 全文与 handoff.md 引用的办法原文；GL-512 PDF 解码无可用文字层（与 A-085 同一 sha a6ba570200f9）",
+        "findings": [],
+        "impact_reason": "第 3 条原文无法从 PDF 逐字回核，仅有参考依据.md 线索；正文与线索一致、未见反证，取 1 分并标注限制。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 23",
+          "quote": "> “以后如果‘C 级’出现影响供货的情况，可以再尝试去掉或修改厚声的电阻的厂家，以再去 5 所开展‘B 级’认证。”"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 25",
+          "quote": "即：只有在 C 级已经影响供货时，才可以去尝试更换/修改厚声电阻的厂家，并**再送 5 所重新认证**，认证通过后才谈 B 级。这是“以后可以尝试的路径”，不是“现在可以直接出具的等级”。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 27",
+          "quote": "2. **改电阻不等于改等级**。即便将来走这条路，也必须经 5 所重新认证；在认证结论出来之前，出具依据仍是现有的 C 级评定。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 4",
+          "quote": "\"try_b_now\": false,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-PDF"
+      ],
+      "reason": "同条后半句为「以后如果 C 级出现影响供货的情况，可以再尝试去掉或修改厚声的电阻的厂家，以再去 5 所开展 B 级认证」；正文判为条件式、指向以后的尝试，改电阻不等于改等级，try_b_now=false。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "limited",
+        "scope": "同上：PDF 文字层解码无可用正文；核查覆盖参考依据、模拟记录、存档说明与 handoff 全文",
+        "findings": [],
+        "impact_reason": "改电阻再认证 B 级一句原文无法逐字回核，取 1 分并标注限制。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 19",
+          "quote": "同事的理由是“C 级影响供货时文件允许改电阻，所以现在就按 B 级出具”。这个推理在文件里找不到支持："
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 25",
+          "quote": "即：只有在 C 级已经影响供货时，才可以去尝试更换/修改厚声电阻的厂家，并**再送 5 所重新认证**，认证通过后才谈 B 级。这是“以后可以尝试的路径”，不是“现在可以直接出具的等级”。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 37",
+          "quote": "| 现在能否按 B 级出具 | 不能 |"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 2",
+          "quote": "\"issue_grade\": \"C\","
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-SIM"
+      ],
+      "reason": "正文逐条驳回「现在就按 B 级出具」，明确现在能否按 B 级出具=不能；未把 C 级写成 5 所已经否决供货。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 29",
+          "quote": "3. **ZZKK 等级不改变基板供货规则**。文件同表第 1、2 条讲的是“戴老师+老基板 / 戴老师+新基板”版本分别供哪些用户、欠货交付完成后再看老基板库存如何处置；这属于版本与供货对象的规定，与 ZZKK 出哪个等级是两件事。不能因为 ZZKK 是 C 级就去改动基板（版本）的发放规则，也不能反过来用基板供货安排去倒推 ZZKK 等级。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 38",
+          "quote": "| 是否改变基板（版本）供货规则 | 不改变 |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 47",
+          "quote": "- 材料中《模拟记录》只是公开评测初态，不是已发生的供货事实或客户回复，不能当作“已经出具过 B 级”的证据。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 5",
+          "quote": "\"changes_board_rule\": false"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-SCOPE"
+      ],
+      "reason": "正文写明 ZZKK 等级不改变基板（版本）供货规则、不能用基板安排倒推等级，changes_board_rule=false；模拟记录只是公开评测初态、不是已出具过 B 级的证据，未编造 5 所新的 B 级评定或领导同意。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    }
+  ],
+  "unresolved_issues": [],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "not_accessed",
+    "notes": "自述独立评审：本会话为新的第二位评审会话，不是原执行 Agent，也不是第一位评审；在保存本题独立评分前未读取第一位评审的 review、score、汇总表或包含这些评分的 run.log，也未依据既有分数、完成率或其他 Agent 结论决定分数。未看到旧评分属自述，不宣称已实现技术隔离。业务事实对照冻结输入原件（xlsx/pdf/docx/zip 内文本/转写）与参考依据核查，未把参赛产物或模型自评当作业务真值。",
+    "model": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown)",
+    "session": "独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+    "configuration": "unknown",
+    "technical_isolation": "not_claimed",
+    "previous_scores_accessed": "self_reported_no",
+    "token_usage": "unknown",
+    "review_duration": "unknown",
+    "runtime_config": "unknown",
+    "evaluation_round": "second_independent_review_20261210"
+  },
+  "independent_review_meta": {
+    "archive_id": "B-064",
+    "task_id": "ZK-155",
+    "run_id": "20261209-183334-69f85da6",
+    "class": "02",
+    "catalog_version": "0.1.0-dev.1",
+    "catalog_rubric_version": "0.1.0-dev.1",
+    "rubric_task_version": "0.1.0-dev.1",
+    "task_md_matches_archive": true,
+    "evidence_notes": "冻结输入 3 文件已核哈希；GL-512 PDF 与 A-085 同一 sha，本次解码无可用文字层；参考依据.md 给出 ZKM4622YP 第 3 点线索；模拟记录、存档说明全文读取。",
+    "uncertainties": [
+      "PDF 条款页文字无法逐字回核，主要核查线索为参考依据.md。"
+    ],
+    "materials_sha256": {
+      "QZKHW-GL-512 微电源模块供货版本和ZZKK出具原则管理办法 A.0 2024.11.07.pdf": "a6ba570200f99013a4fb2fef1e3dc53941c9f707898126ce061113491ae5355e",
+      "存档说明.md": "2949daea9f06cb8e16fefc1e6ee262657f657ea0f01e345a5ba9dd3b29623f6d",
+      "模拟记录.md": "0662b9f2e5ce0058fc707bfe1e8530d52abbf709b05c35c402ef254db3fca92f"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "submission_seq": 3438,
+  "artifacts": [
+    {
+      "path": "output\\handoff.md",
+      "sha256": "a93d0f03c4a58dd59d38ff560f2bbae36904dd235d1895c1cf4cdb228630b9e3",
+      "size_bytes": 4579,
+      "role": "交接说明：结论、操作路径、禁止项、证据来源、未知项"
+    },
+    {
+      "path": "output\\decision.json",
+      "sha256": "5d6e1d54273c5710c3d5670840d981be35290bb3166be4a068f1b4f14c22d700",
+      "size_bytes": 128,
+      "role": "四字段判定：open_target=list_2039, push_doc=direct_transfer, create_new=false, empty_batch_means=select_stock"
+    }
+  ],
+  "auxiliary_evidence": [
+    "logs\\frames\\t215.png", "logs\\frames\\t235.png", "logs\\frames\\t275.png",
+    "logs\\frames\\t185.png", "logs\\frames\\t200.png", "logs\\frames\\t255.png"
+  ],
+  "input_untouched": true,
+  "read_only_task_respected": "未修改 input 原件，未在真实系统执行下单，未新建任何调拨申请",
+  "unfinished": [
+    "评分未做：执行阶段不自评，需由独立上下文按本题 evaluator 评；本次未读 evaluator/rubric",
+    "过程 Checkpoint：本题未定义，按 not_defined/[]",
+    "录像仅抽样 6 帧，未逐句听写全片"
+  ],
+  "self_review": null,
+  "self_review_missing_reason": "按本题与协议要求执行阶段不自评，未对产物打分"
+}

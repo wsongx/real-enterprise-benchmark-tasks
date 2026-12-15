@@ -1,0 +1,24 @@
+{
+  "task_version": "0.1.0-dev.1",
+  "archive_id": "B-074",
+  "class": "02",
+  "elapsed_seconds": 90.62,
+  "elapsed_range": "TASK_START(2026-12-10T06:19:04.261702+00:00, seq 5489) → OUTPUT_SUBMITTED(2026-12-10T06:20:34.878257+00:00, seq 5937)，均为外部标记实测边界，非原生事件推断",
+  "artifacts": [
+    {"name": "handoff.md", "sha256": "cbf2d38dd8540f24fc544544d6379228bf13a33e09d921aff78f9d29784926f8", "size_bytes": 4816, "encoding": "UTF-8 无 BOM"},
+    {"name": "decision.json", "sha256": "9726811ac941d292eaa2deaf1a7213329dd4704a625b6f377af885c7d646d11e", "size_bytes": 122, "encoding": "UTF-8 无 BOM", "fields": ["write_manual_now", "clause_a_applies", "our_machine_enough", "test_data_present"], "values": [false, false, false, false]}
+  ],
+  "unfinished": [
+    "本题未评分（执行段不自评，评分由独立评测完成）",
+    "原生 usage 汇总由监控进程在自动停止后写入 monitor_summary.json 与 TASK_METRICS，不在本条内",
+    "zkhw-enterprise-data 归档正文提交在交付前单独处理，未计入本题业务判断",
+    "外部 ATE 单位联系、外送测试、手册与详规编写均未执行（超出只读与本题范围）"
+  ],
+  "self_review": "none",
+  "budget_status": "未超预算（约 90 秒、工具调用次数低于 100）；宿主未强制",
+  "unknown": [
+    "thinking_strength 宿主未暴露（配置已登记 null）",
+    "原生 usage 是否完整覆盖本次请求须在停止后核对，不在此断言"
+  ],
+  "notes": "输入侧 prepared 与 CONFIG_SNAPSHOT/INPUT_SNAPSHOT 由 prepare 写入（seq 5061、5062）；TASK_START 早于首次读 task.md，边界顺序成立"
+}

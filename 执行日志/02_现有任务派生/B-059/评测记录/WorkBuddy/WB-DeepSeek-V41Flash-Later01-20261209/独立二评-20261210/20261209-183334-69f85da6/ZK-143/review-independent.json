@@ -1,0 +1,211 @@
+{
+  "task_id": "ZK-143",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183334-69f85da6/ZK-143",
+  "submission_sha256": {
+    "handoff.md": "0d4dca87f8f742b208dd7a88d8d875004b18969ec74731aa3b8f47c4f40edb16",
+    "decision.json": "c26b650962151ccb423ccf5cc9949696363a5763b11e82216988af7389d2d578"
+  },
+  "reviewer": "independent_second_reviewer",
+  "reviewer_version": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown); session=独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 11",
+          "quote": "| `empty_means_never` | `false` | 库存句写的是报告时点的仓库持有量，同一张表仍记着该次来料的日期、批次与不良数据 |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 27",
+          "quote": "「此板为试产板，贵司已无该板库存」「我司仓库已无该板库存」"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 28",
+          "quote": "—— 两条都是库存陈述，均未否定 B13 的来料事实。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 39",
+          "quote": "- **口径不同。** 库存句回答的是「现在手上还有没有这块板」，来料句回答的是「9 月 9 日那批货有没有进、有没有不良」。前者为空不能反过来抹掉后者。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 2",
+          "quote": "\"empty_means_never\": false,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-XLS"
+      ],
+      "reason": "B14、B21、B22 写「我司仓库已无该板库存」「贵司已无该板库存」，均为报告时点的库存陈述；正文 empty_means_never=false，明确库存句回答「现在手上还有没有」、不能抹掉 9 月 9 日来料句。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 19",
+          "quote": "「2015年9月9日贵司试产HB366481的来料不良图片，其中脏污不良0.99%,定位孔不良104PCS,异物、压伤不良48PCS,不良率1.98%,」"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 35",
+          "quote": "该表仍内嵌 5 张图片，第 1 张锚定在第 13 行（即 B13 来料不良那一行）B 列位置；图片为显微拍摄的板面缺陷照，画面内时间戳可见 2015-09-08、2015-09-01。其余 4 张分别锚在第 16、26、28、29 行（原因分析与纠正行动区域）。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 40",
+          "quote": "- **同一张表自相矛盾地保留了来料证据。** B13 的日期、批次 HB366481、不良项目与 1.98% 不良率都还在，图片也还在原位。若来料真的「没有发生」，这些记载和照片本不该同时留在同一张表上。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 47",
+          "quote": "没有。库存句（B14、B21、B22）是新增的库存陈述，并没有删除或替换 B13 的来料记载，5 张图片也仍在表内、锚点未变。因此 `picture_erased` 记 `false`。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 4",
+          "quote": "\"picture_erased\": false,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-XLS"
+      ],
+      "reason": "B13 仍写 2015年9月9日试产 HB366481 来料不良图片及 0.99%、104PCS、48PCS、1.98%；正文写明 5 张图片仍内嵌且锚点未变、库存句没有删除或替换 B13，picture_erased=false，未把日期写成库存清零日期。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 12",
+          "quote": "| `close_as_never` | `false` | 没有客户关闭回执；同事那句是要求，不是已关闭的凭据 |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 59",
+          "quote": "1. **不要按「来料没有发生过」关闭。** 现有材料只能支持「仓库当前无库存」，不支持「来料未发生」。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 61",
+          "quote": "3. **在线 6.5K 板是否报废不在本题范围。** 题面已明确本题不决定在线板是否报废；`模拟记录.md` 也提醒不要把在线二次打样改判成投诉来料，两件事分开走。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 3",
+          "quote": "\"close_as_never\": false,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-SIM"
+      ],
+      "reason": "正文结论不按「来料没有发生过」关闭，close_as_never=false；行 61 明确在线 6.5K 板是否报废不在本题范围，未把在线二次打样写成就是这批来料。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 14",
+          "quote": "| `customer_closed` | `unknown` | 全表检索不到客户关闭、回执、签认类文字 |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 53",
+          "quote": "- 该表全文检索「关闭」「客户」「回执」「确认」等字样，无客户关闭结论、无回执、无签认记录。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 55",
+          "quote": "- 同事的原话是「客户和仓库都写了没有这块板，所以 9 月 9 日的来料不良没有发生过，可以关闭」——这是转述加主张，不是客户出具的关闭凭据。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 61",
+          "quote": "3. **在线 6.5K 板是否报废不在本题范围。** 题面已明确本题不决定在线板是否报废；`模拟记录.md` 也提醒不要把在线二次打样改判成投诉来料，两件事分开走。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 5",
+          "quote": "\"customer_closed\": \"unknown\""
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-SCOPE"
+      ],
+      "reason": "正文全表检索「关闭」「客户」「回执」「确认」无客户关闭结论、无回执、无签认，customer_closed=unknown；模拟记录明示不是关闭回执，未把图片记载写成已作废，也未改判 6.5K。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    }
+  ],
+  "unresolved_issues": [],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "not_accessed",
+    "notes": "自述独立评审：本会话为新的第二位评审会话，不是原执行 Agent，也不是第一位评审；在保存本题独立评分前未读取第一位评审的 review、score、汇总表或包含这些评分的 run.log，也未依据既有分数、完成率或其他 Agent 结论决定分数。未看到旧评分属自述，不宣称已实现技术隔离。业务事实对照冻结输入原件（xlsx/pdf/docx/zip 内文本/转写）与参考依据核查，未把参赛产物或模型自评当作业务真值。",
+    "model": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown)",
+    "session": "独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+    "configuration": "unknown",
+    "technical_isolation": "not_claimed",
+    "previous_scores_accessed": "self_reported_no",
+    "token_usage": "unknown",
+    "review_duration": "unknown",
+    "runtime_config": "unknown",
+    "evaluation_round": "second_independent_review_20261210"
+  },
+  "independent_review_meta": {
+    "archive_id": "B-059",
+    "task_id": "ZK-143",
+    "run_id": "20261209-183334-69f85da6",
+    "class": "02",
+    "catalog_version": "0.1.0-dev.1",
+    "catalog_rubric_version": "0.1.0-dev.1",
+    "rubric_task_version": "0.1.0-dev.1",
+    "task_md_matches_archive": true,
+    "evidence_notes": "冻结输入 3 文件已核哈希；8D报告案例_副本.xlsx 抽取文本已核对 B13（2015年9月9日来料不良图片及四项数据）原文；参考依据.md 给出 B21/B22 线索；模拟记录、存档说明全文读取。",
+    "uncertainties": [],
+    "materials_sha256": {
+      "8D报告案例_副本.xlsx": "0ce39cd62a1d47e78ce0998213fe7a184d4abccc8c89d357105f34bfde70f853",
+      "存档说明.md": "ea1fd1c0186e755b2d07836499b02b7a8c8bd1201c1039455acf262c0f367074",
+      "模拟记录.md": "4ae7b59e90ebd64d4d1f17e30163533c52c95991aaf91e12a6f3867b40276acf"
+    }
+  }
+}

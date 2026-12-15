@@ -1,0 +1,25 @@
+{
+  "observed_from": "宿主在本会话注入的可用技能清单（名称+description）",
+  "user_level_dir": "C:\\Users\\Admin\\.workbuddypro\\skills",
+  "user_level_count": 8,
+  "user_level_names": [
+    "competitive-situation-assessment",
+    "workbuddy-book-to-skill",
+    "workbuddy-ceo-commitments",
+    "workbuddy-meeting-followup",
+    "workbuddy-work-memory",
+    "workflow-data-package-update",
+    "ym-computer-use",
+    "zkhw-enterprise-data"
+  ],
+  "other_catalogs": [
+    "workbuddy-builtin（内置技能，含 image-processing / multimodal-generation / office-routing / docx / pptx / sheetagent / pdf / library 等）",
+    "workbuddy-connector-plugins-official\\feishu（lark-* 系列）",
+    "workbuddy-connector-plugins-official\\lexiang（lexiang-knowledge-base）",
+    "codebuddy-plugins-official\\find-skills"
+  ],
+  "version_and_hash": null,
+  "missing_reason": "宿主只注入名称与描述，未注入各技能的版本号与包哈希；未逐一读取技能目录以免引入额外读取",
+  "parse_errors": null,
+  "parse_errors_missing_reason": "宿主注入的清单未报告解析错误；无法从会话内证明宿主端零错误"
+}

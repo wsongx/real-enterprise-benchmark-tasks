@@ -1,0 +1,20 @@
+{
+  "trigger": "监控进程自动停止后到达的后台完成通知（task WpcTPW, exit 0）触发的核对动作",
+  "scope": "postprocess",
+  "what_was_checked": [
+    "monitor_summary.json：monitor_status=stopped、task_attribution_accepted=true、auto_stop_evidence.signal=completed_assistant_message_with_usage（source_line 227、submit_seq 5937、request_id 01a25e99e2957bd4b9955cf5b69e945c）",
+    "run.log：MONITOR_AUTO_STOP 6311、NATIVE_USAGE_SUMMARY 6312、TASK_METRICS 6313、MONITOR_END 6314 已由监控写入",
+    "TASK_METRICS.execution.elapsed_seconds=90.6165311，与 TASK_END 记录的 90.62 秒一致（同一对边界标记）"
+  ],
+  "usage_of_this_turn": {
+    "input_tokens": {"value": null, "source": {"path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183334-69f85da6\\ZK-190\\logs\\native-execution\\monitor_summary.json", "sha256": "e65bdaa991c44db9d017c0804ac3da93e7966a0f2f1d691edfee2555b4246915"}, "scope": "postprocess", "missing_reason": "本快照在最终业务回复落盘时冻结，覆盖 76 次已记录调用；本条通知触发的核对调用发生在其后，未被该快照计入，也不回写覆盖原快照"},
+    "output_tokens": {"value": null, "source": {"path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183334-69f85da6\\ZK-190\\logs\\native-execution\\monitor_summary.json", "sha256": "e65bdaa991c44db9d017c0804ac3da93e7966a0f2f1d691edfee2555b4246915"}, "scope": "postprocess", "missing_reason": "同上；未重新启动监控，未修改原快照与 monitor_summary.json"},
+    "elapsed_seconds": {"value": null, "source": null, "scope": "postprocess", "missing_reason": "未对后处理单独计时；不得用监控墙钟或事件跨度冒充"}
+  },
+  "snapshot_unchanged": true,
+  "does_not_claim": [
+    "不声称原快照覆盖停止后的全部调用",
+    "不把后处理调用计入本题业务 Token",
+    "session_completion_verified 仍为 false（账单完整性未验证）"
+  ]
+}

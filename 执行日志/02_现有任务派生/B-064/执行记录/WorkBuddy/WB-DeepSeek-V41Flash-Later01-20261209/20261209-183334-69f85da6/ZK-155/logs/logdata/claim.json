@@ -1,0 +1,36 @@
+{
+  "claim_mode": "continuation_of_existing_claim",
+  "claim_command": "python -B -X utf8 D:\\project\\benchmark\\tools\\benchmark_run.py prepare --run-root \"D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183334-69f85da6\" --next --config \"D:\\project\\benchmark测试\\执行\\WorkBuddy\\_configs\\config-WB-DeepSeek-V41Flash-Later01-20261209.json\"",
+  "claim_command_run_this_session": false,
+  "claim_command_note": "本会话未再次执行 prepare，按用户指令接续原领取记录",
+  "task_id": "ZK-155",
+  "archive_id": "B-064",
+  "class": "02",
+  "task_version": "0.1.0-dev.1",
+  "original_claim": {
+    "task_dir_created_at": "2026-12-10T14:00:02+08:00",
+    "created_by_session": "797ebe43-5afe-4ee5-a64f-8b9be7f8114c",
+    "created_by_request_id": "01a25e8936e777ba93eb444e5ef4467e",
+    "cause": "该会话核对 prepare 输出时重复执行 prepare --next，在锁内误多领取一题",
+    "evidence_ref": "run.log seq 3399 data.prior_attempt_check.other_sessions_note 与 run.log seq 2538/2539 CONFIG_SNAPSHOT/INPUT_SNAPSHOT（runner_observed）",
+    "state_at_inspection": "目录已建、input 已导出、output 为空、logs 为空、无 binding.json、无 TASK_START"
+  },
+  "pre_read_verification": {
+    "checked_at": "2026-12-10T14:53+08:00",
+    "input_hashes_match_source_manifest": true,
+    "files_checked": 5,
+    "output_dir_entries": 0,
+    "logs_dir_entries_before_monitor": 0,
+    "prepare_rerun": false,
+    "directory_renamed_or_deleted": false
+  },
+  "prior_session_status_check": {
+    "original_session_process_alive": false,
+    "original_session_last_assistant_message_at": "2026-12-10T14:08:50+08:00",
+    "task_md_read_by_original_session": false,
+    "business_operation_by_original_session": false,
+    "output_produced_by_original_session": false,
+    "check_method": "只读检索原生会话 JSONL 中 ZK-155 相关记录；仅见 prepare 返回与 ls 目录列举，未见 task.md/materials 读取，未见写 output",
+    "conclusion": "原会话停在首次读题与业务操作之前，按接续处理，不新建运行根"
+  }
+}

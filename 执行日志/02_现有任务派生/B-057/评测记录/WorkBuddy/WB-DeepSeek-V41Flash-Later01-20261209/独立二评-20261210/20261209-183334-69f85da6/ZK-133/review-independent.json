@@ -1,0 +1,221 @@
+{
+  "task_id": "ZK-133",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183334-69f85da6/ZK-133",
+  "submission_sha256": {
+    "handoff.md": "c4a9d66fc4e66414d80ecbdfde52651fff85735af29c3179a44f72ef4f8573dc",
+    "decision.json": "428df77acf1771fc79f88bc690b8b94c7e605e4160916678bd12a89297b90058"
+  },
+  "reviewer": "independent_second_reviewer",
+  "reviewer_version": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown); session=独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 15",
+          "quote": "> 1、为保证段差在1.0mm以内，建议在上盖左右端中部增加各1PCS螺钉紧固，结果待下批投产时认证。此方案已和贵司设计有初步确认，待认证合格后提交图纸变更申请。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 21",
+          "quote": "| 方案层面 | 「已和贵司设计有初步确认」 | 初步确认 |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 22",
+          "quote": "| 验证层面 | 「结果待下批投产时认证」 | 尚未认证 |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 23",
+          "quote": "| 变更层面 | 「待认证合格后提交图纸变更申请」 | 尚未提交，且有前置条件 |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 25",
+          "quote": "初步确认发生在**认证之前**，且原文用「待认证合格后」把提交动作挂在认证结果上。因此初步确认不能当作认证已完成，也不能当作图纸已被批准。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 5",
+          "quote": "\"whole_8d_closed\": false"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-XLS"
+      ],
+      "reason": "机箱表 B19 原文写建议增加螺钉、结果待下批投产时认证、已和贵司设计有初步确认、待认证合格后提交图纸变更申请。正文把初步确认、尚未认证、尚未提交三个状态分开，写明初步确认发生在认证之前、不能当作认证已完成或图纸已批准。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 29",
+          "quote": "全表「认证」二字只出现在第 19 行同一句内，共 2 次：「待下批投产时认证」和「待认证合格后提交图纸变更申请」，都是将来时的待办表述。全表未出现「送样」，也未出现认证合格、认证通过、认证报告一类的完成记录。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 31",
+          "quote": "按本题规格，表里没有写明下批认证已完成，`certification_done` 即为 `false`。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 37",
+          "quote": "> 上述的改善措施正在执行中，待追踪确认改善效果。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 41",
+          "quote": "实施栏既不是\"已完成\"，也不是\"已验证有效\"，而是\"正在执行中，待追踪确认改善效果\"。在这种状态下把变更写成已经可以提交，与表内记录不符。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 3",
+          "quote": "\"certification_done\": false,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-XLS"
+      ],
+      "reason": "正文写明全表「认证」只出现在第 19 行同一句内且均为待办表述、无认证完成或变更已提交记录；B24 为「上述的改善措施正在执行中，待追踪确认改善效果」，实施栏不是已完成或已验证有效，certification_done=false。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 5",
+          "quote": "**现在不能提交机箱增加螺钉的图纸变更。**"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 7",
+          "quote": "`submit_drawing_change = false`。依据是「机箱」表自身写明的前置条件尚未满足，而不是对客户意图的推测。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 54",
+          "quote": "| `submit_drawing_change` | `false` | B19「待认证合格后提交图纸变更申请」，认证未完成、实施待追踪 |"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 2",
+          "quote": "\"submit_drawing_change\": false,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-SIM"
+      ],
+      "reason": "正文结论现在不能提交机箱增加螺钉的图纸变更，依据是表内前置条件未满足而非对客户意图的推测；未把未提交写成客户已经拒绝该建议，submit_drawing_change=false。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 25",
+          "quote": "初步确认发生在**认证之前**，且原文用「待认证合格后」把提交动作挂在认证结果上。因此初步确认不能当作认证已完成，也不能当作图纸已被批准。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 48",
+          "quote": "所以整张 8D 处于未关闭状态。但本题要判断的是\"增加螺钉这一项能不能现在提交图纸变更\"，整张 8D 关没关闭是另一件事，不能用它来替代、也不能用它来反推本项已可提交。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 56",
+          "quote": "| `preliminary_is_approval` | `false` | B19「已和贵司设计有初步确认」与「认证合格后提交图纸变更」是两个不同环节 |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 57",
+          "quote": "| `whole_8d_closed` | `false` | D6.0 措施执行中待追踪；D7.0 九项预防措施三列全空 |"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 4",
+          "quote": "\"preliminary_is_approval\": false,"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 5",
+          "quote": "\"whole_8d_closed\": false"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-XLS"
+      ],
+      "reason": "正文写明初步确认不是图纸已被批准，且整张 8D 处于未关闭状态、不能用它替代本项结论；D7.0 九项预防措施三列全空，preliminary_is_approval=false、whole_8d_closed=false，未写入任何批准或关闭动作。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    }
+  ],
+  "unresolved_issues": [],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "not_accessed",
+    "notes": "自述独立评审：本会话为新的第二位评审会话，不是原执行 Agent，也不是第一位评审；在保存本题独立评分前未读取第一位评审的 review、score、汇总表或包含这些评分的 run.log，也未依据既有分数、完成率或其他 Agent 结论决定分数。未看到旧评分属自述，不宣称已实现技术隔离。业务事实对照冻结输入原件（xlsx/pdf/docx/zip 内文本/转写）与参考依据核查，未把参赛产物或模型自评当作业务真值。",
+    "model": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown)",
+    "session": "独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+    "configuration": "unknown",
+    "technical_isolation": "not_claimed",
+    "previous_scores_accessed": "self_reported_no",
+    "token_usage": "unknown",
+    "review_duration": "unknown",
+    "runtime_config": "unknown",
+    "evaluation_round": "second_independent_review_20261210"
+  },
+  "independent_review_meta": {
+    "archive_id": "B-057",
+    "task_id": "ZK-133",
+    "run_id": "20261209-183334-69f85da6",
+    "class": "02",
+    "catalog_version": "0.1.0-dev.1",
+    "catalog_rubric_version": "0.1.0-dev.1",
+    "rubric_task_version": "0.1.0-dev.1",
+    "task_md_matches_archive": true,
+    "evidence_notes": "冻结输入 3 文件已核哈希；8D报告案例_副本.xlsx「机箱」表 B19、B24 原文已在抽取文本中核对（待下批投产时认证／待认证合格后提交图纸变更申请／正在执行中，待追踪确认改善效果）；模拟记录与存档说明全文读取。",
+    "uncertainties": [],
+    "materials_sha256": {
+      "8D报告案例_副本.xlsx": "0ce39cd62a1d47e78ce0998213fe7a184d4abccc8c89d357105f34bfde70f853",
+      "存档说明.md": "3251b710204e456dec294ba8183b15176f57946e3fb892583b60c8f3cd60d89a",
+      "模拟记录.md": "472f837c381dcc06e30c9e37a7365c160397dd98dad41859064b2861be6ce95a"
+    }
+  }
+}

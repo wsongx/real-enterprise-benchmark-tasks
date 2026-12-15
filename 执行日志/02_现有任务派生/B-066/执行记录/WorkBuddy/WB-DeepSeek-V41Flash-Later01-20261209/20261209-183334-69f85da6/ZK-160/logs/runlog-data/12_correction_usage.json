@@ -1,0 +1,38 @@
+{
+  "corrects_seq": 4830,
+  "reason": "seq 4830 TASK_METRICS 写于监控停止前，其 input/output Token 为当时暂存快照；监控自动停止后 monitor_summary.json 给出最终 NATIVE_USAGE_SUMMARY，以最终值为准。",
+  "final_native_usage": {
+    "input_tokens": 3494881,
+    "output_tokens": 20091,
+    "unique_recorded_usage_calls": 49,
+    "duplicate_usage_rows_not_added": 0,
+    "models_reported": {
+      "deepseek-v4.1-flash": 49
+    },
+    "source": {
+      "path": "D:/project/benchmark测试/执行/WorkBuddy/WB-DeepSeek-V41Flash-Later01-20261209/20261209-183334-69f85da6/ZK-160/logs/native-execution/monitor_summary.json",
+      "locator": "input_tokens/output_tokens/unique_recorded_usage_calls"
+    },
+    "coverage": "recorded_completions_only_not_billing_verified",
+    "aggregation_valid_for_recorded_calls": true,
+    "session_completion_verified": false
+  },
+  "superseded_provisional": {
+    "input_tokens": 2987666,
+    "output_tokens": 15305,
+    "unique_calls": 44
+  },
+  "unchanged": {
+    "elapsed_seconds": 99.321,
+    "elapsed_basis": "seq 4151 TASK_START -> seq 4736 OUTPUT_SUBMITTED 外部边界标记"
+  },
+  "scope_note": "最终 Token 仍为 dedicated_task_session_recorded_including_setup_logs_final_reply：含监控准备、读说明、技能加载、写日志与最终回复，不是已剥离的纯业务 Token；也含 start 之前的调用与 submit 之后到停止之间的调用。observed_event_span_seconds=184.073 为原生事件跨度，monitor_wall_seconds=146.405，二者均不等于任务执行耗时，执行耗时仍取外部边界 99.321 秒。",
+  "auto_stop": {
+    "signal": "completed_assistant_message_with_usage",
+    "source_line": 147,
+    "submit_seq": 4736,
+    "monitor_status": "stopped",
+    "exit_code": 0
+  },
+  "postprocess_note": "监控停止后读取摘要、登记本次更正等调用发生在快照之后，属后处理，不计入本快照，也不覆盖原快照。"
+}

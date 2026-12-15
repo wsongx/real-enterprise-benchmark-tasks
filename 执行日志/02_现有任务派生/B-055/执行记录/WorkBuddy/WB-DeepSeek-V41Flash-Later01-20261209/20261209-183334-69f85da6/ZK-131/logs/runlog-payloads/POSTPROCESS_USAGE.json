@@ -1,0 +1,18 @@
+{
+  "trigger": "监控自动停止后收到后台任务完成通知（task 6DUzzh completed, exit 0），触发后处理读取",
+  "post_stop_actions": [
+    "TaskOutput(full) 读取监控进程最终输出：monitor_status=stopped, task_attribution_accepted=true",
+    "只读解析 run.log 中 ZK-131 的 MONITOR_AUTO_STOP / NATIVE_USAGE_SUMMARY / TASK_METRICS / MONITOR_END 四条事件",
+    "追加本 POSTPROCESS_USAGE 事件"
+  ],
+  "original_snapshot_untouched": {
+    "summary_ref": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183334-69f85da6\\ZK-131\\logs\\native-execution\\monitor_summary.json",
+    "sha256": "f903d1a9987402288a6e67b540e00dcaa933aa1dd19f4b21a216a16ae6f60da6",
+    "note": "原快照覆盖到终局回复所在原生行（source_line 162），不包含本次停止后的后处理调用；未修改、未覆盖原快照，也未把后处理调用加进原 summary"
+  },
+  "postprocess_tokens": {
+    "value": null,
+    "missing_reason": "后处理调用发生在监控停止之后，原生快照已截止于终局回复行，未再采集其 usage；不做估算，也不回填到原快照"
+  },
+  "scope_note": "原 NATIVE_USAGE_SUMMARY 的 task_execution 口径（input 3114981 / output 18714）包含准备、日志与最终回复开销，不是已剥离开销的纯业务 Token；本事件不改变该口径，也不追加到其总量"
+}

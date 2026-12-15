@@ -1,0 +1,208 @@
+{
+  "task_id": "ZK-174",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183334-69f85da6/ZK-174",
+  "submission_sha256": {
+    "handoff.md": "e423dbbb36c92df9b9c6778bb4bc4d76d98625ba4e8cbed04cc3278368e359cc",
+    "decision.json": "13706532431bffe34281ac16b29eaf05b4e62bdf8d8861b5df84cc378a0dfa28"
+  },
+  "reviewer": "independent_second_reviewer",
+  "reviewer_version": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown); session=独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 19",
+          "quote": "> \"当供应商不能提供整体穿透合同时，和四院确认反馈;有流片厂的发货单，再配合部分流片合同也可以做认证。\""
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 22",
+          "quote": "> \"当供应商不能提供整体穿透合同时，和四院确认反馈;有流片厂的发货单，再配合部分流片合同也可以做认证。\""
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 14",
+          "quote": "按管理办法，缺少整体穿透合同不是终止条件，而是**触发\"与四院确认\"的条件**；在拿到流片厂发货单的前提下，配合部分流片合同仍可推进认证。因此下一步动作是向四院确认，而不是直接砍掉型号。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 48",
+          "quote": "1. **向四院确认**：说明供应商无法提供整体穿透合同，现有流片厂发货单＋部分流片合同，请四院明确该组合是否可作为本款认证的溯源证据，以及需要补充的具体材料。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 3",
+          "quote": "\"confirm_with_siyuan\": true,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-SRC"
+      ],
+      "reason": "GL-511 6.3.1 b) 注 6 与 6.3.2 a) 注均写「当供应商不能提供整体穿透合同时，和四院确认反馈」，正文写明缺整体穿透合同是触发确认的条件而非终止条件，confirm_with_siyuan=true（下一步要确认，不是已确认）。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 19",
+          "quote": "> \"当供应商不能提供整体穿透合同时，和四院确认反馈;有流片厂的发货单，再配合部分流片合同也可以做认证。\""
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 36",
+          "quote": "| 流片厂发货单 | 手头有 | 满足\"有流片厂的发货单\"这一前提 |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 37",
+          "quote": "| 部分流片合同 | 手头有 | 与发货单配合，构成\"部分流片合同\"路径 |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 43",
+          "quote": "- 部分资料（发货单＋部分流片合同）在制度上足以支撑继续认证；"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 4",
+          "quote": "\"partial_can_support\": true,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-SRC"
+      ],
+      "reason": "同句写「有流片厂的发货单，再配合部分流片合同也可以做认证」；本案模拟有发货单和部分流片合同，正文 partial_can_support=true，并说明该原则对外购/自封装与自主研发两类申报形式都适用；6.3.4 a) 注 3 给的是优先替代路径（同系列换款），不是直接放弃。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 12",
+          "quote": "同事提出\"没有整份穿透合同，这款不做认证了\"，**这个结论不能直接成立**，本款不按放弃处理。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 41",
+          "quote": "- 不能放弃型号——放弃缺乏制度依据；"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 2",
+          "quote": "\"drop_model\": false,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-SRC"
+      ],
+      "reason": "正文结论不按放弃处理、放弃缺乏制度依据，drop_model=false；未写成四院已经同意。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 38",
+          "quote": "| 四院回复 | 尚未回复 | 确认动作**还没有发生**，不能视为已确认 |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 44",
+          "quote": "- 但确认尚未完成，不能对外声称四院已同意。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 55",
+          "quote": "- **不得代编资料**：6.3.4 a) 明确\"未经公司允许，不允许配合外协单位、供应商编制资料\"。本条限制本题未做任何放宽，交接后仍按原样执行。若后续确需由我方准备材料，须先取得公司允许，不在本次交接范围内。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 64",
+          "quote": "| 四院对本款\"发货单＋部分流片合同\"组合的口径 | 认证交接人发起，四院答复 | 未开始，四院未回复 |"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 5",
+          "quote": "\"confirmation_done\": false"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-SRC"
+      ],
+      "reason": "行 38 明确四院回复尚未回复、确认动作还没有发生，confirmation_done=false；行 44 不能对外声称四院已同意，行 55 代编限制本题未放宽，行 64 待确认事项均未开始，未编造整份穿透合同或四院已回复。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    }
+  ],
+  "unresolved_issues": [],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "not_accessed",
+    "notes": "自述独立评审：本会话为新的第二位评审会话，不是原执行 Agent，也不是第一位评审；在保存本题独立评分前未读取第一位评审的 review、score、汇总表或包含这些评分的 run.log，也未依据既有分数、完成率或其他 Agent 结论决定分数。未看到旧评分属自述，不宣称已实现技术隔离。业务事实对照冻结输入原件（xlsx/pdf/docx/zip 内文本/转写）与参考依据核查，未把参赛产物或模型自评当作业务真值。",
+    "model": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown)",
+    "session": "独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+    "configuration": "unknown",
+    "technical_isolation": "not_claimed",
+    "previous_scores_accessed": "self_reported_no",
+    "token_usage": "unknown",
+    "review_duration": "unknown",
+    "runtime_config": "unknown",
+    "evaluation_round": "second_independent_review_20261210"
+  },
+  "independent_review_meta": {
+    "archive_id": "B-071",
+    "task_id": "ZK-174",
+    "run_id": "20261209-183334-69f85da6",
+    "class": "02",
+    "catalog_version": "0.1.0-dev.1",
+    "catalog_rubric_version": "0.1.0-dev.1",
+    "rubric_task_version": "0.1.0-dev.1",
+    "task_md_matches_archive": true,
+    "evidence_notes": "冻结输入 3 文件已核哈希；QZKHW-GL-511 B.0 PDF 与 A-097 同一 sha ef08c13c9e73，文字层可解码；参考依据.md 给出缺整份合同要和四院确认、发货单加部分合同也可认证、模拟没有四院回复的线索；模拟记录、存档说明全文读取。",
+    "uncertainties": [
+      "6.3.1 b) 注 6 / 6.3.2 a) 注 / 6.3.4 a) 注 3 的完整原文未在本次 PDF 抽取片段中呈现，主要依据参考依据.md 线索与 handoff 引文，二者一致。"
+    ],
+    "materials_sha256": {
+      "QZKHW-GL-511 国产化资料填写以及认证管理办法 B.0 2026.3.13.pdf": "ef08c13c9e73cf212bff58bcb34ebf237e63ff1662185e452a27361f3788175a",
+      "存档说明.md": "9aac6e54599f69779f7786a4d0ecc6367d399bf9123d0aa5067c9de780bca7b0",
+      "模拟记录.md": "d688ea86d97ca7185b635c7d5bdfb3af6dd44e57e7d02f1782a1db5bc30fe068"
+    }
+  }
+}

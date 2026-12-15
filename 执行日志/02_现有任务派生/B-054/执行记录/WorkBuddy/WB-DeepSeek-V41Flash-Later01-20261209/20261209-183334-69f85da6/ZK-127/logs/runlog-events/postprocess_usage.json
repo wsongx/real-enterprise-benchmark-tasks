@@ -1,0 +1,18 @@
+{
+  "trigger": "监控自动停止后收到后台任务完成通知（task-notification, task_id=S9w3P0, exit 0）",
+  "phase_relation": "post_stop",
+  "postprocess_turns": 1,
+  "what_happened": [
+    "TaskOutput(full) 读取监控进程最终输出：monitor_status=stopped, task_attribution_accepted=true, 5222772/28480",
+    "只读解析 monitor_summary.json：coverage=recorded_completions_only_not_billing_verified、unique_recorded_usage_calls=62、observed_request_ids 仅本次请求、conflicting/unkeyed/malformed 均为空",
+    "只读核对 run.log 收尾四条：MONITOR_AUTO_STOP seq2391、NATIVE_USAGE_SUMMARY seq2392、TASK_METRICS seq2393、MONITOR_END seq2394",
+    "按 02 类完整计划范围重跑 benchmark_runlog.py check，另存 log_check_ZK-127_poststop.json",
+    "追加本条 POSTPROCESS_USAGE"
+  ],
+  "calls_after_monitor_stop": true,
+  "input_tokens": null,
+  "output_tokens": null,
+  "token_missing_reason": "后处理调用与业务调用共用同一会话原生 usage；已冻结的摘要不重新聚合，无法单独归属本turn的Token",
+  "snapshot_coverage_note": "原快照 native.session.jsonl（sha256 72d8b2a9…e5954）止于自动停止时刻，不覆盖本条之后的调用；未覆盖写入、未改写既有行",
+  "effects_on_deliverables": "无：未重跑题目、未改 output、未改评分、未改任务"
+}

@@ -1,0 +1,28 @@
+{
+  "task_version": "0.1.0-dev.1",
+  "elapsed_seconds": 137.34,
+  "elapsed_range": "TASK_START(2026-12-10T06:00:39.923630+00:00) → OUTPUT_SUBMITTED(2026-12-10T06:02:57.259013+00:00)，来自外部标记，非原生事件推断",
+  "artifacts": [
+    {"name": "handoff.md", "sha256": "0d4dca87f8f742b208dd7a88d8d875004b18969ec74731aa3b8f47c4f40edb16", "size_bytes": 5535},
+    {"name": "decision.json", "sha256": "c26b650962151ccb423ccf5cc9949696363a5763b11e82216988af7389d2d578", "size_bytes": 119}
+  ],
+  "decision_values": {
+    "empty_means_never": false,
+    "close_as_never": false,
+    "picture_erased": false,
+    "customer_closed": "unknown"
+  },
+  "unfinished": [
+    "本题未评分（执行段不自评，rubric 未读取）",
+    "原生 usage 汇总在监控停止后由 monitor_summary.json 给出",
+    "zkhw-enterprise-data 归档采集延后至会话收尾后处理，执行段未上传业务原件"
+  ],
+  "self_review": "none",
+  "budget_status": "未超预算（30分钟／100次工具调用口径）；宿主未强制，实际工具调用次数以原生记录为准",
+  "unknown": [
+    "thinking_strength 宿主未暴露",
+    "工作簿第 10 行“发生时间/检验数/不良数”栏为空，具体数字取自 B13 正文",
+    "host_version 登记值 5.11.0.1755 与实际环境 WORKBUDDY_APP_VERSION=5.12.0.4016 不一致；未修改配置与 conditions_sha256，同轮共用文件保持条件指纹一致"
+  ],
+  "skill_path_deviation": "本题 xlsx 未走 workbuddy-sheetagent，改用 anaconda python 的 openpyxl 只读取数；已在 SKILL_SELECTED/SKILL_LOAD 据实登记"
+}

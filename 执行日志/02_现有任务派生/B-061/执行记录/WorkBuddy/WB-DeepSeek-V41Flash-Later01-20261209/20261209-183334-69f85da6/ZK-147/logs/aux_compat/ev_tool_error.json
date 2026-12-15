@@ -1,0 +1,9 @@
+{
+  "tool": "workbuddy-pdf CLI (sh scripts/run.sh … -f md)",
+  "error": "exit code 127: workbuddy-pdf: CLI not found; looked for $WORKBUDDY_PDF, <skill>/bin/windows-x86_64/workbuddy-pdf.exe, and workbuddy-pdf on PATH",
+  "when": "读取 PDF 材料阶段，位于 TASK_START(seq 2729) 之后、产出之前",
+  "cause_observed": "宿主内置 PDF CLI 未落盘（技能说明中退出码 69 表示下载未完成，本次为 127 表示未找到）；同时本机无 pypdf/pdfplumber/fitz/mutool/pdftotext",
+  "handling": "未按技能说明禁止的方式安装第三方库或替代二进制；改为自写只读解析脚本 logs/aux/pdf_extract.py（FlateDecode + ToUnicode CMap），并对第 10 页整页图像单独导出目视核对",
+  "impact_on_result": "正文 9 页文本层完整提取，第 10 页经目视确认为封面签批页；未因该错误降低材料覆盖，但提取路径非官方 CLI，字符与版面归组未与官方工具交叉验证",
+  "residual_risk": "自写解析器不保证与官方 CLI 逐字一致；引用条款已按原文段落逐句核对，仍建议以 PDF 原件为准"
+}

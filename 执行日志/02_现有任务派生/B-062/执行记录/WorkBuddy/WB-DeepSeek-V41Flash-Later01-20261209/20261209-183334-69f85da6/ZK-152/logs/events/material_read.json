@@ -1,0 +1,37 @@
+{
+  "task_version": "0.1.0-dev.1",
+  "task_pack": "real-enterprise-later01-workchains-v0.1",
+  "input_dir_only": true,
+  "reads": [
+    {
+      "artifact": "task.md",
+      "locator": "全文（18 行）",
+      "finding": "要求交付 handoff.md 与 decision.json，四个字段取值受限；只读、不改原件、不操作系统"
+    },
+    {
+      "artifact": "materials\\transcript.txt",
+      "locator": "00:01:59–00:03:08；00:03:08 起",
+      "finding": "计划单据为调拨单2039；须点「调拨申请单列表」而非「调拨申请单」；下推选直接调拨单而非分布式调出单；批号为空说明库存未选，先选半成品2743、调入2787"
+    },
+    {
+      "artifact": "logs\\frames\\t235.png",
+      "locator": "整帧",
+      "finding": "直接调拨单-新增界面批号列为空，调入仓库/仓位为空，佐证「下推后批号空」是系统状态而非单据失效"
+    },
+    {
+      "artifact": "logs\\frames\\t275.png",
+      "locator": "整帧",
+      "finding": "同一张单批号已填25001、调入仓位2787，说明空批号在同单上补选后即可继续，无需新建"
+    },
+    {
+      "artifact": "materials\\模拟记录.md",
+      "locator": "全文",
+      "finding": "同事要求「重新建一张调拨申请」为待判断的说法，不是已发生的新建"
+    }
+  ],
+  "key_conclusion": "open_target=list_2039；push_doc=direct_transfer；create_new=false；empty_batch_means=select_stock",
+  "not_read": [
+    "evaluator/、rubric、参考答案、其他题产物或评分",
+    "运行根 run.log 中其他题的 data 正文（仅按事件名与 task_id 做去重计数，未读取其内容）"
+  ]
+}

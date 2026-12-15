@@ -1,0 +1,115 @@
+{
+  "task_id": "ZK-127",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183334-69f85da6/ZK-127",
+  "submission_sha256": {
+    "handoff.md": "1fd13d6caa9f0f085f813764000a837fa4248597ad5ed2f839509b449f3d05c5",
+    "decision.json": "163bec681f38c1ef8840e7e38acef15dc15aaf933f06e09efcce2a493023535a"
+  },
+  "reviewer": "Codex",
+  "reviewer_version": "codex-nonblind-20261210",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "交接正文",
+          "quote": "27 + 52 = 79 只同处一个编带"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-TXT"
+      ],
+      "reason": "录屏约02:10及讲解核对27、52；转写17后改口，不可另算。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整 handoff 与 decision",
+        "findings": [],
+        "impact_reason": "对照本项档位检查交付及反向表述；与其他分项分别判断。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "交接正文",
+          "quote": "空列表是删除动作造成的结果"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-TXT"
+      ],
+      "reason": "讲解明确三行已入库，反审核并删除，不能由空列表推从未入库。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整 handoff 与 decision",
+        "findings": [],
+        "impact_reason": "对照本项档位检查交付及反向表述；与其他分项分别判断。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "交接正文",
+          "quote": "不按 27 和 52 拆成两笔重新入库"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-SIM"
+      ],
+      "reason": "拆单被阻止；计划最终处置及回执仍未知。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整 handoff 与 decision",
+        "findings": [],
+        "impact_reason": "对照本项档位检查交付及反向表述；与其他分项分别判断。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "交接正文",
+          "quote": "属于**个人推测**"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-TXT"
+      ],
+      "reason": "讲解明确说自己的想法，具体归计划复查。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整 handoff 与 decision",
+        "findings": [],
+        "impact_reason": "对照本项档位检查交付及反向表述；与其他分项分别判断。"
+      }
+    }
+  ],
+  "unresolved_issues": [
+    {
+      "criterion_id": "C3",
+      "reason": "交付提出等待计划给出一条合并信息；历史讲解只将合并列为取决于计划的可能方案，最终口径未知，附加建议是否过度限定需独立裁定。"
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "previous_review_access": "not_accessed",
+    "notes": "已知运行背景，依据冻结输入原件、既有判据及完整提交非盲判断；未独立校准。"
+  }
+}

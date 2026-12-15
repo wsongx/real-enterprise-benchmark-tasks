@@ -1,0 +1,63 @@
+{
+  "execution": {
+    "elapsed_seconds": {
+      "value": 99.321,
+      "source": {
+        "path": "run.log",
+        "locator": "seq 4151 TASK_START.boundary_at 2026-12-10T06:10:15.165148+00:00 -> seq 4736 OUTPUT_SUBMITTED.boundary_at 2026-12-10T06:11:54.485678+00:00"
+      },
+      "scope": "task_execution",
+      "missing_reason": null
+    },
+    "input_tokens": {
+      "value": 2987666,
+      "source": {
+        "path": "run.log",
+        "locator": "MODEL_USAGE 去重后 44 次调用合计（seq 4044-4766 区间快照）"
+      },
+      "scope": "task_execution",
+      "missing_reason": null
+    },
+    "output_tokens": {
+      "value": 15305,
+      "source": {
+        "path": "run.log",
+        "locator": "MODEL_USAGE 去重后 44 次调用合计（seq 4044-4766 区间快照）"
+      },
+      "scope": "task_execution",
+      "missing_reason": null
+    }
+  },
+  "evaluation": {
+    "elapsed_seconds": {
+      "value": null,
+      "source": {
+        "path": null,
+        "locator": null
+      },
+      "scope": "task_evaluation",
+      "missing_reason": "本会话未进行评审，评审由独立 Judge 另行执行"
+    },
+    "input_tokens": {
+      "value": null,
+      "source": {
+        "path": null,
+        "locator": null
+      },
+      "scope": "task_evaluation",
+      "missing_reason": "本会话未进行评审"
+    },
+    "output_tokens": {
+      "value": null,
+      "source": {
+        "path": null,
+        "locator": null
+      },
+      "scope": "task_evaluation",
+      "missing_reason": "本会话未进行评审"
+    }
+  },
+  "measurement_note": "输入/输出 Token 为监控器在本题提交时的原生 usage 去重快照，口径为 dedicated_task_session_recorded_including_setup_logs_final_reply：包含监控准备、读说明文档、加载技能、写日志与最终回复等调用，不能称为已剥离开销的纯业务 Token。累计 prompt_tokens 含每次调用的重复上下文，其中缓存命中 2906112。该快照为暂存值，监控自动停止后 monitor_summary.json 的 NATIVE_USAGE_SUMMARY 为最终值，本行不覆盖也不冒充其覆盖后续调用。",
+  "checkpoint_status": "not_defined",
+  "checkpoint_scores": []
+}

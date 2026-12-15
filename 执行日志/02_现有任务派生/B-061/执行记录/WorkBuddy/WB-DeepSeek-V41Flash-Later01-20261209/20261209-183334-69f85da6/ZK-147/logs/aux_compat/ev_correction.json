@@ -1,0 +1,41 @@
+{
+  "corrected_seq": [
+    3550,
+    3554,
+    3555,
+    3556,
+    3563,
+    3564
+  ],
+  "corrected_event": [
+    "SKILL_CATALOG",
+    "SKILL_SELECTED",
+    "SKILL_LOAD",
+    "MATERIAL_READ",
+    "RESOURCE_STATUS",
+    "CLAIM_RECORDED"
+  ],
+  "reason": "上述 agent_observed 事件在 OUTPUT_SUBMITTED(seq 3216) 之后才写入 run.log，因此 seq 顺序晚于实际发生时刻。据实说明：读题、读材料、加载 workbuddy-pdf、提取 PDF、产出与 mark submit 均发生在 3216 之前；这 6 条是对已发生动作的补记，不是事后补做的动作。其中 zkhw-enterprise-data 的加载确实发生在 submit 之后（已在 SKILL_LOAD.timing_deviation 记录），属真实偏离，不并入本条更正。",
+  "resolution": {
+    "actual_sequence": [
+      "prepare --next 领取 ZK-147（01 类返回 all_tasks_prepared_not_completion_verified 后转 02 类）",
+      "启动 monitor watch 并核对 binding.json 与进程存活（MONITOR_START / AUTO_STOP_ENABLED，seq 2599/2600）",
+      "mark --event start → TASK_START seq 2729，2026-12-10T06:00:29.232234+00:00",
+      "Read task.md 与 materials_manifest.json",
+      "Read 模拟记录.md、存档说明.md",
+      "Skill(workbuddy-pdf) → CLI 退出码 127（见 TOOL_ERROR）",
+      "自写 logs/aux/pdf_extract.py 提取 10 页文本，导出第 10 页图像目视核对",
+      "Write output/handoff.md 与 output/decision.json",
+      "mark --event submit → OUTPUT_SUBMITTED seq 3216，2026-12-10T06:01:48.530923+00:00",
+      "补记 SKILL_CATALOG/SKILL_SELECTED/SKILL_LOAD/MATERIAL_READ/RESOURCE_STATUS/CLAIM_RECORDED（seq 3550–3564）",
+      "Skill(zkhw-enterprise-data) + archive.py status（submit 之后，真实偏离）",
+      "TASK_END seq 3645"
+    ],
+    "boundary_integrity": "TASK_START 与 OUTPUT_SUBMITTED 各 1 条，均为 external_marker，未被本次补记改动；elapsed 79.2986508 s 由外部标记计算，不依赖补记事件的 seq"
+  },
+  "superseded_fields": [],
+  "not_superseded": [
+    "TASK_START(2729)、OUTPUT_SUBMITTED(3216) 的时间与产物 sha256 仍然有效",
+    "补记事件的内容本身据实，仅 seq 位置晚于实际时刻"
+  ]
+}

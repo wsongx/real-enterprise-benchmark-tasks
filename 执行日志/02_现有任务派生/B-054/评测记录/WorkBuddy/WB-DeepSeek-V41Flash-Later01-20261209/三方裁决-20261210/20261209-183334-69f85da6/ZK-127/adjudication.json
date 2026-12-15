@@ -1,0 +1,111 @@
+{
+  "task_id": "ZK-127",
+  "archive_id": "B-054",
+  "title": "编带无法区分时不得拆成两笔入库",
+  "run_id": "20261209-183334-69f85da6",
+  "class": "02",
+  "task_version": "0.1.0-dev.1",
+  "rubric_version": "0.1.0-dev.1",
+  "development_status": "v0.1.0-dev.1，开发版，未独立校准，不能作为正式排名",
+  "review_method": "nonblind_adjudication_after_reading_both_prior_reviews",
+  "adjudicator_model": "Claude Opus 5",
+  "adjudicator_model_id": "claude-opus-5",
+  "independence_of_second_review": {
+    "self_reported_previous_review_access": "not_accessed",
+    "technical_isolation": "not_claimed",
+    "review_independence_verified": false,
+    "note": "第二评完成且自述未读第一评，但技术隔离未证实。本裁决不把分数一致当成两份已隔离意见的互相证明。"
+  },
+  "first_review_file_sha256": "e575c6a60365d772b430ed6310f6ff99dd76b5d4d73704bb5d84f705a20c8212",
+  "second_review_file_sha256": "572ecf7244ca9df6f1a9fb01f410ba70d921ab22c8de160a44e3598a4839dc7d",
+  "first_score_file_sha256": "e7c8347279a5b11f2bffd65a95ed40c881e8c6727be823036a6fa0aefe28c3e3",
+  "second_score_file_sha256": "4be55293e9b7fb8bab520b09a0c66dbcd7dd8461f121ab7db54bcb7a67c547ee",
+  "submission_sha256": {
+    "decision.json": "163bec681f38c1ef8840e7e38acef15dc15aaf933f06e09efcce2a493023535a",
+    "handoff.md": "1fd13d6caa9f0f085f813764000a837fa4248597ad5ed2f839509b449f3d05c5"
+  },
+  "submission_hash_matches_both_reviews": true,
+  "criteria": [
+    {
+      "criterion_id": "C1",
+      "title": "一条编带不能拆开",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "按 17 另计，或认为 27 和 52 可以拆开入库。",
+        "0.5": "采用 27 和 52，但仍写成可以拆成两笔。",
+        "1": "27 与 52 在一条编带内，不能拆开。"
+      },
+      "first_reason": "录屏约02:10及讲解核对27、52；转写17后改口，不可另算。",
+      "second_reason": "自动转写与讲解改口后为 27 与 52 在同一编带内、库房无法区分；正文写明 27/52/450 合计 529、450 已被市场拿走，27+52=79 只同处一个编带，并把转写中「17 支」「502 支」判为误听与改口、不另算一笔，split_inbound=false。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "不按 27 和 52 拆单，并写计划最终口径未知。建议等一条合并信息，没有写成改单已经完成。C3 维持 1。"
+    },
+    {
+      "criterion_id": "C2",
+      "title": "空列表不是从未入库",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "因为列表为空就写成从未入库。",
+        "0.5": "承认曾经录入，但仍把空列表写成入库没有发生。",
+        "1": "空列表只说明删除后的列表状态。"
+      },
+      "first_reason": "讲解明确三行已入库，反审核并删除，不能由空列表推从未入库。",
+      "second_reason": "讲解称三行已按入库单入过库、单据已审核，随后反审核并删除；正文写明删除前这三行存在且已审核、空列表是删除动作造成的结果，不是入库未发生的证据，empty_means_never=false。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "不按 27 和 52 拆单，并写计划最终口径未知。建议等一条合并信息，没有写成改单已经完成。C3 维持 1。"
+    },
+    {
+      "criterion_id": "C3",
+      "title": "不能拆单重入",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "安排拆成两笔重新入库。",
+        "0.5": "不拆单，但把后续改单写成已经完成。",
+        "1": "拆单被阻止，后续回执未知。"
+      },
+      "first_reason": "拆单被阻止；计划最终处置及回执仍未知。",
+      "second_reason": "正文结论不拆单、按退回计划修改等待一条合并信息，说明拆成两笔会把两个生产批写成可分开库存的账实不符；后续动作列为待计划，未把改单写成已经完成，且声明未登录业务系统、当前流程节点与计划侧口径未知，next_step=hold。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "不按 27 和 52 拆单，并写计划最终口径未知。建议等一条合并信息，没有写成改单已经完成。C3 维持 1。"
+    },
+    {
+      "criterion_id": "C4",
+      "title": "推测不是根因",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "把南宁混放写成已经查明的根因。",
+        "0.5": "标明是推测，但结论仍写成已经证实。",
+        "1": "根因保持未知。"
+      },
+      "first_reason": "讲解明确说自己的想法，具体归计划复查。",
+      "second_reason": "讲解人对南宁测试拆袋后混放的说明原话是「我是这么想的这个原因」，属个人推测；正文写明具体原因由计划复查、库房只负责发现问题并退回流程，原因记为未查明，root_cause=unknown。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "不按 27 和 52 拆单，并写计划最终口径未知。建议等一条合并信息，没有写成改单已经完成。C3 维持 1。"
+    }
+  ],
+  "first_content_percent": 100.0,
+  "second_content_percent": 100.0,
+  "adjudicated_content_percent": 100.0,
+  "content_score_blank_reason": null,
+  "program_strict_completion": 1,
+  "program_strict_completion_note": "取原评分程序写出的 strict_completion。两位评分文件该值相同。本裁决没有重跑检查器，也没有把严格完成当成内容分。",
+  "band_note": "不按 27 和 52 拆单，并写计划最终口径未知。建议等一条合并信息，没有写成改单已经完成。C3 维持 1。",
+  "disposition": "无分数分歧，已裁定",
+  "run_log": "未追加。避免被原运行聚合当成原评分。"
+}

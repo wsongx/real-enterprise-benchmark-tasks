@@ -1,0 +1,28 @@
+{
+  "execution": {
+    "input_tokens": {
+      "value": 4598340,
+      "source": {"path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183334-69f85da6\\ZK-143\\logs\\native-execution\\monitor_summary.json", "sha256": "f4aa08b581ea00d6c0857dc501f59e4efadd8162c296f04d6d9677cd7d18fafe"},
+      "scope": "dedicated_task_session_recorded_including_setup_logs_final_reply",
+      "missing_reason": null
+    },
+    "output_tokens": {
+      "value": 27558,
+      "source": {"path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183334-69f85da6\\ZK-143\\logs\\native-execution\\monitor_summary.json", "sha256": "f4aa08b581ea00d6c0857dc501f59e4efadd8162c296f04d6d9677cd7d18fafe"},
+      "scope": "dedicated_task_session_recorded_including_setup_logs_final_reply",
+      "missing_reason": null
+    },
+    "elapsed_seconds": {
+      "value": 137.34,
+      "source": {"path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183334-69f85da6\\run.log", "seq": 3477},
+      "scope": "task_execution",
+      "missing_reason": null
+    }
+  },
+  "evaluation": {
+    "elapsed_seconds": {"value": null, "source": null, "scope": "task_evaluation", "missing_reason": "This phase has not been measured"},
+    "input_tokens": {"value": null, "source": null, "scope": "task_evaluation", "missing_reason": "This phase has not been measured"},
+    "output_tokens": {"value": null, "source": null, "scope": "task_evaluation", "missing_reason": "This phase has not been measured"}
+  },
+  "measurement_note": "Token 口径为专用执行会话已记录完成调用的汇总（unique_recorded_usage_calls=60，模型全部报告 deepseek-v4.1-flash），包含准备监控、写日志与最终回复的开销，不是剥离开销后的纯业务 Token；未独立核对账单，session_completion_verified=false。elapsed_seconds 取外部标记 TASK_START→OUTPUT_SUBMITTED，与监控墙钟 200.21s、原生事件跨度 259.61s 口径不同，不可互换。"
+}

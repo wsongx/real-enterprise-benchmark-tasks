@@ -1,0 +1,20 @@
+{
+  "selection_mode": "mixed",
+  "selections": [
+    {
+      "skill": "zkhw-enterprise-data",
+      "explicitly_requested": true,
+      "request_source": "用户级自定义指令：每次会话都需要调用Zkhw企业规范这个skill",
+      "selected_at_stage": "会话开始，读题前",
+      "host_routing_result": "按指令直接加载，非自主命中"
+    },
+    {
+      "skill": "workbuddy-sheetagent",
+      "explicitly_requested": false,
+      "request_source": "任务含本地 .xlsx 工作簿读取，按表格路由自主命中",
+      "selected_at_stage": "读 task.md 与材料清单后、读取工作簿前",
+      "host_routing_result": "自主选择；委派 sheet-agent 子代理只读检查工作簿"
+    }
+  ],
+  "not_selected_note": "未使用会议待办、Office、PDF、飞书写表等技能；本题只读一份工作簿加两份说明文档"
+}

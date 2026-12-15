@@ -1,0 +1,10 @@
+{
+  "resource": "配套资源（规程/模板/工具包）",
+  "expected_paths_checked": [
+    "ZK-143/input 下全部文件：task.md、materials_manifest.json、materials/模拟记录.md、materials/存档说明.md、materials/8D报告案例_副本.xlsx"
+  ],
+  "status": "none_provided",
+  "meaning": "本题输入只有题面、两份短 md 与一份 8D 工作簿，没有单独的规程、模板、脚本包或工具包；工作簿属业务材料（已在 MATERIAL_READ 登记），不计为配套资源",
+  "fallback": "无资源可读，按题面给定的四个字段规格直接产出 handoff.md 与 decision.json",
+  "limits": "本条为据实登记，非事后补记"
+}

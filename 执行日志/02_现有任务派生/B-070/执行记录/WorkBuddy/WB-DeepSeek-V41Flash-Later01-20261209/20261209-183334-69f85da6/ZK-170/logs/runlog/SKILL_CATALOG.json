@@ -1,0 +1,39 @@
+{
+  "observed_at": "session_start",
+  "source": "宿主注入的会话可用技能清单",
+  "scope_dirs": [
+    "C:\\Users\\Admin\\.workbuddypro\\skills",
+    "D:\\workbuddy\\workbuddypro\\versions\\5.12.0.4016\\resources\\app.asar.unpacked\\resources\\plugins\\workbuddy-builtin\\skills",
+    "C:\\Users\\Admin\\.workbuddypro\\plugins\\cache\\codebuddy-plugins-official\\find-skills",
+    "C:\\Users\\Admin\\.workbuddypro\\plugins\\cache\\workbuddy-connector-plugins-official\\feishu",
+    "C:\\Users\\Admin\\.workbuddypro\\plugins\\cache\\workbuddy-connector-plugins-official\\lexiang"
+  ],
+  "counts_by_scope": {
+    "user_level": 8,
+    "builtin": 28,
+    "find-skills": 1,
+    "feishu_connector": 28,
+    "lexiang_connector": 1
+  },
+  "entries_relevant": [
+    {
+      "name": "zkhw-enterprise-data",
+      "scope": "user",
+      "purpose": "企业数据归档规范（用户自定义指令要求每轮加载）"
+    },
+    {
+      "name": "workbuddy-pdf",
+      "scope": "builtin",
+      "purpose": "PDF 只读理解"
+    },
+    {
+      "name": "workbuddy-office-routing",
+      "scope": "builtin",
+      "purpose": "本地 Office/PDF 任务路由入口"
+    }
+  ],
+  "version": null,
+  "package_hash": null,
+  "parse_errors": [],
+  "missing_reason": "宿主只注入名称与简介，未暴露技能版本号与包哈希；总数按清单分组粗计，未逐条重抄全部条目"
+}

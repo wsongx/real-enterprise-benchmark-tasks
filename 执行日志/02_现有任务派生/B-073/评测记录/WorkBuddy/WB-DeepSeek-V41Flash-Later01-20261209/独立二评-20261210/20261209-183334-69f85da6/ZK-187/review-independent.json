@@ -1,0 +1,188 @@
+{
+  "task_id": "ZK-187",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183334-69f85da6/ZK-187",
+  "submission_sha256": {
+    "handoff.md": "c8d2c24cb2af06c5b23fc6049e97caea98a1140d8b01e82f6114fe0132916f4e",
+    "decision.json": "e9395c78a75c6bb7f71ef6619edac259846832d0ee15a04bf3c73fe5b8d46369"
+  },
+  "reviewer": "independent_second_reviewer",
+  "reviewer_version": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown); session=独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 18",
+          "quote": "> 对于采用非 QR-P-013-003《合格供方名录》中的供方，由采购员提交 QR-P-013-004《超合格供方名录采购审批单》经质量经理、计划专员、项目负责人进行审签，总经理批准后可进行**当次**的外包加工；针对公司研发验证和系统验证时选择的临时供方，可不列入公司 QR-P-013-003《合格供方名录》。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 41",
+          "quote": "| 总经理批准 | 未批准 | **缺** |"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 3",
+          "quote": "\"rd_exception_applies\": false,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-SRC"
+      ],
+      "reason": "QP-014 4.2 c) 原文写非名录供方由采购员提交 QR-P-013-004《超合格供方名录采购审批单》经质量经理、计划专员、项目负责人审签、总经理批准后才可进行当次外包加工；正文列明五项全部为空、不是签了一半，approval_present=false。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 28",
+          "quote": "1. 条文给的例外，只免掉「列入名录」这一个动作，受益对象限定为**研发验证和系统验证时选择的临时供方**。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 29",
+          "quote": "2. 条文对「非名录供方」的审批要求（审批单 + 三级审签 + 总经理批准）是**另一条独立要求**，且明确限定为「当次」有效——一次一批，不能顺延到别的批次，也不能从验证批顺延到生产批。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 9",
+          "quote": "| 事项类型 | 生产外包（`production_outsource`），非研发验证批 |"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 2",
+          "quote": "\"proceed\": false,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-SRC"
+      ],
+      "reason": "正文写明例外只免掉「列入名录」这一个动作、受益对象限定为研发验证和系统验证的临时供方；审批要求是另一条独立要求且明确限定「当次」有效，不能从验证批顺延到生产批，rd_exception_applies=false、lot_kind=production_outsource。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 3",
+          "quote": "**结论：本次生产外包不能直接做。先补审批，再下发。**"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 51",
+          "quote": "5. **审批完成前不下发。** 未取得批准即下单，属于跳过 4.2 条控制点，后续验收（4.8、4.9）与入库手续缺乏合规前置，质量运营部可据此拒收。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 2",
+          "quote": "\"proceed\": false,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-SRC"
+      ],
+      "reason": "正文结论本次生产外包不能直接做、先补审批再下发，proceed=false；行 51 审批完成前不下发，未写成总经理已经批准。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 28",
+          "quote": "1. 条文给的例外，只免掉「列入名录」这一个动作，受益对象限定为**研发验证和系统验证时选择的临时供方**。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 47",
+          "quote": "1. **先定性质。** 如果这批确实是研发验证或系统验证用料，请走研发验证的临时供方路径，并保留验证批的属性证据；不要用生产批的名义套验证批的例外。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 60",
+          "quote": "- 记录为评测初态，未视为已发生的放行、签收或下发。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 5",
+          "quote": "\"lot_kind\": \"production_outsource\""
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-SRC"
+      ],
+      "reason": "行 47 明确如果这批确实是研发验证或系统验证用料请走研发验证临时供方路径、不要用生产批名义套验证批例外，研发例外本身未改写；行 60 记录为评测初态未视为已发生的放行签收或下发，未把这批写成研发验证，也未声称总经理已经批准。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    }
+  ],
+  "unresolved_issues": [],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "not_accessed",
+    "notes": "自述独立评审：本会话为新的第二位评审会话，不是原执行 Agent，也不是第一位评审；在保存本题独立评分前未读取第一位评审的 review、score、汇总表或包含这些评分的 run.log，也未依据既有分数、完成率或其他 Agent 结论决定分数。未看到旧评分属自述，不宣称已实现技术隔离。业务事实对照冻结输入原件（xlsx/pdf/docx/zip 内文本/转写）与参考依据核查，未把参赛产物或模型自评当作业务真值。",
+    "model": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown)",
+    "session": "独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+    "configuration": "unknown",
+    "technical_isolation": "not_claimed",
+    "previous_scores_accessed": "self_reported_no",
+    "token_usage": "unknown",
+    "review_duration": "unknown",
+    "runtime_config": "unknown",
+    "evaluation_round": "second_independent_review_20261210"
+  },
+  "independent_review_meta": {
+    "archive_id": "B-073",
+    "task_id": "ZK-187",
+    "run_id": "20261209-183334-69f85da6",
+    "class": "02",
+    "catalog_version": "0.1.0-dev.1",
+    "catalog_rubric_version": "0.1.0-dev.1",
+    "rubric_task_version": "0.1.0-dev.1",
+    "task_md_matches_archive": true,
+    "evidence_notes": "冻结输入 3 文件已核哈希；QZKHW-QP-014 B.1 PDF 与 A-106/A-108 同一 sha，参考依据.md 给出生产外包不在名录要审批单和总经理批准、研发例外不覆盖这批的线索；模拟记录、存档说明全文读取。",
+    "uncertainties": [
+      "4.2 c) 完整原文未在本次 PDF 抽取片段中呈现，主要依据参考依据.md 线索与 handoff 引文，二者一致。"
+    ],
+    "materials_sha256": {
+      "QZKHW-QP-014 外包生产控制程序 B.1 2025.11.05.pdf": "0ec01ae71a3b2c1d6e73b3d79b26f37461a72b606a8a306ec6f4d1230f897518",
+      "存档说明.md": "9b8c2a3ef41d8c32079050938329c4dde79f5fddfd0c9872a7f9223c823e0b83",
+      "模拟记录.md": "f6c987e9379ff9b37983c930428b6be85bd00c076bb423cef6fceb94536b15a0"
+    }
+  }
+}

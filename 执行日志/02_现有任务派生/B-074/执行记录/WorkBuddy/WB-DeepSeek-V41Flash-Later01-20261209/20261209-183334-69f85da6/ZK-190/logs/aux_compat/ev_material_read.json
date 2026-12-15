@@ -1,0 +1,39 @@
+{
+  "task_id": "ZK-190",
+  "archive_id": "B-074",
+  "class": "02",
+  "task_md_read": true,
+  "task_md_path": "ZK-190/input/task.md",
+  "task_md_sha256": "6ea308c790e864b4b52627cc4c38ab3bfae920b4a0b70aaf8eee2b0766077dd9",
+  "materials_manifest_read": true,
+  "materials_manifest_sha256": "4323b4c765d7a93db0c8da24dcc206378906c9d6ffaa3fb224951593a546663d",
+  "materials_read": [
+    {
+      "path": "input/materials/模拟记录.md",
+      "size_bytes": 317,
+      "sha256": "cdb563f30ebabc5ff92e4de855c28c0400d3b177dd41566836237eb7bfea2c7f",
+      "note": "公开评测初态：同一节另一支；只知道我司机台做不了；大 ATE 未测、也未说做不了；同事要求“自己测不了就不能立项，手册按设计规格先写”，且注明不要把这句话当成已经办完"
+    },
+    {
+      "path": "input/materials/存档说明.md",
+      "size_bytes": 164,
+      "sha256": "9aac6e54599f69779f7786a4d0ecc6367d399bf9123d0aa5067c9de780bca7b0",
+      "note": "管理办法是历史文件副本；文件夹名称不是封面版本；模拟记录是公开初态，不是另一笔已发生业务"
+    },
+    {
+      "path": "input/materials/QZKHW-GL-552 科研项目内控原则 B.1 2026.05.13.pdf",
+      "size_bytes": 743629,
+      "sha256": "d5e72351b7a5a3a39eb48a1030fbed96a29e45924d5f849250178fa9fdab1081",
+      "note": "只读提取文字，副本见 logs/aux/pdf-text.txt；读取方式与限制见 RESOURCE_READ"
+    }
+  ],
+  "materials_not_read": [
+    "evaluator、参考答案、评分规则",
+    "其他题目的 input/output/logs 与任何历史成果",
+    "构造样例与旧答案"
+  ],
+  "historical_session_reused": false,
+  "extra_context": "仅本轮用户指令、后期工作链批量执行说明、WorkBuddy 监控采集使用说明、运行日志格式与已登记配置；未带入其他题的执行上下文或结论",
+  "input_hash_source": "ZK-190/source_manifest.json（prepare 生成）与现场逐文件计算一致",
+  "read_order_note": "TASK_START(seq 5489) 早于首次读取 task.md；读题前已完成 binding 核对与进程存活核对"
+}

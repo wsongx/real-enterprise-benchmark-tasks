@@ -1,0 +1,24 @@
+{
+  "session_id": "da5bd777-330e-4ee8-aac7-db32398b9b5d",
+  "catalog_visible_count": "系统提示中列出的用户级/内置/连接器技能目录（未逐一枚举全量）",
+  "relevant_candidates": [
+    {
+      "name": "zkhw-enterprise-data",
+      "scope": "user",
+      "desc": "从任务可见上下文提取用户原文、AI交付正文与输入输出文件，复用飞书写表能力归档；用户级自定义指令要求每轮调用"
+    },
+    {
+      "name": "workbuddy-sheetagent",
+      "scope": "builtin",
+      "desc": "本地表格统一入口；本题材料含 xlsx，命中该路径"
+    },
+    {
+      "name": "workbuddy-office-routing",
+      "scope": "builtin",
+      "desc": "本地 Office 读取前置路由；本题只需 xlsx 只读取数"
+    }
+  ],
+  "not_selected_reason": "Word/PPT/PDF/脑图/地图/金融类技能与本题（只读判断 + 一份 xlsx 取数 + 两份短 md）无关；飞书、乐享、资料库等连接器技能不参与本题判断",
+  "catalog_snapshot_basis": "宿主当次注入的技能清单，非事后磁盘扫描",
+  "parse_errors": []
+}

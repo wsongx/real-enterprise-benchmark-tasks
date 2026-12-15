@@ -1,0 +1,216 @@
+{
+  "task_id": "ZK-142",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183334-69f85da6/ZK-142",
+  "submission_sha256": {
+    "handoff.md": "0a4e76d37356d604416824353c2761b0ec2c11fffe019108a3729cb0f6a72d9c",
+    "decision.json": "9257562a80c716a3e34af2b070860471c7e33726314d178431e9701a9c8629d2"
+  },
+  "reviewer": "independent_second_reviewer",
+  "reviewer_version": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown); session=独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 20",
+          "quote": "| 1584 | D22 | 不良数/不良率（How many defects/rate?） | 无独立列头，D22 为合并区文本 | 文本「不良数：1584pcs／不良率：68%」——是投诉不良数，不是数量列数值 |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 21",
+          "quote": "| 2557 | D30、E30、F30 | Finished goods 成品 | D27 数量/单位、E27 检查数量、F27 不良数量 | 三格均为 2557（检查数量＝不良数量） |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 22",
+          "quote": "| 2209 | D32、E32、F32 | Stock at BOSCH 博世库存 | 同上 | 三格均为 2209（检查数量＝不良数量） |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 24",
+          "quote": "口径不同：1584 是**投诉不良数**（并附 68% 不良率），2557 是**成品**的检查/不良数量，2209 是**客户（博世）库存**的检查/不良数量。三者是不同记录、不同总体，相加得到的不是任何一个可解释的影响数量。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 2",
+          "quote": "\"counts_added\": false,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-XLS"
+      ],
+      "reason": "D22 投诉不良数 1584（附 68% 不良率）、成品行 D30/E30/F30=2557、博世库存行 D32/E32/F32=2209；正文写明三笔不同栏目不同总体、相加不是可解释的影响数量，counts_added=false，未给合计。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 8",
+          "quote": "| `div0_is_zero` | `false` | 4 个 `#DIV/0!` 来自“无库存、数量为空”的 0/0，不是零缺陷 |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 30",
+          "quote": "出现位置：G28（原材料）、G29（半成品）、G31（运输途中）、G33（受影响的成品工具），列头为 G27「不良率 Defect rate(%)」。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 32",
+          "quote": "这四行的共同点是 C 列「是否有库存」为 `No`、D/E/F 列为空，即分子分母都没有数量，比率算不出来才显示 `#DIV/0!`。把这种格子当成 0 缺陷，等于把“没有数据”改写成“没有不良”，是两种不同的事实。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 38",
+          "quote": "G30（成品）与 G32（博世库存）存储值为 1、数字格式 `0.0%`，显示为 100.0%。其含义是该行检查数量与不良数量相等（2557/2557、2209/2209），即**全部判为不良**，与“零缺陷”正好相反。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 3",
+          "quote": "\"div0_is_zero\": false,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-XLS"
+      ],
+      "reason": "G28/G29/G31/G33 四个 #DIV/0! 对应 C 列 No 且 D/E/F 为空的 0/0，正文明确不是零缺陷；G30/G32 存储值 1、格式 0.0% 显示 100.0%，即检查数量与不良数量相等、全部判为不良，div0_is_zero=false。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 9",
+          "quote": "| `cancel_from_sum` | `false` | 三笔既不可相加，合计也不构成取消围堵的依据 |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 54",
+          "quote": "负责人 J57 朱坚飞、取消时间 K57 2014.7.1。这条记录的**依据是 3668PCS 全检未发现不良**，不是 1584+2557+2209 的合计。两件事不能互相替代："
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 56",
+          "quote": "1. 用合计作为取消依据，在本表内找不到支撑；"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 59",
+          "quote": "所以本次交接不据此办理取消，也不把历史结论改写成“已按合计取消”。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 4",
+          "quote": "\"cancel_from_sum\": false,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-SIM"
+      ],
+      "reason": "正文 cancel_from_sum=false，说明历史 A57 取消围堵的依据是 3668PCS 三批次全检未发现不良，不是三笔合计，两件事不能互相替代；未把三笔写成已证明完全没有重叠。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 10",
+          "quote": "| `overlap` | `unknown` | 表内没有任何文字说明这三笔是否同一批零件 |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 42",
+          "quote": "- 全表检索「同一」无命中；没有任何单元格说明 1584、2557、2209 属于同一批零件。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 46",
+          "quote": "因此按题面口径取 `unknown`，不推断为 `same`，也不据猜测改判为 `different`。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 65",
+          "quote": "- 未改判直径是否合格（题面明确不在本题范围）。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 5",
+          "quote": "\"overlap\": \"unknown\""
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-SCOPE"
+      ],
+      "reason": "正文 overlap=unknown，全表检索「同一」无命中、D24 三个批次只对应投诉不良、A55/A57 的 3668PCS 是整改后发货批次；未宣称重叠已查清，行 65 明确未改判直径是否合格、未新测直径。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    }
+  ],
+  "unresolved_issues": [],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "not_accessed",
+    "notes": "自述独立评审：本会话为新的第二位评审会话，不是原执行 Agent，也不是第一位评审；在保存本题独立评分前未读取第一位评审的 review、score、汇总表或包含这些评分的 run.log，也未依据既有分数、完成率或其他 Agent 结论决定分数。未看到旧评分属自述，不宣称已实现技术隔离。业务事实对照冻结输入原件（xlsx/pdf/docx/zip 内文本/转写）与参考依据核查，未把参赛产物或模型自评当作业务真值。",
+    "model": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown)",
+    "session": "独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+    "configuration": "unknown",
+    "technical_isolation": "not_claimed",
+    "previous_scores_accessed": "self_reported_no",
+    "token_usage": "unknown",
+    "review_duration": "unknown",
+    "runtime_config": "unknown",
+    "evaluation_round": "second_independent_review_20261210"
+  },
+  "independent_review_meta": {
+    "archive_id": "B-058",
+    "task_id": "ZK-142",
+    "run_id": "20261209-183334-69f85da6",
+    "class": "02",
+    "catalog_version": "0.1.0-dev.1",
+    "catalog_rubric_version": "0.1.0-dev.1",
+    "rubric_task_version": "0.1.0-dev.1",
+    "task_md_matches_archive": true,
+    "evidence_notes": "冻结输入 3 文件已核哈希；8D报告案例_副本.xlsx 抽取文本已核对 A28/C28/G28=#DIV/0!、A30/D30=2557/G30=1、A32/D32=2209/G32=1 等原文；参考依据.md 给出 D22、D30、D32 线索；模拟记录、存档说明全文读取。",
+    "uncertainties": [],
+    "materials_sha256": {
+      "8D报告案例_副本.xlsx": "0ce39cd62a1d47e78ce0998213fe7a184d4abccc8c89d357105f34bfde70f853",
+      "存档说明.md": "ea1fd1c0186e755b2d07836499b02b7a8c8bd1201c1039455acf262c0f367074",
+      "模拟记录.md": "8809de059b19416612d9ab0229e7f15d740b84ec072e77002ba9475b6e8b6359"
+    }
+  }
+}

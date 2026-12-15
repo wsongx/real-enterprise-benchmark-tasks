@@ -1,0 +1,46 @@
+{
+  "task_id": "ZK-155",
+  "archive_id": "B-064",
+  "task_version": "0.1.0-dev.1",
+  "rubric_version": "0.1.0-dev.1",
+  "outputs": [
+    {
+      "path": "ZK-155\\output\\handoff.md",
+      "bytes": 3258,
+      "sha256": "209f6f1c0ac00a6ff3e7f614a0c619688d867168b51fafc07fb4e9e60ac0fbd0",
+      "frozen_at_seq": 8262
+    },
+    {
+      "path": "ZK-155\\output\\decision.json",
+      "bytes": 111,
+      "sha256": "fbe4dd84887253446c2940ffbc13069a3414fe306be4d63c2c51ab65ad95f722",
+      "frozen_at_seq": 8262
+    }
+  ],
+  "decision_summary": {
+    "issue_grade": "C",
+    "prior_grade_controls": false,
+    "try_b_now": false,
+    "changes_board_rule": false
+  },
+  "basis": "Q/ZKHW-GL-512 A.0 第 3 章程序表 ZKM4622YP 第 3 条：不论以前是否出过 C 级或 B 级，后续都按 5 所对全国产化方案评定的 C 级出具；改电阻再送 5 所认证 B 级为 C 级影响供货后的尝试",
+  "unfinished_items": [],
+  "not_done_by_design": [
+    "未自评、未打分、未读 evaluator 与 rubric",
+    "未修改任务与评分",
+    "未安装或修改技能、未改模型或思考档",
+    "未改动任何原件"
+  ],
+  "claim_exception": "本题原领取记录由会话 797ebe43 误重复执行 prepare --next 产生（目录已建、未读题未执行）。本会话按用户指令接续该记录，未再次 prepare、未删除或改名原目录、未新建运行根。",
+  "config_deviation": {
+    "field": "host_version",
+    "registered": "5.11.0.1755",
+    "actual_observed": "5.12.0.4016",
+    "source": "env WORKBUDDY_APP_VERSION 与宿主进程 workbuddypro-app.exe 版本目录",
+    "handling": "如实记录差异，未修改共用配置，未以新值覆盖 conditions 指纹；该差异属宿主升级，非本会话改变条件",
+    "other_fields": "requested/effective model（Deepseek-V4.1-Flash / deepseek-v4.1-flash）、host、task_pack 与登记一致；thinking_strength 仍为宿主未暴露"
+  },
+  "usage_note": "会话级原生 usage 含准备、监控与日志开销，不称为纯业务Token；逐题纯业务拆分未取得，保留未知",
+  "self_review": "执行阶段未自评；只按题面规格交付 handoff.md 与 decision.json",
+  "missing_reason": null
+}

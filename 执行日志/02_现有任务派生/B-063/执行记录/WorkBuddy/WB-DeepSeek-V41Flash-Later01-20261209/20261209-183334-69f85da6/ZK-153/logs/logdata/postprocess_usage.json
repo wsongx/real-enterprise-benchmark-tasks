@@ -1,0 +1,21 @@
+{
+  "trigger": "监控进程完成后的后台任务通知（tSJnsV）触发的核对调用",
+  "calls_after_stop": [
+    "TaskOutput(tSJnsV) 读取监控退出输出",
+    "Bash 读取 monitor_summary.json 与 native-execution 目录清单"
+  ],
+  "snapshot_untouched": true,
+  "note": "这些调用发生在 monitor_summary.json 冻结之后，不计入原快照的 45 次已记录调用与 3919856/29816 Token；原快照不覆盖后续调用，也不据此改写",
+  "postprocess_tokens": {
+    "input_tokens": null,
+    "output_tokens": null,
+    "missing_reason": "停止后调用未再进入监控采集，未取得可归属的原生 usage"
+  },
+  "auto_stop_verified": {
+    "signal": "completed_assistant_message_with_usage",
+    "submit_seq": 3770,
+    "source_line": 177,
+    "monitor_status": "stopped",
+    "session_completion_verified": false
+  }
+}

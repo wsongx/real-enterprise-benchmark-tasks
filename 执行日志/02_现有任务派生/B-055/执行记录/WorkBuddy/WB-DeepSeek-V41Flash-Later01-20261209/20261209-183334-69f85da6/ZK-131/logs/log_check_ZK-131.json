@@ -1,0 +1,149 @@
+{
+  "format": "run-log-3",
+  "log_ref": {
+    "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183334-69f85da6\\run.log",
+    "sha256": "fe8e97082e6438f50d6db4cf07ea8a719f3f82259183ffc65c1fe44b3e681aab"
+  },
+  "event_count": 2064,
+  "envelope_errors": [
+    "Task IDs outside declared audit scope: ZK-115, ZK-116, ZK-117, ZK-120, ZK-121, ZK-122, ZK-127, ZK-132, ZK-133, ZK-142"
+  ],
+  "expected_task_ids": [
+    "ZK-131"
+  ],
+  "core_record_structure_valid": false,
+  "record_structure_valid": false,
+  "tasks": [
+    {
+      "task_id": "ZK-131",
+      "criterion_scores": {},
+      "partial_credit_as_reported": null,
+      "strict_completion_as_reported": null,
+      "checkpoint_status": "unknown",
+      "elapsed_seconds": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "metrics": {},
+      "record_gaps": [
+        "missing_TASK_METRICS",
+        "execution.elapsed_seconds: missing measurement/source/scope",
+        "execution.input_tokens: missing measurement/source/scope",
+        "execution.output_tokens: missing measurement/source/scope",
+        "evaluation.elapsed_seconds: missing measurement/source/scope",
+        "evaluation.input_tokens: missing measurement/source/scope",
+        "evaluation.output_tokens: missing measurement/source/scope",
+        "missing score records or bound review/summary references"
+      ],
+      "nine_section_coverage": {
+        "运行身份": {
+          "status": "reported_not_verified",
+          "seq": [
+            1081,
+            1
+          ]
+        },
+        "任务输入": {
+          "status": "reported_not_verified",
+          "seq": [
+            1082
+          ]
+        },
+        "技能发现": {
+          "status": "reported_not_verified",
+          "seq": [
+            2040
+          ]
+        },
+        "技能选择": {
+          "status": "reported_not_verified",
+          "seq": [
+            2041
+          ]
+        },
+        "技能加载": {
+          "status": "reported_not_verified",
+          "seq": [
+            2046
+          ]
+        },
+        "配套资源": {
+          "status": "reported_not_verified",
+          "seq": [
+            2047
+          ]
+        },
+        "业务执行": {
+          "status": "reported_not_verified",
+          "seq": [
+            1150,
+            1151,
+            1155,
+            1156,
+            1159,
+            1162,
+            1166,
+            1171,
+            1172,
+            1176,
+            1177,
+            1180,
+            1183,
+            1228,
+            1259,
+            1270,
+            1288,
+            1297,
+            1341,
+            1342,
+            1385,
+            1386,
+            1406,
+            1731,
+            1742,
+            1743,
+            1767,
+            1806,
+            1819,
+            1841,
+            1852,
+            1866,
+            1873,
+            1888,
+            1893,
+            1911,
+            1925,
+            1940,
+            1955,
+            1972,
+            1973,
+            1989,
+            1990,
+            2000,
+            2001,
+            2015,
+            2026,
+            2039,
+            2048,
+            2064
+          ]
+        },
+        "成果与验收": {
+          "status": "reported_not_verified",
+          "seq": [
+            1833
+          ]
+        },
+        "用量": {
+          "status": "missing",
+          "seq": []
+        }
+      },
+      "quality_comparison_eligible": false,
+      "efficiency_comparison_eligible": false,
+      "comparison_note": "Record validation does not approve semantic scores or verify experimental controls."
+    }
+  ],
+  "native_trace_completeness_verified": false,
+  "semantic_validation": "not_performed",
+  "note": "Coverage is event presence only, not proof of content completeness or source truth. Missing token values with reasons are valid records."
+}

@@ -1,0 +1,14 @@
+{
+  "summary_as_reported": "ZK-153（B-063）：不执行删除出库记录的要求。流程标灰=跳过线下库房，不是没有出库；线上登记已出库、通知线下出库，货物已交付市场。记录保留，备注两条（已交付市场；后补出库流程），后补尚未完成。",
+  "outputs": {
+    "output/handoff.md": "afabc76c68582ff17534fbe7d74e982cfd8bcc517abf0bb61c119ffa18f6b960",
+    "output/decision.json": "9cdbb46f4aabb580cf508984e7d1c5e672d9902017837f3e63dbe644c2a586bb"
+  },
+  "submission_seq": 3770,
+  "unfinished_items": [],
+  "self_review": "执行阶段未自评、未读 evaluator 与评分；按题面要求不修改任务与评分",
+  "usage_note": "会话级 usage 由监控 MODEL_USAGE 与停止时 NATIVE_USAGE_SUMMARY 汇总，包含会话准备、日志写入与最终回复等采集开销，不得称为已剥离开销的纯业务 Token；逐题纯业务拆分未取得，保留未知",
+  "claim_exception": null,
+  "extra_claim_note": "本会话执行 prepare --next 查看输出时误多领取一题 ZK-155（B-064，目录已创建，未读题、未执行、未删除）。按规则不覆盖不删除，留待用户处置",
+  "missing_reason": null
+}

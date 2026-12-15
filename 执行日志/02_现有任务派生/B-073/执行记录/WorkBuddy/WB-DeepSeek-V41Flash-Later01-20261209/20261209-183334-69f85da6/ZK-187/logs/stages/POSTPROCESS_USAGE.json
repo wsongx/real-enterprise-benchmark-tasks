@@ -1,0 +1,28 @@
+{
+ "postprocess_scope": "monitor_stopped_then_background_notification_triggered_further_calls",
+ "monitor_stop": {
+  "monitor_status": "stopped",
+  "auto_stop_signal": "completed_assistant_message_with_usage",
+  "auto_stop_source_line": 204,
+  "submit_seq": 6014,
+  "monitor_wall_seconds": 221.57450400013477,
+  "monitor_wall_is_task_elapsed": false,
+  "snapshot_native_sha256": "3b083b7b978204d2631dce8ad19bcf3c2f9cb78bb5d37d69374f70764dec1540"
+ },
+ "calls_after_stop": {
+  "description": "监控停止后，后台任务完成通知触发本会话继续读取 monitor_summary.json、追加 CORRECTION 与 POSTPROCESS_USAGE 并产出补充说明",
+  "token_value": null,
+  "token_missing_reason": "停止后新增调用未纳入已冻结的 monitor_summary.json 快照；未另起独立采集，不估算、不并入原快照",
+  "count_estimate": null,
+  "count_missing_reason": "未对停止后调用单独计数"
+ },
+ "not_claimed": [
+  "原快照不覆盖停止后的全部调用",
+  "本事件不修改原快照与 monitor_summary.json",
+  "本次补充说明不作为业务成本的一部分参与跨模型比较"
+ ],
+ "business_deliverable_unchanged": {
+  "handoff.md": "c8d2c24cb2af06c5b23fc6049e97caea98a1140d8b01e82f6114fe0132916f4e",
+  "decision.json": "e9395c78a75c6bb7f71ef6619edac259846832d0ee15a04bf3c73fe5b8d46369"
+ }
+}

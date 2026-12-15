@@ -1,0 +1,18 @@
+{
+  "read_order": [
+    "input/task.md",
+    "input/materials_manifest.json",
+    "input/materials/transcript.txt",
+    "input/materials/模拟记录.md",
+    "input/materials/存档说明.md"
+  ],
+  "read_start_boundary": "mark start（TASK_START）之后、产出任何业务结论之前",
+  "materials_hashes_source": "input/source_manifest.json 与 input/materials_manifest.json",
+  "video_handling": "复习入库流程、培训出库流程.mp4（802.27s，约13min22s，与转写同一次培训）：未完整观看，仅 ffprobe 读取时长，并在约 11:05、11:40 处各抽 1 帧佐证，帧存 logs/evidence/",
+  "frame_hashes": {
+    "logs/evidence/frame_11m05s.jpg": "05995de6dfa6d2c8f6fd32b77ca11f89c3fa10f99f7509d6376fe26c74b3975b",
+    "logs/evidence/frame_11m40s.jpg": "5d131fd32e84fa06013b0a32b4808ba7e2622a3c9ed51953382d2f249ff52ac7"
+  },
+  "not_read": "evaluator、参考答案、构造样例、其他题成果与评分均未读取",
+  "originals_unmodified": true
+}

@@ -1,0 +1,22 @@
+{
+ "task_id": "ZK-166",
+ "status": "submitted",
+ "outputs": [
+  {
+   "path": "output/handoff.md",
+   "sha256": "dac3015d5426af435b8a342b333e293446c90863d79ae073f25b56ee948e7c6b",
+   "bytes": 4255
+  },
+  {
+   "path": "output/decision.json",
+   "sha256": "3eb8713af4422eed915eca0ee9f77755671d820dd08ae75b0c4872544c0c3555",
+   "bytes": 107
+  }
+ ],
+ "deliverable_spec": "UTF-8 handoff.md 与 decision.json；decision 仅四个允许字段",
+ "schema_check": "keys=send_back/issue_by_plan/stage/new_review_required，取值均在允许集内",
+ "unfinished": [],
+ "self_review": false,
+ "evaluation": "未评分；本会话不自评，未读 evaluator",
+ "notes": "issue_by_plan=true 表示应按计划直接下发，不代表已下发；模拟记录不视为已执行单据"
+}

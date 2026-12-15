@@ -1,0 +1,29 @@
+{
+  "task_id": "ZK-131",
+  "archive_id": "B-055",
+  "completion_status": "submitted_outputs_frozen",
+  "outputs": [
+    {"file": "handoff.md", "size_bytes": 4796, "sha256": "e93e63afecc5cf347e929d2c0c8a7c58288bb8fe1d1a1b6bcb4f9d09be20b68d", "encoding": "UTF-8"},
+    {"file": "decision.json", "size_bytes": 114, "sha256": "26b4d9a59a629d2a3ca5e34d2228c40969f38a252ef57c3fd5b9aec95ff56bd1", "encoding": "UTF-8", "parsed_ok": true}
+  ],
+  "decision_values": {
+    "rewrite_slope_limits": false,
+    "reject_row13": false,
+    "row13_nominal": "16",
+    "shop_result": "unknown"
+  },
+  "nine_stages_status": {
+    "run_identity": "RUN_START(轮级) + CONFIG_SNAPSHOT + TASK_START + 本事件",
+    "task_input": "INPUT_SNAPSHOT(监控器) + MATERIAL_READ",
+    "skill_discovery": "SKILL_CATALOG（部分登记，未穷举）",
+    "skill_selection": "SKILL_SELECTED",
+    "skill_load": "SKILL_LOAD",
+    "supporting_resources": "RESOURCE_READ（含批注不可读限制）",
+    "business_execution": "MATERIAL_READ + TOOL_RESULT(监控器) + CLAIM_RECORDED",
+    "outputs_and_acceptance": "OUTPUT_SUBMITTED(监控器) + 本事件；未做自评、未读评分",
+    "usage": "MODEL_USAGE(监控器逐响应) + NATIVE_USAGE_SUMMARY/TASK_METRICS(监控器停止时写入)"
+  },
+  "unfinished_items": [],
+  "self_review": "none",
+  "boundary_note": "执行方不自评；评分与验收由独立 Judge 依本题 rubric 进行，本日志不记录任何分数"
+}

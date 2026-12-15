@@ -1,0 +1,29 @@
+{
+  "task_id": "ZK-162",
+  "archive_id": "B-067",
+  "class": "02",
+  "status": "submitted_not_evaluated",
+  "outputs": [
+    "output/handoff.md",
+    "output/decision.json"
+  ],
+  "completed_items": [
+    "读取 task.md、模拟记录.md、存档说明.md、materials_manifest.json、source_manifest.json",
+    "提取并核对 QZKHW-GL-523 A.2 第6.1条备注原文（PDF 第4页，6.2/6.3 第5、6页重复）",
+    "产出 handoff.md 与 decision.json",
+    "decision.json 字段名与取值经脚本校验（四字段、值域合规）",
+    "监控绑定核对：binding.json 已写入，进程 PID 41244 存活后读题",
+    "事件登记：TASK_START seq 4322、OUTPUT_SUBMITTED seq 4670、NATIVE_USAGE_SUMMARY seq 4800、MONITOR_END"
+  ],
+  "unfinished_items": [
+    "独立评审与逐项打分（不在本会话范围）",
+    "检验记录、失效分析与评审意见材料未提供，未补做分析"
+  ],
+  "collection_notes": [
+    "workbuddy-pdf CLI 退出码 127 不可用，改用本机 Anaconda 自带 PyMuPDF 只读提取文本，提取结果存于 logs/aux/pdf-text.txt",
+    "同一 run 根并发 5 个会话，run.log seq 交错，本题事件按 task_id 过滤核对",
+    "宿主实际版本 5.12.0.4016 与配置登记 5.11.0.1755 不一致，未改配置，仅记录"
+  ],
+  "self_review": false,
+  "note": "本会话只执行一题，未自评、未修改任务与评分规则，未读取 evaluator、参考答案或其他题成果。NATIVE_USAGE_SUMMARY 含准备与日志开销，非剥离后纯业务 Token。"
+}

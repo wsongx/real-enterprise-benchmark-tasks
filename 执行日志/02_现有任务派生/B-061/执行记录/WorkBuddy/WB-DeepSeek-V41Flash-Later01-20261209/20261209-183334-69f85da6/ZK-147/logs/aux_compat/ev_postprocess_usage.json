@@ -1,0 +1,33 @@
+{
+  "trigger": "监控自动停止后的后台完成通知（task-notification, task_id=RsGnhc, exit code 0, 2026-12-10T06:04:32Z）",
+  "postprocess_turns": 1,
+  "what_happened": "读取监控进程输出与 monitor_summary.json，核对 auto_stop_evidence（signal=completed_assistant_message_with_usage、source_line=230、submit_seq=3216、request_id 与 binding 一致）；重跑 benchmark_runlog.py check 至 runlog_check_ZK-147_final.json，确认九环节全部 reported_not_verified；补记本条 POSTPROCESS_USAGE。未重跑题目、未改产物、未重写主日志既有行。",
+  "snapshot_coverage_note": "原快照 native.session.jsonl（sha256 60908732201b8a3347928ba2a7b646e9e6b2408e448cddddc66f463973da6d38）止于 last_event_timestamp_ms 1796882666703（2026-12-10T06:04:26.703Z），覆盖到本题最终业务回复；不覆盖本条及本轮后续调用。原快照保留未改。",
+  "auto_stop_evidence": {
+    "signal": "completed_assistant_message_with_usage",
+    "source_line": 230,
+    "submit_seq": 3216,
+    "request_id": "01a25e891b137a2b9dc2eeb630b6f7f8",
+    "monitor_status": "stopped",
+    "monitor_wall_seconds": 252.6692963000387,
+    "monitor_wall_is_task_elapsed": false,
+    "collector_error": null,
+    "stop_command_used": false,
+    "note": "由 --stop-after-response 自动停止，未使用备用 stop 命令；STOP.request 文件存在但为监控自身收尾产物"
+  },
+  "task_attribution_accepted": true,
+  "task_attribution_basis": "caller_declared_mapping_not_technical_isolation",
+  "session_completion_verified": false,
+  "input_tokens": 4954557,
+  "output_tokens": 34065,
+  "elapsed_seconds": 79.2986508,
+  "usage_scope_note": "原生 usage 汇总覆盖 65 次已记录 completion、75 次工具调用、53 条 reasoning 事件；含准备阶段（prepare、监控启动、run.log 写入）与日志补记开销，不等于剥离这些开销后的纯业务 Token，也不含本条后处理调用。",
+  "business_cost_claim": "not_claimed_as_pure_business_cost",
+  "check_result": {
+    "nine_sections": "全部 reported_not_verified（运行身份/任务输入/技能发现/技能选择/技能加载/配套资源/业务执行/成果与验收/用量）",
+    "remaining_gap": "missing score records or bound review/summary references —— 本轮不自评、不评分，评分属独立评审环节，故为预期缺口",
+    "record_structure_valid": false,
+    "record_structure_valid_note": "false 仅由上述评分记录缺口导致，非结构损坏或事件缺失"
+  },
+  "note": "本条为后处理记录，不覆盖原快照，也不声称原快照覆盖后续全部调用。"
+}

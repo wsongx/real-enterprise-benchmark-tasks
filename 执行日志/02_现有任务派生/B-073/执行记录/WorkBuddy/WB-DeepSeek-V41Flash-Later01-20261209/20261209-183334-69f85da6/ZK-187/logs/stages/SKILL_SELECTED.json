@@ -1,0 +1,15 @@
+{
+ "selections": [
+  {
+   "skill": "zkhw-enterprise-data",
+   "mode": "explicit_user_instruction",
+   "reason": "用户级自定义指令要求每次会话调用"
+  },
+  {
+   "skill": "workbuddy-pdf",
+   "mode": "autonomous",
+   "reason": "本题材料含 PDF，需只读提取正文"
+  }
+ ],
+ "host_routing_result": "两处均由本会话直接调用 Skill 工具加载，未观察到宿主自动改写选择"
+}

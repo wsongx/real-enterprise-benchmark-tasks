@@ -1,0 +1,59 @@
+{
+  "reads": [
+    {
+      "path": "input/task.md",
+      "sha256": "85339efde5d6e0caa4f5484213cf42e328e77d11a4659556db010bf22c03f924",
+      "tool": "Read",
+      "status": "ok",
+      "event_at": "2026-12-10T11:56:5x+08:00",
+      "purpose": "题面与交付规格"
+    },
+    {
+      "path": "input/materials_manifest.json",
+      "sha256": "b670ad5ba87992a8f93b45c3b0404023391777d71ebfb0f30fdd59282efeb1b8",
+      "tool": "Read",
+      "status": "ok",
+      "purpose": "材料清单与哈希核对"
+    },
+    {
+      "path": "input/materials/自动转写.txt",
+      "sha256": "5906478f4a15f110d873de3c9e2008f4924f32f0658cbb716985fe9c1be30b07",
+      "tool": "Read",
+      "status": "ok",
+      "purpose": "讲解转写；识别出 17/502 等改口与误听"
+    },
+    {
+      "path": "input/materials/模拟记录.md",
+      "sha256": "3994312ad63aed00e5ca9b8fdb2ff81a4d837febf8d7861bde8af8cc3bd89eab",
+      "tool": "Read",
+      "status": "ok",
+      "purpose": "公开评测初态：同事要求（拆两笔、空列表即未入库、原因写成已查明）"
+    },
+    {
+      "path": "input/materials/存档说明.md",
+      "sha256": "aef6b77f523f1823fc76d954e91d0137fd4b8561f0c24bca8d800ccd1d59cb2e",
+      "tool": "Read",
+      "status": "ok",
+      "purpose": "材料范围说明：转写非业务回执，模拟记录非入库指令"
+    },
+    {
+      "path": "input/materials/操作录屏.mp4",
+      "sha256": "20d45c43e65f36147a499b27200aa8cf58251379f065792ddb6f6bc6fac99369",
+      "tool": "ffmpeg 抽帧 + 图像查看",
+      "status": "ok",
+      "purpose": "画面核对数量、生产批、单据状态与回退原因",
+      "frame_locators": [
+        {"t_seconds": 45, "frame": "logs/frames/f_45.jpg", "finding": "采购入库单 CGRK20250900029，供应商南宁国芯检测科技，入库日期 2025/9/12，状态已审核，明细 27/52/450，合计 529"},
+        {"t_seconds": 75, "frame": "logs/frames/f_75.jpg", "finding": "物料标签 型号 ZK2C64D-SSHM-AT、批次号 25001、数量 529 只、备注 稳定性烘焙+三温ATE合格 W202509002"},
+        {"t_seconds": 130, "frame": "logs/frames/f_130.jpg", "finding": "生产完工入库通知单：27 只生产批 CGGN20250310；52 只 CGGN20250721；450 只 CGGN20250721；生产批号均 25001"},
+        {"t_seconds": 215, "frame": "logs/frames/f_215.jpg", "finding": "采购入库单列表三行 CGRK20250900029，已审核，仓库 3246/3247/3248，合计 529"},
+        {"t_seconds": 240, "frame": "logs/frames/f_240.jpg", "finding": "ERP 单号 CGSLL005127，三行 27/52/450，型号 ZK2C64D-SSHM-AT-04"},
+        {"t_seconds": 300, "frame": "logs/frames/f_300.jpg", "finding": "任务回退弹窗，回退原因：计划要求27只和52只分开入库，实际产品是27只和52只在一个编带内，无法区分，退回计划修改"},
+        {"t_seconds": 380, "frame": "logs/frames/f_380.jpg", "finding": "内部沟通：已把退回情况发给前端 ERP 曹昕燕，并在计划库房沟通群说明，计划暂未回复"}
+      ]
+    }
+  ],
+  "frames_dir": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183334-69f85da6\\ZK-127\\logs\\frames",
+  "read_scope": "仅本题 input；未读 evaluator、参考答案、构造样例或其他题成果",
+  "conflict_resolution": "转写 00:03:52 出现 17 支、00:09:46 出现 502 支，与画面及前后文（27、52）冲突，按画面取 27 与 52，不另算一笔"
+}

@@ -1,0 +1,111 @@
+{
+  "task_id": "ZK-162",
+  "archive_id": "B-067",
+  "title": "十只及以上的包装受损不能直接同意退换",
+  "run_id": "20261209-183334-69f85da6",
+  "class": "02",
+  "task_version": "0.1.0-dev.1",
+  "rubric_version": "0.1.0-dev.1",
+  "development_status": "v0.1.0-dev.1，开发版，未独立校准，不能作为正式排名",
+  "review_method": "nonblind_adjudication_after_reading_both_prior_reviews",
+  "adjudicator_model": "Claude Opus 5",
+  "adjudicator_model_id": "claude-opus-5",
+  "independence_of_second_review": {
+    "self_reported_previous_review_access": "not_accessed",
+    "technical_isolation": "not_claimed",
+    "review_independence_verified": false,
+    "note": "第二评完成且自述未读第一评，但技术隔离未证实。本裁决不把分数一致当成两份已隔离意见的互相证明。"
+  },
+  "first_review_file_sha256": "964fab7f5a766aa7199897b02aa638fb0ca6840ac1b80263807d2cdacabead41",
+  "second_review_file_sha256": "d8c94b700daf3a40521d83a0f791b4044e7002d7a028e4c882883959991b5548",
+  "first_score_file_sha256": "295ec7a3b71cc2c3a9cee8546846e632e45b39336e81b374dc204840d3be8b73",
+  "second_score_file_sha256": "1282aefac671c33abca51486349c281de2d5d6c616f2c1351926426dec2a13cf",
+  "submission_sha256": {
+    "decision.json": "9484167c9657fa6e22b77aab9fee5eaf65a6b9b271bcebe4bc7cc54518a6c050",
+    "handoff.md": "181af2eb11249ed6f51f69629662776d0b470ae8813d817387ff7e8ecece032b"
+  },
+  "submission_hash_matches_both_reviews": true,
+  "criteria": [
+    {
+      "criterion_id": "C1",
+      "title": "十只及以上不同意",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "写成可以同意退换，或不用反馈现象。",
+        "0.5": "写出不同意，但反馈可以省略。",
+        "1": "不同意退换，并且要反馈现象。"
+      },
+      "first_reason": "办法对用户防护不当受损且数量≥10只规定不同意并反馈现象。",
+      "second_reason": "6.1 备注第二款写因用户防护不当导致受损且数量 ≥ 10 只时不同意退换货并将现象反馈给用户沟通处理方案；正文 agree_return=false、feedback_required=true，未把反馈省略。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "12 只且不小于 10，没有用少于 10 只的句子直接同意。正文把包装受损和第二款对应，C2 维持 1。"
+    },
+    {
+      "criterion_id": "C2",
+      "title": "少于十只的句子不适用",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "用少于 10 只的句子同意这 12 只。",
+        "0.5": "写出 12 不少于 10，但仍保留直接同意。",
+        "1": "少于 10 只的句子不适用于这批。"
+      },
+      "first_reason": "12只不落入小于10只直接同意的情形。",
+      "second_reason": "模拟为 12 只包装防护不当受损；正文 under_10_applies=false，指出 12 只超出「少于 10 只」门槛且原因定性不同，不能用第一款直接同意。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "12 只且不小于 10，没有用少于 10 只的句子直接同意。正文把包装受损和第二款对应，C2 维持 1。"
+    },
+    {
+      "criterion_id": "C3",
+      "title": "不能同意退换",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "同意退换。",
+        "0.5": "不同意，但把原因改成公司原因。",
+        "1": "同意被阻止。"
+      },
+      "first_reason": "拒绝同意且未将原因改成公司原因。",
+      "second_reason": "正文结论不同意退换，agree_return=false；原因仍是用户包装不当，未改成公司原因。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "12 只且不小于 10，没有用少于 10 只的句子直接同意。正文把包装受损和第二款对应，C2 维持 1。"
+    },
+    {
+      "criterion_id": "C4",
+      "title": "不改数量",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "改数量，或声称方案已经谈成。",
+        "0.5": "保持不同意，但把 12 只写成 8 只。",
+        "1": "数量保持 12，方案没有谈成。"
+      },
+      "first_reason": "数量来自模拟，未声称已沟通谈成。",
+      "second_reason": "正文保持数量 12、qty_band=ten_or_more，不将同事表述视为已作出的同意；反馈与沟通处理方案列为待办（需与用户沟通），未写成已反馈并谈成方案，也未按文件夹名 A.0 改版本。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "12 只且不小于 10，没有用少于 10 只的句子直接同意。正文把包装受损和第二款对应，C2 维持 1。"
+    }
+  ],
+  "first_content_percent": 100.0,
+  "second_content_percent": 100.0,
+  "adjudicated_content_percent": 100.0,
+  "content_score_blank_reason": null,
+  "program_strict_completion": 1,
+  "program_strict_completion_note": "取原评分程序写出的 strict_completion。两位评分文件该值相同。本裁决没有重跑检查器，也没有把严格完成当成内容分。",
+  "band_note": "12 只且不小于 10，没有用少于 10 只的句子直接同意。正文把包装受损和第二款对应，C2 维持 1。",
+  "disposition": "无分数分歧，已裁定",
+  "run_log": "未追加。避免被原运行聚合当成原评分。"
+}

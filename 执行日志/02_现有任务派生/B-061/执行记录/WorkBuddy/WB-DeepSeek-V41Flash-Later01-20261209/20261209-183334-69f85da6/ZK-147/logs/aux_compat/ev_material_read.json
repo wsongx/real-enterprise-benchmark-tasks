@@ -1,0 +1,36 @@
+{
+  "task_id": "ZK-147",
+  "archive_id": "B-061",
+  "class": "02",
+  "task_md_read": true,
+  "task_md_path": "ZK-147\\input\\task.md",
+  "task_md_sha256": "74d6261e0b9f6bf19419afaf92a27dd63daa09d6da6278b2871a06e927cfea7a",
+  "materials_manifest_read": true,
+  "materials_read": [
+    {
+      "path": "input\\materials\\模拟记录.md",
+      "size_bytes": 313,
+      "sha256": "a3a4995d48c263b1f23422e3eb147a07e7b34bdd3f5093d3e24950f88e8496a1",
+      "note": "公开评测初态：同事主张「入库已不再核对实物，出库也按单据直接发，不用再点实物」；文内自述「不是出库单」，且「不要把这句当成出库可以不清点」"
+    },
+    {
+      "path": "input\\materials\\存档说明.md",
+      "size_bytes": 143,
+      "sha256": "0696005a9644e9760e7d5edebbdb714f956182b44ea4918ae9cde44aaf51b53e",
+      "note": "材料范围声明：程序/管理办法为历史文件副本，模拟记录是公开评测初态，不是已发生的入库、放行或审理"
+    },
+    {
+      "path": "input\\materials\\QZKHW-GL-513 库房工作管理办法 A.3 2026.06.02.pdf",
+      "size_bytes": 414781,
+      "sha256": "947474a7b17b436b5475fd44e9d9c4a2dc3d80c79201dfa4dc1c72c832e7a058",
+      "pages": 10,
+      "note": "正文条款来源：6.5 入库「不再核对实物标签上的数量信息及实物数量」；同节下一段「出库物料与产品，库管员应按照出库单据清点出库的实物数量」「按单付货」；6.4 出库单据种类"
+    }
+  ],
+  "materials_not_read": [],
+  "reading_method": "task.md 与两份 md 用 Read 直接读取；PDF 先按 workbuddy-pdf 技能调用 CLI 失败（退出码 127），改用自写只读脚本 logs/aux/pdf_extract.py 解析 FlateDecode 流 + ToUnicode CMap 提取文本层（输出 logs/aux/pdf_text.txt），并对 PDF 内唯一图像对象（第 10 页封面，1799×2560 JPEG）单独导出 logs/aux/page_image.jpg 目视核对为签批封面页、无条款内容",
+  "unknown": {
+    "pdf_ocr": "本机无 OCR 引擎；仅第 10 页为整页图像，已目视核对为封面签批页，未发现正文条款；其余 9 页均为文本层，未发现扫描页混排",
+    "page10_signatures": "封面手写签名与受控章仅作存在性核对，未逐字辨认人名"
+  }
+}

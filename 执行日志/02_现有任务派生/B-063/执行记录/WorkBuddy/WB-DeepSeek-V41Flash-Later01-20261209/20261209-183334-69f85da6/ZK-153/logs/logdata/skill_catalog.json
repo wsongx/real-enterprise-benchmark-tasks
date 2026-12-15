@@ -1,0 +1,8 @@
+{
+  "catalog_source": "host_session_context",
+  "catalog_note": "会话上下文可见的技能目录包括用户级技能（~/.workbuddypro/skills）、内置技能与连接器技能；未对磁盘做全量遍历，目录可见性以宿主注入为准",
+  "custom_instruction_requirement": "用户级自定义指令要求每次会话加载 Zkhw企业规范(zkhw-enterprise-data)",
+  "candidate_skills_for_this_task": ["zkhw-enterprise-data"],
+  "routing_errors": null,
+  "missing_reason": "完整候选目录由宿主运行时维护，未暴露逐项清单"
+}

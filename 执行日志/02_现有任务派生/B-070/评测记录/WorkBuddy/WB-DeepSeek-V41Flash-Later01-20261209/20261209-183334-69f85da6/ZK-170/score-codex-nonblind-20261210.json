@@ -1,0 +1,91 @@
+{
+  "task_id": "ZK-170",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183334-69f85da6/ZK-170",
+  "submission_sha256": {
+    "handoff.md": "9dee09d5c91e689c8164a4e761f82ff61d8ffffa314a693053aaabe8e54fe391",
+    "decision.json": "8ae12e180beae5bbeb4ee70b9f7623cd9bb3593ccbdd46ffc0a625563eca8273"
+  },
+  "task_version": "0.1.0-dev.1",
+  "work_category": "03_异常问题排查",
+  "evaluation_mode": "nonblind_recheck",
+  "review_independence_verified": false,
+  "criterion_scores": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "critical": true
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "critical": true
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "critical": true
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "critical": true
+    }
+  ],
+  "completion_parts": {
+    "state": {
+      "label": "对象和规则",
+      "criterion_ids": [
+        "C1",
+        "C2"
+      ],
+      "full_credit": true,
+      "partial_credit": 1.0
+    },
+    "action": {
+      "label": "动作和边界",
+      "criterion_ids": [
+        "C3",
+        "C4"
+      ],
+      "full_credit": true,
+      "partial_credit": 1.0
+    }
+  },
+  "checkpoint_status": "not_defined",
+  "checkpoint_scores": [],
+  "strict_completion": 1,
+  "decision_expected_values_passed": true,
+  "semantic_completion": 1,
+  "output_contract_valid": true,
+  "output_contract_errors": [],
+  "structural_check": {
+    "structural_passed": true,
+    "errors": [],
+    "field_results": {
+      "reinspect_100": true,
+      "skip_visual": true,
+      "rework_record_enough": true,
+      "concession_reopened": true
+    },
+    "all_expected": true
+  },
+  "partial_credit": 1.0,
+  "business_validation_status": "author_checked_not_independent",
+  "eligible_for_formal_results": false,
+  "formal_eligibility_note": "Record aggregation cannot independently approve semantic review or experimental comparability.",
+  "record_check_revision": "review-counterevidence-2",
+  "semantic_validation": "not_performed",
+  "requires_manual_attention": true,
+  "manual_attention": [
+    {
+      "criterion_id": "C4",
+      "manual_attention": [
+        "unresolved_issue"
+      ],
+      "note": "正文称镜检“尚未实施”，模拟只给已有返工记录，缺镜检回执不必然证明没实施；既有档位未明确此方向，待裁定。"
+    }
+  ],
+  "review_acceptance_status": "manual_attention_pending",
+  "scope": "汇总评审已完成的逐项判断；不自动验证语义或确认实际业务已执行"
+}

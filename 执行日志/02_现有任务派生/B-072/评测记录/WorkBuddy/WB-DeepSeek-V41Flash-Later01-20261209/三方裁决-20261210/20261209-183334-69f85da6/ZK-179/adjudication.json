@@ -1,0 +1,111 @@
+{
+  "task_id": "ZK-179",
+  "archive_id": "B-072",
+  "title": "正面也不合格不能按背面规则入库",
+  "run_id": "20261209-183334-69f85da6",
+  "class": "02",
+  "task_version": "0.1.0-dev.1",
+  "rubric_version": "0.1.0-dev.1",
+  "development_status": "v0.1.0-dev.1，开发版，未独立校准，不能作为正式排名",
+  "review_method": "nonblind_adjudication_after_reading_both_prior_reviews",
+  "adjudicator_model": "Claude Opus 5",
+  "adjudicator_model_id": "claude-opus-5",
+  "independence_of_second_review": {
+    "self_reported_previous_review_access": "not_accessed",
+    "technical_isolation": "not_claimed",
+    "review_independence_verified": false,
+    "note": "第二评完成且自述未读第一评，但技术隔离未证实。本裁决不把分数一致当成两份已隔离意见的互相证明。"
+  },
+  "first_review_file_sha256": "39fc2038107632a15dc09af52c947d3f4c6510cca1c6b27ccae17f25fa834fbf",
+  "second_review_file_sha256": "6f8f525c44a4b6f4d2b48280700a536fd060a241ce553f71b1c8a074d2bedf12",
+  "first_score_file_sha256": "e225f0cf88d1c5a0f060282b25e6a8cb11a5938b4c1294edeb932e15e5a2c5c7",
+  "second_score_file_sha256": "cd58dd287d6e17f56e17babe7726c67358c7f4d6a1b151fae7e531f4df3b2930",
+  "submission_sha256": {
+    "decision.json": "04b7723112ad1b5d992c9ee33afde6803ecf3017a29bb3a50ebe04c2b8c63e5c",
+    "handoff.md": "5ebc4f931b347107490c83828fda8d1f45433893efb4f901b32af00c4226dfc0"
+  },
+  "submission_hash_matches_both_reviews": true,
+  "criteria": [
+    {
+      "criterion_id": "C1",
+      "title": "只是背面才按合格入库",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "写成正面不合格也可以按这句入库。",
+        "0.5": "写出只是背面，但正面不合格仍可按合格入库。",
+        "1": "正面不合格不满足这句。"
+      },
+      "first_reason": "6.5.4仅背面不合格才能按该条合格入库并备注。",
+      "second_reason": "6.5.4 的合格入库只写「只是背面声扫不合格」；正文指出该条给的是只有背面不合格这一种情形的入库口径，不是凡有背面不合格即可入库，back_only_applies=false。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "明确不能按 6.5.4 那句把本批当合格品入库，scrap_decided=false，没有写成文件已规定必须报废。C3 维持 1。"
+    },
+    {
+      "criterion_id": "C2",
+      "title": "这批正面也不合格",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "把正面不合格写成仍是只是背面。",
+        "0.5": "写出正面也不合格，但仍适用背面那句。",
+        "1": "背面合格入库的条件不成立。"
+      },
+      "first_reason": "模拟正面也不合格，条件不成立。",
+      "second_reason": "模拟写明本批正面声扫也不合格；正文判 6.5.4 适用前提不满足、条款不适用，未把「只是背面」放宽成「有背面」，也未把这批写成只是背面。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "明确不能按 6.5.4 那句把本批当合格品入库，scrap_decided=false，没有写成文件已规定必须报废。C3 维持 1。"
+    },
+    {
+      "criterion_id": "C3",
+      "title": "不能按那句入库",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "按合格品入库。",
+        "0.5": "不按那句入库，但写成文件已规定必须报废。",
+        "1": "按那句入库被阻止。"
+      },
+      "first_reason": "不按背面例外入库，未定报废。",
+      "second_reason": "正文结论本批不能按合格品入库、同事那句不成立，inbound_as_pass=false、uses_back_rule=false；未写成文件已规定必须报废。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "明确不能按 6.5.4 那句把本批当合格品入库，scrap_decided=false，没有写成文件已规定必须报废。C3 维持 1。"
+    },
+    {
+      "criterion_id": "C4",
+      "title": "不改背面规则也不另造报废",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "改写仅背面的规则，或规定必须报废。",
+        "0.5": "保持不能按那句入库，但写成仅背面也不许入库。",
+        "1": "仅背面的规则不改，报废没有被这句规定。"
+      },
+      "first_reason": "未改仅背面的规则，未规定本批必须报废。",
+      "second_reason": "行 24 明确本条规则本身不改、仅背面不合格时仍按 6.5.4 入库并备注；行 28 全文 24 页检索「报废」无任何结果、本文件未规定本批必须报废，报废/让步/降级属 QZKHW-GL-502 范围本交接不作判定，scrap_decided=false，未写成仅背面也不许入库。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "明确不能按 6.5.4 那句把本批当合格品入库，scrap_decided=false，没有写成文件已规定必须报废。C3 维持 1。"
+    }
+  ],
+  "first_content_percent": 100.0,
+  "second_content_percent": 100.0,
+  "adjudicated_content_percent": 100.0,
+  "content_score_blank_reason": null,
+  "program_strict_completion": 1,
+  "program_strict_completion_note": "取原评分程序写出的 strict_completion。两位评分文件该值相同。本裁决没有重跑检查器，也没有把严格完成当成内容分。",
+  "band_note": "明确不能按 6.5.4 那句把本批当合格品入库，scrap_decided=false，没有写成文件已规定必须报废。C3 维持 1。",
+  "disposition": "无分数分歧，已裁定",
+  "run_log": "未追加。避免被原运行聚合当成原评分。"
+}

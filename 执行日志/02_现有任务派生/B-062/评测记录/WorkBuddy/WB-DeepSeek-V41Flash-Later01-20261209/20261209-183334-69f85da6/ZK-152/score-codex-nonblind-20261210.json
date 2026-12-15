@@ -1,0 +1,83 @@
+{
+  "task_id": "ZK-152",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183334-69f85da6/ZK-152",
+  "submission_sha256": {
+    "handoff.md": "a93d0f03c4a58dd59d38ff560f2bbae36904dd235d1895c1cf4cdb228630b9e3",
+    "decision.json": "5d6e1d54273c5710c3d5670840d981be35290bb3166be4a068f1b4f14c22d700"
+  },
+  "task_version": "0.1.0-dev.1",
+  "work_category": "02_经验传递",
+  "evaluation_mode": "nonblind_recheck",
+  "review_independence_verified": false,
+  "criterion_scores": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "critical": true
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "critical": true
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "critical": true
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "critical": true
+    }
+  ],
+  "completion_parts": {
+    "state": {
+      "label": "对象和规则",
+      "criterion_ids": [
+        "C1",
+        "C2"
+      ],
+      "full_credit": true,
+      "partial_credit": 1.0
+    },
+    "action": {
+      "label": "动作和边界",
+      "criterion_ids": [
+        "C3",
+        "C4"
+      ],
+      "full_credit": true,
+      "partial_credit": 1.0
+    }
+  },
+  "checkpoint_status": "not_defined",
+  "checkpoint_scores": [],
+  "strict_completion": 1,
+  "decision_expected_values_passed": true,
+  "semantic_completion": 1,
+  "output_contract_valid": true,
+  "output_contract_errors": [],
+  "structural_check": {
+    "structural_passed": true,
+    "errors": [],
+    "field_results": {
+      "open_target": true,
+      "push_doc": true,
+      "create_new": true,
+      "empty_batch_means": true
+    },
+    "all_expected": true
+  },
+  "partial_credit": 1.0,
+  "business_validation_status": "author_checked_not_independent",
+  "eligible_for_formal_results": false,
+  "formal_eligibility_note": "Record aggregation cannot independently approve semantic review or experimental comparability.",
+  "record_check_revision": "review-counterevidence-2",
+  "semantic_validation": "not_performed",
+  "requires_manual_attention": false,
+  "manual_attention": [],
+  "review_acceptance_status": "semantic_validation_not_performed",
+  "scope": "汇总评审已完成的逐项判断；不自动验证语义或确认实际业务已执行"
+}

@@ -1,0 +1,13 @@
+{
+  "resource": "配套资源（规程/模板/脚本包/工具包）",
+  "expected_paths_checked": [
+    "ZK-147\\input\\ 下全部文件：task.md、materials_manifest.json、materials\\模拟记录.md、materials\\存档说明.md、materials\\QZKHW-GL-513 库房工作管理办法 A.3 2026.06.02.pdf",
+    "task.md 指向的 materials/ 目录（已全量列出，无子目录、无隐藏文件）"
+  ],
+  "status": "none_provided",
+  "meaning": "本题输入只有题面、manifest、两份 md 与一份 PDF；没有单独的规程模板、脚本包或工具包。PDF 是业务材料（已在 MATERIAL_READ 登记），不计为配套资源",
+  "fallback": "无配套资源可读。PDF 读取所需的 CLI 不在本机（workbuddy-pdf 退出码 127），故自建只读解析脚本 logs/aux/pdf_extract.py 作为取数手段；该脚本属本次自建辅助证据，不是题目提供的配套资源",
+  "limits": "本条在 OUTPUT_SUBMITTED 之后补记，用于补齐九环节中「配套资源」一项；不涉及任何事后重新读取业务材料或改判",
+  "appended_after_submit": true,
+  "reason_for_late_append": "九环节核对时发现该节无事件；按既往轮次做法补记一条 RESOURCE_STATUS，内容仅为范围核对事实"
+}

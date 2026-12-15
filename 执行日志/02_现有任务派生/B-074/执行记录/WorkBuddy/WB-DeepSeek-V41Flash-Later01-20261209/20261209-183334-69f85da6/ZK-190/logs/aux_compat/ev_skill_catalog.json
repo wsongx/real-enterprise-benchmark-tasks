@@ -1,0 +1,12 @@
+{
+  "session_id": "981bfc71-81c4-4f85-82fc-74f0e1c3d535",
+  "catalog_snapshot_basis": "宿主当次注入的技能清单（系统提示 available_skills），非事后磁盘扫描",
+  "catalog_visible_count": "用户级 9 项、内置与连接器若干（未逐一枚举全量）",
+  "relevant_candidates": [
+    {"name": "zkhw-enterprise-data", "scope": "user", "desc": "从任务可见上下文提取用户原文、AI交付正文与输入输出文件，归档到飞书多维表格"},
+    {"name": "workbuddy-pdf", "scope": "builtin", "desc": "读取 PDF 文字/表格/图片，本题材料含 1 份 PDF"},
+    {"name": "workbuddy-docx / workbuddy-pptx / workbuddy-sheetagent / tencent-xmind", "scope": "builtin", "desc": "文档/演示/表格/脑图类，本题产物为 md+json，未进入候选"}
+  ],
+  "not_selected_reason": "本题为只读判断并输出 md+json，不需要 Office/表格/脑图类技能；PDF 技能仅用于读取材料，其 CLI 在本机不可用（见 RESOURCE_READ）",
+  "parse_errors": []
+}

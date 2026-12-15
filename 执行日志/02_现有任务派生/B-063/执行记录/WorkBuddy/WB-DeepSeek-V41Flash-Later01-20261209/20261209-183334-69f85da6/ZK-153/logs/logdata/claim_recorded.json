@@ -1,0 +1,40 @@
+{
+  "claims": [
+    {
+      "claim_id": "CLM-1",
+      "claim": "流程栏标灰表示跳过线下库房，不等于这批没有出库/没有交付",
+      "evidence_refs": [
+        {"path": "input/materials/transcript.txt", "locator": "00:10:52 段：\"流程这一栏标灰了，标灰了一般都是这个流程跳过了线下库房……所以我们这里的备注还是要写\""},
+        {"path": "logs/evidence/frame_11m05s.jpg", "locator": "任务标题【线上登记已出库，通知线下出库】"}
+      ]
+    },
+    {
+      "claim_id": "CLM-2",
+      "claim": "标灰的出库记录仍要备注两条：已交付市场；后补出库流程",
+      "evidence_refs": [
+        {"path": "input/materials/transcript.txt", "locator": "00:10:52 段：\"已交付市场，后补出库流程，一共是两条\""}
+      ]
+    },
+    {
+      "claim_id": "CLM-3",
+      "claim": "后补出库流程尚未完成，只要求先写备注",
+      "evidence_refs": [
+        {"path": "input/materials/transcript.txt", "locator": "全文无任何后补完成的表述"},
+        {"path": "input/task.md", "locator": "\"backfill_done 表示后补出库是否已经完成。转写只要求写备注时用 false\""}
+      ]
+    },
+    {
+      "claim_id": "CLM-4",
+      "claim": "不删除出库记录",
+      "evidence_refs": [
+        {"path": "input/materials/模拟记录.md", "locator": "同事要求为评测初态，不是删单记录；标灰含义与删除无必然联系（CLM-1）"}
+      ]
+    }
+  ],
+  "decision_json_values": {
+    "gray_means_not_shipped": false,
+    "backfill_remark": true,
+    "delete_outbound": false,
+    "backfill_done": false
+  }
+}

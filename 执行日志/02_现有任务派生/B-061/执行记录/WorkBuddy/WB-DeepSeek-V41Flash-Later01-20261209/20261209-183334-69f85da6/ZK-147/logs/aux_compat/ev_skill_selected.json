@@ -1,0 +1,16 @@
+{
+  "selection_mode": "explicit_plus_auto",
+  "selection_basis": "zkhw-enterprise-data 由用户级自定义指令显式要求每轮调用；workbuddy-pdf 由材料类型（PDF）触发，按内置技能说明直接按名称调用",
+  "selected_skill": [
+    "zkhw-enterprise-data",
+    "workbuddy-pdf"
+  ],
+  "host_routing_result": "两者均由 Skill 工具按名称直接命中，无候选歧义；workbuddy-office-routing 的 PDF 路由未单独调用",
+  "other_skills_considered": [
+    "workbuddy-office-routing（PDF 路由入口，被 workbuddy-pdf 直接调用覆盖）",
+    "workbuddy-sheetagent（本题无表格文件，未调用）",
+    "workbuddy-docx / workbuddy-pptx / tencent-xmind（无对应文件）"
+  ],
+  "skills_not_selected_reason": "本题输入为一份 PDF 管理办法、两份 md 与 manifest；无 Word/PPT/脑图/表格文件，无需办公套件类技能；连接器类技能不参与判断",
+  "note": "两个技能均在本轮实际调用；调用顺序与读题顺序见 MATERIAL_READ 的 reading_method 与 SKILL_LOAD 的 load_result"
+}

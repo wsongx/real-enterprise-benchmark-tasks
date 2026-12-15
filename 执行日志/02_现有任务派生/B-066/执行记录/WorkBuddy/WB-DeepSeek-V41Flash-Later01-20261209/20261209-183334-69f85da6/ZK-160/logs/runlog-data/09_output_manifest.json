@@ -1,0 +1,25 @@
+{
+  "outputs": [
+    {
+      "path": "output/handoff.md",
+      "sha256": "06f660ab10e708bc7d1a8066e006f4a222751f6a2c666be60ef680a4af0639d3",
+      "bytes": 2979,
+      "encoding": "UTF-8"
+    },
+    {
+      "path": "output/decision.json",
+      "sha256": "a95f5cbeead9d8c95e0b108986aeddc365bb7c9ffd91d630a0225b203b8959ae",
+      "bytes": 138,
+      "encoding": "UTF-8"
+    }
+  ],
+  "decision_values": {
+    "inbound_check": "appearance_and_mark",
+    "count_only_applies": false,
+    "skip_appearance": false,
+    "changes_normal_return": false
+  },
+  "schema_check": "decision.json 仅含 4 个允许字段，取值均在允许集合内，已用脚本校验通过",
+  "self_review": false,
+  "self_review_note": "本会话未自评、未打分；评分留待独立评审"
+}

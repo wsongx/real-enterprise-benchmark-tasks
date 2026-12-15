@@ -1,0 +1,24 @@
+{
+  "selected": [
+    {
+      "skill": "zkhw-enterprise-data",
+      "explicit": true,
+      "basis": "用户自定义指令：每次会话调用 Zkhw 企业规范",
+      "route": "user_instruction"
+    },
+    {
+      "skill": "workbuddy-pdf",
+      "explicit": false,
+      "basis": "本题需读取 PDF 程序文件，按 PDF 只读路径直接加载",
+      "route": "agent_autonomous"
+    }
+  ],
+  "not_selected": [
+    {
+      "skill": "workbuddy-office-routing",
+      "reason": "本题只需读取 PDF，未涉及 Word/PPT/表格编辑，未再经路由入口"
+    }
+  ],
+  "routing_result": "自主命中 + 一条用户指令强制",
+  "note": "未安装、未修改任何技能"
+}

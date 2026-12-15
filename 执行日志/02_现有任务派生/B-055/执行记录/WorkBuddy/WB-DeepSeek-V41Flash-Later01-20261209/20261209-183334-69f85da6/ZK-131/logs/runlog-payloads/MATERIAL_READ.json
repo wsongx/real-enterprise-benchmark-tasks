@@ -1,0 +1,17 @@
+{
+  "reads": [
+    {"path": "input\\task.md", "size_bytes": 1081, "sha256": "fe4f222f8d8a021bf658e642858abb7f4f73b624b99dd6f941ea8a1ea4914241", "result": "success", "role": "本题题面"},
+    {"path": "input\\materials_manifest.json", "size_bytes": 810, "sha256": "70245ab84de85b15ee1739e5d9a5f864a62c2cbea66a380b1a5c6882205c36d1", "result": "success", "role": "材料清单，哈希与实读一致"},
+    {"path": "input\\materials\\模拟记录.md", "size_bytes": 356, "sha256": "76e6d8aef07f6f3e97dff4002c916aecb38d04825d881bac3e5159bcff079e09", "result": "success", "role": "公开评测初态，同事要求原文"},
+    {"path": "input\\materials\\存档说明.md", "size_bytes": 188, "sha256": "e235b54f932b60a87ffb4c18d6001ab297b2505a21aad9e448b2394f3d56521d", "result": "success", "role": "材料范围说明"},
+    {"path": "input\\materials\\FSD部件-产品过程CCSC特性管理清单.xlsx", "size_bytes": 37093, "sha256": "55b68fdda6e923d356801e65e2c3d99d004b80938968603b8252e9d9ee2cae4c", "result": "success", "role": "历史工作簿副本，经 sheet-agent 只读读取"}
+  ],
+  "manifest_hash_match": true,
+  "scope_note": "只读本题 input；未读取 evaluator、rubric、参考答案、构造样例或其他题成果",
+  "business_findings": [
+    "第 8 行降温斜率自身规格为 -4 至 -1 摄氏度/秒，名义值单元格 G8 是公式 =H13",
+    "第 13 行水嘴内径自身规格为 16 mm、下限 15.7 mm、上限 16.3 mm，自洽",
+    "15.7 仅出现于 G8（公式显示值）与 H13（第 13 行下限，单位 mm），不存在回流焊行自己的 15.7",
+    "符合性区 AE-AX 全空，材料内无任何现场测量记录"
+  ]
+}

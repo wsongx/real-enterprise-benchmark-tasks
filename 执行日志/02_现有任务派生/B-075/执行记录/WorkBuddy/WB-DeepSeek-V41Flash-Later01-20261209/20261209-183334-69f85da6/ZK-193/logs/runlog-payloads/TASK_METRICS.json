@@ -1,0 +1,54 @@
+{
+  "execution": {
+    "elapsed_seconds": {
+      "value": 57.6156144,
+      "source": {
+        "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183334-69f85da6\\run.log",
+        "locator": "seq 6365 TASK_START 至 seq 6749 OUTPUT_SUBMITTED 的 monotonic_ns 差"
+      },
+      "scope": "task_execution",
+      "missing_reason": null
+    },
+    "input_tokens": {
+      "value": 1626193,
+      "source": {
+        "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183334-69f85da6\\ZK-193\\logs\\usage-snapshot-prefinal\\usage_summary.json",
+        "locator": "input_tokens；26 次已记录调用；aggregation_valid_for_recorded_calls=true"
+      },
+      "scope": "dedicated_task_session_recorded_including_setup_logs_final_reply",
+      "missing_reason": null
+    },
+    "output_tokens": {
+      "value": 11983,
+      "source": {
+        "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183334-69f85da6\\ZK-193\\logs\\usage-snapshot-prefinal\\usage_summary.json",
+        "locator": "output_tokens；同一快照"
+      },
+      "scope": "dedicated_task_session_recorded_including_setup_logs_final_reply",
+      "missing_reason": null
+    }
+  },
+  "evaluation": {
+    "elapsed_seconds": {
+      "value": null,
+      "source": null,
+      "scope": "task_evaluation",
+      "missing_reason": "本会话为执行会话，未进行评审"
+    },
+    "input_tokens": {
+      "value": null,
+      "source": null,
+      "scope": "task_evaluation",
+      "missing_reason": "评审尚未开始"
+    },
+    "output_tokens": {
+      "value": null,
+      "source": null,
+      "scope": "task_evaluation",
+      "missing_reason": "评审尚未开始"
+    }
+  },
+  "measurement_note": "Token 取自提交前的原生会话快照，范围为本题专用会话的已记录调用，包含准备监控、启动绑定、写日志与最终回复，不是已剥离采集开销的纯业务 Token；监控自动停止后会另写 NATIVE_USAGE_SUMMARY，二者不叠加。elapsed_seconds 仅由外部标记（首次读题前 start 与冻结提交 submit）界定，不含监控准备阶段；监控进程自身的运行时长另见 MONITOR_START/MONITOR_END。",
+  "checkpoint_status": "not_defined",
+  "checkpoint_scores": []
+}

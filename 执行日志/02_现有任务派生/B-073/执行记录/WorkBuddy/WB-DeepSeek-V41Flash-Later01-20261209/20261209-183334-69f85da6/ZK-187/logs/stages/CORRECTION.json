@@ -1,0 +1,34 @@
+{
+ "corrected_event": "TASK_METRICS",
+ "corrected_seq": 6168,
+ "reason": "seq 6168 的 execution.input_tokens / output_tokens 取自提交后、最终回复前的 usage 预快照（logs/usage-snapshot-prefinal），并非监控定稿值。监控按 --stop-after-response 自动停止后生成的 monitor_summary.json 为定稿记录，调用数与 Token 均高于预快照。",
+ "corrections": [
+  {"field": "execution.input_tokens.value", "from": 3968229, "to": 5910563},
+  {"field": "execution.output_tokens.value", "from": 25481, "to": 32364},
+  {"field": "execution.input_tokens.source", "to": {"path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183334-69f85da6\\ZK-187\\logs\\native-execution\\monitor_summary.json", "locator": "input_tokens / all_session_usage.input_tokens，unique_recorded_usage_calls=64"}},
+  {"field": "execution.output_tokens.source", "to": {"path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183334-69f85da6\\ZK-187\\logs\\native-execution\\monitor_summary.json", "locator": "output_tokens / all_session_usage.output_tokens"}}
+ ],
+ "unchanged": {
+  "execution.elapsed_seconds.value": 114.6577746,
+  "elapsed_basis": "TASK_START seq 5409 → OUTPUT_SUBMITTED seq 6014，外部标记间真实边界，不随回复追加而改变"
+ },
+ "final_usage": {
+  "input_tokens": 5910563,
+  "output_tokens": 32364,
+  "unique_recorded_usage_calls": 64,
+  "models_reported_by_usage_calls": {"deepseek-v4.1-flash": 64},
+  "scope": "dedicated_task_session_recorded_including_setup_logs_final_reply",
+  "aggregation_valid_for_recorded_calls": true,
+  "coverage": "recorded_completions_only_not_billing_verified",
+  "session_completion_verified": false
+ },
+ "evidence_ref": {
+  "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183334-69f85da6\\ZK-187\\logs\\native-execution\\monitor_summary.json",
+  "native_snapshot_sha256": "3b083b7b978204d2631dce8ad19bcf3c2f9cb78bb5d37d69374f70764dec1540"
+ },
+ "preserved_prior_snapshot": {
+  "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183334-69f85da6\\ZK-187\\logs\\usage-snapshot-prefinal\\usage_summary.json",
+  "note": "预快照文件保留未改，仅本事件说明其已被定稿值取代"
+ },
+ "scope_note": "定稿 Token 仍包含领取 prepare、监控启动、日志写入、PDF 解析脚本调试与最终回复，不是已剥离采集开销的纯业务 Token。"
+}

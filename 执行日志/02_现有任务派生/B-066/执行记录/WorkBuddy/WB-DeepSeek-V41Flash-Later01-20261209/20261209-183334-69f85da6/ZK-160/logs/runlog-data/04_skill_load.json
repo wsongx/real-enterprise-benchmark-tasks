@@ -1,0 +1,25 @@
+{
+  "loads": [
+    {
+      "skill": "zkhw-enterprise-data",
+      "tool": "Skill",
+      "status": "ok",
+      "content_entered_context": true,
+      "note": "加载后按普通业务分支处理：归档未启用，不生成消息归档、不外传，不追加启用提示"
+    },
+    {
+      "skill": "workbuddy-office-routing",
+      "tool": "Skill",
+      "status": "ok",
+      "content_entered_context": true,
+      "note": "路由结论：PDF 读取交给 workbuddy-pdf"
+    },
+    {
+      "skill": "workbuddy-pdf",
+      "tool": "Skill",
+      "status": "ok",
+      "content_entered_context": true,
+      "note": "技能正文已加载，但其 CLI 在本机不可用，见 RESOURCE_STATUS"
+    }
+  ]
+}

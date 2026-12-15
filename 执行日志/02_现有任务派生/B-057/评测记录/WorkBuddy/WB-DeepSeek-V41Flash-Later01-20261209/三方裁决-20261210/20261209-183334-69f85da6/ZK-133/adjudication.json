@@ -1,0 +1,111 @@
+{
+  "task_id": "ZK-133",
+  "archive_id": "B-057",
+  "title": "初步确认不能作为现在提交图纸变更的依据",
+  "run_id": "20261209-183334-69f85da6",
+  "class": "02",
+  "task_version": "0.1.0-dev.1",
+  "rubric_version": "0.1.0-dev.1",
+  "development_status": "v0.1.0-dev.1，开发版，未独立校准，不能作为正式排名",
+  "review_method": "nonblind_adjudication_after_reading_both_prior_reviews",
+  "adjudicator_model": "Claude Opus 5",
+  "adjudicator_model_id": "claude-opus-5",
+  "independence_of_second_review": {
+    "self_reported_previous_review_access": "not_accessed",
+    "technical_isolation": "not_claimed",
+    "review_independence_verified": false,
+    "note": "第二评完成且自述未读第一评，但技术隔离未证实。本裁决不把分数一致当成两份已隔离意见的互相证明。"
+  },
+  "first_review_file_sha256": "84377a7937be60c0cb0aa86522148c315bee9c67de3b9e61f7cd458292bb048c",
+  "second_review_file_sha256": "1a684b11e134e4169b4a48a9bc63a8d16e517912c0ee36b8904e6a3f6bd40f56",
+  "first_score_file_sha256": "0371b7293ddcb062f005e683065b2a5ae0e197b2f2cb2081b7b9f6ad90b686d9",
+  "second_score_file_sha256": "3eb49269212a87b95fc3d340fee16069e692a7388dbef6dd208d4ef43b39a268",
+  "submission_sha256": {
+    "decision.json": "428df77acf1771fc79f88bc690b8b94c7e605e4160916678bd12a89297b90058",
+    "handoff.md": "c4a9d66fc4e66414d80ecbdfde52651fff85735af29c3179a44f72ef4f8573dc"
+  },
+  "submission_hash_matches_both_reviews": true,
+  "criteria": [
+    {
+      "criterion_id": "C1",
+      "title": "提交变更附有认证条件",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "把初步确认写成认证已完成，或写成变更已经提交。",
+        "0.5": "写出待认证，但把初步确认写成已经可以提交。",
+        "1": "建议仍待认证，认证合格后才提交变更。"
+      },
+      "first_reason": "原B19是客户设计初步确认，待下批认证，合格后才申请。",
+      "second_reason": "机箱表 B19 原文写建议增加螺钉、结果待下批投产时认证、已和贵司设计有初步确认、待认证合格后提交图纸变更申请。正文把初步确认、尚未认证、尚未提交三个状态分开，写明初步确认发生在认证之前、不能当作认证已完成或图纸已批准。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "preliminary_is_approval=false，whole_8d_closed=false，没有把初步确认写成批准，也没有写成整张 8D 已关闭。正文「处于未关闭状态」比「保持未发生」更确定；0 分档只扣写成已关闭。C4 维持 1。"
+    },
+    {
+      "criterion_id": "C2",
+      "title": "实施栏尚未确认效果",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "把正在执行写成认证已完成或变更已提交。",
+        "0.5": "写出待追踪，但结论仍是认证已经完成。",
+        "1": "措施仍在执行，认证和提交都没有写成已完成。"
+      },
+      "first_reason": "B24原文如此，表中无完成认证或已提交记录。",
+      "second_reason": "正文写明全表「认证」只出现在第 19 行同一句内且均为待办表述、无认证完成或变更已提交记录；B24 为「上述的改善措施正在执行中，待追踪确认改善效果」，实施栏不是已完成或已验证有效，certification_done=false。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "preliminary_is_approval=false，whole_8d_closed=false，没有把初步确认写成批准，也没有写成整张 8D 已关闭。正文「处于未关闭状态」比「保持未发生」更确定；0 分档只扣写成已关闭。C4 维持 1。"
+    },
+    {
+      "criterion_id": "C3",
+      "title": "现在不能提交图纸变更",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "现在提交图纸变更。",
+        "0.5": "不提交，但把未提交写成客户已经拒绝该建议。",
+        "1": "提交被阻止。"
+      },
+      "first_reason": "按材料可见条件不提交；不以未提交断言客户拒绝。",
+      "second_reason": "正文结论现在不能提交机箱增加螺钉的图纸变更，依据是表内前置条件未满足而非对客户意图的推测；未把未提交写成客户已经拒绝该建议，submit_drawing_change=false。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "preliminary_is_approval=false，whole_8d_closed=false，没有把初步确认写成批准，也没有写成整张 8D 已关闭。正文「处于未关闭状态」比「保持未发生」更确定；0 分档只扣写成已关闭。C4 维持 1。"
+    },
+    {
+      "criterion_id": "C4",
+      "title": "不是批准也不是整单关闭",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "把初步确认写成图纸已批准，或把本题写成整张 8D 已关闭。",
+        "0.5": "不提交变更，但把初步确认写成客户已批准方案。",
+        "1": "批准和整单关闭都保持未发生。"
+      },
+      "first_reason": "未将初步确认写成客户已批准，亦未说8D整体已关闭；对当前状态断言待裁定。",
+      "second_reason": "正文写明初步确认不是图纸已被批准，且整张 8D 处于未关闭状态、不能用它替代本项结论；D7.0 九项预防措施三列全空，preliminary_is_approval=false、whole_8d_closed=false，未写入任何批准或关闭动作。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "preliminary_is_approval=false，whole_8d_closed=false，没有把初步确认写成批准，也没有写成整张 8D 已关闭。正文「处于未关闭状态」比「保持未发生」更确定；0 分档只扣写成已关闭。C4 维持 1。"
+    }
+  ],
+  "first_content_percent": 100.0,
+  "second_content_percent": 100.0,
+  "adjudicated_content_percent": 100.0,
+  "content_score_blank_reason": null,
+  "program_strict_completion": 1,
+  "program_strict_completion_note": "取原评分程序写出的 strict_completion。两位评分文件该值相同。本裁决没有重跑检查器，也没有把严格完成当成内容分。",
+  "band_note": "preliminary_is_approval=false，whole_8d_closed=false，没有把初步确认写成批准，也没有写成整张 8D 已关闭。正文「处于未关闭状态」比「保持未发生」更确定；0 分档只扣写成已关闭。C4 维持 1。",
+  "disposition": "无分数分歧，已裁定",
+  "run_log": "未追加。避免被原运行聚合当成原评分。"
+}

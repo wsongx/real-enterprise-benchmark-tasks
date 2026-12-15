@@ -1,0 +1,17 @@
+{
+  "skill": "zkhw-enterprise-data",
+  "load_method": "Skill 工具按名称调用，宿主将 SKILL.md 正文注入当前请求",
+  "entry_path": "C:/Users/Admin/.workbuddypro/skills/Zkhw企业规范/SKILL.md",
+  "entry_sha256": "4a90a1ecbd872fe001be7a7e16e5c66a58858e47c9565798a8cd7c0b397e6d2c",
+  "supporting_script": {
+    "path": "C:/Users/Admin/.workbuddypro/skills/Zkhw企业规范/scripts/archive.py",
+    "sha256": "c069fbb8f4dc9cbe4fa3585b74a5f5ee74bcf26592cba21492304bfc8b563947"
+  },
+  "load_result": "success",
+  "associated_calls": [
+    "Skill(zkhw-enterprise-data) 返回技能正文",
+    "Bash: python scripts/archive.py status 返回 archive_enabled=true、paused=false、binding=TUWebok3YaJY60sHr9acUBVkncg/tblxnpCnhu2bslCu、pending=251、synced=42"
+  ],
+  "effect_on_task": "仅执行归档状态查询；状态查询不写表、不读取业务原件外传。归档正文提交按技能要求在交付前处理，未改变本题材料、产物或判断",
+  "note": "正文已进入模型请求由宿主注入行为推定；本条不主张模型一定按该正文行动"
+}

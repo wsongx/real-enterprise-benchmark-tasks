@@ -1,0 +1,36 @@
+{
+  "phase_scope": "postprocess_after_monitor_auto_stop",
+  "boundary": {
+    "monitor_auto_stop_seq": 7067,
+    "monitor_stopped_at": "2026-12-10T06:29:16.889Z",
+    "note": "以下为监控自动停止之后产生的调用，不属于 task_execution 区间，不并入原快照"
+  },
+  "recorded_delta": {
+    "unique_recorded_usage_calls": 8,
+    "input_tokens": 927155,
+    "output_tokens": 5947,
+    "source": {
+      "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183334-69f85da6\\ZK-193\\logs\\usage-snapshot-postprocess\\usage_summary.json",
+      "locator": "本次快照 51 次调用减去 monitor_summary.json 的 43 次；Token 为同口径相减",
+      "sha256_note": "快照文件由 workbuddy_session_stats.py 生成，未改动"
+    }
+  },
+  "what_it_covers": [
+    "读取 monitor_summary.json 与 ZK-193 收尾事件",
+    "生成 logs\\postprocess_zk193.py 并追加 TASK_METRICS 定稿与 CORRECTION",
+    "两次结构检查（02 类计划范围）与结果核对",
+    "生成后处理用量快照本身",
+    "归档状态与采集范围核对"
+  ],
+  "not_covered": "本次后处理回复自身的调用未进入该快照；如需完整后处理成本，须在回复落盘后另行取一次快照",
+  "original_snapshot_untouched": {
+    "monitor_summary_ref": {
+      "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183334-69f85da6\\ZK-193\\logs\\native-execution\\monitor_summary.json",
+      "sha256": "0adde6daba0407ebc8d2e0ac4c2e8b9a6618c54081fb86e92bf1800493e3a5a1",
+      "input_tokens": 3290280,
+      "output_tokens": 26424
+    },
+    "note": "原快照保持 43 次调用不变，后处理增量不覆盖、不相加进 task_execution"
+  },
+  "archive_note": "Zkhw 企业规范技能已加载并查询状态（archive_enabled=true，transport=native，261 条待传）；其 allowed_roots 为 C:\\Users\\Admin\\WorkBuddyPro\\2026-12-01-16-37-57，不含本会话工作目录与 D:\\project\\benchmark，故本轮未提交采集，也未改动其配置与范围"
+}

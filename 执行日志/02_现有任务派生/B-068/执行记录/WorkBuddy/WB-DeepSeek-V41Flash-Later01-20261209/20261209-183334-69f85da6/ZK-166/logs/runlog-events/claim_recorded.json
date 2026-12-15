@@ -1,0 +1,28 @@
+{
+ "claim": "本批已转入生产阶段且封装方案已定型，按 Q/ZKHW-QP-014 B.1 第 4.4.4 条 b) 由计划直接向供方下发封装形式作业要求及键合图，不退回科研封装评审，不新增评审前置。",
+ "basis": [
+  {
+   "source": "QZKHW-QP-014 B.1 第 4.4.4 条 b)",
+   "locator": "文件第 5 页（印刷页 3/10）",
+   "supports": "生产阶段按定型封装方案由计划直接下发；科研阶段评审与下发主体不同"
+  },
+  {
+   "source": "QZKHW-QP-014 B.1 第 6 章质量记录",
+   "locator": "文件第 8 页（印刷页 6/10）",
+   "supports": "《封装评审记录表》QR-P-011-020 为科研阶段评审记录"
+  },
+  {
+   "source": "模拟记录.md",
+   "locator": "全文",
+   "supports": "已转入生产阶段、方案已定型"
+  }
+ ],
+ "decision": {
+  "send_back": false,
+  "issue_by_plan": true,
+  "stage": "production",
+  "new_review_required": false
+ },
+ "boundary_kept": "不改未评审科研品规则：仍处科研阶段且方案未评审通过的批次继续先评审后下发",
+ "uncertainty": "附录 1／2 流程图为图像未核对；若流程图另有与 4.4.4 b) 冲突的规定，本条判定需以原页图像复核"
+}

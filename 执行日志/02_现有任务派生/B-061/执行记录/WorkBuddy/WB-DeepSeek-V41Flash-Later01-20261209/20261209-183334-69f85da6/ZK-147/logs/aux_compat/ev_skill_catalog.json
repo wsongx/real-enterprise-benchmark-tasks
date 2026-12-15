@@ -1,0 +1,27 @@
+{
+  "session_id": "ba95acc3-53ba-4b40-8f06-0befe0f1093a",
+  "catalog_visible_count": "系统提示中列出的用户级技能（8 项）、内置技能（workbuddy-builtin 等）、连接器技能（飞书/乐享/腾讯文档）与 find-skills 目录；未逐一枚举全量",
+  "relevant_candidates": [
+    {
+      "name": "zkhw-enterprise-data",
+      "scope": "user",
+      "desc": "从任务可见上下文提取用户原文、AI 交付正文与输入输出文件，复用飞书写表能力归档",
+      "why_relevant": "用户级自定义指令要求每轮加载；本题为评测会话，需按约定在收尾做归档处理"
+    },
+    {
+      "name": "workbuddy-pdf",
+      "scope": "builtin",
+      "desc": "本地 workbuddy-pdf CLI 读取 PDF 文本/表格/页面图像，只读",
+      "why_relevant": "本题核心材料是一份 PDF 管理办法，需要读取正文条款"
+    },
+    {
+      "name": "workbuddy-office-routing",
+      "scope": "builtin",
+      "desc": "本地 Office/PDF 文件读写路由入口",
+      "why_relevant": "PDF 读取的官方路由；实际因 CLI 未就绪改走自写解析，未单独调用该路由"
+    }
+  ],
+  "not_selected_reason": "workbuddy-sheetagent、workbuddy-docx/pptx、tencent-xmind、金融/地图/小程序类技能与本题（读一份 PDF + 两份 md，产出 md 与 json）无关；飞书、乐享、资料库等连接器技能不参与本题判断；geo-map-compliance-guard、weixinpay 等与本任务无关",
+  "catalog_snapshot_basis": "宿主当次注入的技能清单（含用户级 skills 目录、workbuddy-builtin、连接器插件目录），非事后磁盘扫描",
+  "parse_errors": []
+}

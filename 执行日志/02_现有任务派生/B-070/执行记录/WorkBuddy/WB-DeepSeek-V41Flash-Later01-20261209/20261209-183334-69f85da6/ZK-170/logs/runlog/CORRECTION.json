@@ -1,0 +1,14 @@
+{
+  "corrects_seq": [
+    6125,
+    6123
+  ],
+  "basis": "监控器自动停止后写入的 seq 6263 TASK_METRICS 与 6262 NATIVE_USAGE_SUMMARY（monitor_summary.json，sha256 3f2d9c34b5361378029fc06dc165eb16198dbaae046cf8fc94872317c2adac1a）",
+  "statements": [
+    "同一 task 存在两条 TASK_METRICS：seq 6125 为执行者在监控停止前写入、Token 记 null；seq 6263 为监控器收尾写入、含实际记录值。以 6263 为准，6125 的 null 不是最终值。",
+    "seq 6263 的 input_tokens=5345958、output_tokens=29011 为专用执行会话的已记录完成量，口径是 dedicated_task_session_recorded_including_setup_logs_final_reply，包含准备、监控、日志写入与最终回复开销，不等于剥离后的纯业务 Token。",
+    "seq 6123 的 MODEL_USAGE 快照（48 次调用、input 3899504、output 20151）生成于最终回复之前，保留原样不覆盖；它与 6263 的差异来自最终回复及其后的收尾调用，两者不可相加。",
+    "elapsed_seconds=127.0072244 仍以 TASK_START 边界至 OUTPUT_SUBMITTED 边界为准，不采用监控墙钟（224.57 s，含启动等待与收尾）。"
+  ],
+  "record_source": "agent_observed"
+}

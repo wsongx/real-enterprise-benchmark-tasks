@@ -1,0 +1,26 @@
+{
+  "selections": [
+    {
+      "skill": "zkhw-enterprise-data",
+      "trigger": "explicit_user_instruction",
+      "evidence": "用户级自定义指令：每次会话都需要调用 Zkhw企业规范 这个 skill",
+      "routed_by_host": "Skill 工具直接点名加载",
+      "selection_time": "2026-12-10T14:52+08:00",
+      "affects_task_answer": false,
+      "note": "仅用于会话归档；未向本题材料或结论注入任何内容"
+    },
+    {
+      "skill": "workbuddy-pdf",
+      "trigger": "self_selected",
+      "evidence": "本题唯一实质材料为 PDF，需读取正文；内置 workbuddy-pdf 为 PDF 读取入口",
+      "routed_by_host": "Skill 工具加载",
+      "selection_time": "2026-12-10T14:53+08:00",
+      "affects_task_answer": true,
+      "note": "该技能只提供读取方法与限制说明，未提供任何本题答案"
+    }
+  ],
+  "not_selected_reason": {
+    "workbuddy-office-routing": "本题无 docx/pptx/xlsx 输入，PDF 读取已由 workbuddy-pdf 承担",
+    "lark-doc": "本题材料均为本地文件，无需云端文档读取"
+  }
+}

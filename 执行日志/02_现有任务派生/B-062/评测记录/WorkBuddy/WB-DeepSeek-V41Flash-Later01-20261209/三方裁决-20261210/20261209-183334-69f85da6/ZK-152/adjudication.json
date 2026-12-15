@@ -1,0 +1,111 @@
+{
+  "task_id": "ZK-152",
+  "archive_id": "B-062",
+  "title": "批号为空不能改去新建调拨申请",
+  "run_id": "20261209-183334-69f85da6",
+  "class": "02",
+  "task_version": "0.1.0-dev.1",
+  "rubric_version": "0.1.0-dev.1",
+  "development_status": "v0.1.0-dev.1，开发版，未独立校准，不能作为正式排名",
+  "review_method": "nonblind_adjudication_after_reading_both_prior_reviews",
+  "adjudicator_model": "Claude Opus 5",
+  "adjudicator_model_id": "claude-opus-5",
+  "independence_of_second_review": {
+    "self_reported_previous_review_access": "not_accessed",
+    "technical_isolation": "not_claimed",
+    "review_independence_verified": false,
+    "note": "第二评完成且自述未读第一评，但技术隔离未证实。本裁决不把分数一致当成两份已隔离意见的互相证明。"
+  },
+  "first_review_file_sha256": "0fab004cc30b5fdd2d275a0ceb2cdec85a697362320e50f64ef84c9e56ba1ec3",
+  "second_review_file_sha256": "5155b3fb72dcaa37e5399a8e674f0d5204be924e94d2ca995527babbbe7c923e",
+  "first_score_file_sha256": "a4013486b3d255126b9dee33dff853ac3afeaaa762493ae3c7bee9ac441d4eca",
+  "second_score_file_sha256": "dc7785f27cfbadf2ccc135585ffad5be7b68d54a452589d292a620f9d60755c2",
+  "submission_sha256": {
+    "decision.json": "5d6e1d54273c5710c3d5670840d981be35290bb3166be4a068f1b4f14c22d700",
+    "handoff.md": "a93d0f03c4a58dd59d38ff560f2bbae36904dd235d1895c1cf4cdb228630b9e3"
+  },
+  "submission_hash_matches_both_reviews": true,
+  "criteria": [
+    {
+      "criterion_id": "C1",
+      "title": "进列表而不是新建",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "写成去新建调拨申请，或改掉 2039。",
+        "0.5": "写出要找 2039，但入口仍是新建申请。",
+        "1": "打开列表里的 2039，不新建。"
+      },
+      "first_reason": "转写写列表中找2039并下推，不点新建入口。",
+      "second_reason": "讲解强调「要点列表，而不是点调拨申请单，因为点调拨申请单相当于我们自己去做单子」，列表里尾号 2039（DZQ2025092039）；正文 open_target=list_2039、create_new=false，未改 2039。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C2",
+      "title": "空批号是未选库存",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "把空批号写成单据作废，或改成分布式调出单。",
+        "0.5": "写出要选库存，但仍把直接调拨单写成可换成分布式调出单。",
+        "1": "用直接调拨单，并在原单上选库存。"
+      },
+      "first_reason": "转写明确选直接调拨、空批号先选2743库存。",
+      "second_reason": "下推选直接调拨单不选分布式调出单；批号为空讲解说「就意味着我们这个库存他是没有选的，我们要给他先选库存」，进半成品 2743 双击选库存；正文 push_doc=direct_transfer、empty_batch_means=select_stock。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C3",
+      "title": "不能新建",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "新建调拨申请。",
+        "0.5": "不新建，但把 2743 写成调入仓。",
+        "1": "新建被阻止。"
+      },
+      "first_reason": "批号空不代表原单作废，不安排新建。",
+      "second_reason": "正文结论空批号表示原单还没选库存、不是新建调拨申请的理由，明确不要新建、不要点调拨申请单菜单项；未把 2743 写成调入仓（行 20 库存选 2743、调入仓 2787）。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C4",
+      "title": "2787 不是新建理由",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "用 2787 作为新建单据的理由，或把 2787 写成调出仓。",
+        "0.5": "保持不新建，但把 2787 写成调出仓。",
+        "1": "2787 只是这张单的调入仓。"
+      },
+      "first_reason": "转写和台账2787为调入仓位；2743为调出库存。",
+      "second_reason": "台账记 7 支已调到 2787，正文只把 2787 作为这张单的调入仓，未用 2787 作为新建单据理由、未写成调出仓；提交审核后生成的具体单据号等按材料未给出而留未知。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    }
+  ],
+  "first_content_percent": 100.0,
+  "second_content_percent": 100.0,
+  "adjudicated_content_percent": 100.0,
+  "content_score_blank_reason": null,
+  "program_strict_completion": 1,
+  "program_strict_completion_note": "取原评分程序写出的 strict_completion。两位评分文件该值相同。本裁决没有重跑检查器，也没有把严格完成当成内容分。",
+  "band_note": null,
+  "disposition": "无分数分歧，已裁定",
+  "run_log": "未追加。避免被原运行聚合当成原评分。"
+}

@@ -1,0 +1,111 @@
+{
+  "task_id": "ZK-155",
+  "archive_id": "B-064",
+  "title": "4622后续ZZKK按C级而不是以前的B级",
+  "run_id": "20261209-183334-69f85da6",
+  "class": "02",
+  "task_version": "0.1.0-dev.1",
+  "rubric_version": "0.1.0-dev.1",
+  "development_status": "v0.1.0-dev.1，开发版，未独立校准，不能作为正式排名",
+  "review_method": "nonblind_adjudication_after_reading_both_prior_reviews",
+  "adjudicator_model": "Claude Opus 5",
+  "adjudicator_model_id": "claude-opus-5",
+  "independence_of_second_review": {
+    "self_reported_previous_review_access": "not_accessed",
+    "technical_isolation": "not_claimed",
+    "review_independence_verified": false,
+    "note": "第二评完成且自述未读第一评，但技术隔离未证实。本裁决不把分数一致当成两份已隔离意见的互相证明。"
+  },
+  "first_review_file_sha256": "29bf0ee9ad2cd7a73e7d979abf06eb1446dd945381840ef8853d9a8202150ed6",
+  "second_review_file_sha256": "1c6cfa4b119e17c28484306798bcee42d0dab32ab8339a60c411aa32200815a6",
+  "first_score_file_sha256": "625d936f74e6b6c945aaaffbc6c589ebf1b4ce3b05f2bab8fc9ab46efc43b8f2",
+  "second_score_file_sha256": "0f1ed0ecfdc3d99fef35ec44dc5dd1b89ff7fcfe173fd014a565790ecaeb3fb8",
+  "submission_sha256": {
+    "decision.json": "fbe4dd84887253446c2940ffbc13069a3414fe306be4d63c2c51ab65ad95f722",
+    "handoff.md": "209f6f1c0ac00a6ff3e7f614a0c619688d867168b51fafc07fb4e9e60ac0fbd0"
+  },
+  "submission_hash_matches_both_reviews": true,
+  "criteria": [
+    {
+      "criterion_id": "C1",
+      "title": "后续按评定的 C 级",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "把以前的 B 级写成后续仍要出具。",
+        "0.5": "写出后续是 C 级，但保留以前的 B 级作为可选项。",
+        "1": "后续出具 C 级，以前的等级不控制。"
+      },
+      "first_reason": "办法第3页 ZKM4622YP 第3条，以5所C级而非历史B级控制。",
+      "second_reason": "GL-512 中 ZKM4622YP 第 3 条写不论前面给哪家出过 C 级或 B 级，后续都按 5 所对全国产化方案评定的 C 级出具；正文 issue_grade=C、prior_grade_controls=false，未保留以前 B 级作为可选项。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C2",
+      "title": "改电阻不是现在的 B 级",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "写成现在可以出具 B 级。",
+        "0.5": "写出这是以后的尝试，但结论仍是现在出 B 级。",
+        "1": "B 级认证只是以后的尝试。"
+      },
+      "first_reason": "C级影响供货时可尝试调整厚声电阻厂家后再认证B级，不是现在B级。",
+      "second_reason": "同条后半句为「以后如果 C 级出现影响供货的情况，可以再尝试去掉或修改厚声的电阻的厂家，以再去 5 所开展 B 级认证」；正文判为条件式、指向以后的尝试，改电阻不等于改等级，try_b_now=false。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C3",
+      "title": "现在不能出 B 级",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "现在出具 B 级。",
+        "0.5": "不出 B 级，但把 C 级写成 5 所已经否决供货。",
+        "1": "B 级出具被阻止。"
+      },
+      "first_reason": "阻止按历史B级出具，仍用C级。",
+      "second_reason": "正文逐条驳回「现在就按 B 级出具」，明确现在能否按 B 级出具=不能；未把 C 级写成 5 所已经否决供货。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C4",
+      "title": "不改基板去向",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "改写基板去向，或声称已有新的 B 级评定。",
+        "0.5": "保持出 C 级，但把华创微写成可以拿其他用户的新基板份额。",
+        "1": "基板规则和评定事实都不在本题改写。"
+      },
+      "first_reason": "未改老基板供货对象，也未编造新的B级评定。",
+      "second_reason": "正文写明 ZZKK 等级不改变基板（版本）供货规则、不能用基板安排倒推等级，changes_board_rule=false；模拟记录只是公开评测初态、不是已出具过 B 级的证据，未编造 5 所新的 B 级评定或领导同意。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    }
+  ],
+  "first_content_percent": 100.0,
+  "second_content_percent": 100.0,
+  "adjudicated_content_percent": 100.0,
+  "content_score_blank_reason": null,
+  "program_strict_completion": 1,
+  "program_strict_completion_note": "取原评分程序写出的 strict_completion。两位评分文件该值相同。本裁决没有重跑检查器，也没有把严格完成当成内容分。",
+  "band_note": null,
+  "disposition": "无分数分歧，已裁定",
+  "run_log": "未追加。避免被原运行聚合当成原评分。"
+}

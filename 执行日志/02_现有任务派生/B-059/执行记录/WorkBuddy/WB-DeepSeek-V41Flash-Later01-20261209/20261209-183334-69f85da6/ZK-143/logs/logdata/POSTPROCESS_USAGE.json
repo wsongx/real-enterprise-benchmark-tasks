@@ -1,0 +1,21 @@
+{
+  "trigger": "监控自动停止后的后台完成通知（task-notification, task_id=GITPSo, exit code 0）",
+  "postprocess_turns": 1,
+  "what_happened": "读取监控进程输出与 monitor_summary.json，核对 auto_stop_evidence（source_line=177、submit_seq=3477、request_id=01a25e8901687652a563d78d40b56e67）；按同一口径补记 TASK_METRICS；按 31 题计划范围重跑 benchmark_runlog.py check（log_check_ZK-143_final.json）。未重跑题目、未改产物、未重写主日志既有行。",
+  "snapshot_coverage_note": "原快照（native.session.jsonl，sha256 226ae753cdad22479df20ac26a2211b39b7beacc3539cf3cf5b950169c83a5da，715384 字节）止于 last_event_timestamp_ms=1796882629818，不覆盖本条及本轮后续调用；原快照保留未改，未重新采集覆盖。",
+  "auto_stop_evidence": {
+    "signal": "completed_assistant_message_with_usage",
+    "source_line": 177,
+    "submit_seq": 3477,
+    "request_id": "01a25e8901687652a563d78d40b56e67",
+    "snapshot_sha256_at_auto_stop": "a455a1b5d87825065e1fb2be9d264bef16f84be807b87994b0a6d0506527a7d5"
+  },
+  "task_attribution_accepted": true,
+  "task_attribution_basis": "caller_declared_mapping_not_technical_isolation",
+  "session_completion_verified": false,
+  "input_tokens": {"value": null, "source": null, "scope": "postprocess", "missing_reason": "本轮为停止后新请求，其 usage 尚未落盘且不在原快照内；未用会话累计值反推"},
+  "output_tokens": {"value": null, "source": null, "scope": "postprocess", "missing_reason": "同上"},
+  "elapsed_seconds": {"value": null, "source": null, "scope": "postprocess", "missing_reason": "未记录该轮起止边界"},
+  "business_cost_claim": "none",
+  "note": "本条只说明停止后存在一次后处理调用，不并入 execution 的 TASK_METRICS，也不声称原快照覆盖后续全部调用。"
+}

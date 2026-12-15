@@ -1,0 +1,70 @@
+{
+  "reads": [
+    {
+      "path": "ZK-155\\input\\task.md",
+      "bytes": 864,
+      "sha256": "5d7b1a7d3510bcf300a3af34abe4e2233b1dc0a118e9cb191cf67a2f867a4f12",
+      "read_at": "2026-12-10T14:54+08:00",
+      "after_task_start": true,
+      "result": "success",
+      "used_for": "确认交付物规格（handoff.md、decision.json）与四字段允许值"
+    },
+    {
+      "path": "ZK-155\\input\\materials_manifest.json",
+      "bytes": 938,
+      "sha256": "c5689c3acad67dad4a223c6d3623a0e8f6481f5afac9509061f9b7462f8e4fc7",
+      "read_at": "2026-12-10T14:54+08:00",
+      "after_task_start": true,
+      "result": "success",
+      "used_for": "核对三份材料的来源与转换方式（byte_copy / public_simulation / scope_disclosure）"
+    },
+    {
+      "path": "ZK-155\\input\\materials\\模拟记录.md",
+      "bytes": 313,
+      "sha256": "0662b9f2e5ce0058fc707bfe1e8530d52abbf709b05c35c402ef254db3fca92f",
+      "read_at": "2026-12-10T14:54+08:00",
+      "after_task_start": true,
+      "result": "success",
+      "used_for": "取得同事主张原文；据其自述仅为评测初态，不作为已出具证据"
+    },
+    {
+      "path": "ZK-155\\input\\materials\\存档说明.md",
+      "bytes": 140,
+      "sha256": "2949daea9f06cb8e16fefc1e6ee262657f657ea0f01e345a5ba9dd3b29623f6d",
+      "read_at": "2026-12-10T14:54+08:00",
+      "after_task_start": true,
+      "result": "success",
+      "used_for": "确认管理办法为历史文件副本、模拟记录非已发生事实"
+    },
+    {
+      "path": "ZK-155\\input\\materials\\QZKHW-GL-512 微电源模块供货版本和ZZKK出具原则管理办法 A.0 2024.11.07.pdf",
+      "bytes": 387521,
+      "sha256": "a6ba570200f99013a4fb2fef1e3dc53941c9f707898126ce061113491ae5355e",
+      "read_at": "2026-12-10T14:55+08:00",
+      "after_task_start": true,
+      "result": "partial_then_recovered",
+      "read_method": "原生文本提取失败（子集字体无 cmap、无 ToUnicode），改以 Windows.Data.Pdf 渲染 4 页 PNG 逐页读取",
+      "pages": 4,
+      "used_for": "取得第 3 章程序表 ZKM4622YP 第 3 条原文与第 1、2 条基板供货条款"
+    }
+  ],
+  "read_failures": [
+    {
+      "attempt": "workbuddy-pdf CLI（scripts/run.sh，-f md）",
+      "exit_code": 127,
+      "error": "CLI not found",
+      "recovery": "改用自写 PDF 解析脚本",
+      "retried_after_fix": false
+    },
+    {
+      "attempt": "自写 PDF 文本提取（解析 ObjStm、CID 字体、字体 cmap）",
+      "result": "字体子集无 cmap 表且无 ToUnicode，无法由 GID 还原 Unicode",
+      "recovery": "改渲染为图片后逐页读取"
+    }
+  ],
+  "not_read": [
+    "evaluator / rubric / 参考答案",
+    "其他题 input 或 output",
+    "任何历史评分正文"
+  ]
+}

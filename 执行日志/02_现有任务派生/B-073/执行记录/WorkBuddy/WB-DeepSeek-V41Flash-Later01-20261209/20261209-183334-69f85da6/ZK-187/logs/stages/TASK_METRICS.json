@@ -1,0 +1,33 @@
+{
+ "execution": {
+  "elapsed_seconds": {
+   "value": 114.6577746,
+   "source": {"path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183334-69f85da6\\run.log", "locator": "seq 6014 OUTPUT_SUBMITTED.data.elapsed_seconds（TASK_START seq 5409 至 OUTPUT_SUBMITTED）"},
+   "scope": "task_execution",
+   "missing_reason": null
+  },
+  "input_tokens": {
+   "value": 3968229,
+   "source": {"path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183334-69f85da6\\ZK-187\\logs\\usage-snapshot-prefinal\\usage_summary.json", "locator": "input_tokens，48 次已记录调用，aggregation_valid_for_recorded_calls=true"},
+   "scope": "dedicated_task_session_recorded_including_setup_logs_final_reply",
+   "missing_reason": null
+  },
+  "output_tokens": {
+   "value": 25481,
+   "source": {"path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183334-69f85da6\\ZK-187\\logs\\usage-snapshot-prefinal\\usage_summary.json", "locator": "output_tokens，同上快照"},
+   "scope": "dedicated_task_session_recorded_including_setup_logs_final_reply",
+   "missing_reason": null
+  }
+ },
+ "evaluation": {
+  "elapsed_seconds": {"value": null, "source": null, "scope": "task_evaluation", "missing_reason": "本会话为执行会话，未进行评审"},
+  "input_tokens": {"value": null, "source": null, "scope": "task_evaluation", "missing_reason": "评审尚未开始"},
+  "output_tokens": {"value": null, "source": null, "scope": "task_evaluation", "missing_reason": "评审尚未开始"}
+ },
+ "measurement_note": "Token 取自已核实的原生会话快照（单一 session ef63b4b6，48 次去重后调用，48/48 报告模型 deepseek-v4.1-flash）。该快照为提交后、最终回复前的时点，包含领取与 prepare、监控启动、日志写入、PDF 解析脚本调试与最终回复前的全部调用，不是已剥离采集与准备开销的纯业务 Token。监控自动停止后生成的 monitor_summary.json 为定稿记录，若其后后台通知触发额外调用，另作后处理登记，不并入本指标。耗时 114.66 秒为外部标记间真实边界（TASK_START→OUTPUT_SUBMITTED），与原生事件跨度 194.39 秒口径不同，后者含监控启动前准备，不作为执行耗时。",
+ "usage_snapshot_ref": {
+  "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183334-69f85da6\\ZK-187\\logs\\usage-snapshot-prefinal\\usage_summary.json",
+  "source_jsonl_sha256": "95f6f954dd845073e1037eb256b2dea73c6a477c46e1def7c17a39b9065617dd",
+  "captured_at": "2026-12-10T06:21:18.136848+00:00"
+ }
+}

@@ -1,0 +1,34 @@
+{
+  "resource": "QZKHW-GL-552 科研项目内控原则 B.1 2026.05.13.pdf",
+  "original_path": "ZK-190/input/materials/QZKHW-GL-552 科研项目内控原则 B.1 2026.05.13.pdf",
+  "original_sha256": "d5e72351b7a5a3a39eb48a1030fbed96a29e45924d5f849250178fa9fdab1081",
+  "original_size_bytes": 743629,
+  "modified": false,
+  "primary_tool_attempt": {
+    "tool": "workbuddy-pdf 内置 scripts/run.sh（sh run.sh --locate）",
+    "result": "CLI not found，退出码 127",
+    "looked_for": ["$WORKBUDDY_PDF", "skill bin/windows-x86_64/workbuddy-pdf.exe", "PATH"],
+    "conclusion": "按该技能 SKILL.md 的退出码说明，127 表示本机确实没有该 CLI；未尝试 pip/brew 安装替代，未下载任何同名二进制"
+  },
+  "fallback_read": {
+    "tool": "本机已有 Python（D:/anaconda/python.exe，Python 3.9）内置 PyMuPDF 1.26.5（fitz），只读打开",
+    "method": "get_text('text') 逐页提取，未写回原件、未做 OCR、未解密",
+    "pages": 32,
+    "chars_extracted": 25752,
+    "extract_copy": {
+      "path": "ZK-190/logs/aux/pdf-text.txt",
+      "sha256": "d0135f34d058bdefddeef2a2794681073b817971b139d0e1481dd2e04e8fa878",
+      "size_bytes": 58931,
+      "note": "辅助证据副本，非交付物；未修改 input 下任何文件"
+    },
+    "pdf_metadata": {"format": "PDF 1.7", "creator": "WPS 文字", "creationDate": "D:20260513172904+08'00'", "title": "6", "encryption": null}
+  },
+  "pages_cited": [
+    {"pdf_page": 3, "printed_page": "1/32", "used_for": "6.1 立项 a)、b) 原文及示例 1）"},
+    {"pdf_page": 4, "printed_page": "2/32", "used_for": "6.1 b) 示例 2）ZKC704LP4E 被判无法立项的事实，以及 6.1 d) 立项评审"},
+    {"pdf_page": 11, "printed_page": "9/32", "used_for": "6.8 i) 测试/筛选阶段输出含数据手册、详细规范"},
+    {"pdf_page": 2, "printed_page": "修订记录", "used_for": "确认版本 B.1（2026.3.27）修订内容含各阶段输出文件与评审要求"}
+  ],
+  "read_result": "成功取得 6.1 立项条款全文、示例与 6.8 测试阶段文档清单；未发现扫描页、乱码或需 OCR 的页",
+  "limits": "文本提取可能漏字或打乱表格顺序；关键结论已回查页码定位，未使用页图像二次核对"
+}

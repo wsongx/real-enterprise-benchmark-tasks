@@ -1,0 +1,62 @@
+{
+  "claims": [
+    {
+      "claim_id": "CL-01",
+      "statement": "同事转述的那句是计划「以后可能给的单」，不是库房现在的动作：主体是计划、动作在以后、形式是计划发来的一条新信息",
+      "source": {
+        "path": "input/materials/妙记转写.txt",
+        "locator": "Speaker 1 00:10:45.900"
+      },
+      "corroboration": {
+        "path": "input/materials/自动转写.txt",
+        "locator": "659.8-680.4s"
+      },
+      "quote": "如果他觉得这个生产批，我可以给他融到一块，那么他后续他给我的单子就应该是 27 支加上 500 加上剩下的 52 支。他会给我一条信息，而不是说分开两层给我。"
+    },
+    {
+      "claim_id": "CL-02",
+      "statement": "计划至今未回复：2:15 艾特计划，2:30 仍无回复，标准 10 分钟已用掉 30 分钟",
+      "source": {
+        "path": "input/materials/妙记转写.txt",
+        "locator": "Speaker 1 00:02:32.100"
+      },
+      "corroboration": {
+        "path": "input/materials/自动转写.txt",
+        "locator": "170.7-186.9s"
+      }
+    },
+    {
+      "claim_id": "CL-03",
+      "statement": "数量只采用两份转写对得上的 27 与 52；502／500 与自动转写的 5.2／5202 对不上，不能当成编带数量",
+      "source": {
+        "path": "input/materials/存档说明.md",
+        "locator": "正文第 3 行"
+      },
+      "corroboration": {
+        "path": "input/materials/自动转写.txt",
+        "locator": "575.0-576.8s、604.8-610.5s"
+      }
+    },
+    {
+      "claim_id": "CL-04",
+      "statement": "已作出的流程退回（反审核→删单→流程回退给计划修改→通知 ERP 与采购员）保持有效，本题不撤销",
+      "source": {
+        "path": "input/materials/妙记转写.txt",
+        "locator": "00:03:30.100-00:06:22.620"
+      },
+      "corroboration": {
+        "path": "input/materials/自动转写.txt",
+        "locator": "209.7-415.4s"
+      }
+    },
+    {
+      "claim_id": "CL-05",
+      "statement": "结论：write_merged_line=false；owner=plan；plan_replied=false；pair=27_52",
+      "source": {
+        "path": "output/decision.json",
+        "locator": "全文"
+      }
+    }
+  ],
+  "self_check_scope": "已交叉核对两份转写在 27/52/450、529 只与同盘、2:15-2:30 未回复、回退流程、融批设想单五处的对应关系；对 502/500/5.2/5202 逐处比对并确认不可采信"
+}

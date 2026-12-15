@@ -1,0 +1,24 @@
+{
+  "claim_command": "python -B -X utf8 D:\\project\\benchmark\\tools\\benchmark_run.py prepare --run-root <02 run root> --next --config <config json>",
+  "claimed_at": "2026-12-10T13:59:52+08:00",
+  "claimed_at_source": "prepare 创建本题目录的 ctime（13:59:52.715）；命令返回本身未带时间戳",
+  "class": "02",
+  "task_id": "ZK-152",
+  "archive_id": "B-062",
+  "plan_total": 31,
+  "plan_remaining_at_claim": [
+    "ZK-153", "ZK-155", "ZK-158", "ZK-160", "ZK-162", "ZK-166", "ZK-168", "ZK-170",
+    "ZK-174", "ZK-179", "ZK-187", "ZK-190", "ZK-193", "ZK-195", "ZK-197", "ZK-199"
+  ],
+  "first_attempt_for_01_class": {
+    "run_root": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183331-46e22cbd",
+    "result": "all_tasks_prepared_not_completion_verified",
+    "note": "01 类计划已全部领取，非全部完成；按说明转 02 类"
+  },
+  "prior_attempt_check": {
+    "task_dir_created_at": "2026-12-10T13:59:52.715153+08:00",
+    "finding": "ZK-152 目录由本次 prepare 首次创建，config.json 与 source_manifest.json 同秒写入；run.log 中 ZK-152 的 CONFIG_SNAPSHOT/INPUT_SNAPSHOT 亦为本次 runner_observed 记录，未见更早尝试",
+    "other_sessions_note": "ZK-153/ZK-155 由并行会话在数秒内各自 prepare，属其他会话的领取，本次未触碰"
+  },
+  "no_reclaim": true
+}

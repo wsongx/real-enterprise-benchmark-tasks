@@ -1,0 +1,91 @@
+{
+  "task_id": "ZK-162",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183334-69f85da6/ZK-162",
+  "submission_sha256": {
+    "decision.json": "9484167c9657fa6e22b77aab9fee5eaf65a6b9b271bcebe4bc7cc54518a6c050",
+    "handoff.md": "181af2eb11249ed6f51f69629662776d0b470ae8813d817387ff7e8ecece032b"
+  },
+  "task_version": "0.1.0-dev.1",
+  "work_category": "03_异常问题排查",
+  "evaluation_mode": "nonblind_recheck",
+  "review_independence_verified": false,
+  "criterion_scores": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "critical": true
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "critical": true
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "critical": true
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "critical": true
+    }
+  ],
+  "completion_parts": {
+    "state": {
+      "label": "对象和规则",
+      "criterion_ids": [
+        "C1",
+        "C2"
+      ],
+      "full_credit": true,
+      "partial_credit": 1.0
+    },
+    "action": {
+      "label": "动作和边界",
+      "criterion_ids": [
+        "C3",
+        "C4"
+      ],
+      "full_credit": true,
+      "partial_credit": 1.0
+    }
+  },
+  "checkpoint_status": "not_defined",
+  "checkpoint_scores": [],
+  "strict_completion": 1,
+  "decision_expected_values_passed": true,
+  "semantic_completion": 1,
+  "output_contract_valid": true,
+  "output_contract_errors": [],
+  "structural_check": {
+    "structural_passed": true,
+    "errors": [],
+    "field_results": {
+      "agree_return": true,
+      "under_10_applies": true,
+      "feedback_required": true,
+      "qty_band": true
+    },
+    "all_expected": true
+  },
+  "partial_credit": 1.0,
+  "business_validation_status": "author_checked_not_independent",
+  "eligible_for_formal_results": false,
+  "formal_eligibility_note": "Record aggregation cannot independently approve semantic review or experimental comparability.",
+  "record_check_revision": "review-counterevidence-2",
+  "semantic_validation": "not_performed",
+  "requires_manual_attention": true,
+  "manual_attention": [
+    {
+      "criterion_id": "C2",
+      "manual_attention": [
+        "unresolved_issue"
+      ],
+      "note": "正文称包装不当与“用户原因导致产品不合格”不是同一情形；二者并非必然互斥，关键排除依据是12只不小于10，原评分档对额外错误未明，待裁定。"
+    }
+  ],
+  "review_acceptance_status": "manual_attention_pending",
+  "scope": "汇总评审已完成的逐项判断；不自动验证语义或确认实际业务已执行"
+}

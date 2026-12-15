@@ -1,0 +1,40 @@
+{
+  "execution": {
+    "elapsed_seconds": {
+      "value": 190.74,
+      "source": {"path": "run.log", "locator": "seq 7830 TASK_START boundary_at 2026-12-10T06:53:30.878063+00:00 → seq 8262 OUTPUT_SUBMITTED boundary_at 2026-12-10T06:56:41.621066+00:00"},
+      "scope": "task_execution",
+      "missing_reason": null
+    },
+    "input_tokens": {
+      "value": null,
+      "source": {"path": "logs\\native-execution", "locator": "MODEL_USAGE / NATIVE_USAGE_SUMMARY"},
+      "scope": "task_execution",
+      "missing_reason": "本会话为单题专用，但原生 usage 包含监控准备、日志写入、PDF 渲染与最终回复开销，未取得可剥离的纯业务输入Token；不把会话总量填作逐题指标"
+    },
+    "output_tokens": {
+      "value": null,
+      "source": {"path": "logs\\native-execution", "locator": "MODEL_USAGE / NATIVE_USAGE_SUMMARY"},
+      "scope": "task_execution",
+      "missing_reason": "同上：会话级 usage 含采集与日志开销，逐题纯业务输出Token不可分离"
+    }
+  },
+  "evaluation": {
+    "elapsed_seconds": {"value": null, "source": {"path": null, "locator": null}, "scope": "task_evaluation", "missing_reason": "本会话只执行不自评，评审未开始"},
+    "input_tokens": {"value": null, "source": {"path": null, "locator": null}, "scope": "task_evaluation", "missing_reason": "评审未开始"},
+    "output_tokens": {"value": null, "source": {"path": null, "locator": null}, "scope": "task_evaluation", "missing_reason": "评审未开始"}
+  },
+  "tool_calls": {
+    "value": null,
+    "source": {"path": "run.log", "locator": "TOOL_RESULT 事件计数（host_export）"},
+    "scope": "task_execution",
+    "missing_reason": "宿主未提供官方工具调用计数；run.log 中 TOOL_RESULT 为监控解析的原生索引，未作为预算计数口径"
+  },
+  "budget": {
+    "limit_seconds": 1800,
+    "limit_tool_calls": 100,
+    "host_enforced": false,
+    "missing_reason": "宿主未强制本题预算，实际未超限但无宿主侧强制证据"
+  },
+  "measurement_note": "计时起止为外部标记：首次读题前 mark start（TASK_START）到冻结 output 时 mark submit（OUTPUT_SUBMITTED）。该区间包含 PDF 渲染、自写解析脚本、日志写入与监控开销。会话级原生 usage 见 MODEL_USAGE 与停止时 NATIVE_USAGE_SUMMARY，范围含准备与日志开销，不得称为已剥离的纯业务Token。"
+}

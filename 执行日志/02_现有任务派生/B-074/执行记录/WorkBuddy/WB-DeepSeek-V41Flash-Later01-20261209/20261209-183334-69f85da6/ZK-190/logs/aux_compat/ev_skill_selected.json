@@ -1,0 +1,11 @@
+{
+  "selection_mode": "explicit",
+  "selection_basis": "用户级自定义指令要求每次会话调用 Zkhw企业规范（zkhw-enterprise-data）；本轮在读取任何题目材料之前首个动作即为该技能调用",
+  "selected_skill": "zkhw-enterprise-data",
+  "host_routing_result": "Skill 工具按名称直接命中，无候选歧义",
+  "other_skills_considered": [
+    {"skill": "workbuddy-pdf", "decision": "未通过 Skill 工具加载；直接调用其内置 scripts/run.sh 定位 CLI，CLI 不存在（退出码 127）"}
+  ],
+  "skills_not_selected_reason": "本题只读 PDF 与 md 并输出 md+json，不需要表格、PPT、Word、脑图、地图、财务等技能",
+  "note": "显式指定不等于正文已进入模型请求；实际加载证据见 SKILL_LOAD"
+}

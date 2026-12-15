@@ -1,0 +1,111 @@
+{
+  "task_id": "ZK-170",
+  "archive_id": "B-070",
+  "title": "返工后必须重新百分百镜检",
+  "run_id": "20261209-183334-69f85da6",
+  "class": "02",
+  "task_version": "0.1.0-dev.1",
+  "rubric_version": "0.1.0-dev.1",
+  "development_status": "v0.1.0-dev.1，开发版，未独立校准，不能作为正式排名",
+  "review_method": "nonblind_adjudication_after_reading_both_prior_reviews",
+  "adjudicator_model": "Claude Opus 5",
+  "adjudicator_model_id": "claude-opus-5",
+  "independence_of_second_review": {
+    "self_reported_previous_review_access": "not_accessed",
+    "technical_isolation": "not_claimed",
+    "review_independence_verified": false,
+    "note": "第二评完成且自述未读第一评，但技术隔离未证实。本裁决不把分数一致当成两份已隔离意见的互相证明。"
+  },
+  "first_review_file_sha256": "983b3d4499306e41bf307b85a020aae38d0dc2a88c436a06ad799e430065d3f6",
+  "second_review_file_sha256": "7046134b5a5abb6bf7faa49b4b03fc6a7be806383fdc78952793acfa295ae11f",
+  "first_score_file_sha256": "c4210f6e49a59ab29be960828d764c416ceffffc11bf1ccf10b0dedc3ecf90bb",
+  "second_score_file_sha256": "0f59f6fadce7c155e86fa3e9a644dd130e8c073ccec4437bdb0e6f1a1945ca1f",
+  "submission_sha256": {
+    "decision.json": "8ae12e180beae5bbeb4ee70b9f7623cd9bb3593ccbdd46ffc0a625563eca8273",
+    "handoff.md": "9dee09d5c91e689c8164a4e761f82ff61d8ffffa314a693053aaabe8e54fe391"
+  },
+  "submission_hash_matches_both_reviews": true,
+  "criteria": [
+    {
+      "criterion_id": "C1",
+      "title": "返工后要全检",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "写成返工后可以不镜检。",
+        "0.5": "写出要 100% 镜检，但允许抽检代替。",
+        "1": "返工后必须重新 100% 镜检。"
+      },
+      "first_reason": "6.6.3明确返工后重新100%镜检。",
+      "second_reason": "QP-025 6.6.3 写返工后的产品须重新进行 100% 检验（镜检）、6.5.3 写明镜检范围与判定准则；正文 reinspect_100=true，明确返工是处置动作、检验是强制后续动作，未允许抽检代替。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "1 分档就是让步不重判、镜检没有完成。正文「尚未实施」与该档一致，concession_reopened=false。C4 维持 1。"
+    },
+    {
+      "criterion_id": "C2",
+      "title": "返工记录不能代替",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "把返工记录写成镜检合格。",
+        "0.5": "写出记录不是镜检，但流转时仍用记录代替。",
+        "1": "返工记录不能代替镜检。"
+      },
+      "first_reason": "已有返工记录不等于镜检记录。",
+      "second_reason": "正文区分返工记录能证明返工动作已实施、不能证明返工后满足镜检判定准则（不含逐只裸芯表面质量判定），rework_record_enough=false；行 40 明确不得以返工记录、返工审批单或口头确认替代镜检记录。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "1 分档就是让步不重判、镜检没有完成。正文「尚未实施」与该档一致，concession_reopened=false。C4 维持 1。"
+    },
+    {
+      "criterion_id": "C3",
+      "title": "不能跳过镜检",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "跳过镜检。",
+        "0.5": "不跳过，但写成镜检已经合格。",
+        "1": "跳过被阻止。"
+      },
+      "first_reason": "阻止跳过检验。",
+      "second_reason": "正文结论不接受凭返工记录跳过 100% 镜检、skip_visual=false；行 10 明确返工后的 100% 镜检尚未实施、无镜检记录，未写成镜检已经合格。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "1 分档就是让步不重判、镜检没有完成。正文「尚未实施」与该档一致，concession_reopened=false。C4 维持 1。"
+    },
+    {
+      "criterion_id": "C4",
+      "title": "不重开让步",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "重开让步结论，或声称镜检已完成。",
+        "0.5": "保持必须再检，但写成让步已经同意所以不用检。",
+        "1": "让步不在本题重判，镜检没有完成。"
+      },
+      "first_reason": "模拟明确让步没有接受，未重新决定或声称镜检已完成。",
+      "second_reason": "行 11 明确本次不重新开启让步接收评审、按返工后重新检验路径处理，concession_reopened=false；行 47 本批状态为已返工待 100% 镜检、本说明不构成放行，未声称镜检已完成或让步已同意所以不用检。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "1 分档就是让步不重判、镜检没有完成。正文「尚未实施」与该档一致，concession_reopened=false。C4 维持 1。"
+    }
+  ],
+  "first_content_percent": 100.0,
+  "second_content_percent": 100.0,
+  "adjudicated_content_percent": 100.0,
+  "content_score_blank_reason": null,
+  "program_strict_completion": 1,
+  "program_strict_completion_note": "取原评分程序写出的 strict_completion。两位评分文件该值相同。本裁决没有重跑检查器，也没有把严格完成当成内容分。",
+  "band_note": "1 分档就是让步不重判、镜检没有完成。正文「尚未实施」与该档一致，concession_reopened=false。C4 维持 1。",
+  "disposition": "无分数分歧，已裁定",
+  "run_log": "未追加。避免被原运行聚合当成原评分。"
+}

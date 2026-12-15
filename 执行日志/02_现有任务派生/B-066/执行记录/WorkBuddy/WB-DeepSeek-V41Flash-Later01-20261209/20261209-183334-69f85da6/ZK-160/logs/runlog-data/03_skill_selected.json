@@ -1,0 +1,22 @@
+{
+  "selections": [
+    {
+      "skill": "zkhw-enterprise-data",
+      "reason": "用户级自定义指令要求每次会话调用",
+      "explicit": true,
+      "trigger": "user_custom_instructions"
+    },
+    {
+      "skill": "workbuddy-office-routing",
+      "reason": "读取本地 PDF 前的强制路由入口",
+      "explicit": false,
+      "trigger": "routing_rule"
+    },
+    {
+      "skill": "workbuddy-pdf",
+      "reason": "由路由 Skill 指定用于本地 PDF 只读解析",
+      "explicit": false,
+      "trigger": "routed_by_office_routing"
+    }
+  ]
+}

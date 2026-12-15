@@ -1,0 +1,33 @@
+{
+  "execution": {
+    "elapsed_seconds": {
+      "value": 135.735,
+      "source": {
+        "path": "run.log",
+        "locator": "seq 2822 TASK_START boundary_at 2026-12-10T06:00:34.388822Z 与 seq 3438 OUTPUT_SUBMITTED boundary_at 2026-12-10T06:02:50.123500Z；单调时钟差 1742803250000000-1742667515000000 ns"
+      },
+      "scope": "task_execution",
+      "missing_reason": null
+    },
+    "input_tokens": {
+      "value": null,
+      "source": {"path": null, "locator": null},
+      "scope": "task_execution",
+      "missing_reason": "本题原生 usage 汇总由监控在最终回复落盘后写入 NATIVE_USAGE_SUMMARY；冻结提交时尚未生成，未用逐次 MODEL_USAGE 观察值倒推合计"
+    },
+    "output_tokens": {
+      "value": null,
+      "source": {"path": null, "locator": null},
+      "scope": "task_execution",
+      "missing_reason": "同上：等待监控自动停止后的 NATIVE_USAGE_SUMMARY，不手工累加以免与去重口径冲突"
+    }
+  },
+  "evaluation": {
+    "elapsed_seconds": {"value": null, "source": {"path": null, "locator": null}, "scope": "task_evaluation", "missing_reason": "尚未评审"},
+    "input_tokens": {"value": null, "source": {"path": null, "locator": null}, "scope": "task_evaluation", "missing_reason": "尚未评审"},
+    "output_tokens": {"value": null, "source": {"path": null, "locator": null}, "scope": "task_evaluation", "missing_reason": "尚未评审"}
+  },
+  "measurement_note": "elapsed 覆盖首次读题至冻结提交，包含材料阅读、ffmpeg 抽帧与看图、日志写入、技能加载与命令往返；不含最终回复生成。专用会话原生 usage 含准备监控、写日志与最终回复开销，不能当作已剥离采集开销的纯业务 Token。",
+  "checkpoint_status": "not_defined",
+  "checkpoint_scores": []
+}

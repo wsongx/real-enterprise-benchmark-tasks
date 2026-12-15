@@ -1,0 +1,12 @@
+{
+  "corrected_event": "TASK_METRICS",
+  "corrected_seq": 7140,
+  "reason": "seq 7140 与监控在自动停止时写入的 seq 7074 内容等价（同为 monitor_summary.json 定稿值，input 3290280 / output 26424，scope task_execution）。7140 属后处理阶段的重复追加，不是第二次独立计量，两者不得相加。以 seq 7074 为监控权威写入，seq 7140 仅补充 scope_caveat 与 measurement_note 文字。",
+  "corrections": [
+    {"field": "duplicate_of", "from": null, "to": 7074},
+    {"field": "execution.input_tokens.value", "from": 3290280, "to": 3290280, "note": "值未变"},
+    {"field": "execution.output_tokens.value", "from": 26424, "to": 26424, "note": "值未变"}
+  ],
+  "unchanged": ["elapsed_seconds 57.6156144", "output 文件与 OUTPUT_SUBMITTED 哈希", "seq 6883 的预快照记录保留未改"],
+  "basis": "seq 7074 由 workbuddy_monitor.py 在 --stop-after-response 自动停止时写入；seq 7140 由后处理脚本写入，二者 source 均为同一 monitor_summary.json"
+}

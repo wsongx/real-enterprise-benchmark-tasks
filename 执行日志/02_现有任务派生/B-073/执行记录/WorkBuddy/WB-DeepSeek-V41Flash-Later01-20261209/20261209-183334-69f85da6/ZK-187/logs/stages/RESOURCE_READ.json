@@ -1,0 +1,15 @@
+{
+ "reads": [
+  {
+   "path": "input/materials/QZKHW-QP-014 外包生产控制程序 B.1 2025.11.05.pdf",
+   "sha256": "0ec01ae71a3b2c1d6e73b3d79b26f37461a72b606a8a306ec6f4d1230f897518",
+   "size_bytes": 662241,
+   "pages_extracted": 12,
+   "pages_note": "封面 1 + 修订记录 1 + 正文 10（正文页码标注 1/10～10/10），与 /Pages 树遍历结果一致",
+   "method": "自建只读解析：对象扫描 + FlateDecode + Type0/Identity-H ToUnicode CMap + 按文本矩阵坐标归组重建行",
+   "result": "success_with_caveat",
+   "caveat": "第 1 页签批栏为手写/图形，提取出乱码片段，未作为依据；第 9、10 页为流程图，仅提取到图题，图形节点未解析；第 11、12 页为附录表单模板",
+   "extract_output": "logs/extract/qp014_v2.txt"
+  }
+ ]
+}
