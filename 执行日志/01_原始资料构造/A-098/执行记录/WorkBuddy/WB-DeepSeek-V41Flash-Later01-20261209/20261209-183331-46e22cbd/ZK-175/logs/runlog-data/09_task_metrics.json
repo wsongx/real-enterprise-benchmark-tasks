@@ -1,0 +1,13 @@
+{
+  "execution": {
+    "elapsed_seconds": {"value": 230.6917766, "source": {"path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183331-46e22cbd\\run.log", "locator": "seq 8034 OUTPUT_SUBMITTED.start_seq=7086"}, "scope": "task_execution", "missing_reason": null},
+    "input_tokens": {"value": null, "source": {"path": null, "locator": null}, "scope": "task_execution", "missing_reason": "专用会话原生用量汇总由监控停止时写入（NATIVE_USAGE_SUMMARY）；本事件登记时点尚未冻结，且该汇总含监控准备、日志与最终回复开销，非已剥离开销的纯业务 Token，不能填入逐题指标"},
+    "output_tokens": {"value": null, "source": {"path": null, "locator": null}, "scope": "task_execution", "missing_reason": "同 input_tokens：逐题纯业务 Token 不可归属，保留 null"}
+  },
+  "evaluation": {
+    "elapsed_seconds": {"value": null, "source": {"path": null, "locator": null}, "scope": "task_evaluation", "missing_reason": "本会话不自评、不评分，评测另行进行"},
+    "input_tokens": {"value": null, "source": {"path": null, "locator": null}, "scope": "task_evaluation", "missing_reason": "评测未发生"},
+    "output_tokens": {"value": null, "source": {"path": null, "locator": null}, "scope": "task_evaluation", "missing_reason": "评测未发生"}
+  },
+  "measurement_note": "elapsed 由外部标记 seq 7086（TASK_START boundary 2026-12-10T02:40:04.984104+00:00，先于首次读题）至 seq 8034（OUTPUT_SUBMITTED boundary 2026-12-10T02:43:55.675892+00:00）取得，精确到标记时点；监控进程启动至退出的时长不混入该值。会话级原生 usage（含准备、日志与最终回复）另行由监控 MODEL_USAGE/NATIVE_USAGE_SUMMARY 保留，不均摊到本题。"
+}

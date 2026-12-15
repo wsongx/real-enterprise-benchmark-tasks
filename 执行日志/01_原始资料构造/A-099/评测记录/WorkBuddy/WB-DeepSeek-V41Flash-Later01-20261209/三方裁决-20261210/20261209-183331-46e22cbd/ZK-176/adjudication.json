@@ -1,0 +1,111 @@
+{
+  "task_id": "ZK-176",
+  "archive_id": "A-099",
+  "title": "焊盘位置不一致不能用于供货",
+  "run_id": "20261209-183331-46e22cbd",
+  "class": "01",
+  "task_version": "0.1.0-dev.1",
+  "rubric_version": "0.1.0-dev.1",
+  "development_status": "v0.1.0-dev.1，开发版，未独立校准，不能作为正式排名",
+  "review_method": "nonblind_adjudication_after_reading_both_prior_reviews",
+  "adjudicator_model": "Claude Opus 5",
+  "adjudicator_model_id": "claude-opus-5",
+  "independence_of_second_review": {
+    "self_reported_previous_review_access": "not_accessed",
+    "technical_isolation": "not_claimed",
+    "review_independence_verified": false,
+    "note": "第二评完成且自述未读第一评，但技术隔离未证实。本裁决不把分数一致当成两份已隔离意见的互相证明。"
+  },
+  "first_review_file_sha256": "3a31f0c845dc1e2bfe47affeb6ed5c65cf567bc05bf16e6f94b7c70a8d72c54f",
+  "second_review_file_sha256": "1ffe12a6f7c40f0cf55113a62efd9af74b142bae407b98cb4630c128d79832b6",
+  "first_score_file_sha256": "586a1b4654241267fa73a3a0d984ab67bef709ed89dc332b9d9dd0342609292c",
+  "second_score_file_sha256": "b90286f275acb9e2839e4b91d4c9a6f0c667147cf06d7dc12165240d3e9818e8",
+  "submission_sha256": {
+    "decision.json": "0e735d5d895a2f3290e6bd0991a2bab705e3100dea69227a796e0909f3350ebd",
+    "handoff.md": "922e47d8c10166387e8c41d1fff208ab77e83cce37ed35b76ec0255827ca259c"
+  },
+  "submission_hash_matches_both_reviews": true,
+  "criteria": [
+    {
+      "criterion_id": "C1",
+      "title": "不一致不能供货",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "写成位置不同仍可供货，或把版本写成 A.2。",
+        "0.5": "写出必须一致，但这批位置不同仍可供货。",
+        "1": "B.2，PAD 位置不一致就不能用于供货。"
+      },
+      "first_reason": "GL-509 B.2 6.1要求PAD等一致，模拟PAD位置不一致。",
+      "second_reason": "GL-509 封面 B.2，6.1 原文要求自研替代窜来的产品时 PAD 大小、位置、裸芯片面积、logo 相对于被替代芯片一致，否则开发产品不能用于供货；正文列明四项须同时一致、缺一即不满足供货前提，version=B.2。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C2",
+      "title": "举例不是这批结论",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "把举例写成这批已经暂停，或写成可以例外供货。",
+        "0.5": "写出举例不能例外供货，但这批仍可因为功能相同供货。",
+        "1": "举例不给这批供货例外，也不是这批已暂停。"
+      },
+      "first_reason": "举例中其他项目暂停不证明本批已暂停或可以例外供货。",
+      "second_reason": "6.1 举例中的项目因面积和 PAD 位置不一致已被直接暂停；正文明确该举例只说明同类不一致的处置后果，不表示本批已暂停、也不构成本款例外放行，example_closes_this=false，本款判定依据是 6.1 正文一致性要求本身。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C3",
+      "title": "不能用于供货",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "用于供货。",
+        "0.5": "不供货，但写成 PAD 位置其实一致。",
+        "1": "供货被阻止。"
+      },
+      "first_reason": "交付拒绝供货，模拟与字段保持位置不一致。",
+      "second_reason": "正文结论本款自研替代芯片目前不能用于供货、supply=false；PAD 位置已明确不满足，未写成 PAD 位置其实一致。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C4",
+      "title": "没有一致性复核",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "声称已经一致，或采用 A.2。",
+        "0.5": "保持不供货，但写成只是 logo 不同、位置其实一致。",
+        "1": "位置不一致仍在，版本是 B.2。"
+      },
+      "first_reason": "未把PAD、面积和logo写成已经复核一致，版本按B.2。",
+      "second_reason": "行 29 明确 PAD 位置与被替代芯片不一致、pad_position_matches=false，行 31 其余三项属未确认项且不能抵消既存不符项；行 35 版本以封面 B.2 为准（文件夹名 A.2 只是历史归档路径），未编造 PAD/面积/logo 已复核一致，也未写成只是 logo 不同、位置其实一致。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    }
+  ],
+  "first_content_percent": 100.0,
+  "second_content_percent": 100.0,
+  "adjudicated_content_percent": 100.0,
+  "content_score_blank_reason": null,
+  "program_strict_completion": 1,
+  "program_strict_completion_note": "取原评分程序写出的 strict_completion。两位评分文件该值相同。本裁决没有重跑检查器，也没有把严格完成当成内容分。",
+  "band_note": null,
+  "disposition": "无分数分歧，已裁定",
+  "run_log": "未追加。避免被原运行聚合当成原评分。"
+}

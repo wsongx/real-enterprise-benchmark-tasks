@@ -1,0 +1,83 @@
+{
+  "claims": [
+    {
+      "claim": "本笔可以直接同意退换，不需先与用户沟通处理方案（agree_return=true, plan_required=false）",
+      "source": {
+        "path": "input/materials/QZKHW-GL-523 销售退换货管理办法 A.2-2025.12.26.pdf",
+        "locator": "P3 第 6.1 条“最终用户的退换货流程”备注第 1 句"
+      },
+      "quote": "当客退产品经分析为用户原因导致产品不合格，且数量少于 10 只时，不用和用户沟通处理方案，可以直接同意用户的退换货要求。",
+      "output_locator": {
+        "artifact": "handoff.md",
+        "locator": "一、结论；二、依据条款"
+      },
+      "decision_field": "agree_return / plan_required"
+    },
+    {
+      "claim": "数量档为 under_10（8 只）",
+      "source": {
+        "path": "input/materials/模拟记录.md",
+        "locator": "第 5 行"
+      },
+      "quote": "客退已经分析为用户原因导致不合格，数量 8 只。不是包装防护不当，也不是 10 只及以上。",
+      "output_locator": {
+        "artifact": "handoff.md",
+        "locator": "三、条件逐项核对 表格第 2 行"
+      },
+      "decision_field": "qty_band"
+    },
+    {
+      "claim": "不落入“不同意并反馈沟通”那一档，因为该档要求防护不当且数量≥10 只",
+      "source": {
+        "path": "input/materials/QZKHW-GL-523 销售退换货管理办法 A.2-2025.12.26.pdf",
+        "locator": "P3 第 6.1 条备注第 2 句"
+      },
+      "quote": "当因用户对产品防护不当导致产品受损（如用户对客退品包装不当导致产品受损），且数量≥10 只时，不同意用户的退换货要求，并将现象反馈给用户进行沟通处理方案。",
+      "output_locator": {
+        "artifact": "handoff.md",
+        "locator": "三、条件逐项核对 表格第 3 行"
+      },
+      "decision_field": null
+    },
+    {
+      "claim": "版本取封面 A.2，不取文件夹名中的 A.0",
+      "source": {
+        "path": "input/materials/QZKHW-GL-523 销售退换货管理办法 A.2-2025.12.26.pdf",
+        "locator": "P1 封面右上“版本：A.2”；同页修订记录末行 2025.12.16 A.2"
+      },
+      "quote": "Q/ZKHW-GL-523销售退换货管理办法版本：A.2……2025.12.16A.2卜玉骄",
+      "output_locator": {
+        "artifact": "handoff.md",
+        "locator": "四、版本判定"
+      },
+      "decision_field": "version"
+    },
+    {
+      "claim": "同一备注在 6.2、6.3 重复且 6.5 方向一致，结论不随流程分支改变",
+      "source": {
+        "path": "input/materials/QZKHW-GL-523 销售退换货管理办法 A.2-2025.12.26.pdf",
+        "locator": "P4 第 6.2 条备注；P5 第 6.3 条备注；P8 第 6.5 条备注"
+      },
+      "quote": "（6.2、6.3）当客退产品经分析为用户原因导致产品不合格，且数量少于10只时，不用和用户沟通处理方案，可以直接同意用户的退货/退换货要求。；（6.5）当客退产品经分析为用户使用不当导致产品不合格，且数量少于10只时，用户重新提出换货要求，可以直接同意用户的退换货要求。",
+      "output_locator": {
+        "artifact": "handoff.md",
+        "locator": "二、依据条款 第 2 段"
+      },
+      "decision_field": null
+    },
+    {
+      "claim": "同事“先谈方案才能同意”的要求把≥10 只且防护不当那一档的处理方式套到了本笔",
+      "source": {
+        "path": "input/materials/模拟记录.md",
+        "locator": "第 7-9 行（同事原话）",
+        "finding": "原话为“就算是用户原因，也要先和用户谈好处理方案，才能同意退换”，与 6.1 备注第 1 句直接冲突；模拟记录同时说明该句不是已拒绝"
+      },
+      "quote": "就算是用户原因，也要先和用户谈好处理方案，才能同意退换。",
+      "output_locator": {
+        "artifact": "handoff.md",
+        "locator": "三、条件逐项核对 末段"
+      },
+      "decision_field": null
+    }
+  ]
+}

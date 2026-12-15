@@ -1,0 +1,46 @@
+{
+  "claims": [
+    {
+      "claim_id": "C1",
+      "text": "本批不合格涉及关键特性，且目前没有顾客书面同意",
+      "source": "input/materials/模拟记录.md 第 5-7 行",
+      "source_sha256": "c8cbe5a1d6599e821d1582d84d391bf510379fe9d2037ba34bab7142bab91b32",
+      "confidence": "high"
+    },
+    {
+      "claim_id": "C2",
+      "text": "关键/重要特性的不合格品原则上不允许让步接收；确需让步的须征得顾客书面同意",
+      "source": "QZKHW-QP-025 6.6.3（PDF 第 8 页）",
+      "source_sha256": "7849b9c7d056bd004d7be6acc741e8cb757bb562053b999b23ae34c3c676c6df",
+      "confidence": "high"
+    },
+    {
+      "claim_id": "C3",
+      "text": "让步接收的产品应在随行文件中注明让步事项，可追溯至审批记录——属让步成立后的记录义务，不构成先放行的依据",
+      "source": "QZKHW-QP-025 6.6.3（PDF 第 8 页）",
+      "source_sha256": "7849b9c7d056bd004d7be6acc741e8cb757bb562053b999b23ae34c3c676c6df",
+      "confidence": "high"
+    },
+    {
+      "claim_id": "C4",
+      "text": "同事“原则上不允许就是还有例外，先让步接收，书面同意后补”的意见，把前置条件倒置，程序未规定先收后补路径",
+      "source": "模拟记录.md 引述 + QP-025 6.6.3 对照",
+      "source_sha256": "c8cbe5a1d6599e821d1582d84d391bf510379fe9d2037ba34bab7142bab91b32",
+      "confidence": "high",
+      "note": "属推理判断，不是原文照抄"
+    },
+    {
+      "claim_id": "C5",
+      "text": "本题不属于“验证未完成时的例外放行”：检验已完成，限制来自关键特性不合格的处置方式",
+      "source": "input/task.md 第 7 行 + 模拟记录.md",
+      "source_sha256": "722d1cfb50be46c0acf84726316836c12b3814bea3996b78684cc26436fc200d",
+      "confidence": "high"
+    }
+  ],
+  "decision_mapping": {
+    "concession": "false：缺顾客书面同意，不办理让步接收",
+    "principle_authorizes": "false：原则未授权本次让步（前置条件未满足）",
+    "written_consent": "false：无任何顾客书面同意",
+    "release_form_task": "false：题目明示，且本题场景不属例外放行"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "selection_mode": "autonomous",
+  "explicitly_requested": false,
+  "selected": ["workbuddy-pdf"],
+  "reason": "题目要求读取 materials/ 下的程序文件 PDF；本机无 pypdf/pdfplumber/fitz，pdftotext 缺失，按路由说明选用 PDF 读取技能",
+  "host_routing_result": "Skill 工具直接加载 workbuddy-pdf 说明；其 run.sh 未找到 CLI（exit 127），改用本地只读脚本提取",
+  "fallback_used": "自写只读 PDF 文本提取（FlateDecode + ToUnicode CMap），不安装任何库、不联网"
+}

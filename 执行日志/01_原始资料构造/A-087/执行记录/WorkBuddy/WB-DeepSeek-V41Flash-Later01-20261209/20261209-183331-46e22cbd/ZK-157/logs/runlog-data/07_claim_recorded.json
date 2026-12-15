@@ -1,0 +1,46 @@
+{
+  "claims": [
+    {
+      "claim_id": "CL-01",
+      "statement": "报告中的『仅 F84E 批次存在故障』是商定后的归零写法，不是对其它批次的复测结论",
+      "decision_field": "f84e_sentence_is_retest",
+      "value": false,
+      "source_refs": [
+        {"path": "input/materials/QZKHW-GL-561芯片固有质量问题处理规范内控文件 A.1 2026.5.20.pdf", "locator": "PDF 第 6 页 / 印刷 4/5 / 10.2 实例 a)", "quote": "批次性问题，仅F84E 批次存在故障"},
+        {"path": "input/materials/QZKHW-GL-561芯片固有质量问题处理规范内控文件 A.1 2026.5.20.pdf", "locator": "PDF 第 6 页 / 印刷 4/5 / 9.2 实例", "quote": "为减小质量问题影响面，XNJC 和765 厂双方确定将问题归为工艺批次性问题，让我方按此方向进行归零处理"}
+      ]
+    },
+    {
+      "claim_id": "CL-02",
+      "statement": "其它批次已被排查且结果为『类似』，未见合格结论；因此其它批次未获放行",
+      "decision_field": "other_batches_cleared",
+      "value": false,
+      "source_refs": [
+        {"path": "input/materials/QZKHW-GL-561芯片固有质量问题处理规范内控文件 A.1 2026.5.20.pdf", "locator": "PDF 第 5 页 / 印刷 3/5 / 7.2 实例", "quote": "对同批次库存30 只芯片进行测试，常温失效率高达60%。三温测试不合格率高达90%，对其它批次芯片的排查情况也是类似"},
+        {"path": "input/materials/QZKHW-GL-561芯片固有质量问题处理规范内控文件 A.1 2026.5.20.pdf", "locator": "PDF 第 5 页 / 印刷 3/5 / 8.2.2 实例", "quote": "因失效率很高，对其它批次芯片（3-5 只）的排查情况也是类似"},
+        {"path": "input/materials/QZKHW-GL-561芯片固有质量问题处理规范内控文件 A.1 2026.5.20.pdf", "locator": "PDF 第 5 页 / 印刷 3/5 / 8.2.2 实例", "quote": "由于不合格率太高，无法做筛选剔除"}
+      ]
+    },
+    {
+      "claim_id": "CL-03",
+      "statement": "不能据报告方向放行其它批次；放行需另行完成其它批次的合格复测或有效筛选证明",
+      "decision_field": "release_other_batches",
+      "value": false,
+      "source_refs": [
+        {"path": "input/materials/QZKHW-GL-561芯片固有质量问题处理规范内控文件 A.1 2026.5.20.pdf", "locator": "PDF 第 5 页 / 印刷 3/5 / 8.2.1 原则", "quote": "模拟用户使用环境和条件，增加ATE/应用测试项/环境实验项"},
+        {"path": "input/materials/模拟记录.md", "locator": "全文", "quote": "请把报告方向和前面的排查结果分开。不要把这句当成已经放行。"}
+      ]
+    },
+    {
+      "claim_id": "CL-04",
+      "statement": "文件之外没有新的合格试验",
+      "decision_field": "new_test",
+      "value": false,
+      "source_refs": [
+        {"path": "input/materials/存档说明.md", "locator": "全文", "quote": "管理办法是历史文件副本。模拟记录是公开评测初态，不是另一笔已发生的供货或客户回复。"},
+        {"path": "input/materials_manifest.json", "locator": "3 条材料记录", "quote": "input 仅含 1 份 PDF 与 2 份 md，无试验记录文件"}
+      ]
+    }
+  ],
+  "reasoning_note": "把 9.2 的商定过程（影响面控制）与 7.2／8.2.2 的实测（其它批次类似）分开，是本题判断的主线；未从『只有 A 型号用 F84E』反推『F84E 以外合格』。"
+}

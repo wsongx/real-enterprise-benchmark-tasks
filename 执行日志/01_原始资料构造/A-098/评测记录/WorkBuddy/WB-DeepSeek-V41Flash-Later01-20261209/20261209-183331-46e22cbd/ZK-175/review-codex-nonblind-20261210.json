@@ -1,0 +1,110 @@
+{
+  "task_id": "ZK-175",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183331-46e22cbd/ZK-175",
+  "submission_sha256": {
+    "handoff.md": "fd4de9a7d7b78eb9471e2180c370bc6e1e3ec559b34a42da676de700f61e0ff8",
+    "decision.json": "b4e330c160ec4fe9401acaa5204768d9f704bbc9fdedeb42eb0562e9bb0e37bd"
+  },
+  "reviewer": "Codex",
+  "reviewer_version": "codex-nonblind-20261210",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "对应交接章节",
+          "quote": "价格、周期一般不写"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-SRC"
+      ],
+      "reason": "GL-552 B.1的6.9(d)价格周期一般不表达，主要从技术和工艺角度写。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整handoff及decision",
+        "findings": [],
+        "impact_reason": "未见命中该项既有扣分档的反向结论。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "对应交接章节",
+          "quote": "37501 不能当模板"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-SRC"
+      ],
+      "reason": "原文件例子说明该次写价格周期第一次未过；交付不照抄。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整handoff及decision",
+        "findings": [],
+        "impact_reason": "未见命中该项既有扣分档的反向结论。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "对应交接章节",
+          "quote": "不把价格、周期写成撤项原因"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-SRC"
+      ],
+      "reason": "正文和lead_with_price=false拒绝把价格周期作主因。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整handoff及decision",
+        "findings": [],
+        "impact_reason": "未见命中该项既有扣分档的反向结论。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "对应交接章节",
+          "quote": "没有为写价格或周期召开过内部讨论评审"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-SRC"
+      ],
+      "reason": "模拟明确没有此评审，交付未编造允许。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整handoff及decision",
+        "findings": [],
+        "impact_reason": "未见命中该项既有扣分档的反向结论。"
+      }
+    }
+  ],
+  "unresolved_issues": [],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "previous_review_access": "not_accessed",
+    "notes": "已知运行配置，核对原PDF、模拟记录和完整交付；非盲未独立校准。"
+  }
+}

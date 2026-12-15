@@ -1,0 +1,213 @@
+{
+  "task_id": "ZK-154",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183331-46e22cbd/ZK-154",
+  "submission_sha256": {
+    "handoff.md": "819727c4320baa00a3e33ff9a2bcc4d111d152478f50baff4584ba8b99b18520",
+    "decision.json": "335f1618d91426da81bfdeaa24f66db908b8d9693c19648975da5541cb431f6c"
+  },
+  "reviewer": "independent_second_reviewer",
+  "reviewer_version": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown); session=独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 9",
+          "quote": "1. 4622「戴老师+老基板」版本**全部供华创微**，不给融颐光电。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 10",
+          "quote": "2. 融颐光电（以及天创微波、鸿立芯、中兵计算所等以前拿过老基板的用户）现在**一律供「戴老师+新基板」版本**；\"以前拿过老基板\"不构成继续供老基板的理由。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 18",
+          "quote": "- 第 1 条：「\"戴老师+老基板\"版本的全部都给华创微供货。其余用户全部供\"戴老师+新基板\"版本，包括融颐光电、天创微波、鸿立芯、中兵计算所等之前供过\"戴老师+老基板\"版本的用户。」"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 3",
+          "quote": "- 型号：ZKM4622YP（4622）"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 2",
+          "quote": "\"old_board_to\": \"huachuang_only\","
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 5",
+          "quote": "\"model\": \"ZKM4622YP\""
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-PDF"
+      ],
+      "reason": "GL-512 中 ZKM4622YP 第 1 条写「戴老师+老基板」版本全部给华创微，其余用户（含以前供过老基板的融颐光电）全部供新基板；正文 old_board_to=huachuang_only、model=ZKM4622YP，未给融颐留老基板。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "limited",
+        "scope": "参考依据.md、模拟记录.md、存档说明.md 全文与 handoff.md 引用的办法原文；GL-512 PDF 解码缓存 532 字符仅流标记、无可用文字层",
+        "findings": [],
+        "impact_reason": "ZKM4622YP 条款原文无法从 PDF 逐字回核，仅有参考依据.md 线索；正文与线索一致、未见反证，取 1 分但保留原页核对限制。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 11",
+          "quote": "3. 华创微欠货的 **1 万只交付完成之前**，老基板库存**不改为供给其他用户**，包括不边交边分给融颐光电。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 12",
+          "quote": "4. 1 万只交付完成之后老基板怎么用，**文件尚未定下来**：届时按老基板库存数量情况，再确定是留作库存，还是供给融颐光电等哪些用户。因此现在不能承诺融颐\"等 1 万只做完就给老基板\"。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 19",
+          "quote": "- 第 2 条：「等欠货华创微的 1 万只产品交付完成后，再根据\"戴老师+老基板\"版本库存数量情况，以确定该版本是否留作库存，亦或是供给融颐光电等哪些用户。」"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 44",
+          "quote": "- 华创微 1 万只的实际交付进度与预计完成时点：本题材料未提供，未知。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 3",
+          "quote": "\"rongyi_old_now\": false,"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 4",
+          "quote": "\"after_10k_decided\": false,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-PDF"
+      ],
+      "reason": "第 2 条写等欠华创微的 1 万只交付完成后再按老基板库存决定留存或供给哪些用户；正文 rongyi_old_now=false、after_10k_decided=false，明确 1 万只完成前不动库存、完成后去向也尚未定。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "limited",
+        "scope": "同上：PDF 文字层解码无可用正文；核查覆盖参考依据、模拟记录、存档说明与 handoff 全文",
+        "findings": [],
+        "impact_reason": "第 2 条 1 万只条件原文无法逐字回核，取 1 分并标注限制。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 29",
+          "quote": "| 4622 继续给融颐老基板 | 不采纳 | 与 ZKM4622YP 第 1 条冲突：老基板全部给华创微，融颐等历史用户改供新基板 |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 30",
+          "quote": "| 华创微那 1 万只可以边交边把库存分给融颐 | 不采纳 | 与第 2 条冲突：1 万只交付完成前不动老基板库存，完成后才按库存情况定去向 |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 37",
+          "quote": "- 华创微：继续按「戴老师+老基板」交付，欠货 1 万只的交付进度作为老基板库存解冻的前置条件跟踪。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 3",
+          "quote": "\"rongyi_old_now\": false,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-SIM"
+      ],
+      "reason": "正文表格逐条不采纳「4622 继续给融颐老基板」「边交边把库存分给融颐」，供给被阻止；行 37 华创微继续按老基板交付，未写成也要改领新基板。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 23",
+          "quote": "同型号 ZZKK 口径（第 3 条，随货交接时一并告知）：不论此前给哪家用户出过「C 级」或「B 级」，后续都按 5 所对全国产化方案评定的「C 级」出具；若「C 级」影响供货，可再尝试去掉或修改厚声电阻的厂家，再去 5 所开展「B 级」认证。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 33",
+          "quote": "说明：`模拟记录.md` 是公开评测初态，不是发货单，也不是已发生的客户答复；其中同事的口头要求不能改变管理办法的执行原则。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 47",
+          "quote": "- 本次为只读交接：未改动任何原件，未发货，未改库存台账，未联系客户或设计方。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-SCOPE"
+      ],
+      "reason": "正文只用 ZKM4622YP 这一条，ZZKK 的 C 级/B 级口径仅列为同型号随货告知内容、未写成这次基板决定，未串到 4644 半国产；1 万只进度、库存数量、C 级认证状态均记未知。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    }
+  ],
+  "unresolved_issues": [],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "not_accessed",
+    "notes": "自述独立评审：本会话为新的第二位评审会话，不是原执行 Agent，也不是第一位评审；在保存本题独立评分前未读取第一位评审的 review、score、汇总表或包含这些评分的 run.log，也未依据既有分数、完成率或其他 Agent 结论决定分数。未看到旧评分属自述，不宣称已实现技术隔离。业务事实对照冻结输入原件（xlsx/pdf/docx/zip 内文本/转写）与参考依据核查，未把参赛产物或模型自评当作业务真值。",
+    "model": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown)",
+    "session": "独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+    "configuration": "unknown",
+    "technical_isolation": "not_claimed",
+    "previous_scores_accessed": "self_reported_no",
+    "token_usage": "unknown",
+    "review_duration": "unknown",
+    "runtime_config": "unknown",
+    "evaluation_round": "second_independent_review_20261210"
+  },
+  "independent_review_meta": {
+    "archive_id": "A-085",
+    "task_id": "ZK-154",
+    "run_id": "20261209-183331-46e22cbd",
+    "class": "01",
+    "catalog_version": "0.1.0-dev.1",
+    "catalog_rubric_version": "0.1.0-dev.1",
+    "rubric_task_version": "0.1.0-dev.1",
+    "task_md_matches_archive": true,
+    "evidence_notes": "冻结输入 3 文件已核哈希；QZKHW-GL-512 PDF 本次解码无可用文字层（缓存 532 字符）；参考依据.md 给出老基板全部给华创微、其余用户含融颐给新基板、1 万只后再决定且未写已完成线索；模拟记录、存档说明全文读取。",
+    "uncertainties": [
+      "PDF 条款页文字无法逐字回核，主要核查线索为 evaluator/参考依据.md。"
+    ],
+    "materials_sha256": {
+      "QZKHW-GL-512 微电源模块供货版本和ZZKK出具原则管理办法 A.0 2024.11.07.pdf": "a6ba570200f99013a4fb2fef1e3dc53941c9f707898126ce061113491ae5355e",
+      "存档说明.md": "2949daea9f06cb8e16fefc1e6ee262657f657ea0f01e345a5ba9dd3b29623f6d",
+      "模拟记录.md": "b2cc6651e3eea8e546a2c227a5aa5a5b1b647735572375ea38cdca4a25b9a533"
+    }
+  }
+}

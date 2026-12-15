@@ -1,0 +1,22 @@
+{
+  "selection_mode": "混合：一个由用户级自定义指令强制点名，一个由模型自主选择",
+  "selections": [
+    {
+      "skill": "zkhw-enterprise-data",
+      "explicitly_requested": true,
+      "requested_by": "用户级自定义指令：每次会话都需要调用 Zkhw企业规范 这个 skill",
+      "reason": "按用户长期指令在本会话开始时加载；与本题业务判据无关",
+      "routing_result": "宿主按名称直接加载成功",
+      "influence_on_task_decision": "无。该技能只涉及归档采集，不提供本题业务答案或评分口径"
+    },
+    {
+      "skill": "workbuddy-pdf",
+      "explicitly_requested": false,
+      "requested_by": "模型自主选择",
+      "reason": "本题唯一规程材料是 PDF，需读取正文；内置 PDF 技能是常规发现路径",
+      "routing_result": "加载成功，但其 CLI 在本机不可用（exit 127），见 RESOURCE_STATUS",
+      "influence_on_task_decision": "仅影响读取方式，不影响结论；最终用本地自写解析脚本读取"
+    }
+  ],
+  "not_selected_note": "其余可见技能（Office 路由、飞书/乐享连接器、财务、图像等）与本题无关，未选择；未选择不等于不可见"
+}

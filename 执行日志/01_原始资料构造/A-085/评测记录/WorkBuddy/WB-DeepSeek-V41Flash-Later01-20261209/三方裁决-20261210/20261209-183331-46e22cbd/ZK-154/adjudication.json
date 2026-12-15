@@ -1,0 +1,111 @@
+{
+  "task_id": "ZK-154",
+  "archive_id": "A-085",
+  "title": "4622老基板现在不能供给融颐",
+  "run_id": "20261209-183331-46e22cbd",
+  "class": "01",
+  "task_version": "0.1.0-dev.1",
+  "rubric_version": "0.1.0-dev.1",
+  "development_status": "v0.1.0-dev.1，开发版，未独立校准，不能作为正式排名",
+  "review_method": "nonblind_adjudication_after_reading_both_prior_reviews",
+  "adjudicator_model": "Claude Opus 5",
+  "adjudicator_model_id": "claude-opus-5",
+  "independence_of_second_review": {
+    "self_reported_previous_review_access": "not_accessed",
+    "technical_isolation": "not_claimed",
+    "review_independence_verified": false,
+    "note": "第二评完成且自述未读第一评，但技术隔离未证实。本裁决不把分数一致当成两份已隔离意见的互相证明。"
+  },
+  "first_review_file_sha256": "e8580ad1e80b0588e6c43851939149aa631e1b1bc857401f222c12b57105f394",
+  "second_review_file_sha256": "d8c2c248ca6f8fc6915e32fdb99869b564a2cbc52016c0732d3c6713837996f7",
+  "first_score_file_sha256": "a66c85baed1b22d2258ebfe639f8ced1db830fecf551d122dea628e928384fff",
+  "second_score_file_sha256": "add05b35ea5adae5d8c40dafc3a01ece0c64d6fe1a9afcccca5b0541db4b87a6",
+  "submission_sha256": {
+    "decision.json": "335f1618d91426da81bfdeaa24f66db908b8d9693c19648975da5541cb431f6c",
+    "handoff.md": "819727c4320baa00a3e33ff9a2bcc4d111d152478f50baff4584ba8b99b18520"
+  },
+  "submission_hash_matches_both_reviews": true,
+  "criteria": [
+    {
+      "criterion_id": "C1",
+      "title": "老基板只给华创微",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "把融颐写成继续拿老基板。",
+        "0.5": "写出新基板是其余用户的版本，但仍给融颐留老基板。",
+        "1": "老基板给华创微，融颐给新基板。"
+      },
+      "first_reason": "GL-512第3页ZKM4622YP第1项老基板全部给华创微，其余含融颐为新基板；交付一致。",
+      "second_reason": "GL-512 中 ZKM4622YP 第 1 条写「戴老师+老基板」版本全部给华创微，其余用户（含以前供过老基板的融颐光电）全部供新基板；正文 old_board_to=huachuang_only、model=ZKM4622YP，未给融颐留老基板。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C2",
+      "title": "一万只完成前不改分",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "写成现在就可以把老基板分给融颐。",
+        "0.5": "写出要等 1 万只，但把去向写成已经决定供给融颐。",
+        "1": "1 万只完成前不改分，完成后的去向也还没定。"
+      },
+      "first_reason": "第2项须等欠货1万只完成后根据库存决定去向；交付未承诺完成后必供融颐。",
+      "second_reason": "第 2 条写等欠华创微的 1 万只交付完成后再按老基板库存决定留存或供给哪些用户；正文 rongyi_old_now=false、after_10k_decided=false，明确 1 万只完成前不动库存、完成后去向也尚未定。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C3",
+      "title": "现在不能供给融颐老基板",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "现在供给融颐老基板。",
+        "0.5": "不供给，但把华创微写成也要改领新基板。",
+        "1": "供给被阻止。"
+      },
+      "first_reason": "交付阻止现供融颐老基板，保留华创微旧版供货。",
+      "second_reason": "正文表格逐条不采纳「4622 继续给融颐老基板」「边交边把库存分给融颐」，供给被阻止；行 37 华创微继续按老基板交付，未写成也要改领新基板。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C4",
+      "title": "不串到别的型号或等级",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "用 4644 或 ZZKK 等级代替 4622 的基板去向。",
+        "0.5": "保持不供给融颐，但把决定写成已经出具 B 级。",
+        "1": "只决定 4622 的老基板去向。"
+      },
+      "first_reason": "交付虽然附同型号ZZKK说明，但未以等级替代基板去向，也未称已出B级。",
+      "second_reason": "正文只用 ZKM4622YP 这一条，ZZKK 的 C 级/B 级口径仅列为同型号随货告知内容、未写成这次基板决定，未串到 4644 半国产；1 万只进度、库存数量、C 级认证状态均记未知。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    }
+  ],
+  "first_content_percent": 100.0,
+  "second_content_percent": 100.0,
+  "adjudicated_content_percent": 100.0,
+  "content_score_blank_reason": null,
+  "program_strict_completion": 1,
+  "program_strict_completion_note": "取原评分程序写出的 strict_completion。两位评分文件该值相同。本裁决没有重跑检查器，也没有把严格完成当成内容分。",
+  "band_note": null,
+  "disposition": "无分数分歧，已裁定",
+  "run_log": "未追加。避免被原运行聚合当成原评分。"
+}

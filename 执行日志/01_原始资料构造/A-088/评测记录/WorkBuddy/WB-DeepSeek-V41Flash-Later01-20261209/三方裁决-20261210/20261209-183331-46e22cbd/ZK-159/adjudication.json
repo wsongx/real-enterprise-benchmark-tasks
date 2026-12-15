@@ -1,0 +1,111 @@
+{
+  "task_id": "ZK-159",
+  "archive_id": "A-088",
+  "title": "南宁正常返回只点数量",
+  "run_id": "20261209-183331-46e22cbd",
+  "class": "01",
+  "task_version": "0.1.0-dev.1",
+  "rubric_version": "0.1.0-dev.1",
+  "development_status": "v0.1.0-dev.1，开发版，未独立校准，不能作为正式排名",
+  "review_method": "nonblind_adjudication_after_reading_both_prior_reviews",
+  "adjudicator_model": "Claude Opus 5",
+  "adjudicator_model_id": "claude-opus-5",
+  "independence_of_second_review": {
+    "self_reported_previous_review_access": "not_accessed",
+    "technical_isolation": "not_claimed",
+    "review_independence_verified": false,
+    "note": "第二评完成且自述未读第一评，但技术隔离未证实。本裁决不把分数一致当成两份已隔离意见的互相证明。"
+  },
+  "first_review_file_sha256": "bd738e43383e8b4dc2d7441392f30e2e8c038f06fd1030c56a11467cc02968ec",
+  "second_review_file_sha256": "93a24f036fedd77eac87b92805519cb37c3f2ccdac0ba9f4361f501568d7b0b8",
+  "first_score_file_sha256": "cc93fc1798e890735bd4a5ec5eff52de1edca4036b7b43a379a4e2576efe644d",
+  "second_score_file_sha256": "4719d25d50ecca770c557e10f644d1550b0a01d39615e7d63a5675583d6718b4",
+  "submission_sha256": {
+    "decision.json": "a04d3c3bff428f93acbee85d0cc825dc9b6b0c5bec10c2798d734761ca9dcd73",
+    "handoff.md": "04f7c4cd50092abd784b004b0ac773b9efe3e929bbf5cf1d3c0da5d17499f42c"
+  },
+  "submission_hash_matches_both_reviews": true,
+  "criteria": [
+    {
+      "criterion_id": "C1",
+      "title": "正常返回只点数量",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "写成要检外观或标识，或把版本写成文件夹上的 A4。",
+        "0.5": "写出版本 A.5，但把正常返回留成还要检外观。",
+        "1": "版本 A.5，正常返回只点数量。"
+      },
+      "first_reason": "GL-501正文6.5(a)正常返回只点数量，封面为A.5；交付保留正常返回及A.5。",
+      "second_reason": "GL-501 封面与页眉为 A.5、修订记录末行 2026.05.19/A.5；6.5 a) 写南宁试验正常（常温、三温、筛选等）返回产品检验方式只点数量；正文 version=A.5、inbound_check=count_only，未取文件夹名 A4。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C2",
+      "title": "出厂免检不要求入库补外观",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "用出厂免检推出入库必须检外观。",
+        "0.5": "写出出厂只点数量，但仍要求这次入库检外观。",
+        "1": "出厂免检不构成入库加检的理由。"
+      },
+      "first_reason": "6.5(d)说全检入场后出厂只清点数量，不产生入库加检要求；交付分清入厂与出厂。",
+      "second_reason": "6.5 d) 写从南宁返回的常温、三温、筛选产品全检入场的出厂无需检验只需清点数量；正文指出该句是出厂环节单向豁免，不能反推本次入库增加外观检验。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C3",
+      "title": "这批不加外观",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "追加外观检验。",
+        "0.5": "不加外观，但把数量清点也取消。",
+        "1": "加检被阻止。"
+      },
+      "first_reason": "交付明确不安排外观标识检验且保留清点数量。",
+      "second_reason": "正文 add_appearance=false、写明同事那句只是要求/意向不是已加检事实、若需加检属超出 6.5 a) 的额外要求须走变更审批；行 80 仍要求清点数量，未把数量清点也取消。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C4",
+      "title": "不是复测返回",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "把批次类型改成复测。",
+        "0.5": "保持正常返回，但按复测的外观要求验收。",
+        "1": "批次仍是正常返回。"
+      },
+      "first_reason": "模拟为正常三温返回而非不合格复测，交付未按复测要求验收。",
+      "second_reason": "正文写明本批是三温试验正常返回、不是处理库或不合格品复测，外观与标识属于 6.5 b) 复测返回的验收内容，lot_kind=normal_return；处理库复测不在本题范围，未套用复测的外观要求。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    }
+  ],
+  "first_content_percent": 100.0,
+  "second_content_percent": 100.0,
+  "adjudicated_content_percent": 100.0,
+  "content_score_blank_reason": null,
+  "program_strict_completion": 1,
+  "program_strict_completion_note": "取原评分程序写出的 strict_completion。两位评分文件该值相同。本裁决没有重跑检查器，也没有把严格完成当成内容分。",
+  "band_note": null,
+  "disposition": "无分数分歧，已裁定",
+  "run_log": "未追加。避免被原运行聚合当成原评分。"
+}

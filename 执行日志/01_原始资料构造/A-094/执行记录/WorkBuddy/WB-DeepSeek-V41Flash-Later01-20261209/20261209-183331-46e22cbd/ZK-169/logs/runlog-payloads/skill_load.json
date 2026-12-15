@@ -1,0 +1,15 @@
+{
+  "skill": "workbuddy-pdf",
+  "load_method": "Skill 工具，正文注入会话上下文",
+  "entry_path": "D:\\workbuddy\\workbuddypro\\versions\\5.12.0.4016\\resources\\app.asar.unpacked\\resources\\plugins\\workbuddy-builtin\\skills\\workbuddy-pdf\\SKILL.md",
+  "load_result": "success",
+  "bundled_cli_status": "unavailable",
+  "bundled_cli_detail": {
+    "invoked": "sh <skill_dir>/scripts/run.sh --help",
+    "exit_code": 127,
+    "message": "CLI not found; looked for $WORKBUDDY_PDF, <skill_dir>/bin/windows-x86_64/workbuddy-pdf.exe, and workbuddy-pdf on PATH",
+    "interpretation": "按技能说明，127 表示本机确实没有该 CLI；不是 69（组件下载未完成），因此未重试等待",
+    "consequence": "未使用技能自带提取路径，改用自写只读解析，结论需按 PDF 原页复核"
+  },
+  "body_entered_request": true
+}

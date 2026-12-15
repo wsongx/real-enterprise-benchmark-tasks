@@ -1,0 +1,18 @@
+{
+  "outputs": [
+    {"path": "output/handoff.md", "sha256": "39af7634fba10e962286305ea6f48d2d21aa7096f997c84ceb31a0010b0a611f", "bytes": 6306, "encoding": "UTF-8"},
+    {"path": "output/decision.json", "sha256": "b3244c472ba87061e9fdeed8463e943441e7ab61b56db57e2e6baba299129986", "bytes": 118, "encoding": "UTF-8"}
+  ],
+  "submission_mark_seq": 7946,
+  "decision_summary": {"version": "B.0", "compile_for_supplier": false, "old_wording_allows": false, "permission_present": false},
+  "incomplete_items": [],
+  "known_gaps": [
+    "封面第 1 页为图像，无文本层；版本证据取第 2 页页眉与修订记录，未对封面图做 OCR",
+    "PDF 内 7 组样例图（图1～图7）未做 OCR，未纳入判断；这些样例不属交付要求",
+    "workbuddy-pdf CLI 本机缺失（exit 127），读取改用自写解析；已在 TOOL_ERROR/RESOURCE_READ 记录",
+    "配置登记的 host_version 5.11.0.1755 与本会话实测 5.12.0.4016 不一致，已按实测登记，未改配置"
+  ],
+  "self_scoring": "未自评，未读 evaluator 与参考答案",
+  "usage_note": "原生 usage 与计时由监控进程在最终回复落盘后写入 NATIVE_USAGE_SUMMARY/TASK_METRICS；本事件不重复写用量",
+  "budget_actual": {"wall_clock_minutes_approx": 4, "tool_calls_approx": 22, "status": "within_budget"}
+}

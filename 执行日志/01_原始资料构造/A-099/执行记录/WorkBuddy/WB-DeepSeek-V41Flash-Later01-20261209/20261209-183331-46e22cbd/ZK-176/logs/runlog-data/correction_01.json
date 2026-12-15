@@ -1,0 +1,20 @@
+{
+  "correction_id": "COR-ZK176-01",
+  "corrects_seq": [7753, 7754],
+  "issue": "本题 CONFIG_SNAPSHOT 与 INPUT_SNAPSHOT 各出现两条：prepare 阶段 runner 已写入 seq 6966／6967，执行阶段我又追加了 seq 7753／7754，属重复登记。",
+  "authoritative_ref": {
+    "config_snapshot_seq": 6966,
+    "input_snapshot_seq": 6967,
+    "record_source": "runner_observed",
+    "note": "prepare 在同一把锁内写入，是本题领取时的权威快照"
+  },
+  "treatment": "seq 7753／7754 降级为补充观测（补充宿主版本实测值、材料逐项哈希与读取边界说明），不构成第二次快照，不重复计数；两者内容与 6966／6967 无冲突项。",
+  "conflicts_found": [],
+  "known_divergence": {
+    "field": "host_version",
+    "runner_value": "5.11.0.1755",
+    "observed_value": "5.12.0.4016",
+    "basis": "本会话环境变量 WORKBUDDY_APP_VERSION",
+    "resolution": "保留两值并说明来源，不改写 conditions 指纹 conditions_sha256=f2cebfbe7c46fec8387f72631818975a4b2d9bda028b770d3707608876e58e12"
+  }
+}

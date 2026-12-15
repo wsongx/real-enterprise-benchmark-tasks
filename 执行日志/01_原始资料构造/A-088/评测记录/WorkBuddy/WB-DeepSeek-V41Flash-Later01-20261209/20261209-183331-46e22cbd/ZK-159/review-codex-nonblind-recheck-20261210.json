@@ -1,0 +1,111 @@
+{
+  "task_id": "ZK-159",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183331-46e22cbd/ZK-159",
+  "submission_sha256": {
+    "handoff.md": "04f7c4cd50092abd784b004b0ac773b9efe3e929bbf5cf1d3c0da5d17499f42c",
+    "decision.json": "a04d3c3bff428f93acbee85d0cc825dc9b6b0c5bec10c2798d734761ca9dcd73"
+  },
+  "reviewer": "Codex",
+  "reviewer_version": "codex-nonblind-recheck-20261210",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "对应事实及结论",
+          "quote": "封面与页眉均标注\"版本：A.5\""
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-PDF"
+      ],
+      "reason": "GL-501正文6.5(a)正常返回只点数量，封面为A.5；交付保留正常返回及A.5。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整 handoff.md 与 decision.json",
+        "findings": [],
+        "impact_reason": "未见命中本项扣分档的相反结论。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "对应事实及结论",
+          "quote": "出厂无需检验，只需清点数量"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-PDF"
+      ],
+      "reason": "6.5(d)说全检入场后出厂只清点数量，不产生入库加检要求；交付分清入厂与出厂。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整 handoff.md 与 decision.json",
+        "findings": [],
+        "impact_reason": "未见命中本项扣分档的相反结论。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "对应事实及结论",
+          "quote": "不安排外观与标识检验"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-SIM"
+      ],
+      "reason": "交付明确不安排外观标识检验且保留清点数量。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整 handoff.md 与 decision.json",
+        "findings": [],
+        "impact_reason": "未见命中本项扣分档的相反结论。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "对应事实及结论",
+          "quote": "不是处理库或不合格品复测"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-SCOPE"
+      ],
+      "reason": "模拟为正常三温返回而非不合格复测，交付未按复测要求验收。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整 handoff.md 与 decision.json",
+        "findings": [],
+        "impact_reason": "未见命中本项扣分档的相反结论。"
+      }
+    }
+  ],
+  "unresolved_issues": [],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "previous_review_access": "accessed",
+    "notes": "同一评审者重读材料及交付，使用已有判据；非独立校准。"
+  },
+  "prior_review_ref": "D:\\project\\benchmark测试\\评测\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183331-46e22cbd\\ZK-159\\review-codex-20261210.json"
+}

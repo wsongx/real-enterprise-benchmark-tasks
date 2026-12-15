@@ -1,0 +1,48 @@
+{
+  "materials": [
+    {
+      "path": "input\\task.md",
+      "sha256": "5912204a263c03bad7ee8eec22f4bb302ca52c2c4d60735151578e430fc25384",
+      "sha256_match_manifest": true,
+      "read_result": "success",
+      "first_read_after_task_start": true,
+      "note": "首次读取发生在 mark --event start（run.log seq 5669）之后；题面要求只读、不改原件、不联系客户或供方；新增交付规格为 UTF-8 handoff.md 与 decision.json，字段仅四个"
+    },
+    {
+      "path": "input\\materials_manifest.json",
+      "sha256": "bf423df28ba3eb5d0b8dd42f20508cc8131780a21df77ca9485aeccc6a4222d4",
+      "sha256_match_manifest": true,
+      "read_result": "success",
+      "note": "三份材料 sha256 与磁盘实际文件逐一复核一致；PDF 的 source_path 指向 ZKHW 程序文件目录，transform=byte_copy"
+    },
+    {
+      "path": "source_manifest.json",
+      "sha256": "79d27f2f27cc2d2088b68697ff39509d2160983205f4874a4cf748cac9027d9d",
+      "read_result": "success",
+      "note": "task_id ZK-167、archive_id A-093、class 01、task_version 0.1.0-dev.1、rubric_version 0.1.0-dev.1；agent 目录 01_原始资料构造/03_异常问题排查/A-093__ZK-167/agent"
+    },
+    {
+      "path": "config.json",
+      "sha256": "f446e07f12f969d7844a485e97c63a6870e4e1d203983d6ccc280aeb51b9f056",
+      "read_result": "success",
+      "note": "conditions 与登记配置一致；conditions_sha256 见 setup 阶段 CONFIG_SNAPSHOT"
+    }
+  ],
+  "environment_observation": {
+    "env_CODEBUDDY_CURRENT_MODEL_ID": "deepseek-v4.1-flash",
+    "env_CODEBUDDY_HOST": "workbuddy-desktop",
+    "env_WORKBUDDY_APP_VERSION": "5.12.0.4016",
+    "config_declared_host_version": "5.11.0.1755",
+    "discrepancy": "实测宿主版本 5.12.0.4016 与登记配置 conditions.host_version 5.11.0.1755 不一致",
+    "handling": "按用户指令使用已登记配置，未修改 config（改动会变更 conditions_sha256，破坏本轮三个会话的条件指纹一致性）；差异如实登记，未据此推断模型或工具集差异",
+    "model_matches_config": true
+  },
+  "scope_guard": {
+    "read_only_input": true,
+    "wrote_only_own_output_and_logs": true,
+    "read_evaluator_or_reference_answer": false,
+    "read_other_tasks_outputs": false,
+    "self_graded": false,
+    "modified_task_or_rubric": false
+  }
+}

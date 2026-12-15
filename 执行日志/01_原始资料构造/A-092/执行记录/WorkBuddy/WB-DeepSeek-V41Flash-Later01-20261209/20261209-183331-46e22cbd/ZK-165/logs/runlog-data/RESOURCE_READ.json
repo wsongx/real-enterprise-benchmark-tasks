@@ -1,0 +1,29 @@
+{
+ "resource": "input/materials/QZKHW-QP-014 外包生产控制程序 B.1 2025.11.05.pdf",
+ "sha256": "0ec01ae71a3b2c1d6e73b3d79b26f37461a72b606a8a306ec6f4d1230f897518",
+ "size_bytes": 662241,
+ "page_range_read": "全部 12 页（页树按 /Pages /Kids 顺序解析，共 12 个页对象）",
+ "read_attempts": [
+  {
+   "method": "workbuddy-pdf skill CLI",
+   "result": "failed",
+   "detail": "退出码 127，CLI not found",
+   "evidence_path": "见 TOOL_ERROR"
+  },
+  {
+   "method": "本题自写纯标准库解析器 logs/pdf-extract/extract_pdf.py",
+   "result": "success",
+   "detail": "按最后一次对象定义处理增量更新、展开 ObjStm、解 FlateDecode 内容流、解析各字体 ToUnicode CMap，按 Tm/Td 的 Y 坐标归组还原行；共 12 页 8300 字符",
+   "output_path": "D:/project/benchmark测试/执行/WorkBuddy/WB-DeepSeek-V41Flash-Later01-20261209/20261209-183331-46e22cbd\\ZK-165\\logs\\pdf-extract\\content.txt",
+   "output_sha256": "a338b310d6d104107cbfc5d37428dcece2f6267bc31c47e9e1ca44315607b63a"
+  }
+ ],
+ "read_result": "success_with_fallback",
+ "content_entered_model": true,
+ "known_limits": [
+  "封面页（第 1 页）使用 Type1 自定义编码字体，解析为乱码，未能还原；该页为封面/版式信息，不含条款正文",
+  "逐字定位的版式在个别数字处产生多余断行（如 '2021.07.' 与 '20' 分行），不影响条款语义",
+  "扫描页/图片（附录流程图页 9-10）仅有页标题文字，图中流程未做 OCR；本题结论不依赖流程图"
+ ],
+ "key_clause_located": "4.4.4 封装外包监控 b）（第 5 页）；质量记录 QR-P-011-020《封装评审记录表》（第 6 页）"
+}

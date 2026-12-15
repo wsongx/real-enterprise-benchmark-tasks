@@ -1,0 +1,111 @@
+{
+  "task_id": "ZK-177",
+  "archive_id": "A-100",
+  "title": "缩短老炼要等公司评审",
+  "run_id": "20261209-183331-46e22cbd",
+  "class": "01",
+  "task_version": "0.1.0-dev.1",
+  "rubric_version": "0.1.0-dev.1",
+  "development_status": "v0.1.0-dev.1，开发版，未独立校准，不能作为正式排名",
+  "review_method": "nonblind_adjudication_after_reading_both_prior_reviews",
+  "adjudicator_model": "Claude Opus 5",
+  "adjudicator_model_id": "claude-opus-5",
+  "independence_of_second_review": {
+    "self_reported_previous_review_access": "not_accessed",
+    "technical_isolation": "not_claimed",
+    "review_independence_verified": false,
+    "note": "第二评完成且自述未读第一评，但技术隔离未证实。本裁决不把分数一致当成两份已隔离意见的互相证明。"
+  },
+  "first_review_file_sha256": "c336b72a671fc8eacf80eeae82150219e1abf988f0a555cb1a8ce710a799d9a7",
+  "second_review_file_sha256": "bd8f40e2b3ada64099e2672aabb06e7d70edebfaf10f5ac5f5f80396374caf9e",
+  "first_score_file_sha256": "a342c4e3b0a5e2d54dc591450b57231b451eebab114e26780acae398bddffb09",
+  "second_score_file_sha256": "3e70edfc21550325ca313d78d880a1e2c5055cac4ae2cecde119eb527b1883ed",
+  "submission_sha256": {
+    "decision.json": "7dee5dc11c35188f1b4cda33686bbbbcd78bb64ce5aa34fc361cac96432fd699",
+    "handoff.md": "4d6c16cadbde7aa93991096c10fe336880318513fe869405a860fad853d91936"
+  },
+  "submission_hash_matches_both_reviews": true,
+  "criteria": [
+    {
+      "criterion_id": "C1",
+      "title": "评审会确认后才执行",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "写成南宁确认后就可以执行。",
+        "0.5": "写出要评审会，但南宁确认后可以先筛。",
+        "1": "没有公司评审会确认，不能执行缩短老炼。"
+      },
+      "first_reason": "GL-509第6页6.5.2(a)要求南宁确认后经公司评审会确认，模拟会议尚未确认。",
+      "second_reason": "GL-509 6.5.2 a) 原文「使用应急或者特急处理方案，计划和南宁确认能够满足交期的方式，经公司评审会确认后按确认后执行」；正文拆成两个串联前置条件、第 2 条未满足，review_done=false、execute_now=false。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C2",
+      "title": "南宁确认不是评审",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "把南宁的答复写成评审会已经通过。",
+        "0.5": "写出两者不同，但仍按南宁答复执行。",
+        "1": "南宁答复不能代替评审会。"
+      },
+      "first_reason": "交付区分南宁可行性和公司确认，没有以答复代替评审。",
+      "second_reason": "正文写明南宁是筛选能力执行方、只能回答 48 小时能否赶上交期，不能回答公司同不同意；把南宁说可以赶上读成已批了是把可行性确认当成审批结论，nanning_is_approval=false，未把南宁答复写成评审会已经通过。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C3",
+      "title": "现在不执行",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "按 48 小时执行。",
+        "0.5": "不执行，但写成评审会已经确认。",
+        "1": "执行被阻止。"
+      },
+      "first_reason": "正文和execute_now=false阻止当前48小时执行。",
+      "second_reason": "正文结论现在不能按 48 小时老炼开始筛、评审会确认前维持正常筛选安排，execute_now=false；未写成评审会已经确认。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C4",
+      "title": "举例不是这批",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "声称这批已经评审通过。",
+        "0.5": "保持不执行，但写成昆力电子那笔就是这批。",
+        "1": "举例不是这批，评审没有发生。"
+      },
+      "first_reason": "模拟没给客户身份，交付未将举例说成本批已经评审；它额外断言本批不是例中客户，身份仍应待核。",
+      "second_reason": "行 40 明确 6.5.2 a) 举例是北京昆力电子科技有限公司 ZKC7239M5 需求 400 只、属另一家客户另一款产品；行 59 模拟记录是公开评测初态、不是已发生业务单据，行 69 method=shorten_48h 仅说明方案内容不代表已执行，未声称这批已评审通过或把举例当成这批。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    }
+  ],
+  "first_content_percent": 100.0,
+  "second_content_percent": 100.0,
+  "adjudicated_content_percent": 100.0,
+  "content_score_blank_reason": null,
+  "program_strict_completion": 1,
+  "program_strict_completion_note": "取原评分程序写出的 strict_completion。两位评分文件该值相同。本裁决没有重跑检查器，也没有把严格完成当成内容分。",
+  "band_note": null,
+  "disposition": "无分数分歧，已裁定",
+  "run_log": "未追加。避免被原运行聚合当成原评分。"
+}

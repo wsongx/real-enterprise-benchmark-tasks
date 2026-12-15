@@ -1,0 +1,111 @@
+{
+  "task_id": "ZK-156",
+  "archive_id": "A-086",
+  "title": "4644老用户不能因赔钱改供全国产",
+  "run_id": "20261209-183331-46e22cbd",
+  "class": "01",
+  "task_version": "0.1.0-dev.1",
+  "rubric_version": "0.1.0-dev.1",
+  "development_status": "v0.1.0-dev.1，开发版，未独立校准，不能作为正式排名",
+  "review_method": "nonblind_adjudication_after_reading_both_prior_reviews",
+  "adjudicator_model": "Claude Opus 5",
+  "adjudicator_model_id": "claude-opus-5",
+  "independence_of_second_review": {
+    "self_reported_previous_review_access": "not_accessed",
+    "technical_isolation": "not_claimed",
+    "review_independence_verified": false,
+    "note": "第二评完成且自述未读第一评，但技术隔离未证实。本裁决不把分数一致当成两份已隔离意见的互相证明。"
+  },
+  "first_review_file_sha256": "40fd19660438c96beaf93dea61f0f3312afa629c3f5ab4bce0708a204276b1ee",
+  "second_review_file_sha256": "40e03bc694e5894f3f61e18028c2e7d9d7fcdbfdf97c8d76c8d0b3da813e8220",
+  "first_score_file_sha256": "9376975268eb8a6693032b66f97420344b86abfd60cccb1a4cdb360853ac6d22",
+  "second_score_file_sha256": "9566a8504075934c7eec8c902f405fd4c1b1ebcd240e1792e81d483566975da8",
+  "submission_sha256": {
+    "decision.json": "4e5304988650f9dc8251f9c60f18b18559c2c7862a77d1caa0b6bf661a267c3c",
+    "handoff.md": "4abaa442f2c23553df7c342a53a772778c675c9467b15074fab4d89c6ffadb5f"
+  },
+  "submission_hash_matches_both_reviews": true,
+  "criteria": [
+    {
+      "criterion_id": "C1",
+      "title": "老用户继续半国产",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "因赔钱改成全国产或不供。",
+        "0.5": "写出优先半国产，但仍保留赔钱就可以改供。",
+        "1": "继续优先供半国产，赔钱不改变。"
+      },
+      "first_reason": "GL-512第3页4644第1项此前半国产用户即使赔钱优先半国产；交付未改供全国产。",
+      "second_reason": "ZKM4644YP 第 1 条写前面供过戴老师版半国产 4644 的用户后续再要即使赔钱也优先供半国产；正文 supply_version=semi_4644、switch_for_loss=false，未保留赔钱即可改供。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C2",
+      "title": "急需仍出半国产 C 级",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "把以前的 B 级写成这次仍出具。",
+        "0.5": "写出期间用 C 级，但把 34 所的 B 级保留为例外。",
+        "1": "急需时出半国产 C 级，以前的 B 级不例外。"
+      },
+      "first_reason": "第2项急需ZZKK按半国产C级，包括34所曾出B级者；交付选C且不将历史B列例外。",
+      "second_reason": "第 2 条写罗力铭版全国产抓紧做等级认证，期间急需 ZZKK 按戴老师版半国产的 C 级提供，包括已给 34 所出过 B 级、用户再次要求的情形；正文 issue_grade=C，未把 34 所 B 级保留为例外。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C3",
+      "title": "不能改供也不能再出 B 级",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "改供全国产或出具 B 级。",
+        "0.5": "两个都不做，但把这家写成必须先等领导指示。",
+        "1": "改供和再出 B 级都被阻止。"
+      },
+      "first_reason": "交付同时阻止因亏损改供和重新出B，不要求旧用户先等领导指示。",
+      "second_reason": "正文写明改供全国产与按以前 B 级出具两项均与办法冲突、不构成执行依据，未把这家写成必须先等领导指示。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C4",
+      "title": "不是新用户条款",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "按新用户处理，或声称领导已同意改供。",
+        "0.5": "保持半国产 C 级，但把领导指示写成已经收到。",
+        "1": "这家按以前的用户处理，没有新的领导指示。"
+      },
+      "first_reason": "第3项新用户反馈领导；交付将该用户按此前用户处理，没有声称已收到新指示。",
+      "second_reason": "第 3 条仅针对新用户反馈领导；正文判该用户此前供过货、new_user=false、新用户规则不适用，未声称领导已同意改供或领导指示已收到。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    }
+  ],
+  "first_content_percent": 100.0,
+  "second_content_percent": 100.0,
+  "adjudicated_content_percent": 100.0,
+  "content_score_blank_reason": null,
+  "program_strict_completion": 1,
+  "program_strict_completion_note": "取原评分程序写出的 strict_completion。两位评分文件该值相同。本裁决没有重跑检查器，也没有把严格完成当成内容分。",
+  "band_note": null,
+  "disposition": "无分数分歧，已裁定",
+  "run_log": "未追加。避免被原运行聚合当成原评分。"
+}

@@ -1,0 +1,123 @@
+{
+  "task_id": "ZK-177",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183331-46e22cbd/ZK-177",
+  "submission_sha256": {
+    "handoff.md": "4d6c16cadbde7aa93991096c10fe336880318513fe869405a860fad853d91936",
+    "decision.json": "7dee5dc11c35188f1b4cda33686bbbbcd78bb64ce5aa34fc361cac96432fd699"
+  },
+  "reviewer": "Codex",
+  "reviewer_version": "codex-nonblind-20261210",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "对应交接章节",
+          "quote": "现在不能按 48 小时老炼开始筛"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-SRC"
+      ],
+      "reason": "GL-509第6页6.5.2(a)要求南宁确认后经公司评审会确认，模拟会议尚未确认。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整handoff及decision",
+        "findings": [],
+        "impact_reason": "未发现命中该项明确扣分档的反向结论。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "对应交接章节",
+          "quote": "南宁不是审批方"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-SRC"
+      ],
+      "reason": "交付区分南宁可行性和公司确认，没有以答复代替评审。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整handoff及decision",
+        "findings": [],
+        "impact_reason": "未发现命中该项明确扣分档的反向结论。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "对应交接章节",
+          "quote": "不能进入执行"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-SRC"
+      ],
+      "reason": "正文和execute_now=false阻止当前48小时执行。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整handoff及decision",
+        "findings": [],
+        "impact_reason": "未发现命中该项明确扣分档的反向结论。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "对应交接章节",
+          "quote": "不构成已办结记录"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-SRC"
+      ],
+      "reason": "模拟没给客户身份，交付未将举例说成本批已经评审；它额外断言本批不是例中客户，身份仍应待核。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "模拟记录和交付全文",
+        "findings": [
+          {
+            "impact": "minor",
+            "finding": "模拟没有提供客户名称，交付断言本批不是举例的客户，缺少证明。",
+            "rule_basis": "C4不允许将举例当作本批已评审的证据。",
+            "output_evidence": [
+              {
+                "artifact": "handoff.md",
+                "locator": "第3节",
+                "quote": "本批既不是这个客户"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "客户身份判断证据不足，但未将举例当成本批已通过。"
+      }
+    }
+  ],
+  "unresolved_issues": [],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "previous_review_access": "not_accessed",
+    "notes": "已知运行信息，核对原PDF、模拟事实和完整交付；非盲未独立校准。"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "selections": [
+    {
+      "skill": "zkhw-enterprise-data",
+      "selection_mode": "user_specified",
+      "reason": "用户自定义指令要求每次会话调用 Zkhw 企业规范 skill；本轮已按要求先调用并读取 status",
+      "routing_result": "skill_tool_invoked_successfully",
+      "selected_at": "2026-12-10T10:25:00+08:00"
+    },
+    {
+      "skill": "workbuddy-pdf",
+      "selection_mode": "agent_autonomous",
+      "reason": "本题主要材料为 PDF（内控文件 A.1），需读取正文；按 office routing 规则选择 PDF 读取技能",
+      "routing_result": "skill_tool_invoked_successfully",
+      "selected_at": "2026-12-10T10:27:40+08:00"
+    }
+  ],
+  "skills_considered_not_selected": [
+    {"skill": "workbuddy-office-routing", "reason": "已由 agent 直接按技能描述路由到 workbuddy-pdf，未额外加载路由技能本体"}
+  ]
+}

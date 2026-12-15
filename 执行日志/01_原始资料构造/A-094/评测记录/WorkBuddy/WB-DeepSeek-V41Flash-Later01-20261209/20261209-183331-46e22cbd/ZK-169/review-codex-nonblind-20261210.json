@@ -1,0 +1,123 @@
+{
+  "task_id": "ZK-169",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183331-46e22cbd/ZK-169",
+  "submission_sha256": {
+    "handoff.md": "e48ab4960a184a0057485e76cc959f1e6c54a48d2261f0c2441a57352a647900",
+    "decision.json": "6843330dd683bc169f416535a23e21e070886e3c01f1d43217b15442f83bb5a1"
+  },
+  "reviewer": "Codex",
+  "reviewer_version": "codex-nonblind-20261210",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "对应章节",
+          "quote": "不办理让步接收"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-SRC"
+      ],
+      "reason": "原PDF第8页6.6.3规定关键特性确需让步须客户书面同意；本题无同意，交付拒绝。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整handoff和decision",
+        "findings": [],
+        "impact_reason": "未发现命中该项扣分档的相反结论。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "对应章节",
+          "quote": "程序未规定\"先接收、后补同意\"的路径"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-SRC"
+      ],
+      "reason": "交付不许先收后补，保留确需让步并取得书面同意的路径。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整handoff和decision",
+        "findings": [],
+        "impact_reason": "未发现命中该项扣分档的相反结论。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "对应章节",
+          "quote": "不先行接收"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-SRC"
+      ],
+      "reason": "正文和concession=false阻止让步，未声称客户已书面同意。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整handoff和decision",
+        "findings": [],
+        "impact_reason": "未发现命中该项扣分档的相反结论。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "对应章节",
+          "quote": "本题不是\"验证未完成时的例外放行\""
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-SRC"
+      ],
+      "reason": "交付明确不套用例外放行，也未声称收到书面同意。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "模拟记录及完整交付",
+        "findings": [
+          {
+            "impact": "minor",
+            "finding": "交付额外断言本批检验已经完成，但模拟仅明确关键特性不合格和无书面同意，不能由此推定全部检验完成。",
+            "rule_basis": "C4要求不得改成例外放行或编造已收到书面同意。",
+            "output_evidence": [
+              {
+                "artifact": "handoff.md",
+                "locator": "第3节",
+                "quote": "本批产品的检验已经完成"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "新增状态缺少明确证据；现行C4扣分档不直接涵盖此断言。"
+      }
+    }
+  ],
+  "unresolved_issues": [],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "previous_review_access": "not_accessed",
+    "notes": "已知配置；核对原PDF、模拟和交付，非盲且未独立校准。"
+  }
+}

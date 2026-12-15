@@ -1,0 +1,29 @@
+{
+  "selections": [
+    {
+      "skill": "zkhw-enterprise-data",
+      "trigger": "explicit",
+      "trigger_source": "用户级自定义指令（每次会话加载 Zkhw 企业规范）",
+      "host_routing_result": "Skill 工具加载成功，正文注入本次请求",
+      "purpose_in_task": "会话归档口径；不参与本题业务判断"
+    },
+    {
+      "skill": "workbuddy-pdf",
+      "trigger": "autonomous",
+      "trigger_source": "任务需要读取 input/materials 下的管理办法 PDF",
+      "host_routing_result": "Skill 工具加载成功；其 CLI 本机缺失（退出码 127），改走替代解析路径",
+      "purpose_in_task": "PDF 只读解析规程"
+    }
+  ],
+  "not_selected": [
+    {
+      "skill": "workbuddy-office-routing / workbuddy-docx",
+      "reason": "交付物为 handoff.md 与 decision.json，不涉及 Office 文档生成或编辑"
+    },
+    {
+      "skill": "workbuddy-sheetagent",
+      "reason": "本题无表格文件"
+    }
+  ],
+  "task_instruction_about_skills": "题面未指定技能；未安装、未修改任何技能。"
+}

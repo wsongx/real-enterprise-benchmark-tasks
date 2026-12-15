@@ -1,0 +1,30 @@
+{
+  "task_outcome": "delivered",
+  "outputs": [
+    {"path": "ZK-172\\output\\handoff.md", "bytes": 4416, "sha256": "b0b6a0c869b93028655838ebb9ceea28ed869af280249366ddc4c91aac09e9ed", "encoding": "UTF-8"},
+    {"path": "ZK-172\\output\\decision.json", "bytes": 106, "sha256": "6c6f7508cc6fa4a3b513156a85ef0912c7190e8eafd77e6fcfccdeac8e395fdf", "encoding": "UTF-8"}
+  ],
+  "decision_values": {"version": "B.1", "start_project": false, "both_unable": true, "datasheet_substitutes": false},
+  "time_boundary": {
+    "start": "TASK_START（mark --event start，seq 5778，external_marker）",
+    "submit": "OUTPUT_SUBMITTED（mark --event submit，seq 6463，external_marker）",
+    "source": "外部标记的真实边界，非监控时长、非产物 mtime",
+    "note": "start 早于首次读取 task.md 与 materials；读取流程说明与监控文档发生在 start 之前，但不属于本题业务材料"
+  },
+  "unfinished": [
+    "未自评、未评分（执行阶段按协议不自评；逐 C 评审由独立上下文完成）",
+    "未验证宿主账单完整性：原生快照只覆盖已记录调用",
+    "思考档位仍未知（宿主未暴露）"
+  ],
+  "deviations": [
+    {"item": "宿主版本", "detail": "登记 5.11.0.1755，本题实测 5.12.0.4016，已在 CONFIG_SNAPSHOT 登记，未改配置"},
+    {"item": "PDF 读取工具", "detail": "workbuddy-pdf CLI 在本机不存在（退出码 127），改用本机 PyMuPDF 只读提取；见 TOOL_ERROR / RETRY"}
+  ],
+  "integrity": {
+    "input_modified": false,
+    "evaluator_read": false,
+    "other_task_outputs_read": false,
+    "skills_installed_or_modified": false,
+    "model_or_settings_changed": false
+  }
+}

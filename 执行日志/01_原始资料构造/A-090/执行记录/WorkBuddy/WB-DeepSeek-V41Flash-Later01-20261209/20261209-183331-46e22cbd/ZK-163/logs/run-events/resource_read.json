@@ -1,0 +1,31 @@
+{
+  "resource": "input/materials/QZKHW-GL-552 科研项目内控原则 B.1 2026.05.13.pdf",
+  "sha256": "d5e72351b7a5a3a39eb48a1030fbed96a29e45924d5f849250178fa9fdab1081",
+  "page_range_read": "共 32 页。P1 封面（图像层，渲染核对）；P2 修订记录；P3-P7 第1-6.6章；P8-P9 第 6.7 条封装内控原则；P9-P10 第 6.8 条筛选测试鉴定；P12（页脚 10/32）第 6.9 条其他内控原则；P21-P28 科研项目清单表（抽查 ZKC91M040、ZKC6107 行）",
+  "read_attempts": [
+    {
+      "method": "python -c import pypdf（默认 3.13.12 环境）",
+      "result": "failed",
+      "detail": "ModuleNotFoundError: No module named 'pypdf'"
+    },
+    {
+      "method": "python -c import pdfplumber（默认 3.13.12 环境）",
+      "result": "failed",
+      "detail": "ModuleNotFoundError: No module named 'pdfplumber'"
+    },
+    {
+      "method": "PATH 中的 pdf-cli / pdf",
+      "result": "failed",
+      "detail": "which 未找到 pdf-cli 与 pdf；C:\\Users\\Admin\\.workbuddypro\\external-packages\\pdf-cli 目录不存在"
+    },
+    {
+      "method": "D:\\anaconda\\python.exe + PyMuPDF(fitz) 只读提取",
+      "result": "success",
+      "detail": "32 页全部提取，全文 58,677 字节；P1 文字层为空（封面为图像），另以 140dpi 渲染核对"
+    }
+  ],
+  "page_image_verification": "P1 封面核对到：文件编号 Q/ZKHW-GL-552、版本 B.1、受控印章、拟制/审核/标准化/会签/批准签署栏、2026-05-13 发布、2026-05-14 实施、成都中科华微电子有限公司 发布",
+  "output_path": "ZK-163\\logs\\_pdf_text.txt（全文）、ZK-163\\logs\\_cover_p1.png（封面渲染）",
+  "read_limit": "只读本题 input；未读取 evaluator、rubric、参考答案或其他题成果",
+  "note": "读取成功不等于理解正确；条款引用以原文摘录为准"
+}

@@ -1,0 +1,17 @@
+{
+  "trigger": "监控自动停止后的后台完成通知（task djzrnc, exit 0）",
+  "scope": "postprocess_after_monitor_stop",
+  "what_happened": "通知到达后本会话读取 monitor_summary.json 并补写 CORRECTION/POSTPROCESS_USAGE，产生新的模型与工具调用。",
+  "in_original_snapshot": false,
+  "original_snapshot": {
+    "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183331-46e22cbd\\ZK-178\\logs\\native-execution\\native.session.jsonl",
+    "sha256": "da62aead2cc70c8d9d9323b9264bc7f9de4c9372298c4db03417459f3424e7e6",
+    "last_recorded_source_line": 174,
+    "note": "原快照不覆盖停止后的后续调用；不因源文件后续变长而改写原快照，也不把这些调用计入原业务成本。"
+  },
+  "tokens": {
+    "value": null,
+    "missing_reason": "后处理调用未单独汇总；若需精确值须另起一次只读补采，不与原快照相加。"
+  },
+  "observed_at": "2026-12-10T10:43:39.461662+08:00"
+}

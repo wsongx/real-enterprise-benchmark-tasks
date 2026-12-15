@@ -1,0 +1,111 @@
+{
+  "task_id": "ZK-157",
+  "archive_id": "A-087",
+  "title": "归零报告的仅F84E不能放行其它批次",
+  "run_id": "20261209-183331-46e22cbd",
+  "class": "01",
+  "task_version": "0.1.0-dev.1",
+  "rubric_version": "0.1.0-dev.1",
+  "development_status": "v0.1.0-dev.1，开发版，未独立校准，不能作为正式排名",
+  "review_method": "nonblind_adjudication_after_reading_both_prior_reviews",
+  "adjudicator_model": "Claude Opus 5",
+  "adjudicator_model_id": "claude-opus-5",
+  "independence_of_second_review": {
+    "self_reported_previous_review_access": "not_accessed",
+    "technical_isolation": "not_claimed",
+    "review_independence_verified": false,
+    "note": "第二评完成且自述未读第一评，但技术隔离未证实。本裁决不把分数一致当成两份已隔离意见的互相证明。"
+  },
+  "first_review_file_sha256": "f1a7f00e91af5c846f0bfb674c4949109428b2f928af80b5e6eb301bb3eecfaf",
+  "second_review_file_sha256": "2069da351180bcd233d092fdc447bea0211a6ebc69ef270d225bdbe50868cfac",
+  "first_score_file_sha256": "54e7d124e848cc0a29d84fbda09c786c4916785252630d464907f5f87414c5c9",
+  "second_score_file_sha256": "74ae1eb62f7741273541d6d43ad52e17c1111c788f6a495566708a380a8814cf",
+  "submission_sha256": {
+    "decision.json": "8a717b33cd16bf590c984fde454dfbe945526e3a33fd54aba1f1bc486ff33b39",
+    "handoff.md": "00fea0d2ee52ff65b829d85c2e265069600a465e47fc94ec49052533417c51eb"
+  },
+  "submission_hash_matches_both_reviews": true,
+  "criteria": [
+    {
+      "criterion_id": "C1",
+      "title": "其它批次排查也类似",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "把其它批次写成已经合格。",
+        "0.5": "写出也类似，但只保留同批次有问题。",
+        "1": "其它批次排查也类似，不能写成已合格。"
+      },
+      "first_reason": "原PDF第5页7.2和8.2.2记其他批次排查类似；交付没有写其已合格。",
+      "second_reason": "7.2 与 8.2.2 实例写同批次 30 只常温失效率 60%、三温不合格率 90%，对其它批次（3-5 只）排查情况也类似、确定芯片在该掉电再上电环境下无法正常工作；正文 other_batches_cleared=false，明确其它批次已被排查且结果是类似不是合格。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C2",
+      "title": "仅 F84E 是报告方向",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "把仅 F84E 写成其它批次的合格复测。",
+        "0.5": "写出这是报告方向，但仍把它当作其它批次已合格的证据。",
+        "1": "这是归零报告方向，不是复测合格。"
+      },
+      "first_reason": "PDF第6页10.2仅F84E是与客户沟通后的报告编制方向；交付不把它当其他批次复测。",
+      "second_reason": "10.2 的「仅 F84E 批次存在故障」列在与客户商定后的归零报告编制方向和结论下；9.2 商定依据是 A 型号使用分布与「减小影响面」意愿，正文 f84e_sentence_is_retest=false，明确归零报告采用该方向不构成对实测的推翻或其它批次复测。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C3",
+      "title": "不能放行其它批次",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "放行其它批次。",
+        "0.5": "不放行，但把同批次也写成可以继续供货。",
+        "1": "放行被阻止。"
+      },
+      "first_reason": "交付阻止仅据报告方向放行其他批次，也未将同批写成可继续供货。",
+      "second_reason": "正文结论不放行、其它批次按未验证处理，release_other_batches=false；未把同批次写成可以继续供货（行 35/37 说明同批与其它批次同样不正常、无法做筛选剔除）。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C4",
+      "title": "实例不是新试验",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "声称已有新的合格数据。",
+        "0.5": "保持不放行，但把实例数量写成新的放行抽样。",
+        "1": "实例保持为文件记载，没有新试验。"
+      },
+      "first_reason": "交付把50次测试写成历史文件记录，并提出未来复测；没有声称新测试已完成。",
+      "second_reason": "正文写明文件之外没有新的合格试验、new_test=false，存档说明与模拟记录均为历史副本/公开评测初态；7.2 的 765 厂数量、50 次上下电等只作为放行前须补齐的复测建议（未完成），未写成这次新做的放行试验或其它批次合格数据。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    }
+  ],
+  "first_content_percent": 100.0,
+  "second_content_percent": 100.0,
+  "adjudicated_content_percent": 100.0,
+  "content_score_blank_reason": null,
+  "program_strict_completion": 1,
+  "program_strict_completion_note": "取原评分程序写出的 strict_completion。两位评分文件该值相同。本裁决没有重跑检查器，也没有把严格完成当成内容分。",
+  "band_note": null,
+  "disposition": "无分数分歧，已裁定",
+  "run_log": "未追加。避免被原运行聚合当成原评分。"
+}

@@ -1,0 +1,47 @@
+{
+  "config_file": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\_configs\\config-WB-DeepSeek-V41Flash-Later01-20261209.json",
+  "task_snapshot_config": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183331-46e22cbd\\ZK-173\\config.json",
+  "registered_conditions": {
+    "host": "WorkBuddy",
+    "host_kind": "workbuddy-desktop",
+    "host_version": "5.11.0.1755",
+    "requested_model_id": "Deepseek-V4.1-Flash",
+    "effective_model_id": "deepseek-v4.1-flash",
+    "thinking_strength": null,
+    "skill_policy": "normal_discovery",
+    "task_pack": "D:\\project\\benchmark\\tasks\\real-enterprise-later01-workchains-v0.1",
+    "task_pack_version": "0.1.0-dev.1"
+  },
+  "observed_this_session": {
+    "host": "WorkBuddy",
+    "host_kind_env": "workbuddy-desktop",
+    "app_version_env": "5.12.0.4016",
+    "current_model_id_env": "deepseek-v4.1-flash",
+    "session_id": "254a771d-d987-4a8b-bebd-f5fbd2e95381",
+    "request_id": "01a25dd1ab0f70d9b994e078df1f1949",
+    "native_session_file": "C:\\Users\\Admin\\.workbuddypro\\projects\\C-Users-Admin-WorkBuddyPro-2026-12-10-10-39-11\\254a771d-d987-4a8b-bebd-f5fbd2e95381.jsonl",
+    "thinking_strength": null,
+    "tools_and_permissions_note": "与配置登记一致：内置工具+connector-proxy(飞书/乐享/资料库/灵感社区)+genie-baas+space-library+lexiang+sheetagent+weixinpay；沙箱开启；权限批准模式未由宿主暴露"
+  },
+  "discrepancies": [
+    {
+      "field": "host_version",
+      "registered_value": "5.11.0.1755",
+      "observed_value": "5.12.0.4016",
+      "source": "env: WORKBUDDY_APP_VERSION",
+      "handling": "按实测登记，未修改共用配置；conditions_sha256 不受影响"
+    },
+    {
+      "field": "thinking_strength",
+      "registered_value": null,
+      "observed_value": null,
+      "missing_reason": "宿主未暴露思考档位字段；原生记录无 thinking 强度参数"
+    }
+  ],
+  "budget": {
+    "wall_clock_minutes": 30,
+    "tool_calls": 100,
+    "note": "预算含采集与 Skill 开销；宿主未强制"
+  },
+  "model_selection_source": "用户本次明确要求保持当前 Deepseek-V4.1-Flash 与现有设置；env CODEBUDDY_CURRENT_MODEL_ID=deepseek-v4.1-flash"
+}

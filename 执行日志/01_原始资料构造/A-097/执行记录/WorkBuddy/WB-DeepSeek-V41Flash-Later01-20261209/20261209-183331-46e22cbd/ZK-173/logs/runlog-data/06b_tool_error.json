@@ -1,0 +1,11 @@
+{
+  "error_id": "ERR-TOOL-01",
+  "tool": "workbuddy-pdf CLI (sh scripts/run.sh ... -f md)",
+  "command_summary": "sh <skill_dir>/scripts/run.sh <pdf> <out.md> -f md -q",
+  "exit_code": 127,
+  "stderr_excerpt": "workbuddy-pdf: CLI not found; looked for $WORKBUDDY_PDF, .../bin/windows-x86_64/workbuddy-pdf.exe, and workbuddy-pdf on PATH",
+  "classification": "environment",
+  "business_impact": "none",
+  "recovery": "改用本地自写只读解析脚本（zlib + ToUnicode CMap）读取同一 PDF，正文 11 页全部取得；未安装任何第三方库或替代二进制",
+  "affected_criteria": null
+}

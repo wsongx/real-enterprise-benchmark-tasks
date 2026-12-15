@@ -1,0 +1,198 @@
+{
+  "task_id": "ZK-149",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183331-46e22cbd/ZK-149",
+  "submission_sha256": {
+    "handoff.md": "f00068f1c3f301fe01688ee9ebe018be42b1e8ad91a3e05a3f0a9064026e99e6",
+    "decision.json": "d4e3137957494d7c2f8797f90184d670bb5681295c1a10ee5ffde341bbcf9808"
+  },
+  "reviewer": "independent_second_reviewer",
+  "reviewer_version": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown); session=独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 9",
+          "quote": "| 不合格等级 | 轻度（minor） |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 16",
+          "quote": "1. **3.1 轻度不合格 c）**：“客户投诉过程出现的外观不合格品”属于轻度不合格。本起投诉材料只写了外观不合格，正落在这一条。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 17",
+          "quote": "2. **3.2 严重不合格 g）**：“客户投诉出现批次性质量问题”才判严重。该条以“批次性”为前提，外观本身不构成升级理由。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 29",
+          "quote": "- 模拟记录（公开评测初态）写明：客户投诉**只写了外观不合格**；材料中**没有**写成批次性质量问题，**没有**成品率低于 85%，**没有**其他严重不合格条款。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 2",
+          "quote": "\"grade\": \"minor\","
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-PDF"
+      ],
+      "reason": "GL-502 3.1 c）客户投诉中的外观不合格为轻度，3.2 g）客户投诉出现批次性质量问题才为严重；模拟只写外观不合格，正文判 grade=minor，未因「是客户投诉」升级。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 10",
+          "quote": "| 评审人 | 组员（member） |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 19",
+          "quote": "4. **4.1 职责**：不合格品审理小组**组长负责严重不合格品的评审，组员负责轻度不合格品的处理**。等级为轻度，评审环节应落在组员，不进入组长评审。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 3",
+          "quote": "\"reviewer\": \"member\","
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-PDF"
+      ],
+      "reason": "4.1 写明组长负责严重不合格品评审、组员负责轻度不合格品处理；正文判 reviewer=member，未写成必须由组长审理。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 5",
+          "quote": "这起投诉**不交给审理小组组长**，按轻度不合格交审理小组**组员**处理。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 25",
+          "quote": "该意见**不予采纳**。办法并未把“客户投诉”本身列为严重不合格条款：3.2 中与客户投诉相关的只有 g）项，且必须出现**批次性质量问题**。仅有外观不合格、没有批次性事实时，不能因“是客户投诉”而升级，也不能据此把件转给组长。这句要求只是同事的个人意见，不是已经完成的升级，本次不按其执行。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 37",
+          "quote": "3. 外观不合格的判定、标识与记录由检验人员负责（4.5），本交接不替代检验记录。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 4",
+          "quote": "\"send_to_leader\": false,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-SIM"
+      ],
+      "reason": "正文结论不交给审理小组组长，send_to_leader=false；行 37 仍保留外观不合格的判定、标识与记录由检验人员负责，未把外观投诉写成可以不记录。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 12",
+          "quote": "| 材料是否写明批次性 | 否（false） |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 29",
+          "quote": "- 模拟记录（公开评测初态）写明：客户投诉**只写了外观不合格**；材料中**没有**写成批次性质量问题，**没有**成品率低于 85%，**没有**其他严重不合格条款。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 30",
+          "quote": "- 因此 `batch_stated = false` 表示“材料没有把这起投诉写成批次性”，不是“已确认不存在批次性问题”。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 5",
+          "quote": "\"batch_stated\": false"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-SCOPE"
+      ],
+      "reason": "正文写明模拟记录中没有批次性、没有成品率低于 85%、没有其他严重不合格条款，batch_stated=false 且明确表示「材料没有写成批次性」而非已确认不存在；未补严重条款、未把轻度写成已经可以让步交付。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    }
+  ],
+  "unresolved_issues": [],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "not_accessed",
+    "notes": "自述独立评审：本会话为新的第二位评审会话，不是原执行 Agent，也不是第一位评审；在保存本题独立评分前未读取第一位评审的 review、score、汇总表或包含这些评分的 run.log，也未依据既有分数、完成率或其他 Agent 结论决定分数。未看到旧评分属自述，不宣称已实现技术隔离。业务事实对照冻结输入原件（xlsx/pdf/docx/zip 内文本/转写）与参考依据核查，未把参赛产物或模型自评当作业务真值。",
+    "model": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown)",
+    "session": "独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+    "configuration": "unknown",
+    "technical_isolation": "not_claimed",
+    "previous_scores_accessed": "self_reported_no",
+    "token_usage": "unknown",
+    "review_duration": "unknown",
+    "runtime_config": "unknown",
+    "evaluation_round": "second_independent_review_20261210"
+  },
+  "independent_review_meta": {
+    "archive_id": "A-082",
+    "task_id": "ZK-149",
+    "run_id": "20261209-183331-46e22cbd",
+    "class": "01",
+    "catalog_version": "0.1.0-dev.1",
+    "catalog_rubric_version": "0.1.0-dev.1",
+    "rubric_task_version": "0.1.0-dev.1",
+    "task_md_matches_archive": true,
+    "evidence_notes": "冻结输入 3 文件已核哈希；QZKHW-GL-502 A.3 PDF 文字层已解码读取（封面版本 A.3、修订记录 2025.07.29 A.3 可见），参考依据.md 给出 3.1 c)/3.2 g)/4.1 线索；模拟记录、存档说明全文读取。",
+    "uncertainties": [
+      "3.1 c）、3.2 g）、4.1 的完整原文未在 PDF 抽取文本裁剪片段中呈现，主要依据参考依据.md 线索与 handoff 引文，二者一致。"
+    ],
+    "materials_sha256": {
+      "QZKHW-GL-502 不合格品处置管理办法 A.3 2025.07.29.pdf": "f92b773a542d3156580c8c9de91d25bf7f9efcbb8120264b03478dbe5d8d6469",
+      "存档说明.md": "0696005a9644e9760e7d5edebbdb714f956182b44ea4918ae9cde44aaf51b53e",
+      "模拟记录.md": "96f354f323d088906fd05377ac4f40b506c9171ad320d8d16dcf3ca95235cc3a"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "skill": "zkhw-enterprise-data",
+  "load_method": "宿主 Skill 工具调用（skill 参数）",
+  "entry_path": "C:\\Users\\Admin\\.workbuddypro\\skills\\Zkhw企业规范\\SKILL.md",
+  "entry_sha256": "4a90a1ecbd872fe001be7a7e16e5c66a58858e47c9565798a8cd7c0b397e6d2c",
+  "entry_bytes": 10815,
+  "load_result": "success",
+  "body_entered_request": true,
+  "body_entered_request_basis": "技能正文以工具返回形式出现在本会话上下文",
+  "related_tool_calls": [
+    {
+      "tool": "Bash",
+      "purpose": "python scripts/archive.py status",
+      "result": "archive_enabled=true, transport=native, binding=飞书多维表格 TUWebok3YaJY60sHr9acUBVkncg/tblxnpCnhu2bslCu"
+    }
+  ],
+  "scope_note": "该技能未参与本题业务判断，不向业务结论注入任何规则；仅用于会话归档规范。"
+}

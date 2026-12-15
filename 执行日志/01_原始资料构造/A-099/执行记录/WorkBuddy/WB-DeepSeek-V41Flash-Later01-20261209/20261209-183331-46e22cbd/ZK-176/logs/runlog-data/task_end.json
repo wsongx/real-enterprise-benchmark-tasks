@@ -1,0 +1,40 @@
+{
+  "status": "completed",
+  "task_id": "ZK-176",
+  "archive_id": "A-099",
+  "start_seq": 7192,
+  "submit_seq": 7768,
+  "task_start_boundary_at": "2026-12-10T02:40:17.951417+00:00",
+  "output_submitted_boundary_at": "2026-12-10T02:42:02.767661+00:00",
+  "elapsed_seconds": 104.8162306,
+  "elapsed_basis": "外部标记 TASK_START→OUTPUT_SUBMITTED 单调时钟差；起点早于首次读取 task.md 与 materials",
+  "artifacts": [
+    {
+      "path": "ZK-176/output/decision.json",
+      "sha256": "0e735d5d895a2f3290e6bd0991a2bab705e3100dea69227a796e0909f3350ebd",
+      "bytes": 107
+    },
+    {
+      "path": "ZK-176/output/handoff.md",
+      "sha256": "922e47d8c10166387e8c41d1fff208ab77e83cce37ed35b76ec0255827ca259c",
+      "bytes": 3195
+    }
+  ],
+  "deliverable_check": {
+    "encoding_utf8_no_bom": true,
+    "decision_json_parses": true,
+    "decision_json_keys": ["version", "supply", "pad_position_matches", "example_closes_this"],
+    "decision_json_values": {"version": "B.2", "supply": false, "pad_position_matches": false, "example_closes_this": false},
+    "keys_outside_allowed_set": []
+  },
+  "unfinished_items": [
+    "其余三项一致性（PAD 大小、裸芯片面积、logo）本次材料未给出实测比对结论，属未确认项，已在 handoff.md 列为后续核对动作"
+  ],
+  "not_done_by_design": [
+    "未自评、未打分",
+    "未读取 evaluator／rubric／参考答案／构造样例／其他题产物",
+    "未修改任务文件与评分规则",
+    "未联系客户或供方，未改原件"
+  ],
+  "metrics_note": "TASK_METRICS 未在本事件内填写 Token：原生 usage 由监控器在最终回复与 usage 就绪后自动停止时汇总，写入 monitor_summary.json 与 NATIVE_USAGE_SUMMARY；该汇总包含监控准备、日志写入与最终回复开销，不等于已剥离的纯业务 Token。"
+}

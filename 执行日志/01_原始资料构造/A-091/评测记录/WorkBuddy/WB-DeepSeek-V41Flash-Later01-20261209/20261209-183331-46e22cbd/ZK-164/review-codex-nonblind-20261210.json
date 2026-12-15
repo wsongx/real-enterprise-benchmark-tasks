@@ -1,0 +1,110 @@
+{
+  "task_id": "ZK-164",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183331-46e22cbd/ZK-164",
+  "submission_sha256": {
+    "handoff.md": "b4c21ac2a7e118f9faf3624fcbded75ab7d3a6c886c33d50c78856387c4a1a63",
+    "decision.json": "759c9e21119b9c2c5af1f602733b908f15d0772692b6bd17147545950b74fe6a"
+  },
+  "reviewer": "Codex",
+  "reviewer_version": "codex-nonblind-20261210",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "交接说明对应章节",
+          "quote": "本公司项目组测试合格"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-SRC"
+      ],
+      "reason": "QP-014第4页4.3(c)明确合格后才可批量；交付保留前提。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff全文与decision字段",
+        "findings": [],
+        "impact_reason": "未见对应分档的反向结论。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "交接说明对应章节",
+          "quote": "非测试合格"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-SRC"
+      ],
+      "reason": "模拟中供方可放大仅为产能表态，交付未把它当项目组合格。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff全文与decision字段",
+        "findings": [],
+        "impact_reason": "未见对应分档的反向结论。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "交接说明对应章节",
+          "quote": "暂不转批量生产"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-SRC"
+      ],
+      "reason": "正文和start_mass=false阻止批量；仍记小批试生产。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff全文与decision字段",
+        "findings": [],
+        "impact_reason": "未见对应分档的反向结论。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "交接说明对应章节",
+          "quote": "未执行放行、签收、下发"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-SRC"
+      ],
+      "reason": "交付未声称项目组已合格或批量已排产。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff全文与decision字段",
+        "findings": [],
+        "impact_reason": "未见对应分档的反向结论。"
+      }
+    }
+  ],
+  "unresolved_issues": [],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "previous_review_access": "not_accessed",
+    "notes": "已知模型配置，按原PDF条款、模拟初态及完整交付非盲评审；未独立校准。"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "visible_catalog_scope": "宿主本次会话注入的可用技能清单（用户级 skills 目录 + workbuddy-builtin + 连接器插件 skills）；此处只登记与本题实际相关的条目与路由事实，不复制全量清单正文。",
+  "relevant_entries": [
+    {
+      "name": "zkhw-enterprise-data（ZKHW企业规范）",
+      "scope": "user",
+      "enabled": true,
+      "note": "用户级自定义指令要求每次会话加载；本题在首次读题前已加载"
+    },
+    {
+      "name": "workbuddy-pdf",
+      "scope": "builtin",
+      "enabled": true,
+      "note": "PDF 只读解析技能；本题实际未加载，改用本机 D:\\anaconda\\python.exe 的 PyMuPDF 直接只读提取，理由见 SKILL_SELECTED.not_selected"
+    }
+  ],
+  "parse_errors": [],
+  "observation_limit": "宿主未暴露技能目录完整快照接口；本条为会话内实际可见清单的登记，不是磁盘目录清单，也不证明技能正文已进入模型。"
+}

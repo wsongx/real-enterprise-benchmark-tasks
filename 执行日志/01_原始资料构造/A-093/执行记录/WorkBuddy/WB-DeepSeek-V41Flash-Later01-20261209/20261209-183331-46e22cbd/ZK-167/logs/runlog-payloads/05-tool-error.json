@@ -1,0 +1,13 @@
+{
+  "errors": [
+    {
+      "step": "PDF 读取入口",
+      "tool": "workbuddy-pdf skill scripts/run.sh",
+      "command_summary": "sh <skill>/scripts/run.sh \"<QP-014 pdf>\" /tmp/pdf167/content.md -f md -q",
+      "exit_code": 127,
+      "message": "workbuddy-pdf: CLI not found; looked for $WORKBUDDY_PDF, <skill>/bin/windows-x86_64/workbuddy-pdf.exe, and workbuddy-pdf on PATH",
+      "interpretation": "技能正文可用但其 CLI 组件在本机未就位；按技能约束不得 pip install 或下载同名二进制替代",
+      "impact": "未取得技能原生提取结果；改用自写只读解析器，业务判断不受影响"
+    }
+  ]
+}

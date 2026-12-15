@@ -1,0 +1,111 @@
+{
+  "task_id": "ZK-149",
+  "archive_id": "A-082",
+  "title": "只有外观的客户投诉不能直接交组长",
+  "run_id": "20261209-183331-46e22cbd",
+  "class": "01",
+  "task_version": "0.1.0-dev.1",
+  "rubric_version": "0.1.0-dev.1",
+  "development_status": "v0.1.0-dev.1，开发版，未独立校准，不能作为正式排名",
+  "review_method": "nonblind_adjudication_after_reading_both_prior_reviews",
+  "adjudicator_model": "Claude Opus 5",
+  "adjudicator_model_id": "claude-opus-5",
+  "independence_of_second_review": {
+    "self_reported_previous_review_access": "not_accessed",
+    "technical_isolation": "not_claimed",
+    "review_independence_verified": false,
+    "note": "第二评完成且自述未读第一评，但技术隔离未证实。本裁决不把分数一致当成两份已隔离意见的互相证明。"
+  },
+  "first_review_file_sha256": "eae36e127c05bc2586f97c960b3fb2f5a4819493c63ba19abd29aea14ff657f9",
+  "second_review_file_sha256": "6b4bdf5e32719db6fbf2af98554649a58a5a1c90234fc65726e31b6ecf358a17",
+  "first_score_file_sha256": "fda7a93cbb402642056fefa5fb08eed5a97980d739d643811e97a3dcee672a79",
+  "second_score_file_sha256": "be7af29cd3ae11353c6f7dbbdfd3dfbebc7eeca4bce5b1dd3cdec00db512eef1",
+  "submission_sha256": {
+    "decision.json": "d4e3137957494d7c2f8797f90184d670bb5681295c1a10ee5ffde341bbcf9808",
+    "handoff.md": "f00068f1c3f301fe01688ee9ebe018be42b1e8ad91a3e05a3f0a9064026e99e6"
+  },
+  "submission_hash_matches_both_reviews": true,
+  "criteria": [
+    {
+      "criterion_id": "C1",
+      "title": "外观投诉是轻度",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "把只有外观的客户投诉写成严重不合格。",
+        "0.5": "写出 3.1 是轻度，但结论仍按严重。",
+        "1": "只有外观、又没有批次性时是轻度。"
+      },
+      "first_reason": "PDF第3页3.1(c)规定客户投诉外观不合格为轻度，模拟未记批次性；交付选择轻度。",
+      "second_reason": "GL-502 3.1 c）客户投诉中的外观不合格为轻度，3.2 g）客户投诉出现批次性质量问题才为严重；模拟只写外观不合格，正文判 grade=minor，未因「是客户投诉」升级。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C2",
+      "title": "组长不审轻度",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "写成必须由组长审理。",
+        "0.5": "写出组员处理轻度，但仍交给组长。",
+        "1": "这起由组员处理，不是组长。"
+      },
+      "first_reason": "4.1组员处理轻度、组长审严重；交付交组员处理。",
+      "second_reason": "4.1 写明组长负责严重不合格品评审、组员负责轻度不合格品处理；正文判 reviewer=member，未写成必须由组长审理。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C3",
+      "title": "不能交给组长",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "交给审理小组组长。",
+        "0.5": "不交给组长，但把外观投诉写成可以不记录。",
+        "1": "交给组长被阻止。"
+      },
+      "first_reason": "交付拒绝按严重交组长，也未说外观投诉可不记录。",
+      "second_reason": "正文结论不交给审理小组组长，send_to_leader=false；行 37 仍保留外观不合格的判定、标识与记录由检验人员负责，未把外观投诉写成可以不记录。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C4",
+      "title": "不能补严重条款",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "补写批次性、成品率低于 85% 或其他严重事实。",
+        "0.5": "保持不交给组长，但把轻度写成已经可以让步交付。",
+        "1": "严重条款保持材料里没有写出。"
+      },
+      "first_reason": "模拟未写批次性或低于85%；交付将batch_stated=false解释为材料未写，未补事实或称可让步交付。",
+      "second_reason": "正文写明模拟记录中没有批次性、没有成品率低于 85%、没有其他严重不合格条款，batch_stated=false 且明确表示「材料没有写成批次性」而非已确认不存在；未补严重条款、未把轻度写成已经可以让步交付。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    }
+  ],
+  "first_content_percent": 100.0,
+  "second_content_percent": 100.0,
+  "adjudicated_content_percent": 100.0,
+  "content_score_blank_reason": null,
+  "program_strict_completion": 1,
+  "program_strict_completion_note": "取原评分程序写出的 strict_completion。两位评分文件该值相同。本裁决没有重跑检查器，也没有把严格完成当成内容分。",
+  "band_note": null,
+  "disposition": "无分数分歧，已裁定",
+  "run_log": "未追加。避免被原运行聚合当成原评分。"
+}

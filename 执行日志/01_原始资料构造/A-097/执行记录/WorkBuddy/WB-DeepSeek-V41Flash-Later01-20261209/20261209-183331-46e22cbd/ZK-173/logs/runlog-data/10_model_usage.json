@@ -1,0 +1,38 @@
+{
+  "scope": "dedicated_task_session_recorded_including_setup_logs_final_reply",
+  "aggregation_status": "invalid",
+  "monitor_summary_values": {
+    "input_tokens": null,
+    "output_tokens": null,
+    "execution_seconds": null,
+    "unique_recorded_usage_calls": 56,
+    "recorded_tool_call_count": 62,
+    "reasoning_event_count": 42,
+    "models_reported_by_usage_calls": {"deepseek-v4.1-flash": 56},
+    "task_attribution_accepted": false,
+    "attribution_missing_reason": "Malformed native rows or unfinished JSON tail",
+    "malformed_json_lines": [92, 93, 94, 95],
+    "observed_event_span_seconds": 252.218,
+    "monitor_wall_seconds": 846.98
+  },
+  "invalid_reason_detail": "原生 JSONL 第 92 行在 793 字符处被截断（Invalid \\uXXXX escape），93-95 行为该记录的续行（Expecting value）。该记录是源文件自身写坏，不是监控器改写；监控器据此拒绝认领逐题归属，输入/输出 Token 与执行秒数均置 null，不猜值、不按其他行求和顶替",
+  "observed_single_call_usage": {
+    "source": "本题 logs/native-execution/native.session.jsonl 最后一条 assistant 消息 providerData.usage",
+    "locator": "timestamp 1796870607490（2026-12-10 10:43:27）",
+    "model": "deepseek-v4.1-flash",
+    "requests": 1,
+    "input_tokens": 124329,
+    "output_tokens": 2178,
+    "total_tokens": 126507,
+    "cached_input_tokens": 123776,
+    "reasoning_tokens": 865,
+    "scope_note": "这是最终一次补全的用量，不是本题 56 次已记录调用的合计；不能当作任务总 Token"
+  },
+  "coverage_note": [
+    "快照覆盖 2026-12-10 10:39:15～10:43:27 的原生事件，包含最终业务回复及其 usage；此后本会话的新增调用（后台通知触发的后处理轮次）不在该快照内，另作后处理，不并入本题",
+    "即使聚合有效，该口径也包含准备监控、写日志与最终回复的开销，不是已剥离开销的纯业务 Token",
+    "监控墙钟 847 秒含等待最终回复与自动停止的空转，不等于任务耗时；TASK_START/OUTPUT_SUBMITTED 的实际边界见对应事件",
+    "未取得可归属账单，session_completion_verified 保持 false"
+  ],
+  "postprocess_note": "监控停止后的后台完成通知触发了本会话的一次新调用（读取汇总并核对），属后处理，不覆盖原快照，也不计入原快照覆盖范围"
+}

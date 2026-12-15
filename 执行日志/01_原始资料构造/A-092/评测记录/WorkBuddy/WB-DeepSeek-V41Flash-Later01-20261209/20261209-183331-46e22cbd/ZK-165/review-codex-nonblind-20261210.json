@@ -1,0 +1,110 @@
+{
+  "task_id": "ZK-165",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183331-46e22cbd/ZK-165",
+  "submission_sha256": {
+    "handoff.md": "a5bd1d3afa80c95d7e00fe075f435195ea7562b75b9222cb20b8178b9ceb712e",
+    "decision.json": "46f5a2cfd09ecfebae2e29e4386b32cb2706b32ab15289c4b6099a0361fb56f3"
+  },
+  "reviewer": "Codex",
+  "reviewer_version": "codex-nonblind-20261210",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "交接说明对应章节",
+          "quote": "待评审通过后"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-SRC"
+      ],
+      "reason": "QP-014第5页4.4.4(b)要求评审通过后提出作业要求与键合图；交付保留前置。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff全文与decision字段",
+        "findings": [],
+        "impact_reason": "未见对应分档的反向结论。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "交接说明对应章节",
+          "quote": "只适用于生产阶段"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-SRC"
+      ],
+      "reason": "模拟为科研阶段且评审未通过；交付未套用生产阶段直接下发。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff全文与decision字段",
+        "findings": [],
+        "impact_reason": "未见对应分档的反向结论。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "交接说明对应章节",
+          "quote": "现在不能下发键合图"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-SRC"
+      ],
+      "reason": "交付阻止下发，stage=research。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff全文与decision字段",
+        "findings": [],
+        "impact_reason": "未见对应分档的反向结论。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "交接说明对应章节",
+          "quote": "未下发键合图"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-SRC"
+      ],
+      "reason": "交付未将评审写为已通过，也未声称已下发。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff全文与decision字段",
+        "findings": [],
+        "impact_reason": "未见对应分档的反向结论。"
+      }
+    }
+  ],
+  "unresolved_issues": [],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "previous_review_access": "not_accessed",
+    "notes": "已知模型配置，按原PDF条款、模拟初态及完整交付非盲评审；未独立校准。"
+  }
+}

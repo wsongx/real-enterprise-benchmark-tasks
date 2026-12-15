@@ -1,0 +1,236 @@
+{
+  "format": "run-log-3",
+  "log_ref": {
+    "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183331-46e22cbd\\run.log",
+    "sha256": "499c1c208f9f3031b95be68b5daf9788f89b3f15730e80fafb07fbb4f065b541"
+  },
+  "event_count": 6790,
+  "envelope_errors": [
+    "Task IDs outside declared audit scope: ZK-128, ZK-129, ZK-130, ZK-134, ZK-135, ZK-136, ZK-137, ZK-138, ZK-139, ZK-140, ZK-141, ZK-144, ZK-146, ZK-148, ZK-149, ZK-150, ZK-151, ZK-154, ZK-156, ZK-157, ZK-159, ZK-161, ZK-163, ZK-164, ZK-165, ZK-169, ZK-171, ZK-172"
+  ],
+  "expected_task_ids": [
+    "ZK-167"
+  ],
+  "core_record_structure_valid": false,
+  "record_structure_valid": false,
+  "tasks": [
+    {
+      "task_id": "ZK-167",
+      "criterion_scores": {},
+      "partial_credit_as_reported": null,
+      "strict_completion_as_reported": null,
+      "checkpoint_status": "unknown",
+      "elapsed_seconds": 202.59,
+      "input_tokens": null,
+      "output_tokens": null,
+      "metrics": {
+        "execution": {
+          "elapsed_seconds": {
+            "value": 202.59,
+            "source": {
+              "path": "run.log",
+              "locator": "seq 5669 TASK_START monotonic_ns=1730205726446700；seq 6669 OUTPUT_SUBMITTED monotonic_ns=1730408320785000"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "input_tokens": {
+            "value": null,
+            "source": {
+              "path": "ZK-167\\logs\\native-execution",
+              "locator": "monitor_summary.json / NATIVE_USAGE_SUMMARY（自动停止时生成）"
+            },
+            "scope": "task_execution",
+            "missing_reason": "本题为专用会话，逐题 usage 由监控在最终回复落盘后自动停止时汇总；执行冻结时该汇总尚未生成，未提前填值、未推算。"
+          },
+          "output_tokens": {
+            "value": null,
+            "source": {
+              "path": "ZK-167\\logs\\native-execution",
+              "locator": "monitor_summary.json / NATIVE_USAGE_SUMMARY（自动停止时生成）"
+            },
+            "scope": "task_execution",
+            "missing_reason": "同上；专用会话 usage 含准备、日志与最终回复，不能直接当作纯业务 Token。"
+          }
+        },
+        "evaluation": {
+          "elapsed_seconds": {
+            "value": null,
+            "source": {
+              "path": null,
+              "locator": null
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "本题未在本次会话评分；评分由独立上下文完成"
+          },
+          "input_tokens": {
+            "value": null,
+            "source": {
+              "path": null,
+              "locator": null
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "未评分"
+          },
+          "output_tokens": {
+            "value": null,
+            "source": {
+              "path": null,
+              "locator": null
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "未评分"
+          }
+        },
+        "measurement_note": "执行耗时为 TASK_START 至 OUTPUT_SUBMITTED 的单调时钟差（202.59s），含材料读取、PDF 解析器编写与四次提取迭代、技能加载与只读 status 查询、成文与九环节日志写入；不含监控准备与最终回复落盘时间。监控随后写入的 TASK_METRICS（record_source=external_monitor）给出原生 usage 实测值，其口径为专用会话已记录调用之和，包含准备与日志开销，不是已剥离开销的纯业务 Token。",
+        "budget": {
+          "limit_minutes": 30,
+          "limit_tool_calls": 100,
+          "status": "within_budget_as_observed",
+          "note": "以本会话实际工具调用计，未超过每题 100 次与 30 分钟预算。"
+        },
+        "checkpoint_status": "not_defined",
+        "checkpoint_scores": []
+      },
+      "record_gaps": [
+        "missing score records or bound review/summary references"
+      ],
+      "nine_section_coverage": {
+        "运行身份": {
+          "status": "reported_not_verified",
+          "seq": [
+            5427,
+            1
+          ]
+        },
+        "任务输入": {
+          "status": "reported_not_verified",
+          "seq": [
+            5428
+          ]
+        },
+        "技能发现": {
+          "status": "reported_not_verified",
+          "seq": [
+            6643
+          ]
+        },
+        "技能选择": {
+          "status": "reported_not_verified",
+          "seq": [
+            6644
+          ]
+        },
+        "技能加载": {
+          "status": "reported_not_verified",
+          "seq": [
+            6645
+          ]
+        },
+        "配套资源": {
+          "status": "reported_not_verified",
+          "seq": [
+            6646
+          ]
+        },
+        "业务执行": {
+          "status": "reported_not_verified",
+          "seq": [
+            5506,
+            5509,
+            5512,
+            5517,
+            5519,
+            5524,
+            5527,
+            5545,
+            5558,
+            5570,
+            5623,
+            5680,
+            5683,
+            5687,
+            5710,
+            5753,
+            5758,
+            5770,
+            5798,
+            5800,
+            5811,
+            5845,
+            5867,
+            5895,
+            5914,
+            5957,
+            5970,
+            5987,
+            5997,
+            6015,
+            6056,
+            6069,
+            6096,
+            6102,
+            6131,
+            6144,
+            6169,
+            6188,
+            6208,
+            6224,
+            6237,
+            6258,
+            6275,
+            6313,
+            6351,
+            6360,
+            6374,
+            6396,
+            6402,
+            6440,
+            6454,
+            6469,
+            6505,
+            6527,
+            6546,
+            6559,
+            6575,
+            6594,
+            6613,
+            6638,
+            6647,
+            6652,
+            6660,
+            6664,
+            6677,
+            6693,
+            6707,
+            6713,
+            6739,
+            6746,
+            6763,
+            6770,
+            6782,
+            6789
+          ]
+        },
+        "成果与验收": {
+          "status": "reported_not_verified",
+          "seq": [
+            6669
+          ]
+        },
+        "用量": {
+          "status": "reported_not_verified",
+          "seq": [
+            6734
+          ]
+        }
+      },
+      "quality_comparison_eligible": false,
+      "efficiency_comparison_eligible": false,
+      "comparison_note": "Record validation does not approve semantic scores or verify experimental controls."
+    }
+  ],
+  "native_trace_completeness_verified": false,
+  "semantic_validation": "not_performed",
+  "note": "Coverage is event presence only, not proof of content completeness or source truth. Missing token values with reasons are valid records."
+}

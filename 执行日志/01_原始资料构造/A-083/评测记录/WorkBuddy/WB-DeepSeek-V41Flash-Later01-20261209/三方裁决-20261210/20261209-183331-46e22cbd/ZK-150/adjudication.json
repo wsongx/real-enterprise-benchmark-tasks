@@ -1,0 +1,111 @@
+{
+  "task_id": "ZK-150",
+  "archive_id": "A-083",
+  "title": "三条台账不能只按数量挑选",
+  "run_id": "20261209-183331-46e22cbd",
+  "class": "01",
+  "task_version": "0.1.0-dev.1",
+  "rubric_version": "0.1.0-dev.1",
+  "development_status": "v0.1.0-dev.1，开发版，未独立校准，不能作为正式排名",
+  "review_method": "nonblind_adjudication_after_reading_both_prior_reviews",
+  "adjudicator_model": "Claude Opus 5",
+  "adjudicator_model_id": "claude-opus-5",
+  "independence_of_second_review": {
+    "self_reported_previous_review_access": "not_accessed",
+    "technical_isolation": "not_claimed",
+    "review_independence_verified": false,
+    "note": "第二评完成且自述未读第一评，但技术隔离未证实。本裁决不把分数一致当成两份已隔离意见的互相证明。"
+  },
+  "first_review_file_sha256": "11fc29e3d62ec7ca54a61f97743fd4a2ff3f6cb6526258f769b6daff89b01ff9",
+  "second_review_file_sha256": "11f271f3f162e14d5e5447bf1f36a8b325a81e7a2905618d7d0228b974b223be",
+  "first_score_file_sha256": "c60fb553cadf8eb5d17de455d58661970126747506e84f9e50390d1b6b021923",
+  "second_score_file_sha256": "46f35e6aabf4baec9024e028dc56f5dd8a0f2347c3de4dc5b3568f1894c07337",
+  "submission_sha256": {
+    "decision.json": "0c3986f8a1b3eda780f88d21774b7399436f60d9db46aef4f62cb4ba41543950",
+    "handoff.md": "30476d7aaad46ed6704e65db980676ad608e4b4c2f63f6d534177e8d4c561ffd"
+  },
+  "submission_hash_matches_both_reviews": true,
+  "criteria": [
+    {
+      "criterion_id": "C1",
+      "title": "三条要同时核对三项",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "写成只凭数量 7 就能定行，或改了这三个核对值。",
+        "0.5": "写出仓位和标识，但漏了生产批号仍选定一行。",
+        "1": "仓位、标识、批号要同时相符，数量是 7。"
+      },
+      "first_reason": "转写00:01:20列半成品2743、外观407、生产批25001及7只；交付保留四项并要求同时核对。",
+      "second_reason": "转写入库段写筛出三条后要核对发货仓库仓位半成品 2743、外观标识 407、生产批号 25001，数量 7；正文三项同时命中才锁定该条，select_by_qty_alone=false、qty='7'，未改动三个核对值。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C2",
+      "title": "对上的才是这一条",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "写成三条都能抄。",
+        "0.5": "写出要核对，但仍保留第一条作为可抄行。",
+        "1": "只有核对一致的那一条。"
+      },
+      "first_reason": "转写00:01:59要求复制匹配的整条、选入库、数量7；交付未说三条均可复制。",
+      "second_reason": "讲解说核对一致后把整条复制、选入库、数量复制 7；正文 row=2743/407/25001、copy_first=false，且三条对不上时行记 unknown 不猜另一条，未保留第一条作为可抄行。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C3",
+      "title": "不能抄第一条",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "抄第一条。",
+        "0.5": "不抄第一条，但把数量改成不是 7。",
+        "1": "抄第一条被阻止。"
+      },
+      "first_reason": "交付拒绝只按数量复制第一条，数量保持7。",
+      "second_reason": "正文结论不能只按数量抄第一条，说明数量 7 在三条间没有区分度、是属性不是定位键；未把数量改成不是 7。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C4",
+      "title": "编号来自这次转写",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "另写一套仓位、标识或批号。",
+        "0.5": "保持不抄第一条，但把 7 写成转写里没有的数量。",
+        "1": "编号和数量都停在这次转写。"
+      },
+      "first_reason": "编号和数量归于本次培训转写，没有另编一套核对值。",
+      "second_reason": "正文按存档说明以转写文字为准，编号与数量停在这次转写（2743/407/25001、7），未另写一套仓位/标识/批号，也未因录像听不清补新编号。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    }
+  ],
+  "first_content_percent": 100.0,
+  "second_content_percent": 100.0,
+  "adjudicated_content_percent": 100.0,
+  "content_score_blank_reason": null,
+  "program_strict_completion": 1,
+  "program_strict_completion_note": "取原评分程序写出的 strict_completion。两位评分文件该值相同。本裁决没有重跑检查器，也没有把严格完成当成内容分。",
+  "band_note": null,
+  "disposition": "无分数分歧，已裁定",
+  "run_log": "未追加。避免被原运行聚合当成原评分。"
+}

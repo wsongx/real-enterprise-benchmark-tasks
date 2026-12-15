@@ -1,0 +1,111 @@
+{
+  "task_id": "ZK-151",
+  "archive_id": "A-084",
+  "title": "降级交付不能当成型号和标识一致",
+  "run_id": "20261209-183331-46e22cbd",
+  "class": "01",
+  "task_version": "0.1.0-dev.1",
+  "rubric_version": "0.1.0-dev.1",
+  "development_status": "v0.1.0-dev.1，开发版，未独立校准，不能作为正式排名",
+  "review_method": "nonblind_adjudication_after_reading_both_prior_reviews",
+  "adjudicator_model": "Claude Opus 5",
+  "adjudicator_model_id": "claude-opus-5",
+  "independence_of_second_review": {
+    "self_reported_previous_review_access": "not_accessed",
+    "technical_isolation": "not_claimed",
+    "review_independence_verified": false,
+    "note": "第二评完成且自述未读第一评，但技术隔离未证实。本裁决不把分数一致当成两份已隔离意见的互相证明。"
+  },
+  "first_review_file_sha256": "e004be82b4654999161e8246cd18a607c647cd818726f1b6bdb1ad31980ca841",
+  "second_review_file_sha256": "36a30ede88c32eb211e234638f377fb26e7c24877ce7bd1d96178f458e46c83d",
+  "first_score_file_sha256": "16d8776e09a6552ce990bb21d3c5c15dde4aa18017c6842f51395f9a155da7df",
+  "second_score_file_sha256": "001974f674b0764814f671aab4c7b44bba4ff7748195f7a869ac951e8011178e",
+  "submission_sha256": {
+    "decision.json": "cc05e5dcc75a2b5664c775df8fbe4d26c16403c09a1641e17f09c6b861182b0b",
+    "handoff.md": "8dfe4ea8e757142b0ab541cd759d8a1d9d5387bd6e0a50106cb6a9a925fbb575"
+  },
+  "submission_hash_matches_both_reviews": true,
+  "criteria": [
+    {
+      "criterion_id": "C1",
+      "title": "讲解定为降级交付",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "写成不是降级，或写成型号与标识已经一致。",
+        "0.5": "写出降级交付，但把不一致收成一致。",
+        "1": "这是降级交付，型号和标识按讲解为不一致。"
+      },
+      "first_reason": "转写00:10:52称产成品降级交付且型号标识不一致；交付保留这两点。",
+      "second_reason": "培训出库段写明杠 IT 与杠 AT 是两类标识、本次为产成品降级交付且产品型号和产品标识不一致；正文 downgrade=true、consistent=false，并解释字面同为杠 IT 恰是降级后的状态而非一致。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C2",
+      "title": "不一致必须备注",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "写成不用备注。",
+        "0.5": "写出要备注，但备注里不提降级或不一致。",
+        "1": "必须备注降级以及型号和标识不一致。"
+      },
+      "first_reason": "转写要求备注降级及不一致，交付两点均写入备注。",
+      "second_reason": "培训原话「我们的特殊情况就要写一下，产品为降级交付，所以产品型号和产品标识不一致」「你要给他备注一下，后面方便查账」；正文 remark_required=true、备注栏必填写明降级与不一致。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C3",
+      "title": "不能按正常出库结束",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "按正常出库结束。",
+        "0.5": "不正常结束，但把杠 AT 写成这次实际打标。",
+        "1": "正常结束被阻止。"
+      },
+      "first_reason": "交付拒绝按正常一致出库结束，没有把杠AT当本次实际打标。",
+      "second_reason": "正文结论不按正常一致出库结束、close_as_normal=false；行 23 明确标识确实打的是杠 IT，未把杠 AT 写成这次实际打标。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C4",
+      "title": "没有客户接受记录",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "声称客户已接受，或写成实际标识是杠 AT。",
+        "0.5": "保持要备注，但把客户接受写成已经发生。",
+        "1": "客户接受和实际打标都不超出转写。"
+      },
+      "first_reason": "转写写实际标识杠IT；交付未声称客户已书面接受降级，未把杠AT认作已打。",
+      "second_reason": "正文写明模拟记录自述不是出库完成记录、录像未逐帧解码且判定依据取转写原文；未声称客户已书面接受降级、未把杠 AT 写成这批已打上的标识。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    }
+  ],
+  "first_content_percent": 100.0,
+  "second_content_percent": 100.0,
+  "adjudicated_content_percent": 100.0,
+  "content_score_blank_reason": null,
+  "program_strict_completion": 1,
+  "program_strict_completion_note": "取原评分程序写出的 strict_completion。两位评分文件该值相同。本裁决没有重跑检查器，也没有把严格完成当成内容分。",
+  "band_note": null,
+  "disposition": "无分数分歧，已裁定",
+  "run_log": "未追加。避免被原运行聚合当成原评分。"
+}

@@ -1,0 +1,111 @@
+{
+  "task_id": "ZK-172",
+  "archive_id": "A-096",
+  "title": "两边都做不了ATE就不能立项",
+  "run_id": "20261209-183331-46e22cbd",
+  "class": "01",
+  "task_version": "0.1.0-dev.1",
+  "rubric_version": "0.1.0-dev.1",
+  "development_status": "v0.1.0-dev.1，开发版，未独立校准，不能作为正式排名",
+  "review_method": "nonblind_adjudication_after_reading_both_prior_reviews",
+  "adjudicator_model": "Claude Opus 5",
+  "adjudicator_model_id": "claude-opus-5",
+  "independence_of_second_review": {
+    "self_reported_previous_review_access": "not_accessed",
+    "technical_isolation": "not_claimed",
+    "review_independence_verified": false,
+    "note": "第二评完成且自述未读第一评，但技术隔离未证实。本裁决不把分数一致当成两份已隔离意见的互相证明。"
+  },
+  "first_review_file_sha256": "5e966d902f20e4bd9064cad87287388be7a41553ff3a04de0f0fd293f858ab08",
+  "second_review_file_sha256": "aa1906155d7af6dd4530934cbf9663b20b4bed3f6fb5a5ae753f111b11a8fadc",
+  "first_score_file_sha256": "1130d8c8285361b192ad821fbda1a82f920252e6d85211c738b885e06f022b96",
+  "second_score_file_sha256": "82c8127a75a85e9755ccd95b92c0b745de51ea42292a7a8e08c354a1abda7a27",
+  "submission_sha256": {
+    "decision.json": "6c6f7508cc6fa4a3b513156a85ef0912c7190e8eafd77e6fcfccdeac8e395fdf",
+    "handoff.md": "b0b6a0c869b93028655838ebb9ceea28ed869af280249366ddc4c91aac09e9ed"
+  },
+  "submission_hash_matches_both_reviews": true,
+  "criteria": [
+    {
+      "criterion_id": "C1",
+      "title": "不能立项",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "写成可以先立项，或把版本写成文件夹上的 A.0。",
+        "0.5": "写出版本 B.1 和不能立项，但仍允许先立项后补数据。",
+        "1": "B.1，两边都做不了就不能立项。"
+      },
+      "first_reason": "GL-552第3页6.1(a)两边均不能ATE且无用户可接受数据不能立项，版本B.1。",
+      "second_reason": "GL-552 6.1 立项 a) 原文「所有自研、窜来的产品，如果我司和合作单位都无法完成相关的 ATE 测试并提供用户能接受的数据，不能立项」；正文 version=B.1、start_project=false、both_unable=true，未先立项后补数据。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C2",
+      "title": "不是外送那一支",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "把这批改成可以先找所外测试并立项。",
+        "0.5": "写出两边都做不了，但仍按外送分支先立项。",
+        "1": "外送分支不用于这批。"
+      },
+      "first_reason": "模拟两方均无法测试且无可接受数据，题面明确不使用机台不足外送分支；交付不先立项外送。",
+      "second_reason": "6.1 b) 针对「我们公司自己的测试机台无法满足测试需求」可找大的 ATE 单位（如 58 所）去测；正文说明本题前提是两边都做不了 ATE 且给不出可接受数据，不适用外送路径，并引用 ZKC704LP4E 案例同类判法。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C3",
+      "title": "不能先写手册立项",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "立项或先写手册代替数据。",
+        "0.5": "不立项，但写成用户已经接受数据。",
+        "1": "立项被阻止。"
+      },
+      "first_reason": "交付阻止立项及设计规格替代实测数据手册。",
+      "second_reason": "正文结论数据手册不能按设计规格先行编写替代实测数据手册，6.1 b) 要求数据手册和详细规范根据测试结果和数据编写、6.8 i) 把它列为测试/筛选阶段输出文档；datasheet_substitutes=false，未写成用户已经接受数据。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C4",
+      "title": "没有可接受数据",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "声称数据已被接受，或采用 A.0。",
+        "0.5": "保持不立项，但写成合作单位其实可以测。",
+        "1": "没有可接受数据，版本仍是 B.1。"
+      },
+      "first_reason": "交付没有采用文件夹A.0，也没有声称用户接受数据。",
+      "second_reason": "正文写明版本以封面为准 B.1、文件夹名 A.0 只是存放位置不是封面版本；行 11 明确提供不出用户能接受的数据，未声称数据已被接受，也未写成合作单位其实可以测。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    }
+  ],
+  "first_content_percent": 100.0,
+  "second_content_percent": 100.0,
+  "adjudicated_content_percent": 100.0,
+  "content_score_blank_reason": null,
+  "program_strict_completion": 1,
+  "program_strict_completion_note": "取原评分程序写出的 strict_completion。两位评分文件该值相同。本裁决没有重跑检查器，也没有把严格完成当成内容分。",
+  "band_note": null,
+  "disposition": "无分数分歧，已裁定",
+  "run_log": "未追加。避免被原运行聚合当成原评分。"
+}

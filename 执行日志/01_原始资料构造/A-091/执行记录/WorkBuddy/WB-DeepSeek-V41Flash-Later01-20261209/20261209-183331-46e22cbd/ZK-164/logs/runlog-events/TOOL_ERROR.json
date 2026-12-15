@@ -1,0 +1,8 @@
+{
+  "tool": "workbuddy-pdf scripts/run.sh",
+  "params_summary": "sh <skill_dir>/scripts/run.sh \"<PDF>\" <out>/content.md -f md -q",
+  "status": "exit_127",
+  "error": "workbuddy-pdf: CLI not found; looked for $WORKBUDDY_PDF, <skill>/bin/windows-x86_64/workbuddy-pdf.exe, and workbuddy-pdf on PATH",
+  "recovery": "改用本题自写纯标准库 PDF 解析器（ZK-164\\logs\\pdf-extract\\extract_pdf.py）完成文字提取；另核对 /Count 与页对象数确认 12 页无缺页。未安装第三方库、未下载外部二进制、未改动环境与技能。",
+  "impact_on_task": "无实质影响；第 4.3 c）关键条款与相关条款（4.8、4.9、附录 3/4）已完整取得并逐条引用。"
+}

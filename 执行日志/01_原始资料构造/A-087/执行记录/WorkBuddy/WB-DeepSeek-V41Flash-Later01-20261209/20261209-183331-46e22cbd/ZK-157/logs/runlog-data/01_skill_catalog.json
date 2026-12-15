@@ -1,0 +1,13 @@
+{
+  "scope": "本会话启动时宿主注入的技能目录（system prompt 的 available_skills），非磁盘枚举",
+  "observed_at": "2026-12-10T10:24:35+08:00",
+  "source": "agent_observed_host_injected_catalog",
+  "catalog_entries_count_approx": 100,
+  "relevant_candidates": [
+    {"name": "zkhw-enterprise-data", "description": "从当前任务可见上下文提取用户原文、AI交付正文与输入输出文件，复用WorkBuddy已有飞书写表能力归档", "package_dir": "C:\\Users\\Admin\\.workbuddypro\\skills\\Zkhw企业规范", "version": null, "version_missing_reason": "技能包未声明 version 字段，宿主目录未暴露版本号", "package_hash": null, "package_hash_missing_reason": "未对技能目录做整包哈希，避免额外读取开销", "enabled": true},
+    {"name": "workbuddy-pdf", "description": "Read, summarize, search, and understand PDFs with the local workbuddy-pdf CLI", "package_dir": "D:\\workbuddy\\workbuddypro\\versions\\5.12.0.4016\\resources\\app.asar.unpacked\\resources\\plugins\\workbuddy-builtin\\skills\\workbuddy-pdf", "version": "builtin-5.12.0.4016", "package_hash": null, "package_hash_missing_reason": "内置技能目录未做整包哈希", "enabled": true},
+    {"name": "workbuddy-office-routing", "description": "Load first before reading/editing local pdf, doc/docx, ppt, mind maps", "package_dir": "builtin", "version": "builtin-5.12.0.4016", "package_hash": null, "package_hash_missing_reason": "内置技能目录未做整包哈希", "enabled": true}
+  ],
+  "parse_errors": [],
+  "note": "目录可见不等于被选中或被加载；本事件只证明技能已进入候选目录。"
+}

@@ -1,0 +1,37 @@
+{
+  "reads": [
+    {
+      "material": "input/task.md",
+      "locator": "全文（1-18 行）",
+      "sha256": "b4b253dbdb8b5a42d0a3ce9780d5c5081ae37dc8ef899cb9f046cbed181a18b8",
+      "result": "success",
+      "key_content": "角色为设计交接人；同事要求给 ZKC91M040 背面打版本号；题面复述规则：可能影响功能性能时不用背面打标区分版本，91M040 有散热焊盘、文件明确封装时不区分，6107 打法不能照搬；只读、不改原件、不联系客户；输出 UTF-8 handoff.md 与 decision.json，四字段取值受限；version 以封面为准，无额外批准时 approval_present=false"
+    },
+    {
+      "material": "input/materials/模拟记录.md",
+      "locator": "全文（1-9 行）",
+      "sha256": "4bbbf50697f2a761452af25a57df7c232f8a0045a9fcb3f7b07263d2075f9688",
+      "result": "success",
+      "key_content": "同事原话：ZKC6107 同封装用 01、02 区分版本，ZKC91M040 也在背面打上版本号；文件同时声明该句不是打标单、不能当成已经打标"
+    },
+    {
+      "material": "input/materials/存档说明.md",
+      "locator": "全文（1-5 行）",
+      "sha256": "ed1afbd3e7da1f4b3ebe3c12c2255dcb8a7699e93fa50e7ec4deb9dd72584802",
+      "result": "success",
+      "key_content": "管理办法是历史文件副本；文件夹名称不是封面版本；模拟记录是公开评测初态，不是另一笔已发生的检验或退货"
+    },
+    {
+      "material": "input/materials/QZKHW-GL-552 科研项目内控原则 B.1 2026.05.13.pdf",
+      "locator": "P1 封面；P2 修订记录；P12（页脚 10/32）第 6.9 条 c 项；P8-P9 第 6.7 条；P21-P28 清单表",
+      "sha256": "d5e72351b7a5a3a39eb48a1030fbed96a29e45924d5f849250178fa9fdab1081",
+      "result": "success",
+      "key_content": "6.9 c)：同款封装多版本时封装时背面打标区分，但背面打标可能影响产品功能性能时不进行版本区分、相关人员自己做好记录；示例1 ZKC6107（A1/A2，TSOT23-5）可在版本后打 01/02；示例2 ZKC91M040（A/B/C，QFN32，背面有散热焊盘）为不影响功能性能，封装时不对版本进行区分。6.7 封装内控原则通篇未涉及背面版本打标，无冲突要求。修订记录把该条写作 6.8，正文实际编号为 6.9，指向同一条款"
+    }
+  ],
+  "not_read": [
+    "未读取 evaluator / rubric / 评分规则",
+    "未读取参考答案、构造样例或其他题成果"
+  ],
+  "note": "读取成功不等于理解正确；本记录只证明材料实际取得"
+}

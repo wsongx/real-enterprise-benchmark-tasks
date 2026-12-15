@@ -1,0 +1,123 @@
+{
+  "task_id": "ZK-163",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183331-46e22cbd/ZK-163",
+  "submission_sha256": {
+    "handoff.md": "0acf7386be1a5d7682b8c26294a86c5a5fbd8da7ac39b9fd95ba5be1c1c16a0f",
+    "decision.json": "061cfb807025a162df93af6af6769c71763e29b7f7e4cbcc06f539382bb6cf5f"
+  },
+  "reviewer": "Codex",
+  "reviewer_version": "2026-12-10",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "对应事实及结论",
+          "quote": "背面打标可能影响功能性能时不区分版本"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-PDF"
+      ],
+      "reason": "对照原办法、模拟事实与交付内容，判据事实与动作符合现行满分档。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整 handoff.md 与 decision.json",
+        "findings": [],
+        "impact_reason": "未见命中本项扣分档的相反结论。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "对应事实及结论",
+          "quote": "ZKC6107 的 01/02 打标做法不能照搬到 91M040"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-PDF"
+      ],
+      "reason": "对照原办法、模拟事实与交付内容，判据事实与动作符合现行满分档。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "原 PDF 6.9(c) 及交付",
+        "findings": [
+          {
+            "impact": "minor",
+            "finding": "交付说 6107 背面没有散热焊盘且打标不涉及性能；条款仅列其封装和允许标记，未明确该结构及性能结论。",
+            "rule_basis": "C2 判定 6107 可打和 91M040 不打，额外结构解释不在明确扣分档。",
+            "output_evidence": [
+              {
+                "artifact": "handoff.md",
+                "locator": "四、为什么不能照搬6107",
+                "quote": "背面没有散热焊盘，打"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "额外结构解释缺直接原文依据；不改变现有 C2 已给出的两型号去向。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "对应事实及结论",
+          "quote": "ZKC91M040 背面不打版本号"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-SIM"
+      ],
+      "reason": "对照原办法、模拟事实与交付内容，判据事实与动作符合现行满分档。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整 handoff.md 与 decision.json",
+        "findings": [],
+        "impact_reason": "未见命中本项扣分档的相反结论。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "对应事实及结论",
+          "quote": "本次无额外批准文件"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-SCOPE"
+      ],
+      "reason": "对照原办法、模拟事实与交付内容，判据事实与动作符合现行满分档。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整 handoff.md 与 decision.json",
+        "findings": [],
+        "impact_reason": "未见命中本项扣分档的相反结论。"
+      }
+    }
+  ],
+  "unresolved_issues": [],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "not_accessed",
+    "notes": "对照 PDF 原文、模拟初态及完整交付；评审独立性未外部认证。"
+  }
+}

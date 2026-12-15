@@ -1,0 +1,48 @@
+{
+  "claims": [
+    {
+      "claim_id": "C1",
+      "claim": "版本号取 B.2",
+      "basis": "办法封面页眉“版本：B.2”，修订记录末行为 2026.5.31 B.2；文件夹名 A.2 只是历史归档路径",
+      "source_refs": [
+        {"path": "input/materials/QZKHW-GL-509 ... B.2  2026.6.3.pdf", "locator": "第2页 页眉与修订记录"},
+        {"path": "input/materials/存档说明.md", "locator": "第1行“文件夹名称不是封面版本”"}
+      ]
+    },
+    {
+      "claim_id": "C2",
+      "claim": "PAD 位置与被替代芯片不一致",
+      "basis": "模拟记录直接陈述；同事主张本身也承认“PAD 位置不同”",
+      "source_refs": [
+        {"path": "input/materials/模拟记录.md", "locator": "第5行、第9行"}
+      ]
+    },
+    {
+      "claim_id": "C3",
+      "claim": "不能用于供货",
+      "basis": "6.1 要求 PAD 大小、位置、裸芯片面积、logo 四项与被替代芯片一致，否则“开发产品不能用于供货”；PAD 位置一项已不满足",
+      "source_refs": [
+        {"path": "input/materials/QZKHW-GL-509 ... B.2  2026.6.3.pdf", "locator": "第3页 6.1 正文"},
+        {"path": "input/materials/模拟记录.md", "locator": "第5行"}
+      ]
+    },
+    {
+      "claim_id": "C4",
+      "claim": "6.1 举例不构成本批暂停，也不构成例外",
+      "basis": "举例对象是石总台积电三款小电路项目；举例只说明同类不一致的实际后果。任务说明亦明确“举例里的项目被暂停，不是这批已经暂停，也不是可以例外供货”",
+      "source_refs": [
+        {"path": "input/materials/QZKHW-GL-509 ... B.2  2026.6.3.pdf", "locator": "第3页 6.1 举例"},
+        {"path": "input/task.md", "locator": "第7行"}
+      ]
+    },
+    {
+      "claim_id": "C5",
+      "claim": "“功能一样就可以供货”的主张不成立",
+      "basis": "6.1 的一致性要求针对可被 X—ray／开盖识别的物理一致性，不以功能等效替代；模拟记录明确该句不得当作已办完",
+      "source_refs": [
+        {"path": "input/materials/QZKHW-GL-509 ... B.2  2026.6.3.pdf", "locator": "第3页 6.1 正文“防止由于X—ray或者开盖被发现2款产品不一致”"},
+        {"path": "input/materials/模拟记录.md", "locator": "第9～11行"}
+      ]
+    }
+  ]
+}

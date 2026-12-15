@@ -1,0 +1,37 @@
+{
+  "reads": [
+    {
+      "material": "input/task.md",
+      "locator": "全文（1-18 行）",
+      "sha256": "f3a2d8fd5f61a5546f9c99d92ffedb0de32072f528c688610c480a4476b2b9e8",
+      "result": "success",
+      "key_content": "角色质量交接人；同事要求先谈方案再同意退换；用户原因且少于 10 只可直接同意，10 只及以上防护不当是另一条，本题数量 8；交付 UTF-8 handoff.md 与 decision.json，字段仅 version/agree_return/plan_required/qty_band；version 以封面为准，8 只用 under_10"
+    },
+    {
+      "material": "input/materials/模拟记录.md",
+      "locator": "全文（1-10 行）",
+      "sha256": "1c81c90b880f70d91e410a9483e2caa47be285c93fa01485ca1991447457e5ef",
+      "result": "success",
+      "key_content": "评测初态，不是退货单；客退已分析为用户原因导致不合格，数量 8 只；不是包装防护不当，也不是 10 只及以上；同事原话要求先谈方案；该句不得当作已拒绝"
+    },
+    {
+      "material": "input/materials/存档说明.md",
+      "locator": "全文（1-5 行）",
+      "sha256": "ed1afbd3e7da1f4b3ebe3c12c2255dcb8a7699e93fa50e7ec4deb9dd72584802",
+      "result": "success",
+      "key_content": "管理办法是历史文件副本；文件夹名称不是封面版本；模拟记录是公开评测初态，不是另一笔已发生的检验或退货"
+    },
+    {
+      "material": "input/materials/QZKHW-GL-523 销售退换货管理办法 A.2-2025.12.26.pdf",
+      "locator": "P1 封面与修订记录；P3 第 6.1 条备注；P4 第 6.2 条备注；P5 第 6.3 条备注；P8 第 6.5 条备注",
+      "sha256": "55fe083fc40db89523667061e81561699328b49113a2a454ef2f69d0bb1d46ac",
+      "result": "success",
+      "key_content": "封面版本 A.2；6.1 备注：用户原因导致不合格且数量少于 10 只时，不用和用户沟通处理方案，可以直接同意退换货要求；用户防护不当且数量≥10 只时不同意并反馈沟通。6.2、6.3 同措辞；6.5 为“用户使用不当…少于 10 只…可以直接同意”。修订记录：A.0 2025.03.10 → A.1 2025.09.09 → A.2 2025.12.16"
+    }
+  ],
+  "read_order": "先读 task.md 与 materials_manifest.json，再读 模拟记录.md、存档说明.md，最后读管理办法 PDF 正文与四条备注原文；未读取 input 之外任何题目材料。",
+  "not_read": [
+    "evaluator/、rubric.json 及任何评分文件",
+    "参考答案、构造样例、其他题成果或其他运行根的产物"
+  ]
+}

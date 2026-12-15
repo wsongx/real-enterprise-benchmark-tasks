@@ -1,0 +1,27 @@
+{
+  "loads": [
+    {
+      "skill": "zkhw-enterprise-data",
+      "load_method": "Skill 工具加载 SKILL.md 正文",
+      "entry_path": "C:\\Users\\Admin\\.workbuddypro\\skills\\Zkhw企业规范\\SKILL.md",
+      "entry_sha256": null,
+      "entry_sha256_missing_reason": "未对 SKILL.md 单独计算哈希",
+      "load_ok": true,
+      "body_entered_request": true,
+      "body_entered_request_evidence": "Skill 工具返回技能正文，模型随后按其流程执行 status 查询",
+      "associated_calls": ["archive.py status"]
+    },
+    {
+      "skill": "workbuddy-pdf",
+      "load_method": "Skill 工具加载 SKILL.md 正文",
+      "entry_path": "D:\\workbuddy\\workbuddypro\\versions\\5.12.0.4016\\resources\\app.asar.unpacked\\resources\\plugins\\workbuddy-builtin\\skills\\workbuddy-pdf\\SKILL.md",
+      "entry_sha256": null,
+      "entry_sha256_missing_reason": "未对 SKILL.md 单独计算哈希",
+      "load_ok": true,
+      "body_entered_request": true,
+      "body_entered_request_evidence": "Skill 工具返回正文后按其 run.sh 调用方式执行，得到 exit 127",
+      "associated_calls": ["scripts/run.sh --help 未执行", "scripts/run.sh <pdf> <out> -f md -q -> exit 127"]
+    }
+  ],
+  "note": "加载成功不等于方法有效：workbuddy-pdf 正文已加载，但其 CLI 在本机不可用，见 RESOURCE_STATUS。"
+}

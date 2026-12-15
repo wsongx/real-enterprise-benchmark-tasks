@@ -1,0 +1,38 @@
+{
+ "visible_catalog_scope": "宿主本次会话注入的可用技能清单（用户级 skills 目录 + workbuddy-builtin + 连接器插件 skills），本次注入约 60 项；此处只登记与本题实际相关的条目及路由事实，不复制全量清单正文。",
+ "relevant_entries": [
+  {
+   "name": "zkhw-enterprise-data（ZKHW企业规范）",
+   "scope": "user",
+   "enabled": true,
+   "note": "用户级自定义指令要求每轮加载；本题已加载，见 SKILL_LOAD"
+  },
+  {
+   "name": "workbuddy-pdf",
+   "scope": "builtin",
+   "enabled": true,
+   "note": "PDF 只读解析技能；本题尝试加载，其 CLI 在本机不可用（见 TOOL_ERROR）"
+  },
+  {
+   "name": "workbuddy-office-routing",
+   "scope": "builtin",
+   "enabled": true,
+   "note": "未选择：交付物为 md+json，无 Office 读写需求"
+  },
+  {
+   "name": "workbuddy-sheetagent",
+   "scope": "builtin",
+   "enabled": true,
+   "note": "未选择：本题无表格文件"
+  },
+  {
+   "name": "workbuddy-docx",
+   "scope": "builtin",
+   "enabled": true,
+   "note": "未选择：题面要求 UTF-8 markdown 与 JSON"
+  }
+ ],
+ "parse_errors": [],
+ "catalog_observed_at": "2026-12-10T10:31:50+08:00",
+ "observation_limit": "宿主未暴露技能目录完整快照接口；本条为会话内实际可见清单的登记，不是磁盘目录清单，也不能证明各技能正文已进入请求。"
+}

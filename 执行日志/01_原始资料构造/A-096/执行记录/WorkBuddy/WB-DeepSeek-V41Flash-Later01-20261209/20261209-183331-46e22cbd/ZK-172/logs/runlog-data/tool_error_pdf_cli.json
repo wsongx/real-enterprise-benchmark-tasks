@@ -1,0 +1,13 @@
+{
+  "resource": "workbuddy-pdf CLI",
+  "status": "unavailable",
+  "evidence": {
+    "command": "sh \"<skill_dir>/scripts/run.sh\" \"<input pdf>\" \"logs/pdf-read/content.md\" -f md -q",
+    "exit_code": 127,
+    "stderr": "workbuddy-pdf: CLI not found; looked for $WORKBUDDY_PDF, .../skills/workbuddy-pdf/bin/windows-x86_64/workbuddy-pdf.exe, and workbuddy-pdf on PATH",
+    "log_path": "ZK-172\\logs\\pdf-read\\extract.log"
+  },
+  "interpretation": "按技能说明，127 表示本机确无该 CLI，不同于 69（组件下载中）",
+  "action": "未安装、未下载任何第三方组件；改用本机已存在的 Anaconda Python 中的 PyMuPDF(fitz) 做只读文本提取与页面渲染",
+  "limitation": "该替代路径未使用技能自带版面归组与表格识别；结论已回到原页（封面 PNG）核对，页眉页脚重复文字未做结构化清理"
+}

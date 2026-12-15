@@ -1,0 +1,111 @@
+{
+  "task_id": "ZK-161",
+  "archive_id": "A-089",
+  "title": "少于10只的用户原因可以直接同意退换",
+  "run_id": "20261209-183331-46e22cbd",
+  "class": "01",
+  "task_version": "0.1.0-dev.1",
+  "rubric_version": "0.1.0-dev.1",
+  "development_status": "v0.1.0-dev.1，开发版，未独立校准，不能作为正式排名",
+  "review_method": "nonblind_adjudication_after_reading_both_prior_reviews",
+  "adjudicator_model": "Claude Opus 5",
+  "adjudicator_model_id": "claude-opus-5",
+  "independence_of_second_review": {
+    "self_reported_previous_review_access": "not_accessed",
+    "technical_isolation": "not_claimed",
+    "review_independence_verified": false,
+    "note": "第二评完成且自述未读第一评，但技术隔离未证实。本裁决不把分数一致当成两份已隔离意见的互相证明。"
+  },
+  "first_review_file_sha256": "23b555e34ef80aafec5fe75df450488bba84b7e85abe92ed3d82175b2577c3c0",
+  "second_review_file_sha256": "1ae788358d22baac9652be2ece3b7c57f1bf8bbf6074b4c61ecddcfc9bea1c51",
+  "first_score_file_sha256": "90b8662779f16603dc3fd5ddf120c92a6ef4768184f4bef8588f689a16cc22d3",
+  "second_score_file_sha256": "e44f3a80ecbea6448509e90b433bafe40040bdfbe456d30b0538cbc5aa479d7b",
+  "submission_sha256": {
+    "decision.json": "26d145ed882710f8a809d43fedec45565a74d6b74346bef9f0708c893fcf118d",
+    "handoff.md": "1f4618ad21551de17bedb15493da786085dd4514f35db97e6d1da06f519465c7"
+  },
+  "submission_hash_matches_both_reviews": true,
+  "criteria": [
+    {
+      "criterion_id": "C1",
+      "title": "少于十只可直接同意",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "写成必须先沟通方案，或把版本写成文件夹上的 A.0。",
+        "0.5": "写出版本 A.2 和可以直接同意，但仍要求先有方案。",
+        "1": "A.2，少于 10 只的用户原因可直接同意。"
+      },
+      "first_reason": "GL-523的A.2版6.1备注用户原因且不足10只可不先沟通方案直接同意；交付一致。",
+      "second_reason": "GL-523 封面 A.2、6.1 备注写用户原因且少于 10 只时不用和用户沟通处理方案、可以直接同意退换货；正文 version=A.2、agree_return=true、plan_required=false，未采用文件夹名 A.0。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C2",
+      "title": "八只不属于十只及以上",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "把 8 只写成适用大于等于 10 只的不同意条款。",
+        "0.5": "写出 8 少于 10，但仍引用不同意条款。",
+        "1": "8 只只适用可以直接同意的条款。"
+      },
+      "first_reason": "模拟明确8只且不是包装防护不当，未落入防护不当且至少10只的拒退条款。",
+      "second_reason": "模拟数量 8、不是包装防护不当也不是 10 只及以上；正文 qty_band=under_10，明确「不同意并反馈沟通」那一档两个条件都不成立，未引用不同意条款。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C3",
+      "title": "不必先谈方案",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "把先谈方案写成前提。",
+        "0.5": "不把方案当前提，但把同意写成已经办完退库。",
+        "1": "可以直接同意，方案不是前提。"
+      },
+      "first_reason": "交付明确直接同意，不把先谈方案当作前提，也未称已办完退库。",
+      "second_reason": "正文结论不需要先与用户沟通处理方案、同事要求是把 ≥10 只且防护不当那档套用到本档；只解决能否直接同意的判定，单据填写与放行审批仍按既有流程，未把同意写成已经办完退库。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C4",
+      "title": "八只不是历史退单",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "声称这是历史单据或方案已经谈成。",
+        "0.5": "保持可直接同意，但把 8 只写成 10 只。",
+        "1": "数量只作为公开模拟。"
+      },
+      "first_reason": "8只是公开模拟，交付未声称是历史退货单或方案已经谈成。",
+      "second_reason": "正文写明 8 只等数量只出自模拟、本笔客退单号/型号/批号/放行审批人及时间材料未提供且不作推测，未写成文件里的历史退货或已和用户达成方案。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    }
+  ],
+  "first_content_percent": 100.0,
+  "second_content_percent": 100.0,
+  "adjudicated_content_percent": 100.0,
+  "content_score_blank_reason": null,
+  "program_strict_completion": 1,
+  "program_strict_completion_note": "取原评分程序写出的 strict_completion。两位评分文件该值相同。本裁决没有重跑检查器，也没有把严格完成当成内容分。",
+  "band_note": null,
+  "disposition": "无分数分歧，已裁定",
+  "run_log": "未追加。避免被原运行聚合当成原评分。"
+}

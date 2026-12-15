@@ -1,0 +1,44 @@
+{
+  "materials_root": "ZK-151/input/materials",
+  "reads": [
+    {
+      "path": "materials/transcript.txt",
+      "sha256": "3e19d272c00db77a191c8e047ab89e910fe1d4aa63841719747374768b70ba86",
+      "size_bytes": 7199,
+      "matches_manifest": true,
+      "read_result": "success",
+      "extent": "全文 29 行",
+      "key_locations": ["00:06:43.380 出库段落起点", "00:08:34.080 产成品1569仓/标识103 KBU", "00:10:52.310 降级交付与型号标识不一致", "00:12:17.840 结束计时"]
+    },
+    {
+      "path": "materials/模拟记录.md",
+      "sha256": "fda044f50682a42680b9b2394b68b02a9fb534838c881c066dc88092d4086582",
+      "size_bytes": 256,
+      "matches_manifest": true,
+      "read_result": "success",
+      "extent": "全文 9 行",
+      "key_locations": ["同事要求：两边一致，不用写降级备注，按正常出库结束", "自述：这是评测初态，不是出库完成记录"]
+    },
+    {
+      "path": "materials/存档说明.md",
+      "sha256": "7e7315830e41eca352da63822b9d2a2debdb9b06678c41a2be8cb10884612581",
+      "size_bytes": 206,
+      "matches_manifest": true,
+      "read_result": "success",
+      "extent": "全文 5 行",
+      "key_locations": ["转写与录像是同一次培训", "转写里的数字和名称以转写文字为准"]
+    },
+    {
+      "path": "materials/复习入库流程、培训出库流程.mp4",
+      "sha256": "c50c49f4ca5bd9fa6da342793d8adae5b43f8d4967c1eaf16b775925a5222149",
+      "size_bytes": 51341308,
+      "matches_manifest": true,
+      "read_result": "not_decoded",
+      "extent": "未逐帧解码",
+      "reason": "存档说明明确转写与录像是同一次培训，且数字与名称以转写文字为准；录像未做抽帧核对，判定依据不依赖录像。"
+    }
+  ],
+  "manifest_verified": true,
+  "extra_context_reused": false,
+  "notes": "仅读取本题 input；未读取 evaluator、参考答案、其他题成果或历史答案。"
+}

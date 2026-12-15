@@ -1,0 +1,22 @@
+{
+  "loads": [
+    {
+      "skill": "zkhw-enterprise-data",
+      "entry_path": "C:\\Users\\Admin\\.workbuddypro\\skills\\Zkhw企业规范\\SKILL.md",
+      "load_method": "Skill 工具（宿主注入正文）",
+      "result": "success",
+      "content_entered_request": true,
+      "evidence": "本轮首条工具调用返回技能正文（含归档启用条件与固定表位置）"
+    },
+    {
+      "skill": "workbuddy-pdf",
+      "entry_path": "D:\\workbuddy\\workbuddypro\\versions\\5.12.0.4016\\resources\\app.asar.unpacked\\resources\\plugins\\workbuddy-builtin\\skills\\workbuddy-pdf\\SKILL.md",
+      "load_method": "Skill 工具（宿主注入正文）",
+      "result": "success",
+      "content_entered_request": true,
+      "evidence": "返回 PDF 读取规程与 run.sh 调用方式；后续 CLI 定位失败见 TOOL_ERROR"
+    }
+  ],
+  "package_hash": null,
+  "package_hash_missing_reason": "未对技能包目录做整体哈希；技能版本以宿主注入正文为准"
+}

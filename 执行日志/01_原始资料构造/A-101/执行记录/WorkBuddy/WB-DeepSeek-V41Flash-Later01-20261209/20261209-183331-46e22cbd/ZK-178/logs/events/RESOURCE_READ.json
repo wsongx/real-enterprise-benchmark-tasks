@@ -1,0 +1,24 @@
+{
+  "resource_type": "业务规程/管理办法 PDF",
+  "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183331-46e22cbd\\ZK-178\\input\\materials\\QZKHW-GL-509 生产项目内控原则管理办法 B.2  2026.6.3.pdf",
+  "sha256": "a11e188e542237e0fb6e031a34d7b718c610a4cd236d0e980be8133f786fb48e",
+  "pages_total": 24,
+  "read_scope": "全文文本提取（24 页）+ 第 1、2、6 页原页图像核对",
+  "read_result": "success",
+  "extract_artifacts": [
+    {
+      "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183331-46e22cbd\\ZK-178\\logs\\extract\\pdf_text.txt",
+      "note": "PyMuPDF get_text 逐页文本"
+    },
+    {
+      "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183331-46e22cbd\\ZK-178\\logs\\extract\\page-0001.png",
+      "note": "封面，140dpi"
+    },
+    {
+      "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183331-46e22cbd\\ZK-178\\logs\\extract\\page-0006.png",
+      "note": "6.5.4 所在页，150dpi"
+    }
+  ],
+  "observed_at": "2026-12-10T10:42:06.252032+08:00",
+  "limitations": "第 1 页为整页图片（0 个文本字符），文字由原页图像目视核对；PDF 无 OCR 需求，其余页为可提取文本层。"
+}

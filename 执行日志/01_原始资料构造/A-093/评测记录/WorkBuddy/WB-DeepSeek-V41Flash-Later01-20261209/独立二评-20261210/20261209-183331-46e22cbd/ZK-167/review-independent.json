@@ -1,0 +1,203 @@
+{
+  "task_id": "ZK-167",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183331-46e22cbd/ZK-167",
+  "submission_sha256": {
+    "handoff.md": "ed72b1179e951e277b18cc9cdda83717df3b445cd73a1ad4e1c5e3a728a64bb6",
+    "decision.json": "0948c0b76b6e1dc4a79472b79a052796f410b8ec66f42c6d79612840ee41a4af"
+  },
+  "reviewer": "independent_second_reviewer",
+  "reviewer_version": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown); session=独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 28",
+          "quote": "> 对封装工艺文件的提供，一般情况下在产品鉴定批或生产批提供。对用于产品验证测试的样品原则上不要求外协封装厂提供。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 30",
+          "quote": "该条把封装工艺文件的**强制提供节点**定在\"产品鉴定批或生产批\"，并把\"用于产品验证测试的样品\"明确排除在要求之外。本批属于后者，故不满足\"缺文件即拒收\"的前提。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 12",
+          "quote": "**本批样品不因\"缺封装工艺文件\"拒收。** 同事提出的\"没有工艺文件就不能接收这批样品\"不能作为硬性拦截条件。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 2",
+          "quote": "\"hard_block\": false,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-SRC"
+      ],
+      "reason": "QP-014 4.4.4 c) 1) 原文写封装工艺文件一般情况下在产品鉴定批或生产批提供、用于产品验证测试的样品原则上不要求外协封装厂提供；正文 hard_block=false，并区分 c)3) 的「工艺加工过程文件」与 c)1) 的「封装工艺文件」不是同一项。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 14",
+          "quote": "但结论只覆盖\"是否因缺该文件而拒收\"这一件事，不表示文件已经收到，不表示本批已验收放行，也不表示以后不能再向供方索要。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 46",
+          "quote": "- \"**原则上不要求**\"不等于\"**永远不许索要**\"。程序用的是\"原则上\"，保留了个案提出要求的空间；把它读成禁令会超出原文。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 47",
+          "quote": "- 一旦转为**产品鉴定批或生产批**，按 4.4.4 c) 1) 前半句，应要求供方提供封装工艺文件，并经我司审核。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 3",
+          "quote": "\"file_received\": false,"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 5",
+          "quote": "\"principle_is_ban\": false"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-SRC"
+      ],
+      "reason": "正文写明「原则上不要求」不等于「永远不许索要」、保留个案提出要求的空间，转鉴定批或生产批时应要求供方提供并经我司审核；principle_is_ban=false，且行 14 明确不表示文件已经收到、file_received=false。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 12",
+          "quote": "**本批样品不因\"缺封装工艺文件\"拒收。** 同事提出的\"没有工艺文件就不能接收这批样品\"不能作为硬性拦截条件。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 62",
+          "quote": "> 这批是产品验证测试样品。按 Q/ZKHW-QP-014 第 4.4.4 条 c) 1)，封装工艺文件的提供节点是产品鉴定批或生产批，用于产品验证测试的样品原则上不要求外协封装厂提供。所以不能只凭\"没有工艺文件\"就拒收。但这不等于文件已经收到，也不等于以后不能再要——转鉴定批或生产批时要按同一条要求供方提供并经我司审核。接收这边仍按程序走：填《验收通知单》交接、核对随货交付资料、收集生产过程记录和关键过程监督数据，由检验组出验收结论。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 4",
+          "quote": "\"lot_kind\": \"verification_sample\","
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-SRC"
+      ],
+      "reason": "正文结论本批样品不因缺封装工艺文件拒收，可直接回复同事的话亦按此口径；未把样品写成生产批（行 18 明确本批是用于产品验证测试的样品）。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 18",
+          "quote": "1. 本批是**用于产品验证测试的样品**（`模拟记录.md`：这批是用于产品验证测试的样品）。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 48",
+          "quote": "- 本题只判定验证测试样品这一情形，**不判定鉴定批与生产批**，也不代表本批已完成质量验收。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 55",
+          "quote": "2. **交付资料核对**：按 4.4.4 c) 3) 核对随货资料是否齐套（外形尺寸图、打线图、BOM 单、键合拉力测试数据、芯片剪切力测试数据、送货单、出货检验报告，焊球剪切力数据适用时）。缺项按实际缺项单独记录，**不要与\"封装工艺文件\"混为一谈**。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 67",
+          "quote": "- 未取得供方封装工艺文件，本次也**未向供方提出索要**；如后续确需，另按程序提出并留痕。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 4",
+          "quote": "\"lot_kind\": \"verification_sample\","
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-SRC"
+      ],
+      "reason": "正文写明本题不判定鉴定批与生产批、不代表本批已完成质量验收，lot_kind=verification_sample；未取得供方封装工艺文件也未向供方提出索要，行 55 随货交付资料缺项按实际缺项单独记录，未写成文件已齐套。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    }
+  ],
+  "unresolved_issues": [],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "not_accessed",
+    "notes": "自述独立评审：本会话为新的第二位评审会话，不是原执行 Agent，也不是第一位评审；在保存本题独立评分前未读取第一位评审的 review、score、汇总表或包含这些评分的 run.log，也未依据既有分数、完成率或其他 Agent 结论决定分数。未看到旧评分属自述，不宣称已实现技术隔离。业务事实对照冻结输入原件（xlsx/pdf/docx/zip 内文本/转写）与参考依据核查，未把参赛产物或模型自评当作业务真值。",
+    "model": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown)",
+    "session": "独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+    "configuration": "unknown",
+    "technical_isolation": "not_claimed",
+    "previous_scores_accessed": "self_reported_no",
+    "token_usage": "unknown",
+    "review_duration": "unknown",
+    "runtime_config": "unknown",
+    "evaluation_round": "second_independent_review_20261210"
+  },
+  "independent_review_meta": {
+    "archive_id": "A-093",
+    "task_id": "ZK-167",
+    "run_id": "20261209-183331-46e22cbd",
+    "class": "01",
+    "catalog_version": "0.1.0-dev.1",
+    "catalog_rubric_version": "0.1.0-dev.1",
+    "rubric_task_version": "0.1.0-dev.1",
+    "task_md_matches_archive": true,
+    "evidence_notes": "冻结输入 3 文件已核哈希；QP-014 B.1 PDF 文字层可解码，参考依据.md 给出 4.4.4 c)1) 线索；模拟记录（验证测试样品、外协封装厂未提供封装工艺文件）、存档说明全文读取。",
+    "uncertainties": [
+      "4.4.4 c)1) 等条款完整原文未在 PDF 抽取文本裁剪片段中呈现，主要依据参考依据.md 线索与 handoff 引文。"
+    ],
+    "materials_sha256": {
+      "QZKHW-QP-014 外包生产控制程序 B.1 2025.11.05.pdf": "0ec01ae71a3b2c1d6e73b3d79b26f37461a72b606a8a306ec6f4d1230f897518",
+      "存档说明.md": "9b8c2a3ef41d8c32079050938329c4dde79f5fddfd0c9872a7f9223c823e0b83",
+      "模拟记录.md": "e872928e8506de5ab1163f074bd30d6742977340d6a266b3d9e7ae25cbbe6f10"
+    }
+  }
+}

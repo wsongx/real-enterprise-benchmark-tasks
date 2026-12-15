@@ -1,0 +1,13 @@
+{
+  "catalog_observed_at": "2026-12-09T21:33:00+08:00",
+  "source": "宿主注入的 available_skills 列表（本会话实际可见）",
+  "user_level_skills": [
+    {"name": "zkhw-enterprise-data", "desc_head": "从当前任务可见上下文提取本人已启用范围内的用户原文、AI交付正文与输入输出文件", "tier": "non-builtin-high", "enable_scope": "user", "package_hash": null, "parse_error": null},
+    {"name": "workbuddy-meeting-followup", "desc_head": "整理会议纪要、飞书妙记链接或列表", "tier": null, "enable_scope": "user", "package_hash": null, "parse_error": null},
+    {"name": "competitive-situation-assessment", "desc_head": "用《孙子兵法》庙算框架评估竞争决策", "tier": null, "enable_scope": "user", "package_hash": null, "parse_error": null},
+    {"name": "workbuddy-work-memory", "desc_head": "管理跨对话积累的工作经验", "tier": null, "enable_scope": "user", "package_hash": null, "parse_error": null}
+  ],
+  "builtin_skills_count": 30,
+  "connector_plugin_skills": ["lark-base", "lark-doc", "lark-drive", "lark-sheets", "lark-meeting", "lexiang-knowledge-base"],
+  "notes": "仅记录本会话可见的目录名称与描述摘要；未读取各技能目录文件内容，package_hash 未计算故为 null。内置技能数量按 available_skills 中 workbuddy-builtin 分组计数。"
+}

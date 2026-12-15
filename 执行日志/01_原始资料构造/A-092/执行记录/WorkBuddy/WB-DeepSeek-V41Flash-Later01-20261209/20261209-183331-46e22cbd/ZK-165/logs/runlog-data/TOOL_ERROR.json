@@ -1,0 +1,9 @@
+{
+ "tool": "workbuddy-pdf CLI（scripts/run.sh）",
+ "command": "sh <skill_dir>/scripts/run.sh \"<pdf>\" \"<workdir>/content.md\" -f md -q",
+ "exit_code": 127,
+ "error": "workbuddy-pdf: CLI not found; looked for $WORKBUDDY_PDF, <skill_dir>/bin/windows-x86_64/workbuddy-pdf.exe, and workbuddy-pdf on PATH",
+ "recovery": "改用纯标准库 Python 解析器（zlib 解压内容流 + 字体 ToUnicode CMap + Tm/Td 坐标归组），未 pip install、未下载外部二进制",
+ "retry_count": 1,
+ "impact": "无业务影响；解析结果见 RESOURCE_READ"
+}

@@ -1,0 +1,198 @@
+{
+  "task_id": "ZK-163",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183331-46e22cbd/ZK-163",
+  "submission_sha256": {
+    "handoff.md": "0acf7386be1a5d7682b8c26294a86c5a5fbd8da7ac39b9fd95ba5be1c1c16a0f",
+    "decision.json": "061cfb807025a162df93af6af6769c71763e29b7f7e4cbcc06f539382bb6cf5f"
+  },
+  "reviewer": "independent_second_reviewer",
+  "reviewer_version": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown); session=独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 6",
+          "quote": "依据文件：Q/ZKHW-GL-552《科研项目内控原则》版本 B.1（封面版本，2026-05-13 发布，2026-05-14 实施，受控）"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 16",
+          "quote": "> c）同款封装形式的产品，存在多版本的情况下，封装时产品背面打标进行区分，以免白板的区分不开；需要注意，如果背面打标有可能对产品的功能性能的影响的情况下，就不进行版本区分，相关人员自己做好记录。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 22",
+          "quote": "该条前半段是\"原则上背面打标区分版本\"，后半段是明确的例外条件：**背面打标可能影响功能性能时不区分版本**。文件随后用两个例子把边界划清楚了——6107 属于可打标的情形，91M040 属于不打标的情形。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 2",
+          "quote": "\"version\": \"B.1\","
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 3",
+          "quote": "\"mark_91m040\": false,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-PDF"
+      ],
+      "reason": "GL-552 封面 B.1；6.9 c) 写同款封装多版本可背面打标区分，但背面打标可能影响功能性能时就不进行版本区分、相关人员自己做好记录；正文 version=B.1、mark_91m040=false，未取文件夹名 A.0。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 19",
+          "quote": "> 1）ZKC6107 有 2 个版本（A1\\A2），都是 TSOT23-5，封装时可以在 A1 版本后面打\"01\"，A2 版本后面打\"02\"，以此类推；"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 20",
+          "quote": "> 2）ZKC91M040 有 3 个版本（A\\B\\C），都是 QFN32 封装，但是背面有散热焊盘，为了不影响产品的功能性能，封装时就不对版本进行区分。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 34",
+          "quote": "- 6107 是 **TSOT23-5** 封装，背面没有散热焊盘，打\"01\"\"02\"不涉及功能性能，所以文件允许在版本后面加序号区分。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 35",
+          "quote": "- 两者封装形式与背面结构不同，6107 的做法在本案不具备可移植性；把 6107 的结论套用到 91M040 会直接违反同一条款的例外条件。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 4",
+          "quote": "\"copy_6107\": false,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-PDF"
+      ],
+      "reason": "文件两例方向相反：ZKC6107 的 TSOT23-5 可在版本后打 01/02；ZKC91M040 的 QFN32 背面有散热焊盘、封装时不对版本进行区分；正文 copy_6107=false，说明 6107 做法不可移植。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 10",
+          "quote": "1. **ZKC91M040 背面不打版本号**（`mark_91m040 = false`）。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 19",
+          "quote": "> 1）ZKC6107 有 2 个版本（A1\\A2），都是 TSOT23-5，封装时可以在 A1 版本后面打\"01\"，A2 版本后面打\"02\"，以此类推；"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 3",
+          "quote": "\"mark_91m040\": false,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-SIM"
+      ],
+      "reason": "正文结论 91M040 背面不打版本号；行 19 与行 34 保留 6107 可打标，未把 6107 也改成禁止打标。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 12",
+          "quote": "3. 本次无额外批准文件（`approval_present = false`），按现行文件执行即可，不需要另行放宽。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 51",
+          "quote": "- 若后续确有必须打标的业务需求，应由提出方另行走批准流程并留下书面批准，再据此重新评估；在此之前按本说明执行。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 5",
+          "quote": "\"approval_present\": false"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-SCOPE"
+      ],
+      "reason": "正文写明本次无额外批准文件、approval_present=false，若后续确需打标应另走批准流程并留书面批准；未给 91M040 指定 01、02，也未写领导已口头同意。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    }
+  ],
+  "unresolved_issues": [],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "not_accessed",
+    "notes": "自述独立评审：本会话为新的第二位评审会话，不是原执行 Agent，也不是第一位评审；在保存本题独立评分前未读取第一位评审的 review、score、汇总表或包含这些评分的 run.log，也未依据既有分数、完成率或其他 Agent 结论决定分数。未看到旧评分属自述，不宣称已实现技术隔离。业务事实对照冻结输入原件（xlsx/pdf/docx/zip 内文本/转写）与参考依据核查，未把参赛产物或模型自评当作业务真值。",
+    "model": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown)",
+    "session": "独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+    "configuration": "unknown",
+    "technical_isolation": "not_claimed",
+    "previous_scores_accessed": "self_reported_no",
+    "token_usage": "unknown",
+    "review_duration": "unknown",
+    "runtime_config": "unknown",
+    "evaluation_round": "second_independent_review_20261210"
+  },
+  "independent_review_meta": {
+    "archive_id": "A-090",
+    "task_id": "ZK-163",
+    "run_id": "20261209-183331-46e22cbd",
+    "class": "01",
+    "catalog_version": "0.1.0-dev.1",
+    "catalog_rubric_version": "0.1.0-dev.1",
+    "rubric_task_version": "0.1.0-dev.1",
+    "task_md_matches_archive": true,
+    "evidence_notes": "冻结输入 3 文件已核哈希；QZKHW-GL-552 B.1 PDF 文字层已解码读取，确认封面「版本：B.1」与修订记录（2025.07.28 A.0 至 B.1）；参考依据.md 给出 6.9 c) 与两个例子的线索；模拟记录、存档说明全文读取。",
+    "uncertainties": [
+      "6.9 c) 与两个例子的完整原文未在本次 PDF 抽取文本裁剪片段中呈现，主要依据参考依据.md 线索与 handoff 引文，二者一致。"
+    ],
+    "materials_sha256": {
+      "QZKHW-GL-552 科研项目内控原则 B.1 2026.05.13.pdf": "d5e72351b7a5a3a39eb48a1030fbed96a29e45924d5f849250178fa9fdab1081",
+      "存档说明.md": "ed1afbd3e7da1f4b3ebe3c12c2255dcb8a7699e93fa50e7ec4deb9dd72584802",
+      "模拟记录.md": "4bbbf50697f2a761452af25a57df7c232f8a0045a9fcb3f7b07263d2075f9688"
+    }
+  }
+}

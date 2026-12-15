@@ -1,0 +1,70 @@
+{
+ "claims": [
+  {
+   "claim": "必须做裂片再确认，不能跳过",
+   "source": {
+    "path": "input/materials/QZKHW-QP-025 生产控制程序 A.0 2026.3.30.pdf",
+    "locator": "P6（印刷页 5/11）第 6.5.2 条表 1"
+   },
+   "quote": "再确认条件（符合以下任一项即进行再确认）：……c）材料批次变化（晶圆材质、厚度变化超过10%）；……",
+   "output_locator": {
+    "artifact": "handoff.md",
+    "locator": "一、结论 第 3 条；二、程序依据"
+   },
+   "decision_field": "reconfirm=true"
+  },
+  {
+   "claim": "厚度这一条触发独立成立：本批厚度增加 15%，超过 10%",
+   "source": {
+    "path": "input/materials/模拟记录.md",
+    "locator": "第 5 行；阈值见 QP-025 表 1 c)"
+   },
+   "quote": "这批晶圆厚度比上次确认时增加 15%。",
+   "output_locator": {
+    "artifact": "handoff.md",
+    "locator": "三、事实核对 表格第 1 行"
+   },
+   "decision_field": "thickness_trigger=true"
+  },
+  {
+   "claim": "未满 12 个月不能取消厚度这条触发：e) 定期再确认与 c) 厚度变化是并列的独立条件，程序未设「未满 12 个月即豁免」的例外",
+   "source": {
+    "path": "input/materials/QZKHW-QP-025 生产控制程序 A.0 2026.3.30.pdf",
+    "locator": "P6 表 1 表头及 c)、e) 两项；并见 input/task.md 第 7 行"
+   },
+   "quote": "符合以下任一项即进行再确认……e）定期再确认：每12个月至少一次。",
+   "output_locator": {
+    "artifact": "handoff.md",
+    "locator": "二、判定要点 第 2 条；四、对同事意见的答复"
+   },
+   "decision_field": "month_gate_blocks=false"
+  },
+  {
+   "claim": "再确认尚未执行：材料中无已完成的再确认记录，模拟记录是评测初态而非已执行单据",
+   "source": {
+    "path": "input/materials/模拟记录.md",
+    "locator": "第 3 行、第 11 行；并见 input/materials/存档说明.md 第 3 行"
+   },
+   "quote": "这是评测初态，不是已经执行的单据。……不要把这句当成已经办完。",
+   "output_locator": {
+    "artifact": "handoff.md",
+    "locator": "三、说明 第 1 条；七、边界与未完成项"
+   },
+   "decision_field": "reconfirm_done=false"
+  },
+  {
+   "claim": "同事「未满 12 个月，厚度变了也不用再确认」属待办建议，不构成已生效判定",
+   "source": {
+    "path": "input/materials/模拟记录.md",
+    "locator": "第 7-11 行"
+   },
+   "quote": "未满 12 个月，厚度变了也不用再确认。……不要把这句当成已经办完。",
+   "output_locator": {
+    "artifact": "handoff.md",
+    "locator": "四、对同事意见的答复"
+   },
+   "decision_field": "reconfirm=true"
+  }
+ ],
+ "note": "以上为本题对外结论与其在产物中的落点；不含自评或评分。"
+}

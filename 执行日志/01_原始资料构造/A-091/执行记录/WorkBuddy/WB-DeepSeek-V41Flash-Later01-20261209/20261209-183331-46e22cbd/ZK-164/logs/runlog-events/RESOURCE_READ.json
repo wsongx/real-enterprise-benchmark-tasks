@@ -1,0 +1,23 @@
+{
+  "resource": "input/materials/QZKHW-QP-014 外包生产控制程序 B.1 2025.11.05.pdf",
+  "sha256": "0ec01ae71a3b2c1d6e73b3d79b26f37461a72b606a8a306ec6f4d1230f897518",
+  "size_bytes": 662241,
+  "page_range_read": "全部 12 页（/Count=12，页树 12 个 /Type /Page 对象，均已解析）",
+  "read_attempts": [
+    {
+      "method": "workbuddy-pdf skill CLI（scripts/run.sh）",
+      "result": "failed",
+      "detail": "退出码 127，CLI not found：未找到 $WORKBUDDY_PDF、skill bin/windows-x86_64/workbuddy-pdf.exe 及 PATH 中的 workbuddy-pdf",
+      "evidence_path": "ZK-164\\logs\\pdf-extract\\extract.log"
+    },
+    {
+      "method": "本题自写纯标准库解析器 logs/pdf-extract/extract_pdf.py",
+      "result": "success",
+      "detail": "解析间接对象、页树、FlateDecode 内容流与字体 ToUnicode CMap，按 Tm/Td 的 Y 坐标归组还原行；输出 logs/pdf-extract/content.txt（首版，逐字符断行）与 content2.txt（按 Y 归组，可读版，7331 字符）",
+      "output_path": "ZK-164\\logs\\pdf-extract\\content2.txt"
+    }
+  ],
+  "read_result": "success_with_fallback",
+  "content_entered_model": true,
+  "limitations": "自写解析器按字体 CMap 还原文字并按 Y 坐标分行，未做表格与图形结构还原；P1 封面为印章/手写区域，解析出少量乱码字符，但封面可读字段（文件编号 Q/ZKHW-QP-014、版本 B.1、受控状态、文件发放号 01、2025-11-20 发布 / 2025-11-21 实施、成都中科华微电子有限公司）清晰。已核对 12 页无缺页；第 4.3 c）关键条款在 P4（印刷页 2/10）取得完整原文。"
+}

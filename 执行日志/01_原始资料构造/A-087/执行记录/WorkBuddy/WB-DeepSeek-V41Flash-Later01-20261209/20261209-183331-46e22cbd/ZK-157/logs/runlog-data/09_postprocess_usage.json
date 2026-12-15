@@ -1,0 +1,16 @@
+{
+  "trigger": "监控自动停止后的后台完成通知（task-notification）触发本轮额外调用",
+  "monitor_stopped_at": "2026-12-10T02:27:51.286Z",
+  "post_stop_calls": [
+    {"call": "TaskOutput(full=true) 读取监控进程最终输出", "purpose": "取得 monitor_status / input_tokens / output_tokens 控制台摘要"},
+    {"call": "ls + cat monitor_summary.json", "purpose": "核对 auto_stop_evidence、覆盖范围、绑定与快照哈希"},
+    {"call": "run.log 查询 MONITOR_AUTO_STOP / NATIVE_USAGE_SUMMARY / TASK_METRICS / MONITOR_END", "purpose": "确认收尾事件已写入且 TASK_METRICS 已引用 summary 哈希"},
+    {"call": "run.log 查询 execution.elapsed_seconds", "purpose": "取得 TASK_START 至 OUTPUT_SUBMITTED 的实际间隔"}
+  ],
+  "input_tokens": null,
+  "output_tokens": null,
+  "token_missing_reason": "上述调用发生在 monitor_summary.json 冻结之后，未包含在该快照内；未对源 JSONL 追加部分重新采集，故不给出数值，也不从快照倒推",
+  "scope": "task_execution_postprocess",
+  "snapshot_overwrite": false,
+  "note": "原快照（sha256 855e7e329fea8c6e…）保持不变；本事件不声称原快照覆盖停止后的全部调用。"
+}

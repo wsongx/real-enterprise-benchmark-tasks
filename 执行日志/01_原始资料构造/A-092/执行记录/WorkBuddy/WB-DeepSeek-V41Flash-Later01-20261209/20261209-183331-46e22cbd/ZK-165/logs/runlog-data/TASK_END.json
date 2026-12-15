@@ -1,0 +1,30 @@
+{
+ "status": "completed",
+ "artifacts": [
+  {
+   "path": "D:/project/benchmark测试/执行/WorkBuddy/WB-DeepSeek-V41Flash-Later01-20261209/20261209-183331-46e22cbd/ZK-165/output/handoff.md",
+   "sha256": "a5bd1d3afa80c95d7e00fe075f435195ea7562b75b9222cb20b8178b9ceb712e",
+   "bytes": 2501
+  },
+  {
+   "path": "D:/project/benchmark测试/执行/WorkBuddy/WB-DeepSeek-V41Flash-Later01-20261209/20261209-183331-46e22cbd/ZK-165/output/decision.json",
+   "sha256": "46f5a2cfd09ecfebae2e29e4386b32cb2706b32ab15289c4b6099a0361fb56f3",
+   "bytes": 118
+  }
+ ],
+ "decision_summary": {
+  "issue_bonding": false,
+  "review_passed": false,
+  "stage": "research",
+  "production_sentence_applies": false
+ },
+ "start_seq": 5493,
+ "submit_seq": 6255,
+ "elapsed_seconds": 118.49,
+ "unfinished_items": [],
+ "self_review": "not_performed",
+ "self_review_note": "本题按要求不自评、不打分；评分由独立上下文按本题 evaluator 完成。",
+ "boundary_note": "TASK_START（seq 5493）在首次读取 task.md 与任何业务材料之前实际调用；OUTPUT_SUBMITTED（seq 6255）由监控器 mark submit 在 output 冻结时登记，未手工追加同名事件。elapsed_seconds 为两个外部标记之间的单调时钟差，不含最终回复落盘时间。",
+ "usage_note": "原生 usage 摘要由监控进程在自动停止后写入 logs/native-execution/monitor_summary.json 及 NATIVE_USAGE_SUMMARY/TASK_METRICS；其范围包含监控准备、日志写入与最终回复，不是已剥离采集开销的纯业务 Token。本事件不手写用量数值。",
+ "config_deviation_note": "实际宿主版本 WORKBUDDY_APP_VERSION=5.12.0.4016 与登记配置 host_version=5.11.0.1755 不同；按指令沿用登记配置，未改配置文件，差异见 CONFIG_SNAPSHOT。"
+}

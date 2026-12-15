@@ -1,0 +1,31 @@
+{
+  "execution": {
+    "elapsed_seconds": {
+      "value": 108.61,
+      "source": {"path": "run.log", "locator": "seq 5689 TASK_START logged_at 2026-12-10T02:32:54.345736+00:00 → seq 6299 OUTPUT_SUBMITTED logged_at 2026-12-10T02:34:42.955912+00:00"},
+      "scope": "task_execution",
+      "missing_reason": null,
+      "measurement_note": "起止均为本会话事件写入时刻；包含材料读取、PDF 解析两次尝试（1 次失败重试）、写产物与登记，不含监控启动前的准备与本条之后的最终回复"
+    },
+    "input_tokens": {
+      "value": null,
+      "source": {"path": "logs/native-execution/native.session.jsonl", "locator": "MODEL_USAGE 事件"},
+      "scope": "task_execution",
+      "missing_reason": "原生 usage 为会话级累计，含监控准备、日志写入、技能加载与最终回复开销，无法在不猜测的前提下剥离出纯业务调用；按协议不填估计值"
+    },
+    "output_tokens": {
+      "value": null,
+      "source": {"path": "logs/native-execution/native.session.jsonl", "locator": "MODEL_USAGE 事件"},
+      "scope": "task_execution",
+      "missing_reason": "同上：会话级累计，未剥离非业务调用"
+    }
+  },
+  "evaluation": {
+    "elapsed_seconds": {"value": null, "source": {"path": null, "locator": null}, "scope": "task_evaluation", "missing_reason": "本会话不评分，未进行评测"},
+    "input_tokens": {"value": null, "source": {"path": null, "locator": null}, "scope": "task_evaluation", "missing_reason": "未进行评测"},
+    "output_tokens": {"value": null, "source": {"path": null, "locator": null}, "scope": "task_evaluation", "missing_reason": "未进行评测"}
+  },
+  "tool_calls": {"value": null, "missing_reason": "宿主未暴露逐题工具调用计数；原生轨迹中的调用数未按题归属"},
+  "retries": {"value": 1, "note": "PDF 提取脚本第 1 版捕获组索引错误，修正后重跑 1 次；技能 CLI 缺失 1 次未重试（127 不属可重试）"},
+  "cost": {"value": null, "missing_reason": "宿主未暴露费用字段"}
+}

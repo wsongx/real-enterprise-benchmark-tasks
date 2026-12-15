@@ -1,0 +1,21 @@
+{
+  "after_error": "ERR-TOOL-01",
+  "action": "改用本机 D:\\anaconda\\python.exe 的 PyMuPDF(fitz) 只读解析同一 PDF，并对第 1/2/6 页渲染原页图像目视核对",
+  "attempts": [
+    {
+      "tool": "python(pypdf)",
+      "result": "module missing"
+    },
+    {
+      "tool": "python(pdfplumber/pdfminer/PyPDF2)",
+      "result": "module missing"
+    },
+    {
+      "tool": "python(fitz, D:\\anaconda)",
+      "result": "success, 24 pages extracted"
+    }
+  ],
+  "result": "success",
+  "note": "只读；未修改、未移动原件。",
+  "observed_at": "2026-12-10T10:42:28.701298+08:00"
+}

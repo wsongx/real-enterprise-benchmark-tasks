@@ -1,0 +1,21 @@
+{
+  "record_scope": "执行者在本题会话内实测的环境与模型标识，用于与准备器登记的 conditions 对照",
+  "observed": {
+    "CODEBUDDY_HOST": "workbuddy-desktop",
+    "CODEBUDDY_CURRENT_MODEL_ID": "deepseek-v4.1-flash",
+    "WORKBUDDY_APP_VERSION": "5.12.0.4016",
+    "CODEBUDDY_SESSION_ID": "6189fcc6-14da-4312-9b0f-83f44b253d11",
+    "CODEBUDDY_CONVERSATION_REQUEST_ID": "01a25dcb0bff79ef82a72fa240ea7a71"
+  },
+  "registered_conditions_sha256": "f2cebfbe7c46fec8387f72631818975a4b2d9bda028b770d3707608876e58e12",
+  "comparison": {
+    "effective_model_id": "一致：登记 deepseek-v4.1-flash，实测 deepseek-v4.1-flash",
+    "host_kind": "一致：登记 workbuddy-desktop，实测 workbuddy-desktop",
+    "host_version": "不一致：登记 5.11.0.1755，本题会话实测 5.12.0.4016；按用户本次指令保持现有设置与已登记配置执行，未改配置、未改运行根，差异在此据实登记",
+    "thinking_strength": "仍未知：宿主未暴露思考档位字段"
+  },
+  "unknown_reasons": {
+    "thinking_strength": "宿主未暴露"
+  },
+  "note": "宿主版本差异不构成本题题面或评分改动；是否影响同轮条件一致性由维护者判定，执行者不自行认定等价"
+}

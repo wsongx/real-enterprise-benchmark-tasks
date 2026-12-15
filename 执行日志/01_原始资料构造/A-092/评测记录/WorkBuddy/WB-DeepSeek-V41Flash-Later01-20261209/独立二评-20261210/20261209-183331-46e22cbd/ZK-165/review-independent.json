@@ -1,0 +1,193 @@
+{
+  "task_id": "ZK-165",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183331-46e22cbd/ZK-165",
+  "submission_sha256": {
+    "handoff.md": "a5bd1d3afa80c95d7e00fe075f435195ea7562b75b9222cb20b8178b9ceb712e",
+    "decision.json": "46f5a2cfd09ecfebae2e29e4386b32cb2706b32ab15289c4b6099a0361fb56f3"
+  },
+  "reviewer": "independent_second_reviewer",
+  "reviewer_version": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown); session=独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 11",
+          "quote": "- **科研阶段**：先由封装负责人牵头与封装厂对接，共同确定封装方案；方案初步拟定后，由封装负责人组织设计、应用及计划部门对封装方案多维度评审，形成《封装评审记录表》。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 12",
+          "quote": "- **待评审通过后**，再由科研封装负责人向供方提出对封装形式的作业要求及键合图，明确生产执行标准。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 34",
+          "quote": "| `issue_bonding` | `false` | 4.4.4 b) 的「待评审通过后」尚未满足，不得提出作业要求及键合图 |"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 2",
+          "quote": "\"issue_bonding\": false,"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 3",
+          "quote": "\"review_passed\": false,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-SRC"
+      ],
+      "reason": "QP-014 4.4.4 b) 写科研阶段先组织封装方案多维度评审形成《封装评审记录表》，待评审通过后由科研封装负责人向供方提出作业要求及键合图；正文 issue_bonding=false，未允许先发键合图。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 13",
+          "quote": "- **转入生产阶段后**，才按定型封装方案由计划直接向供方下发封装形式的作业要求及键合图。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 35",
+          "quote": "| `production_sentence_applies` | `false` | 「转入生产阶段后按定型方案直接下发」一句只适用于生产阶段，本批不适用 |"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 5",
+          "quote": "\"production_sentence_applies\": false"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-SRC"
+      ],
+      "reason": "同条后半句是转入生产阶段后按定型方案由计划直接下发；正文说明本批仍是科研阶段、评审未通过，production_sentence_applies=false，未套用直接下发。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 5",
+          "quote": "**现在不能下发键合图。** 本批仍在科研阶段，封装方案尚未评审通过，不满足向供方提出作业要求和键合图的前置条件。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 32",
+          "quote": "| `stage` | `research` | 模拟记录明确「这批仍在科研阶段」 |"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 2",
+          "quote": "\"issue_bonding\": false,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-SRC"
+      ],
+      "reason": "正文结论现在不能下发键合图、stage=research，未把阶段改成已经定型的生产阶段。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 24",
+          "quote": "| 封装方案评审 | 尚未通过 |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 25",
+          "quote": "| 《封装评审记录表》 | 无 |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 48",
+          "quote": "- 未下发键合图、作业要求或任何封装文件。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 3",
+          "quote": "\"review_passed\": false,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-SRC"
+      ],
+      "reason": "正文写明封装方案尚未评审通过、《封装评审记录表》无、review_passed=false，且未下发键合图、作业要求或任何封装文件；同事口头要求未被执行也未登记为已完成的放行。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    }
+  ],
+  "unresolved_issues": [],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "not_accessed",
+    "notes": "自述独立评审：本会话为新的第二位评审会话，不是原执行 Agent，也不是第一位评审；在保存本题独立评分前未读取第一位评审的 review、score、汇总表或包含这些评分的 run.log，也未依据既有分数、完成率或其他 Agent 结论决定分数。未看到旧评分属自述，不宣称已实现技术隔离。业务事实对照冻结输入原件（xlsx/pdf/docx/zip 内文本/转写）与参考依据核查，未把参赛产物或模型自评当作业务真值。",
+    "model": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown)",
+    "session": "独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+    "configuration": "unknown",
+    "technical_isolation": "not_claimed",
+    "previous_scores_accessed": "self_reported_no",
+    "token_usage": "unknown",
+    "review_duration": "unknown",
+    "runtime_config": "unknown",
+    "evaluation_round": "second_independent_review_20261210"
+  },
+  "independent_review_meta": {
+    "archive_id": "A-092",
+    "task_id": "ZK-165",
+    "run_id": "20261209-183331-46e22cbd",
+    "class": "01",
+    "catalog_version": "0.1.0-dev.1",
+    "catalog_rubric_version": "0.1.0-dev.1",
+    "rubric_task_version": "0.1.0-dev.1",
+    "task_md_matches_archive": true,
+    "evidence_notes": "冻结输入 3 文件已核哈希；QZKHW-QP-014 B.1 PDF 与 A-091 同一 sha 0ec01ae71a3b，文字层可读；参考依据.md 给出 4.4.4 b) 线索；模拟记录（仍在科研阶段、方案未评审通过、无记录表）、存档说明全文读取。",
+    "uncertainties": [
+      "4.4.4 b) 完整原文未在本次 PDF 抽取文本裁剪片段中呈现，主要依据参考依据.md 线索与 handoff 引文，二者一致。"
+    ],
+    "materials_sha256": {
+      "QZKHW-QP-014 外包生产控制程序 B.1 2025.11.05.pdf": "0ec01ae71a3b2c1d6e73b3d79b26f37461a72b606a8a306ec6f4d1230f897518",
+      "存档说明.md": "9b8c2a3ef41d8c32079050938329c4dde79f5fddfd0c9872a7f9223c823e0b83",
+      "模拟记录.md": "594321976205c73dc47db8d42a6c02feee7467c53bef437ab2242c89a53b4159"
+    }
+  }
+}

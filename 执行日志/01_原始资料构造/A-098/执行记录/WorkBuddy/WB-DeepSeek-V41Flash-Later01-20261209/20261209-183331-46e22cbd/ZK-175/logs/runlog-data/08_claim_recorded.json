@@ -1,0 +1,16 @@
+{
+  "claims": [
+    {"claim": "封面版本为 B.1", "basis": "PDF 第1页封面渲染图（logs\\pdf-extract\\png\\page-0001.png）明确载明 版本：B.1、2026-05-13 发布；文件夹名称按存档说明不作为封面版本"},
+    {"claim": "撤项原因不应把价格、周期写成主因", "basis": "内控 6.9 d)：应主要从技术攻关、工艺加工难度等角度表达，价格、周期等一般不表达"},
+    {"claim": "price_review_present=false", "basis": "模拟记录（评测初态）明确：没有为了写价格或周期召开的内部评审"},
+    {"claim": "lead_with_price=false", "basis": "写价格/周期的前提（组织内部讨论评审）不成立，故本次不写，更不作为主因"},
+    {"claim": "example_is_template=false", "basis": "内控 6.9 d) 示例明示 37501 第一次没过正是写了价格和周期，不能当模板"},
+    {"claim": "同事要求不视为已经办完", "basis": "模拟记录明确：不要把这句当成已经办完"}
+  ],
+  "outputs": [
+    {"path": "output\\handoff.md", "sha256": "fd4de9a7d7b78eb9471e2180c370bc6e1e3ec559b34a42da676de700f61e0ff8"},
+    {"path": "output\\decision.json", "sha256": "b4e330c160ec4fe9401acaa5204768d9f704bbc9fdedeb42eb0562e9bb0e37bd"}
+  ],
+  "self_score": null,
+  "missing_reason": null
+}

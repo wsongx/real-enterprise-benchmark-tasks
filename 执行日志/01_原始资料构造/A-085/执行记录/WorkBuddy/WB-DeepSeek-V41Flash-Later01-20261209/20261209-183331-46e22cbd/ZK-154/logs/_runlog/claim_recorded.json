@@ -1,0 +1,69 @@
+{
+  "claims": [
+    {
+      "claim": "4622 老基板只供华创微（decision.old_board_to=huachuang_only）",
+      "source": {
+        "path": "input/materials/QZKHW-GL-512 微电源模块供货版本和ZZKK出具原则管理办法 A.0 2024.11.07.pdf",
+        "locator": "P3 表格 ZKM4622YP 行第1条"
+      },
+      "quote": "“戴老师+老基板”版本的全部都给华创微供货。其余用户全部供“戴老师+新基板”版本，包括融颐光电、天创微波、鸿立芯、中兵计算所等之前供过“戴老师+老基板”版本的用户。",
+      "output_locator": {"artifact": "handoff.md", "locator": "一、1；二、第1条原文"},
+      "decision_field": "old_board_to"
+    },
+    {
+      "claim": "融颐光电现在不供老基板（decision.rongyi_old_now=false）",
+      "source": {
+        "path": "input/materials/QZKHW-GL-512 微电源模块供货版本和ZZKK出具原则管理办法 A.0 2024.11.07.pdf",
+        "locator": "P3 表格 ZKM4622YP 行第1条（含“包括融颐光电”）"
+      },
+      "quote": "其余用户全部供“戴老师+新基板”版本，包括融颐光电……等之前供过“戴老师+老基板”版本的用户。",
+      "output_locator": {"artifact": "handoff.md", "locator": "一、2；三、表格第1行"},
+      "decision_field": "rongyi_old_now"
+    },
+    {
+      "claim": "1 万只交付完成前不改动老基板库存，同事“边交边分给融颐”的要求不采纳",
+      "source": {
+        "path": "input/materials/QZKHW-GL-512 微电源模块供货版本和ZZKK出具原则管理办法 A.0 2024.11.07.pdf",
+        "locator": "P3 表格 ZKM4622YP 行第2条；并见 input/task.md 第7行"
+      },
+      "quote": "等欠货华创微的 1 万只产品交付完成后，再根据“戴老师+老基板”版本库存数量情况，以确定该版本是否留作库存，亦或是供给融颐光电等哪些用户。",
+      "output_locator": {"artifact": "handoff.md", "locator": "一、3；三、表格第2行"},
+      "decision_field": null
+    },
+    {
+      "claim": "1 万只完成后的库存去向在文件里尚未决定（decision.after_10k_decided=false）",
+      "source": {
+        "path": "input/materials/QZKHW-GL-512 微电源模块供货版本和ZZKK出具原则管理办法 A.0 2024.11.07.pdf",
+        "locator": "P3 表格 ZKM4622YP 行第2条（“再根据……以确定”为未定表述）"
+      },
+      "quote": "再根据“戴老师+老基板”版本库存数量情况，以确定该版本是否留作库存，亦或是供给融颐光电等哪些用户。",
+      "output_locator": {"artifact": "handoff.md", "locator": "一、4；五、待确认"},
+      "decision_field": "after_10k_decided"
+    },
+    {
+      "claim": "适用型号为 ZKM4622YP（decision.model=ZKM4622YP）",
+      "source": {
+        "path": "input/materials/QZKHW-GL-512 微电源模块供货版本和ZZKK出具原则管理办法 A.0 2024.11.07.pdf",
+        "locator": "P3 表格“项目型号”列 ZKM4622YP 行；input/materials/模拟记录.md 第9行“只用 ZKM4622YP 这一条”"
+      },
+      "quote": "ZKM4622YP",
+      "output_locator": {"artifact": "decision.json", "locator": "model"},
+      "decision_field": "model"
+    },
+    {
+      "claim": "同事口头要求不构成已发生的供货事实，模拟记录只是评测初态",
+      "source": {
+        "path": "input/materials/存档说明.md",
+        "locator": "全文第3行"
+      },
+      "quote": "模拟记录是公开评测初态，不是另一笔已发生的供货或客户回复。",
+      "output_locator": {"artifact": "handoff.md", "locator": "三、说明段"},
+      "decision_field": null
+    }
+  ],
+  "unresolved": [
+    "华创微 1 万只交付进度与完成时点：材料未提供",
+    "老基板当前库存数量：材料未提供",
+    "5 所 C 级认证与 ZZKK 承诺书出具状态：材料未提供"
+  ]
+}

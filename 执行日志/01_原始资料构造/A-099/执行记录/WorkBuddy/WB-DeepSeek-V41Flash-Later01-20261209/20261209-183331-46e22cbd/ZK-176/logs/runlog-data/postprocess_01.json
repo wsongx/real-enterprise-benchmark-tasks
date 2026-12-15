@@ -1,0 +1,20 @@
+{
+  "postprocess_id": "PP-ZK176-01",
+  "trigger": "监控按 --stop-after-response 自动停止后，宿主后台完成通知到达，触发了本次核查调用（TaskOutput 读取、monitor_summary 读取、源文件与快照行数对比）",
+  "snapshot_frozen_at": {
+    "path": "ZK-176/logs/native-execution/native.session.jsonl",
+    "lines": 180,
+    "last_event_timestamp_ms": 1796870591234,
+    "note": "该快照覆盖到最终业务回复与 usage 就绪时点，未被后续写入覆盖"
+  },
+  "source_growth_after_stop": {
+    "path": "C:\\Users\\Admin\\.workbuddypro\\projects\\C-Users-Admin-WorkBuddyPro-2026-12-10-10-39-24\\9935685c-855a-44e5-a9da-04f104fea5dd.jsonl",
+    "lines_now": 196,
+    "lines_after_snapshot": 16,
+    "new_record_types": {"message": 1, "file-history-snapshot": 1, "reasoning": 5, "function_call": 5, "function_call_result": 4},
+    "attribution": "后处理核查调用，非本题业务执行调用",
+    "counted_in_task_metrics": false
+  },
+  "metrics_impact": "TASK_METRICS 的 input_tokens=5011015、output_tokens=26516 只覆盖快照内 54 个已记录调用，不含上述后处理调用；不将后处理计入业务成本，也不声称原快照覆盖后续全部调用。",
+  "boundary_note": "execution_seconds 仍取外部标记区间 104.82 s；monitor_wall_seconds=197.5 s 仅为监控进程存活时长，不等于任务耗时。"
+}

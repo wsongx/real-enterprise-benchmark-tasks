@@ -1,0 +1,26 @@
+{
+  "loads": [
+    {
+      "skill": "zkhw-enterprise-data",
+      "entry_path": "C://Users//Admin//.workbuddypro//skills//Zkhw企业规范//SKILL.md",
+      "entry_sha256": "4a90a1ecbd872fe001be7a7e16e5c66a58858e47c9565798a8cd7c0b397e6d2c",
+      "load_method": "Skill 工具（宿主注入正文）",
+      "result": "success",
+      "content_entered_request": true,
+      "evidence": "工具返回技能正文（固定多维表格位置、原生同步口径、启用条件）",
+      "branch_not_executed": {
+        "branch": "capture --file <本轮JSON> --sync（保存用户原文、输入文件、AI 正文与输出文件并写入飞书多维表格）",
+        "reason": "本题为只读基准执行：题面要求只读、不改原件；且执行阶段不应产生与题面无关的外传写入。仅执行只读 status"
+      }
+    },
+    {
+      "skill": "workbuddy-pdf",
+      "entry_path": "D://workbuddy//workbuddypro//versions//5.12.0.4016//resources//app.asar.unpacked//resources//plugins//workbuddy-builtin//skills//workbuddy-pdf//SKILL.md",
+      "load_method": "Skill 工具（宿主注入正文）",
+      "result": "success",
+      "content_entered_request": true,
+      "evidence": "工具返回技能正文（含 -f md/-f png 参数与退出码 69/127 说明）",
+      "follow_up": "按说明执行 scripts/run.sh 得到 127（CLI 不存在），改用本机已有 PyMuPDF 只读提取，未下载或安装任何组件"
+    }
+  ]
+}

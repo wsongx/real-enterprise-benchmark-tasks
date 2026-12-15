@@ -1,0 +1,89 @@
+{
+  "format": "workbuddy-monitor-1",
+  "scope": "session_or_unverified_subset",
+  "usage_source": "native_session_jsonl",
+  "coverage": "recorded_completions_only_not_billing_verified",
+  "session_completion_verified": false,
+  "aggregation_valid_for_recorded_calls": false,
+  "session_ids": [
+    "254a771d-d987-4a8b-bebd-f5fbd2e95381"
+  ],
+  "event_counts": {
+    "message": 3,
+    "function_call": 62,
+    "function_call_result": 61,
+    "reasoning": 42
+  },
+  "unique_recorded_usage_calls": 56,
+  "duplicate_usage_rows_not_added": 0,
+  "input_tokens": null,
+  "output_tokens": null,
+  "models_reported_by_usage_calls": {
+    "deepseek-v4.1-flash": 56
+  },
+  "recorded_tool_call_count": 62,
+  "reasoning_event_count": 42,
+  "reasoning_scope": "host_exposed_record_only_not_complete_internal_reasoning",
+  "first_event_timestamp_ms": 1796870355272,
+  "last_event_timestamp_ms": 1796870607490,
+  "observed_event_span_seconds": 252.218,
+  "execution_seconds": null,
+  "time_scope_note": "Event span may include idle time, multiple tasks or evaluation; it is not execution time.",
+  "unkeyed_usage_lines": [],
+  "conflicting_usage_lines": [],
+  "alias_conflict_lines": [],
+  "malformed_json_lines": [
+    92,
+    93,
+    94,
+    95
+  ],
+  "notes": [
+    "rawUsage, normalized usage and message.usage can mirror one completion; use one source.",
+    "Do not sum completion snapshots with cumulative trace or session totals.",
+    "Input/output totals do not add cache or reasoning token subcategories again.",
+    "Missing usage, failed requests and unrecorded helper calls may limit coverage.",
+    "No per-task attribution or semantic scoring is performed by this tool."
+  ],
+  "binding": {
+    "source": "C:\\Users\\Admin\\.workbuddypro\\projects\\C-Users-Admin-WorkBuddyPro-2026-12-10-10-39-11\\254a771d-d987-4a8b-bebd-f5fbd2e95381.jsonl",
+    "out": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183331-46e22cbd\\ZK-173\\logs\\native-execution",
+    "log": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183331-46e22cbd\\run.log",
+    "agent_name": "WorkBuddy",
+    "run_id": "20261209-183331-46e22cbd",
+    "config_id": "WB-DeepSeek-V41Flash-Later01-20261209",
+    "session_id": "254a771d-d987-4a8b-bebd-f5fbd2e95381",
+    "task_id": "ZK-173",
+    "phase": "execution",
+    "request_ids": [
+      "01a25dd1ab0f70d9b994e078df1f1949"
+    ],
+    "dedicated_session_declared": true,
+    "context_isolation_verified": false
+  },
+  "native_encoding_error": false,
+  "monitor_status": "stopped",
+  "observed_request_ids": [
+    "01a25dd1ab0f70d9b994e078df1f1949"
+  ],
+  "task_attribution_accepted": false,
+  "attribution_missing_reason": "Malformed native rows or unfinished JSON tail",
+  "task_attribution_basis": "caller_declared_mapping_not_technical_isolation",
+  "monitor_wall_seconds": 846.9771586998831,
+  "monitor_wall_is_task_elapsed": false,
+  "source": {
+    "path": "C:\\Users\\Admin\\.workbuddypro\\projects\\C-Users-Admin-WorkBuddyPro-2026-12-10-10-39-11\\254a771d-d987-4a8b-bebd-f5fbd2e95381.jsonl",
+    "snapshot": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183331-46e22cbd\\ZK-173\\logs\\native-execution\\native.session.jsonl",
+    "sha256": "6f550e6925b8ff74758e00353242fb878f1b07ccb5c8f315ed92273946b294e5",
+    "bytes": 842021
+  },
+  "all_session_usage": {
+    "input_tokens": null,
+    "output_tokens": null,
+    "unique_recorded_usage_calls": 56
+  },
+  "auto_stop_evidence": null,
+  "auto_stop_enabled": true,
+  "completion_note": "Capture ended; neither a terminal response nor a stop marker proves complete host/session/billing coverage.",
+  "collector_error": null
+}

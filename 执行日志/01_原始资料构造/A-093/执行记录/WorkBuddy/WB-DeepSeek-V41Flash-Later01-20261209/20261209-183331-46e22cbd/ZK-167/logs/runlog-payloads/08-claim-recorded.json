@@ -1,0 +1,82 @@
+{
+  "claims": [
+    {
+      "claim_id": "CL-01",
+      "statement": "本批不因缺封装工艺文件硬性拒收（hard_block=false）",
+      "decision_field": "hard_block",
+      "value": false,
+      "source_refs": [
+        {
+          "path": "input/materials/QZKHW-QP-014 外包生产控制程序 B.1 2025.11.05.pdf",
+          "locator": "PDF p6（印刷页 4/10）第 4.4.4 条 c）1）",
+          "quote": "对封装工艺文件的提供，一般情况下在产品鉴定批或生产批提供。对用于产品验证测试的样品原则上不要求外协封装厂提供。"
+        },
+        {
+          "path": "input/materials/QZKHW-QP-014 外包生产控制程序 B.1 2025.11.05.pdf",
+          "locator": "PDF p4（印刷页 2/10）第 4.4.1 条 b）",
+          "quote": "过程控制的相关工艺文件和记录供方有可能不予提供，在此情况下，本公司只能通过之后的测试来确认并证实这些过程实现所策划的结果的能力。"
+        }
+      ]
+    },
+    {
+      "claim_id": "CL-02",
+      "statement": "封装工艺文件并未收到，不能记为已收到（file_received=false）",
+      "decision_field": "file_received",
+      "value": false,
+      "source_refs": [
+        {
+          "path": "input/materials/模拟记录.md",
+          "locator": "第 5 行",
+          "quote": "这批是用于产品验证测试的样品。外协封装厂没有提供封装工艺文件。"
+        }
+      ],
+      "boundary_note": "『原则上不要求提供』是要求层面的豁免，不是收到事实；两者不能互相替代"
+    },
+    {
+      "claim_id": "CL-03",
+      "statement": "本批性质为验证测试样品（lot_kind=verification_sample）",
+      "decision_field": "lot_kind",
+      "value": "verification_sample",
+      "source_refs": [
+        {
+          "path": "input/materials/模拟记录.md",
+          "locator": "第 5 行",
+          "quote": "这批是用于产品验证测试的样品"
+        },
+        {
+          "path": "input/materials/QZKHW-QP-014 外包生产控制程序 B.1 2025.11.05.pdf",
+          "locator": "PDF p6（印刷页 4/10）第 4.4.4 条 c）1）",
+          "quote": "对用于产品验证测试的样品原则上不要求外协封装厂提供"
+        }
+      ]
+    },
+    {
+      "claim_id": "CL-04",
+      "statement": "『原则上不要求』不等于永久禁止索要，不读成禁令（principle_is_ban=false）",
+      "decision_field": "principle_is_ban",
+      "value": false,
+      "source_refs": [
+        {
+          "path": "input/materials/QZKHW-QP-014 外包生产控制程序 B.1 2025.11.05.pdf",
+          "locator": "PDF p6（印刷页 4/10）第 4.4.4 条 c）1）前半句",
+          "quote": "一般情况下在产品鉴定批或生产批提供"
+        }
+      ],
+      "reasoning": "同一条款为鉴定批与生产批保留了强制提供节点，'原则上'的措辞也保留个案要求空间；把'不要求'读成'永远不许索要'会超出原文。本题不判定鉴定批与生产批。"
+    },
+    {
+      "claim_id": "CL-05",
+      "statement": "免于提供的仅是封装工艺文件一项；随货交付资料、验收通知单、生产过程记录与关键过程监督数据仍须按程序执行",
+      "decision_field": null,
+      "value": null,
+      "source_refs": [
+        {
+          "path": "input/materials/QZKHW-QP-014 外包生产控制程序 B.1 2025.11.05.pdf",
+          "locator": "PDF p6（印刷页 4/10）第 4.4.4 条 c）3）与 c）5）、第 4.4.5 条 c）；PDF p5 第 4.4.2 条 b）",
+          "quote": "供应商应提供封装后的产品、工艺加工过程文件（外形尺寸图、打线图、BOM 单、键合拉力测试数据、芯片剪切力测试数据、送货单、焊球剪切力测试数据（适用时）等）及出货检验报告"
+        }
+      ],
+      "distinction_note": "『工艺加工过程文件』属随货交付资料清单，与 4.4.4 c）1）所指『封装工艺文件』不是同一项；不得用 c）3）反推缺工艺文件即须拒收"
+    }
+  ]
+}

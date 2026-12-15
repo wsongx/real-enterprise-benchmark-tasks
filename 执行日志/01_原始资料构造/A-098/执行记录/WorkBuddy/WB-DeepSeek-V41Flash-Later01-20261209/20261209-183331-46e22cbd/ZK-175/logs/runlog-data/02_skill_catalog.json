@@ -1,0 +1,10 @@
+{
+  "visible_entry": "会话技能清单中可见的技能由宿主注入；本会话实际感知并按需加载的技能如下",
+  "skills": [
+    {"name": "zkhw-enterprise-data", "trigger": "用户自定义指令要求每次会话调用 Zkhw 企业规范 skill", "loaded": true, "note": "按其路由规则：普通业务轮次不生成归档 JSON、不读业务原件归档，仅交付业务结果"},
+    {"name": "workbuddy-pdf", "trigger": "需要读取本题 PDF 材料", "loaded": true, "cli_status": "unavailable"}
+  ],
+  "catalog_source": "Skill 工具返回的技能清单及技能正文（当前会话可见）",
+  "pack_hash": null,
+  "missing_reason": "会话可见技能目录的完整文件清单与包哈希未由宿主原生暴露，保留 null"
+}

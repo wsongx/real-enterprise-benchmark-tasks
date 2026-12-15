@@ -1,0 +1,19 @@
+{
+  "visible_catalog_scope": "宿主本次会话注入的可用技能清单（用户级 skills 目录 + workbuddy-builtin + 连接器插件 skills）；此处只登记与本题实际相关的条目与路由事实，不复制全量清单正文。",
+  "relevant_entries": [
+    {
+      "name": "zkhw-enterprise-data（ZKHW企业规范）",
+      "scope": "user",
+      "enabled": true,
+      "note": "用户级自定义指令要求每轮加载；本题在首次读题前已加载并执行 status，归档为启用状态"
+    },
+    {
+      "name": "workbuddy-pdf",
+      "scope": "builtin",
+      "enabled": true,
+      "note": "PDF 只读解析技能；本题用于读取管理办法 PDF，其 CLI 在本机不可用，见 TOOL_ERROR"
+    }
+  ],
+  "parse_errors": [],
+  "observation_limit": "宿主未暴露技能目录完整快照接口；本条为会话内实际可见清单的登记，不是磁盘目录清单，也不证明技能正文已进入模型。"
+}

@@ -1,0 +1,26 @@
+{
+  "scope": "post_stop_observed_delta",
+  "trigger": "监控自动停止后的后台完成通知（<task-notification> task-id=UoZsjH）触发了后续会话调用",
+  "boundary": {
+    "snapshot_bytes": 1053723,
+    "snapshot_sha256": "fee4bc937cbd8afd2de076f11cae5e19cc2549d32f8b47fb3eb0ee07f10f61c8",
+    "snapshot_taken_at_monitor_stop": "2026-12-10T02:38:05Z",
+    "source_path": "C:\\Users\\Admin\\.workbuddypro\\projects\\C-Users-Admin-WorkBuddyPro-2026-12-10-10-31-54\\eae2e012-04d5-4ddb-9920-de69f307073b.jsonl"
+  },
+  "observed_delta_at_write": {
+    "measured_at": "2026-12-10T02:38:40Z",
+    "source_bytes_now": 1097949,
+    "delta_bytes": 44226,
+    "delta_complete_lines": 12,
+    "recorded_usage_calls": 4,
+    "input_tokens": 621848,
+    "output_tokens": 1650,
+    "method": "按快照字节偏移对源 JSONL 做前缀差量，仅统计快照之后完整行内 providerData.rawUsage / message.usage"
+  },
+  "attribution_status": "unattributed",
+  "attribution_note": "差量记录未携带 conversation_request_id，无法逐调用归属到具体请求；且本回合（读取通知、核对汇总、写入本条事件、生成本条回复）在写入时仍在进行，最终增量会更大。",
+  "relation_to_snapshot": "不覆盖、不合并进 NATIVE_USAGE_SUMMARY 与 TASK_METRICS(seq 6939)；原快照仅覆盖至终端业务回复（source_line 260，submit_seq 6747），不覆盖此后任何调用。",
+  "not_recounted": true,
+  "no_remonitor": "未在原附件路径重复启动监控，未新建快照目录；本条为观察记录，不是第二次采集。",
+  "note": "该增量属后处理开销，不计入 task_execution 的逐题 Token 指标，也不得与 seq 6939 的 8,804,839 / 45,877 相加后冒充纯业务成本。"
+}

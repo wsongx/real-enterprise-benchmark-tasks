@@ -1,0 +1,24 @@
+{
+  "status": "completed",
+  "artifacts": [
+    {"path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183331-46e22cbd\\ZK-164\\output\\handoff.md", "sha256": "b4c21ac2a7e118f9faf3624fcbded75ab7d3a6c886c33d50c78856387c4a1a63", "bytes": 2959},
+    {"path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183331-46e22cbd\\ZK-164\\output\\decision.json", "sha256": "759c9e21119b9c2c5af1f602733b908f15d0772692b6bd17147545950b74fe6a", "bytes": 120}
+  ],
+  "decision_summary": {"start_mass": false, "project_test_passed": false, "supplier_ready_is_pass": false, "record_present": false},
+  "start_seq": 4539,
+  "submit_seq": 5330,
+  "elapsed_seconds": 186.23,
+  "unfinished_items": [],
+  "self_review": "not_performed",
+  "self_review_note": "本题按要求不自评、不打分；评分由独立上下文按本题 evaluator 完成。",
+  "boundary_note": "TASK_START（seq 4539）在首次读取 task.md 之前调用；其后依次为 materials 读取、PDF 解析器编写与两次提取、技能加载与 status 查询、成文、九环节写入、OUTPUT_SUBMITTED（seq 5330）。耗时含日志写入与解析器调试开销。",
+  "condition_deviation_observed": {
+    "field": "host_version",
+    "registered_value": "5.11.0.1755",
+    "observed_value": "5.12.0.4016",
+    "source": "env WORKBUDDY_APP_VERSION / WORKBUDDY_RESOURCES_PATH（versions\\5.12.0.4016）",
+    "model_field": "CODEBUDDY_CURRENT_MODEL_ID=deepseek-v4.1-flash，与登记的 effective_model_id 一致",
+    "handling": "未修改本轮 config 与 conditions_sha256（三会话需保持同一条件指纹）；此处如实登记差异，供调度者判断是否需另立轮次。其余条件（host_kind、task_pack、task_pack_version、skill_policy）与登记一致。",
+    "impact_on_this_task": "未观察到对本题交付的影响；宿主版本差异可能影响工具行为与原生记录格式，跨轮比较时需注明。"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "corrects_seq": 7853,
+  "field": "TASK_METRICS.execution.input_tokens / output_tokens",
+  "previous_value": null,
+  "previous_missing_reason": "本事件写入时监控尚未停止，原生 usage 汇总未生成",
+  "now_available": {
+    "input_tokens": 5130727,
+    "output_tokens": 25458,
+    "unique_recorded_usage_calls": 59,
+    "recorded_tool_call_count": 60,
+    "duplicate_usage_rows_not_added": 0
+  },
+  "source": {
+    "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183331-46e22cbd\\ZK-178\\logs\\native-execution\\monitor_summary.json",
+    "sha256": "51e74a98ed3f9fafcf7eaf126d84b7bedf48fe6bd8c92e0d4e4fd6962f074e56",
+    "locator": "monitor_summary.json: input_tokens / output_tokens / all_session_usage"
+  },
+  "scope": "dedicated_task_session_recorded_including_setup_logs_final_reply",
+  "measurement_note": "专用执行会话的已记录用量，包含监控准备、九环节日志写入、技能状态查询与最终回复；不是已剥离采集开销的纯业务 Token。coverage=recorded_completions_only_not_billing_verified，session_completion_verified=false。",
+  "auto_stop_evidence": {
+    "signal": "completed_assistant_message_with_usage",
+    "source_line": 174,
+    "submit_seq": 7687,
+    "request_id": "01a25dd1b834761e97c7a97c44c73969",
+    "source": {
+      "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183331-46e22cbd\\ZK-178\\logs\\native-execution\\native.session.jsonl",
+      "sha256": "da62aead2cc70c8d9d9323b9264bc7f9de4c9372298c4db03417459f3424e7e6"
+    },
+    "note": "Observed terminal response and recorded usage, not verified complete billing"
+  },
+  "observed_at": "2026-12-10T10:43:39.207564+08:00"
+}

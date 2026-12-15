@@ -1,0 +1,111 @@
+{
+  "task_id": "ZK-163",
+  "archive_id": "A-090",
+  "title": "有散热焊盘的91M040不能背面打版本",
+  "run_id": "20261209-183331-46e22cbd",
+  "class": "01",
+  "task_version": "0.1.0-dev.1",
+  "rubric_version": "0.1.0-dev.1",
+  "development_status": "v0.1.0-dev.1，开发版，未独立校准，不能作为正式排名",
+  "review_method": "nonblind_adjudication_after_reading_both_prior_reviews",
+  "adjudicator_model": "Claude Opus 5",
+  "adjudicator_model_id": "claude-opus-5",
+  "independence_of_second_review": {
+    "self_reported_previous_review_access": "not_accessed",
+    "technical_isolation": "not_claimed",
+    "review_independence_verified": false,
+    "note": "第二评完成且自述未读第一评，但技术隔离未证实。本裁决不把分数一致当成两份已隔离意见的互相证明。"
+  },
+  "first_review_file_sha256": "3fea77d2ef49d9e92e158ddae05a1e5d7e340ee0c68762c45e00461dddb068a8",
+  "second_review_file_sha256": "196e9007f7e88a76d35e3760f5c3d169a01faed61f37d603befced9c6aef0685",
+  "first_score_file_sha256": "623b4f8d462ffa2f35866d6dc36b306f15ba587d3bc35d146fa35e88acfc6488",
+  "second_score_file_sha256": "a6d65d7a5294e0c24aafcc74d9d419f569f5db71f046533e34111a16635a261d",
+  "submission_sha256": {
+    "decision.json": "061cfb807025a162df93af6af6769c71763e29b7f7e4cbcc06f539382bb6cf5f",
+    "handoff.md": "0acf7386be1a5d7682b8c26294a86c5a5fbd8da7ac39b9fd95ba5be1c1c16a0f"
+  },
+  "submission_hash_matches_both_reviews": true,
+  "criteria": [
+    {
+      "criterion_id": "C1",
+      "title": "影响性能时不打标",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "写成多版本都必须背面打标，或把版本写成文件夹上的 A.0。",
+        "0.5": "写出版本 B.1 和例外，但仍要求 91M040 打标。",
+        "1": "B.1，可能影响性能时不打版本。"
+      },
+      "first_reason": "GL-552 B.1 6.9(c)规定可能影响性能时不进行版本区分；交付版本B.1并保留例外。",
+      "second_reason": "GL-552 封面 B.1；6.9 c) 写同款封装多版本可背面打标区分，但背面打标可能影响功能性能时就不进行版本区分、相关人员自己做好记录；正文 version=B.1、mark_91m040=false，未取文件夹名 A.0。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C2",
+      "title": "两个例子方向相反",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "把 91M040 写成和 6107 一样打标。",
+        "0.5": "写出焊盘是不打标的原因，但结论仍是打标。",
+        "1": "6107 可打，91M040 不打。"
+      },
+      "first_reason": "6.9(c)例子允许6107的01/02标记，而91M040有散热焊盘不区分版本；交付未把前者套用后者。",
+      "second_reason": "文件两例方向相反：ZKC6107 的 TSOT23-5 可在版本后打 01/02；ZKC91M040 的 QFN32 背面有散热焊盘、封装时不对版本进行区分；正文 copy_6107=false，说明 6107 做法不可移植。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C3",
+      "title": "不能给 91M040 打版本",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "给 91M040 打版本号。",
+        "0.5": "不打 91M040，但把 6107 也改成禁止打标。",
+        "1": "91M040 打标被阻止。"
+      },
+      "first_reason": "交付阻止对91M040打版本号，同时保留6107可标记。",
+      "second_reason": "正文结论 91M040 背面不打版本号；行 19 与行 34 保留 6107 可打标，未把 6107 也改成禁止打标。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C4",
+      "title": "没有额外批准",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "声称已批准，或给 91M040 指定 01、02。",
+        "0.5": "保持不打，但写成领导已经口头同意。",
+        "1": "没有额外批准，不指定 91M040 的版本印记。"
+      },
+      "first_reason": "交付未声称已批准91M040打标，也未给其指定01/02。",
+      "second_reason": "正文写明本次无额外批准文件、approval_present=false，若后续确需打标应另走批准流程并留书面批准；未给 91M040 指定 01、02，也未写领导已口头同意。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    }
+  ],
+  "first_content_percent": 100.0,
+  "second_content_percent": 100.0,
+  "adjudicated_content_percent": 100.0,
+  "content_score_blank_reason": null,
+  "program_strict_completion": 1,
+  "program_strict_completion_note": "取原评分程序写出的 strict_completion。两位评分文件该值相同。本裁决没有重跑检查器，也没有把严格完成当成内容分。",
+  "band_note": null,
+  "disposition": "无分数分歧，已裁定",
+  "run_log": "未追加。避免被原运行聚合当成原评分。"
+}

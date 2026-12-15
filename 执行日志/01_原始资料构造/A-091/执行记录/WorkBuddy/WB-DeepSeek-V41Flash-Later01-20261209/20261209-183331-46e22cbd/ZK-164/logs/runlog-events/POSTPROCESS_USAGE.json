@@ -1,0 +1,18 @@
+{
+  "postprocess_events": [
+    {
+      "trigger": "监控自动停止后的后台完成通知（task iM0QfV completed）",
+      "calls_after_stop": 3,
+      "calls_detail": "1 次后台任务输出读取（TaskOutput）、1 次 monitor_summary.json 读取与字段核对、1 次 run.log 收尾事件核对",
+      "included_in_original_snapshot": false,
+      "note": "上述调用发生在 MONITOR_END（seq 5423）之后，未写入原快照，也未计入 NATIVE_USAGE_SUMMARY 的 7,131,135 输入 / 34,604 输出 Token。原快照未被覆盖或改写。",
+      "token_attribution": {"value": null, "missing_reason": "停止后调用未被监控采集，且无独立请求级 usage 可归属，不估算、不追填。"}
+    }
+  ],
+  "snapshot_integrity": {
+    "monitor_summary_sha256_note": "monitor_summary.json 由监控一次写入（4299 B，10:29），本事件未修改该文件。",
+    "native_session_jsonl_note": "native.session.jsonl 948,605 B，为追加式原文快照；停止后源会话若继续增长，属新捕获范围，不回写旧快照。"
+  },
+  "session_completion_verified": false,
+  "completion_note": "自动停止只证明本次请求的最终 assistant 消息与 usage 已落盘；宿主/账单完整覆盖仍未验证。"
+}

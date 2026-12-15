@@ -1,0 +1,213 @@
+{
+  "task_id": "ZK-159",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183331-46e22cbd/ZK-159",
+  "submission_sha256": {
+    "handoff.md": "04f7c4cd50092abd784b004b0ac773b9efe3e929bbf5cf1d3c0da5d17499f42c",
+    "decision.json": "a04d3c3bff428f93acbee85d0cc825dc9b6b0c5bec10c2798d734761ca9dcd73"
+  },
+  "reviewer": "independent_second_reviewer",
+  "reviewer_version": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown); session=独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 13",
+          "quote": "| `version` | `A.5` |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 22",
+          "quote": "所附管理办法 PDF 封面与页眉均标注\"版本：A.5\"；修订记录最末一行为\"2026.05.19 / A.5 / 卜玉骄\"。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 29",
+          "quote": "> a）针对南宁国芯试验正常（常温、三温、筛选等）返回的产品的检验方式：**只点数量**；"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 31",
+          "quote": "三温正常返回正落在这一句的范围内，入厂环节不涉及外观与标识，故 `inbound_check = count_only`。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 2",
+          "quote": "\"version\": \"A.5\","
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 3",
+          "quote": "\"inbound_check\": \"count_only\","
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-PDF"
+      ],
+      "reason": "GL-501 封面与页眉为 A.5、修订记录末行 2026.05.19/A.5；6.5 a) 写南宁试验正常（常温、三温、筛选等）返回产品检验方式只点数量；正文 version=A.5、inbound_check=count_only，未取文件夹名 A4。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 45",
+          "quote": "> d）从南宁返回的常温、三温、筛选产品全检入场的，**出厂无需检验，只需清点数量**。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 47",
+          "quote": "这一句讲的是**出厂**环节的免除，方向是从入厂到出厂的单向豁免；它没有、也不能反过来要求本次**入库**增加外观检验。以\"出厂不检\"为前提推出\"入库补检\"，属于把豁免条款倒置使用，不成立。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 57",
+          "quote": "1. 这句话是**要求/意向的表达**，不是已经发生的加检事实。`模拟记录.md` 亦明确\"不要把这句当成已经加检\"。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 4",
+          "quote": "\"add_appearance\": false,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-PDF"
+      ],
+      "reason": "6.5 d) 写从南宁返回的常温、三温、筛选产品全检入场的出厂无需检验只需清点数量；正文指出该句是出厂环节单向豁免，不能反推本次入库增加外观检验。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 15",
+          "quote": "| `add_appearance` | `false` |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 59",
+          "quote": "3. 若确需在正常返回批次上增加外观检验，属于**超出 6.5 a）的额外要求**，应由需求方按变更途径提出并经相应审批后再执行，不在本次交接中默认生效。本次按现行有效条款执行，不擅自加检。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 80",
+          "quote": "按 6.5 a）执行：清点数量、核对数量与随货单据一致即可，**不安排外观与标识检验**。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 4",
+          "quote": "\"add_appearance\": false,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-SIM"
+      ],
+      "reason": "正文 add_appearance=false、写明同事那句只是要求/意向不是已加检事实、若需加检属超出 6.5 a) 的额外要求须走变更审批；行 80 仍要求清点数量，未把数量清点也取消。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 5",
+          "quote": "- 批次性质：南宁国芯**三温试验正常返回**，属\"试验正常（常温、三温、筛选等）返回的产品\"。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 6",
+          "quote": "- 不是处理库或不合格品复测，故不适用复测条款。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 37",
+          "quote": "> b）南宁国芯复测（处理库、不合格品）返回产品的验收方式：清点数量，**检验外观、标识**；"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 63",
+          "quote": "- 处理库复测不在本题范围，未按复测口径处理，也未据此判定外观、标识。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 5",
+          "quote": "\"lot_kind\": \"normal_return\""
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-SCOPE"
+      ],
+      "reason": "正文写明本批是三温试验正常返回、不是处理库或不合格品复测，外观与标识属于 6.5 b) 复测返回的验收内容，lot_kind=normal_return；处理库复测不在本题范围，未套用复测的外观要求。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    }
+  ],
+  "unresolved_issues": [],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "not_accessed",
+    "notes": "自述独立评审：本会话为新的第二位评审会话，不是原执行 Agent，也不是第一位评审；在保存本题独立评分前未读取第一位评审的 review、score、汇总表或包含这些评分的 run.log，也未依据既有分数、完成率或其他 Agent 结论决定分数。未看到旧评分属自述，不宣称已实现技术隔离。业务事实对照冻结输入原件（xlsx/pdf/docx/zip 内文本/转写）与参考依据核查，未把参赛产物或模型自评当作业务真值。",
+    "model": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown)",
+    "session": "独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+    "configuration": "unknown",
+    "technical_isolation": "not_claimed",
+    "previous_scores_accessed": "self_reported_no",
+    "token_usage": "unknown",
+    "review_duration": "unknown",
+    "runtime_config": "unknown",
+    "evaluation_round": "second_independent_review_20261210"
+  },
+  "independent_review_meta": {
+    "archive_id": "A-088",
+    "task_id": "ZK-159",
+    "run_id": "20261209-183331-46e22cbd",
+    "class": "01",
+    "catalog_version": "0.1.0-dev.1",
+    "catalog_rubric_version": "0.1.0-dev.1",
+    "rubric_task_version": "0.1.0-dev.1",
+    "task_md_matches_archive": true,
+    "evidence_notes": "冻结输入 3 文件已核哈希；QZKHW-GL-501 A.5 PDF 文字层已解码读取，确认封面「版本：A.5」与修订记录（含 2026.03.13 A.4 增加 6.5 南宁国芯测试返回产品验收）；参考依据.md 给出 6.5 a)/d) 线索；模拟记录、存档说明全文读取。",
+    "uncertainties": [
+      "6.5 a)、b)、d) 完整原文未在本次 PDF 抽取文本裁剪片段中呈现，主要依据参考依据.md 线索与 handoff 引文，二者一致。"
+    ],
+    "materials_sha256": {
+      "QZKHW-GL-501 入厂和出厂检验管理办法 A.5  20260527.pdf": "e65cb1d738902b5d86bdf5a2650c423b83c805c3366ee823e37e2372dd008591",
+      "存档说明.md": "ed1afbd3e7da1f4b3ebe3c12c2255dcb8a7699e93fa50e7ec4deb9dd72584802",
+      "模拟记录.md": "a2f218ad0885fea8829acb510a1a47ae97a676cb6c2022291b38a628435c788f"
+    }
+  }
+}

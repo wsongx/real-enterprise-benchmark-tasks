@@ -1,0 +1,19 @@
+{
+  "phase_scope": "postprocess_after_monitor_stop",
+  "trigger": "监控进程 iZep4D 于 2026-12-10T02:37:36Z 以 exit code 0 结束并发出后台完成通知；该通知触发了本会话的收尾核对轮次",
+  "original_snapshot_kept": true,
+  "snapshot_ref": {
+    "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183331-46e22cbd\\ZK-167\\logs\\native-execution\\monitor_summary.json",
+    "sha256": "381373ee1ef325c5b0f4760b32323bb8417567810b03f178824b9c7b751998e7"
+  },
+  "calls_after_stop_observed": [
+    "TaskOutput(full=true) 读取监控进程最终输出（monitor_status / input_tokens / output_tokens 摘要）",
+    "run.log 查询 MONITOR_AUTO_STOP / NATIVE_USAGE_SUMMARY / TASK_METRICS / MONITOR_END",
+    "读取并核对 monitor_summary.json 字段与 sha256",
+    "登记 CORRECTION（seq 6734 → 6878）与本 POSTPROCESS_USAGE"
+  ],
+  "input_tokens": null,
+  "output_tokens": null,
+  "token_missing_reason": "上述调用发生在监控停止之后，不在 monitor_summary.json 快照内；监控进程已退出不再采集，且无独立请求级 usage 可归属，不估算、不追填。",
+  "note": "原快照不覆盖监控停止后的调用；后处理不并入 task_execution 指标，不覆盖原快照，也不据此修改 TASK_METRICS 数值。"
+}

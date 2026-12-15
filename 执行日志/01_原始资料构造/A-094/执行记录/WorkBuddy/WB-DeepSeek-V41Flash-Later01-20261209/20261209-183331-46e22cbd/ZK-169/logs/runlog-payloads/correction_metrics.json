@@ -1,0 +1,35 @@
+{
+  "corrects_seq": 6515,
+  "reason": "TASK_METRICS 写入时监控未停止，两个 Token 字段记 null 并说明“无法剥离”；监控已于 2026-12-10T02:38:23Z 正常停止（exit 0），monitor_summary.json 已落盘，可据实补记，但仍不可剥离纯业务调用",
+  "replaces": {
+    "execution.input_tokens": {
+      "value": 8608060,
+      "source": {"path": "logs/native-execution/monitor_summary.json", "locator": "input_tokens"},
+      "scope": "session_mixed_includes_overhead",
+      "missing_reason": null,
+      "measurement_note": "会话级原生累计，含 prepare/加锁领取、日志写入、技能加载、PDF 解析重试与最终回复，以及停止后本后处理轮次的调用；未剥离，不得称为纯业务 Token"
+    },
+    "execution.output_tokens": {
+      "value": 39512,
+      "source": {"path": "logs/native-execution/monitor_summary.json", "locator": "output_tokens"},
+      "scope": "session_mixed_includes_overhead",
+      "missing_reason": null,
+      "measurement_note": "同上"
+    }
+  },
+  "unchanged": {
+    "execution.elapsed_seconds": 108.61,
+    "note": "业务耗时仍以 TASK_START→OUTPUT_SUBMITTED 为准；monitor_summary 的 observed_event_span_seconds=373.856 是事件跨度，含空闲与后处理，不是执行耗时"
+  },
+  "monitor_summary_facts": {
+    "monitor_status": "stopped",
+    "task_attribution_accepted": true,
+    "unique_recorded_usage_calls": 93,
+    "recorded_tool_call_count": 92,
+    "models_reported_by_usage_calls": {"deepseek-v4.1-flash": 93},
+    "coverage": "recorded_completions_only_not_billing_verified",
+    "session_completion_verified": false,
+    "aggregation_valid_for_recorded_calls": true
+  },
+  "post_stop_note": "停止后的后台通知触发了本后处理轮次的额外调用；这些调用计入会话级累计，但不覆盖停止前的原生快照，也不能声称原快照覆盖后续全部调用"
+}

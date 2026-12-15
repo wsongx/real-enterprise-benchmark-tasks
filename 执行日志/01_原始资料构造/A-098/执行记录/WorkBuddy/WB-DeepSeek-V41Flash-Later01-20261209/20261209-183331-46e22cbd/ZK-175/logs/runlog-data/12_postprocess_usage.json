@@ -1,0 +1,9 @@
+{
+  "scope": "postprocess",
+  "trigger": "监控于 2026-12-10T02:45:18Z 自动停止（exit 0）后，后台完成通知触发本会话后续调用",
+  "captured_in_original_snapshot": false,
+  "note": "原快照 native.session.jsonl（sha256 595fe3307ad7b9c7fd7ca6942176b20c1a13f16f6806b64bbd76c88799de6abc，627798 字节，57 次已记录调用）止于最终业务回复；本次通知后的调用属后处理，不覆盖原快照，也不计入本题业务 Token。",
+  "input_tokens": {"value": null, "source": {"path": null, "locator": null}, "scope": "postprocess", "missing_reason": "后处理调用的原生 usage 在登记时点尚未落盘，未独立核对"},
+  "output_tokens": {"value": null, "source": {"path": null, "locator": null}, "scope": "postprocess", "missing_reason": "同上"},
+  "elapsed_seconds": {"value": null, "source": {"path": null, "locator": null}, "scope": "postprocess", "missing_reason": "后处理起止未用外部标记固定"}
+}

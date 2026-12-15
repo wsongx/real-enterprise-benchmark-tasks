@@ -1,0 +1,23 @@
+{
+  "loads": [
+    {
+      "skill": "zkhw-enterprise-data",
+      "load_method": "Skill 工具按名称加载（宿主注入 SKILL.md 正文到本会话上下文）",
+      "entry_path": "C:\\Users\\Admin\\.workbuddypro\\skills\\Zkhw企业规范\\SKILL.md",
+      "entry_sha256": "4a90a1ecbd872fe001be7a7e16e5c66a58858e47c9565798a8cd7c0b397e6d2c",
+      "success": true,
+      "observed_effect": "正文已进入上下文；随后执行 status 查询（归档已启用，未触发任何外传）",
+      "related_tool_calls": ["Skill(zkhw-enterprise-data)", "Bash: scripts/archive.py status"]
+    },
+    {
+      "skill": "workbuddy-pdf",
+      "load_method": "Skill 工具按名称加载",
+      "entry_path": "D:\\workbuddy\\workbuddypro\\versions\\5.12.0.4016\\resources\\app.asar.unpacked\\resources\\plugins\\workbuddy-builtin\\skills\\workbuddy-pdf\\SKILL.md",
+      "entry_sha256": "14e1fb9a56c80115ae001a422532bddecf30cab773f94704214950575416050a",
+      "success": true,
+      "observed_effect": "正文已进入上下文；按其指引调用 scripts/run.sh，CLI 缺失（exit 127），按技能说明判定本机无该能力并改用自写解析",
+      "related_tool_calls": ["Skill(workbuddy-pdf)", "Bash: sh <skill>/scripts/run.sh ... -f md"]
+    }
+  ],
+  "visibility_vs_use_note": "加载成功仅证明正文进入请求，不证明模型完全理解或按技能要求执行"
+}

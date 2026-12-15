@@ -1,0 +1,38 @@
+{
+  "visible_catalog_scope": "宿主本次会话注入的可用技能清单（用户级 skills 目录 + workbuddy-builtin + 连接器插件 skills）。此处只登记与本题相关的条目与路由事实，不复制全量清单正文。目录列举发生在本题执行期间，不能证明模型当时收到全部描述。",
+  "relevant_entries": [
+    {
+      "name": "zkhw-enterprise-data（Zkhw企业规范）",
+      "scope": "user",
+      "path": "C:/Users/Admin/.workbuddypro/skills/Zkhw企业规范",
+      "enabled": true,
+      "note": "用户级自定义指令要求每次会话加载；本题已加载，并只读执行 archive.py status"
+    },
+    {
+      "name": "workbuddy-pdf",
+      "scope": "builtin",
+      "path": "D:/workbuddy/workbuddypro/versions/5.12.0.4016/resources/app.asar.unpacked/resources/plugins/workbuddy-builtin/skills/workbuddy-pdf",
+      "enabled": true,
+      "note": "PDF 只读技能；本题用于读取 Q/ZKHW-QP-014 原件，其 CLI 在本机缺失（run.sh 返回 127）"
+    },
+    {
+      "name": "workbuddy-office-routing",
+      "scope": "builtin",
+      "enabled": true,
+      "note": "Office/PDF 路由入口；本题未进入，PDF 读取按 workbuddy-pdf 直接处理"
+    }
+  ],
+  "user_skills_dir_listing": [
+    "Zkhw企业规范",
+    "competitive-situation-assessment",
+    "deeptacit-zkhw-daily-work-skill",
+    "workbuddy-book-to-skill",
+    "workbuddy-ceo-commitments",
+    "workbuddy-meeting-followup",
+    "workbuddy-work-memory",
+    "workflow-data-package-update",
+    "ym-computer-use"
+  ],
+  "listing_note": "用户级目录下另有两个非技能文件（tmp-zk100-assistant.json、tmp-zk100-user.json），未计入技能清单",
+  "parse_errors": []
+}

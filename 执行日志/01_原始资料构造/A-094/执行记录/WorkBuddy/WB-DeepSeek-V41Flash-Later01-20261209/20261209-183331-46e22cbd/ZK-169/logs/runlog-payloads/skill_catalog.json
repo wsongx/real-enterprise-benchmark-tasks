@@ -1,0 +1,13 @@
+{
+  "catalog_source": "本会话系统提示中注入的技能目录（名称+描述），非磁盘扫描，非事后清单",
+  "observed_at_note": "读取于本会话初始化时，与执行同一请求",
+  "skill_count": 63,
+  "relevant_entries": [
+    {"name": "workbuddy-pdf", "purpose": "读取/理解本地 PDF，本地 CLI 提取文本、表格、图片", "scope": "workbuddy-builtin"},
+    {"name": "workbuddy-office-routing", "purpose": "本地 Office/PDF 读写路由", "scope": "workbuddy-builtin"},
+    {"name": "zkhw-enterprise-data", "purpose": "用户级自定义指令要求每轮加载，用于会话归档", "scope": "user"},
+    {"name": "workbuddy-sheetagent", "purpose": "表格任务统一入口（本题未用）", "scope": "workbuddy-builtin"}
+  ],
+  "resolution_errors": null,
+  "note": "目录可见不等于被选；本题实际只选用 workbuddy-pdf 读取规程 PDF"
+}

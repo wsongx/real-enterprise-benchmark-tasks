@@ -1,0 +1,23 @@
+{
+  "catalog_observed_at": "会话开始（Skill 工具注入的可用技能清单）",
+  "catalog_source": "host: Skill tool <available_skills> 列表（本会话注入）",
+  "counts": {
+    "user_level_skills_dir": 10,
+    "workbuddy_builtin": 24,
+    "connector_plugin_feishu_lark": 24,
+    "connector_plugin_lexiang": 1,
+    "find_skills": 1
+  },
+  "notable_visible": [
+    "zkhw-enterprise-data（ZKHW企业管理数据包，用户级）",
+    "workbuddy-pdf（PDF 阅读，内置）",
+    "workbuddy-office-routing / workbuddy-docx / workbuddy-pptx / workbuddy-sheetagent / tencent-xmind（内置 Office 路由）",
+    "workbuddy-finance-skill / buddy-image-processing / buddy-multimodal-generation / library / skill-creator / expert-manager（内置）",
+    "lark-*（飞书连接器技能：doc/docx/sheets/base/im/meeting 等）",
+    "lexiang-knowledge-base（乐享连接器技能）"
+  ],
+  "version_and_hash": "宿主只暴露名称与描述，未暴露每个技能版本号与包哈希；仅对本次实际加载的两个技能记录了入口文件 SHA-256",
+  "enabled_scope": "用户级目录 + 内置 + 已安装连接器插件；本会话未安装、未修改、未禁用任何技能",
+  "parse_errors": null,
+  "coverage_note": "该清单为会话注入时刻的可见目录，不能证明各技能正文已进入模型；实际加载见 SKILL_LOAD"
+}

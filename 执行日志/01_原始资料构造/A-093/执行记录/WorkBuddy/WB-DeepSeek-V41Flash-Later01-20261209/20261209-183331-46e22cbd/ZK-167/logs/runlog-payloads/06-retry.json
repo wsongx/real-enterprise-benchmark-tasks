@@ -1,0 +1,34 @@
+{
+  "retries": [
+    {
+      "step": "PDF 文本提取（自写只读解析器，不使用技能 CLI）",
+      "script": "logs\\pdf_extract.py",
+      "attempts": [
+        {
+          "attempt": 1,
+          "result": "pages=0 chars=0",
+          "cause": "间接对象正则锚定行首，而该 PDF 仅用 CR 换行，未匹配到任何对象",
+          "fix": "改为非锚定匹配并按对象号去重"
+        },
+        {
+          "attempt": 2,
+          "result": "pages=12 chars=13688，但每个字形单独成行",
+          "cause": "Td/TD 被当作绝对坐标，dy=-0 被误判为换行",
+          "fix": "Td/TD 按相对位移累加，仅 Tm 取绝对值"
+        },
+        {
+          "attempt": 3,
+          "result": "chars=9308，仍存在短行分裂",
+          "cause": "同一基线不同字号导致 y 抖动超过换行阈值",
+          "fix": "阈值放宽并加入 x 回退判定"
+        },
+        {
+          "attempt": 4,
+          "result": "chars=8423，正文可读；再合并孤立 1-2 字短行得 7636 字符",
+          "outcome": "用于本题判定；关键条款在同页上下文与印刷页码上交叉核对"
+        }
+      ],
+      "scope_note": "仅读取本题 input 下的 Q/ZKHW-QP-014；未安装任何第三方库、未下载任何组件、未修改原件"
+    }
+  ]
+}

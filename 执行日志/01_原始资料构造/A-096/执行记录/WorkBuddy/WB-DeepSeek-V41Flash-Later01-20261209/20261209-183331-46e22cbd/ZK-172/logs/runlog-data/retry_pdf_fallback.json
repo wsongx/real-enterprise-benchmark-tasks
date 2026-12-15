@@ -1,0 +1,13 @@
+{
+  "attempt": 2,
+  "trigger_seq_event": "TOOL_ERROR（workbuddy-pdf CLI 退出码 127）",
+  "method": "Anaconda Python + PyMuPDF(fitz)：page.get_text() 全文提取；page.get_pixmap(dpi=140) 渲染封面页核对版本",
+  "result": "success",
+  "artifacts": [
+    {"path": "ZK-172\\logs\\pdf-read\\content.txt", "bytes": 58803, "note": "32 页全文，含页分隔标记"},
+    {"path": "ZK-172\\logs\\pdf-read\\page-0001.png", "note": "封面页渲染图，用于逐字核对版本"},
+    {"path": "ZK-172\\logs\\pdf-read\\page-0002.png", "note": "修订记录页渲染图"}
+  ],
+  "scope": "只读；未修改 input 下任何原件",
+  "unknown": "未取得版面归组后的表格结构；本题结论不依赖表格结构"
+}

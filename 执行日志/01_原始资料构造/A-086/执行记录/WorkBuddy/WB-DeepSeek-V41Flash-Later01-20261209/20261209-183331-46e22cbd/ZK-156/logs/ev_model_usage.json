@@ -1,0 +1,31 @@
+{
+  "scope": "dedicated_task_session_recorded_including_setup_logs_final_reply",
+  "usage_source": "native_session_jsonl（monitor_summary.json）",
+  "coverage": "recorded_completions_only_not_billing_verified",
+  "session_ids": ["3978b625-9a0f-40fb-bf10-61ee3a349e06"],
+  "request_ids": ["01a25aff72e170c38d7b562df4093d53"],
+  "input_tokens": 5709559,
+  "output_tokens": 30645,
+  "unique_recorded_usage_calls": 63,
+  "duplicate_usage_rows_not_added": 0,
+  "models_reported_by_usage_calls": {"deepseek-v4.1-flash": 63},
+  "recorded_tool_call_count": 71,
+  "observed_event_span_seconds": 224.09,
+  "monitor_wall_seconds": 196.27,
+  "aggregation_valid_for_recorded_calls": true,
+  "session_completion_verified": false,
+  "auto_stop_evidence": {
+    "signal": "completed_assistant_message_with_usage",
+    "source_line": 207,
+    "submit_seq": 3977,
+    "request_id": "01a25aff72e170c38d7b562df4093d53"
+  },
+  "evidence_path": "ZK-156\\logs\\native-execution\\monitor_summary.json",
+  "measurement_note": "本条为专用会话已记录调用总量，包含准备监控、九环节日志写入与最终回复开销，不能当作首次读题至冻结提交的纯业务 Token；因此 TASK_METRICS 的逐题 input/output tokens 仍保留 null。执行耗时以 seq 3490→3977 单调时钟差 135.17s 为准，不用事件跨度 224.09s 或监控墙钟 196.27s 冒充。",
+  "stop": {
+    "auto_stop": true,
+    "monitor_status": "stopped",
+    "stopped_at": "2026-12-09T13:34:14Z",
+    "stop_marker": "STOP.request 已写入（34 字节）"
+  }
+}

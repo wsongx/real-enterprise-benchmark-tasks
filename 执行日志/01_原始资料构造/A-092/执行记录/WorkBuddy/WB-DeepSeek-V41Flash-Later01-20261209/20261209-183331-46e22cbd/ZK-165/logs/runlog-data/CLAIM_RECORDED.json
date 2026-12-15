@@ -1,0 +1,30 @@
+{
+ "claims": [
+  {
+   "field": "stage",
+   "value": "research",
+   "basis": "模拟记录.md「这批仍在科研阶段」",
+   "artifact_locator": "output/decision.json#stage"
+  },
+  {
+   "field": "review_passed",
+   "value": false,
+   "basis": "模拟记录.md「封装方案还没有评审通过，也没有封装评审记录表」",
+   "artifact_locator": "output/decision.json#review_passed"
+  },
+  {
+   "field": "issue_bonding",
+   "value": false,
+   "basis": "QP-014 4.4.4 b)「待评审通过后，再由科研封装负责人向供方提出…作业要求及键合图」；前置条件未满足",
+   "artifact_locator": "output/decision.json#issue_bonding"
+  },
+  {
+   "field": "production_sentence_applies",
+   "value": false,
+   "basis": "4.4.4 b) 末句仅适用于「转入生产阶段后」；本批在科研阶段，题面亦明确该句不用于这批",
+   "artifact_locator": "output/decision.json#production_sentence_applies"
+  }
+ ],
+ "consistency_check": "四个字段取值均在题面允许值域内；handoff.md 的判定表与 decision.json 逐项一致",
+ "self_scoring": "not_performed"
+}

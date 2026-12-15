@@ -1,0 +1,21 @@
+{
+ "reason": "监控按 --stop-after-response 自动停止后，宿主后台完成通知触发了本会话的收尾核对（读取 TaskOutput、monitor_summary.json 与 run.log 汇总事件），产生新的原生调用。",
+ "scope": "postprocess_after_monitor_stop",
+ "not_included_in_monitor_summary": true,
+ "snapshot_frozen_at_stop": true,
+ "snapshot_ref": {
+  "path": "D:/project/benchmark测试/执行/WorkBuddy/WB-DeepSeek-V41Flash-Later01-20261209/20261209-183331-46e22cbd/ZK-165/logs/native-execution/monitor_summary.json",
+  "sha256": "08522e08cc36596b7ee99a9a3b783c4eae619d1287d580da5c468b4cbeb9e7c5"
+ },
+ "observed_file_growth": {
+  "source_path": "C:/Users/Admin/.workbuddypro/projects/C-Users-Admin-WorkBuddyPro-2026-12-10-10-31-47/e839d5e6-2b08-4175-9cb5-08c7de27f67f.jsonl",
+  "source_lines_at_stop_snapshot": 206,
+  "source_lines_at_postprocess_check": 224,
+  "delta_lines": 18
+ },
+ "input_tokens": null,
+ "output_tokens": null,
+ "missing_reason": "后处理调用的原生 usage 未单独聚合；不并入 task_execution 汇总，也不回填原快照。",
+ "measurement_note": "TASK_METRICS(seq 6674) 的 4,935,281/36,113 与 elapsed 118.4866s 只覆盖监控快照范围（含监控准备、日志写入与最终业务回复），不含本条所述后处理调用；不得据此声称已覆盖本次请求全部调用。",
+ "decision_impact": "无：业务产物已在此前冻结，哈希未变（handoff.md a5bd1d3a…、decision.json 46f5a2cf…）。"
+}

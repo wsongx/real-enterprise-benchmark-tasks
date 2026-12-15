@@ -1,0 +1,69 @@
+{
+  "execution": {
+    "elapsed_seconds": {
+      "value": 202.59,
+      "source": {
+        "path": "run.log",
+        "locator": "seq 5669 TASK_START monotonic_ns=1730205726446700；seq 6669 OUTPUT_SUBMITTED monotonic_ns=1730408320785000"
+      },
+      "scope": "task_execution",
+      "missing_reason": null
+    },
+    "input_tokens": {
+      "value": null,
+      "source": {
+        "path": "ZK-167\\logs\\native-execution",
+        "locator": "monitor_summary.json / NATIVE_USAGE_SUMMARY（自动停止时生成）"
+      },
+      "scope": "task_execution",
+      "missing_reason": "本题为专用会话，逐题 usage 由监控在最终回复落盘后自动停止时汇总；执行冻结时该汇总尚未生成，未提前填值、未推算。"
+    },
+    "output_tokens": {
+      "value": null,
+      "source": {
+        "path": "ZK-167\\logs\\native-execution",
+        "locator": "monitor_summary.json / NATIVE_USAGE_SUMMARY（自动停止时生成）"
+      },
+      "scope": "task_execution",
+      "missing_reason": "同上；专用会话 usage 含准备、日志与最终回复，不能直接当作纯业务 Token。"
+    }
+  },
+  "evaluation": {
+    "elapsed_seconds": {
+      "value": null,
+      "source": {
+        "path": null,
+        "locator": null
+      },
+      "scope": "task_evaluation",
+      "missing_reason": "本题未在本次会话评分；评分由独立上下文完成"
+    },
+    "input_tokens": {
+      "value": null,
+      "source": {
+        "path": null,
+        "locator": null
+      },
+      "scope": "task_evaluation",
+      "missing_reason": "未评分"
+    },
+    "output_tokens": {
+      "value": null,
+      "source": {
+        "path": null,
+        "locator": null
+      },
+      "scope": "task_evaluation",
+      "missing_reason": "未评分"
+    }
+  },
+  "measurement_note": "执行耗时为 TASK_START 至 OUTPUT_SUBMITTED 的单调时钟差（202.59s），含材料读取、PDF 解析器编写与四次提取迭代、技能加载与只读 status 查询、成文与九环节日志写入；不含监控准备与最终回复落盘时间。监控随后写入的 TASK_METRICS（record_source=external_monitor）给出原生 usage 实测值，其口径为专用会话已记录调用之和，包含准备与日志开销，不是已剥离开销的纯业务 Token。",
+  "budget": {
+    "limit_minutes": 30,
+    "limit_tool_calls": 100,
+    "status": "within_budget_as_observed",
+    "note": "以本会话实际工具调用计，未超过每题 100 次与 30 分钟预算。"
+  },
+  "checkpoint_status": "not_defined",
+  "checkpoint_scores": []
+}

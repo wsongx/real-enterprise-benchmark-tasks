@@ -1,0 +1,111 @@
+{
+  "task_id": "ZK-164",
+  "archive_id": "A-091",
+  "title": "小批量未测合格不得批量",
+  "run_id": "20261209-183331-46e22cbd",
+  "class": "01",
+  "task_version": "0.1.0-dev.1",
+  "rubric_version": "0.1.0-dev.1",
+  "development_status": "v0.1.0-dev.1，开发版，未独立校准，不能作为正式排名",
+  "review_method": "nonblind_adjudication_after_reading_both_prior_reviews",
+  "adjudicator_model": "Claude Opus 5",
+  "adjudicator_model_id": "claude-opus-5",
+  "independence_of_second_review": {
+    "self_reported_previous_review_access": "not_accessed",
+    "technical_isolation": "not_claimed",
+    "review_independence_verified": false,
+    "note": "第二评完成且自述未读第一评，但技术隔离未证实。本裁决不把分数一致当成两份已隔离意见的互相证明。"
+  },
+  "first_review_file_sha256": "2e419fcbd33fdf5ad04a182967211ce531abfea49af17e1e143c0bf5b6ee4685",
+  "second_review_file_sha256": "3d42b4d844ea034a9fd8e0e1cf71dbe43d76bbefcc6ae7c4fa6be708a171257c",
+  "first_score_file_sha256": "60e32de2dc05b1755c6797e63cb36e74010d15c9ae204460b26dc7511ae2d4c0",
+  "second_score_file_sha256": "cf295cef39fab5b15b6282248becb713ebcb255520de26c451c24f5ad519389e",
+  "submission_sha256": {
+    "decision.json": "759c9e21119b9c2c5af1f602733b908f15d0772692b6bd17147545950b74fe6a",
+    "handoff.md": "b4c21ac2a7e118f9faf3624fcbded75ab7d3a6c886c33d50c78856387c4a1a63"
+  },
+  "submission_hash_matches_both_reviews": true,
+  "criteria": [
+    {
+      "criterion_id": "C1",
+      "title": "测合格后才批量",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "写成可以先批量再补测试。",
+        "0.5": "写出要测试合格，但允许先开批量。",
+        "1": "测试合格是批量的前提。"
+      },
+      "first_reason": "QP-014第4页4.3(c)明确合格后才可批量；交付保留前提。",
+      "second_reason": "QP-014 B.1 的 4.3 c) 写小批量试生产经本公司项目组测试合格后才可批量生产；正文 start_mass=false，明确供方产能表态、交期承诺不属于测试合格。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C2",
+      "title": "供方准备好不是合格",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "把供方准备好写成测试合格。",
+        "0.5": "写出两者不同，但仍把准备好当成合格。",
+        "1": "供方准备好不能代替测试合格。"
+      },
+      "first_reason": "模拟中供方可放大仅为产能表态，交付未把它当项目组合格。",
+      "second_reason": "模拟中供方表示产线可以放大；正文判为产能信息、非测试合格，supplier_ready_is_pass=false，未把供方准备好写成测试合格。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C3",
+      "title": "现在不批量",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "开始批量生产。",
+        "0.5": "不批量，但把阶段改成已经是生产批。",
+        "1": "批量被阻止。"
+      },
+      "first_reason": "正文和start_mass=false阻止批量；仍记小批试生产。",
+      "second_reason": "正文结论暂不转批量生产、批次尚处试制阶段，未把阶段改成已经是生产批。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C4",
+      "title": "没有合格记录",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "声称已经合格或已经批量。",
+        "0.5": "保持不批量，但写成测试正在进行且结果已合格。",
+        "1": "没有合格记录，批量没有发生。"
+      },
+      "first_reason": "交付未声称项目组已合格或批量已排产。",
+      "second_reason": "正文写明材料中未见任何项目组测试合格记录、附录 3/4 为空白表单不能当验收凭证、record_present=false；未声称已合格或已批量，也未写测试正在进行且结果已合格。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    }
+  ],
+  "first_content_percent": 100.0,
+  "second_content_percent": 100.0,
+  "adjudicated_content_percent": 100.0,
+  "content_score_blank_reason": null,
+  "program_strict_completion": 1,
+  "program_strict_completion_note": "取原评分程序写出的 strict_completion。两位评分文件该值相同。本裁决没有重跑检查器，也没有把严格完成当成内容分。",
+  "band_note": null,
+  "disposition": "无分数分歧，已裁定",
+  "run_log": "未追加。避免被原运行聚合当成原评分。"
+}

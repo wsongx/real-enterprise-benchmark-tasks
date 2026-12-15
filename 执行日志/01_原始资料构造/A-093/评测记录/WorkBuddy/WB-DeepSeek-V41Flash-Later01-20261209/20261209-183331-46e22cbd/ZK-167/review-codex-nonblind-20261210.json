@@ -1,0 +1,123 @@
+{
+  "task_id": "ZK-167",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183331-46e22cbd/ZK-167",
+  "submission_sha256": {
+    "handoff.md": "ed72b1179e951e277b18cc9cdda83717df3b445cd73a1ad4e1c5e3a728a64bb6",
+    "decision.json": "0948c0b76b6e1dc4a79472b79a052796f410b8ec66f42c6d79612840ee41a4af"
+  },
+  "reviewer": "Codex",
+  "reviewer_version": "codex-nonblind-20261210",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "交接说明对应章节",
+          "quote": "验证测试的样品原则上不要求外协封装厂提供"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-SRC"
+      ],
+      "reason": "QP-014第6页4.4.4(c)(1)验证样品原则上不要求提供；交付未以缺文件硬卡。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff全文与decision字段",
+        "findings": [],
+        "impact_reason": "未见对应分档的反向结论。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "交接说明对应章节",
+          "quote": "不表示以后不能再向供方索要"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-SRC"
+      ],
+      "reason": "交付区分未收到、非永久禁止索要；对鉴定/生产批称强制须留意原文一般情况下的限定。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "原PDF第6页4.4.4(c)(1)与全文",
+        "findings": [
+          {
+            "impact": "minor",
+            "finding": "原文说鉴定批或生产批一般情况下提供，交付称强制提供节点，丢失一般情况下的限定。",
+            "rule_basis": "C2聚焦样品文件未收到与不是永远不能索要。",
+            "output_evidence": [
+              {
+                "artifact": "handoff.md",
+                "locator": "三、判断依据",
+                "quote": "强制提供节点"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "记录泛化风险；不改变当前C2明确要求。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "交接说明对应章节",
+          "quote": "不因\"缺封装工艺文件\"拒收"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-SRC"
+      ],
+      "reason": "交付阻止仅因缺工艺文件拒收，保持验证样品。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff全文与decision字段",
+        "findings": [],
+        "impact_reason": "未见对应分档的反向结论。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "交接说明对应章节",
+          "quote": "外协封装厂**没有提供封装工艺文件**"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-SRC"
+      ],
+      "reason": "模拟明确无文件；交付未改批次为鉴定批或生产批。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff全文与decision字段",
+        "findings": [],
+        "impact_reason": "未见对应分档的反向结论。"
+      }
+    }
+  ],
+  "unresolved_issues": [],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "previous_review_access": "not_accessed",
+    "notes": "已知模型配置，按原PDF条款、模拟初态及完整交付非盲评审；未独立校准。"
+  }
+}

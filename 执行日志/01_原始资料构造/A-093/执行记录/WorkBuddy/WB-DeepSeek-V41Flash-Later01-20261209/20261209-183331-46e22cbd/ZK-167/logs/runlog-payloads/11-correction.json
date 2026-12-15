@@ -1,0 +1,33 @@
+{
+  "corrected_seq": 6734,
+  "corrected_event": "TASK_METRICS",
+  "superseded_by_seq": 6878,
+  "reason": "冻结提交时（OUTPUT_SUBMITTED seq 6669）逐题 usage 汇总尚未产生，seq 6734 的 input/output tokens 按协议记 null 并注明原因；监控在最终回复落盘后自动停止（MONITOR_AUTO_STOP seq 6876）并写入 NATIVE_USAGE_SUMMARY seq 6877 与 TASK_METRICS seq 6878，以 6878 的数值为准。",
+  "authoritative_values": {
+    "input_tokens": 7019430,
+    "output_tokens": 39445,
+    "unique_recorded_usage_calls": 81,
+    "duplicate_usage_rows_not_added": 0,
+    "models_reported_by_usage_calls": {
+      "deepseek-v4.1-flash": 81
+    },
+    "event_counts": {
+      "message": 6,
+      "function_call": 80,
+      "function_call_result": 80,
+      "reasoning": 51
+    },
+    "summary_ref": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183331-46e22cbd\\ZK-167\\logs\\native-execution\\monitor_summary.json",
+    "summary_sha256": "381373ee1ef325c5b0f4760b32323bb8417567810b03f178824b9c7b751998e7"
+  },
+  "scope_note": "该数值为本次专用会话已记录调用的汇总（--dedicated-session 已声明，task_attribution_accepted=true），口径为 task_execution，但包含监控准备、九环节日志写入与最终回复的开销，不是已剥离这些开销的纯业务 Token。",
+  "coverage_note": "monitor_summary.json 标注 coverage=recorded_completions_only_not_billing_verified、session_completion_verified=false；仅代表已记录的完成调用，未独立核对账单，也不证明后续无追加调用。",
+  "unchanged": [
+    "产物内容与哈希（handoff.md、decision.json）",
+    "TASK_START seq 5669",
+    "OUTPUT_SUBMITTED 外部标记 seq 6669",
+    "TASK_END seq 6731",
+    "elapsed_seconds 202.59（TASK_START 至 OUTPUT_SUBMITTED 单调时钟差）"
+  ],
+  "record_source_note": "执行者读取监控收尾事件后据实登记，未改动任何已有行，也未覆盖 monitor_summary.json"
+}

@@ -1,0 +1,7 @@
+{
+  "corrects_seq": 8051,
+  "reason": "seq 8051 的 TASK_METRICS 在监控停止前登记，input/output tokens 因原生用量汇总尚未冻结而记 null；监控自动停止后已在 seq 8068 写入 NATIVE_USAGE_SUMMARY、在 seq 8069 写入含实测值的 TASK_METRICS（input 3752483 / output 18190，scope task_execution）。以 seq 8069 为本题用量口径，seq 8051 的 null 不再作为最终值。",
+  "unchanged": "elapsed_seconds 230.6917766（外部标记 seq 7086→8034）不变；evaluation 各项仍为 null（未评分）",
+  "caveat": "seq 8069 的 Token 为专用会话已记录的原生用量合计（57 次已记录调用），包含监控准备、日志写入与最终回复开销，不是已剥离开销的纯业务 Token；未独立核对账单，session_completion_verified=false",
+  "authority": "run-log-3 CORRECTION，引用被更正 seq 及依据，不追造原始时间"
+}

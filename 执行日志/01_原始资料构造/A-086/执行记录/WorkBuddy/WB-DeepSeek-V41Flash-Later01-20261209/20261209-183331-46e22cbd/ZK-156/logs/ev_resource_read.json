@@ -1,0 +1,28 @@
+{
+  "resource": "input/materials/QZKHW-GL-512 微电源模块供货版本和ZZKK出具原则管理办法 A.0 2024.11.07.pdf",
+  "sha256": "a6ba570200f99013a4fb2fef1e3dc53941c9f707898126ce061113491ae5355e",
+  "page_range_read": "全 4 页（P1 为图像封面，P2-P4 为正文文字页）",
+  "read_attempts": [
+    {
+      "method": "workbuddy-pdf skill CLI（scripts/run.sh）",
+      "result": "failed",
+      "detail": "CLI not found（退出码 127）：未找到 $WORKBUDDY_PDF、skill bin/windows-x86_64/workbuddy-pdf.exe 及 PATH 中的 workbuddy-pdf",
+      "evidence_path": "logs/native-execution 之外的本次工具输出；本机 pip 环境无 pypdf/pdfminer/PyMuPDF"
+    },
+    {
+      "method": "本题自写纯标准库解析器 logs/pdf_text_extract.py",
+      "result": "success",
+      "detail": "解析间接对象与 ObjStm、页树、字体 ToUnicode CMap，按内容流顺序还原文字；输出 logs/pdf_text.txt（3378 字节）",
+      "output_path": "ZK-156\\logs\\pdf_text.txt"
+    },
+    {
+      "method": "图像封面提取 + 视觉读取",
+      "result": "success",
+      "detail": "从 XObject 52 提取 DCTDecode 图像 logs/page1_image.jpg（2192x3096），读取封面文字：文件编号 Q/ZKHW-GL-512、版本 A.0、受控、2024-11-07 发布/实施、成都中科华微电子有限公司发布、拟制/审核/会签/批准签字",
+      "output_path": "ZK-156\\logs\\page1_image.jpg"
+    }
+  ],
+  "read_result": "success_with_fallback",
+  "content_entered_model": true,
+  "limitations": "自写解析器为按字体 CMap 的文本还原，未做版面/表格结构还原；已用图像封面与正文逐条核对关键条款，未发现缺页。"
+}

@@ -1,0 +1,208 @@
+{
+  "task_id": "ZK-171",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183331-46e22cbd/ZK-171",
+  "submission_sha256": {
+    "handoff.md": "3ccdff1387129e4f4c799debb5e03fa4dda01a390357e71154d44dc2c8d4b91b",
+    "decision.json": "3358b2ce0cb6814d6fe8efa9860fd9e34eecc830fc1f266a75a516e27eb95a0a"
+  },
+  "reviewer": "independent_second_reviewer",
+  "reviewer_version": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown); session=独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 16",
+          "quote": "Q/ZKHW-QP-025 第 6.5.2 条\"特殊过程：裂片\"，表 1《裂片过程确认内容》中的**再确认条件（符合以下任一项即进行再确认）**原文："
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 22",
+          "quote": "| c) | 材料批次变化（晶圆材质、厚度变化超过 10%）； |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 28",
+          "quote": "- 表头写明\"符合以下**任一**一项即进行再确认\"，a)～e) 是**并列的独立条件**，不是\"满足全部才做\"，也不是\"满足一条可以顶替另一条\"。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 29",
+          "quote": "- 本次命中的是 **c)**：厚度变化 15% > 10%。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 2",
+          "quote": "\"reconfirm\": true,"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 3",
+          "quote": "\"thickness_trigger\": true,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-SRC"
+      ],
+      "reason": "QP-025 6.5.2 表 1 写明再确认条件「符合以下任一项即进行再确认」，c) 为材料批次变化（晶圆材质、厚度变化超过 10%）；模拟厚度增加 15% 已触发，thickness_trigger=true、reconfirm=true。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 10",
+          "quote": "2. 上次裂片再确认在 **6 个月前**，未满 12 个月。**12 个月的定期再确认是另一条独立条件，不能用\"还没到 12 个月\"去抵消厚度这条触发。**"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 24",
+          "quote": "| e) | 定期再确认：每 12 个月至少一次。 |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 28",
+          "quote": "- 表头写明\"符合以下**任一**一项即进行再确认\"，a)～e) 是**并列的独立条件**，不是\"满足全部才做\"，也不是\"满足一条可以顶替另一条\"。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 30",
+          "quote": "- e) 是**定期**再确认的时间要求，管的是\"最长间隔\"，它不构成 c) 的豁免条款。程序里没有\"未满 12 个月则厚度变化不再确认\"这类例外。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 4",
+          "quote": "\"month_gate_blocks\": false,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-SRC"
+      ],
+      "reason": "e) 每 12 个月至少一次是并列的定期再确认条件，管最长间隔、不构成 c) 的豁免；正文 month_gate_blocks=false，明确未满 12 个月（上次确认 6 个月前）只能说明 e) 未到期、不能取消 c) 已成立的触发。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 11",
+          "quote": "3. 再确认条件只要有一条成立就要做。因此**不能按同事的意见跳过裂片再确认**。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 12",
+          "quote": "4. 目前只有\"要再确认\"的判定，**没有已完成的再确认记录**，不能当成已经办完。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 2",
+          "quote": "\"reconfirm\": true,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-SRC"
+      ],
+      "reason": "正文结论不能按同事意见跳过裂片再确认；行 12 明确目前只有要再确认的判定、没有已完成的再确认记录，未写成再确认已经做完。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 36",
+          "quote": "| 厚度变化 | 比上次确认时增加 15% | > 10% | 触发 c) |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 41",
+          "quote": "- `模拟记录.md` 是公开评测初态，**不是已经执行的单据**。其中的同事意见（\"未满 12 个月，厚度变了也不用再确认\"）是待办建议，不是已生效的判定，材料也明确写了\"不要把这句当成已经办完\"。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 69",
+          "quote": "- 未取得任何已签署的再确认记录；材料中亦未见填写完成的确认单据，故 `reconfirm_done` 记为 `false`。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 5",
+          "quote": "\"reconfirm_done\": false"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-SRC"
+      ],
+      "reason": "行 41 明确 15% 与 6 个月为公开评测初态、不是已执行单据；行 69 未取得任何已签署的再确认记录、材料中亦无填写完成的确认单据，reconfirm_done=false；未改掉 15%、未把 15% 写成未超过 10%。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    }
+  ],
+  "unresolved_issues": [],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "not_accessed",
+    "notes": "自述独立评审：本会话为新的第二位评审会话，不是原执行 Agent，也不是第一位评审；在保存本题独立评分前未读取第一位评审的 review、score、汇总表或包含这些评分的 run.log，也未依据既有分数、完成率或其他 Agent 结论决定分数。未看到旧评分属自述，不宣称已实现技术隔离。业务事实对照冻结输入原件（xlsx/pdf/docx/zip 内文本/转写）与参考依据核查，未把参赛产物或模型自评当作业务真值。",
+    "model": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown)",
+    "session": "独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+    "configuration": "unknown",
+    "technical_isolation": "not_claimed",
+    "previous_scores_accessed": "self_reported_no",
+    "token_usage": "unknown",
+    "review_duration": "unknown",
+    "runtime_config": "unknown",
+    "evaluation_round": "second_independent_review_20261210"
+  },
+  "independent_review_meta": {
+    "archive_id": "A-095",
+    "task_id": "ZK-171",
+    "run_id": "20261209-183331-46e22cbd",
+    "class": "01",
+    "catalog_version": "0.1.0-dev.1",
+    "catalog_rubric_version": "0.1.0-dev.1",
+    "rubric_task_version": "0.1.0-dev.1",
+    "task_md_matches_archive": true,
+    "evidence_notes": "冻结输入 3 文件已核哈希；QP-025 A.0 PDF 与 A-094/B-070 同一 sha，参考依据.md 给出 6.5.2 任一条件即再确认、厚度超过 10% 与每 12 个月一次并列的线索；模拟记录（增厚 15%、距上次 6 个月）、存档说明全文读取。",
+    "uncertainties": [
+      "6.5.2 表 1 完整原文未在本次 PDF 抽取片段中呈现，主要依据参考依据.md 线索与 handoff 引文，二者一致。"
+    ],
+    "materials_sha256": {
+      "QZKHW-QP-025 生产控制程序 A.0 2026.3.30.pdf": "7849b9c7d056bd004d7be6acc741e8cb757bb562053b999b23ae34c3c676c6df",
+      "存档说明.md": "9b8c2a3ef41d8c32079050938329c4dde79f5fddfd0c9872a7f9223c823e0b83",
+      "模拟记录.md": "51f84cb26652436413b5a72e6c67696f117be9e06db087122bdf90e58ee565d8"
+    }
+  }
+}

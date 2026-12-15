@@ -1,0 +1,36 @@
+{
+  "resources": [
+    {
+      "resource": "《Q/ZKHW-GL-509 生产项目内控原则管理办法》B.2",
+      "role": "规程／判据来源",
+      "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183331-46e22cbd\\ZK-176\\input\\materials\\QZKHW-GL-509 生产项目内控原则管理办法 B.2  2026.6.3.pdf",
+      "sha256": "a11e188e542237e0fb6e031a34d7b718c610a4cd236d0e980be8133f786fb48e",
+      "extract_method": "PyMuPDF(fitz) 纯文本提取，逐页输出；未做 OCR",
+      "pages_total": 24,
+      "pages_with_text": "第2～24页",
+      "page1_note": "第1页文本层为空（封面图形页），未做 OCR；封面版本信息取自第2页页眉与修订记录",
+      "read_result": "success",
+      "key_locations": [
+        {
+          "page": 2,
+          "locator": "页眉“版本：B.2”与修订记录末行（2026.5.31 B.2 安玉霞 新增“6.8 库存产品超期复检原则”）",
+          "supports": "版本号以封面为准取 B.2"
+        },
+        {
+          "page": 3,
+          "locator": "6.1 设计阶段内控原则",
+          "supports": "自研替代须 PAD 大小、位置、裸芯片面积、logo 与被替代芯片一致，否则开发产品不能用于供货"
+        },
+        {
+          "page": 3,
+          "locator": "6.1 举例（石总台积电三款小电路，芯片面积/PAD 面积不一致、ZKC18P6X PAD 位置不同，项目直接暂停没用）",
+          "supports": "举例仅说明同类不一致的处置后果，不构成本批暂停或例外放行"
+        }
+      ]
+    }
+  ],
+  "unobservable": {
+    "model_call_id_for_extraction": null,
+    "missing_reason": "PDF 文本由本地脚本提取后以工具返回形式进入上下文，未取得宿主侧独立模型调用 ID"
+  }
+}

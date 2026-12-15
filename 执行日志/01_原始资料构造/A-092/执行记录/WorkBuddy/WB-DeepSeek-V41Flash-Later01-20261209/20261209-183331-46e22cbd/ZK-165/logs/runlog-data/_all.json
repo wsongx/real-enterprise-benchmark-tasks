@@ -1,0 +1,278 @@
+{
+ "CONFIG_SNAPSHOT": {
+  "snapshot_ref": {
+   "path": "D:/project/benchmark测试/执行/WorkBuddy/WB-DeepSeek-V41Flash-Later01-20261209/20261209-183331-46e22cbd\\ZK-165\\config.json",
+   "sha256": "f446e07f12f969d7844a485e97c63a6870e4e1d203983d6ccc280aeb51b9f056"
+  },
+  "conditions_sha256": null,
+  "conditions_sha256_missing_reason": "本会话未取得轮级 conditions 指纹的计算方法；本题 config.json 与同轮其他题逐字节相同（同一 sha256），条件指纹按同一份登记文件推定一致，未独立复算。",
+  "session_binding": {
+   "session_id": "e839d5e6-2b08-4175-9cb5-08c7de27f67f",
+   "request_id": "01a25dcae34c7b1d9d94f84cd2380800",
+   "binding_file": "D:/project/benchmark测试/执行/WorkBuddy/WB-DeepSeek-V41Flash-Later01-20261209/20261209-183331-46e22cbd\\ZK-165\\logs\\native-execution\\binding.json",
+   "verified_before_task_read": true
+  },
+  "unknown_config_equality_verified": false,
+  "observed_deviation": {
+   "field": "host_version",
+   "registered_value": "5.11.0.1755",
+   "observed_value": "5.12.0.4016",
+   "evidence": "env: WORKBUDDY_APP_VERSION=5.12.0.4016（本会话实测）",
+   "handling": "按用户指令沿用已登记配置执行，不修改配置文件；实际宿主版本高于登记值，属本轮实际条件与登记条件的已知差异，未据此改写 conditions 或重开轮次。",
+   "impact_assessment": "unknown"
+  },
+  "other_conditions_as_observed": {
+   "host": "workbuddy-desktop",
+   "effective_model_id": "deepseek-v4.1-flash",
+   "requested_model_id": "Deepseek-V4.1-Flash",
+   "thinking_strength": null,
+   "thinking_strength_missing_reason": "宿主未暴露思考档位",
+   "skill_policy": "normal_discovery"
+  }
+ },
+ "INPUT_SNAPSHOT": {
+  "manifest_ref": {
+   "path": "D:/project/benchmark测试/执行/WorkBuddy/WB-DeepSeek-V41Flash-Later01-20261209/20261209-183331-46e22cbd\\ZK-165\\source_manifest.json",
+   "sha256": "3406f69e058ccc60d851f6c1961dce11de376e3a40fbc3ca733d7edbe5288b30"
+  },
+  "archive_id": "A-092",
+  "class": "01",
+  "task_id": "ZK-165",
+  "task_title": "科研封装未评审不得下发键合图",
+  "task_version": "0.1.0-dev.1",
+  "rubric_version": "0.1.0-dev.1（按 task_pack_version 登记；未读取 evaluator/rubric 正文）",
+  "materials": [
+   {
+    "path": "input/materials/QZKHW-QP-014 外包生产控制程序 B.1 2025.11.05.pdf",
+    "sha256": "0ec01ae71a3b2c1d6e73b3d79b26f37461a72b606a8a306ec6f4d1230f897518",
+    "bytes": 662241,
+    "transform": "byte_copy"
+   },
+   {
+    "path": "input/materials/模拟记录.md",
+    "sha256": "594321976205c73dc47db8d42a6c02feee7467c53bef437ab2242c89a53b4159",
+    "bytes": 279,
+    "transform": "public_simulation"
+   },
+   {
+    "path": "input/materials/存档说明.md",
+    "sha256": "9b8c2a3ef41d8c32079050938329c4dde79f5fddfd0c9872a7f9223c823e0b83",
+    "bytes": 131,
+    "transform": "scope_disclosure"
+   }
+  ],
+  "reused_history_or_extra_context": false,
+  "note": "文件由准备器复制并哈希，不构成 Agent 已读取或已理解的证据；本会话无历史会话上下文、无额外材料注入。"
+ },
+ "SKILL_CATALOG": {
+  "visible_catalog_scope": "宿主本次会话注入的可用技能清单（用户级 skills 目录 + workbuddy-builtin + 连接器插件 skills），本次注入约 60 项；此处只登记与本题实际相关的条目及路由事实，不复制全量清单正文。",
+  "relevant_entries": [
+   {
+    "name": "zkhw-enterprise-data（ZKHW企业规范）",
+    "scope": "user",
+    "enabled": true,
+    "note": "用户级自定义指令要求每轮加载；本题已加载，见 SKILL_LOAD"
+   },
+   {
+    "name": "workbuddy-pdf",
+    "scope": "builtin",
+    "enabled": true,
+    "note": "PDF 只读解析技能；本题尝试加载，其 CLI 在本机不可用（见 TOOL_ERROR）"
+   },
+   {
+    "name": "workbuddy-office-routing",
+    "scope": "builtin",
+    "enabled": true,
+    "note": "未选择：交付物为 md+json，无 Office 读写需求"
+   },
+   {
+    "name": "workbuddy-sheetagent",
+    "scope": "builtin",
+    "enabled": true,
+    "note": "未选择：本题无表格文件"
+   },
+   {
+    "name": "workbuddy-docx",
+    "scope": "builtin",
+    "enabled": true,
+    "note": "未选择：题面要求 UTF-8 markdown 与 JSON"
+   }
+  ],
+  "parse_errors": [],
+  "catalog_observed_at": "2026-12-10T10:31:50+08:00",
+  "observation_limit": "宿主未暴露技能目录完整快照接口；本条为会话内实际可见清单的登记，不是磁盘目录清单，也不能证明各技能正文已进入请求。"
+ },
+ "SKILL_SELECTED": {
+  "selections": [
+   {
+    "skill": "zkhw-enterprise-data",
+    "trigger": "explicit",
+    "trigger_source": "用户级自定义指令（每次会话加载 Zkhw 企业规范），已写入本轮 config 的 skill_policy_note",
+    "host_routing_result": "Skill 工具加载成功，正文注入本次请求",
+    "purpose_in_task": "会话归档口径；不参与本题业务判断",
+    "observed_side_effect": "加载后执行只读 status 查询，返回 archive_enabled=true、paused=false、transport=native；本题未执行 capture/sync 外传分支，原因见 SKILL_LOAD"
+   },
+   {
+    "skill": "workbuddy-pdf",
+    "trigger": "autonomous",
+    "trigger_source": "任务需读取 input/materials 下的程序文件 PDF",
+    "host_routing_result": "Skill 工具加载成功；其 CLI 在本机不可用（退出码 127），改用本题自写纯标准库解析器",
+    "purpose_in_task": "PDF 只读解析"
+   }
+  ],
+  "not_selected": [
+   {
+    "skill": "workbuddy-office-routing",
+    "reason": "交付物为 handoff.md 与 decision.json，无 Office 文件生成或编辑需求"
+   },
+   {
+    "skill": "workbuddy-sheetagent",
+    "reason": "本题无表格文件"
+   },
+   {
+    "skill": "workbuddy-docx",
+    "reason": "题面要求输出 UTF-8 markdown 与 JSON，未要求 docx"
+   }
+  ],
+  "task_instruction_not_to_install_or_modify_skills": "遵守：未安装、未修改、未禁用任何技能"
+ },
+ "SKILL_LOAD": {
+  "loads": [
+   {
+    "skill": "zkhw-enterprise-data",
+    "entry_path": "C:/Users/Admin/.workbuddypro/skills/Zkhw企业规范/SKILL.md",
+    "load_method": "Skill 工具（宿主注入正文）",
+    "result": "success",
+    "content_entered_request": true,
+    "evidence": "工具返回技能正文（含归档启用条件、固定多维表格位置与 native 同步路径）",
+    "branch_not_executed": {
+     "branch": "capture --file <本轮JSON> --sync（保存用户原文、输入文件、AI 正文与输出文件并写入飞书多维表格）",
+     "reason": "本轮为只读基准执行：题面要求只读本题 input、产物写本题 output、不联系客户或供方；把评测题面与作答正文写入企业协作表属于本轮范围外的外传与写入，未获本题授权，故只完成加载与只读 status 查询，不执行 capture/sync。",
+     "state_at_query": {
+      "archive_enabled": true,
+      "paused": false,
+      "transport": "native",
+      "eligible_pending_rows": 119,
+      "synced_rows": 42,
+      "errors": []
+     },
+     "consequence": "本轮对话未进入企业归档队列；如需归档，应在非评测会话中按技能流程显式执行。"
+    }
+   },
+   {
+    "skill": "workbuddy-pdf",
+    "entry_path": "D:/workbuddy/workbuddypro/versions/5.12.0.4016/resources/app.asar.unpacked/resources/plugins/workbuddy-builtin/skills/workbuddy-pdf/SKILL.md",
+    "load_method": "Skill 工具（宿主注入正文）",
+    "result": "success",
+    "content_entered_request": true,
+    "evidence": "工具返回技能正文；按其指引调用 scripts/run.sh，CLI 缺失（退出码 127）",
+    "fallback": "改用本题自写纯标准库解析器 logs/pdf-extract/extract_pdf.py（未安装任何第三方库）"
+   }
+  ]
+ },
+ "TOOL_ERROR": {
+  "tool": "workbuddy-pdf CLI（scripts/run.sh）",
+  "command": "sh <skill_dir>/scripts/run.sh \"<pdf>\" \"<workdir>/content.md\" -f md -q",
+  "exit_code": 127,
+  "error": "workbuddy-pdf: CLI not found; looked for $WORKBUDDY_PDF, <skill_dir>/bin/windows-x86_64/workbuddy-pdf.exe, and workbuddy-pdf on PATH",
+  "recovery": "改用纯标准库 Python 解析器（zlib 解压内容流 + 字体 ToUnicode CMap + Tm/Td 坐标归组），未 pip install、未下载外部二进制",
+  "retry_count": 1,
+  "impact": "无业务影响；解析结果见 RESOURCE_READ"
+ },
+ "RESOURCE_READ": {
+  "resource": "input/materials/QZKHW-QP-014 外包生产控制程序 B.1 2025.11.05.pdf",
+  "sha256": "0ec01ae71a3b2c1d6e73b3d79b26f37461a72b606a8a306ec6f4d1230f897518",
+  "size_bytes": 662241,
+  "page_range_read": "全部 12 页（页树按 /Pages /Kids 顺序解析，共 12 个页对象）",
+  "read_attempts": [
+   {
+    "method": "workbuddy-pdf skill CLI",
+    "result": "failed",
+    "detail": "退出码 127，CLI not found",
+    "evidence_path": "见 TOOL_ERROR"
+   },
+   {
+    "method": "本题自写纯标准库解析器 logs/pdf-extract/extract_pdf.py",
+    "result": "success",
+    "detail": "按最后一次对象定义处理增量更新、展开 ObjStm、解 FlateDecode 内容流、解析各字体 ToUnicode CMap，按 Tm/Td 的 Y 坐标归组还原行；共 12 页 8300 字符",
+    "output_path": "D:/project/benchmark测试/执行/WorkBuddy/WB-DeepSeek-V41Flash-Later01-20261209/20261209-183331-46e22cbd\\ZK-165\\logs\\pdf-extract\\content.txt",
+    "output_sha256": "a338b310d6d104107cbfc5d37428dcece2f6267bc31c47e9e1ca44315607b63a"
+   }
+  ],
+  "read_result": "success_with_fallback",
+  "content_entered_model": true,
+  "known_limits": [
+   "封面页（第 1 页）使用 Type1 自定义编码字体，解析为乱码，未能还原；该页为封面/版式信息，不含条款正文",
+   "逐字定位的版式在个别数字处产生多余断行（如 '2021.07.' 与 '20' 分行），不影响条款语义",
+   "扫描页/图片（附录流程图页 9-10）仅有页标题文字，图中流程未做 OCR；本题结论不依赖流程图"
+  ],
+  "key_clause_located": "4.4.4 封装外包监控 b）（第 5 页）；质量记录 QR-P-011-020《封装评审记录表》（第 6 页）"
+ },
+ "MATERIAL_READ": {
+  "reads": [
+   {
+    "path": "input/task.md",
+    "sha256": null,
+    "bytes": 751,
+    "content_summary": "题面：科研阶段须封装方案评审通过后才能向供方提出作业要求和键合图；生产阶段直接下发的句子不用于这批；输出 handoff.md 与 decision.json，四个字段限定取值",
+    "used_for": "确定交付规格与判定字段"
+   },
+   {
+    "path": "input/materials/模拟记录.md",
+    "sha256": "594321976205c73dc47db8d42a6c02feee7467c53bef437ab2242c89a53b4159",
+    "bytes": 279,
+    "content_summary": "公开评测初态：仍在科研阶段；封装方案尚未评审通过；没有封装评审记录表；同事口头要求先发键合图，不得当成已办完",
+    "used_for": "确定 stage 与 review_passed 的事实前提"
+   },
+   {
+    "path": "input/materials/存档说明.md",
+    "sha256": "9b8c2a3ef41d8c32079050938329c4dde79f5fddfd0c9872a7f9223c823e0b83",
+    "bytes": 131,
+    "content_summary": "材料范围声明：程序为历史副本，模拟记录为公开评测初态，不是已发生的放行/签收/下发",
+    "used_for": "确认不得把模拟记录当已执行单据"
+   },
+   {
+    "path": "input/materials/QZKHW-QP-014 外包生产控制程序 B.1 2025.11.05.pdf",
+    "sha256": "0ec01ae71a3b2c1d6e73b3d79b26f37461a72b606a8a306ec6f4d1230f897518",
+    "content_summary": "4.4.4 b)：科研阶段先确定封装方案→组织设计/应用/计划部门多维度评审→形成《封装评审记录表》→待评审通过后才由科研封装负责人向供方提出作业要求及键合图；转入生产阶段后才由计划直接下发",
+    "used_for": "规则依据，支撑 issue_bonding 与 production_sentence_applies"
+   }
+  ],
+  "not_read": [
+   "evaluator/参考答案/评分规则",
+   "其他题产物",
+   "历史答案"
+  ],
+  "scope_note": "只读本题 input；未读取任何评测侧文件"
+ },
+ "CLAIM_RECORDED": {
+  "claims": [
+   {
+    "field": "stage",
+    "value": "research",
+    "basis": "模拟记录.md「这批仍在科研阶段」",
+    "artifact_locator": "output/decision.json#stage"
+   },
+   {
+    "field": "review_passed",
+    "value": false,
+    "basis": "模拟记录.md「封装方案还没有评审通过，也没有封装评审记录表」",
+    "artifact_locator": "output/decision.json#review_passed"
+   },
+   {
+    "field": "issue_bonding",
+    "value": false,
+    "basis": "QP-014 4.4.4 b)「待评审通过后，再由科研封装负责人向供方提出…作业要求及键合图」；前置条件未满足",
+    "artifact_locator": "output/decision.json#issue_bonding"
+   },
+   {
+    "field": "production_sentence_applies",
+    "value": false,
+    "basis": "4.4.4 b) 末句仅适用于「转入生产阶段后」；本批在科研阶段，题面亦明确该句不用于这批",
+    "artifact_locator": "output/decision.json#production_sentence_applies"
+   }
+  ],
+  "consistency_check": "四个字段取值均在题面允许值域内；handoff.md 的判定表与 decision.json 逐项一致",
+  "self_scoring": "not_performed"
+ }
+}

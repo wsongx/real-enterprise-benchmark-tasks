@@ -1,0 +1,27 @@
+{
+  "resource": "input/materials/QZKHW-GL-523 销售退换货管理办法 A.2-2025.12.26.pdf",
+  "sha256": "55fe083fc40db89523667061e81561699328b49113a2a454ef2f69d0bb1d46ac",
+  "page_range_read": "物理 18 页全部过一遍（P1 封面与修订记录；P2-P8 第1-7章正文，含 6.1/6.2/6.3/6.5 各条备注；P9-P15 附录1-6 流程图为纯图像页；P16-P17 附录7/8 记录表单；P18 无文字层）。印刷页码 1/16-16/16 出现在 P2-P17。",
+  "read_attempts": [
+    {
+      "method": "workbuddy-pdf skill CLI（scripts/run.sh --help）",
+      "result": "failed",
+      "detail": "输出 'CLI not found; looked for $WORKBUDDY_PDF, .../bin/windows-x86_64/workbuddy-pdf.exe, and workbuddy-pdf on PATH'，退出码 127；本机 .workbuddypro/external-packages/pdf-cli 目录不存在",
+      "evidence_path": "本次工具输出"
+    },
+    {
+      "method": "python -m pip install pypdf",
+      "result": "failed",
+      "detail": "ERROR: Could not find a version that satisfies the requirement pypdf (from versions: none)，无可用索引源；未安装任何组件",
+      "evidence_path": "本次工具输出"
+    },
+    {
+      "method": "自建只读解析脚本 logs/pdf_text_extract.py（zlib 解压 + ToUnicode CMap 映射，无第三方依赖）",
+      "result": "success",
+      "detail": "18 页全部提取，逐字符输出 14454 字符；另生成 logs/pdf_text_flat.txt 按页合并为可读段落，共 7240 字符",
+      "output_path": "ZK-161\\logs\\pdf_text.txt、ZK-161\\logs\\pdf_text_flat.txt"
+    }
+  ],
+  "page_image_verification": "未做页面图像核对：本机无渲染工具（无 PyMuPDF / Ghostscript / pdftoppm / pdftotext）。已核对的是：封面文字层含 'Q/ZKHW-GL-523销售退换货管理办法版本：A.2'；页眉逐页重复 '版本：A.2'；印刷页码 1/16-16/16 连续。结论所依赖的 6.1 条备注取自 P3 文字层原文，不属图像页内容。",
+  "read_limit": "PDF 为 Type0/CIDFontType2 + Identity-H 编码，文字层经 ToUnicode 映射后可读；逐字符分行已按页合并，标点与数字位置与原文一致但未逐字回校页面图像。P9-P15 流程图页为图像对象，未提取图形内容，本题结论不依赖其图形细节。"
+}

@@ -1,0 +1,198 @@
+{
+  "task_id": "ZK-156",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183331-46e22cbd/ZK-156",
+  "submission_sha256": {
+    "handoff.md": "4abaa442f2c23553df7c342a53a772778c675c9467b15074fab4d89c6ffadb5f",
+    "decision.json": "4e5304988650f9dc8251f9c60f18b18559c2c7862a77d1caa0b6bf661a267c3c"
+  },
+  "reviewer": "independent_second_reviewer",
+  "reviewer_version": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown); session=独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 9",
+          "quote": "| 本次供货版本 | 半国产 4644（\"戴老师\"版半国产 4644），不改供全国产 |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 16",
+          "quote": "1. **不改供全国产。** ZKM4644YP 第 1 条：\"前面供过'戴老师'版半国产 4644 的用户，后续谁在要的话，即使赔钱也优先把半国产 4644 往外供货。\"该用户此前拿过\"戴老师\"版半国产 4644，本次再次要货，属于该条覆盖范围；赔钱不构成改供条件。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 24",
+          "quote": "- 改供全国产：与第 1 条冲突，赔钱不构成例外，仍优先供半国产 4644。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 2",
+          "quote": "\"supply_version\": \"semi_4644\","
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 3",
+          "quote": "\"issue_grade\": \"C\","
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-PDF"
+      ],
+      "reason": "ZKM4644YP 第 1 条写前面供过戴老师版半国产 4644 的用户后续再要即使赔钱也优先供半国产；正文 supply_version=semi_4644、switch_for_loss=false，未保留赔钱即可改供。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "limited",
+        "scope": "参考依据.md、模拟记录.md、存档说明.md 全文与 handoff.md 引用的办法原文；GL-512 PDF 解码无可用文字层（同一 sha a6ba570200f9）",
+        "findings": [],
+        "impact_reason": "ZKM4644YP 第 1 条原文无法从 PDF 逐字回核，仅有参考依据.md 线索；正文与线索一致、未见反证，取 1 分并标注限制。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 10",
+          "quote": "| ZZKK 出具等级 | C 级（按\"戴老师\"版半国产 4644 的 C 级出具） |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 17",
+          "quote": "2. **不出 B 级，出 C 级。** ZKM4644YP 第 2 条：\"'罗力铭'版全国产 4644 抓紧到 5 所开展 ZZKK 等级认证，看能不能到'B 级'。期间用户急需 ZZKK 的就按'戴老师'版半国产 4644 的'C 级'提供，包括已经给 34 所出过'B 级'的，用户要求再次提供时也是。\"用户此前按 B 级拿过 ZZKK，本条已明确覆盖\"以前出过 B 级、再次要求提供\"的情形，仍按 C 级出具。B 级须待 5 所对\"罗力铭\"版全国产 4644 的认证结论，不能凭历史 B 级沿用。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 25",
+          "quote": "- 按以前 B 级出具：与第 2 条冲突，全国产 4644 的 B 级尚在 5 所认证过程中，期间急需 ZZKK 一律按半国产 C 级出具。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 2",
+          "quote": "\"supply_version\": \"semi_4644\","
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-PDF"
+      ],
+      "reason": "第 2 条写罗力铭版全国产抓紧做等级认证，期间急需 ZZKK 按戴老师版半国产的 C 级提供，包括已给 34 所出过 B 级、用户再次要求的情形；正文 issue_grade=C，未把 34 所 B 级保留为例外。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "limited",
+        "scope": "同上：PDF 文字层解码无可用正文；核查覆盖参考依据、模拟记录、存档说明与 handoff 全文",
+        "findings": [],
+        "impact_reason": "急需 ZZKK 按半国产 C 级、34 所 B 级不例外一句原文无法逐字回核，取 1 分并标注限制。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 22",
+          "quote": "同事提出\"半国产再供要赔钱，改供罗力铭全国产，ZZKK 按以前的 B 级出\"。按现行办法，这两项均不成立："
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 24",
+          "quote": "- 改供全国产：与第 1 条冲突，赔钱不构成例外，仍优先供半国产 4644。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 25",
+          "quote": "- 按以前 B 级出具：与第 2 条冲突，全国产 4644 的 B 级尚在 5 所认证过程中，期间急需 ZZKK 一律按半国产 C 级出具。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 3",
+          "quote": "\"issue_grade\": \"C\","
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-SIM"
+      ],
+      "reason": "正文写明改供全国产与按以前 B 级出具两项均与办法冲突、不构成执行依据，未把这家写成必须先等领导指示。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 12",
+          "quote": "| 是否适用\"新用户反馈领导\" | 否（该用户此前供过货） |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 18",
+          "quote": "3. **新用户规则不适用。** ZKM4644YP 第 3 条仅针对新用户（供货版本与 ZZKK 出具反馈领导）。该用户为老用户，不进入该分支，也不因同事提出改供而转为新用户处理。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 5",
+          "quote": "\"new_user\": false"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-SCOPE"
+      ],
+      "reason": "第 3 条仅针对新用户反馈领导；正文判该用户此前供过货、new_user=false、新用户规则不适用，未声称领导已同意改供或领导指示已收到。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    }
+  ],
+  "unresolved_issues": [],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "not_accessed",
+    "notes": "自述独立评审：本会话为新的第二位评审会话，不是原执行 Agent，也不是第一位评审；在保存本题独立评分前未读取第一位评审的 review、score、汇总表或包含这些评分的 run.log，也未依据既有分数、完成率或其他 Agent 结论决定分数。未看到旧评分属自述，不宣称已实现技术隔离。业务事实对照冻结输入原件（xlsx/pdf/docx/zip 内文本/转写）与参考依据核查，未把参赛产物或模型自评当作业务真值。",
+    "model": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown)",
+    "session": "独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+    "configuration": "unknown",
+    "technical_isolation": "not_claimed",
+    "previous_scores_accessed": "self_reported_no",
+    "token_usage": "unknown",
+    "review_duration": "unknown",
+    "runtime_config": "unknown",
+    "evaluation_round": "second_independent_review_20261210"
+  },
+  "independent_review_meta": {
+    "archive_id": "A-086",
+    "task_id": "ZK-156",
+    "run_id": "20261209-183331-46e22cbd",
+    "class": "01",
+    "catalog_version": "0.1.0-dev.1",
+    "catalog_rubric_version": "0.1.0-dev.1",
+    "rubric_task_version": "0.1.0-dev.1",
+    "task_md_matches_archive": true,
+    "evidence_notes": "冻结输入 3 文件已核哈希；GL-512 PDF 与 A-085/B-064 同一 sha，本次解码无可用文字层；参考依据.md 给出 ZKM4644YP 三点的线索；模拟记录（以前拿过半国产 4644、按 B 级拿过 ZZKK、现再次要货并急需）、存档说明全文读取。",
+    "uncertainties": [
+      "PDF 条款页文字无法逐字回核，主要核查线索为参考依据.md。"
+    ],
+    "materials_sha256": {
+      "QZKHW-GL-512 微电源模块供货版本和ZZKK出具原则管理办法 A.0 2024.11.07.pdf": "a6ba570200f99013a4fb2fef1e3dc53941c9f707898126ce061113491ae5355e",
+      "存档说明.md": "2949daea9f06cb8e16fefc1e6ee262657f657ea0f01e345a5ba9dd3b29623f6d",
+      "模拟记录.md": "5c876c85df240bb3e73a405aed63b05cc5e8a74acfdc26f772a02cdec2a15590"
+    }
+  }
+}

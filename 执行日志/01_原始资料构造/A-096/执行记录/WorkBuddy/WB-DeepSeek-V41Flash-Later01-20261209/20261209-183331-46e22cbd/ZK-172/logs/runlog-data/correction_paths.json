@@ -1,0 +1,12 @@
+{
+  "corrected_seqs": [6198, 6200, 6204, 6205],
+  "problem": "上述四条事件的部分 Windows 路径在写入时被 shell 处理成重复正斜杠（如 C://Users//Admin//），语义未变但字面路径不规范",
+  "cause": "生成日志数据文件时使用了 shell heredoc，反斜杠被转义处理（本机已知问题）",
+  "corrected_values": {
+    "zkhw_skill_dir": "C:\\Users\\Admin\\.workbuddypro\\skills\\Zkhw企业规范",
+    "zkhw_skill_entry": "C:\\Users\\Admin\\.workbuddypro\\skills\\Zkhw企业规范\\SKILL.md",
+    "workbuddy_pdf_entry": "D:\\workbuddy\\workbuddypro\\versions\\5.12.0.4016\\resources\\app.asar.unpacked\\resources\\plugins\\workbuddy-builtin\\skills\\workbuddy-pdf\\SKILL.md"
+  },
+  "basis": "本题 logs\\runlog-data 下同名数据文件与磁盘实际目录；其余字段（哈希、模型标识、结论）不受影响",
+  "note": "本事件之后的数据文件改用直接写入方式生成，不再经 heredoc"
+}

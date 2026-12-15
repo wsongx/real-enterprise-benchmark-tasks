@@ -1,0 +1,50 @@
+{
+  "claims": [
+    {
+      "claim_id": "CL-01",
+      "statement": "版本为 B.1，以封面为准",
+      "output_locator": {"artifact": "handoff.md", "locator": "三、版本判定"},
+      "basis": [
+        {"path": "input\\materials\\QZKHW-GL-552 科研项目内控原则 B.1 2026.05.13.pdf", "locator": "第1页封面；核对方式 page-0001.png 渲染后逐字读出"},
+        {"path": "input\\materials\\存档说明.md", "locator": "全文：文件夹名称不是封面版本"}
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim_id": "CL-02",
+      "statement": "both_unable=true：我司与合作单位都做不了相关 ATE，也提供不出用户能接受的数据",
+      "output_locator": {"artifact": "handoff.md", "locator": "一、结论；二、1"},
+      "basis": [
+        {"path": "input\\materials\\模拟记录.md", "locator": "第 5 行"},
+        {"path": "input\\materials\\QZKHW-GL-552 科研项目内控原则 B.1 2026.05.13.pdf", "locator": "第3页 6.1 a）"}
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim_id": "CL-03",
+      "statement": "start_project=false：适用 6.1 a）禁止性规定，不能立项；不适用 6.1 b）外送测试路径",
+      "output_locator": {"artifact": "handoff.md", "locator": "二、1 与 二、2"},
+      "basis": [
+        {"path": "input\\materials\\QZKHW-GL-552 科研项目内控原则 B.1 2026.05.13.pdf", "locator": "第3页 6.1 a）；第3–4页 6.1 b）含 ZKC704LP4E 案例"},
+        {"path": "input\\task.md", "locator": "第 7 行：本题不用只有我司机台不够、还可以外送测试的那一支"}
+      ],
+      "confidence": "high"
+    },
+    {
+      "claim_id": "CL-04",
+      "statement": "datasheet_substitutes=false：数据手册须依测试结果与数据编写，属测试/筛选阶段输出，不能以设计规格替代",
+      "output_locator": {"artifact": "handoff.md", "locator": "二、3"},
+      "basis": [
+        {"path": "input\\materials\\QZKHW-GL-552 科研项目内控原则 B.1 2026.05.13.pdf", "locator": "第3页 6.1 b）「根据测试结果和数据去编写数据手册和详细规范」；第11页 6.8 i）测试/筛选阶段输出含数据手册"},
+        {"path": "input\\materials\\模拟记录.md", "locator": "第 9 行：数据手册按设计规格写，测试以后再说"}
+      ],
+      "counter_check": "已区分 6.1 e）注 1）允许用仿制芯片手册替代的是「设计要求」文档，不是交付用数据手册；该条不构成替代依据",
+      "confidence": "high"
+    }
+  ],
+  "not_claimed": [
+    "未对本题业务质量自评，未给出任何分数",
+    "未推断用户是否接受、未推断市场或客户反应",
+    "未评估外送测试的成本与可行性（本题明确不走该支）"
+  ]
+}

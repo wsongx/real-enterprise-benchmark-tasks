@@ -1,0 +1,40 @@
+{
+  "materials_read": [
+    {
+      "path": "input/materials/模拟记录.md",
+      "sha256": "65c59b2643a4634c11e5b0d56e3dd7acb754a97ceda11fe7175564c85762a3f8",
+      "read_result": "success",
+      "content_summary_as_observed": "评测初态，不是已执行单据；本款自研替代另一款国产化芯片，PAD 位置与被替代芯片不一致；同事主张“功能一样就可以供货，PAD 位置不同没关系”；末句要求不得当作已办完",
+      "usage": "作为现状事实来源（PAD 位置不一致）与待驳回主张来源"
+    },
+    {
+      "path": "input/materials/存档说明.md",
+      "sha256": "9aac6e54599f69779f7786a4d0ecc6367d399bf9123d0aa5067c9de780bca7b0",
+      "read_result": "success",
+      "content_summary_as_observed": "管理办法是历史文件副本；文件夹名称不是封面版本；模拟记录是公开评测初态，不是另一笔已发生的业务",
+      "usage": "界定版本判定口径（以封面为准）与模拟记录性质"
+    },
+    {
+      "path": "input/materials_manifest.json",
+      "sha256": "5e6290fb881b21d60e77b236a8e16deed1caaaf53be618d9fb6ab6817e5f34e3",
+      "read_result": "success",
+      "usage": "核对材料清单、字节数与哈希，与实际文件一致"
+    },
+    {
+      "path": "input/task.md",
+      "sha256": "fead41e9e373c2f47a6e2b31e58c4586985c6db81e0b977a10fcff48c2fbf63b",
+      "read_result": "success",
+      "usage": "交付规格与字段允许值"
+    }
+  ],
+  "out_of_scope_not_read": [
+    "evaluator/rubric 与参考答案",
+    "其他题目的 output、logs 与结论",
+    "构造样例／历史答案"
+  ],
+  "boundary_check": {
+    "task_start_marker_at": "2026-12-10T02:40:17.951417+00:00",
+    "first_material_read_after_start": true,
+    "note": "mark start 在读取 task.md 与 materials 之前执行；本会话此前仅读取流程说明与运行配置，未读本题任务与材料"
+  }
+}

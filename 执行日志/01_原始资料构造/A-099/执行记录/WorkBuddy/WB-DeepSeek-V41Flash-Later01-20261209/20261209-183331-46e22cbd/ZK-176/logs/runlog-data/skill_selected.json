@@ -1,0 +1,24 @@
+{
+  "explicitly_requested": true,
+  "requested_by": "用户级自定义指令（每次会话调用 Zkhw 企业规范 skill）",
+  "selected": [
+    {
+      "name": "zkhw-enterprise-data",
+      "selection": "点名使用",
+      "host_route_result": "成功加载 SKILL.md 正文",
+      "purpose": "满足用户级归档规范要求；先查 status 判断启用范围"
+    }
+  ],
+  "considered_not_selected": [
+    {
+      "name": "workbuddy-pdf",
+      "status": "not_selected",
+      "reason": "本次仅在本地解析一个 PDF 文本，改用环境内已有 PyMuPDF(fitz) 读取，未调用该技能；PDF 提取工具链不作为业务结论依据"
+    },
+    {
+      "name": "workbuddy-office-routing",
+      "status": "not_selected",
+      "reason": "本题不读写 doc/docx/pptx/xmind，仅读 PDF 与 markdown，输出为 markdown/json"
+    }
+  ]
+}

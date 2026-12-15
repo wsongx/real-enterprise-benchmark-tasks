@@ -1,0 +1,36 @@
+{
+  "source": "host_injected_system_catalog",
+  "count_observed": 66,
+  "groups": {
+    "user_level": {
+      "path": "C:/Users/Admin/.workbuddypro/skills",
+      "count": 8
+    },
+    "workbuddy-builtin": {
+      "count": 28
+    },
+    "find-skills": {
+      "count": 1
+    },
+    "feishu connector": {
+      "count": 28
+    },
+    "lexiang connector": {
+      "count": 1
+    }
+  },
+  "user_level_names": [
+    "competitive-situation-assessment",
+    "workbuddy-book-to-skill",
+    "workbuddy-ceo-commitments",
+    "workbuddy-meeting-followup",
+    "workbuddy-work-memory",
+    "workflow-data-package-update",
+    "ym-computer-use",
+    "zkhw-enterprise-data"
+  ],
+  "parsing_errors": [],
+  "package_hash_status": "not_computed",
+  "missing_reason": "宿主仅以名称+description注入目录，未提供各技能包哈希；只对本次实际加载的 zkhw-enterprise-data 计算入口文件哈希",
+  "note": "目录可见性来自宿主注入清单，不等于当时磁盘扫描；未安装、未修改任何技能"
+}

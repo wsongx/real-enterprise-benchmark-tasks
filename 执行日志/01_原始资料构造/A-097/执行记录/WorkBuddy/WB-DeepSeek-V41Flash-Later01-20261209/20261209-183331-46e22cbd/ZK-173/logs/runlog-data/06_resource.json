@@ -1,0 +1,24 @@
+{
+  "resource_type": "规程/管理办法（本题业务依据）",
+  "items": [
+    {
+      "name": "QZKHW-GL-511 国产化资料填写以及认证管理办法 B.0 2026.3.13.pdf",
+      "path": "本题 input/materials/",
+      "sha256": "ef08c13c9e73cf212bff58bcb34ebf237e63ff1662185e452a27361f3788175a",
+      "pages": 11,
+      "access_attempts": [
+        {"method": "workbuddy-pdf CLI (scripts/run.sh, -f md)", "result": "failed", "exit_code": 127, "stderr_excerpt": "workbuddy-pdf: CLI not found; looked for $WORKBUDDY_PDF, bin/windows-x86_64/workbuddy-pdf.exe, and PATH"},
+        {"method": "本地自写只读解析（zlib 解 FlateDecode + ToUnicode CMap）", "result": "success"}
+      ],
+      "extracted_text_path": "本题 logs/pdf_extract.txt",
+      "extracted_text_sha256": "59f296d779767109f74aa5ac0cf4d0527b508bfc88469f13aea03bbd271eb74b",
+      "extracted_pages": 11,
+      "limitations": [
+        "第 1 页为封面图像（无文本层），提取为空；封面版式证据以第 2 页页眉“版本：B.0”与修订记录末条“2026.3.13 B.0 换版”为准",
+        "PDF 内含 10 张图片（图1～图7 样例截图），本次未做 OCR，图片内文字未纳入判断",
+        "提取文本有少量行内空格丢失（如“Q/ZKHW-GL-511”与标题连写），不影响条款含义"
+      ]
+    }
+  ],
+  "template_absence_note": "本题无空白模板或填报样表需要填写；样例图仅为格式参考，不在交付要求内"
+}

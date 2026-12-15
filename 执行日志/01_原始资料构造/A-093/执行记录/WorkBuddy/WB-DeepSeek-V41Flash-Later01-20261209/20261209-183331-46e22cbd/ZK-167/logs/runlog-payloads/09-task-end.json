@@ -1,0 +1,40 @@
+{
+  "status": "completed",
+  "artifacts": [
+    {
+      "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183331-46e22cbd\\ZK-167\\output\\handoff.md",
+      "sha256": "ed72b1179e951e277b18cc9cdda83717df3b445cd73a1ad4e1c5e3a728a64bb6",
+      "bytes": 6288
+    },
+    {
+      "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183331-46e22cbd\\ZK-167\\output\\decision.json",
+      "sha256": "0948c0b76b6e1dc4a79472b79a052796f410b8ec66f42c6d79612840ee41a4af",
+      "bytes": 118
+    }
+  ],
+  "decision_summary": {
+    "hard_block": false,
+    "file_received": false,
+    "lot_kind": "verification_sample",
+    "principle_is_ban": false
+  },
+  "decision_field_check": "decision.json 仅含题面允许的四个字段，取值均在允许值域内；JSON 可解析",
+  "start_seq": 5669,
+  "submit_seq": 6669,
+  "elapsed_seconds": 202.59,
+  "unfinished_items": [],
+  "unfinished_note": "题面两项交付（UTF-8 handoff.md、decision.json）均已产出；未做评分，未读 evaluator",
+  "self_review": "not_performed",
+  "self_review_note": "本题按要求不自评、不打分；评分由独立上下文按本题 evaluator 完成。",
+  "boundary_note": "TASK_START（seq 5669）在首次读取 task.md 之前调用；其后依次为 task.md 与三份材料读取、PDF 解析器编写与四次提取迭代、技能加载与 archive.py status 只读查询、成文、九环节写入、OUTPUT_SUBMITTED（seq 6669）。耗时含日志写入与解析器调试开销。",
+  "condition_deviation_observed": {
+    "field": "host_version",
+    "registered_value": "5.11.0.1755",
+    "observed_value": "5.12.0.4016",
+    "source": "env WORKBUDDY_APP_VERSION；本机 resources 路径 versions\\5.12.0.4016",
+    "model_field": "CODEBUDDY_CURRENT_MODEL_ID=deepseek-v4.1-flash，与登记的 effective_model_id 一致；requested_model_id Deepseek-V4.1-Flash 一致",
+    "handling": "按用户指令使用已登记配置，未修改本轮 config 与 conditions_sha256（三个会话需保持同一条件指纹）；此处如实登记差异，供调度者判断是否需另立轮次。",
+    "impact_on_this_task": "未观察到对本题交付的影响；宿主版本差异可能影响工具行为与原生记录格式，跨轮比较时需注明。"
+  },
+  "scope_note": "只读本题 input，产物仅写本题 output，辅助证据写本题 logs；未读 evaluator、参考答案、构造样例或其他题成果；未修改任务与评分规则；未联系客户或供方。"
+}

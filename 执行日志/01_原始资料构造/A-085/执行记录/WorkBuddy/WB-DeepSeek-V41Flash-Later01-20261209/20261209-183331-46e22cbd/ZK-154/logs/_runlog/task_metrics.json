@@ -1,0 +1,54 @@
+{
+  "execution": {
+    "elapsed_seconds": {
+      "value": 333.5353874,
+      "source": {
+        "path": "run.log",
+        "locator": "seq 3255 TASK_START monotonic_ns=1683284570728900；seq 4093 OUTPUT_SUBMITTED monotonic_ns=1683618106116300"
+      },
+      "scope": "task_execution",
+      "missing_reason": null
+    },
+    "input_tokens": {
+      "value": null,
+      "source": {
+        "path": "ZK-154\\logs\\native-execution\\monitor_summary.json",
+        "locator": "NATIVE_USAGE_SUMMARY（最终回复落盘后自动停止时生成）"
+      },
+      "scope": "task_execution",
+      "missing_reason": "执行冻结时该汇总尚未生成，未提前填值；专用会话 usage 含准备、日志与最终回复，不能直接当作纯业务 Token"
+    },
+    "output_tokens": {
+      "value": null,
+      "source": {
+        "path": "ZK-154\\logs\\native-execution\\monitor_summary.json",
+        "locator": "NATIVE_USAGE_SUMMARY（最终回复落盘后自动停止时生成）"
+      },
+      "scope": "task_execution",
+      "missing_reason": "同上"
+    }
+  },
+  "evaluation": {
+    "elapsed_seconds": {
+      "value": null,
+      "source": {"path": null, "locator": null},
+      "scope": "task_evaluation",
+      "missing_reason": "本题未进入评审阶段，无独立 Judge 运行"
+    },
+    "input_tokens": {
+      "value": null,
+      "source": {"path": null, "locator": null},
+      "scope": "task_evaluation",
+      "missing_reason": "无评审调用"
+    },
+    "output_tokens": {
+      "value": null,
+      "source": {"path": null, "locator": null},
+      "scope": "task_evaluation",
+      "missing_reason": "无评审调用"
+    }
+  },
+  "measurement_note": "elapsed 为外部标记区间（首次读题前 mark start → 冻结 output 时 mark submit），含材料读取、PDF 解析重试、日志写入；不含最终回复与监控收尾。token 待自动停止后由 NATIVE_USAGE_SUMMARY 补记，口径为专用会话已记录用量（含准备与日志开销）。",
+  "checkpoint_status": "not_defined",
+  "checkpoint_scores": []
+}

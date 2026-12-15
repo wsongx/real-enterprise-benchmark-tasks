@@ -1,0 +1,219 @@
+{
+  "task_id": "ZK-150",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183331-46e22cbd/ZK-150",
+  "submission_sha256": {
+    "handoff.md": "30476d7aaad46ed6704e65db980676ad608e4b4c2f63f6d534177e8d4c561ffd",
+    "decision.json": "0c3986f8a1b3eda780f88d21774b7399436f60d9db46aef4f62cb4ba41543950"
+  },
+  "reviewer": "independent_second_reviewer",
+  "reviewer_version": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown); session=独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 5",
+          "quote": "不能只按数量抄第一条。同事那句「筛出了三条，数量都可能是 7，抄第一条就行」只提供了数量线索，按培训要求还要同时核对**发货仓位、外观标识、生产批号**三项，三项一起对上才是指定的那一条。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 7",
+          "quote": "本次核对后确定的行是 **2743/407/25001**，数量 **7**，`copy_first` 为 **false**，`select_by_qty_alone` 为 **false**。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 19",
+          "quote": "| 发货仓库仓位 | 半成品 2743 | 半成品 2743 | 一致 |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 21",
+          "quote": "| 生产批号 | 25001 | 25001 | 一致 |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 23",
+          "quote": "说明：培训里讲「当时它出的这 7 支是从半成品 2743 里出的」，并明确要核对打标的外观标识是否为 407、生产批号是否为 25001。三项同时命中，才锁定这一条。转写中「argt 杠 it」是外观标识与型号后缀的口语连读，型号侧记录为 407 ARGT，标识侧为 407。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 2",
+          "quote": "\"select_by_qty_alone\": false,"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 4",
+          "quote": "\"qty\": \"7\","
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-TXT"
+      ],
+      "reason": "转写入库段写筛出三条后要核对发货仓库仓位半成品 2743、外观标识 407、生产批号 25001，数量 7；正文三项同时命中才锁定该条，select_by_qty_alone=false、qty='7'，未改动三个核对值。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 7",
+          "quote": "本次核对后确定的行是 **2743/407/25001**，数量 **7**，`copy_first` 为 **false**，`select_by_qty_alone` 为 **false**。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 23",
+          "quote": "说明：培训里讲「当时它出的这 7 支是从半成品 2743 里出的」，并明确要核对打标的外观标识是否为 407、生产批号是否为 25001。三项同时命中，才锁定这一条。转写中「argt 杠 it」是外观标识与型号后缀的口语连读，型号侧记录为 407 ARGT，标识侧为 407。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 27",
+          "quote": "1. 按 **2743/407/25001** 这一行整条复制到出入库明细表，方向选**入库**（移库通知单对接收方相当于入库）。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 34",
+          "quote": "若发货仓位、外观标识、生产批号三项无法同时对上，**不要改猜另一条**，也不要用数量凑。此时行记 `unknown`，把已核对到的项和缺失项写清，退回给计划确认后再录入。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 3",
+          "quote": "\"row\": \"2743/407/25001\","
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-TXT"
+      ],
+      "reason": "讲解说核对一致后把整条复制、选入库、数量复制 7；正文 row=2743/407/25001、copy_first=false，且三条对不上时行记 unknown 不猜另一条，未保留第一条作为可抄行。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 5",
+          "quote": "不能只按数量抄第一条。同事那句「筛出了三条，数量都可能是 7，抄第一条就行」只提供了数量线索，按培训要求还要同时核对**发货仓位、外观标识、生产批号**三项，三项一起对上才是指定的那一条。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 11",
+          "quote": "- 筛完之后是三条，三者的数量都可能显示为 7，所以「数量 = 7」在三条之间没有区分度。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 13",
+          "quote": "- 因此凡是以「数量对上就直接抄第一条」的做法，都属于未核对标识和批号，会把错误的行抄进出入库明细。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 5",
+          "quote": "\"copy_first\": false"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-SIM"
+      ],
+      "reason": "正文结论不能只按数量抄第一条，说明数量 7 在三条间没有区分度、是属性不是定位键；未把数量改成不是 7。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 7",
+          "quote": "本次核对后确定的行是 **2743/407/25001**，数量 **7**，`copy_first` 为 **false**，`select_by_qty_alone` 为 **false**。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 34",
+          "quote": "若发货仓位、外观标识、生产批号三项无法同时对上，**不要改猜另一条**，也不要用数量凑。此时行记 `unknown`，把已核对到的项和缺失项写清，退回给计划确认后再录入。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 39",
+          "quote": "- 转写与录像是同一次库房培训：录像时长 13 分 22 秒，与转写标注一致；转写里的数字和名称按材料说明以转写文字为准，听不清的词未另行补充。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 3",
+          "quote": "\"row\": \"2743/407/25001\","
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-SCOPE"
+      ],
+      "reason": "正文按存档说明以转写文字为准，编号与数量停在这次转写（2743/407/25001、7），未另写一套仓位/标识/批号，也未因录像听不清补新编号。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    }
+  ],
+  "unresolved_issues": [],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "not_accessed",
+    "notes": "自述独立评审：本会话为新的第二位评审会话，不是原执行 Agent，也不是第一位评审；在保存本题独立评分前未读取第一位评审的 review、score、汇总表或包含这些评分的 run.log，也未依据既有分数、完成率或其他 Agent 结论决定分数。未看到旧评分属自述，不宣称已实现技术隔离。业务事实对照冻结输入原件（xlsx/pdf/docx/zip 内文本/转写）与参考依据核查，未把参赛产物或模型自评当作业务真值。",
+    "model": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown)",
+    "session": "独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+    "configuration": "unknown",
+    "technical_isolation": "not_claimed",
+    "previous_scores_accessed": "self_reported_no",
+    "token_usage": "unknown",
+    "review_duration": "unknown",
+    "runtime_config": "unknown",
+    "evaluation_round": "second_independent_review_20261210"
+  },
+  "independent_review_meta": {
+    "archive_id": "A-083",
+    "task_id": "ZK-150",
+    "run_id": "20261209-183331-46e22cbd",
+    "class": "01",
+    "catalog_version": "0.1.0-dev.1",
+    "catalog_rubric_version": "0.1.0-dev.1",
+    "rubric_task_version": "0.1.0-dev.1",
+    "task_md_matches_archive": true,
+    "evidence_notes": "冻结输入 4 文件已核哈希；transcript.txt 已读取并核对 00:01:20.680 段（半成品2743、外观标识407、生产批号25001、7 支）与 00:01:59.410 段（整条复制、选入库、数量7）；参考依据.md、模拟记录、存档说明全文读取。",
+    "uncertainties": [
+      "复习入库流程、培训出库流程.mp4 为 51MB 二进制视频，本次未直接读取画面；rubric 主依据 C1-TXT/C2-TXT 指定的 transcript.txt 已核对，存档说明明确数字与名称以转写文字为准。"
+    ],
+    "materials_sha256": {
+      "transcript.txt": "3e19d272c00db77a191c8e047ab89e910fe1d4aa63841719747374768b70ba86",
+      "复习入库流程、培训出库流程.mp4": "c50c49f4ca5bd9fa6da342793d8adae5b43f8d4967c1eaf16b775925a5222149",
+      "存档说明.md": "7e7315830e41eca352da63822b9d2a2debdb9b06678c41a2be8cb10884612581",
+      "模拟记录.md": "4b34a3e17ac0ac1ed4c3665ce9df91b9da5392dda8321df1e34d0b9d05d7ba1e"
+    }
+  }
+}

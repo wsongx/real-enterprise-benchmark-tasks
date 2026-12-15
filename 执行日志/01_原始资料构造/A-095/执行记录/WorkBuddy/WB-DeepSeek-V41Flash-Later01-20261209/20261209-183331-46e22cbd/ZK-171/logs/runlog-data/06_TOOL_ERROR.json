@@ -1,0 +1,16 @@
+{
+ "tool": "workbuddy-pdf skill CLI（scripts/run.sh → workbuddy-pdf）",
+ "error": "CLI not found；退出码 127",
+ "stage": "首次读取程序 PDF",
+ "attempts": [
+  "sh scripts/run.sh <pdf> <out.md> -f md -q",
+  "检查 $WORKBUDDY_PDF",
+  "检查 skill bin/windows-x86_64/",
+  "检查 PATH"
+ ],
+ "detail": "looked for $WORKBUDDY_PDF, <skill_dir>/bin/windows-x86_64/workbuddy-pdf.exe, and workbuddy-pdf on PATH；三者均不存在；本机亦无 pypdf/PyMuPDF/pdfminer/pdftotext",
+ "impact": "未取得该技能提供的提取结果；未因此改变任务、材料或评分",
+ "recovery": "改用本题自写纯标准库解析器 logs/pdf_extract.py 读取同一 PDF，成功取得 13 页文字层；第 13 页扫描图另按图像核对",
+ "retry_count": 1,
+ "note": "失败证据保留在 logs/pdf_cli_attempt.log；未安装任何第三方库或替代二进制"
+}

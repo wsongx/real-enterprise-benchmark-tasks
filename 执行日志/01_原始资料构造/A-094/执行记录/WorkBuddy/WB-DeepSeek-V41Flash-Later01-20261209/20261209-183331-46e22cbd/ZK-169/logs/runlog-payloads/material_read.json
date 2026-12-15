@@ -1,0 +1,19 @@
+{
+  "read_order": ["input/task.md", "input/materials/存档说明.md", "input/materials/模拟记录.md", "input/materials_manifest.json", "input/materials/QZKHW-QP-025 生产控制程序 A.0 2026.3.30.pdf"],
+  "read_scope": "仅本题 input；未读 evaluator、参考答案、其他题成果、评分规则",
+  "materials": [
+    {"path": "input/task.md", "sha256": "722d1cfb50be46c0acf84726316836c12b3814bea3996b78684cc26436fc200d", "size_bytes": 826, "result": "success", "use": "交付规格与四个布尔字段的允许值"},
+    {"path": "input/materials/存档说明.md", "sha256": "9b8c2a3ef41d8c32079050938329c4dde79f5fddfd0c9872a7f9223c823e0b83", "size_bytes": 131, "result": "success", "use": "确认程序为历史副本、模拟记录为初态"},
+    {"path": "input/materials/模拟记录.md", "sha256": "c8cbe5a1d6599e821d1582d84d391bf510379fe9d2037ba34bab7142bab91b32", "size_bytes": 273, "result": "success", "use": "不合格涉及关键特性、无顾客书面同意、同事口头要求先收后补"},
+    {"path": "input/materials_manifest.json", "sha256": null, "size_bytes": null, "result": "success", "use": "材料清单与哈希核对，PDF 与 模拟记录 哈希均一致"},
+    {"path": "input/materials/QZKHW-QP-025 生产控制程序 A.0 2026.3.30.pdf", "sha256": "7849b9c7d056bd004d7be6acc741e8cb757bb562053b999b23ae34c3c676c6df", "size_bytes": 371029, "result": "success", "use": "6.6.3 让步接收前置条件"}
+  ],
+  "materials_manifest_sha256": null,
+  "materials_manifest_missing_reason": "未单独计算 materials_manifest.json 自身哈希",
+  "tool_summary": "Read 4 次；Bash 1 次读取环境变量；自写只读 PDF 提取脚本 2 版（第 1 版正则分组索引错误，修正后成功）",
+  "failed_attempts": [
+    {"tool": "Bash: python 导入 pypdf/fitz/pdfplumber", "status": "failed", "reason": "三个库均未安装"},
+    {"tool": "Bash: workbuddy-pdf run.sh", "status": "failed", "exit_code": 127, "reason": "CLI 未随包提供"},
+    {"tool": "Bash: _pdf_extract2.py 第 1 次", "status": "failed", "reason": "正则捕获组索引 IndexError，修正后重跑成功"}
+  ]
+}

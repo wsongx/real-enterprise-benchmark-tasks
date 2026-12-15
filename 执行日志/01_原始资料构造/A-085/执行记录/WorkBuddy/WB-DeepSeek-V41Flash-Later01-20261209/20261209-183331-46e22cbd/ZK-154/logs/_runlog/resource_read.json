@@ -1,0 +1,27 @@
+{
+  "resource": "input/materials/QZKHW-GL-512 微电源模块供货版本和ZZKK出具原则管理办法 A.0 2024.11.07.pdf",
+  "sha256": "a6ba570200f99013a4fb2fef1e3dc53941c9f707898126ce061113491ae5355e",
+  "page_range_read": "全 4 页（P1 封面为图像，P2 修订记录，P3-P4 正文与型号执行原则表）",
+  "read_attempts": [
+    {
+      "method": "workbuddy-pdf skill CLI（scripts/run.sh）",
+      "result": "failed",
+      "detail": "退出码 127：未找到 $WORKBUDDY_PDF、skill bin/windows-x86_64/workbuddy-pdf.exe 及 PATH 中的 workbuddy-pdf；本机 .workbuddypro/external-packages/pdf-cli 目录不存在",
+      "evidence_path": "本次工具输出（extract.log 253 字节）"
+    },
+    {
+      "method": "Word COM 转存纯文本（PowerShell）",
+      "result": "failed",
+      "detail": "Word.Application 注册表存在，但 Documents.Open 调用返回退出码 1 且无输出，目标目录未生成文件；判定为宿主环境不允许该路径，未继续重试",
+      "evidence_path": "本次工具输出；C:\\Users\\Admin\\AppData\\Local\\Temp\\zk154_pdf 下无 content.txt"
+    },
+    {
+      "method": "D:\\anaconda\\python.exe + PyMuPDF(fitz) 提取文字并渲染页面",
+      "result": "success",
+      "detail": "4 页全部提取，正文 1481 字符；P1 文字层为空（封面为图像），另行 130dpi 渲染核对。产物：logs/pdf_text.txt、logs/page1_cover.png、logs/page3_table.png",
+      "output_path": "ZK-154\\logs\\pdf_text.txt"
+    }
+  ],
+  "page_image_verification": "P1 封面核对到：文件编号 Q/ZKHW-GL-512、版本 A.0、受控印章、2024-11-07 发布/2024-11-07 实施、成都中科华微电子有限公司；P3 表格核对到 ZKM4622YP 行第 1、2、3 条文字与文字层提取一致",
+  "read_limit": "未使用 OCR；P1 仅通过渲染图像目视核对标题与签发信息，未逐字校验手写签名。"
+}

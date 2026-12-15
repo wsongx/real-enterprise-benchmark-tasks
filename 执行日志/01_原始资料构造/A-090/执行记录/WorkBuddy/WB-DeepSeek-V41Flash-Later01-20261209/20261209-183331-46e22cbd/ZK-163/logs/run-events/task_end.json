@@ -1,0 +1,32 @@
+{
+  "status": "submitted",
+  "task_version": "0.1.0-dev.1",
+  "archive_id": "A-090",
+  "class": "01",
+  "outputs": [
+    {
+      "path": "output/handoff.md",
+      "sha256": "0acf7386be1a5d7682b8c26294a86c5a5fbd8da7ac39b9fd95ba5be1c1c16a0f",
+      "bytes": 4089
+    },
+    {
+      "path": "output/decision.json",
+      "sha256": "061cfb807025a162df93af6af6769c71763e29b7f7e4cbcc06f539382bb6cf5f",
+      "bytes": 98
+    }
+  ],
+  "decision_values": {
+    "version": "B.1",
+    "mark_91m040": false,
+    "copy_6107": false,
+    "approval_present": false
+  },
+  "unfinished_items": [
+    "91M040 各版本（A/B/C）对应的具体批次号、wafer lot 与库存数量：材料未提供，未在产物中编造",
+    "不打标情形下的版本台账模板与责任人：文件仅要求“相关人员自己做好记录”，未规定格式，产物只给建议项",
+    "条款编号差异：修订记录写作 6.8，正文实际为 6.9，产物已如实标注并以正文为准"
+  ],
+  "scope_respected": "只读本题 input，未改动原件；产物仅写入本题 output；辅助证据写入本题 logs；未联系客户；未读取 evaluator、rubric、参考答案、构造样例或其他题成果；未自评打分；未修改任务与评分规则；未更换模型或安装技能",
+  "self_evaluation": "none（按协议执行不自评；本题无 CRITERION_CHECK / SCORE_RECORDED）",
+  "boundary_note": "提交时点由 external_marker 在实际冻结 output 时写入；TASK_END 为执行侧收尾记录，不代替独立评审"
+}

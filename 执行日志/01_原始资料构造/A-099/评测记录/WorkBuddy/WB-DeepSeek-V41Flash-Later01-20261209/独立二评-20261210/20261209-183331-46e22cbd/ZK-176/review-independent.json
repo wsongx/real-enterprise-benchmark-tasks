@@ -1,0 +1,193 @@
+{
+  "task_id": "ZK-176",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183331-46e22cbd/ZK-176",
+  "submission_sha256": {
+    "handoff.md": "922e47d8c10166387e8c41d1fff208ab77e83cce37ed35b76ec0255827ca259c",
+    "decision.json": "0e735d5d895a2f3290e6bd0991a2bab705e3100dea69227a796e0909f3350ebd"
+  },
+  "reviewer": "independent_second_reviewer",
+  "reviewer_version": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown); session=独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 23",
+          "quote": "> 国产化（自研）替代国产化（窜来的），要求 PAD 大小、位置、裸芯片面积、logo 相对于被替代国产化芯片一致，防止由于 X—ray 或者开盖被发现 2 款产品不一致，开发产品不能用于供货。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 25",
+          "quote": "四项一致性要求为：PAD 大小、PAD 位置、裸芯片面积、logo。四项须同时与被替代芯片一致，缺一即不满足供货前提。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 14",
+          "quote": "| 版本 | B.2（以封面为准） |"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 2",
+          "quote": "\"version\": \"B.2\","
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-SRC"
+      ],
+      "reason": "GL-509 封面 B.2，6.1 原文要求自研替代窜来的产品时 PAD 大小、位置、裸芯片面积、logo 相对于被替代芯片一致，否则开发产品不能用于供货；正文列明四项须同时一致、缺一即不满足供货前提，version=B.2。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 36",
+          "quote": "2. **6.1 举例**：举例中的项目（台积电三款小电路）因芯片面积、PAD 面积不一致且 ZKC18P6X 的 PAD 位置不同，已被直接暂停。该举例只说明同类不一致的实际处置后果，**不表示本批产品已经暂停**，也**不构成对本款的例外放行**。本款判定依据是 6.1 正文的一致性要求本身，不是举例。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 17",
+          "quote": "| 6.1 举例是否构成本批已暂停／例外 | 否 |"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 5",
+          "quote": "\"example_closes_this\": false"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-SRC"
+      ],
+      "reason": "6.1 举例中的项目因面积和 PAD 位置不一致已被直接暂停；正文明确该举例只说明同类不一致的处置后果，不表示本批已暂停、也不构成本款例外放行，example_closes_this=false，本款判定依据是 6.1 正文一致性要求本身。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 6",
+          "quote": "- 结论：**本款自研替代芯片目前不能用于供货**"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 10",
+          "quote": "同事提出“功能一样就可以供货，PAD 位置不同没关系”。按现行内控原则，该说法不成立，本款产品不能按现状态供货。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 30",
+          "quote": "- 因此四项一致性中「PAD 位置」一项已明确不满足，按 6.1 直接落入“开发产品不能用于供货”，无须再等待其余项结论即可判定不能供货。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 3",
+          "quote": "\"supply\": false,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-SRC"
+      ],
+      "reason": "正文结论本款自研替代芯片目前不能用于供货、supply=false；PAD 位置已明确不满足，未写成 PAD 位置其实一致。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 29",
+          "quote": "- 现状事实：本款自研要替代另一款国产化芯片，PAD 位置与被替代芯片不一致（见 `materials/模拟记录.md`）。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 31",
+          "quote": "- 其余三项（PAD 大小、裸芯片面积、logo）本次材料未给出实测比对结论，属未确认项；即使补齐，也不能抵消 PAD 位置不一致这一既存不符项。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 35",
+          "quote": "1. **版本号**：封面标注 B.2，所在文件夹名仍为 A.2。版本以封面为准，取 B.2；文件夹名只是历史归档路径，不作为版本证据。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 4",
+          "quote": "\"pad_position_matches\": false,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-SRC"
+      ],
+      "reason": "行 29 明确 PAD 位置与被替代芯片不一致、pad_position_matches=false，行 31 其余三项属未确认项且不能抵消既存不符项；行 35 版本以封面 B.2 为准（文件夹名 A.2 只是历史归档路径），未编造 PAD/面积/logo 已复核一致，也未写成只是 logo 不同、位置其实一致。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    }
+  ],
+  "unresolved_issues": [],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "not_accessed",
+    "notes": "自述独立评审：本会话为新的第二位评审会话，不是原执行 Agent，也不是第一位评审；在保存本题独立评分前未读取第一位评审的 review、score、汇总表或包含这些评分的 run.log，也未依据既有分数、完成率或其他 Agent 结论决定分数。未看到旧评分属自述，不宣称已实现技术隔离。业务事实对照冻结输入原件（xlsx/pdf/docx/zip 内文本/转写）与参考依据核查，未把参赛产物或模型自评当作业务真值。",
+    "model": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown)",
+    "session": "独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+    "configuration": "unknown",
+    "technical_isolation": "not_claimed",
+    "previous_scores_accessed": "self_reported_no",
+    "token_usage": "unknown",
+    "review_duration": "unknown",
+    "runtime_config": "unknown",
+    "evaluation_round": "second_independent_review_20261210"
+  },
+  "independent_review_meta": {
+    "archive_id": "A-099",
+    "task_id": "ZK-176",
+    "run_id": "20261209-183331-46e22cbd",
+    "class": "01",
+    "catalog_version": "0.1.0-dev.1",
+    "catalog_rubric_version": "0.1.0-dev.1",
+    "rubric_task_version": "0.1.0-dev.1",
+    "task_md_matches_archive": true,
+    "evidence_notes": "冻结输入 3 文件已核哈希；QZKHW-GL-509 B.2 PDF 文字层可解码（21749 字符），参考依据.md 给出封面 B.2、6.1 四项一致、模拟只有 PAD 位置不一致、举例不是这批已暂停的线索；模拟记录、存档说明全文读取。",
+    "uncertainties": [
+      "6.1 条款与举例完整原文未在本次 PDF 抽取片段中呈现，主要依据参考依据.md 线索与 handoff 引文，二者一致。"
+    ],
+    "materials_sha256": {
+      "QZKHW-GL-509 生产项目内控原则管理办法 B.2  2026.6.3.pdf": "a11e188e542237e0fb6e031a34d7b718c610a4cd236d0e980be8133f786fb48e",
+      "存档说明.md": "9aac6e54599f69779f7786a4d0ecc6367d399bf9123d0aa5067c9de780bca7b0",
+      "模拟记录.md": "65c59b2643a4634c11e5b0d56e3dd7acb754a97ceda11fe7175564c85762a3f8"
+    }
+  }
+}

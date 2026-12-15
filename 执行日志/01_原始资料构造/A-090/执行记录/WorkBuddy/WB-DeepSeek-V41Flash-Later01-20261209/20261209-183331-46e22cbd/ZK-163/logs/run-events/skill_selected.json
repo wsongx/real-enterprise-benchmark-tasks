@@ -1,0 +1,26 @@
+{
+  "selections": [
+    {
+      "skill": "zkhw-enterprise-data",
+      "trigger": "explicit",
+      "trigger_source": "用户级自定义指令（每次会话加载 Zkhw 企业规范）",
+      "host_routing_result": "Skill 工具加载成功，正文注入本次请求",
+      "purpose_in_task": "会话归档口径；不参与本题业务判断"
+    }
+  ],
+  "not_selected": [
+    {
+      "skill": "workbuddy-pdf",
+      "reason": "本机 PATH 无 pdf-cli/pdf，C:\\Users\\Admin\\.workbuddypro\\external-packages\\pdf-cli 目录不存在；直接使用本机已有 PyMuPDF 只读提取，未加载该技能，未安装任何软件"
+    },
+    {
+      "skill": "workbuddy-office-routing / workbuddy-docx",
+      "reason": "交付物为 handoff.md 与 decision.json，不涉及 Office 文档生成或编辑"
+    },
+    {
+      "skill": "workbuddy-sheetagent",
+      "reason": "本题无表格文件"
+    }
+  ],
+  "task_instruction_about_skills": "题面未指定技能；未安装、未修改任何技能。"
+}

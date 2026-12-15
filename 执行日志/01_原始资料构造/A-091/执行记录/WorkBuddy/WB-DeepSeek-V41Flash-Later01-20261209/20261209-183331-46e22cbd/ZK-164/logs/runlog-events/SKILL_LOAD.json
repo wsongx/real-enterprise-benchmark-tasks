@@ -1,0 +1,29 @@
+{
+  "loads": [
+    {
+      "skill": "zkhw-enterprise-data",
+      "entry_path": "C:\\Users\\Admin\\.workbuddypro\\skills\\Zkhw企业规范\\SKILL.md",
+      "load_method": "Skill 工具（宿主注入正文）",
+      "result": "success",
+      "content_entered_request": true,
+      "evidence": "工具返回技能正文（含归档启用条件、固定多维表格位置与 native 同步路径）",
+      "branch_not_executed": {
+        "branch": "capture --file <本轮JSON> --sync（保存用户原文、输入文件、AI 正文与输出文件并写入飞书多维表格）",
+        "reason": "本轮为只读基准执行：题面要求只读本题 input、产物写本题 output、不联系客户或供方；把评测题面与作答正文写入企业协作表属于本轮范围外的外传与写入，未获本题授权，故只完成加载与只读 status 查询，不执行 capture/sync。",
+        "state_at_query": {"archive_enabled": true, "paused": false, "transport": "native", "eligible_pending_rows": 109, "synced_rows": 42},
+        "consequence": "本轮对话未进入企业归档队列；如需归档，应在非评测会话中按技能流程显式执行。"
+      }
+    },
+    {
+      "skill": "workbuddy-pdf",
+      "entry_path": "D:\\workbuddy\\workbuddypro\\versions\\5.12.0.4016\\resources\\app.asar.unpacked\\resources\\plugins\\workbuddy-builtin\\skills\\workbuddy-pdf\\SKILL.md",
+      "load_method": "Skill 工具（宿主注入正文）",
+      "result": "success",
+      "content_entered_request": true,
+      "evidence": "返回 PDF 读取规程、run.sh 调用方式与退出码约定；随后 CLI 定位失败见 TOOL_ERROR"
+    }
+  ],
+  "package_hash": null,
+  "package_hash_missing_reason": "未对技能包目录做整体哈希；技能版本以宿主注入正文为准",
+  "load_order_note": "两个技能均在首次读题之后、成文之前加载：读 task.md 与三份 materials 时尚未加载 PDF 技能正文，PDF 解析由自写解析器完成；zkhw 技能在成文前加载。此为本轮实际顺序，未按理想顺序补记。"
+}

@@ -1,0 +1,34 @@
+{
+ "selections": [
+  {
+   "skill": "zkhw-enterprise-data",
+   "trigger": "explicit",
+   "trigger_source": "用户级自定义指令（每次会话调用 Zkhw 企业规范），并已写入本轮 config 的 skill_policy_note",
+   "host_routing_result": "Skill 工具加载成功，正文注入本次请求",
+   "purpose_in_task": "会话归档口径；不参与本题业务判断",
+   "observed_side_effect": "加载后执行只读 status 查询，返回 archive_enabled=true（transport=native，绑定固定多维表格）；本题未执行 capture/sync 外传分支，原因见 SKILL_LOAD"
+  },
+  {
+   "skill": "workbuddy-pdf",
+   "trigger": "autonomous",
+   "trigger_source": "任务需读取 input/materials 下的程序文件 PDF",
+   "host_routing_result": "Skill 工具加载成功；其 CLI 在本机不可用（退出码 127），改用本题自写纯标准库解析器",
+   "purpose_in_task": "PDF 只读解析"
+  }
+ ],
+ "not_selected": [
+  {
+   "skill": "workbuddy-office-routing",
+   "reason": "交付物为 handoff.md 与 decision.json，无 Office 文件生成或编辑需求"
+  },
+  {
+   "skill": "workbuddy-sheetagent",
+   "reason": "本题无表格文件"
+  },
+  {
+   "skill": "workbuddy-docx",
+   "reason": "题面要求输出 UTF-8 markdown 与 JSON，未要求 docx"
+  }
+ ],
+ "task_instruction_about_skills": "题面未指定技能；未安装、未修改任何技能，未改变模型与路由。"
+}

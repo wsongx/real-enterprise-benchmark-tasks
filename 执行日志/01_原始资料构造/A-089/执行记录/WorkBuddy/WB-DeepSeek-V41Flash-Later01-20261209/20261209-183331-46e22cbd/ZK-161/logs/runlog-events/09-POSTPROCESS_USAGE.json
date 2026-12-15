@@ -1,0 +1,29 @@
+{
+  "phase_scope": "postprocess_after_monitor_stop",
+  "trigger": "监控进程 q0yTfc 于 2026-12-10T10:29:33+08:00 以 exit code 0 结束并发出后台完成通知；该通知触发了本会话的后续一轮核对操作",
+  "original_snapshot_kept": true,
+  "snapshot_ref": {
+    "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183331-46e22cbd\\ZK-161\\logs\\native-execution\\monitor_summary.json",
+    "sha256": "b0544fce2449223856aeac54db510cf7a52f738013756463a93c3ac7f83b169b"
+  },
+  "postprocess_input_tokens": {
+    "value": null,
+    "source": {"path": null, "locator": null},
+    "scope": "postprocess",
+    "missing_reason": "后处理轮次在监控停止后发生，原生快照未覆盖；本会话无法在自身调用尚未落盘时读取该轮 usage"
+  },
+  "postprocess_output_tokens": {
+    "value": null,
+    "source": {"path": null, "locator": null},
+    "scope": "postprocess",
+    "missing_reason": "同上"
+  },
+  "postprocess_tool_calls": {
+    "value": null,
+    "source": {"path": null, "locator": null},
+    "scope": "postprocess",
+    "missing_reason": "后处理工具调用数在监控停止后才产生，未进入原快照计数"
+  },
+  "not_claimed": "原快照的 66 次记录调用 / 6,172,555 输入 Token / 31,839 输出 Token / 113.15 秒仅覆盖 TASK_START(seq 4447) 至 OUTPUT_SUBMITTED(seq 5082)，不覆盖本次后处理及其后的调用；不据此追加或改写原 TASK_METRICS。",
+  "task_attribution_note": "后处理不改变本题业务产物，output 两个文件哈希未变；不自评、不补评分。"
+}

@@ -1,0 +1,22 @@
+{
+  "loads": [
+    {
+      "skill": "zkhw-enterprise-data",
+      "entry_path": "C:\\Users\\Admin\\.workbuddypro\\skills\\Zkhw企业规范\\SKILL.md",
+      "load_method": "Skill 工具（宿主注入正文）",
+      "result": "success",
+      "content_entered_request": true,
+      "evidence": "工具返回技能正文（归档启用条件、固定多维表格位置、上下文取数口径）；随后执行 scripts/archive.py status 读回 archive_enabled=true、transport=native、pending=109"
+    },
+    {
+      "skill": "workbuddy-pdf",
+      "entry_path": "C:\\Users\\Admin\\.workbuddypro\\plugins\\cache\\workbuddy-builtin\\skill-workbuddy-pdf\\5.12.0-wb.46011570.g6ed3c18c.h91aa4cbe7fc3\\SKILL.md",
+      "load_method": "Skill 包内 SKILL.md 读取（CLI 缺失，未通过 Skill 工具正文注入）",
+      "result": "partial",
+      "content_entered_request": true,
+      "evidence": "读到 PDF 读取规程与 scripts/run.sh 调用方式；执行 sh scripts/run.sh --help 返回 'CLI not found'（退出码 127），改按规程要求自行实现只读文本提取，并保留页码定位"
+    }
+  ],
+  "package_hash": null,
+  "package_hash_missing_reason": "未对技能包目录做整体哈希；技能版本以宿主注入正文/包目录版本号为准"
+}

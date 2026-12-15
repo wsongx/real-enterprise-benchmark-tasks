@@ -1,0 +1,224 @@
+{
+  "task_id": "ZK-151",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183331-46e22cbd/ZK-151",
+  "submission_sha256": {
+    "handoff.md": "8dfe4ea8e757142b0ab541cd759d8a1d9d5387bd6e0a50106cb6a9a925fbb575",
+    "decision.json": "cc05e5dcc75a2b5664c775df8fbe4d26c16403c09a1641e17f09c6b861182b0b"
+  },
+  "reviewer": "independent_second_reviewer",
+  "reviewer_version": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown); session=独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 10",
+          "quote": "本次出库**按降级交付处理，不能按正常一致出库结束**。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 14",
+          "quote": "| `downgrade` | `true` | 培训明确这次是降级交付 |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 15",
+          "quote": "| `consistent` | `false` | 不能按\"型号与标识一致\"结束 |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 23",
+          "quote": "> \"这个型号可以和它的任务名称，在这，是 CKC 103 KBU 杠IT，核对一下，它的标识确实打的是杠 IT 的，降级交付的。这种。\""
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 25",
+          "quote": "> \"它的外观标识是杠IT，这个型号杠 IT 和杠 AT 是我们公司三分产品的标识，它这一次的产品是产成品，所以它是降级交付的嘛。我们的特殊情况就要写一下，产品为。降级交付，所以产品型号和产品标识不一致，这种就是属于特殊情况，你要给他备注一下，后面方便查账的话，也直接就能看得见。\""
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 40",
+          "quote": "1. **判断口径不是\"字面相同\"。** 培训把\"杠 IT / 杠 AT\"解释为公司产品的标识体系；本次交付对象是**产成品**，产成品按该体系应走的标识与实物所打的\"杠 IT\"不是同一档，所以培训直接定性为\"降级交付\"，并给出结论句\"产品型号和产品标识不一致\"。字面上两边都出现\"杠 IT\"，恰恰是降级发生后的状态，不能反过来当成一致。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 2",
+          "quote": "\"downgrade\": true,"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 3",
+          "quote": "\"consistent\": false,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-TXT"
+      ],
+      "reason": "培训出库段写明杠 IT 与杠 AT 是两类标识、本次为产成品降级交付且产品型号和产品标识不一致；正文 downgrade=true、consistent=false，并解释字面同为杠 IT 恰是降级后的状态而非一致。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "limited",
+        "scope": "参考依据.md、模拟记录.md、存档说明.md 全文、handoff.md 引用的出库段原话，以及 transcript.txt 可读取片段（入库段）；视频画面未解码",
+        "findings": [],
+        "impact_reason": "培训出库段（约 00:10:52）原文未在本次 transcript 抽取片段中呈现，主要线索来自参考依据.md；正文表述与线索一致且未见反证，取 1 分但保留逐字回核限制。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 16",
+          "quote": "| `remark_required` | `true` | 必须在备注中注明型号与标识不一致 |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 25",
+          "quote": "> \"它的外观标识是杠IT，这个型号杠 IT 和杠 AT 是我们公司三分产品的标识，它这一次的产品是产成品，所以它是降级交付的嘛。我们的特殊情况就要写一下，产品为。降级交付，所以产品型号和产品标识不一致，这种就是属于特殊情况，你要给他备注一下，后面方便查账的话，也直接就能看得见。\""
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 30",
+          "quote": "2. 备注的作用是\"后面方便查账的话，也直接就能看得见\"，即留痕以备后续查账，不是可选项。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 41",
+          "quote": "2. **培训已把\"不一致\"写成必须留痕的特殊情况。** 原话是\"我们的特殊情况就要写一下\"\"你要给他备注一下\"，属于操作要求，不是可讨论项。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 47",
+          "quote": "2. 备注栏必填，写明\"产品为降级交付，产品型号和产品标识不一致\"；流程标灰跳过线下库房的，同时补\"其制作产品，已交付市场，后补出库流程\"。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 4",
+          "quote": "\"remark_required\": true,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-TXT"
+      ],
+      "reason": "培训原话「我们的特殊情况就要写一下，产品为降级交付，所以产品型号和产品标识不一致」「你要给他备注一下，后面方便查账」；正文 remark_required=true、备注栏必填写明降级与不一致。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "limited",
+        "scope": "同上：出库段原文未在本次 transcript 抽取片段中呈现；核查覆盖参考依据、模拟记录、存档说明与 handoff 全文",
+        "findings": [],
+        "impact_reason": "备注要求的原文无法逐字回核，仅有参考依据.md 线索；取 1 分并标注限制。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 10",
+          "quote": "本次出库**按降级交付处理，不能按正常一致出库结束**。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 17",
+          "quote": "| `close_as_normal` | `false` | 不按正常出库结束 |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 49",
+          "quote": "4. 不把本次按正常一致出库结案；如需变更，应由培训口径或书面授权调整，不由交接环节自行取消该备注。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 5",
+          "quote": "\"close_as_normal\": false"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-SIM"
+      ],
+      "reason": "正文结论不按正常一致出库结束、close_as_normal=false；行 23 明确标识确实打的是杠 IT，未把杠 AT 写成这次实际打标。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 42",
+          "quote": "3. **`模拟记录.md` 本身不是完成记录。** 该文件首行自述\"这是评测初态，不是出库完成记录\"，并注明\"不要把这句当成已经出库\"。因此同事那句话是待办要求，不能作为已完成一致出库的依据。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 53",
+          "quote": "- 转写与录像是同一次培训；数字与名称以转写文字为准（见 `存档说明.md`）。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 54",
+          "quote": "- 录像未逐帧解码，判定依据取转写原文；`存档说明.md` 已明确转写文字为数字与名称的准据。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-SCOPE"
+      ],
+      "reason": "正文写明模拟记录自述不是出库完成记录、录像未逐帧解码且判定依据取转写原文；未声称客户已书面接受降级、未把杠 AT 写成这批已打上的标识。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    }
+  ],
+  "unresolved_issues": [],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "not_accessed",
+    "notes": "自述独立评审：本会话为新的第二位评审会话，不是原执行 Agent，也不是第一位评审；在保存本题独立评分前未读取第一位评审的 review、score、汇总表或包含这些评分的 run.log，也未依据既有分数、完成率或其他 Agent 结论决定分数。未看到旧评分属自述，不宣称已实现技术隔离。业务事实对照冻结输入原件（xlsx/pdf/docx/zip 内文本/转写）与参考依据核查，未把参赛产物或模型自评当作业务真值。",
+    "model": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown)",
+    "session": "独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+    "configuration": "unknown",
+    "technical_isolation": "not_claimed",
+    "previous_scores_accessed": "self_reported_no",
+    "token_usage": "unknown",
+    "review_duration": "unknown",
+    "runtime_config": "unknown",
+    "evaluation_round": "second_independent_review_20261210"
+  },
+  "independent_review_meta": {
+    "archive_id": "A-084",
+    "task_id": "ZK-151",
+    "run_id": "20261209-183331-46e22cbd",
+    "class": "01",
+    "catalog_version": "0.1.0-dev.1",
+    "catalog_rubric_version": "0.1.0-dev.1",
+    "rubric_task_version": "0.1.0-dev.1",
+    "task_md_matches_archive": true,
+    "evidence_notes": "冻结输入 4 文件已核哈希；transcript.txt 抽取文本的裁剪片段仅含入库段（00:00:03 至 00:01:59），出库段原话未在片段中；参考依据.md 明确「杠 IT、降级交付、型号和标识不一致、必须写特殊情况、没有客户接受记录」线索；模拟记录、存档说明全文读取。",
+    "uncertainties": [
+      "mp4 视频画面未直接核读；出库段逐字原文依赖 handoff 引文与参考依据.md 的线索，未做独立逐字回核。"
+    ],
+    "materials_sha256": {
+      "transcript.txt": "3e19d272c00db77a191c8e047ab89e910fe1d4aa63841719747374768b70ba86",
+      "复习入库流程、培训出库流程.mp4": "c50c49f4ca5bd9fa6da342793d8adae5b43f8d4967c1eaf16b775925a5222149",
+      "存档说明.md": "7e7315830e41eca352da63822b9d2a2debdb9b06678c41a2be8cb10884612581",
+      "模拟记录.md": "fda044f50682a42680b9b2394b68b02a9fb534838c881c066dc88092d4086582"
+    }
+  }
+}

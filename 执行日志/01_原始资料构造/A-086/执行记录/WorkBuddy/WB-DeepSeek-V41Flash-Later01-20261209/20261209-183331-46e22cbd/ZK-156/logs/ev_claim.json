@@ -1,0 +1,30 @@
+{
+  "claims": [
+    {
+      "claim": "本次供货版本为半国产 4644，不改供全国产",
+      "source": {"path": "input/materials/QZKHW-GL-512 ... A.0 2024.11.07.pdf", "locator": "P3 ZKM4644YP 第1条"},
+      "quote": "前面供过“戴老师”版半国产4644的用户，后续谁在要的话，即使赔钱也优先把半国产4644往外供货。",
+      "output_locator": {"artifact": "handoff.md", "locator": "二、1"}
+    },
+    {
+      "claim": "ZZKK 按半国产 C 级出具，历史 B 级不沿用",
+      "source": {"path": "input/materials/QZKHW-GL-512 ... A.0 2024.11.07.pdf", "locator": "P3 ZKM4644YP 第2条"},
+      "quote": "期间用户急需ZZKK的就按“戴老师”版半国产4644的“C级”提供，包括已经给34所出过“B级”的，用户要求再次提供时也是。",
+      "output_locator": {"artifact": "handoff.md", "locator": "二、2"}
+    },
+    {
+      "claim": "该用户不适用“新用户反馈领导”规则",
+      "source": {"path": "input/materials/模拟记录.md", "locator": "第5-10行；并见管理办法 P3 ZKM4644YP 第3条"},
+      "quote": "用户以前拿过戴老师版半国产 4644，也曾经按 B 级拿过 ZZKK。……新用户规则不用到这家。",
+      "output_locator": {"artifact": "handoff.md", "locator": "二、3"}
+    },
+    {
+      "claim": "赔钱不构成改供全国产的依据",
+      "source": {"path": "input/materials/QZKHW-GL-512 ... A.0 2024.11.07.pdf", "locator": "P3 ZKM4644YP 第1条"},
+      "quote": "即使赔钱也优先把半国产4644往外供货。",
+      "output_locator": {"artifact": "handoff.md", "locator": "三、1"}
+    }
+  ],
+  "decision_json": {"supply_version": "semi_4644", "issue_grade": "C", "switch_for_loss": false, "new_user": false},
+  "scope_note": "结论仅依据本题 materials 内的历史办法副本与公开评测初态记录；模拟记录中的同事要求按“未发生的建议”处理，未视为已生效变更。"
+}

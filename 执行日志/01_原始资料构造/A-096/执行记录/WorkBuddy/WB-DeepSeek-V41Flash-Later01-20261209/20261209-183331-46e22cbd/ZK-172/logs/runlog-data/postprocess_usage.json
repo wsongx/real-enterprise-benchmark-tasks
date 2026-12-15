@@ -1,0 +1,15 @@
+{
+  "phase_scope": "post_monitor_stop",
+  "trigger": "监控按 --stop-after-response 自动停止（auto_stop_evidence.source_line=176，submit_seq=6463）后，为核对汇总、做结构检查并提交最终报告产生了额外调用",
+  "calls_after_stop_observed": [
+    "读取后台任务最终输出（monitor_status/usage 摘要）",
+    "读取 ZK-172\\logs\\native-execution\\monitor_summary.json 与 STOP.request",
+    "benchmark_runlog.py check（未指定本轮计划，按默认六题口径，结果不作本轮结论）",
+    "benchmark_run.py check --run-root（按本轮 50 题计划）",
+    "写入本 POSTPROCESS_USAGE 事件与最终报告"
+  ],
+  "input_tokens": null,
+  "output_tokens": null,
+  "missing_reason": "监控进程已退出，不再采集；这些调用不在 monitor_summary.json 快照内，已冻结快照也无法取得其逐调用 usage",
+  "note": "原快照不覆盖监控停止后的调用；后处理不并入 task_execution 指标，不覆盖原快照，也不据此修改 TASK_METRICS"
+}
