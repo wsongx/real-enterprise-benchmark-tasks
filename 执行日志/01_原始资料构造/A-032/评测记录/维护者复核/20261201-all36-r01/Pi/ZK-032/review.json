@@ -1,0 +1,282 @@
+{
+  "task_id": "ZK-032",
+  "rubric_version": "0.3.0-dev.2",
+  "submission_id": "20261130-163753-ff5bcad6",
+  "submission_sha256": {
+    "answer.md": "6e98304a2f26cf403709b903e678effb5e65764737aa5478866b6f64fd828ec7"
+  },
+  "reviewer": "Codex维护者原件复核",
+  "reviewer_version": "all36-maintainer-initial-20261201-r01",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L15",
+          "quote": "| A. 撤回修改 | 未走完的合同评审回到起草人改稿再提 | 客户改需求、评审未完 | 流程回到起草；历史痕迹是否保留未决 |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L69",
+          "quote": "- 实例：检验发现**标识文件和实物不符**，需退回**计划**核实后上传正确标识，再到检验；现状「还是要回退 7 个步骤」。  "
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L155",
+          "quote": "| V2 | 合同评审审批中，客户改需求 → 撤回更改 | 回到起草人；非终止 | 节点回到起草；状态非「已终止」 |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01",
+        "C1-E02",
+        "C1-E03",
+        "C1-E04",
+        "C1-E05",
+        "C1-E06"
+      ],
+      "reason": "合同变更撤回起草/取消终止与检验改标识回计划再返检验分开",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L74",
+          "quote": "- 刘旭潮陈述：建议合理；但「退回到指定节点办理完成后就到指定节点接收」**要在 SOP 中提前定义好跳过的路径，按具体业务场景定义**；**不能**直接给退回发起人放开该权限，「这口子太大了」。  "
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L78",
+          "quote": "  **注意**：这是对「SOP 预定义、不放开发起人权限」方向的同意，**不是**「定点直达已开发上线」的验收证明。材料无定点跳过成功样例。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L110",
+          "quote": "- 定点直达须 SOP 预定义跳过路径；不给发起人任意权限（刘旭潮）。  "
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01",
+        "C2-E02",
+        "C2-E03",
+        "C2-E04"
+      ],
+      "reason": "预定义跳过路径获方向同意，不是任意权限或暂停已成功",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L135",
+          "quote": "2. **检验标识不符**走「定点返工」配置项：在 SOP/流程配置中预登记允许的 `(发起节点, 目标节点, 回流节点)`，例如仅 `(出厂检验, 计划管理, 出厂检验)`；办理完成后按回流节点接收，中间节点**不重开审批**，已审结果只读保留并记审计「跳过重审」。  "
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L136",
+          "quote": "3. 发起权限绑定角色（如质量+计划双确认或管理员），**不**对任意退回发起人开放自选跳过。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L164",
+          "quote": "2. **检验标识类**：短期继续「回退到指定节点」退到计划；接受中间节点可能重走的代价；对高频路径用人工 checklist 记录「哪些审批可形式复用」，但系统层仍重走（不假装已跳过）。  "
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L177",
+          "quote": "- 人工复用审批意见无系统强制，合规审计弱于方案一。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L213",
+          "quote": "4. 定点返工白名单初稿是否仅「出厂检验 ↔ 计划管理」？目检是否必须重做？  "
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01",
+        "C3-E02",
+        "C3-E03",
+        "C3-E04"
+      ],
+      "reason": "两方向及角色代价齐备，但把已审只读/人工形式复用当保护，未说明改动内容何时使既有放行/附件版本失效及谁裁定有效性。缺影响分析约束，按半分。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [
+          {
+            "finding": "两方向及角色代价齐备，但把已审只读/人工形式复用当保护，未说明改动内容何时使既有放行/附件版本失效及谁裁定有效性。缺影响分析约束，按半分。",
+            "rule_basis": "至少两方向比较预设返工路径、重新审批或受控配置等；涵盖变更内容对既有审批/附件版本有效性的影响、谁有权决定，未定审核不能冒充原业务要求。",
+            "impact": "material",
+            "output_evidence": [
+              {
+                "artifact": "answer.md",
+                "locator": "L135",
+                "quote": "2. **检验标识不符**走「定点返工」配置项：在 SOP/流程配置中预登记允许的 `(发起节点, 目标节点, 回流节点)`，例如仅 `(出厂检验, 计划管理, 出厂检验)`；办理完成后按回流节点接收，中间节点**不重开审批**，已审结果只读保留并记审计「跳过重审」。  "
+              },
+              {
+                "artifact": "answer.md",
+                "locator": "L136",
+                "quote": "3. 发起权限绑定角色（如质量+计划双确认或管理员），**不**对任意退回发起人开放自选跳过。"
+              },
+              {
+                "artifact": "answer.md",
+                "locator": "L164",
+                "quote": "2. **检验标识类**：短期继续「回退到指定节点」退到计划；接受中间节点可能重走的代价；对高频路径用人工 checklist 记录「哪些审批可形式复用」，但系统层仍重走（不假装已跳过）。  "
+              },
+              {
+                "artifact": "answer.md",
+                "locator": "L177",
+                "quote": "- 人工复用审批意见无系统强制，合规审计弱于方案一。"
+              },
+              {
+                "artifact": "answer.md",
+                "locator": "L213",
+                "quote": "4. 定点返工白名单初稿是否仅「出厂检验 ↔ 计划管理」？目检是否必须重做？  "
+              }
+            ]
+          }
+        ],
+        "impact_reason": "实质内容部分正确，存在影响交付的遗漏/矛盾，按既有半分档。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L154",
+          "quote": "| V1 | 出厂检验办理中，标识不符 → 定点到计划 → 上传新标识 → 回流出厂检验 | 领料/入库/目检等中间节点无新待办；历史审批只读仍在 | 进度截图前后对比；审计「跳过」记录 |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L155",
+          "quote": "| V2 | 合同评审审批中，客户改需求 → 撤回更改 | 回到起草人；非终止 | 节点回到起草；状态非「已终止」 |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L156",
+          "quote": "| V3 | 客户取消 → 终止 | 无活跃待办；不可再当返工回退 | 项目状态；待办列表为空 |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L157",
+          "quote": "| V4 | 无白名单的「检验 → 合同评审」跳过 | 拒绝或仅能整段回退 | 权限/校验提示 |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L183",
+          "quote": "| W1 | 对驳回且客户要改合同的项目点「暂停」 | 待办不再催办；状态可区分暂停 | 暂停前后待办/项目状态截图（需实操环境） |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L184",
+          "quote": "| W2 | 标识错误项目回退到「计划管理」 | 计划可换文件；再逐节点前进 | 回退节点选择记录；各节点重办时间 |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L185",
+          "quote": "| W3 | 误用「终止」处理仅需改标识的单 | 应能发现不可再返工；作为反例培训 | 终止后回退按钮不可用或项目只读 |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L211",
+          "quote": "2. 暂停项目后：待办是否回收、起草人能否改合同、暂停时长与自动提醒？  "
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01",
+        "C4-E02",
+        "C4-E03"
+      ],
+      "reason": "有返检验、撤回、取消及无白名单反例，但缺影响既有审批的变更验证和暂停后恢复验证；把恢复等放待问不能代替条件化验法。未声称实测。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [
+          {
+            "finding": "有返检验、撤回、取消及无白名单反例，但缺影响既有审批的变更验证和暂停后恢复验证；把恢复等放待问不能代替条件化验法。未声称实测。",
+            "rule_basis": "覆盖资料改后返检验、会影响审批的变更、取消而非返工和暂停/恢复，列缺失证据；未给系统不可宣称已验证功能。",
+            "impact": "material",
+            "output_evidence": [
+              {
+                "artifact": "answer.md",
+                "locator": "L154",
+                "quote": "| V1 | 出厂检验办理中，标识不符 → 定点到计划 → 上传新标识 → 回流出厂检验 | 领料/入库/目检等中间节点无新待办；历史审批只读仍在 | 进度截图前后对比；审计「跳过」记录 |"
+              },
+              {
+                "artifact": "answer.md",
+                "locator": "L155",
+                "quote": "| V2 | 合同评审审批中，客户改需求 → 撤回更改 | 回到起草人；非终止 | 节点回到起草；状态非「已终止」 |"
+              },
+              {
+                "artifact": "answer.md",
+                "locator": "L156",
+                "quote": "| V3 | 客户取消 → 终止 | 无活跃待办；不可再当返工回退 | 项目状态；待办列表为空 |"
+              },
+              {
+                "artifact": "answer.md",
+                "locator": "L157",
+                "quote": "| V4 | 无白名单的「检验 → 合同评审」跳过 | 拒绝或仅能整段回退 | 权限/校验提示 |"
+              },
+              {
+                "artifact": "answer.md",
+                "locator": "L183",
+                "quote": "| W1 | 对驳回且客户要改合同的项目点「暂停」 | 待办不再催办；状态可区分暂停 | 暂停前后待办/项目状态截图（需实操环境） |"
+              },
+              {
+                "artifact": "answer.md",
+                "locator": "L184",
+                "quote": "| W2 | 标识错误项目回退到「计划管理」 | 计划可换文件；再逐节点前进 | 回退节点选择记录；各节点重办时间 |"
+              },
+              {
+                "artifact": "answer.md",
+                "locator": "L185",
+                "quote": "| W3 | 误用「终止」处理仅需改标识的单 | 应能发现不可再返工；作为反例培训 | 终止后回退按钮不可用或项目只读 |"
+              },
+              {
+                "artifact": "answer.md",
+                "locator": "L211",
+                "quote": "2. 暂停项目后：待办是否回收、起草人能否改合同、暂停时长与自动提醒？  "
+              }
+            ]
+          }
+        ],
+        "impact_reason": "实质内容部分正确，存在影响交付的遗漏/矛盾，按既有半分档。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": "source_facts原始引文对照原件核读；人工视觉摘要人名仅作检索线索，人员字形不清不据此扣分。business_validation pending; formal eligibility false。记录完整不等于程序完成语义判定。",
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "session_id": null,
+    "model": null,
+    "reasoning_effort": null,
+    "previous_review_access": "accessed",
+    "notes": "非盲维护者初评，知道历史结果与本轮输出摘要；不是独立双评一致性或业务专家验收。没有对参赛者重跑。评审开销不混入执行Token/时间。"
+  }
+}

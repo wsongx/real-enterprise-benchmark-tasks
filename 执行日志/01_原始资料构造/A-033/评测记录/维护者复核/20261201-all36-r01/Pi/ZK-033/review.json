@@ -1,0 +1,162 @@
+{
+  "task_id": "ZK-033",
+  "rubric_version": "0.3.0-dev.2",
+  "submission_id": "20261130-163753-ff5bcad6",
+  "submission_sha256": {
+    "answer.md": "62235a2a3080f1ed6cd0a7bfa3441980ab30b885a1ebe0efa84b46f7b319c868"
+  },
+  "reviewer": "Codex维护者原件复核",
+  "reviewer_version": "all36-maintainer-initial-20261201-r01",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L60",
+          "quote": "### 2.1 S = 步骤编号，不是顺序号"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L68",
+          "quote": "### 2.2 L = 跨区连线标记，不是业务步骤"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L72",
+          "quote": "| 原件 | 跨区域用成对标记；L 是跨区连线编号 | A3 |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01",
+        "C1-E02",
+        "C1-E03"
+      ],
+      "reason": "S身份和L成对跨区连线都非顺序，未建L业务任务",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L30",
+          "quote": "- **A3**：**同一区域用箭头连接，跨区域用成对标记；S 是步骤编号，L 是跨区连线编号，均不代表顺序。** 多来源节点按本次实际路径判断前置，不代表等待所有未选路径。  "
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L79",
+          "quote": "### 2.3 「后期验收关联」≠「下一步马上验收」"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L91",
+          "quote": "- **`多来源前置，按本次路径`**：多个来源汇入；只等本次实际走过的路径，不等待未选分支（呼应 A3）"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01",
+        "C2-E02",
+        "C2-E03"
+      ],
+      "reason": "后期验收关联与本步流转不同，多来源按实际选中路径",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L100",
+          "quote": "## 3. 局部样例 A：S-0006 → S-0007（跨区 L0300 + 资料依赖）"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L132",
+          "quote": "| **C2264 / D2264** | **后续去向：S-0007 …｜完成后流转** |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L216",
+          "quote": "| L0300 | S-0006 → S-0007 的跨区线 | 绘图层成对文案；上条消息；C2264/D2270 |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01",
+        "C3-E02",
+        "C3-E03"
+      ],
+      "reason": "S0006至S0007及C2264/D2270真实定位，独立图检查范围有限",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L47",
+          "quote": "**读法：** 在图上找到步骤框 → 点同排「查看明细」→ 读 A 列步骤号对应的「步骤 / 办理说明 / 查看资料 / 输出 / 后续去向」。  "
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L52",
+          "quote": "- B 列标签：步骤、办理说明、完成说明、工期、查看资料、输出、后续去向  "
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L53",
+          "quote": "- C/D 列：名称岗位、说明正文、资料引用、下游步骤  "
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01",
+        "C4-E02",
+        "C4-E03",
+        "C4-E04"
+      ],
+      "reason": "WPS下载与预览差异、查资料/岗位/后续的方法明确，未全图认证",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": "source_facts原始引文对照原件核读；人工视觉摘要人名仅作检索线索，人员字形不清不据此扣分。business_validation pending; formal eligibility false。记录完整不等于程序完成语义判定。",
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "session_id": null,
+    "model": null,
+    "reasoning_effort": null,
+    "previous_review_access": "accessed",
+    "notes": "非盲维护者初评，知道历史结果与本轮输出摘要；不是独立双评一致性或业务专家验收。没有对参赛者重跑。评审开销不混入执行Token/时间。"
+  }
+}

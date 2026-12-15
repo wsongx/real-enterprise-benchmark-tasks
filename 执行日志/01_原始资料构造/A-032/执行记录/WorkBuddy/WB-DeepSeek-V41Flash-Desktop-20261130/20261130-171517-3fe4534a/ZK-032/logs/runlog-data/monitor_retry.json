@@ -1,0 +1,9 @@
+{
+  "retry_of": "监控采集启动",
+  "attempt": 3,
+  "failure": "第二次启动（PowerShell Start-Process -WindowStyle Hidden + ASCII 启动器）成功建立 binding 并写入 238451 字节快照，但该 PowerShell 工具调用结束后子进程随之退出（进程 50032 已不存在），证据目录内只有 binding.json 与 native.session.jsonl，无 monitor_summary.json，STOP.request 不存在。",
+  "impact": "监控未覆盖 17:37 之后的原生记录；已采集部分不完整，不能作为最终证据。业务执行与 output 未受影响（读题、写 answer.md、mark start/submit 均已完成，边界事件在 run.log 中完好）。",
+  "recovery": "保留失败目录 logs/native-execution.dead-20261130T1743；改用宿主后台任务机制直接前台运行同一 watch 命令（run_in_background），新证据目录仍为 logs/native-execution。新 binding 已核实：task_id=ZK-032、phase=execution、request_ids=['01a22bd026c477e0b88e0769ba37645b']、dedicated_session_declared=true、session_id=c205ac3f-7066…（实际 c205ac3f-7056-48b6-a114-99c761aa7961）；快照已从文件头重新读取并与源文件大小同步（源 750973 / 快照 747592 字节，持续增长）。",
+  "boundary_note": "TASK_START(seq 4111) 与 OUTPUT_SUBMITTED(seq 5399) 由 external_marker 写入 run.log，未因监控重启改变；监控重启不重新 mark start，避免覆盖真实起点。",
+  "auto_stop": "新监控带 --stop-after-response，将在本次最终回复与 usage 落盘后自行停止并写 monitor_summary.json；执行者不手动 stop。"
+}

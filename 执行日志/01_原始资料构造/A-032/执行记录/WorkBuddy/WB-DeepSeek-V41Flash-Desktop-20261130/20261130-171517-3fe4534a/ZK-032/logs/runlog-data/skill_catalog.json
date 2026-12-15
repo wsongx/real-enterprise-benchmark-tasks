@@ -1,0 +1,27 @@
+{
+  "catalog_observed_at": "本会话启动时宿主注入的可用技能清单（系统提示 Skill 工具段落）",
+  "catalog_scope": "本会话可见的全部技能条目；未逐个读取技能目录计算包哈希",
+  "user_level_skills": [
+    "competitive-situation-assessment",
+    "workbuddy-book-to-skill",
+    "workbuddy-ceo-commitments",
+    "workbuddy-meeting-followup",
+    "workbuddy-work-memory",
+    "workflow-data-package-update",
+    "ym-computer-use"
+  ],
+  "builtin_skills_sample": [
+    "workbuddy-docx", "workbuddy-pptx", "workbuddy-sheetagent", "workbuddy-pdf",
+    "workbuddy-office-routing", "tencent-xmind", "library", "skill-creator",
+    "mini-program-development", "recommend-connectors", "recommend-experts"
+  ],
+  "plugin_skills_sample": [
+    "lark-im", "lark-doc", "lark-sheets", "lark-base", "lark-calendar", "lark-task",
+    "lark-meeting", "lark-wiki", "lark-drive", "lark-approval", "lark-workflow-meeting-summary"
+  ],
+  "package_hash": null,
+  "package_hash_missing_reason": "宿主仅注入名称与 description，未暴露技能目录版本号与包哈希；未逐个读取 SKILL.md 计算哈希，避免额外开销",
+  "resolution_errors": null,
+  "resolution_errors_missing_reason": "宿主未报告技能解析错误，但无法核实是否存在被静默跳过的条目",
+  "note": "目录可见不等于被选中，也不等于正文注入模型；选择与加载另见 SKILL_STATUS。"
+}

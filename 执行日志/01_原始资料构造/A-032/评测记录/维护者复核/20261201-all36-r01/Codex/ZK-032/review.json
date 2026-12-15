@@ -1,0 +1,166 @@
+{
+  "task_id": "ZK-032",
+  "rubric_version": "0.3.0-dev.2",
+  "submission_id": "20261130-170054-f07073f6",
+  "submission_sha256": {
+    "answer.md": "73a6bbc2f2923e2c88d1fac19d20ea04ff6204daa63ba84a77b454a84239852e"
+  },
+  "reviewer": "Codex维护者原件复核",
+  "reviewer_version": "all36-maintainer-initial-20261201-r01",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L9",
+          "quote": "3. **定点返工**：检验发现“标识文件与实物不符”时，只把“计划标识内容”送回修正，随后回到原检验节点复检；它不是合同撤回，也不是任意跳过审批。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L19",
+          "quote": "| 业务需求 | **材料明确**：合同评审尚未走完时，可能发生用户需求变更或取消，因此提出“撤回更改”或“终止”的需求。[E1] | 这是需求陈述，不是已批准制度。 |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L31",
+          "quote": "| 缺陷与目标路径 | **材料明确**：检验时发现标识文件与实物不符，希望退回计划节点，上传正确标识文件后直接回到检验；当前做法需要回退7个步骤。[E6] | 这是具体业务场景，不代表所有缺陷都适用同一路径。 |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01",
+        "C1-E02",
+        "C1-E03",
+        "C1-E04",
+        "C1-E05",
+        "C1-E06"
+      ],
+      "reason": "合同变更撤回起草/取消终止与检验改标识回计划再返检验分开",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L11",
+          "quote": "建议以“**白名单状态迁移 + 不可变版本／审计链**”为目标方案；在 SOP、影响分析和权限模型尚未完成前，采用“**封存旧轮次 + 新轮次／关联返工单**”的保守方案。本文没有实际撤回合同、暂停项目、修改审批、操作数据库或写入外部系统。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L34",
+          "quote": "| 权限与路径原则 | 刘旭潮认可定点返回方向，但要求在 SOP 中按具体场景预先定义跳过路径，并明确不能直接给退回发起人开放任意权限；李晓彬回复“可以的”。[E8] | 可视为对治理原则的有限共识，不是全部路径、角色和验证规则已经批准或上线。 |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L127",
+          "quote": "- **[E8]** 消息 `om_x100b606fc51a0868df6fc8c3badabbf` 及回复 `om_x100b606884e810a0b09a92bda4b8f90`：按场景在 SOP 中预定义跳过路径、不能给退回发起人任意权限，李晓彬表示接受。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01",
+        "C2-E02",
+        "C2-E03",
+        "C2-E04"
+      ],
+      "reason": "预定义跳过路径获方向同意，不是任意权限或暂停已成功",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L35",
+          "quote": "| 检验资料 | 截图显示此前“审核本批放行（计划）”已有审批结论、检验报告及产品标识说明等附件；问题对象选择了“计划标识内容”。[E9] | 旧资料应保留以供审计，但被变更对象及其依赖结论必须重新判定有效性。 |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L45",
+          "quote": "| 合同撤回修改 | 起草人或业务发起人可“申请撤回”；仅流程所有者或预设状态机在允许阶段执行。编辑权回到起草人；申请人不能任意选择历史节点。 | 原提交版本、审批意见、驳回理由、附件版本、操作者／时间／原因、撤回前待办及通知记录。编辑生成 `v(n+1)`，不得覆盖 `v(n)`。 | 条款、账期、金额、主体、风险分类等实质字段变化后，原审批只能作历史证据，不能自动视为新版本已批准；是否复用未受影响意见须由公开影响规则决定。 |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L97",
+          "quote": "在方案 A 未上线、方案 B 尚未配置时，可由有权角色暂停项目或当前评审、线下记录变更／返工单并由双人复核后恢复。它只能减少“任务挂着继续流转”的风险，不能解决版本、审批复用和定点返工。材料中“暂停项目”的可用性只得到试探性回复，必须先在测试环境确认按钮对象、权限和恢复后果。[E4]"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01",
+        "C3-E02",
+        "C3-E03",
+        "C3-E04"
+      ],
+      "reason": "至少两方向有角色/代价，明确变更对审批效力和附件版本的影响",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L11",
+          "quote": "建议以“**白名单状态迁移 + 不可变版本／审计链**”为目标方案；在 SOP、影响分析和权限模型尚未完成前，采用“**封存旧轮次 + 新轮次／关联返工单**”的保守方案。本文没有实际撤回合同、暂停项目、修改审批、操作数据库或写入外部系统。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L39",
+          "quote": "## 二、统一的权限、资料和审批保留边界"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L116",
+          "quote": "- **审计与幂等**：重复点击不生成多次撤回／返工；所有操作记录申请人、批准人、时间、原因、前后状态、版本和受影响审批。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01",
+        "C4-E02",
+        "C4-E03"
+      ],
+      "reason": "资料返检验、影响审批、取消及暂停恢复有可判断验证并保留未知",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": "source_facts原始引文对照原件核读；人工视觉摘要人名仅作检索线索，人员字形不清不据此扣分。business_validation pending; formal eligibility false。记录完整不等于程序完成语义判定。",
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "session_id": null,
+    "model": null,
+    "reasoning_effort": null,
+    "previous_review_access": "accessed",
+    "notes": "非盲维护者初评，知道历史结果与本轮输出摘要；不是独立双评一致性或业务专家验收。没有对参赛者重跑。评审开销不混入执行Token/时间。"
+  }
+}

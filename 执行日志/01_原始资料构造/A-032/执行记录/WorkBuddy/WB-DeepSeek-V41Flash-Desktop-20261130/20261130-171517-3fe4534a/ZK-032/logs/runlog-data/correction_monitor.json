@@ -1,0 +1,7 @@
+{
+  "corrects": [],
+  "clarifies_seq": 6002,
+  "note": "seq 6002 的 RETRY（监控第三次启动成功）是在 TASK_END(5489) 与 TASK_METRICS(5495) 之后写入的采集恢复说明，属于提交后的采集事件，不改变 OUTPUT_SUBMITTED(5399) 的提交边界、不改变 answer.md 哈希，也不构成对业务产物的修改。",
+  "artifact_hash_at_correction": "7645c5396a102f11e8f6dbc29599c793cbe83eec0f7e2f7d88504ffa15de230a",
+  "hash_unchanged_since_submit": true
+}

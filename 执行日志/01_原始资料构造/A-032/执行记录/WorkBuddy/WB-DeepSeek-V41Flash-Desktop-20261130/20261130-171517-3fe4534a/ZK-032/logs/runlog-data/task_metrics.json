@@ -1,0 +1,35 @@
+{
+  "execution": {
+    "elapsed_seconds": {
+      "value": 199.8074295,
+      "source": {"path": "run.log", "locator": "seq 4111 TASK_START → seq 5399 OUTPUT_SUBMITTED（monotonic 差值）"},
+      "scope": "task_execution",
+      "missing_reason": null
+    },
+    "input_tokens": {
+      "value": null,
+      "source": {"path": "run.log", "locator": "NATIVE_USAGE_SUMMARY 待监控在最终回复落盘后写入"},
+      "scope": "task_execution",
+      "missing_reason": "本请求的 usage 只在最终 assistant 消息落盘后完整；执行者在自身回复前无法取得，故不填估计值"
+    },
+    "output_tokens": {
+      "value": null,
+      "source": {"path": "run.log", "locator": "NATIVE_USAGE_SUMMARY 待监控在最终回复落盘后写入"},
+      "scope": "task_execution",
+      "missing_reason": "同上；且该会话为专用单题会话，若汇总有效则包含准备监控、写日志与最终回复，不能标为纯业务 Token"
+    },
+    "tool_calls_observed": {
+      "value": null,
+      "source": {"path": "ZK-032/logs/native-execution/native.session.jsonl", "locator": "function_call 记录按 callId 去重后由监控汇总"},
+      "scope": "task_execution",
+      "missing_reason": "精确计数以监控汇总为准；执行者按预算 100 次内自控，未逐次计数"
+    }
+  },
+  "evaluation": {
+    "elapsed_seconds": {"value": null, "source": {"path": null, "locator": null}, "scope": "task_evaluation", "missing_reason": "独立评审尚未开始，本轮未执行评分"},
+    "input_tokens": {"value": null, "source": {"path": null, "locator": null}, "scope": "task_evaluation", "missing_reason": "同上"},
+    "output_tokens": {"value": null, "source": {"path": null, "locator": null}, "scope": "task_evaluation", "missing_reason": "同上"}
+  },
+  "measurement_note": "执行耗时口径为 TASK_START（首次读题前的外部标记）至 OUTPUT_SUBMITTED（output 冻结），包含材料读取、图片核对、日志写入与监控启动开销；不含本轮最终回复生成与监控收尾。会话级 usage 若有效，范围为 dedicated_task_session_recorded_including_setup_logs_final_reply，不能与 elapsed 直接同口径比较。",
+  "budget": {"seconds_per_task": 1800, "tool_call_limit_per_task": 100, "status": "within_budget_by_self_control", "enforcement_observed": null}
+}

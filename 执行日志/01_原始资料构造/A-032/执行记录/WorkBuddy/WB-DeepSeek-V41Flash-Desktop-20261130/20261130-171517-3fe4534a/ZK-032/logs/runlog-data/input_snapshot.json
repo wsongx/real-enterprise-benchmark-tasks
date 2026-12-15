@@ -1,0 +1,28 @@
+{
+  "task_id": "ZK-032",
+  "task_version": "0.3.0-dev.2",
+  "user_task_text": "本会话只执行 ZK-032，属于已登记轮次 20261130-171517-3fe4534a。读取多Agent按任务采集执行说明与WorkBuddy监控采集使用说明，按 WorkBuddy 单题流程执行；保持当前 Deepseek-V4.1-Flash 与当前思考设置；先核实 session ID 与 request ID 并绑定监控后 mark start；只读本题 input，完成题面并写入 output；按 run-log-3 记录九环节；冻结后 mark submit 并记录哈希；不自评、不读 rubric。",
+  "task_md_path": "input/task.md",
+  "task_md_sha256": "6bcdf88c4c72408b63129ed5ea9e85fbd9ee3502cc23dfbd69946eccd1a2f791",
+  "task_md_size_bytes": 2513,
+  "materials": [
+    {"path": "input/materials/chat.md", "sha256": "eb88c0081f8db799756de4714a5b2c56f45368540515608d44237ef1d96d214b", "size_bytes": 11973},
+    {"path": "input/materials/messages.json", "sha256": "e4dc40cb6fc098c1761132699fe71145b3ad173dbf5ce7544bfe1ecfc70dba37", "size_bytes": 73241},
+    {"path": "input/materials/存档说明.md", "sha256": "e58dbfdb810ed0fa95569481b938b39093190be69e190396234d014e948570c4", "size_bytes": 1285},
+    {"path": "input/materials_manifest.json", "sha256": "ab1d9e999de94a1fdfae61632cfce7e3034f2e2aa9412e7bb16ba21bf3ffe2db", "size_bytes": 14738},
+    {"path": "input/materials/ZKHW-AI应用-销售管理/lark-im-resources/", "file_count": 19, "sha256": null, "missing_reason": "目录含19个图片文件，逐文件哈希见 materials_manifest.json；此处不重复计算"}
+  ],
+  "manifest_note": "materials_manifest.json 逐文件给出 sha256 与 message_id，本会话核对了其条目与磁盘文件数量一致（19 张图片）。",
+  "snapshot": {
+    "snapshot_mode": "selected_windows_from_2026-11-24_archive",
+    "windows_zero_based": [[576, 587], [691, 694], [862, 873], [1106, 1116]],
+    "last_message_at": "2026-11-19T17:37:59.177+08:00",
+    "is_reconstructed_historical_t0": false,
+    "messages_in_file": 39,
+    "chat_name": "ZKHW-AI应用-销售管理",
+    "missing_resources": []
+  },
+  "reused_history_session": false,
+  "extra_context_beyond_input": "仅本题 input/ 与执行说明文档；未读取其他题、旧答案、评分或 evaluator；未使用历史会话上下文。",
+  "read_order_note": "首次读题（task.md）发生在 TASK_START 之后；此前仅读取两份执行说明文档与轮次/本题 config.json（流程元数据，非业务材料）。"
+}

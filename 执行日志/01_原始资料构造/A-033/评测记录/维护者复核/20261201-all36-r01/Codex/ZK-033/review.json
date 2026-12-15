@@ -1,0 +1,162 @@
+{
+  "task_id": "ZK-033",
+  "rubric_version": "0.3.0-dev.2",
+  "submission_id": "20261130-170054-f07073f6",
+  "submission_sha256": {
+    "answer.md": "7da3bb77044653c3c80c93b7201093c168915dee6acfcce8666c94470b4f6c8f"
+  },
+  "reviewer": "Codex维护者原件复核",
+  "reviewer_version": "all36-maintainer-initial-20261201-r01",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L13",
+          "quote": "### 1. S 是步骤身份，不是阅读顺序"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L15",
+          "quote": "`S-0006`、`S-0007` 是步骤编号。编号相邻或不相邻，都不能单独证明先后关系。澄清版 `流程确认图!A3` 明确写着：“S 是步骤编号，L 是跨区连线编号，均不代表顺序。”群内也说明“S 编号是步骤编号，不代表数字必须连续”（消息 `om_x100b609f8d6e70b0de150e15dab705c`）。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L61",
+          "quote": "- 所以这段可以确认两层关系：**流程上，S-0006 完成后经 L0300 跨区流转到 S-0007；资料上，S-0007 读取 S-0006 的两项输出。**这项结论来自成对 L 标记、来源“后续去向”和目标“查看资料”三方一致，不是从编号相邻推出来的。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01",
+        "C1-E02",
+        "C1-E03"
+      ],
+      "reason": "S身份和L成对跨区连线都非顺序，未建L业务任务",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L25",
+          "quote": "### 3. “完成后流转”是实际下一步，“后期验收前置”不是"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L28",
+          "quote": "- **多来源前置，按本次路径**：目标有多个可能来源，只看本次实际选中的路径；不等于等待所有未选路径。该口径也写在 `流程确认图!A3`。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L31",
+          "quote": "一个可直接对照的局部是 `S-0035`：明细 `C2620:D2620` 把 `S-0416 合同验收（适用时）`标为“后期验收前置，按本次路径”，紧接着 `C2621:D2621` 才把 `S-0036 流片前 checklist 和 GDS 确认等沟通`标为“完成后流转”。后期合同验收本身的适用条件和办理内容见 `D5908`；它会查看许多前序成果，`D5916:D5917` 就列有 `S-0006`、`S-0007` 的资料。这是资料汇集关系，不是把所有列入资料的步骤都改成验收的直接前一步。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01",
+        "C2-E02",
+        "C2-E03"
+      ],
+      "reason": "后期验收关联与本步流转不同，多来源按实际选中路径",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L42",
+          "quote": "## 实际定位：S-0006 到 S-0007"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L51",
+          "quote": "| 绘图对象锚定 `D22`，shape 724 | `L0300 接往 S-0007……`，完成后流转 | L0300 的出发端 |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L59",
+          "quote": "- `A2257:D2265` 是 `S-0006` 的明细；其中 `C2262:C2263` 是输出“替代手册、设计和开发输入文件清单”，`C2264:D2264` 明确写 `S-0007`、`完成后流转`。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01",
+        "C3-E02",
+        "C3-E03"
+      ],
+      "reason": "S0006至S0007及C2264/D2270真实定位，独立图检查范围有限",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L7",
+          "quote": "3. 打开工作表 **“流程确认图”**。上半部分是图，下方“查看明细”之后是逐步骤明细。工作簿在 `A2` 说明图框列出岗位、查看资料、输出和周期，完整资料及办理规则见后附明细；明细表标题在 `A2190`，列头在 `A2191:F2191`。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L23",
+          "quote": "读法是：先找“`Lxxxx 接往……`”，再在另一处找同号“`Lxxxx 承接……`”，最后核对目标步骤明细里的“查看资料”或来源。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L77",
+          "quote": "- **本指引的归纳**：用“成对 L + 后续去向 + 查看资料”三项交叉核对，是为减少误读而整理的阅读方法。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01",
+        "C4-E02",
+        "C4-E03",
+        "C4-E04"
+      ],
+      "reason": "WPS下载与预览差异、查资料/岗位/后续的方法明确，未全图认证",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": "source_facts原始引文对照原件核读；人工视觉摘要人名仅作检索线索，人员字形不清不据此扣分。business_validation pending; formal eligibility false。记录完整不等于程序完成语义判定。",
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "session_id": null,
+    "model": null,
+    "reasoning_effort": null,
+    "previous_review_access": "accessed",
+    "notes": "非盲维护者初评，知道历史结果与本轮输出摘要；不是独立双评一致性或业务专家验收。没有对参赛者重跑。评审开销不混入执行Token/时间。"
+  }
+}

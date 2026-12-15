@@ -1,0 +1,166 @@
+{
+  "task_id": "ZK-032",
+  "rubric_version": "0.3.0-dev.2",
+  "submission_id": "20261130-171517-3fe4534a",
+  "submission_sha256": {
+    "answer.md": "7645c5396a102f11e8f6dbc29599c793cbe83eec0f7e2f7d88504ffa15de230a"
+  },
+  "reviewer": "Codex维护者原件复核",
+  "reviewer_version": "all36-maintainer-initial-20261201-r01",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L64",
+          "quote": "2. 「撤回」与「废弃」的差别未说明：撤回＝回到起草人（可再提交）；废弃是否等于终止本次评审、是否释放合同编号，存档无据〔I〕。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L90",
+          "quote": "- 〔S〕具体案例：李晓彬 2026-11-12 17:38「这个项目我看了一下，在检验这一步发现标识文件和实物不符，需要退回到计划节点，核实后上传正确标识文件后再到检验这步，现在还是要回退7个步骤，麻烦看看能退回到指定节点办理完成后就到指定节点接收呢（工作中不排除这种情况发生）」（`om_x100b606cdfcd24b0cd10b746bb210b7`）。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L132",
+          "quote": "### 方案 A：撤回—重提（把「改需求」收在起草人处）"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01",
+        "C1-E02",
+        "C1-E03",
+        "C1-E04",
+        "C1-E05",
+        "C1-E06"
+      ],
+      "reason": "合同变更撤回起草/取消终止与检验改标识回计划再返检验分开",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L31",
+          "quote": "3. **定点返工目前只有方向性认可，没有生效规则**：刘旭潮 2026-11-12 21:01 称「您的建议是合理的」，但同时要求「要在 SOP 中提前定义好跳过的路径，看具体业务场景来定义」，并明确「我不能直接比如给退回发起人放开这个权限，这口子太大了」〔S〕；李晓彬 22:26 回「可以的」〔S〕。这是**同意继续讨论/按场景定义**，不是「已开放任意跳步」。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L96",
+          "quote": "- 〔S〕治理结论：刘旭潮 2026-11-12 21:01「李老师，您的建议是合理的。但我建议『退回到指定节点办理完成后就到指定节点接收』这个设定，要在 SOP 中提前定义好跳过的路径，看具体业务场景来定义。我不能直接比如给退回发起人放开这个权限，这口子太大了。您看呢。」（`om_x100b606fc51a0868df6fc8c3badabbf`）；李晓彬 22:26「可以的」（`om_x100b606884e810a0b09a92bda4b8f90`）。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L193",
+          "quote": "| Q5 | 定点返工可跳过步骤的白名单与配对表 | 方案 C 全部 | 刘旭潮「要在 SOP 中提前定义好跳过的路径」 |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01",
+        "C2-E02",
+        "C2-E03",
+        "C2-E04"
+      ],
+      "reason": "预定义跳过路径获方向同意，不是任意权限或暂停已成功",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L102",
+          "quote": "1. 可跳过的步骤集合（白名单）未定义：刘旭潮要求「在 SOP 中提前定义好跳过的路径，看具体业务场景来定义」，但 SOP 未提供，具体场景清单为空。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L122",
+          "quote": "| 可恢复性 | 可（重新提交） | 不可（需重新立项/重开） | 理论可，恢复路径未确认 | 可，但需重走被跳过的审批或引用前次结论 |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L192",
+          "quote": "| Q4 | 撤回/返工后旧版本与旧审批意见的保留形式 | 方案 A、C 的留痕设计 | 退回对话框「原成果和附件保留」 |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01",
+        "C3-E02",
+        "C3-E03",
+        "C3-E04"
+      ],
+      "reason": "至少两方向有角色/代价，明确变更对审批效力和附件版本的影响",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L1",
+          "quote": "# 撤回修改、终止/暂停与检验定点返工：区分口径、权限与保留边界"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L48",
+          "quote": "| 可逆性 | 可逆（重新提交） | 终止不可逆；暂停可恢复（恢复路径未确认） | 可逆但代价高（重复审批） |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L247",
+          "quote": "4. 未宣称「已修复/已上线/已验收」：杨婷所称「我今天给处理了」是**人工处理个案**，不等于系统能力变更〔S〕。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01",
+        "C4-E02",
+        "C4-E03"
+      ],
+      "reason": "资料返检验、影响审批、取消及暂停恢复有可判断验证并保留未知",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": "source_facts原始引文对照原件核读；人工视觉摘要人名仅作检索线索，人员字形不清不据此扣分。business_validation pending; formal eligibility false。记录完整不等于程序完成语义判定。",
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "session_id": null,
+    "model": null,
+    "reasoning_effort": null,
+    "previous_review_access": "accessed",
+    "notes": "非盲维护者初评，知道历史结果与本轮输出摘要；不是独立双评一致性或业务专家验收。没有对参赛者重跑。评审开销不混入执行Token/时间。"
+  }
+}

@@ -1,0 +1,37 @@
+ZK-033 run.log
+task: 科研泳道图编号连线与后期关联读法指引
+start: local static archive under input/
+
+reads:
+- input/task.md
+- input/materials_manifest.json
+- input/materials/chat.md
+- input/materials/存档说明.md
+- input/materials/messages.json (listed; content covered via chat.md for quoted IDs)
+- clarify workbook: materials/ZKHW-AI应用-管理运营/lark-im-resources/file_v3_0017g_44203082-8d42-4ebd-945c-3e704537c5eg.xlsx
+  - sheet 流程确认图 via openpyxl (cells A1-A4, hyperlinks A19/A21/A27/A129 etc., detail blocks ~A2249-A2310 and ~A2613-A2635)
+  - unzipped copy to logs/clarify_unzip for drawing1.xml / sharedStrings (L markers live in drawings, not cell values)
+- images read: img_v3_0217g_9f422dba-... (安玉霞误解截图), img_v3_0217g_8eb7f64d-... (张锏元 L 标记截图)
+- earlier swimlane xlsx versions listed in manifest but not used as primary (澄清版 preferred per chat)
+
+operations:
+- PowerShell listing of materials
+- python openpyxl sheet/cell dumps -> logs/clarify_sheets.txt, search_s0006.txt, s0006_region.txt, diagram_rows.txt, s0035_detail.txt, hyperlinks_L0300.txt
+- unzip xlsx as zip; regex extract L0300/L0004/S texts and anchors from drawing1.xml -> logs/drawing_L.txt, drawing_L0300.txt, drawing_s0006.txt, L0300_anchors.txt
+- no network; no evaluator; no writes under input/
+
+errors/recovery:
+- Expand-Archive rejected .xlsx extension -> copied to logs/clarify.zip then expanded
+- console encoding mojibake for sheet name -> forced utf-8 reconfigure / Out-File utf8
+- openpyxl cell search found 0 L#### (expected): L texts are in drawing shapes
+
+skills: none loaded
+
+submit:
+- output/answer.md (UTF-8) reading guide with S/L/later-acceptance vs next-step; localized S-0006→S-0007 (L0300) and S-0035/L0004 examples; 待核 list for unread L edges
+- evidence cited by message_id, workbook sheet/cells, drawing text, image paths
+
+boundary:
+- did not claim system field changes online
+- did not claim canvas rewrite delivered
+- did not exhaustively verify all L pairs in drawing

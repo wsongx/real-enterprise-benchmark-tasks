@@ -1,0 +1,25 @@
+{
+  "material_reads": [
+    {"locator": "messages.json index 0 / om_x100b600a263354bcc1ca11d744b3d23", "finding": "需求起点：提交合同评审后用户需求变化或取消，希望可更改或终止", "type": "message_text"},
+    {"locator": "messages.json index 5 / om_x100b600a211020acc012da474f50f51", "finding": "撤回语义＝回到起草人", "type": "message_text"},
+    {"locator": "messages.json index 3 / om_x100b600a2095f0a4c4724f2cd18e8bc 图 6751d142b7cg", "finding": "「以起草人身份操作」对话框：处理事务 N15.计划专员审批；操作 催办/撤回/废弃；提交按钮", "type": "image_pixels"},
+    {"locator": "messages.json index 12 / om_x100b6077d67c8cb4b4a29a391d5479a 图 fd479332307g", "finding": "退回对话框：立即退回以下 7 个步骤；原成果和附件保留，通知负责人；本任务等待前序返工；底部提示不撤销已发生加工/过账/发货", "type": "image_pixels"},
+    {"locator": "messages.json index 16 / om_x100b606cdfcd24b0cd10b746bb210b7 图 79e4e263", "finding": "退回原因「实物与标识文件不符，请核实」；同一 7 步清单；按钮「确认退回并重新办理」", "type": "image_pixels"},
+    {"locator": "messages.json index 16 图 b521191e", "finding": "被回退步骤成果：审核本批放行（计划）第1版·已确认·张佩元 2026-11-12 11:26；生产批号2612/检验批号2613；审批结论批准-同意", "type": "image_pixels"},
+    {"locator": "messages.json index 16 图 17a34d1f", "finding": "完整项目名称：ZKHW-SC-20261019-740 博创 ZKC7151ACPZ-02（C1）-IT-05 200只", "type": "image_pixels"},
+    {"locator": "messages.json index 30 / om_x100b60defa2710a4dc186bfa92d263c 图 570a1db019ag", "finding": "项目 ZKHW-SC-20261118-815 评审中；「终止本次评审」按钮；第2轮修订退回原因「合同审批先暂停，用户要更改合同条款和模糊，正在协商中」；成果第2版修改中", "type": "image_pixels"},
+    {"locator": "messages.json index 31 / om_x100b60de9985c4b0c09ef407adcb589 图 6b031821f56g", "finding": "项目列表含「暂停项目」操作；ZKHW-SC-20261118-815 状态进行中", "type": "image_pixels"},
+    {"locator": "messages.json index 21 图 9c2b7d0c", "finding": "S06-04/S06-BATCH-CLOSE 说明：本批所有实际参与任务办结后确认收尾；本批全部不合格时不办理发货", "type": "image_pixels"},
+    {"locator": "messages.json index 22 / om_x100b606fc51a0868df6fc8c3badabbf", "finding": "治理约束：跳步需在 SOP 预定义；不直接给退回发起人放开权限", "type": "message_text"},
+    {"locator": "messages.json index 36 / om_x100b60d87b9e2cb4c0ccaf8bec9aa96", "finding": "「我们现在不敢动数据库」——后台改数据路径未被采用", "type": "message_text"}
+  ],
+  "tool_calls_summary": "Read/Bash/ViewImage：文档读取 5 次、图片像素核对 8 张、JSON 结构化提取 3 次、哈希计算 1 次；无外部网络与真实系统写入。",
+  "failures_and_recovery": [
+    {
+      "failure": "监控首次以 PowerShell Start-Process 启动失败",
+      "detail": "① Start-Process 因环境变量 http_proxy/HTTP_PROXY 大小写重复报字典键冲突；② 修正后仍失败：PowerShell 传参把中文路径按错误代码页转码，python 收到 mojibake 路径（benchmark娴嬭瘯…），报 run.log.lock Permission denied。",
+      "recovery": "改用纯 ASCII 路径的中转启动器（C:\\Users\\Admin\\AppData\\Local\\Temp\\zk032_monitor_launch.py，内部按 os.listdir 解析真实中文根目录并构造 argv），Start-Process -WindowStyle Hidden 启动成功，binding.json 已核实。",
+      "evidence": "失败启动产生的半成品证据目录已保留并重命名为 logs/native-execution.startfail-20261130T1738，未删除；失败时未读题、未写 output。"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "task_id": "ZK-033",
+  "rubric_version": "0.3.0-dev.2",
+  "submission_id": "20261130-171517-3fe4534a",
+  "submission_sha256": {
+    "answer.md": "f09214e4b071c16890988c440fb5833491d59ab52a231b18cc0338ecfe48febe"
+  },
+  "reviewer": "Codex维护者原件复核",
+  "reviewer_version": "all36-maintainer-initial-20261201-r01",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L69",
+          "quote": "### 4.2 S 编号：只是编号，不是顺序"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L162",
+          "quote": "> \"老师，L 开头的是跨区域连线的标记，不是业务步骤。同一个 L 编号的两个位置是一条线的两端。比如 L0300 表示 S-0006 完成后流转到 S-0007。\""
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L192",
+          "quote": "- 刘旭潮：S 编号不代表连续；L 是跨区连线标记不是业务步骤；合同验收是后期节点、系统配置与前面多步有关联。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01",
+        "C1-E02",
+        "C1-E03"
+      ],
+      "reason": "S身份和L成对跨区连线都非顺序，未建L业务任务",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L143",
+          "quote": "| L0004「后期验收关联」端 | 第 129 行、B 列 | `L0004 后期验收关联 S-0416 合同验收（适用时）/ 后期验收前置，按本次路径` |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L185",
+          "quote": "- 图内 376 个步骤框；`接往`/`承接` 各 247 处、`后期验收关联`/`验收前置来源` 各 79 处。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L218",
+          "quote": "  找同号另一端（接往 ↔ 承接；后期验收关联 ↔ 验收前置来源）"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01",
+        "C2-E02",
+        "C2-E03"
+      ],
+      "reason": "后期验收关联与本步流转不同，多来源按实际选中路径",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L111",
+          "quote": "| `C2264` | 后续去向 | `S-0007 编制质量计划、技术状态管理计划等文件`，`D2264`=**完成后流转** |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L118",
+          "quote": "| `D2270` | `S-0007 …｜查看资料：S-0006 根据立项通知编制替代手 册、设计和开发输入文件清单｜资料：替代手册、设计和开发输入文件清单` |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L188",
+          "quote": "- `S-0007` 的查看资料引用 `S-0006` 的两份输出（`D2270`）。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01",
+        "C3-E02",
+        "C3-E03"
+      ],
+      "reason": "S0006至S0007及C2264/D2270真实定位，独立图检查范围有限",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L46",
+          "quote": "| 明细 | 2190–8245 | `A2190` = \"步骤资料、办理规则和流转明细\"；`A2191:F2191` 为表头：**A=步骤编号、B=类型、C=资料 / 去向、D=完整内容、F=说明** |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L208",
+          "quote": "拿到文件 → 确认是 44203082 澄清版 → 下载后用 WPS/Excel 打开"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L211",
+          "quote": "  明细块读 7 类行：步骤 / 办理说明 / 完成说明 / 工期 / 查看资料 / 输出 / 后续去向"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01",
+        "C4-E02",
+        "C4-E03",
+        "C4-E04"
+      ],
+      "reason": "WPS下载与预览差异、查资料/岗位/后续的方法明确，未全图认证",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": "source_facts原始引文对照原件核读；人工视觉摘要人名仅作检索线索，人员字形不清不据此扣分。business_validation pending; formal eligibility false。记录完整不等于程序完成语义判定。",
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "session_id": null,
+    "model": null,
+    "reasoning_effort": null,
+    "previous_review_access": "accessed",
+    "notes": "非盲维护者初评，知道历史结果与本轮输出摘要；不是独立双评一致性或业务专家验收。没有对参赛者重跑。评审开销不混入执行Token/时间。"
+  }
+}

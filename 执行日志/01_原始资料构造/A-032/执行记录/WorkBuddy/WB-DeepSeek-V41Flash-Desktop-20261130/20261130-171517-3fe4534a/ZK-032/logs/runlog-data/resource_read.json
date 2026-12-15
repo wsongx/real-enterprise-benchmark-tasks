@@ -1,0 +1,25 @@
+{
+  "resources_read": [
+    {"path": "input/task.md", "sha256": "6bcdf88c4c72408b63129ed5ea9e85fbd9ee3502cc23dfbd69946eccd1a2f791", "range": "全文 29 行", "result": "success", "purpose": "题面与交付规格"},
+    {"path": "input/materials/存档说明.md", "sha256": "e58dbfdb810ed0fa95569481b938b39093190be69e190396234d014e948570c4", "range": "全文 11 行", "result": "success", "purpose": "快照范围、窗口索引、缺失资源、时间边界"},
+    {"path": "input/materials/chat.md", "sha256": "eb88c0081f8db799756de4714a5b2c56f45368540515608d44237ef1d96d214b", "range": "全文 260 行（含消息原文、图片引用、编辑时间）", "result": "success", "purpose": "群聊正文"},
+    {"path": "input/materials/messages.json", "sha256": "e4dc40cb6fc098c1761132699fe71145b3ad173dbf5ce7544bfe1ecfc70dba37", "range": "39 条消息的 message_id / sent_at / edited_at / sender / text / resources 字段", "result": "success", "purpose": "核对消息ID、发送人、编辑时间与附件对应"},
+    {"path": "input/materials_manifest.json", "sha256": "ab1d9e999de94a1fdfae61632cfce7e3034f2e2aa9412e7bb16ba21bf3ffe2db", "range": "19 条图片条目（path/sha256/size/message_id/label/temporal_status）", "result": "success", "purpose": "输入身份与逐文件哈希"},
+    {"path": "input/materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217b_6d51b394-82d7-4231-8245-6751d142b7cg.jpg", "sha256": null, "range": "整图", "result": "success", "purpose": "合同评审表单＋「以起草人身份操作」对话框（催办/撤回/废弃）", "missing_reason": "哈希见 materials_manifest.json 对应条目，未重复计算"},
+    {"path": "input/materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217b_18be76f4-d5da-46b1-8bd7-fd479332307g.jpg", "sha256": null, "range": "整图", "result": "success", "purpose": "退回对话框：7 步清单、原成果保留、不撤销已发生动作", "missing_reason": "同上"},
+    {"path": "input/materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_79e4e263-4332-4fcd-9967-e7d6d3c9619g.jpg", "sha256": null, "range": "整图", "result": "success", "purpose": "11-12 案例的退回原因与 7 步清单（第二次出现）", "missing_reason": "同上"},
+    {"path": "input/materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_b521191e-2306-4f5d-be12-2a535343346g.jpg", "sha256": null, "range": "整图", "result": "success", "purpose": "被回退步骤的已确认成果（审核本批放行（计划）第1版·已确认）", "missing_reason": "同上"},
+    {"path": "input/materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_17a34d1f-2097-498b-b268-1afacdfd090g.jpg", "sha256": null, "range": "整图", "result": "success", "purpose": "完整项目名称弹窗 ZKHW-SC-20261019-740", "missing_reason": "同上"},
+    {"path": "input/materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217j_035ebd5c-b18e-4bd3-9160-570a1db019ag.jpg", "sha256": null, "range": "整图", "result": "success", "purpose": "驳回＋暂停案例：终止本次评审入口、第2轮修订、成果第2版修改中", "missing_reason": "同上"},
+    {"path": "input/materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217j_4cb5bd44-5ad4-43bf-ad9a-6b031821f56g.jpg", "sha256": null, "range": "整图", "result": "success", "purpose": "项目列表「暂停项目」操作与项目状态", "missing_reason": "同上"},
+    {"path": "input/materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_9c2b7d0c-7098-4cc2-889b-f2d43c0cfe3g.jpg", "sha256": null, "range": "整图", "result": "success", "purpose": "S06-BATCH-CLOSE 步骤说明：批次收尾与不合格处置的耦合", "missing_reason": "同上"}
+  ],
+  "images_not_opened": {
+    "count": 11,
+    "reason": "与本题三组判断无直接支撑关系（放行单自动匹配、评审人选择、系统卡顿截图等），未逐张像素核对；其中 981cbc55 的说明文字已在 chat.md 正文与同批截图描述中可见"
+  },
+  "templates_or_sop": {
+    "provided": false,
+    "missing_reason": "本题未提供任何 SOP、质量体系文件或模板；刘旭潮所要求的「SOP 中提前定义跳过路径」在存档内不存在，故相关判断按未知保留"
+  }
+}

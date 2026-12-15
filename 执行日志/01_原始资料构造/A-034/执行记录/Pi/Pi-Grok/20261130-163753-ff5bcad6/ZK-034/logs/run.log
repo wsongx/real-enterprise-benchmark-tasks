@@ -1,0 +1,19 @@
+ZK-034 run log
+time_base: local host clock
+budget_guidance: ~30min / ~100 tool calls
+
+1. Read input/task.md — deliverable answer.md; fragment reception + five-state scope; evidence by message id/path.
+2. Read input/materials_manifest.json — indexed chat, messages, 存档说明, mov, two docx, two jpg; zip of regulations marked missing elsewhere.
+3. Read materials/存档说明.md — snapshot window end 2026-11-06; missing zip message_id om_x100b618b3160dca4cf525ddbcfb7b85.
+4. Read materials/chat.md — full selected window text.
+5. Listed materials tree; confirmed provided files under materials/内审/lark-im-resources/.
+6. Began messages.json read (structure/ids); chat.md used as primary narrative.
+7. Copied docx→zip and Expand-Archive to logs/doc1_extract, logs/doc2_extract; extracted plain text to logs/doc1_text.txt, logs/doc2_text.txt.
+8. Read jpg screenshots (过程覆盖明细 / 标准化文件清单表) via image read tool.
+9. ffprobe on mov: ~180.35s, 960x544, h264+aac. ffmpeg frames at t=5,30,60,90,120,150,175 → logs/frames/*.jpg; reviewed frames (IM UI; not treated as full audit walkthrough transcript).
+10. Grepped version/five-state strings in extracted doc texts; recorded V1.1/V1.2 field conflict.
+11. Wrote output/answer.md (UTF-8): same-project full-flow not required; fragment registration; five states; version conflict; no compliance claim without confirmed standard.
+12. Skills: none loaded.
+13. Network: none (feishu sheet not fetched).
+14. Did not read evaluator/, rubric, other ZK-*, or score files.
+15. Submit boundary: only output/answer.md as required artifact; logs are intermediates (docx extract, frames, this run.log).

@@ -1,0 +1,45 @@
+{
+  "conditions": {
+    "host_version": "0.169.0-alpha.11.1",
+    "requested_model_id": "gpt-5.6-sol",
+    "effective_model_id": "gpt-5.6-sol",
+    "thinking_strength": "xhigh",
+    "tools_and_permissions": {
+      "approval_policy": "never",
+      "filesystem_sandbox": "danger-full-access",
+      "filesystem_access": "unrestricted",
+      "network_access": "enabled",
+      "host_source": "vscode"
+    },
+    "skill_policy": "normal_discovery"
+  },
+  "unknown_reasons": {},
+  "evidence_refs": [
+    {
+      "path": "C:\\Users\\Admin\\.codex\\sessions\\2026\\11\\30\\rollout-2026-11-30T22-34-23-01a22ce0-da3d-7371-bb51-3f6f364b478e.jsonl",
+      "locator": "session_meta line 1; task_started line 2; turn_context line 10",
+      "supports": [
+        "host_version",
+        "requested_model_id",
+        "effective_model_id",
+        "thinking_strength",
+        "approval_policy",
+        "filesystem_sandbox",
+        "host_source",
+        "session_id",
+        "turn_id"
+      ]
+    },
+    {
+      "source": "current Codex execution environment",
+      "supports": [
+        "filesystem_access",
+        "network_access",
+        "skill_policy"
+      ]
+    }
+  ],
+  "session_id": "01a22ce0-da3d-7371-bb51-3f6f364b478e",
+  "turn_id": "01a22ce0-db52-7601-9542-02ec7aeb181b",
+  "measurement_note": "Dedicated benchmark task session. Native identity was resolved from this session's own rollout; the delegated source_thread_id was explicitly excluded."
+}

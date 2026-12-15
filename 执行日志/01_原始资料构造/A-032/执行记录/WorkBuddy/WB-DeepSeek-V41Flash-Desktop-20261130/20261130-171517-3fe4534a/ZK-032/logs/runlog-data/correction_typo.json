@@ -1,0 +1,8 @@
+{
+  "corrects": [],
+  "clarifies_seq": 5399,
+  "note": "交付物 answer.md 页首写「及 18 张随附图片」，实际本题 lark-im-resources 下为 19 个图片文件，materials_manifest.json 亦为 19 条，chat.md 正文引用图片 19 处。该处为笔误。",
+  "handling": "output 已于 seq 5399 冻结（sha256 7645c539…de230a），为不破坏冻结边界，未回改正文；按 run-log-3「不回写旧行、纠正用 CORRECTION」在此披露，评审可按正确数量 19 核对材料清单。",
+  "evidence": ["input/materials_manifest.json 条目数 19", "input/materials/ZKHW-AI应用-销售管理/lark-im-resources/ 文件数 19", "RESOURCE_READ(seq 5386) 记录已读 8 张、未打开 11 张，合计 19"],
+  "artifact_hash_unchanged": "7645c5396a102f11e8f6dbc29599c793cbe83eec0f7e2f7d88504ffa15de230a"
+}

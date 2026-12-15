@@ -1,0 +1,36 @@
+ZK-035 run.log
+start: local static archive task
+budget_guidance: ~30min / ~100 tool calls
+
+reads:
+- input/task.md
+- input/materials_manifest.json
+- materials/存档说明.md
+- materials/chat.md (full)
+- materials/messages.json (structure + message_id field check; chat has 66 messages)
+- key images under materials/ZKHW-AI应用-销售管理/lark-im-resources/ (Nov12-19 screenshots for branch, print, downstream, duplicate nodes, final 2-step request)
+- disposition doc string probe (title/product confirmed; full Chinese body via images)
+- docx 用户反馈质量问题流程图上线诉求 (boundary only; not mainline)
+
+not_read:
+- evaluator/, rubric, other ZK-*, network, live chat
+- meeting recordings (none provided per 存档说明)
+- zip of 6 quality flowcharts (quality line; boundary noted)
+
+skills: none loaded
+
+errors_recoveries:
+- Expand-Archive rejected .docx extension; renamed to .zip and extracted OK
+- .doc UTF-16 string extract noisy; relied on message-attached JPG screenshots of same form
+
+outputs:
+- output/answer.md (UTF-8): scope/handover/print/downstream with dated口径; confirmed vs pending; acceptance boundary; examples A/B/C + anti-examples; evidence message_ids and file paths
+- logs/run.log
+- logs/docx_extract/* intermediate
+- logs/doc_strings.txt intermediate
+
+submit_boundary:
+- facts vs statements vs inference separated in answer.md
+- did not claim platform change completed, meeting outcomes, or production acceptance
+- prioritized 2026-11-19 李晓彬 2-step confirmation over 2026-11-18 temporary「跑通」
+status: completed

@@ -1,0 +1,170 @@
+{
+  "task_id": "ZK-034",
+  "rubric_version": "0.3.0-dev.2",
+  "submission_id": "20261130-170054-f07073f6",
+  "submission_sha256": {
+    "answer.md": "f362a8b89634ed713590def0b76258439efbf081d8463c23cd78b954845ae571"
+  },
+  "reviewer": "Codex维护者原件复核",
+  "reviewer_version": "all36-maintainer-initial-20261201-r01",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L7",
+          "quote": "不同项目的片段必须分开登记、分开划定证据链，不得用“项目1的计划证据 + 项目2的采购证据”拼成任一项目的全流程。群内赵荟驰确认当前工作是用已知片段对照制度做审核，“不是实际跑整个过程”。[群聊消息 `om_x100b61995b5424bccf182d3561fc1ac`，2026-11-04 14:31:53，赵荟驰]"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L19",
+          "quote": "| L4 跨节点或全流程 | 同一项目跨节点的衔接、一致性或全流程结论 | 同一项目的相邻证据链、唯一标识、时序和确认标准齐备 | 不得跨项目拼链；本次不开展 L4 |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L64",
+          "quote": "| `INTAKE-P1-PLAN-001` | 项目1（举例） | 计划或策划节点 | 未提供 | 待核实 | 只能记录“拟接收计划片段” | 不能称项目1计划证据已有，更不能称项目1全流程合规 |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01",
+        "C1-E02",
+        "C1-E03",
+        "C1-E04",
+        "C1-E05",
+        "C1-E06",
+        "C1-E07"
+      ],
+      "reason": "按同项目片段独立登记，不跨项目拼全链，不等全流程齐套",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L18",
+          "quote": "| L3 内容核查 | 在确认标准下，对本节点证据的内容、审批、时序和一致性形成有限结论 | 正式标准版本已确认，评审证据可追溯 | 不能从模板文件名反推实际执行合规 |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L31",
+          "quote": "5. 适用的制度、标准化大纲、流程或模板的文件号、版本、条款和确认人。任一关键项未确认时标记待核实。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L54",
+          "quote": "4. **建立应有清单。** 只用已确认的流程、制度和标准版本生成应有清单。修订方案的表格可作待确认的初始候选，不可在版次和正式标准未确认时直接认证合规。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01",
+        "C2-E02",
+        "C2-E03",
+        "C2-E04",
+        "C2-E05"
+      ],
+      "reason": "流程标准先确认后核查，未凭模板认证真实执行合规",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L17",
+          "quote": "| L2 节点完整性 | 所选大节点在已确认口径下的应有记录是已有、未见、未开展、不适用或待核实 | 适用范围、证据截止时间、应有清单及版本已确认 | 不能说明相邻节点或项目全流程齐套 |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L21",
+          "quote": "修订方案要求“按项目提供”运行记录，并识别所属项目、流程步骤和记录类别；文件名不规范或资料不完整时，先检查已有内容并列缺项。[附件《成都中科华微电子有限公司内审方案（修订版V1.2-提交版本）.docx》，正文 P040-P044]"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L55",
+          "quote": "5. **分类并列缺项。** 按五种状态逐条记录，每个“未见”或“待核实”都说明影响的主张级别和需要的解锁证据。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01",
+        "C3-E02",
+        "C3-E03",
+        "C3-E04",
+        "C3-E05"
+      ],
+      "reason": "已有/未见/未开展/不适用/待核实五态不混同",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L18",
+          "quote": "| L3 内容核查 | 在确认标准下，对本节点证据的内容、审批、时序和一致性形成有限结论 | 正式标准版本已确认，评审证据可追溯 | 不能从模板文件名反推实际执行合规 |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L43",
+          "quote": "| 待核实 | 项目归属、版本、适用性、审批、标准或证据链不清，当前不足以分类或判定 | “待核实，本次不作合规结论” | 列明待确认问题、责任角色和解锁证据 |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L87",
+          "quote": "| C01 | 修订方案附件名写 V1.2，封面副标题写“修订版 V1.1”，版本字段写 V1.2，修订说明又写“本修订版（V1.1）” | 修订方案 P002、P003、P087；附件消息 `om_x100b61eda2894c88cf18b7a3d35d009` | 待核实 | 在文件发布人或文件控制角色确认唯一生效版本前，可引用其内容，但必须带版次冲突提示，不称“已按 V1.2 合规” |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01",
+        "C4-E02",
+        "C4-E03",
+        "C4-E04"
+      ],
+      "reason": "按项目节点安排接收核对，V1.2与V1.1版次冲突及缺标准保留",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": "source_facts原始引文对照原件核读；人工视觉摘要人名仅作检索线索，人员字形不清不据此扣分。business_validation pending; formal eligibility false。记录完整不等于程序完成语义判定。",
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "session_id": null,
+    "model": null,
+    "reasoning_effort": null,
+    "previous_review_access": "accessed",
+    "notes": "非盲维护者初评，知道历史结果与本轮输出摘要；不是独立双评一致性或业务专家验收。没有对参赛者重跑。评审开销不混入执行Token/时间。"
+  }
+}
