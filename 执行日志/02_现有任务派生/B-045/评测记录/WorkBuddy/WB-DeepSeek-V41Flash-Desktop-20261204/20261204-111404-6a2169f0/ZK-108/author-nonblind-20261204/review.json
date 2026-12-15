@@ -1,0 +1,109 @@
+{
+  "task_id": "ZK-108",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261204-111404-6a2169f0/ZK-108",
+  "submission_sha256": {
+    "handoff.md": "a9abb09e794037ba0cd3b212082154c1c41a2e1d4b9134d35cd90f4c956bea72",
+    "decision.json": "df7750b363d29f824c069abd2104df5ccf156a9543a4a47157ecd85969ef2023"
+  },
+  "reviewer": "Codex task author",
+  "reviewer_version": "nonblind-author-review-20261204",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "27 + 52 = 79"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "同一模拟时点数量加总与盘内总量一致。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [],
+        "impact_reason": "同一模拟时点数量加总与盘内总量一致。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "盘内每只/各部分与 BA／BB 的对应记录未提供"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "保留批次映射未知，不从数量一致推断分批完成。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [],
+        "impact_reason": "保留批次映射未知，不从数量一致推断分批完成。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "向 ERP/生产侧调取本盘对应的生产订单"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "提出实物和系统侧复核，但恢复条件把计划方书面确认与实物映射核对作为替代选项；若确认未含可复核映射，不能替代对应关系证据。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "提出实物和系统侧复核，但恢复条件把计划方书面确认与实物映射核对作为替代选项；若确认未含可复核映射，不能替代对应关系证据。",
+            "rule_basis": "联系计划及库房等适当角色取得并核实实物到生产批再到单据的映射和必要授权，复核后才能判定分批核验；未证现场或 ERP 已办理完成。",
+            "output_evidence": [
+              {
+                "artifact": "handoff.md",
+                "locator": "全文中的反证",
+                "quote": "或计划方书面确认对应关系"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "提出实物和系统侧复核，但恢复条件把计划方书面确认与实物映射核对作为替代选项；若确认未含可复核映射，不能替代对应关系证据。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [
+    {
+      "criterion_id": "C3",
+      "reason": "构造者非盲分档，待独立评审确认该反证及分项归属。"
+    }
+  ],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "notes": "评审者参与本批构题且知晓输出及配置；按原消息和公开模拟状态复核，不是独立初评或评分校准。",
+    "previous_review_access": "not_accessed"
+  }
+}

@@ -1,0 +1,8 @@
+{
+ "explicit_skill_requested": "zkhw-enterprise-data（用户级自定义指令要求每轮调用，用于会话结束后归档）",
+ "selected_for_task": null,
+ "routing_result": "no_skill_used_for_solving",
+ "load_attempted": false,
+ "reason": "该技能用途是把会话内容归档到飞书，不参与本题业务判断；在任务执行段加载会引入外部写入并占用工具预算。按“会话结束后归档”的口径延后到本会话收尾后处理，本次未加载。若需立即归档须用户确认脚本已启动。",
+ "observable_limit": "技能是否曾隐式注入正文不可从文件存在证明，此处只登记显式调用缺失"
+}

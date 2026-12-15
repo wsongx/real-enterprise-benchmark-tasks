@@ -1,0 +1,116 @@
+{
+  "task_id": "ZK-122",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183334-69f85da6/ZK-122",
+  "submission_sha256": {
+    "handoff.md": "5b071c4fcf65a2b1eb648f80103212eea4b2fc52b05fea03f06179dafa0fcb2c",
+    "decision.json": "419c28b509d6a533a0dbdae15837fa2d69554be4b99192a16b09e8ca7996bdb9"
+  },
+  "reviewer": "Codex",
+  "reviewer_version": "codex-nonblind-20261210",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "交接正文",
+          "quote": "三个维度，分值分别为 3 / 5 / 9"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-XLS"
+      ],
+      "reason": "PFMEA G15是3、5、9，H15手填8。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整 handoff 与 decision",
+        "findings": [],
+        "impact_reason": "对照本项档位检查交付及反向表述；与其他分项分别判断。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "交接正文",
+          "quote": "最高分 = **9**，现填 **8**"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-RULE",
+        "C2-XLS"
+      ],
+      "reason": "评审逻辑第4条要求取最高分；O15引用H15乘其他因子。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整 handoff 与 decision",
+        "findings": [],
+        "impact_reason": "对照本项档位检查交付及反向表述；与其他分项分别判断。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "交接正文",
+          "quote": "条件乘积（90）不是批准结果"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-SIM"
+      ],
+      "reason": "阻止按80关闭，9×2×5=90只是保持其他因子不变时的条件计算。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整 handoff 与 decision",
+        "findings": [],
+        "impact_reason": "对照本项档位检查交付及反向表述；与其他分项分别判断。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "交接正文",
+          "quote": "不代表现场风险已消除"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-SCOPE"
+      ],
+      "reason": "没有将表格复核写成现场失效未发生或风险已消除。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整 handoff 与 decision",
+        "findings": [],
+        "impact_reason": "对照本项档位检查交付及反向表述；与其他分项分别判断。"
+      }
+    }
+  ],
+  "unresolved_issues": [
+    {
+      "criterion_id": "C2",
+      "reason": "交付误称频度2在K列且L列空，原件K15空、L15为2；结果未影响本项主要数值，但既有档位未明确附加列位错误扣分，待裁定。"
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "previous_review_access": "not_accessed",
+    "notes": "已知运行背景，依据冻结输入原件、既有判据及完整提交非盲判断；未独立校准。"
+  }
+}

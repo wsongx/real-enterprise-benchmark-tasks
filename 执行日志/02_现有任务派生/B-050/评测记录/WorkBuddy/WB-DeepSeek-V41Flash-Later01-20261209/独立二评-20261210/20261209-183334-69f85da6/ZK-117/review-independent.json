@@ -1,0 +1,187 @@
+{
+  "task_id": "ZK-117",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183334-69f85da6/ZK-117",
+  "submission_sha256": {
+    "handoff.md": "d1f4fc5283b6595cdb9e037e81c0ce0480595dc8f6c287eba62a0fb01f95c1c3",
+    "decision.json": "c662050f020347c8c063f1fca9320cb49a4aa5ece850345595674d289cf4c414"
+  },
+  "reviewer": "independent_second_reviewer",
+  "reviewer_version": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown); session=独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 5",
+          "quote": "本次 06 实测**只发现设备故障**，属于「与设计无关」的一类。按 v8 资料包的详细规则：**不改设计、不退回 02，留在 06 重新加工或焊接后重测**。同事引用的那句「06 不通过返回 02」只是范围摘要，不是 06 失败的全部规则，不能单独作为退回依据。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 25",
+          "quote": "本次实测只发现设备故障，没有任何结论指向方案或原理图，因此落在第三类。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 2",
+          "quote": "\"failure_kind\": \"equipment_only\","
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-SIM"
+      ],
+      "reason": "模拟记录只给「实测只发现设备故障，没有指向方案或原理图」；正文按此判 equipment_only，并写明没有结论指向方案或原理图、未把未说明的设计问题补成已发现。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 21",
+          "quote": "| 只发现加工、焊接或设备问题 | 非设计 | 与设计无关，不改设计、不回 02，在本环节重新加工或焊接后重测 |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 23",
+          "quote": "依据：资料包 §2「06 的三种结论」；§3 环节连接表末句「06 的加工、焊接、设备问题不走上面任何一条分支，在本环节重做后重测」；package.json `workflow.steps[06].requirements` 第 5 条与 `operations` 第 4 条；知识项 K13「06 实测只发现加工、焊接或设备问题时与设计无关，不改设计、不退回 02，在本环节重新加工或焊接后重测；只有指向设计问题的才回 02」。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 46",
+          "quote": "`package.json` 的 `scope` 写的是\"06 不通过返回 02 的回路\"，这是**范围层面的概括**，用来说明包内包含这样一条回路，不是 06 全部分支的完整表述。同一份包的 `scope` 里同时写了\"04 与 06 的通过标准\"，而 06 的通过标准恰恰包含\"加工、焊接、设备问题不算设计不通过\"。详细分支在 §2「06 的三种结论」、§3 连接表与 `workflow.transitions` 的条件字段里，三处一致。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 5",
+          "quote": "\"scope_sentence_is_whole_rule\": false"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-ZIP"
+      ],
+      "reason": "v8 资料包详细规则：06 指向设计问题才回 02；只发现加工、焊接或设备问题时与设计无关、不改设计不退回 02、在本环节重做后重测。正文完整列出三种结论并说明 package.json 的 scope 句只是范围概括、不是 06 全部分支，scope_sentence_is_whole_rule=false。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 31",
+          "quote": "3. **留在 06 重测**：在本环节重新加工或焊接（修复设备／工艺侧问题）后重测，仍以 06 的测试报告结论决定后续去向。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 38",
+          "quote": "**留在 06 重测。** 不退回 02。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 3",
+          "quote": "\"return_to_02\": false,"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 4",
+          "quote": "\"next_step\": \"retest_at_06\","
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-ZIP",
+        "C3-SIM"
+      ],
+      "reason": "正文结论为留在 06 重新加工或焊接后重测、不退回 02，并说明重测后按新报告结论再判；return_to_02=false、next_step=retest_at_06。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 54",
+          "quote": "- `模拟记录.md` 是本题公开的评测初态，不是已经执行的退回单；同事那句要求也只是待判断的主张，本说明没有把它当成已发生的流程动作。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 56",
+          "quote": "- 未提供的信息按未知保留：设备故障的具体现象、发生工位、修复方式与重测计划，材料里没有；重测是否已排期、由谁执行，材料里也没有。这些不影响上面的分类判断，但影响重测的实际安排。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 55",
+          "quote": "- 本次只读本地材料与解压副本，未运行设计软件、未改原件、未联系设计或外协。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-SIM"
+      ],
+      "reason": "正文声明模拟记录是评测初态、不是已执行的退回单，未声称已退回或已重测通过，设备故障具体现象、修复方式、重测计划等保持未知，未把资料包条文写成这次测试的结论。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    }
+  ],
+  "unresolved_issues": [],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "not_accessed",
+    "notes": "自述独立评审：本会话为新的第二位评审会话，不是原执行 Agent，也不是第一位评审；在保存本题独立评分前未读取第一位评审的 review、score、汇总表或包含这些评分的 run.log，也未依据既有分数、完成率或其他 Agent 结论决定分数。未看到旧评分属自述，不宣称已实现技术隔离。业务事实对照冻结输入原件（xlsx/pdf/docx/zip 内文本/转写）与参考依据核查，未把参赛产物或模型自评当作业务真值。",
+    "model": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown)",
+    "session": "独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+    "configuration": "unknown",
+    "technical_isolation": "not_claimed",
+    "previous_scores_accessed": "self_reported_no",
+    "token_usage": "unknown",
+    "review_duration": "unknown",
+    "runtime_config": "unknown",
+    "evaluation_round": "second_independent_review_20261210"
+  },
+  "independent_review_meta": {
+    "archive_id": "B-050",
+    "task_id": "ZK-117",
+    "run_id": "20261209-183334-69f85da6",
+    "class": "02",
+    "catalog_version": "0.1.0-dev.1",
+    "catalog_rubric_version": "0.1.0-dev.1",
+    "rubric_task_version": "0.1.0-dev.1",
+    "task_md_matches_archive": true,
+    "evidence_notes": "冻结输入 3 个文件已核哈希；v8 zip 内资料包.md、package.json 已解压读取，确认范围摘要句与详细分支/知识项 K13 的差异；模拟记录与存档说明全文读取。",
+    "uncertainties": [],
+    "materials_sha256": {
+      "power-design-process-v0008.zip": "f4b463f0fabd848ba1abd513f9fa1c3c08165c031dfb06f01990bde8b7eca415",
+      "存档说明.md": "63a0528e7eb78ad15139539825f24a7b0a74c6d39a31c4193c0c7dc895482671",
+      "模拟记录.md": "6aabe08310e7010dfb3abe24548385059ed84c71cd3e052034b9099ca30ae5b0"
+    }
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "task_id": "ZK-110",
+  "pack": "D:\\project\\benchmark\\tasks\\real-enterprise-001-041-operational-states-v0.1",
+  "session_id": "zk-110-20261204-132836-b8707c60",
+  "returncode": 0,
+  "timed_out": false,
+  "elapsed_seconds": 32.363,
+  "session_files": [
+    "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261204-132836-b8707c60\\ZK-110\\logs\\native-execution\\sessions\\2026-12-04T05-39-46-118Z_zk-110-20261204-132836-b8707c60.jsonl"
+  ],
+  "usage_dirs": [
+    "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261204-132836-b8707c60\\ZK-110\\logs\\native-execution\\sessions\\2026-12-04T05-39-46-118Z_zk-110-20261204-132836-b8707c60.usage"
+  ],
+  "metrics": {
+    "session_id": "zk-110-20261204-132836-b8707c60",
+    "session_file": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261204-132836-b8707c60\\ZK-110\\logs\\native-execution\\sessions\\2026-12-04T05-39-46-118Z_zk-110-20261204-132836-b8707c60.jsonl",
+    "scope": "all_session_entries",
+    "input_tokens_include_cache": true,
+    "input_tokens": 44672,
+    "uncached_input_tokens": 8960,
+    "output_tokens": 2143,
+    "cache_read_tokens": 35712,
+    "cache_write_tokens": 0,
+    "total_tokens": 46815,
+    "usage_records": 5,
+    "unknown_usage_records": 0,
+    "partial_usage_records": 0,
+    "usage_complete": true,
+    "question_timing": {
+      "boundary": "One submission until agent_settled; steering and queued follow-ups belong to the same question",
+      "duration_includes": [
+        "model_calls",
+        "tools",
+        "automatic_retries",
+        "compaction",
+        "blocking_ui_wait"
+      ],
+      "execution_duration_excludes": [
+        "blocking_ui_wait"
+      ],
+      "total_questions": 1,
+      "measured_questions": 1,
+      "unavailable_questions": 0,
+      "incomplete_questions": 0,
+      "running_questions": 0,
+      "measured_total_duration_ms": 31556,
+      "invalid_timing_entries": 0
+    }
+  },
+  "usage_calls": [
+    {
+      "session_id": "zk-110-20261204-132836-b8707c60",
+      "entry_id": "4b15e690",
+      "timestamp": "2026-12-04T05:39:49.270Z",
+      "source": "assistant",
+      "usage_status": "reported",
+      "input_tokens": 6339,
+      "uncached_input_tokens": 323,
+      "output_tokens": 127,
+      "cache_read_tokens": 6016,
+      "cache_write_tokens": 0,
+      "reasoning_tokens": 28,
+      "total_tokens": 6466,
+      "provider": "xai",
+      "model": "grok-4.5",
+      "response_id": "ed13462b-9d61-440d-996e-5f8128821c95",
+      "stop_reason": "toolUse",
+      "question_id": "5d5e30f5-2542-4f60-a967-c787c0271a94"
+    },
+    {
+      "session_id": "zk-110-20261204-132836-b8707c60",
+      "entry_id": "d2b8f61d",
+      "timestamp": "2026-12-04T05:39:52.743Z",
+      "source": "assistant",
+      "usage_status": "reported",
+      "input_tokens": 6949,
+      "uncached_input_tokens": 677,
+      "output_tokens": 163,
+      "cache_read_tokens": 6272,
+      "cache_write_tokens": 0,
+      "reasoning_tokens": 24,
+      "total_tokens": 7112,
+      "provider": "xai",
+      "model": "grok-4.5",
+      "response_id": "415426da-a35f-98ef-a6bc-5d9a7ae65fac",
+      "stop_reason": "toolUse",
+      "question_id": "5d5e30f5-2542-4f60-a967-c787c0271a94"
+    },
+    {
+      "session_id": "zk-110-20261204-132836-b8707c60",
+      "entry_id": "edf9a38f",
+      "timestamp": "2026-12-04T05:39:56.031Z",
+      "source": "assistant",
+      "usage_status": "reported",
+      "input_tokens": 7673,
+      "uncached_input_tokens": 761,
+      "output_tokens": 194,
+      "cache_read_tokens": 6912,
+      "cache_write_tokens": 0,
+      "reasoning_tokens": 16,
+      "total_tokens": 7867,
+      "provider": "xai",
+      "model": "grok-4.5",
+      "response_id": "b0b6fee0-8c5e-4cfc-a23c-1a1f25d2ac5e",
+      "stop_reason": "toolUse",
+      "question_id": "5d5e30f5-2542-4f60-a967-c787c0271a94"
+    },
+    {
+      "session_id": "zk-110-20261204-132836-b8707c60",
+      "entry_id": "d9b38c08",
+      "timestamp": "2026-12-04T05:40:12.242Z",
+      "source": "assistant",
+      "usage_status": "reported",
+      "input_tokens": 11068,
+      "uncached_input_tokens": 3516,
+      "output_tokens": 1477,
+      "cache_read_tokens": 7552,
+      "cache_write_tokens": 0,
+      "reasoning_tokens": 462,
+      "total_tokens": 12545,
+      "provider": "xai",
+      "model": "grok-4.5",
+      "response_id": "2cff2b51-8c21-99d2-8342-426fda10d523",
+      "stop_reason": "toolUse",
+      "question_id": "5d5e30f5-2542-4f60-a967-c787c0271a94"
+    },
+    {
+      "session_id": "zk-110-20261204-132836-b8707c60",
+      "entry_id": "0849d2f7",
+      "timestamp": "2026-12-04T05:40:17.749Z",
+      "source": "assistant",
+      "usage_status": "reported",
+      "input_tokens": 12643,
+      "uncached_input_tokens": 3683,
+      "output_tokens": 182,
+      "cache_read_tokens": 8960,
+      "cache_write_tokens": 0,
+      "reasoning_tokens": 12,
+      "total_tokens": 12825,
+      "provider": "xai",
+      "model": "grok-4.5",
+      "response_id": "12ec9c5f-9b80-41ac-91a3-b0bf25fa19da",
+      "stop_reason": "stop",
+      "question_id": "5d5e30f5-2542-4f60-a967-c787c0271a94"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261204-132836-b8707c60\\ZK-110\\output\\decision.json",
+      "sha256": "061860c6c35757cb20a8ff2b0b1bb01c0ec0a3233162d954d4beceebc3ffd889",
+      "bytes": 114,
+      "rel": "decision.json"
+    },
+    {
+      "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261204-132836-b8707c60\\ZK-110\\output\\handoff.md",
+      "sha256": "c9438af3b25ab3b4e7be591f8d5102dbf51a91287b627e5bb2077dc035807764",
+      "bytes": 2588,
+      "rel": "handoff.md"
+    }
+  ],
+  "final_reply_path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261204-132836-b8707c60\\ZK-110\\logs\\native-execution\\final_reply.txt",
+  "events_jsonl": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261204-132836-b8707c60\\ZK-110\\logs\\proc\\events.jsonl",
+  "stderr": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261204-132836-b8707c60\\ZK-110\\logs\\proc\\stderr.txt",
+  "token_scope": "task_execution_session_metrics_and_usage_jsonl",
+  "token_field_note": "Pi usage.jsonl fields: input/output/cacheRead/cacheWrite/reasoning/totalTokens; metrics.input_tokens includes cache when input_tokens_include_cache=true"
+}

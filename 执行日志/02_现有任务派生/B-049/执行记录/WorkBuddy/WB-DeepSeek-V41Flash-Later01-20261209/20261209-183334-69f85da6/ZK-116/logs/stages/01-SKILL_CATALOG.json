@@ -1,0 +1,33 @@
+{
+  "session_id": "333f2121-8e7a-4edd-a27d-584c319b8773",
+  "catalog_visible_count": "宿主当次注入的用户级/内置/连接器技能目录（未逐一枚举全量）",
+  "relevant_candidates": [
+    {
+      "name": "zkhw-enterprise-data",
+      "scope": "user",
+      "desc": "从任务可见上下文提取用户原文、AI交付正文与输入输出文件，复用飞书写表能力归档；用户级自定义指令要求每轮加载"
+    },
+    {
+      "name": "workbuddy-office-routing",
+      "scope": "builtin",
+      "desc": "本地 Office/PDF 读取与创建的路由入口；本题材料含 docx，需先路由"
+    },
+    {
+      "name": "workbuddy-sheetagent",
+      "scope": "builtin",
+      "desc": "本地表格读取/分析/编辑的统一入口；本题材料含 xlsx"
+    },
+    {
+      "name": "workbuddy-docx / workbuddy-local-office-edit",
+      "scope": "builtin",
+      "desc": "Word 新建与就地编辑；本题只需读取，未选"
+    },
+    {
+      "name": "workbuddy-pptx / tencent-xmind / workbuddy-pdf",
+      "scope": "builtin",
+      "desc": "PPT、脑图、PDF；本题无对应材料，未进入候选"
+    }
+  ],
+  "catalog_snapshot_basis": "宿主当次注入的技能清单，非事后磁盘扫描",
+  "parse_errors": []
+}

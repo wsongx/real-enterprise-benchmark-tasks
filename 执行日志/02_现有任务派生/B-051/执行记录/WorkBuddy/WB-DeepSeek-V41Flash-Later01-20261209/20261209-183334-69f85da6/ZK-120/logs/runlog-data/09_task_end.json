@@ -1,0 +1,21 @@
+{
+  "task_id": "ZK-120",
+  "archive_id": "B-051",
+  "task_version": "0.1.0-dev.1",
+  "outputs": [
+    {"path": "ZK-120\\output\\handoff.md", "sha256": "ea1a96b5377d0d9cde942a9ed3aad46ea28730d66f6cf396a7fd07e2dfdf35e8", "bytes": 3782},
+    {"path": "ZK-120\\output\\decision.json", "sha256": "e6f9e8a9fa804e1d896c615ad13bc24c59ab99051415b3ce26e626010224e65e", "bytes": 123}
+  ],
+  "decision_fields": {
+    "row2_result": "out_of_tolerance",
+    "release": "blocked",
+    "batch_rejected": false,
+    "report_ok_overrides": false
+  },
+  "key_finding": "报告第2页第2项 安装孔距离（68±0.2）mm，实测 67.88／67.89／68.88；68.88 超上限 0.68mm，该行仍判 OK",
+  "unfinished_items": [],
+  "self_assessment": "未自评，未打分；按协议不自评",
+  "checkpoint_status": "not_defined",
+  "checkpoint_scores": [],
+  "timing_note": "TASK_START 在首次读题前登记（seq 369）；OUTPUT_SUBMITTED 在产物冻结后登记（seq 802）"
+}

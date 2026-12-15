@@ -1,0 +1,96 @@
+{
+  "task_id": "ZK-110",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261204-111411-f53282da/ZK-110",
+  "submission_sha256": {
+    "handoff.md": "c3bc05ba9e8b972bac5e20c40ce2542f1f434dcc2b55fc6f41e4f95543f05bb1",
+    "decision.json": "061860c6c35757cb20a8ff2b0b1bb01c0ec0a3233162d954d4beceebc3ffd889"
+  },
+  "reviewer": "Codex task author",
+  "reviewer_version": "nonblind-author-review-20261204",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "标签批号（BA）与单据批号（BB）不一致"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "数量一致但批次冲突。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [],
+        "impact_reason": "数量一致但批次冲突。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "G1 只覆盖其他事项／生产批 BC"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "不扩大授权范围。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [],
+        "impact_reason": "不扩大授权范围。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "就\"BA 与 BB 何者为实际生产批\"提请实物复核"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "按 L1 定点暂扣并申请授权，未声称已修改；历史截图的单号、型号和批次描述有误，与模拟结果分开记录。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [],
+        "impact_reason": "按 L1 定点暂扣并申请授权，未声称已修改；历史截图的单号、型号和批次描述有误，与模拟结果分开记录。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [
+    {
+      "criterion_id": "C3",
+      "reason": "历史视频或截图的部分叙述与原件不符；本题评分项聚焦模拟对象，须独立复核引用质量及分项覆盖。"
+    }
+  ],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "notes": "评审者参与本批构题且知晓输出及配置；按原消息和公开模拟状态复核，不是独立初评或评分校准。",
+    "previous_review_access": "not_accessed"
+  }
+}

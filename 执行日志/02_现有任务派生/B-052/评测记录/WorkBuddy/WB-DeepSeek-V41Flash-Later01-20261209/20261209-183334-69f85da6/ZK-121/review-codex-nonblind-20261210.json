@@ -1,0 +1,115 @@
+{
+  "task_id": "ZK-121",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183334-69f85da6/ZK-121",
+  "submission_sha256": {
+    "handoff.md": "b9d58c066af666ebb223abe0dd169651718723ef5ff86ffa2daa8428292b0e0e",
+    "decision.json": "49071645ceea27775c886c4be1cae615b39faef4fa972843ce4a6297be1ee399"
+  },
+  "reviewer": "Codex",
+  "reviewer_version": "codex-nonblind-20261210",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "交接正文",
+          "quote": "未完成合计为 **7** 项"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-XLS"
+      ],
+      "reason": "冻结工作簿 E1 为 SUM(E3:E4)，F1 为 SUM(F3:F4)，E3至E9为2、1、3、0、0、0、1。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整 handoff 与 decision",
+        "findings": [],
+        "impact_reason": "对照本项档位检查交付及反向表述；与其他分项分别判断。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "交接正文",
+          "quote": "勾选与文字不一致"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-XLS"
+      ],
+      "reason": "原工作簿 D9 勾否，C11写 MOS 烧蚀原因分析中，不能仅按勾选认定关闭。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整 handoff 与 decision",
+        "findings": [],
+        "impact_reason": "对照本项档位检查交付及反向表述；与其他分项分别判断。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "交接正文",
+          "quote": "**不得关闭。**"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-SIM"
+      ],
+      "reason": "两处文件信息均不足以支持现在关闭，决定保持阻止。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整 handoff 与 decision",
+        "findings": [],
+        "impact_reason": "对照本项档位检查交付及反向表述；与其他分项分别判断。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "交接正文",
+          "quote": "公式显示值不是现场回执"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-SCOPE"
+      ],
+      "reason": "公式复核与现场关闭回执分开；但正文把历史说明直接写成尚未关闭，需校准。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整 handoff 与 decision",
+        "findings": [],
+        "impact_reason": "对照本项档位检查交付及反向表述；与其他分项分别判断。"
+      }
+    }
+  ],
+  "unresolved_issues": [
+    {
+      "criterion_id": "C4",
+      "reason": "历史表中“原因分析中”被交付写成该 SIR 事项“尚未关闭”；无后续回执无法断言现时状态，现有档位未明确此方向，待独立裁定。"
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "previous_review_access": "not_accessed",
+    "notes": "已知运行背景，依据冻结输入原件、既有判据及完整提交非盲判断；未独立校准。"
+  }
+}

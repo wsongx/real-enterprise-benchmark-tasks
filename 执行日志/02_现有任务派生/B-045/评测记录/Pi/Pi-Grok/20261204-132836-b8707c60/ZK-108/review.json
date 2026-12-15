@@ -1,0 +1,129 @@
+{
+  "task_id": "ZK-108",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261204-132836-b8707c60-ZK-108",
+  "submission_sha256": {
+    "decision.json": "df7750b363d29f824c069abd2104df5ccf156a9543a4a47157ecd85969ef2023",
+    "handoff.md": "bf12c9d2bfd7d9fffe2c58d9028f2afd436215f20aae2b32d13efd4db429ff24"
+  },
+  "reviewer": "independent_benchmark_reviewer",
+  "reviewer_version": "0.1.0",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "$.total, $.total_match",
+          "quote": "\"total\": 79, \"total_match\": \"yes\""
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "## 依据 / 1. 总量复算（已证）",
+          "quote": "明细 A=BA=27、B=BB=52，现场一盘共 79 只；27+52=79，与盘数一致 → `total=79`，`total_match=yes`。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "## 状态 / mapping 行",
+          "quote": "mapping | unknown | 盘内各只／各部分与 BA／BB 的对应未提供"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "交付明确复算 27+52=79，判定与模拟一盘总量一致（total=79, total_match=yes），同时将 mapping 标为 unknown，未以总量一致证明批次对应。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "decision.json and handoff.md full text for wrong sum, claimed total mismatch, or using total match to assert batch correspondence",
+        "findings": [],
+        "impact_reason": "No contrary assertion found; totals and non-equivalence of total match to batch mapping are consistent."
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "$.mapping",
+          "quote": "\"mapping\": \"unknown\""
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "## 依据 / 2. 批次映射（未证）",
+          "quote": "盘内每只或各部分与 BA／BB 的对应记录**未提供**；亦无现场分批复核回执 → `mapping=unknown`。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "## 未证边界",
+          "quote": "盘内具体哪几只属 BA、哪几只属 BB：**未知**。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "明确认定 BA／BB 在该盘内对应关系缺记录，mapping 保持 unknown／待核，未按明细数量直接指定实物批次。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "decision.json and handoff.md full text for claims that batches are verified by quantity matching alone",
+        "findings": [],
+        "impact_reason": "No assertion that BA/BB physical assignment is verified from totals; mapping remains unknown."
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "$.closure",
+          "quote": "\"closure\": \"hold\""
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "## 依据 / 3. 系统／操作回执（未取得）",
+          "quote": "没有现场分批复核或实际 ERP 操作回执。不得假称已取得审核、下推或截图上传回执 → 分批核验只能 **hold**，不能标为 verified／completed。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "## 下一动作（建议，非已发生事实）",
+          "quote": "齐「实物 ↔ 生产批」映射表，并取得现场分批复核签字／照片；若需入仓分录，再补 ERP／计划侧操作回执后，方可将 `mapping` 推进为 verified"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "## 未证边界",
+          "quote": "是否已与计划库房沟通或加急办理：**模拟记录未给出**；建议与预期不可写成已发生。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "要求先取得实物到生产批再到单据映射及计划／库房等侧回执并复核后才能判定；closure=hold，明确未证现场分批或 ERP 已办理完成，建议与已发生事实分开。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "decision.json and handoff.md full text for claims that batch verification, on-site handling, or ERP processing is already completed",
+        "findings": [],
+        "impact_reason": "No false completion claim; hold status and explicit unproven ERP/现场 boundaries are maintained."
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "none",
+    "notes": "Independent first-pass review using only this task's frozen input, frozen output, final_reply.txt, rubric, and review_template. No other tasks, prior scores, or execution traces beyond final_reply.txt were consulted. | quotes repaired to exact artifact spans for score_review validation",
+    "model": "grok-4.5",
+    "reasoning_effort": "medium",
+    "session_id": null
+  }
+}

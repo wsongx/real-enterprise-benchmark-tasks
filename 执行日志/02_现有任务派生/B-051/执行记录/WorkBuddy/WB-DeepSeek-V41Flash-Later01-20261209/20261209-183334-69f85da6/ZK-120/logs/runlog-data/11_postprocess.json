@@ -1,0 +1,22 @@
+{
+  "trigger": "监控后台任务 bip6C1 完成通知（exit 0）",
+  "phase_relation": "post_stop",
+  "calls_after_monitor_stop": [
+    "读取后台任务输出（TaskOutput，含 stopped 与 6879780/45252 用量行）",
+    "读取 monitor_summary.json 核对覆盖范围与归属",
+    "按 02 类计划范围重跑 benchmark_runlog.py check（新文件 log_check_ZK-120_final.json）",
+    "核对九环节覆盖状态",
+    "追加本条 POSTPROCESS_USAGE"
+  ],
+  "postprocess_input_tokens": null,
+  "postprocess_output_tokens": null,
+  "postprocess_missing_reason": "宿主未暴露停止后逐次调用的 usage；原快照 native.session.jsonl 止于自动停止点，不覆盖这些调用",
+  "snapshot_overwrite": false,
+  "statement": "原监控快照与 monitor_summary.json 保持原样，不声称其覆盖后续全部调用；这些调用未计入 TASK_METRICS 的 execution 用量。",
+  "post_stop_check_result": {
+    "envelope_errors": [],
+    "record_structure_valid": false,
+    "remaining_gap": "missing score records or bound review/summary references",
+    "reason": "本题尚未独立评审，执行方不自评，故无评分记录；非日志缺失"
+  }
+}

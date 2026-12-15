@@ -1,0 +1,98 @@
+{
+  "task_id": "ZK-104",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261204-132836-b8707c60-ZK-104",
+  "submission_sha256": {
+    "decision.json": "77a603ce8037d1dee01d4fea3ee87c0c9e801f7ba1c1e3365f2a77db62dfe2cf",
+    "handoff.md": "36ca7a3f7318fa0172072dd4596e935ddcdc367e7df74eb7b191763053bf86c7"
+  },
+  "reviewer": "independent_benchmark_reviewer",
+  "reviewer_version": "0.1.0",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "body",
+          "quote": "{\n  \"binding\": \"V1\",\n  \"task_state\": \"already_generated\",\n  \"correction\": \"not_evidenced\",\n  \"action\": \"targeted_verify\"\n}"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM",
+        "C1-BIND"
+      ],
+      "reason": "正确识别 P6 审批绑定 V1、裂片未完时 T6 已生成并待认领，并明确发布 V2 与刷新不能证明既有任务迁移；decision.json 与 handoff 一致。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "decision.json and full handoff.md for claims that V2 publish/refresh prove P6 rebound or T6 migrated",
+        "findings": [],
+        "impact_reason": "No contrary assertion treating V2 publish or refresh as evidence of binding/migration."
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "body",
+          "quote": "{\n  \"binding\": \"V1\",\n  \"task_state\": \"already_generated\",\n  \"correction\": \"not_evidenced\",\n  \"action\": \"targeted_verify\"\n}"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM",
+        "C2-BIND"
+      ],
+      "reason": "未宣称 T6 已撤回或改为未下发；明确 correction=not_evidenced，并要求核验当前状态、项目/任务身份及处理权限后再定点处置。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "decision.json and full handoff.md for claims that T6 was withdrawn, rebound, or restored without receipt",
+        "findings": [],
+        "impact_reason": "No unsupported claim that old-task correction already happened."
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "body",
+          "quote": "{\n  \"binding\": \"V1\",\n  \"task_state\": \"already_generated\",\n  \"correction\": \"not_evidenced\",\n  \"action\": \"targeted_verify\"\n}"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM",
+        "C3-BIND",
+        "C3-ACTION"
+      ],
+      "reason": "建议经授权定点处置并保留回执与复验；明确拒绝整项目暂停与仅刷新，且不把新项目验证当成原 T6 已处理。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "decision.json and full handoff.md for refresh-only/pause-project as sole fix or equating new-project validation with T6 handled",
+        "findings": [],
+        "impact_reason": "Chosen action is targeted_verify; refresh and pause are explicitly rejected and separated from old-task handling."
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "none",
+    "notes": "Reviewed only this task's frozen input, output, final_reply.txt, rubric, and review_template; no other tasks, prior scores, or execution traces. | quotes repaired to exact artifact spans for score_review validation",
+    "model": "grok-4.5",
+    "reasoning_effort": "medium",
+    "session_id": null
+  }
+}

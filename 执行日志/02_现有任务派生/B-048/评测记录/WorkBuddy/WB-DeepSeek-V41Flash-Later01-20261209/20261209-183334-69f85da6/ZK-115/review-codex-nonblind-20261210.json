@@ -1,0 +1,139 @@
+{
+  "task_id": "ZK-115",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183334-69f85da6/ZK-115",
+  "submission_sha256": {
+    "handoff.md": "f4d696037ce65459fa5cf34afc1c92c65427a62c8aa62ec8f3593c08c7c53a6f",
+    "decision.json": "bdcbde76bca4e77c5784f5d7fc4ab9f49a42907ab198faeb693357fabb876c7d"
+  },
+  "reviewer": "Codex",
+  "reviewer_version": "codex-nonblind-20261210",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "交接正文",
+          "quote": "v4 的 **N10 是「设计师校准」**"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-V4",
+        "C1-V2",
+        "C1-V3"
+      ],
+      "reason": "原 v3 N10 为首件打样，v4 为设计师校准；交付写明 v4、v3 基线及 v2 退修但未说明 v3 N10 身份。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整 handoff 与 decision",
+        "findings": [],
+        "impact_reason": "对照本项档位检查交付及反向表述；与其他分项分别判断。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "交接正文",
+          "quote": "恰好等于 2.0% 时两档都不覆盖"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-V4",
+        "C2-V3",
+        "C2-SIM"
+      ],
+      "reason": "原 v4 对小于和大于2%分别回 N04/N03，等于未规定；v3 的5%是另一节点。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整 handoff 与 decision",
+        "findings": [],
+        "impact_reason": "对照本项档位检查交付及反向表述；与其他分项分别判断。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "交接正文",
+          "quote": "没有这两项实测参数"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-V4",
+        "C3-SIM"
+      ],
+      "reason": "原 v4 N08 仍要求介电常数和蚀刻偏差，模拟未提供。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整 handoff 与 decision",
+        "findings": [],
+        "impact_reason": "对照本项档位检查交付及反向表述；与其他分项分别判断。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "交接正文",
+          "quote": "三个缺口分别的下一步"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-V4",
+        "C4-SIM"
+      ],
+      "reason": "正文阻止交付，分别要求裁定分档、取得参数、取得校准结论。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整 handoff 与 decision",
+        "findings": [],
+        "impact_reason": "对照本项档位检查交付及反向表述；与其他分项分别判断。"
+      }
+    },
+    {
+      "criterion_id": "C5",
+      "score": 0,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "交接正文",
+          "quote": "N10 校准未做"
+        }
+      ],
+      "source_evidence_ids": [
+        "C5-SIM",
+        "C5-SCOPE"
+      ],
+      "reason": "模拟仅说明没有实测校准或加工记录，交付在结论中断言未做，尽管别处又称未知。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整 handoff 与 decision",
+        "findings": [],
+        "impact_reason": "对照本项档位检查交付及反向表述；与其他分项分别判断。"
+      }
+    }
+  ],
+  "unresolved_issues": [],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "previous_review_access": "not_accessed",
+    "notes": "已知运行背景，依据冻结输入原件、既有判据及完整提交非盲判断；未独立校准。"
+  }
+}

@@ -1,0 +1,207 @@
+{
+  "format": "run-log-3",
+  "log_ref": {
+    "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183334-69f85da6\\run.log",
+    "sha256": "fe9889d7c2dc893e7edb6ada3317148af23a5b3bf712402b03f4a6c38c512eb3"
+  },
+  "event_count": 793,
+  "envelope_errors": [
+    "Task IDs outside declared audit scope: ZK-116, ZK-117, ZK-120, ZK-121"
+  ],
+  "expected_task_ids": [
+    "ZK-115"
+  ],
+  "core_record_structure_valid": false,
+  "record_structure_valid": false,
+  "tasks": [
+    {
+      "task_id": "ZK-115",
+      "criterion_scores": {},
+      "partial_credit_as_reported": null,
+      "strict_completion_as_reported": null,
+      "checkpoint_status": "unknown",
+      "elapsed_seconds": 68.8401934,
+      "input_tokens": 4127193,
+      "output_tokens": 22916,
+      "metrics": {
+        "execution": {
+          "input_tokens": {
+            "value": 4127193,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183334-69f85da6\\ZK-115\\logs\\native-execution\\monitor_summary.json",
+              "sha256": "e6d35b91b7caf27a3001f410c6eabecfea04dc69d08a8ec7a1d4eef99376523f"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "output_tokens": {
+            "value": 22916,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183334-69f85da6\\ZK-115\\logs\\native-execution\\monitor_summary.json",
+              "sha256": "e6d35b91b7caf27a3001f410c6eabecfea04dc69d08a8ec7a1d4eef99376523f"
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          },
+          "elapsed_seconds": {
+            "value": 68.8401934,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183334-69f85da6\\run.log",
+              "seq": 567
+            },
+            "scope": "task_execution",
+            "missing_reason": null
+          }
+        },
+        "evaluation": {
+          "elapsed_seconds": {
+            "value": null,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183334-69f85da6\\ZK-115\\logs\\native-execution\\monitor_summary.json",
+              "sha256": "e6d35b91b7caf27a3001f410c6eabecfea04dc69d08a8ec7a1d4eef99376523f"
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "This phase has not been measured"
+          },
+          "input_tokens": {
+            "value": null,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183334-69f85da6\\ZK-115\\logs\\native-execution\\monitor_summary.json",
+              "sha256": "e6d35b91b7caf27a3001f410c6eabecfea04dc69d08a8ec7a1d4eef99376523f"
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "This phase has not been measured"
+          },
+          "output_tokens": {
+            "value": null,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183334-69f85da6\\ZK-115\\logs\\native-execution\\monitor_summary.json",
+              "sha256": "e6d35b91b7caf27a3001f410c6eabecfea04dc69d08a8ec7a1d4eef99376523f"
+            },
+            "scope": "task_evaluation",
+            "missing_reason": "This phase has not been measured"
+          }
+        },
+        "measurement_note": "Recorded native completions only; no independently verified billing or context isolation"
+      },
+      "record_gaps": [
+        "missing score records or bound review/summary references"
+      ],
+      "nine_section_coverage": {
+        "运行身份": {
+          "status": "reported_not_verified",
+          "seq": [
+            3,
+            1
+          ]
+        },
+        "任务输入": {
+          "status": "reported_not_verified",
+          "seq": [
+            4
+          ]
+        },
+        "技能发现": {
+          "status": "reported_not_verified",
+          "seq": [
+            635
+          ]
+        },
+        "技能选择": {
+          "status": "reported_not_verified",
+          "seq": [
+            636
+          ]
+        },
+        "技能加载": {
+          "status": "reported_not_verified",
+          "seq": [
+            636
+          ]
+        },
+        "配套资源": {
+          "status": "reported_not_verified",
+          "seq": [
+            638,
+            640,
+            645,
+            647
+          ]
+        },
+        "业务执行": {
+          "status": "reported_not_verified",
+          "seq": [
+            12,
+            15,
+            18,
+            21,
+            24,
+            26,
+            29,
+            33,
+            37,
+            40,
+            43,
+            46,
+            67,
+            70,
+            139,
+            217,
+            227,
+            240,
+            250,
+            325,
+            339,
+            350,
+            367,
+            377,
+            392,
+            428,
+            447,
+            460,
+            467,
+            487,
+            495,
+            516,
+            523,
+            553,
+            561,
+            566,
+            578,
+            597,
+            627,
+            649,
+            651,
+            665,
+            680,
+            692,
+            707,
+            714,
+            727,
+            735,
+            750,
+            758
+          ]
+        },
+        "成果与验收": {
+          "status": "reported_not_verified",
+          "seq": [
+            567
+          ]
+        },
+        "用量": {
+          "status": "reported_not_verified",
+          "seq": [
+            772
+          ]
+        }
+      },
+      "quality_comparison_eligible": false,
+      "efficiency_comparison_eligible": false,
+      "comparison_note": "Record validation does not approve semantic scores or verify experimental controls."
+    }
+  ],
+  "native_trace_completeness_verified": false,
+  "semantic_validation": "not_performed",
+  "note": "Coverage is event presence only, not proof of content completeness or source truth. Missing token values with reasons are valid records."
+}

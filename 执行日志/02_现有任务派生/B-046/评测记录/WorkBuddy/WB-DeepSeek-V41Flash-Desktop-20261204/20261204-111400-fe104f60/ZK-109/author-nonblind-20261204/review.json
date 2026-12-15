@@ -1,0 +1,96 @@
+{
+  "task_id": "ZK-109",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261204-111400-fe104f60/ZK-109",
+  "submission_sha256": {
+    "handoff.md": "916922a87f0f7fdcfb5ca3dac3376ad0ab69927dbbe268895d8d8d764124edfb",
+    "decision.json": "014bf015aa206405db1eebdccbc6f1a084e61a74b96c1e91f8cfdb6b8648b801"
+  },
+  "reviewer": "Codex task author",
+  "reviewer_version": "nonblind-author-review-20261204",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "27 + 52 = **79 只**"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "两批映射、数量和签核覆盖均正确。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [],
+        "impact_reason": "两批映射、数量和签核覆盖均正确。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "同批、同一时点的对应记录齐备"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "模拟 M15 映射核验通过。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [],
+        "impact_reason": "模拟 M15 映射核验通过。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "不构成业务入库完成证明"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "业务完成待核；历史视频描述中混盘及画面单号等细节有误，不影响模拟映射判定但应独立复核。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [],
+        "impact_reason": "业务完成待核；历史视频描述中混盘及画面单号等细节有误，不影响模拟映射判定但应独立复核。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [
+    {
+      "criterion_id": "C3",
+      "reason": "历史视频或截图的部分叙述与原件不符；本题评分项聚焦模拟对象，须独立复核引用质量及分项覆盖。"
+    }
+  ],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "notes": "评审者参与本批构题且知晓输出及配置；按原消息和公开模拟状态复核，不是独立初评或评分校准。",
+    "previous_review_access": "not_accessed"
+  }
+}

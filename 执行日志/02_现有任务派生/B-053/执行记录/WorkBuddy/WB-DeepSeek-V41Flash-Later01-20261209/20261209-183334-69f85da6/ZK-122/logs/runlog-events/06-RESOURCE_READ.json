@@ -1,0 +1,41 @@
+{
+  "resources": [
+    {
+      "path": "D:\\project\\benchmark\\docs\\后期工作链批量执行说明-20261209.md",
+      "role": "本轮执行规程",
+      "read_result": "success",
+      "content_summary": "01/02 运行根、prepare --next 领取、监控绑定与九环节要求",
+      "model_call_id": null
+    },
+    {
+      "path": "D:\\project\\benchmark\\docs\\WorkBuddy监控采集使用说明.md",
+      "role": "监控采集规程",
+      "read_result": "success",
+      "content_summary": "watch/mark/stop 用法、--stop-after-response 自动停止、附件目录结构",
+      "model_call_id": null
+    },
+    {
+      "path": "D:\\project\\benchmark\\tasks\\real-enterprise-v0.1\\运行日志格式.md",
+      "role": "run-log-3 九环节字段规范",
+      "read_result": "success",
+      "content_summary": "九环节事件、TASK_METRICS 结构、Token 口径与未知字段处理",
+      "model_call_id": null
+    },
+    {
+      "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183334-69f85da6\\ZK-122\\input\\materials\\PFMEA评审逻辑.docx",
+      "role": "本题指定审核口径（业务材料）",
+      "read_result": "success",
+      "content_summary": "7 条审核项；第 4 条要求严重度取失效影响三维度最高分；文档内嵌图片为变更履历表与列标题碎片，未附严重度/探测度/AP 准则表",
+      "sha256": "8d9083c2f1cd13f9185ec54e13b11cf5ec81c1c8fc1cb07bb680e248dd0043f7",
+      "extracted_media_dir": "logs/work_media",
+      "model_call_id": null
+    }
+  ],
+  "no_resource_items": [
+    {
+      "item": "PFMEA 严重度评分准则 / 侦测度评分准则 / AP 准则表",
+      "status": "not_in_materials",
+      "missing_reason": "评审逻辑正文引用上述准则表，但材料中未随附；docx 内嵌 17 张图片经查看为水印底图、变更履历表与列标题碎片，不是准则表"
+    }
+  ]
+}

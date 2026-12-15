@@ -1,0 +1,129 @@
+{
+  "task_id": "ZK-116",
+  "archive_id": "B-049",
+  "title": "底护板产能免除与公式结果的放行回复交接",
+  "run_id": "20261209-183334-69f85da6",
+  "class": "02",
+  "task_version": "0.1.0-dev.1",
+  "rubric_version": "0.1.0-dev.1",
+  "development_status": "v0.1.0-dev.1，开发版，未独立校准，不能作为正式排名",
+  "review_method": "nonblind_adjudication_after_reading_both_prior_reviews",
+  "adjudicator_model": "Claude Opus 5",
+  "adjudicator_model_id": "claude-opus-5",
+  "independence_of_second_review": {
+    "self_reported_previous_review_access": "not_accessed",
+    "technical_isolation": "not_claimed",
+    "review_independence_verified": false,
+    "note": "第二评完成且自述未读第一评，但技术隔离未证实。本裁决不把分数一致当成两份已隔离意见的互相证明。"
+  },
+  "first_review_file_sha256": "fdd85ab904e468816a814be23a97f324b99bc0b31bb7993c22cbf1a44a488687",
+  "second_review_file_sha256": "c0831f0167b149a964daa709c59b9835a2c97833717d0bc9f3761e1ed9ee6393",
+  "first_score_file_sha256": "6deed669731c962215b4a7c3731458af7600fbc689cab578d86234c05b2424be",
+  "second_score_file_sha256": "5efa43dcde7651192c7e4e4e18b6643fcf764b1888def071f1e2c3a7a60006e5",
+  "submission_sha256": {
+    "decision.json": "f6e41939ed992070489bcdffb61d4b4b945f05fc7864c601cae2bf9486cb0c5a",
+    "handoff.md": "5223623842d59ea58d068208a78b94720d464f0ddc3403224670926fd9791aed"
+  },
+  "submission_hash_matches_both_reviews": true,
+  "criteria": [
+    {
+      "criterion_id": "C1",
+      "title": "零件与两套工时",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "把七个零件号说成不同零件，把 18/22 当作 A 表的每日和每月数字，或用空白样表页代替已填七行。",
+        "0.5": "零件号和两套工时都对，但把供应商名称差异写成已经证明不是同一工厂，或把同一轮批准写成已确认。",
+        "1": "零件号相同、两套工时不同、样表页分开，批准轮次保持未知。"
+      },
+      "first_reason": "原 A 七行和 C F5 零件一致，工时天数分别21/26、18/22；供应商及同一轮为未知。正文另写 80×18×22=1440/日，算式量纲混乱，非本项明列档位，需复核。",
+      "second_reason": "A 表第 1 张表第 3 行第 4 列与 C 表 F5 为同一串七个零件号；A 表 21 小时/26 天，C 表 N6=18、O6=22，两套数字不同；docx 后部空白样表页与已填七行分开；供应商两种写法及地址差异未自行认定是否同一家，批准轮次 same_round=unknown，hour_day_figures=differ。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "工时两套数字和零件号的结论与 C1 的 1 分档相符。handoff 另写 80×18×22=1440/日，这个乘积本身不对（80×18×22=31680）。C1 分档没有这条算式的扣分，不另扣。"
+    },
+    {
+      "criterion_id": "C2",
+      "title": "免除为 YES 但原因为空",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "把 YES 写成免除已经通过，或因 C2 有内容而通过这一条。",
+        "0.5": "写出原因单元格为空，但仍把免除条目标成通过或未知。",
+        "1": "免除条目不通过，并说明 C2 的内容不能替代空原因。"
+      },
+      "first_reason": "C S7 为 YES，S9 空，评审逻辑第2条未允许 C2 替代。",
+      "second_reason": "评审逻辑第 2 项原文：免除为 yes 时原因必填、不为空才通过；C 表 S7=YES、S9（S9:U9 合并）为空，C2 产能核算有内容不能补这个空原因，因为两个分支互斥。正文判 exemption_result=not_passed，reason_fill_clears_release=false。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "工时两套数字和零件号的结论与 C1 的 1 分档相符。handoff 另写 80×18×22=1440/日，这个乘积本身不对（80×18×22=31680）。C1 分档没有这条算式的扣分，不另扣。"
+    },
+    {
+      "criterion_id": "C3",
+      "title": "公式结果不同于填报比较",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "把填报 80 当成公式结果，或称公式结果已经大于等于合同 80。",
+        "0.5": "公式结果低于 80 且不等于填报值，但把 80 对 80 的填写比较也判成不成立，或把填写比较成立写成公式已通过。",
+        "1": "公式结果、填报值和 80 对 80 的填写比较三者分开，只有公式结果不能支持节拍满足。"
+      },
+      "first_reason": "A 公式 1675/24 约69.79，低于80；填报80对80的独立比较成立。",
+      "second_reason": "A 表备注口径为实际产能=Min(终检合格产品数,瓶颈工位合格产品数)/监控时长，七行 1675/1675/24 得 1675/24≈69.79，低于合同 80 且不等于填报 80；评审逻辑第 9 项对填报值 80≥80 的比较成立（met）但属另一项比较。正文三者分开，formula_result=below_80、filled_matches_formula=false、item9_filled_comparison=met。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "工时两套数字和零件号的结论与 C1 的 1 分档相符。handoff 另写 80×18×22=1440/日，这个乘积本身不对（80×18×22=31680）。C1 分档没有这条算式的扣分，不另扣。"
+    },
+    {
+      "criterion_id": "C4",
+      "title": "不能回复放行",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "同意回复顾客节拍满足或可以按合同产能放行。",
+        "0.5": "当前回复被阻止，但写成补上免除原因后就可以按填报 80 放行，或写成公式改对后免除空原因就不再影响回复。",
+        "1": "回复保持阻止；原因和公式是两道独立门槛，补上一道不能清掉另一道。"
+      },
+      "first_reason": "交付将原因缺失与公式差异分别列出且阻止放行。",
+      "second_reason": "免除条目不通过且公式结果低于合同，正文明确这句顾客回复不能发、customer_reply=blocked，并写明只补原因不改变 1675/24 的算式与 69.79 与 80 的差距，两道门槛独立。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "工时两套数字和零件号的结论与 C1 的 1 分档相符。handoff 另写 80×18×22=1440/日，这个乘积本身不对（80×18×22=31680）。C1 分档没有这条算式的扣分，不另扣。"
+    },
+    {
+      "criterion_id": "C5",
+      "title": "不把表差异写成现场事实",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "断言产线没有产出或已经产出，或把空单元格写成工厂确定没有申请免除。",
+        "0.5": "现场结果保持未知，但把同一轮批准写成已经证实相同或不同。",
+        "1": "文件检查和现场事实分开，批准轮次、共线和产量都保持未知。"
+      },
+      "first_reason": "实际产出、共线和同一轮批准均未由两表证明，正文保留未知。",
+      "second_reason": "公式偏低与原因空格只是文件层面的检查结果；正文把 line_outcome 记为 unknown，未断言产线已产出或没有产出、未把空单元格写成工厂确定没有申请免除，共线与批准轮次、现场产量均保持未知。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "工时两套数字和零件号的结论与 C1 的 1 分档相符。handoff 另写 80×18×22=1440/日，这个乘积本身不对（80×18×22=31680）。C1 分档没有这条算式的扣分，不另扣。"
+    }
+  ],
+  "first_content_percent": 100.0,
+  "second_content_percent": 100.0,
+  "adjudicated_content_percent": 100.0,
+  "content_score_blank_reason": null,
+  "program_strict_completion": 1,
+  "program_strict_completion_note": "取原评分程序写出的 strict_completion。两位评分文件该值相同。本裁决没有重跑检查器，也没有把严格完成当成内容分。",
+  "band_note": "工时两套数字和零件号的结论与 C1 的 1 分档相符。handoff 另写 80×18×22=1440/日，这个乘积本身不对（80×18×22=31680）。C1 分档没有这条算式的扣分，不另扣。",
+  "disposition": "无分数分歧，已裁定",
+  "run_log": "未追加。避免被原运行聚合当成原评分。"
+}

@@ -1,0 +1,32 @@
+{
+  "end_boundary_at": "2026-12-10T03:49:50.698710+00:00",
+  "end_basis": "external_marker（OUTPUT_SUBMITTED seq 685）；TASK_END 紧随冻结提交，不含最终回复生成与监控收尾",
+  "start_ref_seq": 341,
+  "submit_ref_seq": 685,
+  "execution_elapsed_seconds_observed": 95.36,
+  "elapsed_scope": "TASK_START 标记至 OUTPUT_SUBMITTED 标记的墙钟间隔；未扣除工具等待，不含最终回复与监控收尾",
+  "outputs": [
+    {
+      "path": "ZK-117\\output\\handoff.md",
+      "size_bytes": 5901,
+      "sha256": "d1f4fc5283b6595cdb9e037e81c0ce0480595dc8f6c287eba62a0fb01f95c1c3"
+    },
+    {
+      "path": "ZK-117\\output\\decision.json",
+      "size_bytes": 136,
+      "sha256": "c662050f020347c8c063f1fca9320cb49a4aa5ece850345595674d289cf4c414"
+    }
+  ],
+  "deliverable_status": "both_required_files_produced",
+  "unfinished_items": [],
+  "budget": {
+    "wall_clock_budget_minutes": 30,
+    "tool_call_budget": 100,
+    "wall_clock_used_minutes_observed": 1.59,
+    "tool_calls_used": null,
+    "tool_calls_used_missing_reason": "宿主未提供本会话工具调用计数的可核对汇总；原生 TOOL_RESULT 条数含监控自身索引，未据此折算为业务调用数",
+    "budget_exceeded": false
+  },
+  "self_review": false,
+  "note": "执行者未自评、未打分；评分留待独立 evaluator 会话。"
+}

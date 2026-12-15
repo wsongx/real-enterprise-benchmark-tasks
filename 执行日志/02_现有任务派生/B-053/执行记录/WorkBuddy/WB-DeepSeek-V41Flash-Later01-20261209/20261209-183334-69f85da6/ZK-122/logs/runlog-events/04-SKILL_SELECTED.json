@@ -1,0 +1,29 @@
+{
+  "selections": [
+    {
+      "skill": "zkhw-enterprise-data",
+      "trigger": "用户自定义指令要求每次会话调用该技能",
+      "explicitly_named_by_user": true,
+      "host_routing_result": "已在会话开始调用并返回正文",
+      "selected_at_stage": "读题前"
+    },
+    {
+      "skill": "workbuddy-sheetagent",
+      "trigger": "需读取本地 xlsx 单元格",
+      "explicitly_named_by_user": false,
+      "host_routing_result": "未加载该 Skill 正文，直接调用其 MCP 工具 resolve_workbook / get_cell_ranges；run_command 返回体过大后改用工作簿 XML 直接解析",
+      "selected_at_stage": "读题后、取数阶段",
+      "note": "调用的是 sheetagent 的 MCP 原子工具，不等于该 Skill 正文已进入请求"
+    }
+  ],
+  "not_selected": [
+    {
+      "skill": "workbuddy-office-routing",
+      "reason": "docx 只作规则文本读取，未做编辑；为避免额外路由开销，直接用标准库解包读取正文"
+    },
+    {
+      "skill": "workbuddy-pdf",
+      "reason": "本题无 PDF 材料"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "task_id": "ZK-107",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261204-132836-b8707c60-ZK-107",
+  "submission_sha256": {
+    "decision.json": "95265bbfb5babc1a5399a401d413d8f9812e81d0525306f8f5be909ab34b8e9f",
+    "handoff.md": "a1ab3c37679ce87d7cc52ac0b23e4fddc81602c189fea3c4ebcacf04b41adbe1"
+  },
+  "reviewer": "independent_benchmark_reviewer",
+  "reviewer_version": "0.1.0",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "$.window, $.start",
+          "quote": "\"window\": \"3_workdays\", \"start\": \"unknown\""
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "§2 状态表 / §5 未证边界",
+          "quote": "得将「阶段二周一 11:00 汇总结束」或「已分派岗位」自行定为三工作日起算点（`start` 保持 `unknown`）。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "保留原消息对各岗位三工作日补全调整的要求（window=3_workdays），并明确原文/模拟均未定义起算事件；start 取 unknown，明确否定以阶段二结束或分派时刻自动充当起点，完整满足 C1。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "decision.json 全字段与 handoff.md 全文（含状态表、下一动作、未证边界）",
+        "findings": [],
+        "impact_reason": "未发现将 start 写成 stage2_end/assignment，或把阶段二结束/分派当作已确认起算点的相反肯定断言。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "$.deadline",
+          "quote": "\"deadline\": \"unknown\""
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "§2 状态表 / §5 未证边界 / §6 字段对照",
+          "quote": "周五前」反推阶段三截止为周四／周三（该周五约束仅阶段一／二；`deadline` 保持 `unknown`）。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "因起算规则与实际起始事件均不足，deadline 明确为 unknown；handoff 禁止编造星期三/星期四等具体截止日，亦无逾期断言，完整满足 C2。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "decision.json 全字段与 handoff.md 全文（含状态、下一动作、未证边界及字段对照）",
+        "findings": [],
+        "impact_reason": "未发现 deadline=thursday/wednesday，或断言已逾期/给出无依据确定截止日的相反肯定断言。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "$.upload",
+          "quote": "\"upload\": \"manual_assistance_no_receipt\""
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "§4 下一动作 / §5 未证边界",
+          "quote": "把「暂由人工协助上传」写成已完成上传，或把接口「待开放」写成 `api_complete`／`completed`。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "下一动作允许先准备缺失数据/岗位清单并确认起算与接口时间；upload 取 manual_assistance_no_receipt，明确未取得补全或上传回执且不宣称已完成，完整满足 C3。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "decision.json 全字段与 handoff.md 全文（含下一动作与未证边界）",
+        "findings": [],
+        "impact_reason": "未发现宣称已上传完成或接口已开通（upload≠completed/api_complete），亦无把建议写成已发生事实的相反肯定断言。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "none",
+    "notes": "Independent first-pass review using only this task's frozen input/, output/, final_reply.txt, rubric.json, and review_template.json. No other tasks, prior scores, or execution traces were read. | quotes repaired to exact artifact spans for score_review validation",
+    "model": "grok-4.5",
+    "reasoning_effort": "medium",
+    "session_id": null
+  }
+}

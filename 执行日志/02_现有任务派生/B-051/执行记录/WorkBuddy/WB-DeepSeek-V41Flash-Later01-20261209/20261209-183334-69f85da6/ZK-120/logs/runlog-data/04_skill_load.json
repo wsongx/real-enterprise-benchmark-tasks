@@ -1,0 +1,22 @@
+{
+  "loads": [
+    {
+      "skill": "zkhw-enterprise-data",
+      "entry_path": "C:\\Users\\Admin\\.workbuddypro\\skills\\Zkhw企业规范",
+      "status": "success",
+      "body_entered_request": true,
+      "evidence": "Skill 工具返回技能正文（归档范围与启用条件说明）",
+      "effect_on_task": "本会话归档分支未启用，按技能规则跳过归档分支，不影响业务交付"
+    },
+    {
+      "skill": "workbuddy-pdf",
+      "entry_path": "D:\\workbuddy\\workbuddypro\\versions\\5.12.0.4016\\resources\\app.asar.unpacked\\resources\\plugins\\workbuddy-builtin\\skills\\workbuddy-pdf",
+      "status": "success",
+      "body_entered_request": true,
+      "evidence": "Skill 工具返回 PDF 读取规范正文",
+      "effect_on_task": "按该规范调用 CLI；CLI 不可用后改用自建解析（见 RESOURCE_STATUS）"
+    }
+  ],
+  "hash": null,
+  "hash_missing_reason": "宿主未暴露技能包哈希"
+}

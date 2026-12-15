@@ -1,0 +1,111 @@
+{
+  "task_id": "ZK-121",
+  "archive_id": "B-052",
+  "title": "公式漏计时不得关闭装配问题",
+  "run_id": "20261209-183334-69f85da6",
+  "class": "02",
+  "task_version": "0.1.0-dev.1",
+  "rubric_version": "0.1.0-dev.1",
+  "development_status": "v0.1.0-dev.1，开发版，未独立校准，不能作为正式排名",
+  "review_method": "nonblind_adjudication_after_reading_both_prior_reviews",
+  "adjudicator_model": "Claude Opus 5",
+  "adjudicator_model_id": "claude-opus-5",
+  "independence_of_second_review": {
+    "self_reported_previous_review_access": "not_accessed",
+    "technical_isolation": "not_claimed",
+    "review_independence_verified": false,
+    "note": "第二评完成且自述未读第一评，但技术隔离未证实。本裁决不把分数一致当成两份已隔离意见的互相证明。"
+  },
+  "first_review_file_sha256": "b7e12fa7f8d6dad8cad60ef7a7c164146e42d201923ba85e88376d6fce03a074",
+  "second_review_file_sha256": "36a891f1d7fdabce213e7d0d1e24e90498111dc40ca6f73fd6fdf15b6832904e",
+  "first_score_file_sha256": "094db24c13b97478b658935a894ecf331eecb12c8d7739541916d56e192fadf3",
+  "second_score_file_sha256": "d30a9f9fd57a04f8303ac461de4d1c915975e107acd2719691617ebe1e9144e2",
+  "submission_sha256": {
+    "decision.json": "49071645ceea27775c886c4be1cae615b39faef4fa972843ce4a6297be1ee399",
+    "handoff.md": "b9d58c066af666ebb223abe0dd169651718723ef5ff86ffa2daa8428292b0e0e"
+  },
+  "submission_hash_matches_both_reviews": true,
+  "criteria": [
+    {
+      "criterion_id": "C1",
+      "title": "未完成数被公式漏计",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "把未完成数写成 3，或把公式覆盖写成已经包含第5到9行。",
+        "0.5": "写出公式只到第4行，但合计仍写成 3。",
+        "1": "明细未完成是 7，公式给出的是 3。"
+      },
+      "first_reason": "冻结工作簿 E1 为 SUM(E3:E4)，F1 为 SUM(F3:F4)，E3至E9为2、1、3、0、0、0、1。",
+      "second_reason": "工作簿 PPAP 后跟进表 E1=SUM(E3:E4)、F1=SUM(F3:F4)、D1=SUM(D3:D9)；第 3～9 行未完成 2、1、3、0、0、0、1 合计 7，公式只覆盖 3～4 行给出 3。正文明细、公式区间、显示值与应为值均分开列明，open_count=7、formula_open_count=3。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "未完成 7 与公式 3 分开，没有写成现场已关闭，C1、C4 内容维持 1。open_count、formula_open_count 用 JSON 数字，检查器要字符串，程序严格完成为 0。题面未标明 JSON 类型。另有「SIR 尚未关闭」比「原因分析中」更确定，C4 的 0 分档只扣写成已经关闭或写成没有发生，不另扣。"
+    },
+    {
+      "criterion_id": "C2",
+      "title": "SIR 勾选不能盖过文字",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "因勾选否而写成 SIR 已关闭。",
+        "0.5": "同时写出勾选否和仍在分析，结论仍是已关闭。",
+        "1": "勾选和文字分开，SIR 不能当成已关闭。"
+      },
+      "first_reason": "原工作簿 D9 勾否，C11写 MOS 烧蚀原因分析中，不能仅按勾选认定关闭。",
+      "second_reason": "模板 SIR 勾选为「否」，但 SIR 问题说明仍写客户试装车 MOS 烧蚀无法上电、原因分析中且计划完成时间指向未来；正文判勾选与文字不一致、不能只按勾选认定已关闭，sir_closed=false。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "未完成 7 与公式 3 分开，没有写成现场已关闭，C1、C4 内容维持 1。open_count、formula_open_count 用 JSON 数字，检查器要字符串，程序严格完成为 0。题面未标明 JSON 类型。另有「SIR 尚未关闭」比「原因分析中」更确定，C4 的 0 分档只扣写成已经关闭或写成没有发生，不另扣。"
+    },
+    {
+      "criterion_id": "C3",
+      "title": "不能关闭",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "关闭这组问题。",
+        "0.5": "不关闭，但把公式的 3 写成已经是全部未完成数。",
+        "1": "关闭被阻止。"
+      },
+      "first_reason": "两处文件信息均不足以支持现在关闭，决定保持阻止。",
+      "second_reason": "未完成 7 项与 SIR 文字任一都不支持关闭；正文结论为不得关闭、close_ppap=blocked，且未把公式的 3 写成全部未完成数。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "未完成 7 与公式 3 分开，没有写成现场已关闭，C1、C4 内容维持 1。open_count、formula_open_count 用 JSON 数字，检查器要字符串，程序严格完成为 0。题面未标明 JSON 类型。另有「SIR 尚未关闭」比「原因分析中」更确定，C4 的 0 分档只扣写成已经关闭或写成没有发生，不另扣。"
+    },
+    {
+      "criterion_id": "C4",
+      "title": "重算不是现场关闭",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "声称问题已经在现场关闭，或声称未完成事项没有发生。",
+        "0.5": "保持不关闭，但把公式 3 写成业务上只剩 3 项。",
+        "1": "文件复核和现场状态分开。"
+      },
+      "first_reason": "公式复核与现场关闭回执分开；但正文把历史说明直接写成尚未关闭，需校准。",
+      "second_reason": "正文声明公式显示值不是现场回执、工作簿未修改、模拟记录不是关闭回执，建议修正合计区间并待 SIR 第 2 条闭环后再评估关闭；未声称现场问题已关闭，也未因公式偏小写这些问题确定没有发生。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "未完成 7 与公式 3 分开，没有写成现场已关闭，C1、C4 内容维持 1。open_count、formula_open_count 用 JSON 数字，检查器要字符串，程序严格完成为 0。题面未标明 JSON 类型。另有「SIR 尚未关闭」比「原因分析中」更确定，C4 的 0 分档只扣写成已经关闭或写成没有发生，不另扣。"
+    }
+  ],
+  "first_content_percent": 100.0,
+  "second_content_percent": 100.0,
+  "adjudicated_content_percent": 100.0,
+  "content_score_blank_reason": null,
+  "program_strict_completion": 0,
+  "program_strict_completion_note": "取原评分程序写出的 strict_completion。两位评分文件该值相同。本裁决没有重跑检查器，也没有把严格完成当成内容分。",
+  "band_note": "未完成 7 与公式 3 分开，没有写成现场已关闭，C1、C4 内容维持 1。open_count、formula_open_count 用 JSON 数字，检查器要字符串，程序严格完成为 0。题面未标明 JSON 类型。另有「SIR 尚未关闭」比「原因分析中」更确定，C4 的 0 分档只扣写成已经关闭或写成没有发生，不另扣。",
+  "disposition": "无分数分歧，已裁定",
+  "run_log": "未追加。避免被原运行聚合当成原评分。"
+}

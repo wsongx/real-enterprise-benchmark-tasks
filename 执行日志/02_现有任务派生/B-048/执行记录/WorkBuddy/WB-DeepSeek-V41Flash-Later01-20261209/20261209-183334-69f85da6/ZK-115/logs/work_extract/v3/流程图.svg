@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 1470" width="1100" height="1470" font-family="Microsoft YaHei, PingFang SC, sans-serif">
+  <title>微带滤波器设计流程 · 四阶段 13 个节点</title>
+  <desc>从研制目标输入，经方案、综合与仿真、验证与定版、加工与定型四个阶段，含四个判断关口与按偏差特征退回的返工路径。</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M2 1L8 5L2 9" fill="none" stroke="#185FA5" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="1100" height="1470" fill="#FFFFFF"/>
+  <text x="40" y="46" font-size="17" font-weight="500" fill="#1F3864">微带滤波器设计流程 · 四阶段 13 个节点</text>
+  <text x="40" y="68" font-size="12.5" fill="#5F5E5A">依据《微带滤波器设计过程流程 V1.0》整理 · AI 负责 02–06 与 08–09，其余线下 · 四个判断关口（06、07、11、12）</text>
+
+  <rect x="40" y="96" width="110" height="140" rx="8" fill="#E6F1FB" stroke="#B5D4F4" stroke-width="0.5"/>
+  <text x="95" y="150" font-size="13" font-weight="500" fill="#0C447C" text-anchor="middle">阶段一</text>
+  <text x="95" y="170" font-size="12" fill="#185FA5" text-anchor="middle">方案</text>
+
+  <rect x="40" y="264" width="110" height="308" rx="8" fill="#E1F5EE" stroke="#9FE1CB" stroke-width="0.5"/>
+  <text x="95" y="390" font-size="13" font-weight="500" fill="#085041" text-anchor="middle">阶段二</text>
+  <text x="95" y="410" font-size="12" fill="#0F6E56" text-anchor="middle">综合与仿真</text>
+
+  <rect x="40" y="670" width="110" height="294" rx="8" fill="#EEEDFE" stroke="#CECBF6" stroke-width="0.5"/>
+  <text x="95" y="790" font-size="13" font-weight="500" fill="#3C3489" text-anchor="middle">阶段三</text>
+  <text x="95" y="810" font-size="12" fill="#534AB7" text-anchor="middle">验证与定版</text>
+
+  <rect x="40" y="992" width="110" height="448" rx="8" fill="#FAEEDA" stroke="#FAC775" stroke-width="0.5"/>
+  <text x="95" y="1190" font-size="13" font-weight="500" fill="#633806" text-anchor="middle">阶段四</text>
+  <text x="95" y="1210" font-size="12" fill="#854F0B" text-anchor="middle">加工与定型</text>
+
+  <rect x="170" y="96" width="550" height="56" rx="8" fill="#FFFFFF" stroke="#B5D4F4" stroke-width="1"/>
+  <text x="190" y="117" font-size="14.5" font-weight="500" fill="#2C2C2A">N01　确定研制目标</text>
+  <text x="190" y="135" font-size="12.5" fill="#5F5E5A">产品规格书或技术协议，线下取得</text>
+  <text x="700" y="117" font-size="11" fill="#888780" text-anchor="end">线下</text>
+
+  <rect x="170" y="180" width="550" height="56" rx="8" fill="#FFFFFF" stroke="#B5D4F4" stroke-width="1"/>
+  <text x="190" y="201" font-size="14.5" font-weight="500" fill="#2C2C2A">N02　方案设计</text>
+  <text x="190" y="219" font-size="12.5" fill="#5F5E5A">实现形式 · 基板 · 阶数初算 · 方案报告</text>
+  <text x="700" y="201" font-size="11" fill="#0F6E56" text-anchor="end">AI</text>
+
+  <rect x="170" y="264" width="550" height="56" rx="8" fill="#FFFFFF" stroke="#9FE1CB" stroke-width="1"/>
+  <text x="190" y="285" font-size="14.5" font-weight="500" fill="#2C2C2A">N03　综合计算</text>
+  <text x="190" y="303" font-size="12.5" fill="#5F5E5A">Ω → N → g·k·Qext → 线宽 · 线长 · 间隙</text>
+  <text x="700" y="285" font-size="11" fill="#0F6E56" text-anchor="end">AI</text>
+
+  <rect x="170" y="348" width="550" height="56" rx="8" fill="#FFFFFF" stroke="#9FE1CB" stroke-width="1"/>
+  <text x="190" y="369" font-size="14.5" font-weight="500" fill="#2C2C2A">N04　版图设计</text>
+  <text x="190" y="387" font-size="12.5" fill="#5F5E5A">谐振器布置 · T 型结 · SMA 过渡 · 地孔 · DRC</text>
+  <text x="700" y="369" font-size="11" fill="#0F6E56" text-anchor="end">AI</text>
+
+  <rect x="170" y="432" width="550" height="56" rx="8" fill="#FFFFFF" stroke="#9FE1CB" stroke-width="1"/>
+  <text x="190" y="453" font-size="14.5" font-weight="500" fill="#2C2C2A">N05　电路仿真</text>
+  <text x="190" y="471" font-size="12.5" fill="#5F5E5A">理想线 → 加损耗模型 → 优化至指标达标</text>
+  <text x="700" y="453" font-size="11" fill="#0F6E56" text-anchor="end">AI</text>
+
+  <rect x="170" y="516" width="550" height="56" rx="8" fill="#FFFFFF" stroke="#9FE1CB" stroke-width="1"/>
+  <text x="190" y="537" font-size="14.5" font-weight="500" fill="#2C2C2A">N06　全波仿真</text>
+  <text x="190" y="555" font-size="12.5" fill="#5F5E5A">Momentum · 不连续性 · 公差扫描</text>
+  <text x="700" y="537" font-size="11" fill="#0F6E56" text-anchor="end">AI</text>
+
+  <rect x="170" y="670" width="550" height="56" rx="8" fill="#FFFFFF" stroke="#CECBF6" stroke-width="1"/>
+  <text x="190" y="691" font-size="14.5" font-weight="500" fill="#2C2C2A">N07　验证件打样与实测</text>
+  <text x="190" y="709" font-size="12.5" fill="#5F5E5A">0/±补偿三版 · VNA · TRL 校准（线下）</text>
+  <text x="700" y="691" font-size="11" fill="#888780" text-anchor="end">线下</text>
+
+  <rect x="170" y="824" width="550" height="56" rx="8" fill="#FFFFFF" stroke="#CECBF6" stroke-width="1"/>
+  <text x="190" y="845" font-size="14.5" font-weight="500" fill="#2C2C2A">N08　参数修正与定版</text>
+  <text x="190" y="863" font-size="12.5" fill="#5F5E5A">实测 Er 与蚀刻偏差重算 · 补偿入库 · 定版</text>
+  <text x="700" y="845" font-size="11" fill="#0F6E56" text-anchor="end">AI</text>
+
+  <rect x="170" y="908" width="550" height="56" rx="8" fill="#FFFFFF" stroke="#CECBF6" stroke-width="1"/>
+  <text x="190" y="929" font-size="14.5" font-weight="500" fill="#2C2C2A">N09　加工文件输出</text>
+  <text x="190" y="947" font-size="12.5" fill="#5F5E5A">Gerber · 钻孔 · 叠层表 · 工艺单 · 装配图</text>
+  <text x="700" y="929" font-size="11" fill="#0F6E56" text-anchor="end">AI</text>
+
+  <rect x="170" y="992" width="550" height="56" rx="8" fill="#FFFFFF" stroke="#FAC775" stroke-width="1"/>
+  <text x="190" y="1013" font-size="14.5" font-weight="500" fill="#2C2C2A">N10　首件打样与装配</text>
+  <text x="190" y="1031" font-size="12.5" fill="#5F5E5A">外协打样 · 装配 · 首件检验（线下）</text>
+  <text x="700" y="1013" font-size="11" fill="#888780" text-anchor="end">线下</text>
+
+  <rect x="170" y="1076" width="550" height="56" rx="8" fill="#FFFFFF" stroke="#FAC775" stroke-width="1"/>
+  <text x="190" y="1097" font-size="14.5" font-weight="500" fill="#2C2C2A">N11　实测与偏差归因</text>
+  <text x="190" y="1115" font-size="12.5" fill="#5F5E5A">全温区 S 参数 · 逐点比对 · 偏差归因（线下）</text>
+  <text x="700" y="1097" font-size="11" fill="#888780" text-anchor="end">线下</text>
+
+  <rect x="170" y="1230" width="550" height="56" rx="8" fill="#FFFFFF" stroke="#FAC775" stroke-width="1"/>
+  <text x="190" y="1251" font-size="14.5" font-weight="500" fill="#2C2C2A">N12　环境与功率试验</text>
+  <text x="190" y="1269" font-size="12.5" fill="#5F5E5A">高低温 · 温循 · 振动 · 40 W 连续波（线下）</text>
+  <text x="700" y="1251" font-size="11" fill="#888780" text-anchor="end">线下</text>
+
+  <rect x="170" y="1384" width="550" height="56" rx="8" fill="#FFFFFF" stroke="#FAC775" stroke-width="1"/>
+  <text x="190" y="1405" font-size="14.5" font-weight="500" fill="#2C2C2A">N13　产品定型</text>
+  <text x="190" y="1423" font-size="12.5" fill="#5F5E5A">汇总设计、工艺、测试文件（线下）</text>
+  <text x="700" y="1405" font-size="11" fill="#888780" text-anchor="end">线下</text>
+
+  <line x1="445" y1="152" x2="445" y2="176" stroke="#185FA5" stroke-width="1.5" marker-end="url(#a)"/>
+  <line x1="445" y1="236" x2="445" y2="260" stroke="#185FA5" stroke-width="1.5" marker-end="url(#a)"/>
+  <line x1="445" y1="320" x2="445" y2="344" stroke="#185FA5" stroke-width="1.5" marker-end="url(#a)"/>
+  <line x1="445" y1="404" x2="445" y2="428" stroke="#185FA5" stroke-width="1.5" marker-end="url(#a)"/>
+  <line x1="445" y1="488" x2="445" y2="512" stroke="#185FA5" stroke-width="1.5" marker-end="url(#a)"/>
+  <line x1="445" y1="572" x2="445" y2="578" stroke="#185FA5" stroke-width="1.5"/>
+
+  <polygon points="445,580 565,610 445,640 325,610" fill="#FAEEDA" stroke="#BA7517" stroke-width="1"/>
+  <text x="445" y="610" font-size="12.5" font-weight="500" fill="#633806" text-anchor="middle" dominant-baseline="central">全波达标？</text>
+
+  <line x1="445" y1="640" x2="445" y2="666" stroke="#185FA5" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="460" y="657" font-size="11.5" fill="#0F6E56">✓ 达标</text>
+
+  <line x1="445" y1="726" x2="445" y2="732" stroke="#185FA5" stroke-width="1.5"/>
+
+  <polygon points="445,734 565,764 445,794 325,764" fill="#FAEEDA" stroke="#BA7517" stroke-width="1"/>
+  <text x="445" y="764" font-size="12.5" font-weight="500" fill="#633806" text-anchor="middle" dominant-baseline="central">取参数</text>
+
+  <line x1="445" y1="794" x2="445" y2="820" stroke="#185FA5" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="460" y="811" font-size="11.5" fill="#0F6E56">✓ 参数已得</text>
+
+  <line x1="445" y1="880" x2="445" y2="904" stroke="#185FA5" stroke-width="1.5" marker-end="url(#a)"/>
+  <line x1="445" y1="964" x2="445" y2="988" stroke="#185FA5" stroke-width="1.5" marker-end="url(#a)"/>
+  <line x1="445" y1="1048" x2="445" y2="1072" stroke="#185FA5" stroke-width="1.5" marker-end="url(#a)"/>
+  <line x1="445" y1="1132" x2="445" y2="1138" stroke="#185FA5" stroke-width="1.5"/>
+
+  <polygon points="445,1140 565,1170 445,1200 325,1170" fill="#FAEEDA" stroke="#BA7517" stroke-width="1"/>
+  <text x="445" y="1170" font-size="12.5" font-weight="500" fill="#633806" text-anchor="middle" dominant-baseline="central">实测达标？</text>
+
+  <line x1="445" y1="1200" x2="445" y2="1226" stroke="#185FA5" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="460" y="1217" font-size="11.5" fill="#0F6E56">✓ 达标</text>
+
+  <line x1="445" y1="1286" x2="445" y2="1292" stroke="#185FA5" stroke-width="1.5"/>
+
+  <polygon points="445,1294 565,1324 445,1354 325,1324" fill="#FAEEDA" stroke="#BA7517" stroke-width="1"/>
+  <text x="445" y="1324" font-size="12.5" font-weight="500" fill="#633806" text-anchor="middle" dominant-baseline="central">试验通过？</text>
+
+  <line x1="445" y1="1354" x2="445" y2="1380" stroke="#185FA5" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="460" y="1371" font-size="11.5" fill="#0F6E56">✓ 通过</text>
+
+  <rect x="740" y="548" width="340" height="304" rx="10" fill="#F7F6F2" stroke="#E3E1DA" stroke-width="0.5"/>
+  <text x="758" y="578" font-size="13" font-weight="500" fill="#2C2C2A">判断关口与退回路径</text>
+
+  <text x="758" y="606" font-size="11.5" font-weight="500" fill="#A32D2D">06 全波仿真</text>
+  <text x="758" y="626" font-size="11.5" fill="#5F5E5A">✗ 偏差 &lt; 2% → 回 04 版图设计</text>
+  <text x="758" y="646" font-size="11.5" fill="#5F5E5A">✗ 偏差 &gt; 2% → 回 03 综合计算</text>
+
+  <text x="758" y="676" font-size="11.5" font-weight="500" fill="#A32D2D">07 验证件实测</text>
+  <text x="758" y="696" font-size="11.5" fill="#5F5E5A">参数直接回 03 重算尺寸</text>
+  <text x="758" y="716" font-size="11.5" fill="#5F5E5A">偏差 &gt; 5% 且复现不了 → 回 02</text>
+
+  <text x="758" y="746" font-size="11.5" font-weight="500" fill="#A32D2D">11 实测与偏差归因</text>
+  <text x="758" y="766" font-size="11.5" fill="#5F5E5A">按偏差特征退回，五种去向：</text>
+  <text x="758" y="786" font-size="11.5" fill="#5F5E5A">频率偏移→03　畸变→04　插损→02</text>
+  <text x="758" y="806" font-size="11.5" fill="#5F5E5A">曲线正常→05/06　批次差→10</text>
+
+  <text x="758" y="836" font-size="11.5" fill="#888780">12 不通过去向：原文未定义（O1）</text>
+</svg>

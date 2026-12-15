@@ -1,0 +1,37 @@
+{
+  "resources": [
+    {
+      "kind": "procedure_package",
+      "path": "ZK-117\\logs\\work\\资料包.md",
+      "origin": "input\\materials\\power-design-process-v0008.zip（解压副本，原件未改）",
+      "scope_read": "全文 168 行：范围、来源、13 环节总览、环节连接、AI/线下边界、产出物、继续条件、缺项、版本",
+      "sha256": "a35efce09a63bef93d38f0f7f2636d54a11010a39fe447edbe38ad6ed56e60e1",
+      "read_result": "success"
+    },
+    {
+      "kind": "machine_readable_package",
+      "path": "ZK-117\\logs\\work\\package.json",
+      "origin": "同一 zip 副本",
+      "scope_read": "定位并读取 scope、workflow.steps[06]、workflow.transitions（06→07、06→02）、knowledge K13、definition_good、change_log 相关条目；未全文逐字段通读",
+      "sha256": "f611985152c75557670ae91d35fb5beefcb0217071aae449926d7719bdd0bccd",
+      "read_result": "success"
+    },
+    {
+      "kind": "verification_report",
+      "path": "ZK-117\\logs\\work\\sources\\电源模块设计流程_v0006_验证报告.md",
+      "scope_read": "仅检索含“设备”“06 分流”的条目（第 191、200、207、392 行等），未通读全文",
+      "sha256": "2e498fb221e56eaa10ac35750db87af85d70ce4d109477697abb59d18078c058",
+      "read_result": "success"
+    },
+    {
+      "kind": "verification_report",
+      "path": "ZK-117\\logs\\work\\sources\\电源模块设计流程_v0002_验证报告.md",
+      "scope_read": "仅检索含“设备”的历史歧义条目（第 157、481 行等），未通读全文",
+      "sha256": "d069c4be19a7039ceced36d544030bcac96703dc8670472f71a9c41e47d3d769",
+      "read_result": "success"
+    }
+  ],
+  "templates_used": null,
+  "templates_missing_reason": "本题无模板类资源；交付格式由 task.md 直接规定",
+  "note": "解压副本位于本题 logs\\work，原件 input\\materials\\power-design-process-v0008.zip 未修改（sha256 与 source_manifest 一致）。"
+}

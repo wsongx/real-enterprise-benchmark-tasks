@@ -1,0 +1,35 @@
+{
+  "catalog_source": "本会话技能清单（宿主注入的可用技能列表），非磁盘事后清单",
+  "visible_count_note": "清单含用户级技能 8 项、内置技能若干及飞书/乐享/腾讯文档连接器技能；完整清单由宿主在会话开始时注入，此处只登记与本题相关的条目",
+  "entries": [
+    {
+      "name": "zkhw-enterprise-data",
+      "description": "从当前任务可见上下文提取本人已启用范围内的用户原文、AI交付正文与输入输出文件，复用已有飞书写表能力归档",
+      "location": "C:\\Users\\Admin\\.workbuddypro\\skills\\Zkhw企业规范",
+      "enabled_scope": "用户级，会话内可见",
+      "resolution_error": null
+    },
+    {
+      "name": "workbuddy-sheetagent",
+      "description": "表格任务统一入口：读取、查询、编辑、分析本地 xlsx/xls/csv 等",
+      "location": "workbuddy-builtin",
+      "enabled_scope": "内置",
+      "resolution_error": null
+    },
+    {
+      "name": "workbuddy-office-routing",
+      "description": "读取/编辑本地 doc/docx 前先路由",
+      "location": "workbuddy-builtin",
+      "enabled_scope": "内置",
+      "resolution_error": null
+    },
+    {
+      "name": "workbuddy-pdf",
+      "description": "PDF 读取（本题未使用）",
+      "location": "workbuddy-builtin",
+      "enabled_scope": "内置",
+      "resolution_error": null
+    }
+  ],
+  "note": "未做全量技能目录快照；本题仅登记实际进入候选并影响执行的条目，其余可见技能未逐一记录"
+}

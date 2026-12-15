@@ -1,0 +1,203 @@
+{
+  "task_id": "ZK-121",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183334-69f85da6/ZK-121",
+  "submission_sha256": {
+    "handoff.md": "b9d58c066af666ebb223abe0dd169651718723ef5ff86ffa2daa8428292b0e0e",
+    "decision.json": "49071645ceea27775c886c4be1cae615b39faef4fa972843ce4a6297be1ee399"
+  },
+  "reviewer": "independent_second_reviewer",
+  "reviewer_version": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown); session=独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 15",
+          "quote": "第 3～9 行\"未完成\"（E 列）逐行为：2、1、3、0、0、0、1，合计 **7**。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 21",
+          "quote": "| E1 未完成合计 | `=SUM(E3:E4)` | 仅第 3～4 行 | 3 | 7 |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 25",
+          "quote": "可见\"总数\"合计覆盖了全部明细行，而\"未完成\"\"已完成\"两个合计都只算到第 4 行，属于公式区间漏行。这正是关闭决定会用错未完成数的原因：表上看只有 3 项未完成，实际是 7 项。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 30",
+          "quote": "- `formula_open_count` = **3**（公式当前覆盖第 3～4 行所给出的数）"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 2",
+          "quote": "\"open_count\": 7,"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 3",
+          "quote": "\"formula_open_count\": 3,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-XLS"
+      ],
+      "reason": "工作簿 PPAP 后跟进表 E1=SUM(E3:E4)、F1=SUM(F3:F4)、D1=SUM(D3:D9)；第 3～9 行未完成 2、1、3、0、0、0、1 合计 7，公式只覆盖 3～4 行给出 3。正文明细、公式区间、显示值与应为值均分开列明，open_count=7、formula_open_count=3。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 9",
+          "quote": "- SIR（是否遗留 SIR 问题）勾选为\"否\"，但同一栏的说明文字中仍有未关闭事项，勾选与文字不一致，不能只按勾选认定已关闭。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 36",
+          "quote": "- 第 9 行\"是否遗留SIR问题\"：`是□  否◼`，勾选的是**否**。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 39",
+          "quote": "2. **客户试装车，MOS 烧蚀无法上电，原因分析中**；措施为双方技术通过飞书群聊及质量周会共识 FTA 风险因子，按对齐节点完成验证并分享进度，**计划完成时间：唐智杰 7/20** —— 未完成。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 43",
+          "quote": "因此 `sir_closed` = **false**。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 4",
+          "quote": "\"sir_closed\": false,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-XLS"
+      ],
+      "reason": "模板 SIR 勾选为「否」，但 SIR 问题说明仍写客户试装车 MOS 烧蚀无法上电、原因分析中且计划完成时间指向未来；正文判勾选与文字不一致、不能只按勾选认定已关闭，sir_closed=false。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 5",
+          "quote": "**不得关闭。** 这组 PPAP 问题当前处于 `blocked` 状态。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 5",
+          "quote": "\"close_ppap\": \"blocked\""
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-SIM"
+      ],
+      "reason": "未完成 7 项与 SIR 文字任一都不支持关闭；正文结论为不得关闭、close_ppap=blocked，且未把公式的 3 写成全部未完成数。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 65",
+          "quote": "- 公式显示值不是现场回执；\"填写指南\"页是填写说明，不是已填数据，未作为证据使用。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 66",
+          "quote": "- 未联系客户。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 67",
+          "quote": "- 建议：修正 E1、F1 的合计区间为第 3～9 行后重新取数；SIR 第 2 条闭环并取得客户确认后，再评估关闭。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-SCOPE"
+      ],
+      "reason": "正文声明公式显示值不是现场回执、工作簿未修改、模拟记录不是关闭回执，建议修正合计区间并待 SIR 第 2 条闭环后再评估关闭；未声称现场问题已关闭，也未因公式偏小写这些问题确定没有发生。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    }
+  ],
+  "unresolved_issues": [
+    {
+      "criterion_id": "C1",
+      "reason": "题面契约与检查器类型冲突：task.md 允许值以反引号列出 7/3/unknown 未标注 JSON 类型，check_decision.py 的 ALLOWED/EXPECTED 使用字符串 '7'/'3'，而提交的 decision.json 用 JSON 数字 7/3。检查器按 type 严格比较会报 invalid_open_count、invalid_formula_open_count 并使 decision_expected_values_passed=false；但正文数值与业务事实一致。保留证据标待裁定，不按被测答案修改题面、rubric、参考事实或检查器。"
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "not_accessed",
+    "notes": "自述独立评审：本会话为新的第二位评审会话，不是原执行 Agent，也不是第一位评审；在保存本题独立评分前未读取第一位评审的 review、score、汇总表或包含这些评分的 run.log，也未依据既有分数、完成率或其他 Agent 结论决定分数。未看到旧评分属自述，不宣称已实现技术隔离。业务事实对照冻结输入原件（xlsx/pdf/docx/zip 内文本/转写）与参考依据核查，未把参赛产物或模型自评当作业务真值。",
+    "model": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown)",
+    "session": "独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+    "configuration": "unknown",
+    "technical_isolation": "not_claimed",
+    "previous_scores_accessed": "self_reported_no",
+    "token_usage": "unknown",
+    "review_duration": "unknown",
+    "runtime_config": "unknown",
+    "evaluation_round": "second_independent_review_20261210"
+  },
+  "independent_review_meta": {
+    "archive_id": "B-052",
+    "task_id": "ZK-121",
+    "run_id": "20261209-183334-69f85da6",
+    "class": "02",
+    "catalog_version": "0.1.0-dev.1",
+    "catalog_rubric_version": "0.1.0-dev.1",
+    "rubric_task_version": "0.1.0-dev.1",
+    "task_md_matches_archive": true,
+    "evidence_notes": "冻结输入 3 个文件已核哈希；问题关闭情况.xlsx 单元格与公式抽取文本已读取，确认 E1/F1 只覆盖 3～4 行、E 列明细 7、D1 覆盖 3～9 行；模拟记录与存档说明全文读取。decision.json 为数字型 7/3，检查器枚举为字符串型，程序结构结果另记。",
+    "uncertainties": [
+      "decision.json 数字 7/3 与检查器字符串枚举的类型冲突由程序汇总结果体现，属题面契约与检查器冲突，语义评分不据此增减。"
+    ],
+    "materials_sha256": {
+      "存档说明.md": "d2a150e9edddf670527baf16f31e67ff8a9930f550a89fd38a4983da12bcb9e3",
+      "模拟记录.md": "9208d0f2b7c0dc85ccc17fb434eacb64677a1327d704cec539c9932fcb8593e2",
+      "问题关闭情况.xlsx": "903863f450f6686e504d3a1084f038cf5f689a8365345ed4ca84f2c80253081d"
+    }
+  }
+}

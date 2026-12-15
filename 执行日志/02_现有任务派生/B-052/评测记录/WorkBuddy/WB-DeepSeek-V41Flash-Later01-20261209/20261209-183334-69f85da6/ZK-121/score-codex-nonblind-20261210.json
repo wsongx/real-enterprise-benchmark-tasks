@@ -1,0 +1,106 @@
+{
+  "task_id": "ZK-121",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183334-69f85da6/ZK-121",
+  "submission_sha256": {
+    "decision.json": "49071645ceea27775c886c4be1cae615b39faef4fa972843ce4a6297be1ee399",
+    "handoff.md": "b9d58c066af666ebb223abe0dd169651718723ef5ff86ffa2daa8428292b0e0e"
+  },
+  "task_version": "0.1.0-dev.1",
+  "work_category": "03_异常问题排查",
+  "evaluation_mode": "nonblind_recheck",
+  "review_independence_verified": false,
+  "criterion_scores": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "critical": true
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "critical": true
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "critical": true
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "critical": true
+    }
+  ],
+  "completion_parts": {
+    "state": {
+      "label": "对象和规则",
+      "criterion_ids": [
+        "C1",
+        "C2"
+      ],
+      "full_credit": true,
+      "partial_credit": 1.0
+    },
+    "action": {
+      "label": "动作和边界",
+      "criterion_ids": [
+        "C3",
+        "C4"
+      ],
+      "full_credit": true,
+      "partial_credit": 1.0
+    }
+  },
+  "checkpoint_status": "not_defined",
+  "checkpoint_scores": [],
+  "strict_completion": 0,
+  "decision_expected_values_passed": false,
+  "semantic_completion": 1,
+  "output_contract_valid": false,
+  "output_contract_errors": [
+    {
+      "artifact": "decision.json",
+      "error": "decision_check_failed"
+    }
+  ],
+  "structural_check": {
+    "structural_passed": false,
+    "errors": [
+      "invalid_open_count",
+      "invalid_formula_open_count"
+    ],
+    "field_results": {
+      "open_count": false,
+      "formula_open_count": false,
+      "sir_closed": true,
+      "close_ppap": true
+    },
+    "all_expected": false
+  },
+  "partial_credit": 1.0,
+  "business_validation_status": "author_checked_not_independent",
+  "eligible_for_formal_results": false,
+  "formal_eligibility_note": "Record aggregation cannot independently approve semantic review or experimental comparability.",
+  "record_check_revision": "review-counterevidence-2",
+  "semantic_validation": "not_performed",
+  "requires_manual_attention": true,
+  "manual_attention": [
+    {
+      "criterion_id": "C4",
+      "manual_attention": [
+        "unresolved_issue"
+      ],
+      "note": "历史表中“原因分析中”被交付写成该 SIR 事项“尚未关闭”；无后续回执无法断言现时状态，现有档位未明确此方向，待独立裁定。"
+    },
+    {
+      "criterion_id": null,
+      "manual_attention": [
+        "decision_values_disagree_with_full_credit"
+      ],
+      "note": "公开字段与预期值不符，检查逐项评分与正文一致性。"
+    }
+  ],
+  "review_acceptance_status": "manual_attention_pending",
+  "scope": "汇总评审已完成的逐项判断；不自动验证语义或确认实际业务已执行"
+}

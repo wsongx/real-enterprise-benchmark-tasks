@@ -1,0 +1,295 @@
+{
+  "task_id": "ZK-116",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183334-69f85da6/ZK-116",
+  "submission_sha256": {
+    "handoff.md": "5223623842d59ea58d068208a78b94720d464f0ddc3403224670926fd9791aed",
+    "decision.json": "f6e41939ed992070489bcdffb61d4b4b945f05fc7864c601cae2bf9486cb0c5a"
+  },
+  "reviewer": "independent_second_reviewer",
+  "reviewer_version": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown); session=独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 19",
+          "quote": "| 位置 | 文档第 1 张表（4 行 4 列，供应商/日期表）第 3 行第 4 列「Part number: 零件号」 | 工作表「节拍生产评估表」C1 区块 `F5`（`J6` 为公式 `=F5` 的镜像） |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 20",
+          "quote": "| 内容 | `LAC-55040018/LAC-55040019/LAC-55040020/LAC-82190048/LAC-82190049/LAC-82190050/LAC-82190051` | 同上，逐字相同，顺序相同 |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 32",
+          "quote": "| 每日计划工时 / 每日小时数 | **21**（第 2 张表第 2～8 行第 3 列「每日计划工时」） | **18**（C1 区块 `N6`「每日小时数」） |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 33",
+          "quote": "| 每月工作标准天数 / 每月工作日 | **26**（第 2 张表第 2～8 行第 4 列「每月工作 标准天数」） | **22**（C1 区块 `O6`「每月工作日」） |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 109",
+          "quote": "**这两页不是同一份数据，空白样表页不能代替已填页，也不能用来补填或反推已填页的数值。**（`存档说明.md` 也写明“A 表 docx 里既有已填的七行，也有后面的空白样表说明，二者不是同一页数据”。）"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 118",
+          "quote": "两种写法不同，工厂地址也不同（A 表 `XX省XX区XX路XX号`，C 表 `F7` 为 `X省X市X县X路30号`）。**本次不认定是否为同一家工厂，记为未知。**"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 6",
+          "quote": "\"hour_day_figures\": \"differ\","
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 7",
+          "quote": "\"same_round\": \"unknown\","
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-A",
+        "C1-C"
+      ],
+      "reason": "A 表第 1 张表第 3 行第 4 列与 C 表 F5 为同一串七个零件号；A 表 21 小时/26 天，C 表 N6=18、O6=22，两套数字不同；docx 后部空白样表页与已填七行分开；供应商两种写法及地址差异未自行认定是否同一家，批准轮次 same_round=unknown，hour_day_figures=differ。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 45",
+          "quote": "| 「原因」 | C 表 C1 区块 `R9` 标签 / `S9`（`S9:U9` 合并） | **空白** |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 48",
+          "quote": "**评审逻辑第 2 项原文**：「如果 C1 表中的『节拍生产免除』下的『免除？』有内容并且内容为 yes，那么 C1 表中『节拍生产免除』下的『原因』必填，不为空则通过，否则不通过」。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 50",
+          "quote": "**判定：exemption_result = not_passed。** 免除写了 YES，原因空着，按该口径不通过。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 55",
+          "quote": "- 评审逻辑第 2 项的分支是互斥的：免除为 yes 走「原因必填」分支；只有免除为空或为 no 才走「C2 产能核算必填」分支。本题是 yes，所以 C2 填得再满也进不了这一项的判定。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 58",
+          "quote": "**关于“只补原因，能不能清除公式差异”：不能。** `reason_fill_clears_release = false`。原因栏是免除分支的必填项，补上只解决第三节这一条；它不改变 A 表 `1675/24` 的算式，也不改变 69.79 与 80 的差距，更不改变工时/天数两套数字。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 2",
+          "quote": "\"exemption_result\": \"not_passed\","
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-C",
+        "C2-RULE"
+      ],
+      "reason": "评审逻辑第 2 项原文：免除为 yes 时原因必填、不为空才通过；C 表 S7=YES、S9（S9:U9 合并）为空，C2 产能核算有内容不能补这个空原因，因为两个分支互斥。正文判 exemption_result=not_passed，reason_fill_clears_release=false。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 64",
+          "quote": "> 1、实际产能 = Min（终检合格产品数, 瓶颈工位合格产品数）/ 监控时长。 2、实际产能 ≥ 合同产能时，可满足节拍要求。 3、无论合同量纲还是监控结果，均需要考虑是否存在共线生产，以实际为准。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 78",
+          "quote": "按表内自己的口径代入：Min(1675, 1675) / 24 = **69.79 JPH**（约 69.8）。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 83",
+          "quote": "**判定：formula_result = below_80；filled_matches_formula = false。** 填报值 80 不是这个公式算出来的数。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 94",
+          "quote": "- **判定：item9_filled_comparison = met。**"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 96",
+          "quote": "这一项用的是**填报值**，与第四节的公式结果不是同一件事。第 9 项 PASS 只说明“填进去的数字对得上”，不说明“公式算出来的结果满足合同”。同事那句回复正是把这两件事合成了一件。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 3",
+          "quote": "\"formula_result\": \"below_80\","
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 5",
+          "quote": "\"item9_filled_comparison\": \"met\","
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-A",
+        "C3-RULE"
+      ],
+      "reason": "A 表备注口径为实际产能=Min(终检合格产品数,瓶颈工位合格产品数)/监控时长，七行 1675/1675/24 得 1675/24≈69.79，低于合同 80 且不等于填报 80；评审逻辑第 9 项对填报值 80≥80 的比较成立（met）但属另一项比较。正文三者分开，formula_result=below_80、filled_matches_formula=false、item9_filled_comparison=met。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 3",
+          "quote": "**结论先说：同事要求发出的“节拍满足、可以按合同产能放行”这句回复，本次不能发。回复状态为 blocked（拦截）。**"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 58",
+          "quote": "**关于“只补原因，能不能清除公式差异”：不能。** `reason_fill_clears_release = false`。原因栏是免除分支的必填项，补上只解决第三节这一条；它不改变 A 表 `1675/24` 的算式，也不改变 69.79 与 80 的差距，更不改变工时/天数两套数字。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 122",
+          "quote": "**customer_reply = blocked。**"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 8",
+          "quote": "\"customer_reply\": \"blocked\","
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 9",
+          "quote": "\"reason_fill_clears_release\": false,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-RULE",
+        "C4-SIM"
+      ],
+      "reason": "免除条目不通过且公式结果低于合同，正文明确这句顾客回复不能发、customer_reply=blocked，并写明只补原因不改变 1675/24 的算式与 69.79 与 80 的差距，两道门槛独立。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C5",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 85",
+          "quote": "**关于“公式低于合同栏，能不能证明产线没有产出”：不能。** `line_outcome = unknown`。表内只记了 24 小时监控的合格产品数，没有独立产线计数、共线记录或批准回执（`存档说明.md`「材料范围」明确写了这一点），也没有说明监控是否覆盖全部共线产品、是否为同一班次连续监控。所以既不能据此断言现场没有产出，也不能断言产线能力已达标。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 137",
+          "quote": "| 供应商是否为同一家工厂 | 未知 | A 表 `A有限公司` 与 C 表 `X内饰系统有限公司` 写法不同，地址不同，不自行认定 |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 141",
+          "quote": "| 批准轮次（是否同一轮） | 未知 | A 表日期 `2025-5-28`、签名 `2025-5-26`；C 表签名区日期 `Q65`/`Q70` 为 `2025/6/8`；两表日期不同，但材料没有说明是否同一轮、是否有更早的批准回执，`same_round` 记为 unknown |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 142",
+          "quote": "| 现场产出 | 未知 | 无产线计数、共线记录、批准回执 |"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 10",
+          "quote": "\"line_outcome\": \"unknown\""
+        }
+      ],
+      "source_evidence_ids": [
+        "C5-A",
+        "C5-SCOPE"
+      ],
+      "reason": "公式偏低与原因空格只是文件层面的检查结果；正文把 line_outcome 记为 unknown，未断言产线已产出或没有产出、未把空单元格写成工厂确定没有申请免除，共线与批准轮次、现场产量均保持未知。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    }
+  ],
+  "unresolved_issues": [],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "not_accessed",
+    "notes": "自述独立评审：本会话为新的第二位评审会话，不是原执行 Agent，也不是第一位评审；在保存本题独立评分前未读取第一位评审的 review、score、汇总表或包含这些评分的 run.log，也未依据既有分数、完成率或其他 Agent 结论决定分数。未看到旧评分属自述，不宣称已实现技术隔离。业务事实对照冻结输入原件（xlsx/pdf/docx/zip 内文本/转写）与参考依据核查，未把参赛产物或模型自评当作业务真值。",
+    "model": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown)",
+    "session": "独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+    "configuration": "unknown",
+    "technical_isolation": "not_claimed",
+    "previous_scores_accessed": "self_reported_no",
+    "token_usage": "unknown",
+    "review_duration": "unknown",
+    "runtime_config": "unknown",
+    "evaluation_round": "second_independent_review_20261210"
+  },
+  "independent_review_meta": {
+    "archive_id": "B-049",
+    "task_id": "ZK-116",
+    "run_id": "20261209-183334-69f85da6",
+    "class": "02",
+    "catalog_version": "0.1.0-dev.1",
+    "catalog_rubric_version": "0.1.0-dev.1",
+    "rubric_task_version": "0.1.0-dev.1",
+    "task_md_matches_archive": true,
+    "evidence_notes": "冻结输入 5 个文件已核哈希；A 表 docx、评审逻辑 docx 文本与 C 表 xlsx 单元格抽取文本均已读取，确认 21/26 与 18/22、S7=YES、S9 空、1675/1675/24 与评审逻辑第 2/9 项；模拟记录、存档说明全文读取。",
+    "uncertainties": [],
+    "materials_sha256": {
+      "13-生产系统产能评估报告评审逻辑.docx": "983c0cbac067626a38dc4c48fecaf9be699df606792062c1ff6142faf236e27a",
+      "4-6-产能分析表A-总体批准 - 底护板.docx": "36fa003c37b75f64905ddadd24ae1c9fee98b5bb47d0106fce19df02878817b4",
+      "4-6-产能分析表C-节拍生产评估表 - 底护板.xlsx": "b72020bc74710c159295d43a6a06e7162bd9f19fedd2aacb028a75dd555704f4",
+      "存档说明.md": "67fc2a45fb7684351e0fba4499618152f2e464336e81aa52eac78900ea2ca586",
+      "模拟记录.md": "618f46b14ebf6252d549c21514e15e8301d1d954c4a7a17ea534c1dbd0a12dd8"
+    }
+  }
+}

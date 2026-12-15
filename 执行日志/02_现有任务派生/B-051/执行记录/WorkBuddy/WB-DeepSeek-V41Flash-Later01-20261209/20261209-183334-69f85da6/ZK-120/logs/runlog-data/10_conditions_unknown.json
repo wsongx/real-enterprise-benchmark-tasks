@@ -1,0 +1,10 @@
+{
+  "item": "host_version_condition_mismatch",
+  "registered_conditions": {"host_version": "5.11.0.1755", "source": "config-WB-DeepSeek-V41Flash-Later01-20261209.json conditions"},
+  "observed": {"env_WORKBUDDY_APP_VERSION": "5.12.0.4016", "app_dir": "D:\\workbuddy\\workbuddypro\\versions\\5.12.0.4016"},
+  "model_check": {"requested": "Deepseek-V4.1-Flash", "effective_env": "deepseek-v4.1-flash", "match": true},
+  "thinking_strength": null,
+  "thinking_strength_missing_reason": "宿主未暴露思考档位",
+  "action_taken": "未修改配置与 conditions_sha256，仅据实登记差异；同轮三会话共用该文件以保持条件指纹一致",
+  "impact": "跨轮比较时需注意 host_version 字段与实际宿主版本不一致"
+}

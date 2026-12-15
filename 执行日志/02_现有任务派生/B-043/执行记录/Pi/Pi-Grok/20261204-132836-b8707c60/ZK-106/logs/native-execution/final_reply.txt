@@ -1,0 +1,9 @@
+Done. Deliverables are in `output/`:
+
+**`decision.json`**
+- `A_receipt`: `unknown` — 甲只有发送记录，无收件回执
+- `A_overdue`: `unknown` — 规则是“收到后 1 小时”，无收件则无法判逾期
+- `B_state`: `confirmed` — 乙 13:10 收件、14:00 确认（在 1 小时内）
+- `stage2_clock`: `not_evidenced` — 无阶段二发送/收件，且阶段一未汇总回传
+
+**`handoff.md`** covers 甲/乙状态、依据（`om_x100b609868e390e0b49e48a78f91545` + 模拟记录）、甲的取证/催办/阶段二准备边界，以及未证边界。

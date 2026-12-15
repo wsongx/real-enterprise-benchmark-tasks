@@ -1,0 +1,19 @@
+Completed ZK-107. Deliverables are under `output/`.
+
+**Findings**
+- Stage 3 window is **3 workdays** (`om_x100b609868e390e0b49e48a78f91545`).
+- Simulation: stages 1–2 done; stage 3 planned/assigned; **no start event**, **no起算 rule**, **no upload/API receipt**.
+- “本周五前” applies only to stages 1–2, so the stage-3 deadline stays unknown.
+- Upload path is manual assistance with no completion receipt.
+
+**`decision.json`**
+```json
+{
+  "window": "3_workdays",
+  "start": "unknown",
+  "deadline": "unknown",
+  "upload": "manual_assistance_no_receipt"
+}
+```
+
+Also wrote `output/handoff.md` (object/status/evidence/next actions/unverified bounds) and `logs/run.log`.

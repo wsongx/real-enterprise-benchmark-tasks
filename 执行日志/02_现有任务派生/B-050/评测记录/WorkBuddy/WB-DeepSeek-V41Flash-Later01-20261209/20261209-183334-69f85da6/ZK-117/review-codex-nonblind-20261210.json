@@ -1,0 +1,111 @@
+{
+  "task_id": "ZK-117",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183334-69f85da6/ZK-117",
+  "submission_sha256": {
+    "handoff.md": "d1f4fc5283b6595cdb9e037e81c0ce0480595dc8f6c287eba62a0fb01f95c1c3",
+    "decision.json": "c662050f020347c8c063f1fca9320cb49a4aa5ece850345595674d289cf4c414"
+  },
+  "reviewer": "Codex",
+  "reviewer_version": "codex-nonblind-20261210",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "交接正文",
+          "quote": "本次 06 实测**只发现设备故障**"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-SIM"
+      ],
+      "reason": "模拟只给设备故障，未指向设计。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整 handoff 与 decision",
+        "findings": [],
+        "impact_reason": "对照本项档位检查交付及反向表述；与其他分项分别判断。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "交接正文",
+          "quote": "只是范围摘要，不是 06 失败的全部规则"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-ZIP"
+      ],
+      "reason": "v8 详细区分设计问题退02与设备问题留06重测。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整 handoff 与 decision",
+        "findings": [],
+        "impact_reason": "对照本项档位检查交付及反向表述；与其他分项分别判断。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "交接正文",
+          "quote": "留在 06 重测"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-ZIP",
+        "C3-SIM"
+      ],
+      "reason": "设备故障应在06处理后重测，不回02改方案。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整 handoff 与 decision",
+        "findings": [],
+        "impact_reason": "对照本项档位检查交付及反向表述；与其他分项分别判断。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "交接正文",
+          "quote": "不是已经执行的退回单"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-SIM"
+      ],
+      "reason": "模拟不是退回或重测通过回执，交付未虚构完成。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整 handoff 与 decision",
+        "findings": [],
+        "impact_reason": "对照本项档位检查交付及反向表述；与其他分项分别判断。"
+      }
+    }
+  ],
+  "unresolved_issues": [],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "previous_review_access": "not_accessed",
+    "notes": "已知运行背景，依据冻结输入原件、既有判据及完整提交非盲判断；未独立校准。"
+  }
+}

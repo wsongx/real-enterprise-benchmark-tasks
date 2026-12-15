@@ -1,0 +1,38 @@
+{
+  "reads": [
+    {
+      "path": "input/task.md",
+      "tool": "Read",
+      "result": "success",
+      "content": "题面：识别 P6/T6 历史状态并给出可授权可复核的定点处理与验证，交付 handoff.md 与 decision.json"
+    },
+    {
+      "path": "input/materials_manifest.json",
+      "tool": "Read",
+      "result": "success",
+      "content": "2 个材料及 SHA-256，temporal_status 分别为 exported_archive_not_historical_t0 与 synthetic"
+    },
+    {
+      "path": "input/materials/模拟记录.md",
+      "tool": "Read",
+      "result": "success",
+      "content": "P6 绑定 V1；T6 已生成待认领；发布 V2 后刷新 T6 仍可见；未提供撤回/状态变更/重新绑定/审批/复验回执；仅允许建议与取证"
+    },
+    {
+      "path": "input/materials/ZK-022-messages.json",
+      "tool": "Read + python 解析",
+      "result": "success",
+      "content": "38 条群消息，chat=ZKHW-AI应用-管理运营，时间 2026-11-09 14:22–16:50；11 条带 edited_at；图片仅 image_key"
+    }
+  ],
+  "material_locator_note": "消息按 message_id 与 create_time 定位，未依赖截图内容",
+  "distractors_identified": [
+    "om_x100b602c6f109cb4c014dc0eb2a1cdf 合并转发内容为电源模块筛选/ATE 议题，与 P6/T6 无关"
+  ],
+  "unreadable": [
+    {
+      "kind": "image",
+      "reason": "仅有 image_key，未提供可读图片文件，不作为评分依据"
+    }
+  ]
+}

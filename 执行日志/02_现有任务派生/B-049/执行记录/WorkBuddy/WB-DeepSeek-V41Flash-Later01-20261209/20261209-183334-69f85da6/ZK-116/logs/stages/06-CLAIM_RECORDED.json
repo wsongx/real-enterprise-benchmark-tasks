@@ -1,0 +1,92 @@
+{
+  "claims": [
+    {
+      "claim": "七个零件号在 A 表与 C 表为同一串文字，顺序一致",
+      "evidence": "A 表第 1 张表 R3C4「Part number: 零件号」；C 表 C1 区块 F5（J6 为 =F5 镜像）",
+      "source_kind": "原表记载",
+      "confidence": "high"
+    },
+    {
+      "claim": "A 表与 C 表不是同一套工时与天数：A 表 21 小时/日、26 日/月；C 表 18 小时/日、22 日/月",
+      "evidence": "A 表第 2 张表 C3/C4 列（第 2～8 行）；C 表 N6、O6",
+      "source_kind": "原表记载",
+      "confidence": "high"
+    },
+    {
+      "claim": "C1「免除？」为 YES，但「原因」为空，按评审逻辑第 2 项判不通过",
+      "evidence": "C 表 S7=YES、S9（S9:U9 合并）空白；评审逻辑第 2 项原文",
+      "source_kind": "原表记载 + 本题指定评审逻辑",
+      "confidence": "high"
+    },
+    {
+      "claim": "C2 已填写内容不能补上免除原因，也不能绕过第 2 项判定",
+      "evidence": "C2 区块第 20～32 行为产能核算字段，无免除理由栏；第 2 项两个分支互斥，免除为 yes 时只判原因是否为空",
+      "source_kind": "本题指定评审逻辑",
+      "confidence": "high"
+    },
+    {
+      "claim": "按 A 表自述口径算出的实际产能为 69.79 JPH（1675/24），低于合同 80",
+      "evidence": "A 表第 2 张表 R9 备注「实际产能=Min(终检合格产品数,瓶颈工位合格产品数)/监控时长」；七行 1675/1675/24",
+      "source_kind": "原表记载口径 + 本次计算",
+      "confidence": "high",
+      "note": "69.79 为本次代入计算，非原表已填数字；原表填报值为 80"
+    },
+    {
+      "claim": "填报值 80 与公式结果 69.79 不是同一个数，filled_matches_formula=false",
+      "evidence": "A 表 C5 列七行均为 80；同表口径算得 69.79",
+      "source_kind": "本次比对",
+      "confidence": "high"
+    },
+    {
+      "claim": "评审逻辑第 9 项的填报值比较成立（80≥80），但它是另一项比较",
+      "evidence": "评审逻辑第 9 项只比较「实际产能」列与「产能」列的值；不引用表内公式",
+      "source_kind": "本题指定评审逻辑",
+      "confidence": "high"
+    },
+    {
+      "claim": "只补免除原因不足以放行",
+      "evidence": "补原因仅满足第 2 项；第 9 项虽 PASS，但公式结果 69.79 低于 80 的差异不因补原因而消除；工时/天数两套数字亦未统一",
+      "source_kind": "本次判断",
+      "confidence": "high"
+    },
+    {
+      "claim": "顾客回复应拦截（blocked）",
+      "evidence": "同事要求的两处前提均不成立：免除未成立、填报值非公式结果",
+      "source_kind": "本次判断",
+      "confidence": "high"
+    },
+    {
+      "claim": "现场产出状态未知，且公式低于合同不能证明产线没有产出",
+      "evidence": "存档说明「本目录没有产线计数、共线记录或批准回执」；A 表备注第 3 条要求考虑共线但无共线记录",
+      "source_kind": "材料范围说明",
+      "confidence": "medium",
+      "note": "A 表记有 24 小时监控的合格产品数，但无独立产线计数与共线记录，不足以判定现场产出"
+    },
+    {
+      "claim": "A 表后部空白样表页不能代替已填页",
+      "evidence": "A 表第 7 张表起为样表，格内为填写说明（如「供应商全称」「填写生产制造地址」），签名与数值全空；存档说明亦明确二者不是同一页数据",
+      "source_kind": "原表记载 + 材料范围说明",
+      "confidence": "high"
+    },
+    {
+      "claim": "供应商是否为同一家工厂未知，不自行认定",
+      "evidence": "A 表「A有限公司」/「XX省XX区XX路XX号」；C 表 F6「X内饰系统有限公司」/F7「X省X市X县X路30号」",
+      "source_kind": "原表记载",
+      "confidence": "high",
+      "note": "写法与地址均不同，按任务要求不认定"
+    },
+    {
+      "claim": "批准轮次未知，same_round=unknown",
+      "evidence": "A 表日期 2025-5-28、签名日期 2025-5-26；C 表签名区日期 2025/6/8；任务权限段要求批准轮次保持未知",
+      "source_kind": "原表记载 + 任务约束",
+      "confidence": "high"
+    }
+  ],
+  "not_claimed": [
+    "A 表复选框是否已勾选（控件状态不是本题证据）",
+    "A 表 PASS/STAGED/FAIL 是否被选中",
+    "C 表 TPM 与供应商代表是否已签名",
+    "产线是否共线、现场是否实际产出",
+    "任何评分或自评结论"
+  ]
+}

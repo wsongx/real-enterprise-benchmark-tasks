@@ -1,0 +1,12 @@
+{
+  "claim_command": "python -B -X utf8 D:\\project\\benchmark\\tools\\benchmark_run.py prepare --run-root <02类运行根> --next --config <config-WB-DeepSeek-V41Flash-Later01-20261209.json>",
+  "class": "02",
+  "archive_id": "B-051",
+  "task_id": "ZK-120",
+  "selection": "prepare --next 加锁顺序领取，未自行挑题",
+  "class01_result": "all_tasks_prepared_not_completion_verified（01类50题均已领取，非全部完成）",
+  "plan_remaining_after_claim": 26,
+  "anomaly": "duplicate_claim_by_same_session",
+  "anomaly_detail": "同一会话对02类运行根连续执行了两次相同的 prepare --next 命令（第二次仅为查看输出尾部），因此额外领取了 ZK-121。ZK-121 目录已生成、保持原样，未读题、未执行、未删除、未移动、未改名；本会话只执行先领取的 ZK-120。",
+  "concurrent_sessions_note": "ZK-115／ZK-116／ZK-117 目录在同一分钟内由其他并行会话领取，非本会话所为。"
+}

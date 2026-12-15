@@ -1,0 +1,11 @@
+## Done
+
+Deliverables under `output/`:
+
+- `decision.json` — `A_due=15:00`, `A_state=overdue`, `B_due=15:30`, `B_state=within`
+- `handoff.md` — per-person windows, stage links, next actions, unproven boundaries
+
+**Logic (from `模拟记录.md` + `om_x100b609868e390e0b49e48a78f91545`):**
+- Now Mon **15:15**
+- **甲 / 包A 阶段一**：收到 14:00 + **1h** → due **15:00** → overdue; stage-1 summary unfinished; **no** escalation receipt yet
+- **乙 / 包B 阶段二**：阶段一已回传；收到建议 13:30 + **2h** → due **15:30** → still within; packages independent; **no** confirmation/report receipt

@@ -1,0 +1,10 @@
+{
+  "error_id": "TOOL-01",
+  "tool": "workbuddy-pdf CLI（经 skill scripts/run.sh 调用）",
+  "command": "sh <skill_dir>/scripts/run.sh <pdf> <out>/content.md -f md -q",
+  "exit_code": 127,
+  "message": "workbuddy-pdf: CLI not found; looked for $WORKBUDDY_PDF, ...\\bin\\windows-x86_64\\workbuddy-pdf.exe, and workbuddy-pdf on PATH",
+  "impact": "无法用官方 CLI 提取 PDF 文本",
+  "recovery": "改用自建只读解析脚本，经三次迭代修正 ObjStm 与 ToUnicode 解析后取得全文",
+  "recovery_verified": true
+}

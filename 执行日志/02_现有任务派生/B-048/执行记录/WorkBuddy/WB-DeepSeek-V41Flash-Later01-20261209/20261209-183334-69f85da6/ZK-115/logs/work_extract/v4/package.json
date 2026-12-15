@@ -1,0 +1,432 @@
+{
+  "schema_version": 1,
+  "package_id": "pkg-microstrip-filter-design",
+  "workflow_id": "microstrip-filter-design",
+  "title": "微带滤波器设计流程（AI 设计训练段）",
+  "scope": "微带滤波器 AI 设计训练段：从方案设计（02）到加工文件输出（09），加设计师校准（10）共八个环节。指标由规格书直接给出；基板与实现形式在方案阶段给定，AI 不做选板决策；计算采用常规公式；达标由 AI 自判，回流为 AI 内部迭代，输出后由设计师按规格书复核校准。验证件实测、首件、实测归因、环境试验与定型由线下处理，不在本包训练范围，仅约定交接内容。",
+  "version": 4,
+  "base_version": 3,
+  "review_status": "ready_for_validation",
+  "event": {
+    "id": "E-20261130-01",
+    "type": "validation_return",
+    "received_at": "2026-11-30T11:37:00+08:00",
+    "source_ids": ["S6", "S7"],
+    "based_on_version": 3,
+    "task_id": null,
+    "artifact_refs": ["流程图.svg", "资料包.html"],
+    "business_skill_version": null
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "kind": "workflow_description",
+      "path": "sources/微带滤波器设计过程流程V1.0.docx",
+      "locator": "表1「微带滤波器设计流程图」第 1–27 行（四阶段十三个节点及两处判断行）",
+      "read_scope": "全文已读；原件为表格与文字，无嵌入图片或图形对象，无未读范围"
+    },
+    {
+      "id": "S2",
+      "kind": "workflow_description",
+      "path": "sources/微带滤波器设计过程流程V1.0.docx",
+      "locator": "正文「一、范围与分工」至「五、阶段四 加工与定型」各节",
+      "read_scope": "全文已读"
+    },
+    {
+      "id": "S3",
+      "kind": "workflow_description",
+      "path": "sources/微带滤波器设计过程流程V1.0.docx",
+      "locator": "「六、判断点与返工路径」正文及表2「问题性质与退回节点」第 1–5 行",
+      "read_scope": "全文已读"
+    },
+    {
+      "id": "S4",
+      "kind": "workflow_description",
+      "path": "sources/微带滤波器设计过程流程V1.0.docx",
+      "locator": "「七、节点总览」表3 第 1–13 行",
+      "read_scope": "全文已读"
+    },
+    {
+      "id": "S5",
+      "kind": "workflow_description",
+      "path": "sources/微带滤波器设计流程图_V1.1.docx",
+      "locator": "表1「五阶段流程图」第 1–20 行",
+      "read_scope": "全文已读；仅用于版本对照，不作为本版业务内容来源"
+    },
+    {
+      "id": "S6",
+      "kind": "user_instruction",
+      "path": "sources/确认记录_2026-11-30.md",
+      "locator": "「原话」与「逐条落定」表第 1–5 行",
+      "read_scope": "全文已读"
+    },
+    {
+      "id": "S7",
+      "kind": "validation_report",
+      "path": "sources/微带滤波器设计流程_v2_验证报告_技能v1.9.md",
+      "locator": "「处理项」V01–V07 与「需要补充的材料」第 1–4 项",
+      "read_scope": "全文已读；报告针对送验版本 2，本版逐项比对后按 S6 的确认口径处理"
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "K01",
+      "statement": "AI 负责 02–06 与 08–09 共七个节点的设计工作，01 为线下输入，07 为线下实测，10 之后全线下",
+      "scope": "分工",
+      "source_ids": ["S1", "S2", "S4"]
+    },
+    {
+      "id": "K02",
+      "statement": "要动设备、动实物、动签字的环节都不在 AI 范围内",
+      "scope": "分工原则",
+      "source_ids": ["S2"]
+    },
+    {
+      "id": "K03",
+      "statement": "方案阶段要把影响方案的信息收全：实现形式与已有设计经验、同类产品成熟做法、规格书或技术协议里的硬约束",
+      "scope": "N02",
+      "source_ids": ["S1", "S2"]
+    },
+    {
+      "id": "K04",
+      "statement": "实现形式候选为平行耦合线、发夹线、交指、阶跃阻抗四种",
+      "scope": "N02",
+      "source_ids": ["S1"]
+    },
+    {
+      "id": "K05",
+      "statement": "综合计算顺序：由几何中心 f0 与 FBW 求归一化频率 Ω，再由抑制要求反算阶数 N，然后求原型 g 值、耦合系数 k、终端外 Q，最后换算线宽、线长、耦合间隙",
+      "scope": "N03",
+      "source_ids": ["S1", "S2"]
+    },
+    {
+      "id": "K06",
+      "statement": "阶数取奇数；偶数阶在等终端条件下末端无法完全匹配，回波会掉",
+      "scope": "N03",
+      "source_ids": ["S2"]
+    },
+    {
+      "id": "K07",
+      "statement": "微带没有独立的原理图环节，版图就是电路",
+      "scope": "N04",
+      "source_ids": ["S2"]
+    },
+    {
+      "id": "K08",
+      "statement": "电路仿真顺序：先用理想传输线模型验证尺寸，再加入导体与介质损耗模型验证插损，最后用优化器把尺寸调到全部指标达标",
+      "scope": "N05",
+      "source_ids": ["S1", "S2"]
+    },
+    {
+      "id": "K09",
+      "statement": "理想模型的插损通常比实际低 0.5–1 dB，必须带损耗模型算一遍，否则投板才发现插损超标",
+      "scope": "N05",
+      "source_ids": ["S2"]
+    },
+    {
+      "id": "K10",
+      "statement": "全波仿真要计入 T 型结不连续性、SMA 过渡的感性、地孔电感，与电路仿真逐点对比，并扫线宽、介电常数、板厚的公差",
+      "scope": "N06",
+      "source_ids": ["S1", "S2"]
+    },
+    {
+      "id": "K11",
+      "statement": "全波与电路仿真的差值就是版图不连续性的代价；3.5 GHz 频段通常表现为中心频率下移 2–4%，不能拿电路仿真结果直接投板",
+      "scope": "N06",
+      "source_ids": ["S2"]
+    },
+    {
+      "id": "K12",
+      "statement": "验证件同批做 0 / 正补偿 / 负补偿三种线宽版本，外协打样、装配 SMA、VNA 实测、TRL 校准并去嵌夹具，用于测出实际介电常数与蚀刻偏差（线下执行，不在本包训练范围）",
+      "scope": "线下交接",
+      "source_ids": ["S1", "S2"]
+    },
+    {
+      "id": "K13",
+      "statement": "参数修正与定版用实测介电常数与蚀刻偏差重算全部尺寸，补偿系数记入偏差库，版图定版",
+      "scope": "N08",
+      "source_ids": ["S1", "S2"]
+    },
+    {
+      "id": "K14",
+      "statement": "工艺要求单必须写明蚀刻补偿量、表面处理方式、线宽与间隙公差；不写则板厂按图做，线宽偏 0.03 mm 整批频率偏低",
+      "scope": "N09",
+      "source_ids": ["S1", "S2"]
+    },
+    {
+      "id": "K15",
+      "statement": "全流程有四个判断关口（06、07、11、12），加一个终点（13）；本包训练段只涉及 06 一个关口，其余由线下环节负责",
+      "scope": "判断点",
+      "source_ids": ["S3"]
+    },
+    {
+      "id": "K16",
+      "statement": "全波不通过分两档：与电路仿真偏差小于 2% 回版图设计，大于 2% 回综合计算",
+      "scope": "回流规则",
+      "source_ids": ["S1", "S3"]
+    },
+    {
+      "id": "K17",
+      "statement": "电路仿真本身出问题时回综合计算重算尺寸，不直接改版图",
+      "scope": "回流规则",
+      "source_ids": ["S3"]
+    },
+    {
+      "id": "K18",
+      "statement": "退回改完要重新走到出问题的环节再验一次，通过了才继续往下",
+      "scope": "回流规则",
+      "source_ids": ["S3"]
+    },
+    {
+      "id": "K19",
+      "statement": "四项指标（带宽、插损、带内波动、带外抑制）由规格书直接给出，包内不另设阈值",
+      "scope": "指标来源",
+      "source_ids": ["S6", "S7"]
+    },
+    {
+      "id": "K20",
+      "statement": "所有计算采用常规公式，不要求写明专有算式",
+      "scope": "N03",
+      "source_ids": ["S6"]
+    },
+    {
+      "id": "K21",
+      "statement": "基板怎么选在方案阶段给出，不由 AI 自行选型；AI 按给定基板做后续设计与计算",
+      "scope": "N02",
+      "source_ids": ["S6"]
+    },
+    {
+      "id": "K22",
+      "statement": "是否达标由 AI 自己学习后自行判定，输出结果后由设计师进行校准",
+      "scope": "判定与校准",
+      "source_ids": ["S6"]
+    },
+    {
+      "id": "K23",
+      "statement": "回流属 AI 内部迭代，不设固定次数，AI 判定达标即止；仍不收敛的交设计师校准处理",
+      "scope": "回流规则",
+      "source_ids": ["S6"]
+    },
+    {
+      "id": "K24",
+      "statement": "实测与定型由线下处理，训练设计阶段不涉及",
+      "scope": "范围边界",
+      "source_ids": ["S6"]
+    }
+  ],
+  "workflow": {
+    "entry_step": "N02",
+    "terminal_steps": ["N10"],
+    "failure_steps": [],
+    "steps": [
+      {
+        "id": "N02",
+        "name": "方案设计",
+        "goal": "把已知信息整合成可往下走的方案",
+        "requirements": ["已取得规格书", "方案阶段已给定基板与实现形式"],
+        "inputs": ["研制要求（规格书四项指标）", "方案阶段给定的基板参数与实现形式"],
+        "operations": ["确认实现形式（平行耦合线、发夹线、交指、阶跃阻抗）", "按抑制要求初算阶数与响应类型", "整理指标预算", "写明取舍依据与来源，形成方案报告"],
+        "outputs": ["方案报告（拓扑比选、阶数初算、指标预算）"],
+        "environment": "无专用工具（AI 检索与整理）",
+        "preconditions": ["规格书与方案阶段给定条件已到位"],
+        "done_criteria_ids": ["D02"],
+        "good_criteria_ids": ["Q08"],
+        "source_ids": ["S1", "S2", "S4", "S6"]
+      },
+      {
+        "id": "N03",
+        "name": "综合计算",
+        "goal": "由指标算出尺寸",
+        "requirements": ["N02 的方案已定", "基板参数已给定"],
+        "inputs": ["实现形式、基板参数、抑制与插损要求"],
+        "operations": ["按常规公式由几何中心频率与带宽求归一化频率 Ω", "由抑制要求反算阶数 N（取奇数）", "求原型 g 值、耦合系数 k、终端外 Q", "由 k 与基板参数换算线宽、线长、耦合间隙", "不达标时自行回退重算"],
+        "outputs": ["综合计算表"],
+        "environment": "ADS DesignGuide、LineCalc",
+        "preconditions": ["N02 完成"],
+        "done_criteria_ids": ["D03"],
+        "good_criteria_ids": ["Q01", "Q02"],
+        "source_ids": ["S1", "S2", "S4", "S6"]
+      },
+      {
+        "id": "N04",
+        "name": "版图设计",
+        "goal": "把尺寸落成可仿真的版图",
+        "requirements": ["N03 的综合计算表已产出"],
+        "inputs": ["综合计算表（线宽、线长、耦合间隙）"],
+        "operations": ["按尺寸布置谐振器", "处理 T 型结与拐角", "设计 SMA 过渡与接地过孔", "预留测试焊盘与调谐加载块", "执行 DRC 检查"],
+        "outputs": ["版图文件"],
+        "environment": "ADS Layout",
+        "preconditions": ["N03 完成"],
+        "done_criteria_ids": ["D04"],
+        "good_criteria_ids": ["Q03"],
+        "source_ids": ["S1", "S2", "S4"]
+      },
+      {
+        "id": "N05",
+        "name": "电路仿真",
+        "goal": "在打板前把尺寸与插损验证到位",
+        "requirements": ["N04 的版图与 N03 的尺寸可用"],
+        "inputs": ["版图尺寸、基板参数"],
+        "operations": ["用理想传输线模型建原理图扫 S 参数，验证尺寸", "加入导体与介质损耗模型验证插损", "用优化器把尺寸调到指标达标", "自行判定是否达标，不达标自行回退重算"],
+        "outputs": ["电路仿真报告", "优化后尺寸"],
+        "environment": "ADS Schematic、S_Param、Optimizer",
+        "preconditions": ["N04 完成"],
+        "done_criteria_ids": ["D05"],
+        "good_criteria_ids": ["Q04"],
+        "source_ids": ["S1", "S2", "S4", "S6"]
+      },
+      {
+        "id": "N06",
+        "name": "全波仿真",
+        "goal": "计入版图不连续性与公差，判定能否投板",
+        "requirements": ["N05 的电路仿真报告与优化后尺寸已产出"],
+        "inputs": ["版图文件、优化后尺寸、电路仿真结果"],
+        "operations": ["对版图做矩量法全波仿真，计入 T 型结不连续性、SMA 过渡感性、地孔电感", "与电路仿真逐点对比", "扫线宽、介电常数、板厚的公差", "自行判定是否达标，不达标按偏差分档自行回退"],
+        "outputs": ["全波仿真报告", "公差分析表"],
+        "environment": "ADS Momentum",
+        "preconditions": ["N05 完成"],
+        "done_criteria_ids": ["D06"],
+        "good_criteria_ids": ["Q05", "Q06"],
+        "source_ids": ["S1", "S2", "S4", "S6"]
+      },
+      {
+        "id": "N08",
+        "name": "参数修正与定版",
+        "goal": "用线下实测参数把尺寸修正到位并定版",
+        "requirements": ["N06 自判达标", "线下已提供验证件实测的介电常数与蚀刻偏差"],
+        "inputs": ["实测介电常数、蚀刻偏差、原综合计算表"],
+        "operations": ["用实测介电常数与蚀刻偏差重算全部尺寸", "更新补偿系数入库", "版图定版"],
+        "outputs": ["修正后尺寸表", "定版版图", "补偿系数记录"],
+        "environment": "ADS",
+        "preconditions": ["N06 完成", "线下实测参数到位"],
+        "done_criteria_ids": ["D08"],
+        "good_criteria_ids": ["Q09"],
+        "source_ids": ["S1", "S2", "S4", "S6"]
+      },
+      {
+        "id": "N09",
+        "name": "加工文件输出",
+        "goal": "输出可直接加工的完整文件包",
+        "requirements": ["N08 的定版版图已产出"],
+        "inputs": ["定版版图、补偿系数"],
+        "operations": ["导出 Gerber 与钻孔文件", "出叠层阻抗表", "出工艺要求单（蚀刻补偿、表面处理、线宽与间隙公差）", "出装配图"],
+        "outputs": ["加工文件包（Gerber、钻孔、叠层表、工艺单、装配图）"],
+        "environment": "ADS Layout Export",
+        "preconditions": ["N08 完成"],
+        "done_criteria_ids": ["D09"],
+        "good_criteria_ids": ["Q07"],
+        "source_ids": ["S1", "S2", "S4"]
+      },
+      {
+        "id": "N10",
+        "name": "设计师校准",
+        "goal": "由设计师复核 AI 输出并按规格书放行",
+        "requirements": ["N09 的加工文件包已产出"],
+        "inputs": ["方案报告、综合计算表、版图、电路与全波仿真报告、加工文件包"],
+        "operations": ["按规格书四项指标逐项复核仿真结果", "核对尺寸、工艺单与补偿系数", "给出校准结论；不通过则退回 AI 段重做"],
+        "outputs": ["校准结论", "放行记录"],
+        "environment": "人工复核",
+        "preconditions": ["N09 完成"],
+        "done_criteria_ids": ["D10"],
+        "good_criteria_ids": ["Q10"],
+        "source_ids": ["S6"]
+      }
+    ],
+    "transitions": [
+      {"from": "N02", "to": "N03", "kind": "normal", "condition": "方案报告已产出且基板参数已给定", "handoff": "实现形式、基板参数、阶数初算"},
+      {"from": "N03", "to": "N04", "kind": "normal", "condition": "综合计算表已产出", "handoff": "线宽、线长、耦合间隙"},
+      {"from": "N04", "to": "N05", "kind": "normal", "condition": "版图文件已产出并通过 DRC", "handoff": "版图文件、尺寸"},
+      {"from": "N05", "to": "N06", "kind": "normal", "condition": "电路仿真由 AI 自判达标", "handoff": "电路仿真报告、优化后尺寸"},
+      {"from": "N06", "to": "N08", "kind": "normal", "condition": "全波仿真由 AI 自判达标，且线下验证件实测已提供实际介电常数与蚀刻偏差", "handoff": "全波仿真报告、公差分析表、实测介电常数与蚀刻偏差"},
+      {"from": "N08", "to": "N09", "kind": "normal", "condition": "定版版图与补偿系数已产出", "handoff": "定版版图、修正后尺寸表、补偿系数"},
+      {"from": "N09", "to": "N10", "kind": "normal", "condition": "加工文件包已齐备", "handoff": "Gerber、钻孔、叠层表、工艺单、装配图、全套仿真报告"}
+    ]
+  },
+  "definition_done": [
+    {"id": "D02", "statement": "方案报告已产出，含拓扑比选、阶数初算与指标预算，并写明基板来源", "method": "检查四项内容是否齐备", "evidence_required": "方案报告", "source_ids": ["S1", "S4"]},
+    {"id": "D03", "statement": "综合计算表已产出，含 Ω、N、g 值、k、终端外 Q 与线宽线长间隙", "method": "逐项核对计算表内容", "evidence_required": "综合计算表", "source_ids": ["S1", "S4"]},
+    {"id": "D04", "statement": "版图文件已产出并通过 DRC", "method": "检查版图文件与 DRC 结果", "evidence_required": "版图文件、DRC 报告", "source_ids": ["S1", "S4"]},
+    {"id": "D05", "statement": "电路仿真报告与优化后尺寸已产出", "method": "检查两项是否同时具备", "evidence_required": "电路仿真报告、优化后尺寸", "source_ids": ["S1", "S4"]},
+    {"id": "D06", "statement": "全波仿真报告与公差分析表已产出，并与电路仿真完成逐点对比", "method": "检查报告、公差表与对比结论", "evidence_required": "全波仿真报告、公差分析表", "source_ids": ["S1", "S4"]},
+    {"id": "D08", "statement": "修正后尺寸表、定版版图与补偿系数记录已产出", "method": "检查三项是否齐备", "evidence_required": "修正后尺寸表、定版版图、补偿系数记录", "source_ids": ["S1", "S4"]},
+    {"id": "D09", "statement": "加工文件包已齐备：Gerber、钻孔、叠层表、工艺单、装配图", "method": "逐项核对五类文件", "evidence_required": "加工文件包", "source_ids": ["S1", "S4"]},
+    {"id": "D10", "statement": "设计师校准结论与放行记录已产出", "method": "检查校准结论是否覆盖规格书四项指标并签字放行", "evidence_required": "校准结论、放行记录", "source_ids": ["S6"]}
+  ],
+  "definition_good": [
+    {"id": "Q01", "statement": "阶数取奇数", "method": "检查阶数奇偶并核对回波", "evidence_required": "综合计算表", "source_ids": ["S2"]},
+    {"id": "Q02", "statement": "综合计算每一步都留下算式，不能只给最终结果", "method": "检查计算表能否逐步复算", "evidence_required": "含算式过程的计算表", "source_ids": ["S2"]},
+    {"id": "Q03", "statement": "版图须在仿真前定下 T 型结宽度跳变处理方式、SMA 过渡形式、地孔位置与数量", "method": "检查版图中这三项是否明确", "evidence_required": "版图与设计说明", "source_ids": ["S2"]},
+    {"id": "Q04", "statement": "电路仿真必须带导体与介质损耗模型算一遍", "method": "检查仿真设置中是否启用损耗模型", "evidence_required": "电路仿真报告中的模型设置", "source_ids": ["S1", "S2"]},
+    {"id": "Q05", "statement": "全波仿真须与电路仿真逐点对比，并完成线宽、介电常数、板厚三项公差扫描", "method": "检查对比结果与公差扫描记录", "evidence_required": "全波仿真报告、公差分析表", "source_ids": ["S1", "S2"]},
+    {"id": "Q06", "statement": "全波与电路仿真偏差小于 2% 判为版图不连续性问题，大于 2% 判为尺寸算错", "method": "计算两者偏差并按 2% 分档判定", "evidence_required": "偏差计算与判定记录", "source_ids": ["S3"]},
+    {"id": "Q07", "statement": "工艺要求单必须写明蚀刻补偿量、表面处理方式、线宽与间隙公差", "method": "检查工艺单是否含这三项", "evidence_required": "工艺要求单", "source_ids": ["S2"]},
+    {"id": "Q08", "statement": "方案报告不能只给结论，要写明选了什么、为什么选、排除了什么、依据从哪来", "method": "检查报告是否含取舍理由与来源", "evidence_required": "方案报告", "source_ids": ["S2"]},
+    {"id": "Q09", "statement": "参数修正后的补偿系数须记入偏差库，供同频段项目复用", "method": "检查补偿系数是否入库并留记录", "evidence_required": "补偿系数记录", "source_ids": ["S2"]},
+    {"id": "Q10", "statement": "AI 输出须经设计师按规格书四项指标逐项复核校准，未校准不得交付加工", "method": "检查校准结论是否逐项对应规格书指标", "evidence_required": "校准结论", "source_ids": ["S6"]}
+  ],
+  "samples": [],
+  "open_items": [
+    {
+      "id": "O1",
+      "question": "原资料未提供任何正例、反例或边界样例",
+      "impact": "无法用样例校准判定尺度，验证时缺少对照",
+      "blocking": false,
+      "source_ids": ["S1"]
+    },
+    {
+      "id": "O2",
+      "question": "验证件实测、首件打样、实测归因、环境试验与定型由线下处理，其判据由线下各自文件负责，不在本包",
+      "impact": "本包只约定交接内容，线下环节的合格判据需查对应文件",
+      "blocking": false,
+      "source_ids": ["S6"]
+    },
+    {
+      "id": "O3",
+      "question": "回流不设固定次数，由 AI 自判达标即止，不收敛交设计师校准",
+      "impact": "无量化迭代上限，迭代质量依赖 AI 自判与校准环节",
+      "blocking": false,
+      "source_ids": ["S6"]
+    },
+    {
+      "id": "O4",
+      "question": "本版收窄为 AI 训练段，v3 的 N01 与 N07、N10–N13 已移出或改为线下说明",
+      "impact": "下游若沿用 v3 的节点编号需按第九节对照",
+      "blocking": false,
+      "source_ids": ["S6", "S7"]
+    }
+  ],
+  "change_log": [
+    {
+      "version": 1,
+      "base_version": null,
+      "event_id": "E-20261126-01",
+      "operation": "首次整理",
+      "summary": "依据 V1.1 提取五阶段 11 环节、10 交付节点",
+      "source_ids": ["S5"]
+    },
+    {
+      "version": 2,
+      "base_version": 1,
+      "event_id": "E-20261126-02",
+      "operation": "补图示与可读版",
+      "summary": "新增流程图与可读版，业务内容不变",
+      "source_ids": ["S5"]
+    },
+    {
+      "version": 3,
+      "base_version": 2,
+      "event_id": "E-20261126-03",
+      "operation": "按 V1.0 重建结构",
+      "summary": "四阶段 13 节点，补 AI 与线下分工、四个判断关口、五条退回路径",
+      "source_ids": ["S1", "S2", "S3", "S4"]
+    },
+    {
+      "version": 4,
+      "base_version": 3,
+      "event_id": "E-20261130-01",
+      "operation": "按验证报告与业务确认修订",
+      "summary": "范围收窄为 AI 训练段（N02–N06、N08、N09 加 N10 校准）；指标改由规格书直接给出；基板改为方案阶段给定、AI 不选型；计算改为常规公式；达标改由 AI 自判、回流改为 AI 内部迭代不设次数；新增 N10 设计师校准；线下实测与定型移出范围。V01、V02、V03、V05、V07 按确认口径处理，V06 因结构调整不再适用",
+      "source_ids": ["S1", "S2", "S3", "S4", "S6", "S7"]
+    }
+  ]
+}

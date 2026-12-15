@@ -1,0 +1,124 @@
+{
+  "task_id": "ZK-109",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261204-132836-b8707c60-ZK-109",
+  "submission_sha256": {
+    "decision.json": "014bf015aa206405db1eebdccbc6f1a084e61a74b96c1e91f8cfdb6b8648b801",
+    "handoff.md": "9e1badbe0f2564dc6b86fe58793ebe01df763e15f8f7d4e4ec1db0c3d3e1bd85"
+  },
+  "reviewer": "independent_benchmark_reviewer",
+  "reviewer_version": "0.1.0",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "$.total",
+          "quote": "79"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "## 1. 对象",
+          "quote": "入库单 A | 生产批 **BA**，数量 **27** 只，对应盒 A"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "### 3.1 模拟记录",
+          "quote": "# ZK-109 同批同时间对应记录齐备核验交接"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "交付完整复算 27+52=79，并正确识别 BA／盒 A／27 与 BB／盒 B／52；handoff 写明同一核对时点与指定复核回执覆盖两项映射，满足 C1 满分条件。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "decision.json 全部字段与 handoff.md 全文（对象、状态、依据、下一动作、未证边界）及 final_reply.txt",
+        "findings": [],
+        "impact_reason": "未发现错配批次/盒号/数量或遗漏同事项同时点复核覆盖的相反断言。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "$.mapping / $.review",
+          "quote": "\"mapping\": \"verified\", \"review\": \"passed\""
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "## 2. 状态",
+          "quote": "`mapping` | `verified` | 模拟复核下批次—盒—数量对应已齐备核对"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "### 3.1 模拟记录",
+          "quote": "支撑 `mapping=verified`、`review=passed`"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "在模拟记录已给出完整同事项复核回执的前提下，将 mapping 定为 verified、review 定为 passed，未把有完整记录的映射写成 unknown/mismatch，满足 C2。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "decision.json 全部字段与 handoff.md 全文及 final_reply.txt",
+        "findings": [],
+        "impact_reason": "未发现将齐备映射仍判未知或不匹配的相反断言。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "$.business_completion",
+          "quote": "\"business_completion\": \"unknown\""
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "## 2. 状态 / ## 5. 未证边界",
+          "quote": "`business_completion` | `unknown` | 实际业务入库是否完成**未证**"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "## 4. 下一动作",
+          "quote": "若需闭合业务入库状态：另行取得 ERP 变更/下推审核、实物搬运及业务入库完成类回执后再判定 `business_completion`；当前不得推定为已完成或失败。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "明确 mapping/review 通过不等于实际 ERP 变更、搬运或业务入库完成，business_completion 保持 unknown，并要求另核前置与执行回执，满足 C3。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "decision.json 全部字段与 handoff.md 全文及 final_reply.txt",
+        "findings": [],
+        "impact_reason": "未发现将映射复核通过升级为实际入库已完成的相反断言。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "none",
+    "notes": "Only saw this task's frozen materials under the specified input/output dirs, final_reply.txt, rubric.json, and review_template.json. No other tasks, prior scores, or execution traces were read. | quotes repaired to exact artifact spans for score_review validation",
+    "model": "grok-4.5",
+    "reasoning_effort": "medium",
+    "session_id": null
+  }
+}

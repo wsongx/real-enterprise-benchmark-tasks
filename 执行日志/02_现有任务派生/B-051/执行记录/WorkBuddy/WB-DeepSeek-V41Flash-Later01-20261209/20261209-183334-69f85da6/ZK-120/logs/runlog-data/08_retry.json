@@ -1,0 +1,9 @@
+{
+  "attempts": [
+    {"n": 1, "script": "extract.py", "issue": "ObjStm 头部解析失败，字体对象缺失，中文全部为替换符", "fix": "改为按 ObjStm 头部偏移切分对象"},
+    {"n": 2, "script": "extract2.py", "issue": "中文可读，但表格数值缺失", "fix": "补 TJ 数组解析（数值以单字符分段存放）"},
+    {"n": 3, "script": "extract3.py", "issue": null, "result": "取得第1页履历表与第2页完整10行尺寸表"}
+  ],
+  "cross_check": "对第2页第2项按 Td 坐标逐格核对原始操作：质量标准（68±0.2）、检查数据 67.88 / 67.89 / 68.88、判定 OK",
+  "retry_count": 2
+}

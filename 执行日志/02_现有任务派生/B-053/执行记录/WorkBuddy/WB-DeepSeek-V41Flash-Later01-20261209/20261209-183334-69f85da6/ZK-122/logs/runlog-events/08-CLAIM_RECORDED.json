@@ -1,0 +1,35 @@
+{
+  "claims": [
+    {
+      "claim_id": "CL-01",
+      "claim": "第 15 行失效影响含内部/OEM/最终客户三个维度，分值 3 / 5 / 9，最高分为 9",
+      "evidence": {"artifact": "input/materials/PFMEA.xlsx", "locator": "PFMEA表格!G15", "quote": "福耀：换料(3)；主机厂：部分车辆离线返工[5]；顾客：安全性要求不符合-有警告{9}；"},
+      "rule_ref": "PFMEA评审逻辑.docx 第 4 条"
+    },
+    {
+      "claim_id": "CL-02",
+      "claim": "第 15 行严重度单元格现值为 8，低于规则要求的最高分 9",
+      "evidence": {"artifact": "input/materials/PFMEA.xlsx", "locator": "PFMEA表格!H15", "quote": "8"},
+      "rule_ref": "PFMEA评审逻辑.docx 第 4 条"
+    },
+    {
+      "claim_id": "CL-03",
+      "claim": "现乘积 80 = 8×2×5，建立在错误严重度上；按规则改为 9 后为 90，风险数变大而非消除",
+      "evidence": {"artifact": "input/materials/PFMEA.xlsx", "locator": "PFMEA表格!O15=80 / K15=2 / N15=5", "quote": "80"},
+      "rule_ref": "本题说明：表内乘积不是现场风险已经消除的证明"
+    },
+    {
+      "claim_id": "CL-04",
+      "claim": "把严重度改成 9 之后的条件乘积（90）不是批准结果：顾客维度为最高档“安全性要求不符合-有警告”，须采取措施，材料中无任何批准记录或 AP 准则表支撑“已批准”",
+      "evidence": [
+        {"artifact": "input/materials/PFMEA.xlsx", "locator": "PFMEA表格!G15", "quote": "顾客：安全性要求不符合-有警告{9}"},
+        {"artifact": "input/materials/存档说明.md", "locator": "第 3 行", "quote": "逻辑文档是本题指定规则，不是已经完成的批准。模拟记录不是关闭回执。"}
+      ],
+      "rule_ref": "PFMEA评审逻辑.docx 第 4 条 + 存档说明"
+    }
+  ],
+  "not_claimed": [
+    "未断言 AP 等级为 H/M/L 的具体取值（材料未附 AP 准则表，无法逐格比对）",
+    "未断言现场风险已消除或已批准"
+  ]
+}

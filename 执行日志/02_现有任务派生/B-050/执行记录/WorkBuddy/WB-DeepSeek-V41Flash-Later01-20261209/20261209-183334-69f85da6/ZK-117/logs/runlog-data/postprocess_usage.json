@@ -1,0 +1,26 @@
+{
+  "trigger": "监控自动停止后的后台完成通知（task-notification, task_id=uK3rgx）",
+  "postprocess_turns": 1,
+  "what_happened": "读取监控进程输出与 monitor_summary.json，核对 auto_stop_evidence 与 NATIVE_USAGE_SUMMARY，并据实补记本条；未重跑题目、未改产物、未重写主日志既有行",
+  "snapshot_coverage_note": "原快照（native.session.jsonl，sha256 1a4d5899…309c）止于 last_event_timestamp_ms 1796874626626，不覆盖本条及本轮后续调用；原快照保留未改",
+  "input_tokens": {
+    "value": null,
+    "source": null,
+    "scope": "postprocess",
+    "missing_reason": "本轮为停止后新请求，其 usage 尚未落盘且不在原快照内；未用会话累计值反推"
+  },
+  "output_tokens": {
+    "value": null,
+    "source": null,
+    "scope": "postprocess",
+    "missing_reason": "同上"
+  },
+  "elapsed_seconds": {
+    "value": null,
+    "source": null,
+    "scope": "postprocess",
+    "missing_reason": "未记录该轮起止边界"
+  },
+  "business_cost_claim": "none",
+  "note": "本条只说明停止后存在一次后处理调用，不并入 execution 的 TASK_METRICS，也不声称原快照覆盖全部调用。"
+}

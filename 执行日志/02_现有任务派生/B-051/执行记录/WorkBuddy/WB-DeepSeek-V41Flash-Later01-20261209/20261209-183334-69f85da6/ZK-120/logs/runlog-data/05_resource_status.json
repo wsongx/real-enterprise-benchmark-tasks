@@ -1,0 +1,14 @@
+{
+  "resource": "workbuddy-pdf CLI",
+  "expected_paths_checked": [
+    "$WORKBUDDY_PDF",
+    "D:\\workbuddy\\workbuddypro\\versions\\5.12.0.4016\\resources\\app.asar.unpacked\\resources\\plugins\\workbuddy-builtin\\skills\\workbuddy-pdf\\bin\\windows-x86_64\\workbuddy-pdf.exe",
+    "PATH 上的 workbuddy-pdf"
+  ],
+  "status": "unavailable",
+  "exit_code": 127,
+  "meaning": "CLI 未安装／未就绪，属本机资源缺失，不是 PDF 内容问题",
+  "fallback": "自建只读解析：解压 FlateDecode 内容流，按 ToUnicode CMap 还原 Identity-H 字体，并按 Td 坐标与 TJ 数组还原版面",
+  "fallback_script": "ZK-120\\logs\\pdf-work\\extract3.py",
+  "limits": "自建解析为只读旁路，非官方工具；结论已按坐标逐格核对原文，未做 OCR"
+}

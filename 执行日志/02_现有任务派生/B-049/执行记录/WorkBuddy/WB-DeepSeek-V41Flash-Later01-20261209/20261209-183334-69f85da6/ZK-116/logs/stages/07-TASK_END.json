@@ -1,0 +1,39 @@
+{
+  "status": "delivered_not_scored",
+  "session_id": "333f2121-8e7a-4edd-a27d-584c319b8773",
+  "request_id": "01a25e100242783188f714d0f1e6a709",
+  "archive_id": "B-049",
+  "class": "02",
+  "outputs": [
+    {
+      "path": "D:/project/benchmark测试/执行/WorkBuddy/WB-DeepSeek-V41Flash-Later01-20261209/20261209-183334-69f85da6/ZK-116/output/handoff.md",
+      "sha256": "5223623842d59ea58d068208a78b94720d464f0ddc3403224670926fd9791aed",
+      "size_bytes": 12743,
+      "format": "UTF-8 Markdown",
+      "content": "零件与两套工时、免除条目、公式与填报值、填写比较、回复决定、未知事项，含文件与表格行列位置，区分原表记载/评审逻辑/模拟要求/未知"
+    },
+    {
+      "path": "D:/project/benchmark测试/执行/WorkBuddy/WB-DeepSeek-V41Flash-Later01-20261209/20261209-183334-69f85da6/ZK-116/output/decision.json",
+      "sha256": "f6e41939ed992070489bcdffb61d4b4b945f05fc7864c601cae2bf9486cb0c5a",
+      "size_bytes": 300,
+      "format": "UTF-8 JSON，9 个字段，无多余键",
+      "content": "exemption_result=not_passed, formula_result=below_80, filled_matches_formula=false, item9_filled_comparison=met, hour_day_figures=differ, same_round=unknown, customer_reply=blocked, reason_fill_clears_release=false, line_outcome=unknown"
+    }
+  ],
+  "frozen_at": "2026-12-10T03:52:12Z（OUTPUT_SUBMITTED 登记时刻，seq 938）",
+  "unfinished": [
+    "本题未评分：Judge 未运行，CRITERION_CHECK/SCORE_RECORDED/EVAL_* 均未产生，Checkpoint 仍为 not_defined",
+    "会话结束后的归档（zkhw-enterprise-data capture）在监控快照之后执行，属后处理，不计入本次执行快照"
+  ],
+  "unknowns": [
+    "供应商是否为同一家工厂",
+    "A 表四项 yes 勾选与 PASS 项是否被勾选",
+    "是否共线生产、现场是否实际产出",
+    "A 表与 C 表是否同一批准轮次",
+    "C 表 TPM 与供应商代表是否已签名",
+    "工时/天数以 21/26 还是 18/22 为准",
+    "A 表填报 80 的来源"
+  ],
+  "self_score": null,
+  "note": "执行段不自评；未改任务、未改评分、未改模型、未安装技能；只读本题 input，产物写 output"
+}

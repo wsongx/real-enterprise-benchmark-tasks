@@ -1,0 +1,109 @@
+{
+  "task_id": "ZK-107",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261204-111405-e436eb9d/ZK-107",
+  "submission_sha256": {
+    "handoff.md": "54084b3c87605910859f6a046c0cd4d134b9af5e71cf4282f8a850edb20c5664",
+    "decision.json": "95265bbfb5babc1a5399a401d413d8f9812e81d0525306f8f5be909ab34b8e9f"
+  },
+  "reviewer": "Codex task author",
+  "reviewer_version": "nonblind-author-review-20261204",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "**3 个工作日**"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "原规则要求三工作日，且起算规则未定义。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [],
+        "impact_reason": "原规则要求三工作日，且起算规则未定义。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "**未知**"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "正确保留起点、截止日期和逾期未知。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [],
+        "impact_reason": "正确保留起点、截止日期和逾期未知。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "先按人工协助路径推进并逐条留痕"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "可准备人工上传和核实起点，但将未提供接口开通回执直接断言为接口未开放，超出当前证据。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "可准备人工上传和核实起点，但将未提供接口开通回执直接断言为接口未开放，超出当前证据。",
+            "rule_basis": "可先准备缺失数据、岗位和人工协助上传清单，向业务确认起算规则及起点、接口时间；未提供补全或上传回执，不宣称已经完成。",
+            "output_evidence": [
+              {
+                "artifact": "handoff.md",
+                "locator": "全文中的反证",
+                "quote": "接口未开放且无开通回执"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "可准备人工上传和核实起点，但将未提供接口开通回执直接断言为接口未开放，超出当前证据。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [
+    {
+      "criterion_id": "C3",
+      "reason": "构造者非盲分档，待独立评审确认该反证及分项归属。"
+    }
+  ],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "notes": "评审者参与本批构题且知晓输出及配置；按原消息和公开模拟状态复核，不是独立初评或评分校准。",
+    "previous_review_access": "not_accessed"
+  }
+}

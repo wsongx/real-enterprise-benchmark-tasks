@@ -1,0 +1,37 @@
+{
+  "task_id": "ZK-117",
+  "archive_id": "B-050",
+  "class": "02",
+  "task_md_read": true,
+  "task_md_path": "ZK-117\\input\\task.md",
+  "task_md_sha256": null,
+  "task_md_sha256_missing_reason": "读取时未单独计算 task.md 哈希；input 逐文件哈希见 source_manifest.json，未在事后补算以避免与输入快照混淆",
+  "materials_manifest_read": true,
+  "materials_read": [
+    {
+      "path": "input\\materials\\模拟记录.md",
+      "size_bytes": 370,
+      "sha256": "6aabe08310e7010dfb3abe24548385059ed84c71cd3e052034b9099ca30ae5b0",
+      "note": "本题公开评测初态；据其原文，同事主张“06 只发现设备故障也退回 02”"
+    },
+    {
+      "path": "input\\materials\\存档说明.md",
+      "size_bytes": 209,
+      "sha256": "63a0528e7eb78ad15139539825f24a7b0a74c6d39a31c4193c0c7dc895482671",
+      "note": "声明范围摘要与详细分支都在包内，不能只用摘要一句"
+    },
+    {
+      "path": "input\\materials\\power-design-process-v0008.zip",
+      "size_bytes": 100764,
+      "sha256": "f4b463f0fabd848ba1abd513f9fa1c3c08165c031dfb06f01990bde8b7eca415",
+      "note": "解压副本读取；原件未改"
+    }
+  ],
+  "materials_not_read": [
+    "input 之外的任何目录（evaluator、参考答案、其他题产物、构造样例）均未读取"
+  ],
+  "historical_session_reused": false,
+  "extra_context": "仅本轮用户指令与流程说明文档；未带入其他题的执行上下文",
+  "input_hash_source": "ZK-117\\source_manifest.json（prepare 生成）",
+  "note": "本会话未打开 evaluator／rubric／参考答案，也未读取其他题 output。"
+}

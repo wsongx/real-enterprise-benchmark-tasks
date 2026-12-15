@@ -1,0 +1,17 @@
+{
+  "selections": [
+    {
+      "skill": "zkhw-enterprise-data",
+      "trigger": "user_explicit",
+      "basis": "用户级自定义指令要求每次会话加载 Zkhw企业规范",
+      "auto_or_named": "点名（用户指令）"
+    },
+    {
+      "skill": "workbuddy-pdf",
+      "trigger": "agent_selected",
+      "basis": "本题材料含 PDF 报告，按 office/pdf 读取规范选择",
+      "auto_or_named": "自主命中"
+    }
+  ],
+  "host_routing_result": "两次 Skill 调用均返回技能正文，未出现路由拒绝"
+}

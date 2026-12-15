@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>微带滤波器设计流程（AI 设计训练段）· 资料包 v4</title>
+<style>
+  :root{--ink:#2C2C2A;--ink2:#5F5E5A;--ink3:#888780;--line:#E3E1DA;--bg2:#F7F6F2;--blue:#185FA5;--red:#A32D2D;--green:#0F6E56;--amber:#854F0B}
+  *{box-sizing:border-box}
+  body{margin:0;padding:40px 32px 72px;background:#fff;color:var(--ink);font:14px/1.75 "Microsoft YaHei","PingFang SC",system-ui,sans-serif}
+  .wrap{max-width:1080px;margin:0 auto}
+  h1{font-size:24px;font-weight:500;margin:0 0 6px}
+  h2{font-size:17px;font-weight:500;margin:40px 0 12px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+  h3{font-size:14px;font-weight:500;margin:22px 0 8px;color:var(--ink2)}
+  .meta{color:var(--ink2);font-size:13px;margin:0 0 4px}
+  .tag{display:inline-block;padding:1px 8px;border-radius:20px;font-size:12px;margin-right:6px}
+  .tag-ready{background:#E1F5EE;color:#085041}
+  .tag-v{background:#E6F1FB;color:#0C447C}
+  table{width:100%;border-collapse:collapse;margin:10px 0 4px;font-size:13px}
+  th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
+  th{background:var(--bg2);font-weight:500;color:var(--ink2)}
+  td code{background:var(--bg2);padding:1px 5px;border-radius:4px;font-size:12.5px}
+  .fig{margin:16px 0 8px;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff}
+  .fig svg{display:block;width:100%;height:auto}
+  .note{background:var(--bg2);border-left:3px solid var(--blue);padding:10px 14px;margin:12px 0;font-size:13px;color:var(--ink2)}
+  .warn{border-left-color:#BA7517}
+  ul{margin:8px 0 8px 20px;padding:0}
+  li{margin:3px 0}
+  .foot{margin-top:48px;padding-top:14px;border-top:1px solid var(--line);color:var(--ink3);font-size:12px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<h1>微带滤波器设计流程（AI 设计训练段）· 资料包</h1>
+<p class="meta"><span class="tag tag-v">v4</span><span class="tag tag-ready">可提交验证</span>依据 <code>sources/微带滤波器设计过程流程V1.0.docx</code> · 整理日期 2026-11-30</p>
+<p class="meta">v4 相对 v3：范围收窄为 AI 训练段，指标改由规格书给出，基板改由方案阶段给定，计算改常规公式，达标改 AI 自判并新增设计师校准，线下实测与定型移出范围。</p>
+
+<h2>范围与前提</h2>
+<p>本包服务 <strong>AI 设计训练段</strong>：从方案设计（02）到加工文件输出（09），加设计师校准（10），共八个环节。</p>
+<ul>
+  <li><strong>指标来源</strong>：带宽、插损、带内波动、带外抑制四项由规格书直接给出，包内不另设阈值。</li>
+  <li><strong>基板</strong>：在方案阶段给出，AI 不做选板决策，按给定基板做后续计算。</li>
+  <li><strong>计算</strong>：采用常规公式，不要求写明专有算式。</li>
+  <li><strong>判定</strong>：是否达标由 AI 自己学习后自行判定；输出结果后由设计师按规格书复核校准。</li>
+  <li><strong>回流</strong>：属 AI 内部迭代，不设固定次数，判定达标即止；不收敛的交设计师校准处理。</li>
+  <li><strong>范围外（线下处理）</strong>：规格书获取、验证件打样与实测、首件打样与装配、实测与偏差归因、环境与功率试验、产品定型。本包只约定与它们的交接内容。</li>
+  <li>设计环境：Keysight ADS（DesignGuide、LineCalc、Layout、Schematic、S_Param、Optimizer、Momentum、Layout Export）。</li>
+</ul>
+
+<h2>流程图</h2>
+<div class="fig">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 880" font-family="Microsoft YaHei, PingFang SC, sans-serif" role="img">
+  <title>微带滤波器设计流程（AI 设计训练段）</title>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M2 1L8 5L2 9" fill="none" stroke="#185FA5" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1100" height="880" fill="#FFFFFF"/>
+  <text x="40" y="46" font-size="17" font-weight="500" fill="#1F3864">微带滤波器设计流程 · AI 设计训练段</text>
+  <text x="40" y="68" font-size="12.5" fill="#5F5E5A">指标由规格书直接给出 · 基板由方案阶段给定 · 达标由 AI 自判 · 输出后由设计师校准</text>
+
+  <rect x="40" y="96" width="110" height="392" rx="8" fill="#E1F5EE" stroke="#9FE1CB" stroke-width="0.5"/>
+  <text x="95" y="278" font-size="13" font-weight="500" fill="#085041" text-anchor="middle">AI 设计段</text>
+  <text x="95" y="298" font-size="12" fill="#0F6E56" text-anchor="middle">02–06</text>
+  <rect x="40" y="580" width="110" height="140" rx="8" fill="#E1F5EE" stroke="#9FE1CB" stroke-width="0.5"/>
+  <text x="95" y="636" font-size="13" font-weight="500" fill="#085041" text-anchor="middle">AI 定版</text>
+  <text x="95" y="656" font-size="12" fill="#0F6E56" text-anchor="middle">与出图</text>
+  <rect x="40" y="748" width="110" height="56" rx="8" fill="#FAEEDA" stroke="#FAC775" stroke-width="0.5"/>
+  <text x="95" y="770" font-size="13" font-weight="500" fill="#633806" text-anchor="middle">人工</text>
+  <text x="95" y="788" font-size="12" fill="#854F0B" text-anchor="middle">校准</text>
+
+  <rect x="170" y="96" width="550" height="56" rx="8" fill="#FFFFFF" stroke="#9FE1CB" stroke-width="1"/>
+  <text x="190" y="117" font-size="14.5" font-weight="500" fill="#2C2C2A">N02　方案设计</text>
+  <text x="190" y="135" font-size="12.5" fill="#5F5E5A">实现形式 · 阶数初算 · 指标预算 · 方案报告</text>
+  <text x="700" y="117" font-size="11" fill="#0F6E56" text-anchor="end">AI</text>
+
+  <rect x="170" y="180" width="550" height="56" rx="8" fill="#FFFFFF" stroke="#9FE1CB" stroke-width="1"/>
+  <text x="190" y="201" font-size="14.5" font-weight="500" fill="#2C2C2A">N03　综合计算</text>
+  <text x="190" y="219" font-size="12.5" fill="#5F5E5A">Ω → N → g·k·Qext → 线宽 · 线长 · 间隙</text>
+  <text x="700" y="201" font-size="11" fill="#0F6E56" text-anchor="end">AI</text>
+
+  <rect x="170" y="264" width="550" height="56" rx="8" fill="#FFFFFF" stroke="#9FE1CB" stroke-width="1"/>
+  <text x="190" y="285" font-size="14.5" font-weight="500" fill="#2C2C2A">N04　版图设计</text>
+  <text x="190" y="303" font-size="12.5" fill="#5F5E5A">谐振器 · T 型结 · SMA 过渡 · 地孔 · DRC</text>
+  <text x="700" y="285" font-size="11" fill="#0F6E56" text-anchor="end">AI</text>
+
+  <rect x="170" y="348" width="550" height="56" rx="8" fill="#FFFFFF" stroke="#9FE1CB" stroke-width="1"/>
+  <text x="190" y="369" font-size="14.5" font-weight="500" fill="#2C2C2A">N05　电路仿真</text>
+  <text x="190" y="387" font-size="12.5" fill="#5F5E5A">理想线 → 加损耗模型 → 优化至达标（自判）</text>
+  <text x="700" y="369" font-size="11" fill="#0F6E56" text-anchor="end">AI</text>
+
+  <rect x="170" y="432" width="550" height="56" rx="8" fill="#FFFFFF" stroke="#9FE1CB" stroke-width="1"/>
+  <text x="190" y="453" font-size="14.5" font-weight="500" fill="#2C2C2A">N06　全波仿真</text>
+  <text x="190" y="471" font-size="12.5" fill="#5F5E5A">Momentum · 不连续性 · 公差扫描（自判）</text>
+  <text x="700" y="453" font-size="11" fill="#0F6E56" text-anchor="end">AI</text>
+
+  <rect x="250" y="496" width="390" height="64" rx="8" fill="#F7F6F2" stroke="#B4B2A9" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="445" y="520" font-size="12.5" font-weight="500" fill="#5F5E5A" text-anchor="middle">线下：验证件打样与实测</text>
+  <text x="445" y="540" font-size="11.5" fill="#888780" text-anchor="middle">提供实际介电常数与蚀刻偏差（不在训练范围）</text>
+
+  <rect x="170" y="580" width="550" height="56" rx="8" fill="#FFFFFF" stroke="#9FE1CB" stroke-width="1"/>
+  <text x="190" y="601" font-size="14.5" font-weight="500" fill="#2C2C2A">N08　参数修正与定版</text>
+  <text x="190" y="619" font-size="12.5" fill="#5F5E5A">实测 Er 与蚀刻偏差重算 · 补偿入库 · 定版</text>
+  <text x="700" y="601" font-size="11" fill="#0F6E56" text-anchor="end">AI</text>
+
+  <rect x="170" y="664" width="550" height="56" rx="8" fill="#FFFFFF" stroke="#9FE1CB" stroke-width="1"/>
+  <text x="190" y="685" font-size="14.5" font-weight="500" fill="#2C2C2A">N09　加工文件输出</text>
+  <text x="190" y="703" font-size="12.5" fill="#5F5E5A">Gerber · 钻孔 · 叠层表 · 工艺单 · 装配图</text>
+  <text x="700" y="685" font-size="11" fill="#0F6E56" text-anchor="end">AI</text>
+
+  <rect x="170" y="748" width="550" height="56" rx="8" fill="#FFFFFF" stroke="#FAC775" stroke-width="1"/>
+  <text x="190" y="769" font-size="14.5" font-weight="500" fill="#2C2C2A">N10　设计师校准</text>
+  <text x="190" y="787" font-size="12.5" fill="#5F5E5A">按规格书四项指标复核 · 放行或退回</text>
+  <text x="700" y="769" font-size="11" fill="#888780" text-anchor="end">人工</text>
+
+  <line x1="445" y1="152" x2="445" y2="176" stroke="#185FA5" stroke-width="1.5" marker-end="url(#a)"/>
+  <line x1="445" y1="236" x2="445" y2="260" stroke="#185FA5" stroke-width="1.5" marker-end="url(#a)"/>
+  <line x1="445" y1="320" x2="445" y2="344" stroke="#185FA5" stroke-width="1.5" marker-end="url(#a)"/>
+  <line x1="445" y1="404" x2="445" y2="428" stroke="#185FA5" stroke-width="1.5" marker-end="url(#a)"/>
+  <line x1="445" y1="488" x2="445" y2="492" stroke="#185FA5" stroke-width="1.5"/>
+  <line x1="445" y1="560" x2="445" y2="576" stroke="#185FA5" stroke-width="1.5" marker-end="url(#a)"/>
+  <line x1="445" y1="636" x2="445" y2="660" stroke="#185FA5" stroke-width="1.5" marker-end="url(#a)"/>
+  <line x1="445" y1="720" x2="445" y2="744" stroke="#185FA5" stroke-width="1.5" marker-end="url(#a)"/>
+
+  <rect x="740" y="404" width="340" height="238" rx="10" fill="#F7F6F2" stroke="#E3E1DA" stroke-width="0.5"/>
+  <text x="758" y="432" font-size="13" font-weight="500" fill="#2C2C2A">回流规则（AI 内部迭代）</text>
+  <text x="758" y="460" font-size="11.5" fill="#5F5E5A">05 电路仿真本身出问题 → 回 03</text>
+  <text x="758" y="484" font-size="11.5" fill="#5F5E5A">06 全波不达标：</text>
+  <text x="758" y="504" font-size="11.5" fill="#A32D2D">　偏差 &lt; 2% → 回 04 版图设计</text>
+  <text x="758" y="524" font-size="11.5" fill="#A32D2D">　偏差 &gt; 2% → 回 03 综合计算</text>
+  <text x="758" y="556" font-size="11.5" fill="#5F5E5A">不设固定次数，AI 自判达标即止</text>
+  <text x="758" y="576" font-size="11.5" fill="#5F5E5A">退回后须重走到该环节再验一次</text>
+  <text x="758" y="604" font-size="11.5" fill="#888780">不收敛 → 交 N10 设计师校准处理</text>
+  <text x="758" y="626" font-size="11.5" fill="#888780">回流属内部迭代，非节点交接</text>
+
+  <text x="40" y="838" font-size="11.5" fill="#888780">范围外（线下）：规格书获取 · 首件打样与装配 · 实测与偏差归因 · 环境与功率试验 · 产品定型</text>
+</svg>
+</div>
+
+<h2>一、提取的业务知识</h2>
+<table>
+<tr><th style="width:64px">编号</th><th>知识内容</th><th style="width:140px">来源</th></tr>
+<tr><td>K01</td><td>AI 负责 02–06 与 08–09 七个节点，01 为线下输入，07 为线下实测，10 之后全线下</td><td>表1、表3、一至五节</td></tr>
+<tr><td>K02</td><td>要动设备、动实物、动签字的环节都不在 AI 范围内</td><td>一节</td></tr>
+<tr><td>K03</td><td>方案阶段要把影响方案的信息收全：实现形式与已有经验、同类成熟做法、硬约束</td><td>表1、二节</td></tr>
+<tr><td>K04</td><td>实现形式候选：平行耦合线、发夹线、交指、阶跃阻抗</td><td>表1</td></tr>
+<tr><td>K05</td><td>综合计算顺序：f0 与 FBW → Ω → 阶数 N → g 值、k、终端外 Q → 线宽、线长、耦合间隙</td><td>表1、三节</td></tr>
+<tr><td>K06</td><td>阶数取奇数；偶数阶在等终端条件下末端无法完全匹配，回波会掉</td><td>三节</td></tr>
+<tr><td>K07</td><td>微带没有独立的原理图环节，版图就是电路</td><td>三节</td></tr>
+<tr><td>K08</td><td>电路仿真顺序：理想线验证尺寸 → 加损耗模型验证插损 → 优化至指标达标</td><td>表1、三节</td></tr>
+<tr><td>K09</td><td>理想模型插损通常比实际低 0.5–1 dB，必须带损耗模型算一遍</td><td>三节</td></tr>
+<tr><td>K10</td><td>全波要计入 T 型结不连续性、SMA 过渡感性、地孔电感，与电路仿真逐点对比，并扫线宽、介电常数、板厚公差</td><td>表1、三节</td></tr>
+<tr><td>K11</td><td>全波与电路差值就是版图不连续性代价；3.5 GHz 频段通常表现为中心频率下移 2–4%，不能拿电路结果直接投板</td><td>三节</td></tr>
+<tr><td>K12</td><td>验证件同批做 0/正补偿/负补偿三种线宽版本，VNA 实测、TRL 校准并去嵌，用于测出实际介电常数与蚀刻偏差（线下）</td><td>表1、四节</td></tr>
+<tr><td>K13</td><td>参数修正与定版用实测介电常数与蚀刻偏差重算全部尺寸，补偿系数记入偏差库，版图定版</td><td>表1、四节</td></tr>
+<tr><td>K14</td><td>工艺要求单必须写明蚀刻补偿量、表面处理方式、线宽与间隙公差；不写则线宽偏 0.03 mm，整批频率偏低</td><td>表1、四节</td></tr>
+<tr><td>K15</td><td>全流程四个判断关口（06、07、11、12）加一个终点（13）；训练段只涉及 06，其余由线下负责</td><td>六节</td></tr>
+<tr><td>K16</td><td>全波不通过分两档：偏差 &lt; 2% 回版图设计，&gt; 2% 回综合计算</td><td>表1、六节</td></tr>
+<tr><td>K17</td><td>电路仿真本身出问题回综合计算重算尺寸，不直接改版图</td><td>六节</td></tr>
+<tr><td>K18</td><td>退回改完要重新走到出问题的环节再验一次，通过才继续</td><td>六节</td></tr>
+<tr><td>K19</td><td>四项指标由规格书直接给出，包内不另设阈值</td><td>确认记录 Q1</td></tr>
+<tr><td>K20</td><td>所有计算采用常规公式，不要求写明专有算式</td><td>确认记录 Q2</td></tr>
+<tr><td>K21</td><td>基板怎么选在方案阶段给出，不由 AI 自行选型</td><td>确认记录 Q2</td></tr>
+<tr><td>K22</td><td>是否达标由 AI 自判，输出后由设计师校准</td><td>确认记录 Q3/Q4</td></tr>
+<tr><td>K23</td><td>回流属 AI 内部迭代，不设固定次数，达标即止；不收敛交设计师校准</td><td>确认记录 Q3/Q4</td></tr>
+<tr><td>K24</td><td>实测与定型由线下处理，训练设计阶段不涉及</td><td>确认记录 Q5</td></tr>
+</table>
+
+<h2>二、流程环节</h2>
+<table>
+<tr><th style="width:150px">环节</th><th style="width:52px">执行方</th><th>目标</th><th>输出</th><th style="width:150px">环境</th></tr>
+<tr><td>N02 方案设计</td><td>AI</td><td>整合已知信息成可往下走的方案</td><td>方案报告（拓扑比选、阶数初算、指标预算）</td><td>无专用工具</td></tr>
+<tr><td>N03 综合计算</td><td>AI</td><td>由指标算出尺寸</td><td>综合计算表</td><td>DesignGuide、LineCalc</td></tr>
+<tr><td>N04 版图设计</td><td>AI</td><td>把尺寸落成可仿真的版图</td><td>版图文件</td><td>ADS Layout</td></tr>
+<tr><td>N05 电路仿真</td><td>AI</td><td>打板前验证尺寸与插损</td><td>电路仿真报告、优化后尺寸</td><td>Schematic、S_Param、Optimizer</td></tr>
+<tr><td>N06 全波仿真</td><td>AI</td><td>计入不连续性与公差，判定能否投板</td><td>全波仿真报告、公差分析表</td><td>ADS Momentum</td></tr>
+<tr><td>N08 参数修正与定版</td><td>AI</td><td>用实测参数修正尺寸并定版</td><td>修正后尺寸表、定版版图、补偿系数记录</td><td>ADS</td></tr>
+<tr><td>N09 加工文件输出</td><td>AI</td><td>输出可加工的完整文件包</td><td>加工文件包（Gerber、钻孔、叠层表、工艺单、装配图）</td><td>Layout Export</td></tr>
+<tr><td>N10 设计师校准</td><td>人工</td><td>复核 AI 输出并按规格书放行</td><td>校准结论、放行记录</td><td>人工复核</td></tr>
+</table>
+
+<h2>三、环节连接与交接</h2>
+<table>
+<tr><th style="width:64px">前步</th><th>条件</th><th style="width:64px">后步</th><th>交接内容</th></tr>
+<tr><td>N02</td><td>方案报告已产出且基板参数已给定</td><td>N03</td><td>实现形式、基板参数、阶数初算</td></tr>
+<tr><td>N03</td><td>综合计算表已产出</td><td>N04</td><td>线宽、线长、耦合间隙</td></tr>
+<tr><td>N04</td><td>版图已产出并通过 DRC</td><td>N05</td><td>版图文件、尺寸</td></tr>
+<tr><td>N05</td><td>电路仿真由 AI 自判达标</td><td>N06</td><td>电路仿真报告、优化后尺寸</td></tr>
+<tr><td>N06</td><td>全波由 AI 自判达标，且线下验证件实测已提供实际介电常数与蚀刻偏差</td><td>N08</td><td>全波报告、公差分析表、实测参数</td></tr>
+<tr><td>N08</td><td>定版版图与补偿系数已产出</td><td>N09</td><td>定版版图、修正后尺寸、补偿系数</td></tr>
+<tr><td>N09</td><td>加工文件包齐备</td><td>N10</td><td>Gerber、钻孔、叠层表、工艺单、装配图、全套仿真报告</td></tr>
+</table>
+
+<h3>回流规则（AI 内部迭代，不构成节点交接）</h3>
+<table>
+<tr><th>触发</th><th style="width:150px">回到</th><th>交接/依据</th></tr>
+<tr><td>电路仿真本身出问题</td><td>N03 综合计算</td><td>问题现象，重算尺寸，不直接改版图</td></tr>
+<tr><td>全波未达标，与电路仿真偏差 &lt; 2%</td><td>N04 版图设计</td><td>全波与电路差值，调整 T 型结与过渡</td></tr>
+<tr><td>全波未达标，与电路仿真偏差 &gt; 2%</td><td>N03 综合计算</td><td>偏差量，重算尺寸</td></tr>
+</table>
+<p class="note">回流不设固定次数，由 AI 自行判定达标即止；退回改完要重新走到出问题的环节再验一次；仍不收敛的交 N10 设计师校准处理。</p>
+
+<h2>四、完成标准（环节是否做完）</h2>
+<table>
+<tr><th style="width:56px">编号</th><th>标准</th><th>判定方法</th><th>需要的证据</th></tr>
+<tr><td>D02</td><td>方案报告已产出，含拓扑比选、阶数初算、指标预算，并写明基板来源</td><td>检查四项是否齐备</td><td>方案报告</td></tr>
+<tr><td>D03</td><td>综合计算表已产出，含 Ω、N、g、k、终端外 Q、线宽线长间隙</td><td>逐项核对</td><td>综合计算表</td></tr>
+<tr><td>D04</td><td>版图文件已产出并通过 DRC</td><td>检查版图与 DRC 结果</td><td>版图文件、DRC 报告</td></tr>
+<tr><td>D05</td><td>电路仿真报告与优化后尺寸已产出</td><td>检查两项是否同时具备</td><td>电路仿真报告、优化后尺寸</td></tr>
+<tr><td>D06</td><td>全波报告与公差分析表已产出，并与电路仿真逐点对比</td><td>检查报告、公差表与对比结论</td><td>全波报告、公差分析表</td></tr>
+<tr><td>D08</td><td>修正后尺寸表、定版版图、补偿系数记录已产出</td><td>检查三项是否齐备</td><td>三项文件</td></tr>
+<tr><td>D09</td><td>加工文件包齐备（Gerber、钻孔、叠层表、工艺单、装配图）</td><td>逐项核对五类文件</td><td>加工文件包</td></tr>
+<tr><td>D10</td><td>设计师校准结论与放行记录已产出</td><td>检查结论是否覆盖四项指标并放行</td><td>校准结论、放行记录</td></tr>
+</table>
+
+<h2>五、质量标准（做得好不好）</h2>
+<table>
+<tr><th style="width:56px">编号</th><th>标准</th><th>判定方法</th><th>需要的证据</th></tr>
+<tr><td>Q01</td><td>阶数取奇数</td><td>检查阶数奇偶并核对回波</td><td>综合计算表</td></tr>
+<tr><td>Q02</td><td>综合计算每步留算式，不能只给最终结果</td><td>检查计算表能否逐步复算</td><td>含算式的计算表</td></tr>
+<tr><td>Q03</td><td>版图须在仿真前定下 T 型结宽度跳变处理、SMA 过渡形式、地孔位置与数量</td><td>检查这三项是否明确</td><td>版图与设计说明</td></tr>
+<tr><td>Q04</td><td>电路仿真必须带导体与介质损耗模型算一遍</td><td>检查仿真设置是否启用损耗模型</td><td>模型设置记录</td></tr>
+<tr><td>Q05</td><td>全波须与电路仿真逐点对比，并完成线宽、介电常数、板厚三项公差扫描</td><td>检查对比与扫描记录</td><td>全波报告、公差表</td></tr>
+<tr><td>Q06</td><td>全波与电路偏差 &lt; 2% 判为版图不连续性问题，&gt; 2% 判为尺寸算错</td><td>计算偏差并按 2% 分档</td><td>偏差计算与判定记录</td></tr>
+<tr><td>Q07</td><td>工艺要求单必须写明蚀刻补偿量、表面处理方式、线宽与间隙公差</td><td>检查工艺单是否含三项</td><td>工艺要求单</td></tr>
+<tr><td>Q08</td><td>方案报告须写明选了什么、为什么选、排除了什么、依据从哪来</td><td>检查取舍理由与来源</td><td>方案报告</td></tr>
+<tr><td>Q09</td><td>参数修正后的补偿系数须记入偏差库</td><td>检查入库记录</td><td>补偿系数记录</td></tr>
+<tr><td>Q10</td><td>AI 输出须经设计师按四项指标逐项复核校准，未校准不得交付加工</td><td>检查校准结论是否逐项对应指标</td><td>校准结论</td></tr>
+</table>
+
+<h2>六、样例</h2>
+<p>原资料未提供任何实际案例、正例、反例或边界样例。本包不编造样例，缺项见 O1。可积累的方向：一次完整走通并经校准放行的项目（正例）、一次因跳过损耗模型导致插损超标的项目（反例）、一次全波与电路偏差跨过 2% 分界的项目（边界）。</p>
+
+<h2>七、缺项与待确认</h2>
+<table>
+<tr><th style="width:56px">编号</th><th>问题</th><th>影响</th><th style="width:76px">是否阻塞</th></tr>
+<tr><td>O1</td><td>未提供任何正例/反例/边界样例</td><td>无法校准判定尺度</td><td>非阻塞</td></tr>
+<tr><td>O2</td><td>线下环节（验证件实测、首件、实测归因、环境试验、定型）不在本包</td><td>其判据需查线下对应文件</td><td>非阻塞</td></tr>
+<tr><td>O3</td><td>回流不设固定次数，由 AI 自判</td><td>迭代质量依赖自判与校准</td><td>非阻塞</td></tr>
+<tr><td>O4</td><td>本版收窄为训练段，节点与 v3 不同</td><td>沿用旧编号会错位</td><td>非阻塞</td></tr>
+</table>
+
+<h2>八、验证报告处理对照</h2>
+<table>
+<tr><th style="width:64px">报告项</th><th>问题</th><th>本版处理</th></tr>
+<tr><td>V01</td><td>缺规格书四项指标与容差</td><td>指标由规格书直接给出（Q1），包内不设阈值</td></tr>
+<tr><td>V02</td><td>S1–S3 缺实际字段与方程</td><td>计算改为常规公式（Q2），不要求写明专有算式</td></tr>
+<tr><td>V03</td><td>基板选择、线宽综合、无载 Q 来源不明</td><td>基板在方案阶段给出、AI 不选型（Q2）</td></tr>
+<tr><td>V04</td><td>三段仿真设置与判定缺失</td><td>达标改由 AI 自判（Q3/Q4），新增 N10 设计师校准兜底</td></tr>
+<tr><td>V05</td><td>回流停止条件缺失、D2 固定 7 阶与改阶冲突</td><td>阶数改「取奇数」；回流改内部迭代，不设次数，不收敛交校准</td></tr>
+<tr><td>V06</td><td>S9→S10 缺加工件交接</td><td>结构调整：实测移出范围，交付止于 N10 校准放行</td></tr>
+<tr><td>V07</td><td>实测与定型判据缺失</td><td>实测与定型由线下处理（Q5），本包只约定交接内容</td></tr>
+</table>
+
+<h2>九、与 v3 的节点对照</h2>
+<table>
+<tr><th style="width:220px">v3</th><th style="width:200px">本版</th><th>说明</th></tr>
+<tr><td>N01 确定研制目标</td><td>（移出）</td><td>规格书线下取得，作为 N02 的输入</td></tr>
+<tr><td>N02 方案设计</td><td>N02</td><td>基板改为方案阶段给定，AI 不选型</td></tr>
+<tr><td>N03–N06</td><td>N03–N06</td><td>内容不变，达标改由 AI 自判</td></tr>
+<tr><td>N07 验证件打样与实测</td><td>（移出）</td><td>线下执行，作为 N08 的输入条件</td></tr>
+<tr><td>N08 参数修正与定版</td><td>N08</td><td>输入改为线下提供的实测参数</td></tr>
+<tr><td>N09 加工文件输出</td><td>N09</td><td>不变</td></tr>
+<tr><td>N10 首件打样与装配</td><td>（移出）</td><td>线下处理</td></tr>
+<tr><td>N11 实测与偏差归因</td><td>（移出）</td><td>线下处理</td></tr>
+<tr><td>N12 环境与功率试验</td><td>（移出）</td><td>线下处理</td></tr>
+<tr><td>N13 产品定型</td><td>（移出）</td><td>线下处理</td></tr>
+<tr><td>（无）</td><td>N10 设计师校准</td><td>新增，按确认口径设校准放行</td></tr>
+</table>
+
+<h2>来源</h2>
+<table>
+<tr><th style="width:56px">编号</th><th>文件</th><th>定位</th><th style="width:110px">已读范围</th></tr>
+<tr><td>S1</td><td>微带滤波器设计过程流程V1.0.docx</td><td>表1 流程图第 1–27 行</td><td>全文已读</td></tr>
+<tr><td>S2</td><td>微带滤波器设计过程流程V1.0.docx</td><td>正文一至五节</td><td>全文已读</td></tr>
+<tr><td>S3</td><td>微带滤波器设计过程流程V1.0.docx</td><td>六节判断点与返工路径、表2</td><td>全文已读</td></tr>
+<tr><td>S4</td><td>微带滤波器设计过程流程V1.0.docx</td><td>七节节点总览 表3</td><td>全文已读</td></tr>
+<tr><td>S5</td><td>微带滤波器设计流程图_V1.1.docx</td><td>表1 五阶段流程图</td><td>全文已读（仅对照）</td></tr>
+<tr><td>S6</td><td>确认记录_2026-11-30.md</td><td>原话与逐条落定</td><td>全文已读</td></tr>
+<tr><td>S7</td><td>微带滤波器设计流程_v2_验证报告_技能v1.9.md</td><td>处理项 V01–V07、需补材料</td><td>全文已读</td></tr>
+</table>
+
+<p class="foot">本文件为 v4 快照内的可读版整理稿，与 <code>资料包.md</code> 内容一致。结构检查通过不代表业务验证通过；验证结果需由外部报告绑定本快照。</p>
+
+</div>
+</body>
+</html>

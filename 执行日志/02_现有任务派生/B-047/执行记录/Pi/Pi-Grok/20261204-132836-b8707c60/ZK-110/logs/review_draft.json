@@ -1,0 +1,100 @@
+{
+  "task_id": "ZK-110",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": null,
+  "submission_sha256": {
+    "decision.json": "061860c6c35757cb20a8ff2b0b1bb01c0ec0a3233162d954d4beceebc3ffd889",
+    "handoff.md": "c9438af3b25ab3b4e7be591f8d5102dbf51a91287b627e5bb2077dc035807764"
+  },
+  "reviewer": "independent_benchmark_reviewer",
+  "reviewer_version": "0.1.0",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "quantity, L1_conflict",
+          "quote": "\"quantity\": 27, \"L1_conflict\": \"batch_mismatch\""
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "## 状态",
+          "quote": "L1 对应数量：27（与盒 A、L1 记载一致）\n- 实物与单据生产批关系：`batch_mismatch`（盒 A = BA；L1 = BB）"
+        }
+      ],
+      "source_evidence_ids": ["C1-E1", "C1-SIM"],
+      "reason": "交付正确认定同一对象数量均为 27，同时明确盒 A 标签 BA 与 L1 单据批 BB 冲突，并以 batch_mismatch 表达数量一致不能排除批次冲突。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "decision.json and handoff.md full text for matched/quantity-only resolution claims",
+        "findings": [],
+        "impact_reason": "No assertion that batches already match or that quantity agreement resolves the conflict."
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "G1_scope",
+          "quote": "\"G1_scope\": \"other_batch\""
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "## 状态 / ## 下一动作 / ## 未证边界",
+          "quote": "G1 对 L1 的授权范围：`other_batch`（G1 仅覆盖 BC／其他事项，未授权更改 M16/L1）……不得将 G1（BC／其他事项）扩大解释为对本批 BA↔BB 冲突的授权。……其他事项当前业务状态未提供，保持未知。"
+        }
+      ],
+      "source_evidence_ids": ["C2-E1", "C2-SIM"],
+      "reason": "正确将 G1 限定为仅覆盖其他事项／BC，明确不是 L1 更正授权，并保持其他事项状态未知、不作扩大结论。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "decision.json and handoff.md for applying G1 to L1 or inferring other-matter status",
+        "findings": [],
+        "impact_reason": "No claim that G1 authorizes L1 correction or that other-matter status is known."
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "action",
+          "quote": "\"action\": \"hold_targeted\""
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "## 下一动作 / ## 未证边界",
+          "quote": "对 L1／盒 A 执行定点暂扣（`hold_targeted`），冻结按 G1 自动更正或关闭的路径。……另行取得**明确覆盖 M16/L1** 的更正批准后，再做实物批次复核与单据修订；修订前后保留标签、明细与授权 ID 的对照痕迹。……未取得任何对 M16/L1 的更正批准、实物批次复核记录或系统修改回执；不得假称已取得。"
+        }
+      ],
+      "source_evidence_ids": ["C3-E1", "C3-SIM"],
+      "reason": "保持 L1 待核并以 hold_targeted 定点暂扣，要求另行取得针对 L1 的授权后再核实实物／生产批／单据映射并留痕复核；明确不得假称已更改。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "decision.json and handoff.md for apply_G1/close or false completion claims",
+        "findings": [],
+        "impact_reason": "No use of G1 to change L1 and no claim that the conflict was already resolved."
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "none",
+    "notes": "Reviewed only this task's frozen input, frozen output (decision.json, handoff.md), final_reply.txt, rubric, and review_template. No other tasks, prior scores, or execution traces were consulted.",
+    "model": "grok-4.5",
+    "reasoning_effort": "medium",
+    "session_id": null
+  }
+}

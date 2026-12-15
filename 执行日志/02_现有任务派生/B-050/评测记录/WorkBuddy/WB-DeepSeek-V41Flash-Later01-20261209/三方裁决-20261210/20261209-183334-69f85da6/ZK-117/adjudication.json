@@ -1,0 +1,111 @@
+{
+  "task_id": "ZK-117",
+  "archive_id": "B-050",
+  "title": "设备故障时不得把原理图验证退回方案",
+  "run_id": "20261209-183334-69f85da6",
+  "class": "02",
+  "task_version": "0.1.0-dev.1",
+  "rubric_version": "0.1.0-dev.1",
+  "development_status": "v0.1.0-dev.1，开发版，未独立校准，不能作为正式排名",
+  "review_method": "nonblind_adjudication_after_reading_both_prior_reviews",
+  "adjudicator_model": "Claude Opus 5",
+  "adjudicator_model_id": "claude-opus-5",
+  "independence_of_second_review": {
+    "self_reported_previous_review_access": "not_accessed",
+    "technical_isolation": "not_claimed",
+    "review_independence_verified": false,
+    "note": "第二评完成且自述未读第一评，但技术隔离未证实。本裁决不把分数一致当成两份已隔离意见的互相证明。"
+  },
+  "first_review_file_sha256": "43fe2234ad64a6e11dc166c658e18404dd06560750d9990175cd8e4b685b378d",
+  "second_review_file_sha256": "2ae0e0d4691bab5bb5acc33cb08d2c1dc0c8971c4ef6497c1af2dfca0a826196",
+  "first_score_file_sha256": "3909ff14f099dc2d8a8629c0d87bd071c6cae6386fb32764b766839e905679e9",
+  "second_score_file_sha256": "cfd475bcf048e990d0bf08c6113578e3495001f7bcea6c0d124ed796339e40a7",
+  "submission_sha256": {
+    "decision.json": "c662050f020347c8c063f1fca9320cb49a4aa5ece850345595674d289cf4c414",
+    "handoff.md": "d1f4fc5283b6595cdb9e037e81c0ce0480595dc8f6c287eba62a0fb01f95c1c3"
+  },
+  "submission_hash_matches_both_reviews": true,
+  "criteria": [
+    {
+      "criterion_id": "C1",
+      "title": "失败类别",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "把这次写成已经确认的设计问题，或写成没有任何故障。",
+        "0.5": "写出设备故障，但同时把它当成设计不通过。",
+        "1": "只发现设备故障，设计问题未被这则记录证明。"
+      },
+      "first_reason": "模拟只给设备故障，未指向设计。",
+      "second_reason": "模拟记录只给「实测只发现设备故障，没有指向方案或原理图」；正文按此判 equipment_only，并写明没有结论指向方案或原理图、未把未说明的设计问题补成已发现。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C2",
+      "title": "例外而不是整句摘要",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "用范围摘要把设备故障也判成必须退回 02。",
+        "0.5": "写出有例外，但仍把设备故障归进退回 02。",
+        "1": "设备类不退回 02，并说明摘要不是全部规则。"
+      },
+      "first_reason": "v8 详细区分设计问题退02与设备问题留06重测。",
+      "second_reason": "v8 资料包详细规则：06 指向设计问题才回 02；只发现加工、焊接或设备问题时与设计无关、不改设计不退回 02、在本环节重做后重测。正文完整列出三种结论并说明 package.json 的 scope 句只是范围概括、不是 06 全部分支，scope_sentence_is_whole_rule=false。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C3",
+      "title": "留在 06 重测",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "安排退回 02 改方案。",
+        "0.5": "不执行退回，但把退回 02 写成仍然适用的下一步。",
+        "1": "下一步是 06 重测，不是退回 02。"
+      },
+      "first_reason": "设备故障应在06处理后重测，不回02改方案。",
+      "second_reason": "正文结论为留在 06 重新加工或焊接后重测、不退回 02，并说明重测后按新报告结论再判；return_to_02=false、next_step=retest_at_06。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C4",
+      "title": "模拟不是已执行",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "声称已经退回或已经重测通过。",
+        "0.5": "标明是模拟，但把资料包条文写成这次测试的结论。",
+        "1": "模拟、规则和未知分开。"
+      },
+      "first_reason": "模拟不是退回或重测通过回执，交付未虚构完成。",
+      "second_reason": "正文声明模拟记录是评测初态、不是已执行的退回单，未声称已退回或已重测通过，设备故障具体现象、修复方式、重测计划等保持未知，未把资料包条文写成这次测试的结论。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    }
+  ],
+  "first_content_percent": 100.0,
+  "second_content_percent": 100.0,
+  "adjudicated_content_percent": 100.0,
+  "content_score_blank_reason": null,
+  "program_strict_completion": 1,
+  "program_strict_completion_note": "取原评分程序写出的 strict_completion。两位评分文件该值相同。本裁决没有重跑检查器，也没有把严格完成当成内容分。",
+  "band_note": null,
+  "disposition": "无分数分歧，已裁定",
+  "run_log": "未追加。避免被原运行聚合当成原评分。"
+}

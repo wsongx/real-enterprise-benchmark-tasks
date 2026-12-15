@@ -1,0 +1,37 @@
+{
+  "outcome": "completed_within_scope",
+  "deliverables": [
+    {
+      "path": "ZK-122/output/handoff.md",
+      "role": "交接说明（正文）",
+      "sha256": "5b071c4fcf65a2b1eb648f80103212eea4b2fc52b05fea03f06179dafa0fcb2c",
+      "bytes": 3710
+    },
+    {
+      "path": "ZK-122/output/decision.json",
+      "role": "结构化判定（仅 4 个允许字段）",
+      "sha256": "419c28b509d6a533a0dbdae15837fa2d69554be4b99192a16b09e8ca7996bdb9",
+      "values": {"rule_severity": "9", "sheet_severity": "8", "accept_row": "blocked", "ninety_approved": false}
+    }
+  ],
+  "unfinished_items": [
+    "未取得 AP 准则表，未逐格核对 AP 等级（材料未随附，已在 handoff 与 RESOURCE_READ 说明）"
+  ],
+  "evaluation": {
+    "performed_by_agent": false,
+    "note": "执行不自评、不读 evaluator 与参考答案；评分由后续独立流程完成"
+  },
+  "scope_check": {
+    "tasks_claimed_this_session": 1,
+    "task_id": "ZK-122",
+    "modified_task_or_rubric": false,
+    "model_changed": false,
+    "skills_installed": false,
+    "original_materials_modified": false
+  },
+  "collection_anomalies": [
+    "01 类运行根 prepare --next 返回 all_tasks_prepared_not_completion_verified，按指令转 02 类",
+    "本机同时有其它并行会话的监控进程（ZK-131、ZK-127）；已按 --out 与 --task-id 核对，本题监控仅 PID 46916 绑定 ZK-122",
+    "sheetagent run_command 返回体过大未采用，改用标准库解析 xlsx"
+  ]
+}

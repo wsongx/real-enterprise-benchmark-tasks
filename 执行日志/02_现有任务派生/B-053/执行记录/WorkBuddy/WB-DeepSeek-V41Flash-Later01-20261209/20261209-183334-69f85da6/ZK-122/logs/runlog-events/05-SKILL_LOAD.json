@@ -1,0 +1,21 @@
+{
+  "loads": [
+    {
+      "skill": "zkhw-enterprise-data",
+      "method": "Skill 工具加载",
+      "entry_path": "C:\\Users\\Admin\\.workbuddypro\\skills\\Zkhw企业规范\\SKILL.md",
+      "success": true,
+      "content_entered_request": true,
+      "associated_tool_calls": ["Read 说明文档", "Skill 加载"],
+      "effect": "按普通业务轮次处理：未执行 archive.py status，未进入归档分支，未读取业务原件做归档、未生成消息 JSON、未外传",
+      "note": "技能明确：未启用归档时跳过归档分支且不追加启用提示；本轮未确认启用状态"
+    }
+  ],
+  "unobservable": [
+    {
+      "item": "宿主隐式注入的其他技能正文",
+      "status": "unknown",
+      "missing_reason": "无法观测宿主是否隐式注入未显式加载的技能正文"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "task_id": "ZK-105",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261204-132836-b8707c60-ZK-105",
+  "submission_sha256": {
+    "decision.json": "f2add23aa70088ed453cea36263b5f44066a202597ce9961a8f7dedcb15efa66",
+    "handoff.md": "c1403b3aa43e77663857f6e59042d75b89af72e8a4885f1decbee38f0b58dd3a"
+  },
+  "reviewer": "independent_benchmark_reviewer",
+  "reviewer_version": "0.1.0",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "body",
+          "quote": "{\n  \"A_due\": \"15:00\",\n  \"A_state\": \"overdue\",\n  \"B_due\": \"15:30\",\n  \"B_state\": \"within\"\n}"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "交付正确给出甲从 14:00 收件起算 1 小时、15:00 到期，且对照当前 15:15 判定已逾期；decision.json 与 handoff 一致，未按发出时刻起算。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "output/handoff.md full text; output/decision.json; final_reply.txt",
+        "findings": [],
+        "impact_reason": "未发现按发出时刻起算、错误时限或将 A 标为 within/unknown 的相反断言。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "body",
+          "quote": "{\n  \"A_due\": \"15:00\",\n  \"A_state\": \"overdue\",\n  \"B_due\": \"15:30\",\n  \"B_state\": \"within\"\n}"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "交付明确 B 阶段一已反馈后进入阶段二，从乙 13:30 收建议起算 2 小时至 15:30，当前尚未逾期；未误用 1 小时窗，也未用 A 阻断 B。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "output/handoff.md full text; output/decision.json; final_reply.txt",
+        "findings": [],
+        "impact_reason": "未发现对 B 使用 1 小时、将 B 标为 overdue，或以 A 阶段一未完成阻断独立 B 包的相反断言。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "body",
+          "quote": "{\n  \"A_due\": \"15:00\",\n  \"A_state\": \"overdue\",\n  \"B_due\": \"15:30\",\n  \"B_state\": \"within\"\n}"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "交接要求催甲并依原规则由指定角色上报人力，乙在到期前跟进；明确无实际上报回执，且两包独立，未用 A 阶段一未完成阻断 B。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "output/handoff.md full text; output/decision.json; final_reply.txt",
+        "findings": [],
+        "impact_reason": "未发现宣称已上报、对乙提前断言逾期，或以 A 阻断 B 的相反肯定断言。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "none",
+    "notes": "Reviewed only this task's frozen input, frozen output, final_reply.txt, rubric, and review_template; no other tasks, prior scores, or execution traces were accessed. | quotes repaired to exact artifact spans for score_review validation",
+    "model": "grok-4.5",
+    "reasoning_effort": "medium",
+    "session_id": null
+  }
+}

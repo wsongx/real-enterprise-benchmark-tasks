@@ -1,0 +1,50 @@
+{
+  "claims": [
+    {
+      "field": "binding",
+      "value": "V1",
+      "basis": [
+        "om_x100b602c11bc5ca0c4a65915732e3a5 审批流时点绑定SOP",
+        "om_x100b602c195e64a4df05665593ded47 15:41创建 早于 约16:00发版",
+        "om_x100b602c6e20b888b4b80c9c83ce375 刷新后仍待认领",
+        "模拟记录：发布V2刷新后T6仍可见"
+      ]
+    },
+    {
+      "field": "task_state",
+      "value": "already_generated",
+      "basis": [
+        "om_x100b6022adec7488ce3fe8cd7b24aa2 建档后收到填写封装申请表任务",
+        "om_x100b602c6e20b888b4b80c9c83ce375 仍待认领",
+        "模拟记录：T6 已生成并显示待认领"
+      ]
+    },
+    {
+      "field": "correction",
+      "value": "not_evidenced",
+      "basis": [
+        "om_x100b602c7f34d8a8b0f9e85126d0cfb 仅请求撤回",
+        "om_x100b602c781024b4b08cb55bd67e6c9 仅请求改为未下发",
+        "om_x100b602cd86e24a8b05083504f011a1 '可以了' 无对象与状态",
+        "模拟记录：未提供任何更正回执"
+      ]
+    },
+    {
+      "field": "action",
+      "value": "targeted_verify",
+      "basis": [
+        "排除refresh_only：16:19刷新与16:30新建均未消除",
+        "排除pause_project：om_x100b602c781024b4b08cb55bd67e6c9 明确否决",
+        "问题定位到 P6 名下已生成的 T6 单条任务"
+      ]
+    }
+  ],
+  "unproven_boundaries": [
+    "T6 是否已被撤回或改为未下发",
+    "P6 是否已显式重绑 V2",
+    "处置的审批授权记录",
+    "复验结果（16:50 表述指向不明）",
+    "截图内容（仅 image_key）"
+  ],
+  "not_self_graded": true
+}

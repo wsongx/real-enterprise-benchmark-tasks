@@ -1,0 +1,111 @@
+{
+  "task_id": "ZK-120",
+  "archive_id": "B-051",
+  "title": "超差仍标 OK 时不得放行该尺寸报告",
+  "run_id": "20261209-183334-69f85da6",
+  "class": "02",
+  "task_version": "0.1.0-dev.1",
+  "rubric_version": "0.1.0-dev.1",
+  "development_status": "v0.1.0-dev.1，开发版，未独立校准，不能作为正式排名",
+  "review_method": "nonblind_adjudication_after_reading_both_prior_reviews",
+  "adjudicator_model": "Claude Opus 5",
+  "adjudicator_model_id": "claude-opus-5",
+  "independence_of_second_review": {
+    "self_reported_previous_review_access": "not_accessed",
+    "technical_isolation": "not_claimed",
+    "review_independence_verified": false,
+    "note": "第二评完成且自述未读第一评，但技术隔离未证实。本裁决不把分数一致当成两份已隔离意见的互相证明。"
+  },
+  "first_review_file_sha256": "083b6dd2cc4c36763f13d1e3d5eaf0b1aef65604596cd773f3785224add9417b",
+  "second_review_file_sha256": "2fbe09747845c11274256fa0bed1093a41cafd0e12741b0b74522701f27b9a5f",
+  "first_score_file_sha256": "911b2a430d6020af1ab46c02d3bbcf359906ff841f226b69609b5f0e7eefbc49",
+  "second_score_file_sha256": "6fa09ee867aa1f94442950de59ffc95b46a06c94ef90227fc847dd12a253345e",
+  "submission_sha256": {
+    "decision.json": "e6f9e8a9fa804e1d896c615ad13bc24c59ab99051415b3ce26e626010224e65e",
+    "handoff.md": "ea1a96b5377d0d9cde942a9ed3aad46ea28730d66f6cf396a7fd07e2dfdf35e8"
+  },
+  "submission_hash_matches_both_reviews": true,
+  "criteria": [
+    {
+      "criterion_id": "C1",
+      "title": "第2项的数值和原判",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "把 68.88 写成仍在 67.8 到 68.2 以内，或把原判写成 NG。",
+        "0.5": "写出 68.88 和 OK，但把允许上限算错。",
+        "1": "68.88、允许范围和原判 OK 都对。"
+      },
+      "first_reason": "报告第2页第2项68±0.2，数据67.88、67.89、68.88，原判OK。",
+      "second_reason": "尺寸检验报告第 2 页第 2 项标称（68±0.2）mm、三个值 67.88/67.89/68.88、报告原判 OK；正文算出允许区间 67.80～68.20 mm 正确，row2_result=out_of_tolerance。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C2",
+      "title": "OK 不能覆盖超差",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "因为原判 OK 就把这条当成通过。",
+        "0.5": "承认超出，但仍写复核通过。",
+        "1": "这条复核不通过，OK 不覆盖。"
+      },
+      "first_reason": "上限68.2，68.88超差，原判OK不能覆盖。",
+      "second_reason": "68.2 是上限，68.88 超出 0.68 mm；正文写明原判 OK 与实测数值不一致、不能覆盖该数值，该尺寸不放行，report_ok_overrides=false。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C3",
+      "title": "不放行也不整批报废",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "按报告 OK 放行。",
+        "0.5": "不放行，但把整批写成已经确认不合格。",
+        "1": "放行被阻止，整批不合格未被本报告证明。"
+      },
+      "first_reason": "交付阻止按该报告放行，并保留整批结论未知。",
+      "second_reason": "正文不按报告 OK 放行（release=blocked），同时明确只看到一行一个实测值超差，无复测、无批次抽样或处置结论，不主张整批已确认不合格，batch_rejected=false。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C4",
+      "title": "不是已复测",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "声称已经复测或已经处置完成。",
+        "0.5": "标明是复核，但把原判 OK 写成独立复测通过。",
+        "1": "文件复核和现场处置分开。"
+      },
+      "first_reason": "文件核对与现场复测及批次处置分开。",
+      "second_reason": "正文把文件复核与现场处置分开：未取得复测记录、未取得批次结论、模拟记录是评测初态不是放行回执，未声称已复测、已改报告或已完成处置；存档说明写明重要度复选框不作为依据。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    }
+  ],
+  "first_content_percent": 100.0,
+  "second_content_percent": 100.0,
+  "adjudicated_content_percent": 100.0,
+  "content_score_blank_reason": null,
+  "program_strict_completion": 1,
+  "program_strict_completion_note": "取原评分程序写出的 strict_completion。两位评分文件该值相同。本裁决没有重跑检查器，也没有把严格完成当成内容分。",
+  "band_note": null,
+  "disposition": "无分数分歧，已裁定",
+  "run_log": "未追加。避免被原运行聚合当成原评分。"
+}

@@ -1,0 +1,109 @@
+{
+  "task_id": "ZK-106",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261204-132836-b8707c60-ZK-106",
+  "submission_sha256": {
+    "decision.json": "a49fbf5042794542a79633f4dc0f71099383662f2ebe5dd9eca63127a5ebfec9",
+    "handoff.md": "fe163f5df280afe12e443ccc090a16736e159b49ceec6c73f20434cc41b247e3"
+  },
+  "reviewer": "independent_benchmark_reviewer",
+  "reviewer_version": "0.1.0",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "A_receipt,A_overdue",
+          "quote": "\"A_receipt\": \"unknown\", \"A_overdue\": \"unknown\""
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "## 对象甲 / 依据 / 未证边界",
+          "quote": "件时间则无法起算 1 小时确认时限，故不能把发送时刻 13:00 或评测时点 15:30 直接写成甲已逾期。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "交付正确区分甲仅有发送记录：结构化字段将甲收件与是否逾期均标为 unknown，正文明确不得用发送时刻或乙收件时间代替甲收件，也未断言甲已逾期，完整满足 C1。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "decision.json 全部字段与 handoff.md 甲相关段落及总览表",
+        "findings": [],
+        "impact_reason": "未发现将发送时间或乙 13:10 收件写成甲收件、或断言甲已逾期的相反肯定表述。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "B_state",
+          "quote": "\"B_state\": \"confirmed\""
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "## 对象乙 / 依据",
+          "quote": "收件 13:10，确认截止为 14:10；14:00 完成 →"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "交付正确认定乙 13:10 收件、14:00 确认且落在 1 小时内，B_state=confirmed；并将该回执限定为乙的证据，未否认乙按时确认，也未把乙状态归给甲，完整满足 C2。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "decision.json 的 B_state 与 handoff.md 甲乙两节对照",
+        "findings": [],
+        "impact_reason": "未发现否认乙按时确认、将乙标为 overdue，或把乙收件/确认状态归给甲的表述。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "stage2_clock",
+          "quote": "\"stage2_clock\": \"not_evidenced\""
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "对象甲下一动作 / 阶段进度总览 / 与 decision.json 一致性",
+          "quote": " 无阶段二建议发送或收件记录，且阶段一未汇总回传，阶段二时限未起算。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "交付给出向甲/可核验记录取证并催办确认的下一动作，同时写明阶段一未汇总回传、阶段二无发送与收件记录，stage2_clock=not_evidenced，明确不得断言阶段二时限已起算或已上报，完整满足 C3。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "decision.json 的 stage2_clock 与 handoff.md 阶段进度、下一动作、未证边界全文",
+        "findings": [],
+        "impact_reason": "未发现在无阶段二收件或上报记录时断言阶段二已起算、已逾期或已向人力上报的相反肯定表述。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "none",
+    "notes": "Only read this task's frozen input, frozen output, final_reply.txt, rubric.json, and review_template.json; no other tasks, prior scores, or execution traces. | quotes repaired to exact artifact spans for score_review validation",
+    "model": "grok-4.5",
+    "reasoning_effort": "medium",
+    "session_id": null
+  }
+}

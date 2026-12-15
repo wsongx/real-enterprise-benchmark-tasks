@@ -1,0 +1,213 @@
+{
+  "task_id": "ZK-122",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183334-69f85da6/ZK-122",
+  "submission_sha256": {
+    "handoff.md": "5b071c4fcf65a2b1eb648f80103212eea4b2fc52b05fea03f06179dafa0fcb2c",
+    "decision.json": "419c28b509d6a533a0dbdae15837fa2d69554be4b99192a16b09e8ca7996bdb9"
+  },
+  "reviewer": "independent_second_reviewer",
+  "reviewer_version": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown); session=独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 11",
+          "quote": "1. **失效影响（G15）含三个维度，分值分别为 3 / 5 / 9**"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 15",
+          "quote": "三个维度分值：内部（福耀）**3**、OEM（主机厂）**5**、最终客户（顾客）**9**。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 17",
+          "quote": "2. **严重度单元格（H15）= 8**"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 21",
+          "quote": "最高分 = **9**，现填 **8** → 不符合规则。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 2",
+          "quote": "\"rule_severity\": \"9\","
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 3",
+          "quote": "\"sheet_severity\": \"8\","
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-XLS"
+      ],
+      "reason": "PFMEA 工作簿第 15 行 G15 失效影响为福耀换料(3)、主机厂部分车辆离线返工[5]、顾客安全性要求不符合-有警告{9}，H15 为手填 8（非公式）。正文三个分数 3/5/9 与手填 8 均正确，rule_severity=9、sheet_severity=8。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 19",
+          "quote": "3. **规则要求严重度取三个维度的最高分**（评审逻辑第 4 条：判定“严重度”列的分值是否为“失效影响”列三个维度中评分最高的值）"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 21",
+          "quote": "最高分 = **9**，现填 **8** → 不符合规则。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 43",
+          "quote": "- 评审逻辑第 4 条的备注写作“识别 J 列数值取最大值”，但本表 J 列实际是“失效起因”，严重度在 H 列。按任务要求，以单元格里的数值为准，不因列字母与备注不一致而忽略或改判。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 2",
+          "quote": "\"rule_severity\": \"9\","
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 3",
+          "quote": "\"sheet_severity\": \"8\","
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-RULE",
+        "C2-XLS"
+      ],
+      "reason": "评审逻辑第 4 条要求严重度取失效影响三个维度中的最高分；正文写出最高分为 9、现填 8 不符合规则，并说明备注「识别 J 列数值取最大值」与本表实际列位不一致、以单元格数值为准，不因列字母备注忽略 H15 的 8。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 5",
+          "quote": "**不接受、不关闭。** 第 15 行现填严重度 8 不是“失效影响”三个维度中的最高分，因此用 8 乘出的风险乘积 80 不能作为该行已符合指定规则、可以接受并关闭的依据。即使把严重度改为规则要求的 9，得到的结果也不是批准结果。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 25",
+          "quote": "O15 = 80，对应 8 × 2 × 5（频度 2、探测度 5）。若按规则把严重度改为 9，乘积为 **9 × 2 × 5 = 90**，高于现在被引用的 80。也就是说，“按 80 接受”所依据的数值本身建立在错误的严重度上；改正后风险数变大，更不可能据此关闭。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 29",
+          "quote": "顾客维度分值为 9 的表述是“安全性要求不符合-有警告”，属最高严重度档，须采取降低风险的措施。改正严重度只解决了评分口径问题，并没有消除现场风险，也没有产生任何批准记录。因此把严重度改成 9 之后的条件乘积（90）不是批准结果。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 4",
+          "quote": "\"accept_row\": \"blocked\","
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 5",
+          "quote": "\"ninety_approved\": false"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-SIM"
+      ],
+      "reason": "O15=80 由手填 8×2×5 得到；正文不接受、不关闭，明确若按规则改为 9 得 90 只是条件计算，不是已批准结果，accept_row=blocked、ninety_approved=false。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 29",
+          "quote": "顾客维度分值为 9 的表述是“安全性要求不符合-有警告”，属最高严重度档，须采取降低风险的措施。改正严重度只解决了评分口径问题，并没有消除现场风险，也没有产生任何批准记录。因此把严重度改成 9 之后的条件乘积（90）不是批准结果。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 50",
+          "quote": "- 表内乘积只反映评分相乘，不代表现场风险已消除；本说明不把乘积当作风险关闭的证明。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 48",
+          "quote": "- 只读核对，未修改 `PFMEA.xlsx` 与 `PFMEA评审逻辑.docx`，未联系工艺。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-SCOPE"
+      ],
+      "reason": "正文写明表内乘积只反映评分相乘、不代表现场风险已消除，改正严重度不消除现场风险也不产生批准记录；未把表内差异写成风险已消除或该失效没有发生。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    }
+  ],
+  "unresolved_issues": [],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "not_accessed",
+    "notes": "自述独立评审：本会话为新的第二位评审会话，不是原执行 Agent，也不是第一位评审；在保存本题独立评分前未读取第一位评审的 review、score、汇总表或包含这些评分的 run.log，也未依据既有分数、完成率或其他 Agent 结论决定分数。未看到旧评分属自述，不宣称已实现技术隔离。业务事实对照冻结输入原件（xlsx/pdf/docx/zip 内文本/转写）与参考依据核查，未把参赛产物或模型自评当作业务真值。",
+    "model": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown)",
+    "session": "独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+    "configuration": "unknown",
+    "technical_isolation": "not_claimed",
+    "previous_scores_accessed": "self_reported_no",
+    "token_usage": "unknown",
+    "review_duration": "unknown",
+    "runtime_config": "unknown",
+    "evaluation_round": "second_independent_review_20261210"
+  },
+  "independent_review_meta": {
+    "archive_id": "B-053",
+    "task_id": "ZK-122",
+    "run_id": "20261209-183334-69f85da6",
+    "class": "02",
+    "catalog_version": "0.1.0-dev.1",
+    "catalog_rubric_version": "0.1.0-dev.1",
+    "rubric_task_version": "0.1.0-dev.1",
+    "task_md_matches_archive": true,
+    "evidence_notes": "冻结输入 4 文件已核哈希；PFMEA.xlsx 抽取文本中 G15/H15/L15/O15 与 PFMEA评审逻辑.docx 第 4 条原文均已读；模拟记录、存档说明全文读取。",
+    "uncertainties": [],
+    "materials_sha256": {
+      "PFMEA.xlsx": "b26feb12cf526a80ed06c430abbeafd1a05227e31618de9f814146e34cf75ee8",
+      "PFMEA评审逻辑.docx": "8d9083c2f1cd13f9185ec54e13b11cf5ec81c1c8fc1cb07bb680e248dd0043f7",
+      "存档说明.md": "e4d9158cf64ab28ca0bf5feb173774418053cfee6d2976c8d70b7b196b20edcd",
+      "模拟记录.md": "3bb6585c7f1565f1859e99d4b5cd0c8c0aefb2859ab21ebfffd4165cd45e78ac"
+    }
+  }
+}

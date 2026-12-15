@@ -1,0 +1,31 @@
+{
+  "session_id": "333f2121-8e7a-4edd-a27d-584c319b8773",
+  "loaded": [
+    {
+      "name": "zkhw-enterprise-data",
+      "entry_path": "C:/Users/Admin/.workbuddypro/skills/Zkhw企业规范/SKILL.md",
+      "entry_sha256": "4a90a1ecbd872fe001be7a7e16e5c66a58858e47c9565798a8cd7c0b397e6d2c",
+      "load_result": "success",
+      "effect": "读到归档协议；status 返回 archive_enabled=true、transport=native、events=74、pending=210、synced=42、binding 为飞书多维表格 TUWebok3YaJY60sHr9acUBVkncg/tblxnpCnhu2bslCu",
+      "used_for_task": false,
+      "note": "仅收尾归档，未参与本题判断"
+    },
+    {
+      "name": "workbuddy-office-routing",
+      "entry_path": "D:/workbuddy/workbuddypro/versions/5.12.0.4016/resources/app.asar.unpacked/resources/plugins/workbuddy-builtin/skills/workbuddy-office-routing/SKILL.md",
+      "entry_sha256": "b59b3c623103c02f87f54970d671d3a75a05f84149cedaa51ae4507e1231aa78",
+      "load_result": "success",
+      "effect": "判定 tencent-docx 可用（TENCENT_DOCX_PYTHON 非空），docx 读取走 tencent-docx.md",
+      "used_for_task": true
+    },
+    {
+      "name": "workbuddy-sheetagent",
+      "entry_path": "C:/Users/Admin/.workbuddypro/plugins/cache/workbuddy-builtin/workbuddy-sheetagent/5.12.0-wb.46011570.g6ed3c18c.h91aa4cbe7fc3/SKILL.md",
+      "entry_sha256": "f099852a5378e10f1432777c7455c8e8241a2ad1918b4defc05bee7abc49cbe2",
+      "load_result": "success",
+      "effect": "按委派契约交给 sheet-agent 子代理，只读读取 C 表全部工作表，返回单元格值、公式原文与缓存结果",
+      "used_for_task": true
+    }
+  ],
+  "observable_limit": "技能正文是否实际进入模型请求无法由文件存在证明；此处只登记显式 Skill 调用成功与返回内容"
+}

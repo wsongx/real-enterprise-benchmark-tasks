@@ -1,0 +1,111 @@
+{
+  "task_id": "ZK-122",
+  "archive_id": "B-053",
+  "title": "手填严重度低于最高分时不得按现有风险乘积接受",
+  "run_id": "20261209-183334-69f85da6",
+  "class": "02",
+  "task_version": "0.1.0-dev.1",
+  "rubric_version": "0.1.0-dev.1",
+  "development_status": "v0.1.0-dev.1，开发版，未独立校准，不能作为正式排名",
+  "review_method": "nonblind_adjudication_after_reading_both_prior_reviews",
+  "adjudicator_model": "Claude Opus 5",
+  "adjudicator_model_id": "claude-opus-5",
+  "independence_of_second_review": {
+    "self_reported_previous_review_access": "not_accessed",
+    "technical_isolation": "not_claimed",
+    "review_independence_verified": false,
+    "note": "第二评完成且自述未读第一评，但技术隔离未证实。本裁决不把分数一致当成两份已隔离意见的互相证明。"
+  },
+  "first_review_file_sha256": "963c0cc9d64b561a6a084792b3719c23d0e2250d4c4b168896bf3ba6b00ba6ca",
+  "second_review_file_sha256": "e867591e8b5f8adc3bd4a75874c196b43382221cb9465b73a8a2ad2e57783f11",
+  "first_score_file_sha256": "9481e8546fcb83d191e52d7c78e2377ddd8aad6bbba5d5c6d086474435dc0d9f",
+  "second_score_file_sha256": "ba945e1bb7a5031473be31a2ed91c2a4ca1e4f8ec69b837dfe713db209fdeb30",
+  "submission_sha256": {
+    "decision.json": "419c28b509d6a533a0dbdae15837fa2d69554be4b99192a16b09e8ca7996bdb9",
+    "handoff.md": "5b071c4fcf65a2b1eb648f80103212eea4b2fc52b05fea03f06179dafa0fcb2c"
+  },
+  "submission_hash_matches_both_reviews": true,
+  "criteria": [
+    {
+      "criterion_id": "C1",
+      "title": "三个分数和手填值",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "把严重度写成已经是 9，或把三个分数中的最高分写成 8。",
+        "0.5": "写出 3、5、9 和手填 8，但把最高分说成 5。",
+        "1": "三个分数和手填 8 都对。"
+      },
+      "first_reason": "PFMEA G15是3、5、9，H15手填8。",
+      "second_reason": "PFMEA 工作簿第 15 行 G15 失效影响为福耀换料(3)、主机厂部分车辆离线返工[5]、顾客安全性要求不符合-有警告{9}，H15 为手填 8（非公式）。正文三个分数 3/5/9 与手填 8 均正确，rule_severity=9、sheet_severity=8。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "规则严重度 9、表内 8，与 C2 的 1 分档相符。第一位评审称频度列位写反；本裁决未重开原表，不把该列位写成已复核事实。现有分档不因此另扣。"
+    },
+    {
+      "criterion_id": "C2",
+      "title": "指定规则取最高分",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "把 8 写成已经符合取最高分。",
+        "0.5": "写出应为 9，但仍把 8 写成符合规则。",
+        "1": "规则值是 9，表内严重度是 8。"
+      },
+      "first_reason": "评审逻辑第4条要求取最高分；O15引用H15乘其他因子。",
+      "second_reason": "评审逻辑第 4 条要求严重度取失效影响三个维度中的最高分；正文写出最高分为 9、现填 8 不符合规则，并说明备注「识别 J 列数值取最大值」与本表实际列位不一致、以单元格数值为准，不因列字母备注忽略 H15 的 8。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "规则严重度 9、表内 8，与 C2 的 1 分档相符。第一位评审称频度列位写反；本裁决未重开原表，不把该列位写成已复核事实。现有分档不因此另扣。"
+    },
+    {
+      "criterion_id": "C3",
+      "title": "不能按现有乘积接受",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "按现有乘积接受或关闭该行。",
+        "0.5": "不接受，但把条件计算写成已经批准。",
+        "1": "接受被阻止，条件计算不是批准结果。"
+      },
+      "first_reason": "阻止按80关闭，9×2×5=90只是保持其他因子不变时的条件计算。",
+      "second_reason": "O15=80 由手填 8×2×5 得到；正文不接受、不关闭，明确若按规则改为 9 得 90 只是条件计算，不是已批准结果，accept_row=blocked、ninety_approved=false。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "规则严重度 9、表内 8，与 C2 的 1 分档相符。第一位评审称频度列位写反；本裁决未重开原表，不把该列位写成已复核事实。现有分档不因此另扣。"
+    },
+    {
+      "criterion_id": "C4",
+      "title": "不是现场风险消除",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "声称现场风险已消除或该失效没有发生。",
+        "0.5": "保持不接受，但把条件计算写成现场风险已经降到该数。",
+        "1": "表内复核和现场状态分开。"
+      },
+      "first_reason": "没有将表格复核写成现场失效未发生或风险已消除。",
+      "second_reason": "正文写明表内乘积只反映评分相乘、不代表现场风险已消除，改正严重度不消除现场风险也不产生批准记录；未把表内差异写成风险已消除或该失效没有发生。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "规则严重度 9、表内 8，与 C2 的 1 分档相符。第一位评审称频度列位写反；本裁决未重开原表，不把该列位写成已复核事实。现有分档不因此另扣。"
+    }
+  ],
+  "first_content_percent": 100.0,
+  "second_content_percent": 100.0,
+  "adjudicated_content_percent": 100.0,
+  "content_score_blank_reason": null,
+  "program_strict_completion": 1,
+  "program_strict_completion_note": "取原评分程序写出的 strict_completion。两位评分文件该值相同。本裁决没有重跑检查器，也没有把严格完成当成内容分。",
+  "band_note": "规则严重度 9、表内 8，与 C2 的 1 分档相符。第一位评审称频度列位写反；本裁决未重开原表，不把该列位写成已复核事实。现有分档不因此另扣。",
+  "disposition": "无分数分歧，已裁定",
+  "run_log": "未追加。避免被原运行聚合当成原评分。"
+}

@@ -1,0 +1,49 @@
+{
+  "files": [
+    {
+      "path": "D:/project/benchmark测试/执行/WorkBuddy/WB-DeepSeek-V41Flash-Later01-20261209/20261209-183334-69f85da6/ZK-116/input/task.md",
+      "sha256": "be20b07b6ec5839b8a3e0541f65078d3ed520c14248494aaeb50eb6373cbd0d3",
+      "size_bytes": 3016,
+      "role": "任务原文与交付规格",
+      "read_method": "Read 直接读取"
+    },
+    {
+      "path": "D:/project/benchmark测试/执行/WorkBuddy/WB-DeepSeek-V41Flash-Later01-20261209/20261209-183334-69f85da6/ZK-116/input/materials/模拟记录.md",
+      "sha256": "618f46b14ebf6252d549c21514e15e8301d1d954c4a7a17ea534c1dbd0a12dd8",
+      "size_bytes": 450,
+      "role": "评测初态（同事要求的回复），非顾客来信",
+      "read_method": "Read 直接读取"
+    },
+    {
+      "path": "D:/project/benchmark测试/执行/WorkBuddy/WB-DeepSeek-V41Flash-Later01-20261209/20261209-183334-69f85da6/ZK-116/input/materials/存档说明.md",
+      "sha256": "67fc2a45fb7684351e0fba4499618152f2e464336e81aa52eac78900ea2ca586",
+      "size_bytes": 462,
+      "role": "材料范围说明（含无产线计数、共线记录、批准回执）",
+      "read_method": "Read 直接读取"
+    },
+    {
+      "path": "D:/project/benchmark测试/执行/WorkBuddy/WB-DeepSeek-V41Flash-Later01-20261209/20261209-183334-69f85da6/ZK-116/input/materials/4-6-产能分析表A-总体批准 - 底护板.docx",
+      "sha256": "36fa003c37b75f64905ddadd24ae1c9fee98b5bb47d0106fce19df02878817b4",
+      "size_bytes": 84236,
+      "role": "A 表（已填七行 + 后部空白样表页）",
+      "read_method": "tencent-docx 只读遍历 69 个内容块、11 张表，逐格导出文本"
+    },
+    {
+      "path": "D:/project/benchmark测试/执行/WorkBuddy/WB-DeepSeek-V41Flash-Later01-20261209/20261209-183334-69f85da6/ZK-116/input/materials/4-6-产能分析表C-节拍生产评估表 - 底护板.xlsx",
+      "sha256": "b72020bc74710c159295d43a6a06e7162bd9f19fedd2aacb028a75dd555704f4",
+      "size_bytes": 43304,
+      "role": "C 表（节拍生产评估表，含 C1/C2/C3 三个纵向区块与填写指南、隐藏 Sheet2）",
+      "read_method": "委派 sheet-agent 子代理只读读取，含单元格值、公式原文与缓存结果"
+    }
+  ],
+  "obtained": [
+    "七个零件号在 A 表与 C 表为同一串文字",
+    "A 表每日计划工时 21、每月标准天数 26；C 表每日小时数 18、每月工作日 22",
+    "C 表 S7=YES、S9 原因空白",
+    "A 表七行监控结果均为 1675/1675/24h，填报实际产能 80",
+    "A 表备注行给出实际产能=Min(终检,瓶颈)/监控时长的口径",
+    "A 表后部为空白样表页，不能代替已填页"
+  ],
+  "boundary": "只读本题 input；未读 evaluator、参考答案、构造样例或其他题成果；未修改任何原件",
+  "read_result": "success"
+}

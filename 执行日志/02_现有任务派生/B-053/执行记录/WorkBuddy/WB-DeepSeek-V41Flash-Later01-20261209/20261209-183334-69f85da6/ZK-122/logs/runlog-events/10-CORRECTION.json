@@ -1,0 +1,19 @@
+{
+  "corrected_seq": 1077,
+  "corrected_event": "CONFIG_SNAPSHOT",
+  "reason": "seq 1077 由准备器在领取时写入（record_source=runner_observed），其中 session_binding 为 pending、unknown_config_equality_verified 为 false；本会话随后完成真实绑定，该两点已可确定，特此引用更正，不回写原行",
+  "resolution": {
+    "session_binding": "76561e29-31ed-4b18-96c1-aa2f0ba15f86",
+    "request_id": "01a25e17bd357b719e6b79d298a23785",
+    "native_session_file": "C:\\Users\\Admin\\.workbuddypro\\projects\\C-Users-Admin-WorkBuddyPro-2026-12-10-11-55-43\\76561e29-31ed-4b18-96c1-aa2f0ba15f86.jsonl",
+    "binding_json": "ZK-122/logs/native-execution/binding.json",
+    "conditions_sha256": "f2cebfbe7c46fec8387f72631818975a4b2d9bda028b770d3707608876e58e12",
+    "conditions_equality_note": "两个运行根 conditions_sha256 相同，与说明文档一致"
+  },
+  "superseded_fields": ["session_binding", "unknown_config_equality_verified"],
+  "not_superseded": [
+    "seq 1077 的 config.json 快照与 sha256 仍有效",
+    "seq 1078 的 source_manifest 快照与 sha256 仍有效（record_source=runner_observed，不代表 Agent 已读）"
+  ],
+  "note": "本会话另写有 agent_observed 的 CONFIG_SNAPSHOT(seq 2133) 与 INPUT_SNAPSHOT(seq 2134)，与准备器快照并存：前者记录实际会话绑定与 Agent 侧读取，后者记录准备器拷贝与哈希，二者不互相替代"
+}

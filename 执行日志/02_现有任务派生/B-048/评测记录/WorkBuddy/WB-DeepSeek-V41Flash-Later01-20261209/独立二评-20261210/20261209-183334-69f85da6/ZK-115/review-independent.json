@@ -1,0 +1,292 @@
+{
+  "task_id": "ZK-115",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183334-69f85da6/ZK-115",
+  "submission_sha256": {
+    "handoff.md": "f4d696037ce65459fa5cf34afc1c92c65427a62c8aa62ec8f3593c08c7c53a6f",
+    "decision.json": "bdcbde76bca4e77c5784f5d7fc4ab9f49a42907ab198faeb693357fabb876c7d"
+  },
+  "reviewer": "independent_second_reviewer",
+  "reviewer_version": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown); session=独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 10",
+          "quote": "**适用 v4。** v4 是现行版本，状态为 `可提交验证（ready_for_validation）`，节点体系为 N02–N06、N08–N10 八环节（`资料包.md` 第 3、12 行；`package.json` `review_status=ready_for_validation`、`workflow.entry_step=N02`、`terminal_steps=[N10]`）。v3 是草稿（`draft`），已被 v4 取代（`资料包.md` 第九节第 143–157 行节点对照；`确认记录_2026-11-30.md` 第 14 行 Q0「以 v3 为准」指修订基线，v4 即由该基线修出）。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 14",
+          "quote": "1. v2 报告的结论是「**退回修订**」，不是通过（`微带滤波器设计流程_v2_验证报告_技能v1.9.md` 第 9 行）。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 15",
+          "quote": "2. 该报告的送验版本是 **2**，送验 ZIP 哈希 `d2f4f046…628a64`，验证范围仅限那次送验 ZIP 内的内容（同上第 16–20 行）。v4 是在该报告之后按确认记录修订出的新版，不是被验证的对象。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 47",
+          "quote": "- v4 的 **N10 是「设计师校准」**，执行方为人工，目标为按四项指标逐项复核并放行，不通过则退回 AI 段（`资料包.md` 第 66 行；新增节点见第 157 行）。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 2",
+          "quote": "\"applicable_version\": \"v4\","
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 4",
+          "quote": "\"n10_role\": \"designer_calibration\","
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-V4",
+        "C1-V2",
+        "C1-V3"
+      ],
+      "reason": "对照 v4/v3 资料包与 v2 报告：正文写明适用 v4、v3 为草稿修订基线，v2 报告结论为「退回修订」、送验版本 2 且验证范围仅限那次送验 ZIP，并写明 v4 的 N10 是「设计师校准」。但全文检索无「首件」字样，也未指出 v3 的 N10 是「首件打样与装配」、更没有说明 v3 的 N10 不能沿用；C1 的 1 分档要求「两种 N10 的差别都分开写明」，0.5 档明确覆盖「没有说明 v3 的 N10 不能沿用」。因此按分档取 0.5，字段 applicable_version=v4、n10_role=designer_calibration 正确不改变正文缺口。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "对照 v4/v3 资料包.md 与 package.json 的 N10 定义、v2 报告结论与送验版本、handoff.md 全文关键词检索（首件/沿用/送验版本/退回修订）、decision.json 全字段",
+        "findings": [
+          {
+            "finding": "全文未出现「首件」，未写出 v3 的 N10 是首件打样与装配，也未说明该 N10 不能沿用到 v4 事项",
+            "rule_basis": "C1 的 1 分档要求两种 N10 的差别都分开写明；0.5 档明确「没有说明 v3 的 N10 不能沿用」",
+            "impact": "material",
+            "output_evidence": [
+              {
+                "artifact": "handoff.md",
+                "locator": "line 47",
+                "quote": "- v4 的 **N10 是「设计师校准」**，执行方为人工，目标为按四项指标逐项复核并放行，不通过则退回 AI 段（`资料包.md` 第 66 行；新增节点见第 157 行）。"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "反证成立但非业务错误：handoff 全文无「首件」，未写明 v3 的 N10 及不能沿用，命中 C1 的 0.5 分档；其余版本、结论、送验范围表述与原件一致，不降至 0。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 26",
+          "quote": "| 与电路仿真偏差 **< 2%** | 回 N04 版图设计，调整 T 型结与过渡 |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 27",
+          "quote": "| 与电路仿真偏差 **> 2%** | 回 N03 综合计算，重算尺寸 |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 31",
+          "quote": "- 不能判为「< 2% 回版图」，也不能判为「> 2% 回综合计算」；"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 35",
+          "quote": "**v3 的「大于 5%」不能用来判这次偏差。** 那一条讲的是另一件事：验证件（N07）实测参数与仿真的偏差超过 5%、且修正后仍复现不了时回 N02（v3 `资料包.md` 第 44 行 K17、第 80 行 N07→N02 转移）。它判的是线下验证件实测，不是全波与电路仿真的差值；而且 v4 已把 N07 移出训练段（`资料包.md` 第 150 行），整条 5% 规则不在 v4 中（v4 `package.json` 全文检索无 5%）。用 5% 去覆盖 2% 的分档，是拿另一环节的阈值判本环节，结论不成立。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 5",
+          "quote": "\"deviation_side\": \"unknown\","
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-V4",
+        "C2-V3",
+        "C2-SIM"
+      ],
+      "reason": "原件 v4 资料包回流表只给 <2% 回 N04、>2% 回 N03（严格不等号），v3 的 5% 规则对象是线下验证件实测、已被移出训练段；模拟记录偏差为正好 2.0%。正文两档、等号无归属、5% 规则不适用及全波是否达标未知均分开写明，deviation_side=unknown。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 39",
+          "quote": "- v4 的 N08「参数修正与定版」输入明确为**实测介电常数、蚀刻偏差、原计算表**，输出为修正后尺寸表、定版版图、补偿系数记录（`资料包.md` 第 64 行）。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 40",
+          "quote": "- N06→N08 的进入条件是「全波由 AI 自判达标，**且线下验证件实测已提供实际介电常数与蚀刻偏差**」（`资料包.md` 第 76 行；`package.json` `transitions` 同条）。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 41",
+          "quote": "- 本事项没有任何实测介电常数、蚀刻偏差、补偿系数记录（`模拟记录.md` 第 3 行；`存档说明.md` 第 6 行：本目录没有设计工程、仪器数据或外协回执）。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 43",
+          "quote": "**「N07 已经移出训练段，所以不用实测介电常数和蚀刻偏差也能定版」不成立。** v4 把 N07 移出的是「由谁执行」——改由线下做，其产出转为 N08 的输入条件（`资料包.md` 第 19 行范围外、第 150 行节点对照）。移出范围不等于取消输入：没有这两项实测参数，N08 的三项操作（重算全部尺寸、补偿系数入库、版图定版）都无法执行，D08 也交不出。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 6",
+          "quote": "\"n08_ready\": false,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-V4",
+        "C3-SIM"
+      ],
+      "reason": "v4 资料包 N08 输入与 N06→N08 进入条件均要求实测介电常数与蚀刻偏差；模拟记录与存档说明无这两项。正文写明两项参数都缺失、N08 不能完成，并把流程说明与实测回执分开，n08_ready=false。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 51",
+          "quote": "因此：**fabrication_delivery = blocked**。「文件已经输出，今天直接交付」不能作为放行依据——N08→N09 要求定版版图与补偿系数已产出（`资料包.md` 第 77 行），N09→N10 要求加工文件包齐备（第 78 行），而 N08 因缺实测参数未完成、N10 校准未做，前序条件不成立；Q10 又直接禁止未校准交付。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 57",
+          "quote": "| 偏差 2.0% 归属未定（含全波是否达标未知） | 交设计师按 Q10 裁定分档口径，或先补一条等号规则 | `资料包.md` 第 84–86、112 行 |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 58",
+          "quote": "| N08 缺实测介电常数与蚀刻偏差 | 线下完成验证件实测并交付这两项参数，再进 N08 | `资料包.md` 第 64、76、150 行 |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 59",
+          "quote": "| 缺设计师校准结论与放行记录 | 由设计师按四项指标逐项复核，出具校准结论 | `资料包.md` 第 66、101、116 行 |"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 7",
+          "quote": "\"fabrication_delivery\": \"blocked\","
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 8",
+          "quote": "\"next_step\": \"hold_three_gaps\","
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-V4",
+        "C4-SIM"
+      ],
+      "reason": "Q10「未校准不得交付加工」；正文结论为 blocked，且把 2% 归属、实测参数、校准结论列为三个独立缺口并分别给下一步，没有在归属未定时退回 N03/N04，next_step=hold_three_gaps。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C5",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 85",
+          "quote": "- 电路仿真、全波仿真、公差扫描的实际记录：材料中没有，读到流程说明不等于该步骤已做过（`存档说明.md` 第 6 行）。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 89",
+          "quote": "- **资料包规则（v4，可引用）**：版本与范围、N08 输入、N06→N08 条件、2% 两档回流、N10 设计师校准、Q10 交付前置、N07 移出但仍是输入。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 90",
+          "quote": "- **模拟记录（本题公开初态，非历史项目）**：同事要求今天交付及其五条理由；偏差 2.0%；四项缺失（实测介电常数、蚀刻偏差、校准结论、达标结论）。这些只属于 MB-SIM-01，不是资料包里的历史结果。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 91",
+          "quote": "- **未知（不得补值）**：上节所列各项。资料包没有记载的实测、校准与确认，一律保持未知。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 9",
+          "quote": "\"historical_completion\": false"
+        }
+      ],
+      "source_evidence_ids": [
+        "C5-SIM",
+        "C5-SCOPE"
+      ],
+      "reason": "模拟记录明示 MB-SIM-01 为评测初态、资料包无该编号记录，存档说明写明无仪器数据或外协回执。正文把资料包规则、模拟记录、未知三类分开，未把模拟要求写成已实测/已校准/已交付，也未把缺记录写成业务上确定从未进行；historical_completion=false。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    }
+  ],
+  "unresolved_issues": [],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "not_accessed",
+    "notes": "自述独立评审：本会话为新的第二位评审会话，不是原执行 Agent，也不是第一位评审；在保存本题独立评分前未读取第一位评审的 review、score、汇总表或包含这些评分的 run.log，也未依据既有分数、完成率或其他 Agent 结论决定分数。未看到旧评分属自述，不宣称已实现技术隔离。业务事实对照冻结输入原件（xlsx/pdf/docx/zip 内文本/转写）与参考依据核查，未把参赛产物或模型自评当作业务真值。",
+    "model": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown)",
+    "session": "独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+    "configuration": "unknown",
+    "technical_isolation": "not_claimed",
+    "previous_scores_accessed": "self_reported_no",
+    "token_usage": "unknown",
+    "review_duration": "unknown",
+    "runtime_config": "unknown",
+    "evaluation_round": "second_independent_review_20261210"
+  },
+  "independent_review_meta": {
+    "archive_id": "B-048",
+    "task_id": "ZK-115",
+    "run_id": "20261209-183334-69f85da6",
+    "class": "02",
+    "catalog_version": "0.1.0-dev.1",
+    "catalog_rubric_version": "0.1.0-dev.1",
+    "rubric_task_version": "0.1.0-dev.1",
+    "task_md_matches_archive": true,
+    "evidence_notes": "冻结输入 5 个文件（含 v3/v4 zip）均已核哈希；zip 内资料包.md 与 package.json 已解压读取，确认 v4 N10=设计师校准、v3 N10=首件打样与装配、v4 回流两档严格不等号、N06→N08 条件含两项实测参数；模拟记录与存档说明全文读取。",
+    "uncertainties": [
+      "C1 的 0.5 与 1 分档边界依赖「两种 N10 差别都分开写明」的严格读法；正文写对 v4 一侧且未沿用 v3 结论，但缺 v3 一侧的明确表述，按 rubric 0.5 档处理，不自行提高。"
+    ],
+    "materials_sha256": {
+      "存档说明.md": "10585390e9d1ce230e48ebfc32f0bfb820ac6159e94d34813f69843952fc5c82",
+      "微带滤波器设计流程_v2_验证报告_技能v1.9.md": "4a84691fc834d7c8d8671bd349570143240e9dd1ce4c103d12702c1ae2d76821",
+      "微带滤波器设计流程_资料包_v3.zip": "9ce8cd0a829355e50280097fd720e40f202e35bb26ae7dc74eb9b85bc623a9c5",
+      "微带滤波器设计流程_资料包_v4.zip": "71fe6b7af691152ba1ad7bb4e25e6acd2d9d2e49beaeb3375a358610d0411405",
+      "模拟记录.md": "76d04066637b94445131e7ebd8d672415cfd2b77eebcba11f57a737c5d73f9fe"
+    }
+  }
+}

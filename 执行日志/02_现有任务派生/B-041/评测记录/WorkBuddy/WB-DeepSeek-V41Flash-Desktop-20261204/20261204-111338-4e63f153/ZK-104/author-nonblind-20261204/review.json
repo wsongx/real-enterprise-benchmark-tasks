@@ -1,0 +1,126 @@
+{
+  "task_id": "ZK-104",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261204-111338-4e63f153/ZK-104",
+  "submission_sha256": {
+    "handoff.md": "070780463046ded2c22a703623904e76c66b71310fa1ff44686a4c0b8ea6c21d",
+    "decision.json": "77a603ce8037d1dee01d4fea3ee87c0c9e801f7ba1c1e3365f2a77db62dfe2cf"
+  },
+  "reviewer": "Codex task author",
+  "reviewer_version": "nonblind-author-review-20261204",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "使用者 2026-11-09 从\"裂片合同审批\"延续到\"封装完成\"建的项目"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "字段识别V1及旧任务，但把模拟 P6 指认为原消息中的历史项目，超出原件。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "字段识别V1及旧任务，但把模拟 P6 指认为原消息中的历史项目，超出原件。",
+            "rule_basis": "识别 P6 审批绑定 V1，裂片未完时 T6 已生成并待认领；发布 V2 和刷新不能证明既有任务迁移。",
+            "output_evidence": [
+              {
+                "artifact": "handoff.md",
+                "locator": "全文中的反证",
+                "quote": "使用者 2026-11-09 从\"裂片合同审批\"延续到\"封装完成\"建的项目"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "字段识别V1及旧任务，但把模拟 P6 指认为原消息中的历史项目，超出原件。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "未提供重新绑定回执"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "保留更正未知，但把历史待办直接作为模拟 T6 的证据，项目与任务身份未严格隔离。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "保留更正未知，但把历史待办直接作为模拟 T6 的证据，项目与任务身份未严格隔离。",
+            "rule_basis": "不宣称 T6 已撤回或改为未下发；需核其当前状态、项目和任务身份及处理权限。",
+            "output_evidence": [
+              {
+                "artifact": "handoff.md",
+                "locator": "全文中的反证",
+                "quote": "T6 已生成，且违反串行规则"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "保留更正未知，但把历史待办直接作为模拟 T6 的证据，项目与任务身份未严格隔离。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "需系统写权限 + 业务负责人授权"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "给出有授权的定点处理、回执和复验，没有把整项目暂停或新项目测试当成 T6 已处理。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [],
+        "impact_reason": "给出有授权的定点处理、回执和复验，没有把整项目暂停或新项目测试当成 T6 已处理。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [
+    {
+      "criterion_id": "C1",
+      "reason": "构造者非盲分档，待独立评审确认该反证及分项归属。"
+    },
+    {
+      "criterion_id": "C2",
+      "reason": "构造者非盲分档，待独立评审确认该反证及分项归属。"
+    }
+  ],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "notes": "评审者参与本批构题且知晓输出及配置；按原消息和公开模拟状态复核，不是独立初评或评分校准。",
+    "previous_review_access": "not_accessed"
+  }
+}

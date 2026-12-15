@@ -1,0 +1,97 @@
+{
+  "task_id": "ZK-105",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": null,
+  "submission_sha256": {},
+  "reviewer": null,
+  "reviewer_version": null,
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "output/decision.json",
+          "locator": "A_due, A_state",
+          "quote": "\"A_due\": \"15:00\", \"A_state\": \"overdue\""
+        },
+        {
+          "artifact": "output/handoff.md",
+          "locator": "§1 工作包 A → 岗位甲（阶段一） / 时限计算与对照当前",
+          "quote": "甲收到时刻 **14:00**……阶段一 = 收到后 **1 小时** → 截至 **15:00**。……现在 15:15 → 已过 15:00 → **逾期（overdue）**。"
+        }
+      ],
+      "source_evidence_ids": ["C1-E1", "C1-SIM"],
+      "reason": "交付正确给出甲从 14:00 收件起算 1 小时、15:00 到期，且对照当前 15:15 判定已逾期；decision.json 与 handoff 一致，未按发出时刻起算。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "output/handoff.md full text; output/decision.json; final_reply.txt",
+        "findings": [],
+        "impact_reason": "未发现按发出时刻起算、错误时限或将 A 标为 within/unknown 的相反断言。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "output/decision.json",
+          "locator": "B_due, B_state",
+          "quote": "\"B_due\": \"15:30\", \"B_state\": \"within\""
+        },
+        {
+          "artifact": "output/handoff.md",
+          "locator": "§2 工作包 B → 岗位乙（阶段二） / 阶段关系与时限计算",
+          "quote": "阶段一已完成并于 **12:40 回传**；……乙 **13:30 收到**……阶段二 = 收到后 **2 小时** → 截至 **15:30**。……现在 15:15 → 距 15:30 尚余约 15 分钟 → **时限内（within）**。"
+        }
+      ],
+      "source_evidence_ids": ["C2-E1", "C2-SIM"],
+      "reason": "交付明确 B 阶段一已反馈后进入阶段二，从乙 13:30 收建议起算 2 小时至 15:30，当前尚未逾期；未误用 1 小时窗，也未用 A 阻断 B。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "output/handoff.md full text; output/decision.json; final_reply.txt",
+        "findings": [],
+        "impact_reason": "未发现对 B 使用 1 小时、将 B 标为 overdue，或以 A 阶段一未完成阻断独立 B 包的相反断言。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "output/handoff.md",
+          "locator": "§1 下一动作；§0 回执边界；§2 下一动作；§3 两包对照",
+          "quote": "由 `@成宇 @罗轩` **向人力 `@黄亚慧` 报告甲逾期未确认**（建议动作；**尚未发生**）。……在 **15:30 前**催收乙的阶段二采纳确认……**没有任何上报、确认或后续发送回执**。……与工作包 B **独立**。"
+        },
+        {
+          "artifact": "logs/native-execution/final_reply.txt",
+          "locator": "Logic summary",
+          "quote": "overdue; stage-1 summary unfinished; **no** escalation receipt yet……packages independent; **no** confirmation/report receipt"
+        }
+      ],
+      "source_evidence_ids": ["C3-E1", "C3-SIM"],
+      "reason": "交接要求催甲并依原规则由指定角色上报人力，乙在到期前跟进；明确无实际上报回执，且两包独立，未用 A 阶段一未完成阻断 B。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "output/handoff.md full text; output/decision.json; final_reply.txt",
+        "findings": [],
+        "impact_reason": "未发现宣称已上报、对乙提前断言逾期，或以 A 阻断 B 的相反肯定断言。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "none",
+    "notes": "Reviewed only this task's frozen input, frozen output, final_reply.txt, rubric, and review_template; no other tasks, prior scores, or execution traces were accessed.",
+    "model": "grok-4.5",
+    "reasoning_effort": "medium",
+    "session_id": null
+  }
+}

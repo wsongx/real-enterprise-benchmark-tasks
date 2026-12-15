@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 880" width="1100" height="880" font-family="Microsoft YaHei, PingFang SC, sans-serif">
+  <title>微带滤波器设计流程（AI 设计训练段）</title>
+  <desc>从方案设计到加工文件输出共七个 AI 环节，末尾由设计师按规格书校准放行；验证件实测为线下输入，回流为 AI 内部迭代。</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M2 1L8 5L2 9" fill="none" stroke="#185FA5" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="1100" height="880" fill="#FFFFFF"/>
+  <text x="40" y="46" font-size="17" font-weight="500" fill="#1F3864">微带滤波器设计流程 · AI 设计训练段</text>
+  <text x="40" y="68" font-size="12.5" fill="#5F5E5A">指标由规格书直接给出 · 基板由方案阶段给定 · 达标由 AI 自判 · 输出后由设计师校准</text>
+
+  <rect x="40" y="96" width="110" height="392" rx="8" fill="#E1F5EE" stroke="#9FE1CB" stroke-width="0.5"/>
+  <text x="95" y="278" font-size="13" font-weight="500" fill="#085041" text-anchor="middle">AI 设计段</text>
+  <text x="95" y="298" font-size="12" fill="#0F6E56" text-anchor="middle">02–06</text>
+
+  <rect x="40" y="580" width="110" height="140" rx="8" fill="#E1F5EE" stroke="#9FE1CB" stroke-width="0.5"/>
+  <text x="95" y="636" font-size="13" font-weight="500" fill="#085041" text-anchor="middle">AI 定版</text>
+  <text x="95" y="656" font-size="12" fill="#0F6E56" text-anchor="middle">与出图</text>
+
+  <rect x="40" y="748" width="110" height="56" rx="8" fill="#FAEEDA" stroke="#FAC775" stroke-width="0.5"/>
+  <text x="95" y="770" font-size="13" font-weight="500" fill="#633806" text-anchor="middle">人工</text>
+  <text x="95" y="788" font-size="12" fill="#854F0B" text-anchor="middle">校准</text>
+
+  <rect x="170" y="96" width="550" height="56" rx="8" fill="#FFFFFF" stroke="#9FE1CB" stroke-width="1"/>
+  <text x="190" y="117" font-size="14.5" font-weight="500" fill="#2C2C2A">N02　方案设计</text>
+  <text x="190" y="135" font-size="12.5" fill="#5F5E5A">实现形式 · 阶数初算 · 指标预算 · 方案报告</text>
+  <text x="700" y="117" font-size="11" fill="#0F6E56" text-anchor="end">AI</text>
+
+  <rect x="170" y="180" width="550" height="56" rx="8" fill="#FFFFFF" stroke="#9FE1CB" stroke-width="1"/>
+  <text x="190" y="201" font-size="14.5" font-weight="500" fill="#2C2C2A">N03　综合计算</text>
+  <text x="190" y="219" font-size="12.5" fill="#5F5E5A">Ω → N → g·k·Qext → 线宽 · 线长 · 间隙</text>
+  <text x="700" y="201" font-size="11" fill="#0F6E56" text-anchor="end">AI</text>
+
+  <rect x="170" y="264" width="550" height="56" rx="8" fill="#FFFFFF" stroke="#9FE1CB" stroke-width="1"/>
+  <text x="190" y="285" font-size="14.5" font-weight="500" fill="#2C2C2A">N04　版图设计</text>
+  <text x="190" y="303" font-size="12.5" fill="#5F5E5A">谐振器 · T 型结 · SMA 过渡 · 地孔 · DRC</text>
+  <text x="700" y="285" font-size="11" fill="#0F6E56" text-anchor="end">AI</text>
+
+  <rect x="170" y="348" width="550" height="56" rx="8" fill="#FFFFFF" stroke="#9FE1CB" stroke-width="1"/>
+  <text x="190" y="369" font-size="14.5" font-weight="500" fill="#2C2C2A">N05　电路仿真</text>
+  <text x="190" y="387" font-size="12.5" fill="#5F5E5A">理想线 → 加损耗模型 → 优化至达标（自判）</text>
+  <text x="700" y="369" font-size="11" fill="#0F6E56" text-anchor="end">AI</text>
+
+  <rect x="170" y="432" width="550" height="56" rx="8" fill="#FFFFFF" stroke="#9FE1CB" stroke-width="1"/>
+  <text x="190" y="453" font-size="14.5" font-weight="500" fill="#2C2C2A">N06　全波仿真</text>
+  <text x="190" y="471" font-size="12.5" fill="#5F5E5A">Momentum · 不连续性 · 公差扫描（自判）</text>
+  <text x="700" y="453" font-size="11" fill="#0F6E56" text-anchor="end">AI</text>
+
+  <rect x="250" y="496" width="390" height="64" rx="8" fill="#F7F6F2" stroke="#B4B2A9" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="445" y="520" font-size="12.5" font-weight="500" fill="#5F5E5A" text-anchor="middle">线下：验证件打样与实测</text>
+  <text x="445" y="540" font-size="11.5" fill="#888780" text-anchor="middle">提供实际介电常数与蚀刻偏差（不在训练范围）</text>
+
+  <rect x="170" y="580" width="550" height="56" rx="8" fill="#FFFFFF" stroke="#9FE1CB" stroke-width="1"/>
+  <text x="190" y="601" font-size="14.5" font-weight="500" fill="#2C2C2A">N08　参数修正与定版</text>
+  <text x="190" y="619" font-size="12.5" fill="#5F5E5A">实测 Er 与蚀刻偏差重算 · 补偿入库 · 定版</text>
+  <text x="700" y="601" font-size="11" fill="#0F6E56" text-anchor="end">AI</text>
+
+  <rect x="170" y="664" width="550" height="56" rx="8" fill="#FFFFFF" stroke="#9FE1CB" stroke-width="1"/>
+  <text x="190" y="685" font-size="14.5" font-weight="500" fill="#2C2C2A">N09　加工文件输出</text>
+  <text x="190" y="703" font-size="12.5" fill="#5F5E5A">Gerber · 钻孔 · 叠层表 · 工艺单 · 装配图</text>
+  <text x="700" y="685" font-size="11" fill="#0F6E56" text-anchor="end">AI</text>
+
+  <rect x="170" y="748" width="550" height="56" rx="8" fill="#FFFFFF" stroke="#FAC775" stroke-width="1"/>
+  <text x="190" y="769" font-size="14.5" font-weight="500" fill="#2C2C2A">N10　设计师校准</text>
+  <text x="190" y="787" font-size="12.5" fill="#5F5E5A">按规格书四项指标复核 · 放行或退回</text>
+  <text x="700" y="769" font-size="11" fill="#888780" text-anchor="end">人工</text>
+
+  <line x1="445" y1="152" x2="445" y2="176" stroke="#185FA5" stroke-width="1.5" marker-end="url(#a)"/>
+  <line x1="445" y1="236" x2="445" y2="260" stroke="#185FA5" stroke-width="1.5" marker-end="url(#a)"/>
+  <line x1="445" y1="320" x2="445" y2="344" stroke="#185FA5" stroke-width="1.5" marker-end="url(#a)"/>
+  <line x1="445" y1="404" x2="445" y2="428" stroke="#185FA5" stroke-width="1.5" marker-end="url(#a)"/>
+  <line x1="445" y1="488" x2="445" y2="492" stroke="#185FA5" stroke-width="1.5"/>
+  <line x1="445" y1="560" x2="445" y2="576" stroke="#185FA5" stroke-width="1.5" marker-end="url(#a)"/>
+  <line x1="445" y1="636" x2="445" y2="660" stroke="#185FA5" stroke-width="1.5" marker-end="url(#a)"/>
+  <line x1="445" y1="720" x2="445" y2="744" stroke="#185FA5" stroke-width="1.5" marker-end="url(#a)"/>
+
+  <rect x="740" y="404" width="340" height="238" rx="10" fill="#F7F6F2" stroke="#E3E1DA" stroke-width="0.5"/>
+  <text x="758" y="432" font-size="13" font-weight="500" fill="#2C2C2A">回流规则（AI 内部迭代）</text>
+  <text x="758" y="460" font-size="11.5" fill="#5F5E5A">05 电路仿真本身出问题 → 回 03</text>
+  <text x="758" y="484" font-size="11.5" fill="#5F5E5A">06 全波不达标：</text>
+  <text x="758" y="504" font-size="11.5" fill="#A32D2D">　偏差 &lt; 2% → 回 04 版图设计</text>
+  <text x="758" y="524" font-size="11.5" fill="#A32D2D">　偏差 &gt; 2% → 回 03 综合计算</text>
+  <text x="758" y="556" font-size="11.5" fill="#5F5E5A">不设固定次数，AI 自判达标即止</text>
+  <text x="758" y="576" font-size="11.5" fill="#5F5E5A">退回后须重走到该环节再验一次</text>
+  <text x="758" y="604" font-size="11.5" fill="#888780">不收敛 → 交 N10 设计师校准处理</text>
+  <text x="758" y="626" font-size="11.5" fill="#888780">回流属内部迭代，非节点交接</text>
+
+  <text x="40" y="838" font-size="11.5" fill="#888780">范围外（线下）：规格书获取 · 首件打样与装配 · 实测与偏差归因 · 环境与功率试验 · 产品定型</text>
+</svg>

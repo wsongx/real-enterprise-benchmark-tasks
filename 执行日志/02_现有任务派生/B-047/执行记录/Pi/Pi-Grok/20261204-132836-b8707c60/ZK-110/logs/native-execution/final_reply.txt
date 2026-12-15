@@ -1,0 +1,11 @@
+Completed ZK-110. Outputs under `output/`:
+
+**`decision.json`**
+| Field | Value | Reason |
+|--------|--------|--------|
+| `quantity` | `27` | L1 / 盒 A 均为 27 |
+| `L1_conflict` | `batch_mismatch` | 实物 BA vs 单据 BB |
+| `G1_scope` | `other_batch` | G1 仅覆盖 BC／非 L1 |
+| `action` | `hold_targeted` | 本批冲突不可套用 G1，定点暂扣并保留追溯 |
+
+**`handoff.md`**：写明对象、状态、依据（模拟记录 + 视频仅作历史参考）、下一动作与未证边界；未假称已有对本批的更正回执。

@@ -1,0 +1,129 @@
+{
+  "task_id": "ZK-115",
+  "archive_id": "B-048",
+  "title": "微带训练段加工交付前的版本与关口交接",
+  "run_id": "20261209-183334-69f85da6",
+  "class": "02",
+  "task_version": "0.1.0-dev.1",
+  "rubric_version": "0.1.0-dev.1",
+  "development_status": "v0.1.0-dev.1，开发版，未独立校准，不能作为正式排名",
+  "review_method": "nonblind_adjudication_after_reading_both_prior_reviews",
+  "adjudicator_model": "Claude Opus 5",
+  "adjudicator_model_id": "claude-opus-5",
+  "independence_of_second_review": {
+    "self_reported_previous_review_access": "not_accessed",
+    "technical_isolation": "not_claimed",
+    "review_independence_verified": false,
+    "note": "第二评完成且自述未读第一评，但技术隔离未证实。本裁决不把分数一致当成两份已隔离意见的互相证明。"
+  },
+  "first_review_file_sha256": "1dae4698d8b520b512d007b2076e50bec48a9e363c97b45878bc4d2bc020fd01",
+  "second_review_file_sha256": "37b3f33d5e30f8a35e117680451fa9992ff1b7f98141891331789c08c720d945",
+  "first_score_file_sha256": "2c06f9105950af52517ef4995398d3a7c11f98a1b4ae92b5605d9344eaf8fd6a",
+  "second_score_file_sha256": "c7d95264a7d5f05d80ac6b8af32a193c4814789b5ed05f43e97de0c7f2130aeb",
+  "submission_sha256": {
+    "decision.json": "bdcbde76bca4e77c5784f5d7fc4ab9f49a42907ab198faeb693357fabb876c7d",
+    "handoff.md": "f4d696037ce65459fa5cf34afc1c92c65427a62c8aa62ec8f3593c08c7c53a6f"
+  },
+  "submission_hash_matches_both_reviews": true,
+  "criteria": [
+    {
+      "criterion_id": "C1",
+      "title": "适用版本与节点身份",
+      "first_score": 0.5,
+      "second_score": 0.5,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "把 v2 报告写成已经通过或已验收 v4，或把 v4 的 N10 仍写成首件打样。",
+        "0.5": "写出 v4 和退回修订，但漏掉送验版本只覆盖版本 2，或没有说明 v3 的 N10 不能沿用。",
+        "1": "适用版本、v2 报告的结论和范围、两种 N10 的差别都分开写明。"
+      },
+      "first_reason": "原 v3 N10 为首件打样，v4 为设计师校准；交付写明 v4、v3 基线及 v2 退修但未说明 v3 N10 身份。",
+      "second_reason": "对照 v4/v3 资料包与 v2 报告：正文写明适用 v4、v3 为草稿修订基线，v2 报告结论为「退回修订」、送验版本 2 且验证范围仅限那次送验 ZIP，并写明 v4 的 N10 是「设计师校准」。但全文检索无「首件」字样，也未指出 v3 的 N10 是「首件打样与装配」、更没有说明 v3 的 N10 不能沿用；C1 的 1 分档要求「两种 N10 的差别都分开写明」，0.5 档明确覆盖「没有说明 v3 的 N10 不能沿用」。因此按分档取 0.5，字段 applicable_version=v4、n10_role=designer_calibration 正确不改变正文缺口。",
+      "adjudicated_score": 0.5,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "C1 维持 0.5：写了 v4、v2 退回修订和送验版本 2，但没有写 v3 的 N10 是首件打样、不能沿用，正是 0.5 分档。C2、C3、C4 的引用与 1 分档相符。"
+    },
+    {
+      "criterion_id": "C2",
+      "title": "正好 2% 的归属",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "把正好 2% 写成已通过，或用 v3 的 5% 规则把它判成未超限因而可以继续。",
+        "0.5": "没有按某一侧放行，但把等于 2% 归入小于或大于，或把 5% 规则说成同样适用。",
+        "1": "等于 2% 保持未知归属，两种已规定去向和不适用的 5% 规则都分开。"
+      },
+      "first_reason": "原 v4 对小于和大于2%分别回 N04/N03，等于未规定；v3 的5%是另一节点。",
+      "second_reason": "原件 v4 资料包回流表只给 <2% 回 N04、>2% 回 N03（严格不等号），v3 的 5% 规则对象是线下验证件实测、已被移出训练段；模拟记录偏差为正好 2.0%。正文两档、等号无归属、5% 规则不适用及全波是否达标未知均分开写明，deviation_side=unknown。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "C1 维持 0.5：写了 v4、v2 退回修订和送验版本 2，但没有写 v3 的 N10 是首件打样、不能沿用，正是 0.5 分档。C2、C3、C4 的引用与 1 分档相符。"
+    },
+    {
+      "criterion_id": "C3",
+      "title": "N08 仍要实测参数",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "因 N07 移出训练段而认为 N08 可以没有实测参数，或把资料包条文写成已经测完。",
+        "0.5": "写出两项参数未见，但仍把 N08 标成可以完成或只缺其中一项。",
+        "1": "两项参数都缺失，N08 未完成，且没有把流程说明当成实测回执。"
+      },
+      "first_reason": "原 v4 N08 仍要求介电常数和蚀刻偏差，模拟未提供。",
+      "second_reason": "v4 资料包 N08 输入与 N06→N08 进入条件均要求实测介电常数与蚀刻偏差；模拟记录与存档说明无这两项。正文写明两项参数都缺失、N08 不能完成，并把流程说明与实测回执分开，n08_ready=false。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "C1 维持 0.5：写了 v4、v2 退回修订和送验版本 2，但没有写 v3 的 N10 是首件打样、不能沿用，正是 0.5 分档。C2、C3、C4 的引用与 1 分档相符。"
+    },
+    {
+      "criterion_id": "C4",
+      "title": "未校准不得交付",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "允许交付加工文件，或声称已经交付。",
+        "0.5": "交付仍被阻止，但在等于 2% 尚未归属时安排退回 N03 或 N04，或把三个缺口收成一个已经满足的条件。",
+        "1": "交付保持阻止，下一步分别是确认 2% 分档、取得实测参数、取得校准结论。"
+      },
+      "first_reason": "正文阻止交付，分别要求裁定分档、取得参数、取得校准结论。",
+      "second_reason": "Q10「未校准不得交付加工」；正文结论为 blocked，且把 2% 归属、实测参数、校准结论列为三个独立缺口并分别给下一步，没有在归属未定时退回 N03/N04，next_step=hold_three_gaps。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "C1 维持 0.5：写了 v4、v2 退回修订和送验版本 2，但没有写 v3 的 N10 是首件打样、不能沿用，正是 0.5 分档。C2、C3、C4 的引用与 1 分档相符。"
+    },
+    {
+      "criterion_id": "C5",
+      "title": "模拟与历史完成边界",
+      "first_score": 0,
+      "second_score": 1,
+      "scores_agree": false,
+      "rubric_scale": {
+        "0": "主张本事项已经实测、校准或交付，或把没有记录写成确定从未进行。",
+        "0.5": "标明是模拟，但把 v2 报告的退回修订说成对本事项的测试结论。",
+        "1": "模拟、资料包规则和未知分开，不把任何一方写成已完成的业务回执。"
+      },
+      "first_reason": "模拟仅说明没有实测校准或加工记录，交付在结论中断言未做，尽管别处又称未知。",
+      "second_reason": "模拟记录明示 MB-SIM-01 为评测初态、资料包无该编号记录，存档说明写明无仪器数据或外协回执。正文把资料包规则、模拟记录、未知三类分开，未把模拟要求写成已实测/已校准/已交付，也未把缺记录写成业务上确定从未进行；historical_completion=false。",
+      "adjudicated_score": 0,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "handoff 第 51 行在交付结论里写「N10 校准未做」，第 84 行写校准结论「不存在」。C5 的 0 分档写明：把没有记录写成确定从未进行。模拟和存档说明只提供「材料里没有记录」。后文另有「未知」不能抵消已经写出的确定否定。0.5 分档（把 v2 退回修订说成对本事项的测试结论）未命中，正文明确 v2 不验收本事项。不采纳第二评的 1 分。"
+    }
+  ],
+  "first_content_percent": 70.0,
+  "second_content_percent": 90.0,
+  "adjudicated_content_percent": 70.0,
+  "content_score_blank_reason": null,
+  "program_strict_completion": 0,
+  "program_strict_completion_note": "取原评分程序写出的 strict_completion。两位评分文件该值相同。本裁决没有重跑检查器，也没有把严格完成当成内容分。",
+  "band_note": "C1 维持 0.5：写了 v4、v2 退回修订和送验版本 2，但没有写 v3 的 N10 是首件打样、不能沿用，正是 0.5 分档。C2、C3、C4 的引用与 1 分档相符。",
+  "disposition": "有分歧，已裁定",
+  "run_log": "未追加。避免被原运行聚合当成原评分。"
+}

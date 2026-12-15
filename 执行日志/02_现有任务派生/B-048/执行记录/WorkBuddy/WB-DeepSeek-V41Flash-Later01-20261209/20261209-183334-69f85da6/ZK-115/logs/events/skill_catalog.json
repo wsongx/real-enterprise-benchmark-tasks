@@ -1,0 +1,19 @@
+{
+ "session_id": "9f5e173a-d596-4334-a8da-feefd074a4ed",
+ "catalog_visible_count": "系统提示中列出的用户级/内置/连接器技能目录（未逐一枚举全量）",
+ "relevant_candidates": [
+  {
+   "name": "zkhw-enterprise-data",
+   "scope": "user",
+   "desc": "从任务可见上下文提取用户原文、AI交付正文与输入输出文件，复用飞书写表能力归档"
+  },
+  {
+   "name": "workbuddy-office-routing / workbuddy-pdf / workbuddy-sheetagent 等",
+   "scope": "builtin",
+   "desc": "Office/PDF/表格类，本题材料为 md 与 zip，未进入候选"
+  }
+ ],
+ "not_selected_reason": "本题为纯文本阅读与判断，材料为 md 与 zip 内 md/json，无 Office/PDF/表格/脑图文件，无匹配的业务技能；仅归档类技能与本任务无关",
+ "catalog_snapshot_basis": "宿主当次注入的技能清单，非事后磁盘扫描",
+ "parse_errors": []
+}

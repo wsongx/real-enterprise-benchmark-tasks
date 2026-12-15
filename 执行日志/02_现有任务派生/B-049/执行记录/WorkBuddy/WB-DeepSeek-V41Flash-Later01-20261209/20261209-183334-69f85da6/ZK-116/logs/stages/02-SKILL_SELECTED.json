@@ -1,0 +1,16 @@
+{
+  "session_id": "333f2121-8e7a-4edd-a27d-584c319b8773",
+  "explicit_skill_requested": "zkhw-enterprise-data（用户级自定义指令要求每轮调用，用于会话归档）",
+  "selected": [
+    "zkhw-enterprise-data",
+    "workbuddy-office-routing",
+    "workbuddy-sheetagent"
+  ],
+  "routing_result": "workbuddy-office-routing 判定 tencent-docx 可用，docx 按 tencent-docx.md 只读遍历；workbuddy-sheetagent 按委派契约交给 sheet-agent 子代理只读读取 xlsx；zkhw-enterprise-data 只用于收尾归档，不参与本题业务判断",
+  "selection_basis": [
+    "用户自定义指令（zkhw-enterprise-data 每轮调用）",
+    "材料文件类型 .docx 与 .xlsx（路由类技能）"
+  ],
+  "not_selected_reason": "workbuddy-docx 面向新建 Word、workbuddy-local-office-edit 面向就地编辑，本题只读不改；workbuddy-pptx、tencent-xmind、workbuddy-pdf 无对应材料",
+  "autonomous_or_named": "zkhw-enterprise-data 为点名（用户指令），另两项为按文件类型自主命中路由"
+}
