@@ -1,0 +1,29 @@
+{
+  "reads": [
+    {
+      "path": "input/materials/chat.md",
+      "sha256": "dd7965c64ac1bedbdbaa3c36cb69300dbded43876a97ffe24fabfe5c43818b41",
+      "result": "ok",
+      "extent": "全文 292 行，28 条消息片段"
+    },
+    {
+      "path": "input/materials/messages.json",
+      "sha256": "d96e9b0d4ffe06531982f9c856f13b760ab0d6d9fae1fee24ed5c2281611383b",
+      "result": "ok",
+      "extent": "40 条消息结构化记录（含 message_id/sent_at/edited_at/reactions/resources）"
+    },
+    {
+      "path": "input/materials/存档说明.md",
+      "sha256": "34353d4472a686a2d8f64c75be4fae94a72774f12db4a2ebbaaba36b6d6600d7",
+      "result": "ok",
+      "extent": "全文"
+    },
+    {
+      "path": "input/materials_manifest.json",
+      "sha256": "f2d46006e3ba8d6590192a9b377b1f89cffaa1f7cf390df6e5ea153251583bd7",
+      "result": "ok",
+      "extent": "19 项文件条目"
+    }
+  ],
+  "note": "chat.md 与 messages.json 内容一致，messages.json 额外提供 message_position、edited_at、reactions 与资源绑定"
+}

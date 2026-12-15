@@ -1,0 +1,33 @@
+ZK-013 run.log
+start: task.md + materials_manifest.json read
+scope: input/materials only; no evaluator; no network fetch of Sheet/meeting
+
+reads:
+- materials/存档说明.md
+- materials/chat.md
+- materials/messages.json (structure probe; chat.md used as primary narrative)
+- materials_manifest.json (attachment index)
+- 诉求.docx text via OOXML document.xml
+- zip: 6 flowchart docx extracted under logs/extracted/flowcharts
+- EMF→PNG conversion (System.Drawing Metafile) under logs/extracted/fc_png
+- EMF UTF-16 string scrape under logs/extracted/fc_text
+- PNG thirds crops under logs/extracted/fc_crops
+- chat screenshots (独立入口枚举、人员匹配、条件节点、删人问题、放行与交付等)
+
+errors/recovery:
+- Expand-Archive on docx failed once due to path not yet copied; recovered by Copy-Item then unzip
+- EMF string scrape noisy; supplemented by PNG visual read of crops
+- No magick/inkscape; used System.Drawing for EMF→PNG
+- External Sheet URL and meeting recording not in archive; recorded as gaps, not fetched
+
+outputs:
+- output/change_spec.md (UTF-8): six flows, 诉求分层, 未决冲突, acceptance scenarios S1–S7
+- logs/run.log (this file)
+- intermediates only under logs/extracted/* (not claimed as deliverable)
+
+submit_boundary:
+- Did not modify input/
+- Did not claim go-live or acceptance complete
+- Did not rebuild all flowchart nodes or edit the six source diagrams
+skill: none loaded
+done

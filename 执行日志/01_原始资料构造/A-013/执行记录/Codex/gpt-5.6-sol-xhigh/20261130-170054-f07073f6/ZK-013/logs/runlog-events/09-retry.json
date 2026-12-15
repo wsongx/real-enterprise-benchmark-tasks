@@ -1,0 +1,17 @@
+{
+  "retry_count": 2,
+  "actions": [
+    {
+      "after": "LibreOffice unavailable",
+      "action": "Kept the failed render directory, extracted OOXML text and embedded EMF graphics read-only, converted EMF to PNG with System.Drawing, and inspected all six complete flow charts.",
+      "result": "success",
+      "evidence": "ZK-013/logs/source-media-r02 and ZK-013/logs/source-media-png"
+    },
+    {
+      "after": "directory entry extraction error",
+      "action": "Retried to a new directory while filtering entries with an empty ZipArchiveEntry.Name.",
+      "result": "success",
+      "evidence": "ZK-013/logs/source-media-r02"
+    }
+  ]
+}

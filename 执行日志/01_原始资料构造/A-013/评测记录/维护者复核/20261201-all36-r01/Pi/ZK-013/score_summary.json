@@ -1,0 +1,74 @@
+{
+  "task_id": "ZK-013",
+  "rubric_version": "0.3.0-dev.1",
+  "submission_id": "20261130-163753-ff5bcad6",
+  "submission_sha256": {
+    "change_spec.md": "8eeb439832d0dc9445ff7f506fd58c75b57d844e833ba73548affa61e8c81ff8"
+  },
+  "task_version": "0.3.0-dev.1",
+  "work_category": {
+    "primary": "业务设计与确认",
+    "secondary": [],
+    "basis": "整理质量业务六个独立入口的变更与验收规格，供业务方和实现方共同确认。对照原始上线诉求、六份流程图文件与后续群内说明，明确该分开的是什么、内部必须保留什么，以及当前能确认到哪一步。"
+  },
+  "evaluation_mode": "nonblind_recheck",
+  "review_independence_verified": false,
+  "criterion_scores": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "critical": true
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "critical": true
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "critical": true
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "critical": true
+    },
+    {
+      "criterion_id": "C5",
+      "score": 1,
+      "critical": true
+    }
+  ],
+  "completion_parts": {
+    "business_result": {
+      "label": "业务交付",
+      "criterion_ids": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5"
+      ],
+      "full_credit": true,
+      "partial_credit": 1.0
+    }
+  },
+  "checkpoint_status": "not_defined",
+  "checkpoint_scores": [],
+  "strict_completion": 1,
+  "semantic_completion": 1,
+  "output_contract_valid": true,
+  "output_contract_errors": [],
+  "structural_check": null,
+  "partial_credit": 1.0,
+  "business_validation_status": "pending",
+  "eligible_for_formal_results": false,
+  "formal_eligibility_note": "Record aggregation cannot independently approve semantic review or experimental comparability.",
+  "record_check_revision": "review-counterevidence-2",
+  "semantic_validation": "not_performed",
+  "requires_manual_attention": false,
+  "manual_attention": [],
+  "review_acceptance_status": "semantic_validation_not_performed",
+  "scope": "汇总评审已完成的逐项判断；不自动验证语义或确认实际业务已执行"
+}

@@ -1,0 +1,12 @@
+{
+  "check_output": "ZK-013/logs/runlog-check-20261130T1737.json",
+  "record_structure_valid": false,
+  "reason": "benchmark_runlog.py check uses the legacy default audit scope ZK-001 through ZK-006 and therefore reports the actual v0.3 task IDs ZK-008 and ZK-013 as outside declared scope. This result is preserved and is not treated as a ZK-013 business failure.",
+  "zk013_event_presence_observed": [
+    "CONFIG_SNAPSHOT", "INPUT_SNAPSHOT", "SKILL_CATALOG", "SKILL_SELECTED",
+    "SKILL_LOAD", "RESOURCE_READ", "MATERIAL_READ", "TOOL_RESULT",
+    "OUTPUT_SUBMITTED", "TASK_END", "MODEL_USAGE", "TASK_METRICS"
+  ],
+  "retry_performed": false,
+  "retry_reason": "Repeating the same legacy-scope checker would not change its declared scope."
+}

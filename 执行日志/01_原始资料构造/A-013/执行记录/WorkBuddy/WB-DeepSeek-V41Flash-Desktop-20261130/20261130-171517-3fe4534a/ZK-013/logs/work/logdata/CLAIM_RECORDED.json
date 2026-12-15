@@ -1,0 +1,31 @@
+{
+  "claims": [
+    {
+      "claim": "现状为「大节点 售后质量与退换货」下 8 条条件分支，而非 6 个独立入口",
+      "support": "img_v3_0217k_c9c3222f-…jpg / img_v3_0217k_602fa6c8-…jpg",
+      "type": "fact_from_screenshot"
+    },
+    {
+      "claim": "放行与交付内含 12 任务不合格流程，另有独立不合格品处置 13 任务，二者同构重复",
+      "support": "img_v3_0217j_d8273149-…jpg、img_v3_0217j_81195b6d-…jpg",
+      "type": "fact_from_screenshot"
+    },
+    {
+      "claim": "S10-FA-03「执行换货，产品放行」为单任务，复合步骤未展开",
+      "support": "img_v3_0217k_c2895f61-…jpg + docx 段2",
+      "type": "fact_from_screenshot"
+    },
+    {
+      "claim": "20:48 的调整仅为图稿声明，无上线或验收证据",
+      "support": "om_x100b7f772f6cfd3cc1ef0537df1b5b8 全文 + 存档末条时间",
+      "type": "inference_from_archive_boundary"
+    }
+  ],
+  "uncertainties_kept": [
+    "8→6 映射",
+    "内嵌不合格流程是否已删除",
+    "附件上传是否已同步",
+    "人员配置规则是否已生效",
+    "最新图稿内容"
+  ]
+}

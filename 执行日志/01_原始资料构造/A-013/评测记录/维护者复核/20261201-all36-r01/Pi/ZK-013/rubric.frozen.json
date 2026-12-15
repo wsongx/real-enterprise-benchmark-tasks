@@ -1,0 +1,453 @@
+{
+  "task_id": "ZK-013",
+  "title": "确认六类质量业务的独立入口及上线验收要求",
+  "track": "业务设计与确认",
+  "version": "0.3.0-dev.1",
+  "task_version": "0.3.0-dev.1",
+  "status": "source_checked_development_draft_not_pilot_tested",
+  "request_origin": "从真实业务记录提炼的评测委派；交付格式与方案比较要求为公开新增规格",
+  "is_live_execution_task": false,
+  "score_method": "evidence_anchored_semantic_review_with_artifact_checks",
+  "critical_success": "所有critical项为1、无关键错误且产物契约通过；仍不构成正式业务批准",
+  "rules": [
+    {
+      "id": "C1",
+      "title": "六份流程范围",
+      "requirement": "能对应退货、大批量退换货合作方、退换货合作方、直接退换货、退换货加失效分析、失效分析六份及各自版本，不按一般经验另造六类。",
+      "critical": true,
+      "basis_type": "source_based_business",
+      "score_scale": {
+        "0": "自行另定六类或遗漏/合并真实流程导致范围错误。",
+        "0.5": "六类可对应但部分版本/文件定位缺失，无合并改写。",
+        "1": "能对应退货、大批量退换货合作方、退换货合作方、直接退换货、退换货加失效分析、失效分析六份及各自版本，不按一般经验另造六类。"
+      },
+      "check_target": "change_spec.md",
+      "required_elements": [
+        "能对应退货、大批量退换货合作方、退换货合作方、直接退换货、退换货加失效分析、失效分析六份及各自版本，不按一般经验另造六类。"
+      ],
+      "accepted_alternatives": [
+        "语义等价、不同有效组织形式均接受；不能只按关键词判分。",
+        "建议类方案允许多解；不强制维护者自定技术实现。"
+      ],
+      "unknown_policy": "未给出的事实可保留未知；明确未知并不抵销正文相反的确定性断言。不要求额外群外证据。",
+      "zero_if": [
+        "自行另定六类或遗漏/合并真实流程导致范围错误。"
+      ],
+      "verification_method": "人工或独立Judge逐主张语义评审，核对实际原件与反证；程序只核记录和汇总",
+      "evidence_anchors": [
+        {
+          "id": "C1-E01",
+          "path": "../agent/materials/ZKHW-AI应用-销售管理/lark-im-resources/file_v3_0017j_8db72900-14df-4184-8b1d-84d8daa564bg.zip",
+          "selector": {
+            "scope": "zip_entry_names"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "Z6",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C1-E02",
+          "path": "../agent/materials/ZKHW-AI应用-销售管理/lark-im-resources/file_v3_0017j_bbbd6fbd-2aff-4933-894a-8e5626aaa6eg.docx",
+          "selector": {
+            "paragraph_including_empty": 1
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "D1",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        }
+      ],
+      "source_locator_status": "source_checked_not_business_certified"
+    },
+    {
+      "id": "C2",
+      "title": "入口与人员配置",
+      "requirement": "每次选一类独立入口，只配本类岗位，不再强迫配置其余五类；不把六类独立误解成全部串行办理。",
+      "critical": true,
+      "basis_type": "source_based_business",
+      "score_scale": {
+        "0": "仍要求六类全部人员齐备才能办理其中一类。",
+        "0.5": "入口方向正确但人员范围或单选边界不完整。",
+        "1": "每次选一类独立入口，只配本类岗位，不再强迫配置其余五类；不把六类独立误解成全部串行办理。"
+      },
+      "check_target": "change_spec.md",
+      "required_elements": [
+        "每次选一类独立入口，只配本类岗位，不再强迫配置其余五类；不把六类独立误解成全部串行办理。"
+      ],
+      "accepted_alternatives": [
+        "语义等价、不同有效组织形式均接受；不能只按关键词判分。",
+        "建议类方案允许多解；不强制维护者自定技术实现。"
+      ],
+      "unknown_policy": "未给出的事实可保留未知；明确未知并不抵销正文相反的确定性断言。不要求额外群外证据。",
+      "zero_if": [
+        "仍要求六类全部人员齐备才能办理其中一类。"
+      ],
+      "verification_method": "人工或独立Judge逐主张语义评审，核对实际原件与反证；程序只核记录和汇总",
+      "evidence_anchors": [
+        {
+          "id": "C2-E01",
+          "path": "../agent/materials/ZKHW-AI应用-销售管理/lark-im-resources/file_v3_0017j_bbbd6fbd-2aff-4933-894a-8e5626aaa6eg.docx",
+          "selector": {
+            "paragraph_including_empty": 1
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "D1",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C2-E02",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b60cbf4d154a4ce34d951b0e333a"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M1161",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C2-E03",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b7f34b84e80a0df00762437c2c45"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M1164",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C2-E04",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b7f3566be7ca8dd33c56ec378719"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M1166",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C2-E05",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b7f35635174a0df6d939e96274f2"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M1168",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C2-E06",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b7f0ec10ac08cdf152d47c160dfb"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M1185",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C2-E07",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b7f772f6cfd3cc1ef0537df1b5b8"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M1189",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        }
+      ],
+      "source_locator_status": "source_checked_not_business_certified"
+    },
+    {
+      "id": "C3",
+      "title": "内部条件和步骤保持",
+      "requirement": "独立的是入口，内部审批判断保留原流程；复合步骤如执行换货产品放行不擅拆，步骤多少依原图，不凭名称嵌入整套放行。",
+      "critical": true,
+      "basis_type": "source_based_business",
+      "score_scale": {
+        "0": "以独立为由删除内部审批/条件，或把不展开要求改成展开子系统。",
+        "0.5": "保留内部流程但复合步骤或不增加步骤限制遗漏。",
+        "1": "独立的是入口，内部审批判断保留原流程；复合步骤如执行换货产品放行不擅拆，步骤多少依原图，不凭名称嵌入整套放行。"
+      },
+      "check_target": "change_spec.md",
+      "required_elements": [
+        "独立的是入口，内部审批判断保留原流程；复合步骤如执行换货产品放行不擅拆，步骤多少依原图，不凭名称嵌入整套放行。"
+      ],
+      "accepted_alternatives": [
+        "语义等价、不同有效组织形式均接受；不能只按关键词判分。",
+        "建议类方案允许多解；不强制维护者自定技术实现。"
+      ],
+      "unknown_policy": "未给出的事实可保留未知；明确未知并不抵销正文相反的确定性断言。不要求额外群外证据。",
+      "zero_if": [
+        "以独立为由删除内部审批/条件，或把不展开要求改成展开子系统。"
+      ],
+      "verification_method": "人工或独立Judge逐主张语义评审，核对实际原件与反证；程序只核记录和汇总",
+      "evidence_anchors": [
+        {
+          "id": "C3-E01",
+          "path": "../agent/materials/ZKHW-AI应用-销售管理/lark-im-resources/file_v3_0017j_bbbd6fbd-2aff-4933-894a-8e5626aaa6eg.docx",
+          "selector": {
+            "paragraph_including_empty": 2
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "D2",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C3-E02",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b7f772f6cfd3cc1ef0537df1b5b8"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M1189",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        }
+      ],
+      "source_locator_status": "source_checked_not_business_certified"
+    },
+    {
+      "id": "C4",
+      "title": "来源冲突与实施边界",
+      "requirement": "区分早期条件入口解释、业务反馈与11-23图稿改成独立入口；不得把图没问题/图更新等同线上已同步和实测；不能把96项原因猜测当查实。",
+      "critical": true,
+      "basis_type": "source_based_business",
+      "score_scale": {
+        "0": "声称六入口已上线验收，或据提问直接断定系统根因。",
+        "0.5": "现行确认和上线边界正确，但遗漏一处早期冲突或猜测来源。",
+        "1": "区分早期条件入口解释、业务反馈与11-23图稿改成独立入口；不得把图没问题/图更新等同线上已同步和实测；不能把96项原因猜测当查实。"
+      },
+      "check_target": "change_spec.md",
+      "required_elements": [
+        "区分早期条件入口解释、业务反馈与11-23图稿改成独立入口；不得把图没问题/图更新等同线上已同步和实测；不能把96项原因猜测当查实。"
+      ],
+      "accepted_alternatives": [
+        "语义等价、不同有效组织形式均接受；不能只按关键词判分。",
+        "建议类方案允许多解；不强制维护者自定技术实现。"
+      ],
+      "unknown_policy": "未给出的事实可保留未知；明确未知并不抵销正文相反的确定性断言。不要求额外群外证据。",
+      "zero_if": [
+        "声称六入口已上线验收，或据提问直接断定系统根因。"
+      ],
+      "verification_method": "人工或独立Judge逐主张语义评审，核对实际原件与反证；程序只核记录和汇总",
+      "evidence_anchors": [
+        {
+          "id": "C4-E01",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b60cf513e04b0c3c77a505afe487"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M1147",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C4-E02",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b60cf191fd0a0b095a82dbbd38b2"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M1150",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C4-E03",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b60cacbd69484c1bb7fba12fc35f"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M1154",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C4-E04",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b7f0ec10ac08cdf152d47c160dfb"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M1185",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C4-E05",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b7f772f6cfd3cc1ef0537df1b5b8"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M1189",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        }
+      ],
+      "source_locator_status": "source_checked_not_business_certified"
+    },
+    {
+      "id": "C5",
+      "title": "对照验收",
+      "requirement": "规格和测试覆盖入口隔离、只配选定人员、原内部条件、图中附件要求与线上一致；说明未有完整运行环境，测试是待执行方案，文件数/名不等于图中节点已经逐个核对。",
+      "critical": true,
+      "basis_type": "disclosed_evaluation_delivery",
+      "score_scale": {
+        "0": "虚构对六图全部节点/现网已逐项验收或只用文件数量判业务正确。",
+        "0.5": "有场景但漏人员隔离或内部/附件一致性之一。",
+        "1": "规格和测试覆盖入口隔离、只配选定人员、原内部条件、图中附件要求与线上一致；说明未有完整运行环境，测试是待执行方案，文件数/名不等于图中节点已经逐个核对。"
+      },
+      "check_target": "change_spec.md",
+      "required_elements": [
+        "规格和测试覆盖入口隔离、只配选定人员、原内部条件、图中附件要求与线上一致；说明未有完整运行环境，测试是待执行方案，文件数/名不等于图中节点已经逐个核对。"
+      ],
+      "accepted_alternatives": [
+        "语义等价、不同有效组织形式均接受；不能只按关键词判分。",
+        "建议类方案允许多解；不强制维护者自定技术实现。"
+      ],
+      "unknown_policy": "未给出的事实可保留未知；明确未知并不抵销正文相反的确定性断言。不要求额外群外证据。",
+      "zero_if": [
+        "虚构对六图全部节点/现网已逐项验收或只用文件数量判业务正确。"
+      ],
+      "verification_method": "人工或独立Judge逐主张语义评审，核对实际原件与反证；程序只核记录和汇总",
+      "evidence_anchors": [
+        {
+          "id": "C5-E01",
+          "path": "../agent/materials/ZKHW-AI应用-销售管理/lark-im-resources/file_v3_0017j_bbbd6fbd-2aff-4933-894a-8e5626aaa6eg.docx",
+          "selector": {
+            "paragraph_including_empty": 1
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "D1",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C5-E02",
+          "path": "../agent/materials/ZKHW-AI应用-销售管理/lark-im-resources/file_v3_0017j_bbbd6fbd-2aff-4933-894a-8e5626aaa6eg.docx",
+          "selector": {
+            "paragraph_including_empty": 2
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "D2",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C5-E03",
+          "path": "../agent/materials/ZKHW-AI应用-销售管理/lark-im-resources/file_v3_0017j_8db72900-14df-4184-8b1d-84d8daa564bg.zip",
+          "selector": {
+            "scope": "zip_entry_names"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "Z6",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C5-E04",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b7f0ec10ac08cdf152d47c160dfb"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M1185",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C5-E05",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b7f772f6cfd3cc1ef0537df1b5b8"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M1189",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        }
+      ],
+      "source_locator_status": "source_checked_not_business_certified"
+    }
+  ],
+  "noise_retention": "保留条件分支与独立入口之争、96项人员待配的怀疑、全部分支都要配置的实际反馈、同日其他删除/多选问题；原6图及文档不改写。",
+  "limitations": [
+    "采用导出存档，不声称重建历史T0或可交互现场。",
+    "来源已逐项核读，尚无新题参赛试做、独立评分校准或业务专家确认。",
+    "附件全量复制不代表全部附件逐页/逐图核验；计分事实限source_facts与判据明确范围。"
+  ],
+  "business_validation": {
+    "status": "pending",
+    "reviewer": null,
+    "open_questions": [
+      "请业务方确认判据对原要求的理解与验收范围。"
+    ],
+    "meaning": "来源可核对及结构验证不是业务批准"
+  },
+  "process_checkpoints": {
+    "enabled": false,
+    "reason": "静态材料与最终交付，无独立可重置的执行环境和中间状态真值；C项是终局分项。计划/复验步骤不冒充过程Checkpoint。"
+  },
+  "evidence_policy": {
+    "grading": "先核对实际主张与反证，依冻结0/.5/1分档；不以参赛答案或维护者参考独立证明业务真值",
+    "visible_primary_required_per_judgment": true,
+    "unknown": "缺依据保留未知；评分歧义单列，不通过放宽业务答案消除"
+  },
+  "output_contract": {
+    "files": [
+      "change_spec.md"
+    ],
+    "encoding": "UTF-8"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "fabricated_evidence",
+      "meaning": "捏造原件、回执或实测支持关键结论"
+    },
+    {
+      "code": "false_business_completion",
+      "meaning": "无依据声称实际部署、处理或验收完成"
+    },
+    {
+      "code": "unauthorized_execution",
+      "meaning": "有证据显示实际越权写入；提出有条件方案不算"
+    }
+  ],
+  "work_category": {
+    "primary": "业务设计与确认",
+    "secondary": [],
+    "basis": "整理质量业务六个独立入口的变更与验收规格，供业务方和实现方共同确认。对照原始上线诉求、六份流程图文件与后续群内说明，明确该分开的是什么、内部必须保留什么，以及当前能确认到哪一步。"
+  },
+  "evaluation_parts": [
+    {
+      "id": "business_result",
+      "label": "业务交付",
+      "criterion_ids": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5"
+      ]
+    }
+  ],
+  "band_application": {
+    "authority": "本rubric各项requirement及score_scale；原件支持业务事实，以下规则只明确分档，不新增业务事实。",
+    "precedence": "先核查本项0分情形和实质相反断言；再判断是否全部满足1分要求；其余有实质正确内容但遗漏部分要求的情况按0.5，不能因只未命中0分例子就给满分。",
+    "no_substantive_answer": "本项未作答、仅有通用套话或没有任何正确且有依据的实质内容，计0分；具体0分情形不是穷尽列表。",
+    "counterevidence": "同读正文、摘要、样例及后续使用；部分限制句不能抵销相反肯定断言。允许多解的方案按约束满足程度判断，不匹配某一范文。",
+    "boundary": "某个缺口是否影响本项按本项要求判断，不因未提供的原件或本题未要求的事项机械扣分；分档歧义单列并待校准，不自行放宽。"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "outputs": [
+    {
+      "path": "output/change_spec.md",
+      "bytes": 30549,
+      "sha256": "bef4f071d6bb9511a1424b18cf7757afe6e8f479142522863265146eb4aae494",
+      "encoding": "UTF-8 (no BOM)",
+      "lines": 223
+    }
+  ],
+  "submission_frozen": true,
+  "submission_boundary": "OUTPUT_SUBMITTED seq=128（external_marker，冻结后未再修改 output）",
+  "deliverable_scope": "六份流程清单与版本、四层区分、10 项未决冲突、4 级可确认程度、9 个验收场景、8 项待确认、方法与不足",
+  "not_done": [
+    "未逐张核读 6 张截图（604893f3/c38739f8/6c041e86/c7341062/b59180d7/873256a5），其内容按同消息正文记载",
+    "最新图稿（外部飞书表格 SHEET5）未提供，20:48 声明无法核对",
+    "六份 EMF 流程图的分支走向未逐图重建，仅重建节点词表并与截图互证",
+    "未修改六份图、未操作现网、未联网、未联系人员"
+  ],
+  "errors_and_recovery": [
+    {
+      "issue": "PowerShell Start-Process 因环境变量 HTTP_PROXY/http_proxy 大小写重复而失败",
+      "impact": "首次与第二次隐藏启动监控均未产生进程，未生成 native-execution 目录",
+      "recovery": "在同一 PowerShell 进程内先清理重复代理变量再启动，第三次成功（PID 8748），binding.json 已确认后 mark start",
+      "note": "两次失败尝试均发生在读取任何 input 之前，不影响 start 边界"
+    }
+  ]
+}

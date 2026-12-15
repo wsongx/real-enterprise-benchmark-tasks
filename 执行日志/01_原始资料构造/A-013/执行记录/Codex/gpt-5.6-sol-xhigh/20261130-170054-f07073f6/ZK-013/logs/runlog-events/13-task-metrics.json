@@ -1,0 +1,34 @@
+{
+  "execution": {
+    "elapsed_seconds": {
+      "value": 693.5,
+      "source": {"path": "run.log", "locator": "TASK_START seq 625 to OUTPUT_SUBMITTED seq 934"},
+      "scope": "first_task_read_to_frozen_submission",
+      "missing_reason": null
+    },
+    "input_tokens": {
+      "value": null,
+      "source": {"path": "ZK-013/logs/native-execution/native.session.jsonl", "locator": "bound turn 01a22bc1-5da2-77e2-9578-f040e928a6d1"},
+      "scope": "task_execution",
+      "missing_reason": "Native usage covers the dedicated turn including monitor preparation, logging, post-submit work and final reply; it cannot be split exactly to start-to-submit task execution."
+    },
+    "output_tokens": {
+      "value": null,
+      "source": {"path": "ZK-013/logs/native-execution/native.session.jsonl", "locator": "bound turn 01a22bc1-5da2-77e2-9578-f040e928a6d1"},
+      "scope": "task_execution",
+      "missing_reason": "Same scope mismatch; the final bound-turn total is also not available until after the final reply."
+    },
+    "cached_input_tokens": {
+      "value": null,
+      "source": {"path": "ZK-013/logs/native-execution/native.session.jsonl", "locator": "bound turn 01a22bc1-5da2-77e2-9578-f040e928a6d1"},
+      "scope": "task_execution",
+      "missing_reason": "Same scope mismatch; cached input is a subset of native input and is not added separately."
+    }
+  },
+  "evaluation": {
+    "elapsed_seconds": {"value": null, "source": null, "scope": "task_evaluation", "missing_reason": "No evaluation was authorized or performed."},
+    "input_tokens": {"value": null, "source": null, "scope": "task_evaluation", "missing_reason": "No evaluation was performed."},
+    "output_tokens": {"value": null, "source": null, "scope": "task_evaluation", "missing_reason": "No evaluation was performed."}
+  },
+  "measurement_note": "Time covers first task read through frozen output. Dedicated-turn usage has a broader scope and remains separately reported; no tokens are allocated or averaged into task_execution."
+}
