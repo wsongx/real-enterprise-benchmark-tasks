@@ -1,0 +1,32 @@
+{
+  "status": "submitted_output_frozen_awaiting_final_response_auto_stop",
+  "submission": {
+    "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\ZK-030\\output\\answer.md",
+    "sha256": "1d2bfdcc5e824e7bf69eeb4e3fc745270dbd34ed22d171cac4ca07e85137f2a7",
+    "output_submitted_seq": 7340
+  },
+  "elapsed_seconds_start_to_submit": 607.875,
+  "session_id": "01a22c89-a3ce-77d3-be67-9d5d220ee084",
+  "turn_id": "01a22c89-a526-7ba3-a7af-d457c24a83ab",
+  "auto_stop": {
+    "enabled": true,
+    "process_id_observed": 29512,
+    "process_running_before_final_reply": true,
+    "watch_flag": "--stop-after-response",
+    "binding_path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\ZK-030\\logs\\native-execution\\binding.json",
+    "monitor_summary_status": "not_yet_created_expected_after_final_response",
+    "claim": "enabled_not_completed"
+  },
+  "backup_stop_command": "python -B -X utf8 \"D:\\project\\benchmark\\tools\\codex_monitor.py\" stop --out \"D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\ZK-030\\logs\\native-execution\"",
+  "native_evidence_dir": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\ZK-030\\logs\\native-execution",
+  "uncompleted_items": [
+    "Final assistant response, task_complete and final usage are expected to be captured by the external monitor after this record.",
+    "Independent evaluation was not performed in this execution session."
+  ],
+  "skill_stats": {
+    "catalog_visible": 12,
+    "selected": 0,
+    "loaded": 0,
+    "calls": 0
+  }
+}

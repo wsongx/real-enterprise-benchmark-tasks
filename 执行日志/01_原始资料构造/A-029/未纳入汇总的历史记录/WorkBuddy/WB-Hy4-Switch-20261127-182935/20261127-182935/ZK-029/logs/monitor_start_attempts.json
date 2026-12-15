@@ -1,0 +1,41 @@
+{
+  "note": "监控启动失败与修复证据（setup 阶段，业务材料尚未读取）",
+  "run_id": "20261127-182935",
+  "config_id": "WB-Hy4-Switch-20261127-182935",
+  "task_id": "ZK-029",
+  "attempts": [
+    {
+      "attempt": 1,
+      "at": "2026-11-27T18:32+08:00",
+      "method": "PowerShell Start-Process -WindowStyle Hidden -PassThru -RedirectStandardOutput/Error",
+      "result": "failed",
+      "error": "Start-Process : 已添加项。字典中的关键字:“HTTPS_PROXY”所添加的关键字:“https_proxy” (System.ArgumentException, Microsoft.PowerShell.Commands.StartProcessCommand)",
+      "cause": "宿主环境变量存在大小写重复的代理变量，Start-Process 构建环境字典时冲突；与监控脚本/题目无关",
+      "pid": null,
+      "binding_created": false,
+      "business_material_read": false
+    }
+  ],
+  "recovery_intent": "此为采集恢复，不是业务重跑；确认 binding.json 与进程存活后才执行 mark start",
+  "further_attempts": [
+    {
+      "attempt": 2,
+      "at": "2026-11-27T18:33+08:00",
+      "method": "Get-ChildItem Env: 排查大小写重复变量",
+      "result": "failed",
+      "error": "Get-ChildItem : 已添加了具有相同键的项 (System.ArgumentException) —— 证实 PowerShell 会话环境字典本身存在大小写重复键",
+      "note": "Start-Process 与 Env: drive 均受影响；与监控脚本、题目、模型无关"
+    },
+    {
+      "attempt": 3,
+      "at": "2026-11-27T18:34+08:00",
+      "method": "[System.Diagnostics.Process]::Start 直接创建隐藏进程（cmd /c 包装以落盘 stdout/stderr）",
+      "result": "blocked",
+      "error": "宿主安全策略拦截：Command blocked for security: [Diagnostics.Process]::Start is equivalent to Start-Process",
+      "pid": null,
+      "binding_created": false,
+      "business_material_read": false
+    }
+  ],
+  "final_recovery": "按 WorkBuddy监控采集使用说明.md 第58行，首题后台启动失败可改用宿主已提供的后台任务机制运行同一 watch 命令；先确认 binding.json 与进程存活再 mark start。前三次均未创建证据目录、未读取任何业务材料。"
+}

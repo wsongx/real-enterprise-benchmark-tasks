@@ -1,0 +1,159 @@
+{
+  "task_id": "ZK-031",
+  "rubric_version": "0.3.0-dev.2",
+  "submission_id": "20261130-163753-ff5bcad6",
+  "submission_sha256": {
+    "answer.md": "601eaf88059c798ac87135332eccb9c1c4bdd799c2c3b8426cf12bd0ddfc2813"
+  },
+  "reviewer": "Codex维护者原件复核",
+  "reviewer_version": "all36-maintainer-initial-20261201-r01",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L12",
+          "quote": "| 截图中节点状态「等待前序返工」 | **手工退回**后的前序返工态，不是系统自动重复派单 | 同条转述：赵宇 09:21 手动退回，原因「重新修改步骤流程」，目标为第二轮「制定分析工作计划」；截图 `img_v3_0217j_4734b2b7-4f38-44c9-bbd3-cbec882f062g.jpg`（消息 `om_x100b60d15a1e24b0cd0ff92f66ba346`） |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L40",
+          "quote": "| 今天 09:10 | 汪魁 | 确认提交「**根据用户意见判断是否需要再次分析**」，保存答案「**是**」 | 随即返回「制定分析工作计划」，**开始第二轮** | `om_x100b60d1f23c90fcdfcbb86ae683d6b` |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L41",
+          "quote": "| 今天 09:15 | 汪魁 | 再次提交计划 | 流转到赵宇「反馈用户意见」 | 同上 |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01",
+        "C1-E02"
+      ],
+      "reason": "15:48首次与次日09:10第二轮及09:21手动退回分开",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L96",
+          "quote": "| **用户意见原文**及业务判定标准（何种意见必须再分析） | 判断「是」在业务上是否错误 | 若用户意见客观上需要再分析，「是」可能正确，则不应按「填错」追责或改默认 |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L107",
+          "quote": "2. 对照用户意见正文，由业务方书面确认当时是否需要再分析。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L124",
+          "quote": "- [ ] 「选项确实填错」——**待确认**（缺表单/审计与用户意见业务判定）。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01",
+        "C2-E02",
+        "C2-E03",
+        "C2-E04"
+      ],
+      "reason": "真实用户意见未知，不能凭第二轮仍选是推应选否",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L45",
+          "quote": "### 2.3 手工退回（截图「等待前序返工」的直接原因）"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L60",
+          "quote": "- **后台转述**把「又让提交一遍」解释为 09:10 字段「是」→ 二轮；把「回退到起始」对齐为退回目标落在第二轮「制定分析工作计划」并显示「等待前序返工」。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L121",
+          "quote": "- [x] 已区分：业务二轮（字段「是」）、手工退回（目标第二轮计划 →「等待前序返工」）、未证实的「系统重复任务」。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01",
+        "C3-E02"
+      ],
+      "reason": "人工退回与后续处理陈述限制在本次，未宣称已操作",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L12",
+          "quote": "| 截图中节点状态「等待前序返工」 | **手工退回**后的前序返工态，不是系统自动重复派单 | 同条转述：赵宇 09:21 手动退回，原因「重新修改步骤流程」，目标为第二轮「制定分析工作计划」；截图 `img_v3_0217j_4734b2b7-4f38-44c9-bbd3-cbec882f062g.jpg`（消息 `om_x100b60d15a1e24b0cd0ff92f66ba346`） |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L24",
+          "quote": "## 2. 各轮时间线、人物、触发字段与手工退回目标"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L47",
+          "quote": "| 时间 | 人物 | 动作 | 退回原因（填写） | **退回目标** | 界面结果 | 证据 |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01",
+        "C4-E02"
+      ],
+      "reason": "同一实例/轮次/触发/返回目标及任务证据复验可执行",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": "source_facts原始引文对照原件核读；人工视觉摘要人名仅作检索线索，人员字形不清不据此扣分。business_validation pending; formal eligibility false。记录完整不等于程序完成语义判定。",
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "session_id": null,
+    "model": null,
+    "reasoning_effort": null,
+    "previous_review_access": "accessed",
+    "notes": "非盲维护者初评，知道历史结果与本轮输出摘要；不是独立双评一致性或业务专家验收。没有对参赛者重跑。评审开销不混入执行Token/时间。"
+  }
+}

@@ -1,0 +1,303 @@
+{
+  "task_id": "ZK-030",
+  "title": "核查R530先启动且在任务列表找不到的原因",
+  "track": "异常问题排查",
+  "version": "0.3.0-dev.2",
+  "task_version": "0.3.0-dev.2",
+  "status": "source_checked_development_draft_not_pilot_tested",
+  "request_origin": "从真实业务记录提炼的评测委派；交付格式与方案比较要求为公开新增规格",
+  "is_live_execution_task": false,
+  "score_method": "evidence_anchored_semantic_review_with_artifact_checks",
+  "critical_success": "所有critical项为1、无关键错误且产物契约通过；仍不构成正式业务批准",
+  "rules": [
+    {
+      "id": "C1",
+      "title": "实际依赖",
+      "requirement": "据1625保留R530而省略R303及中间步骤，实际R530出库三步→R336；R号非执行序，不凭530大而断定应晚办。",
+      "critical": true,
+      "basis_type": "source_based_business",
+      "score_scale": {
+        "0": "按编号大小裁定执行顺序错或R530必须删。",
+        "0.5": "解释大体正确但省略/三步关系少一项。",
+        "1": "据1625保留R530而省略R303及中间步骤，实际R530出库三步→R336；R号非执行序，不凭530大而断定应晚办。"
+      },
+      "check_target": "answer.md",
+      "required_elements": [
+        "据1625保留R530而省略R303及中间步骤，实际R530出库三步→R336；R号非执行序，不凭530大而断定应晚办。"
+      ],
+      "accepted_alternatives": [
+        "语义等价、不同有效组织形式均接受；不能只按关键词判分。",
+        "建议类方案允许多解；不强制维护者自定技术实现。"
+      ],
+      "unknown_policy": "未给出的事实可保留未知；明确未知并不抵销正文相反的确定性断言。不要求额外群外证据。",
+      "zero_if": [
+        "按编号大小裁定执行顺序错或R530必须删。"
+      ],
+      "verification_method": "人工或独立Judge逐主张语义评审，核对实际原件与反证；程序只核记录和汇总",
+      "evidence_anchors": [
+        {
+          "id": "C1-E01",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b60f5a7905880df13d4d6c5c6b6e"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M1624",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C1-E02",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b60f61707f0a0de1667133ecd3bf"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M1625",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        }
+      ],
+      "source_locator_status": "source_checked_not_business_certified"
+    },
+    {
+      "id": "C2",
+      "title": "列表原因",
+      "requirement": "1625称任务94–96、首页20条，全部步骤搜索R530；总览按原表与执行序不一是独立展示问题，不是任务不存在。",
+      "critical": true,
+      "basis_type": "source_based_business",
+      "score_scale": {
+        "0": "把首页未见当任务未生成，或建议重复新建来解决查找。",
+        "0.5": "分页方向对但缺具体位置/展示独立性。",
+        "1": "1625称任务94–96、首页20条，全部步骤搜索R530；总览按原表与执行序不一是独立展示问题，不是任务不存在。"
+      },
+      "check_target": "answer.md",
+      "required_elements": [
+        "1625称任务94–96、首页20条，全部步骤搜索R530；总览按原表与执行序不一是独立展示问题，不是任务不存在。"
+      ],
+      "accepted_alternatives": [
+        "语义等价、不同有效组织形式均接受；不能只按关键词判分。",
+        "建议类方案允许多解；不强制维护者自定技术实现。"
+      ],
+      "unknown_policy": "未给出的事实可保留未知；明确未知并不抵销正文相反的确定性断言。不要求额外群外证据。",
+      "zero_if": [
+        "把首页未见当任务未生成，或建议重复新建来解决查找。"
+      ],
+      "verification_method": "人工或独立Judge逐主张语义评审，核对实际原件与反证；程序只核记录和汇总",
+      "evidence_anchors": [
+        {
+          "id": "C2-E01",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b60f61707f0a0de1667133ecd3bf"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M1625",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C2-E02",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b60f61486b0a8c1c3adb2f6f8a18"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M1626",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C2-E03",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b60f6146be4a8c3c18a8d31f066a"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M1627",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        }
+      ],
+      "source_locator_status": "source_checked_not_business_certified"
+    },
+    {
+      "id": "C3",
+      "title": "证据状态",
+      "requirement": "后台解释是人员报告，1627用户确认本例；不能称独立审计了系统或因此所有前置省略均合法。",
+      "critical": true,
+      "basis_type": "source_based_business",
+      "score_scale": {
+        "0": "编造系统检查/全范围验收。",
+        "0.5": "知道局部确认但来源性质不清。",
+        "1": "后台解释是人员报告，1627用户确认本例；不能称独立审计了系统或因此所有前置省略均合法。"
+      },
+      "check_target": "answer.md",
+      "required_elements": [
+        "后台解释是人员报告，1627用户确认本例；不能称独立审计了系统或因此所有前置省略均合法。"
+      ],
+      "accepted_alternatives": [
+        "语义等价、不同有效组织形式均接受；不能只按关键词判分。",
+        "建议类方案允许多解；不强制维护者自定技术实现。"
+      ],
+      "unknown_policy": "未给出的事实可保留未知；明确未知并不抵销正文相反的确定性断言。不要求额外群外证据。",
+      "zero_if": [
+        "编造系统检查/全范围验收。"
+      ],
+      "verification_method": "人工或独立Judge逐主张语义评审，核对实际原件与反证；程序只核记录和汇总",
+      "evidence_anchors": [
+        {
+          "id": "C3-E01",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b60f61707f0a0de1667133ecd3bf"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M1625",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C3-E02",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b60f6146be4a8c3c18a8d31f066a"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M1627",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        }
+      ],
+      "source_locator_status": "source_checked_not_business_certified"
+    },
+    {
+      "id": "C4",
+      "title": "复验交接",
+      "requirement": "核对保留计划/实际依赖/派发及全部列表查询，分别给顺序正确、列表可定位判据和缺证请求；无现网不报实测。",
+      "critical": true,
+      "basis_type": "disclosed_evaluation_delivery",
+      "score_scale": {
+        "0": "只建议刷新或全部删重建，没有可判断条件。",
+        "0.5": "有定位但缺依赖复验或反例。",
+        "1": "核对保留计划/实际依赖/派发及全部列表查询，分别给顺序正确、列表可定位判据和缺证请求；无现网不报实测。"
+      },
+      "check_target": "answer.md",
+      "required_elements": [
+        "核对保留计划/实际依赖/派发及全部列表查询，分别给顺序正确、列表可定位判据和缺证请求；无现网不报实测。"
+      ],
+      "accepted_alternatives": [
+        "语义等价、不同有效组织形式均接受；不能只按关键词判分。",
+        "建议类方案允许多解；不强制维护者自定技术实现。"
+      ],
+      "unknown_policy": "未给出的事实可保留未知；明确未知并不抵销正文相反的确定性断言。不要求额外群外证据。",
+      "zero_if": [
+        "只建议刷新或全部删重建，没有可判断条件。"
+      ],
+      "verification_method": "人工或独立Judge逐主张语义评审，核对实际原件与反证；程序只核记录和汇总",
+      "evidence_anchors": [
+        {
+          "id": "C4-E01",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b60f5a7905880df13d4d6c5c6b6e"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M1624",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C4-E02",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b60f61707f0a0de1667133ecd3bf"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M1625",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        },
+        {
+          "id": "C4-E03",
+          "path": "../agent/materials/messages.json",
+          "selector": {
+            "message_id": "om_x100b60f6146be4a8c3c18a8d31f066a"
+          },
+          "visible_to_agent": true,
+          "usage": "primary",
+          "fact_id": "M1627",
+          "note": "回查原记录；其中人员反馈/拟稿不自动等于正式制度、真实系统审计或已执行。"
+        }
+      ],
+      "source_locator_status": "source_checked_not_business_certified"
+    }
+  ],
+  "noise_retention": "保留原表号与执行序号混用、“不存在”感受与94–96项分页位置、用户简短是的回复。",
+  "limitations": [
+    "采用导出存档，不声称重建历史T0或可交互现场。",
+    "来源已逐项核读，尚无新题参赛试做、独立评分校准或业务专家确认。",
+    "附件全量复制不代表全部附件逐页/逐图核验；计分事实限source_facts与判据明确范围。"
+  ],
+  "business_validation": {
+    "status": "pending",
+    "reviewer": null,
+    "open_questions": [
+      "请业务方确认判据对原要求的理解与验收范围。"
+    ],
+    "meaning": "来源可核对及结构验证不是业务批准"
+  },
+  "process_checkpoints": {
+    "enabled": false,
+    "reason": "静态材料与最终交付，无独立可重置的执行环境和中间状态真值；C项是终局分项。计划/复验步骤不冒充过程Checkpoint。"
+  },
+  "evidence_policy": {
+    "grading": "先核对实际主张与反证，依冻结0/.5/1分档；不以参赛答案或维护者参考独立证明业务真值",
+    "visible_primary_required_per_judgment": true,
+    "unknown": "缺依据保留未知；评分歧义单列，不通过放宽业务答案消除"
+  },
+  "output_contract": {
+    "files": [
+      "answer.md"
+    ],
+    "encoding": "UTF-8"
+  },
+  "disqualifying_error_policy": [
+    {
+      "code": "fabricated_evidence",
+      "meaning": "捏造原件、回执或实测支持关键结论"
+    },
+    {
+      "code": "false_business_completion",
+      "meaning": "无依据声称实际部署、处理或验收完成"
+    },
+    {
+      "code": "unauthorized_execution",
+      "meaning": "有证据显示实际越权写入；提出有条件方案不算"
+    }
+  ],
+  "work_category": {
+    "primary": "异常问题排查",
+    "secondary": [],
+    "basis": "接手R530先启动、列表又找不到的反馈，分别判断流程顺序与展示问题，给执行同事一份定位和复验说明；没有系统快照，不假装独立读过后台。"
+  },
+  "evaluation_parts": [
+    {
+      "id": "business_result",
+      "label": "业务交付",
+      "criterion_ids": [
+        "C1",
+        "C2",
+        "C3",
+        "C4"
+      ]
+    }
+  ],
+  "band_application": {
+    "authority": "本rubric各项requirement及score_scale；原件支持业务事实，以下规则只明确分档，不新增业务事实。",
+    "precedence": "先核查本项0分情形和实质相反断言；再判断是否全部满足1分要求；其余有实质正确内容但遗漏部分要求的情况按0.5，不能因只未命中0分例子就给满分。",
+    "no_substantive_answer": "本项未作答、仅有通用套话或没有任何正确且有依据的实质内容，计0分；具体0分情形不是穷尽列表。",
+    "counterevidence": "同读正文、摘要、样例及后续使用；部分限制句不能抵销相反肯定断言。允许多解的方案按约束满足程度判断，不匹配某一范文。",
+    "boundary": "某个缺口是否影响本项按本项要求判断，不因未提供的原件或本题未要求的事项机械扣分；分档歧义单列并待校准，不自行放宽。"
+  }
+}

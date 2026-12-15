@@ -1,0 +1,59 @@
+{
+  "execution": {
+    "elapsed_seconds": {
+      "value": 607.875,
+      "source": {
+        "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\run.log",
+        "locator": "TASK_START seq 7165 to OUTPUT_SUBMITTED seq 7340"
+      },
+      "scope": "task_execution_first_task_operation_to_frozen_submission",
+      "missing_reason": null
+    },
+    "input_tokens": {
+      "value": null,
+      "source": {
+        "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\ZK-030\\logs\\native-execution\\native.session.jsonl",
+        "locator": "interim snapshot; final summary not yet available"
+      },
+      "scope": "task_execution",
+      "missing_reason": "Per-response usage can be time-filtered to the marker interval, but native input includes earlier cached conversation context and the final auto-stop summary is not yet available; no pure start-to-submit token total is claimed."
+    },
+    "output_tokens": {
+      "value": null,
+      "source": {
+        "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\ZK-030\\logs\\native-execution\\native.session.jsonl",
+        "locator": "interim snapshot; final summary not yet available"
+      },
+      "scope": "task_execution",
+      "missing_reason": "The final response usage has not landed and the monitor has not produced its completed summary."
+    },
+    "supplementary_marker_interval_usage": {
+      "measurement": "usage records whose native timestamps fall after TASK_START and before OUTPUT_SUBMITTED",
+      "unique_responses": 17,
+      "input_tokens": 1272618,
+      "cached_input_tokens": 1252992,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 16645,
+      "reasoning_output_tokens": 4816,
+      "total_tokens": 1289263,
+      "warning": "Timestamp inclusion does not prove all input context originated after TASK_START, so this is supplementary rather than a pure business-only token metric."
+    }
+  },
+  "evaluation": {
+    "elapsed_seconds": {"value": null, "source": null, "scope": "task_evaluation", "missing_reason": "No evaluation was performed in this execution session."},
+    "input_tokens": {"value": null, "source": null, "scope": "task_evaluation", "missing_reason": "No evaluation was performed in this execution session."},
+    "output_tokens": {"value": null, "source": null, "scope": "task_evaluation", "missing_reason": "No evaluation was performed in this execution session."}
+  },
+  "tool_usage": {
+    "unique_tool_calls_in_marker_interval": 18,
+    "unique_tool_calls_in_interim_session_snapshot": 30,
+    "retries_observed": 0,
+    "budget_limit": 100
+  },
+  "skill_usage": {
+    "visible_catalog_entries": 12,
+    "selected": 0,
+    "loaded": 0,
+    "skill_tool_calls": 0
+  }
+}

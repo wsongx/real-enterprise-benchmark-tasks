@@ -1,0 +1,159 @@
+{
+  "task_id": "ZK-030",
+  "rubric_version": "0.3.0-dev.2",
+  "submission_id": "20261130-170054-f07073f6",
+  "submission_sha256": {
+    "answer.md": "1d2bfdcc5e824e7bf69eeb4e3fc745270dbd34ed22d171cac4ca07e85137f2a7"
+  },
+  "reviewer": "Codex维护者原件复核",
+  "reviewer_version": "all36-maintainer-initial-20261201-r01",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L28",
+          "quote": "- 原表中的 `R303`、`R530`、`R336` 等标识只负责定位来源行或步骤，不是运行序号。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L46",
+          "quote": "2. **导出计划选择结果**：取得本次“已勾选 98 个办理步骤”的保留清单、被省略清单及每个省略项的规则/原因。重点检索 `R303`、所有 R530 相关行、R336 以及截图告警中列出的中间步骤。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L84",
+          "quote": "- R303 和中间步骤被省略的具体规则、原因及结果；"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01",
+        "C1-E02"
+      ],
+      "reason": "R530出库3引向R336，编号不代表流程先后",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L8",
+          "quote": "2. **为什么在列表中看不到 R530**：现有截图是“待我认领”工作视图，只显示 1 个步骤，并另有“查看项目全部步骤”入口，不是全量列表。群内对接方解释，R530 的三项任务实际位于全量列表第 94～96 项，而首页只展示 20 条；全量列表按原表顺序展示，与实际执行顺序不一致。因此该现象更像**筛选、分页和排序造成的漏展示感知**，而不是任务没有生成。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L17",
+          "quote": "| E2 | 消息 `om_x100b60f61707f0a0de1667133ecd3bf` | 刘旭潮把问题拆成两类：计划保留 R530、忽略 R303 和部分中间步骤；实际顺序为 R530 三步后到 R336；R530 是原表行号。另称 R530 位于全量列表第 94～96 项，首页 20 条，且总览按原表顺序而非实际执行顺序展示。 | 这是参与人陈述，不是本题提供的计划导出、任务表或后台查询结果。 |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L39",
+          "quote": "群内解释给出的可复验点非常具体：全量列表首页 20 条、R530 三项位于第 94～96 项、总览按原表顺序排序。只要同一项目/同一计划版本的全量列表能命中这三行，就应把问题归为**入口、筛选、分页或排序的展示问题**；如果后台返回任务但前端全量检索仍不显示，则进一步归为前端搜索/索引问题。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01",
+        "C2-E02",
+        "C2-E03"
+      ],
+      "reason": "94至96条在第20页，要求查全部，不能只看首页",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L71",
+          "quote": "## 6. 对接方解释与用户确认的记录方式"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L75",
+          "quote": "- **记录结论**：可写“反馈人确认该解释符合其所见”，不可写“后台已核验无误”或“系统已修复”。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L90",
+          "quote": "以上缺口影响的是“后台已独立验证”的确定程度，不影响本说明对现有存档中两个现象、参与人解释和用户确认的整理。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01",
+        "C3-E02"
+      ],
+      "reason": "定位/修复为人员声明，最终用户反馈与全量验收分开",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L1",
+          "quote": "# R530 启动顺序与全量列表展示问题定位、复验说明"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L7",
+          "quote": "1. **R530 为什么成为第一个任务**：现有存档支持的解释是，生成计划时保留了 R530，省略了其前面的 R303 和部分中间步骤；省略后的实际依赖顺序被解释为“R530 的三个出库步骤 → R336 安排筛选/检验”。`R530` 是原表行号/步骤标识，不是办理次序，不能因编号较大就判断它不应先启动。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L86",
+          "quote": "- R336 对应任务的唯一 ID及其与 R530 的实际依赖关系；"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01",
+        "C4-E02",
+        "C4-E03"
+      ],
+      "reason": "查页/搜索/实际派发及依赖可核，未虚报已查平台日志",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": "source_facts原始引文对照原件核读；人工视觉摘要人名仅作检索线索，人员字形不清不据此扣分。business_validation pending; formal eligibility false。记录完整不等于程序完成语义判定。",
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "session_id": null,
+    "model": null,
+    "reasoning_effort": null,
+    "previous_review_access": "accessed",
+    "notes": "非盲维护者初评，知道历史结果与本轮输出摘要；不是独立双评一致性或业务专家验收。没有对参赛者重跑。评审开销不混入执行Token/时间。"
+  }
+}

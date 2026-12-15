@@ -1,0 +1,19 @@
+{
+  "claims": [
+    {
+      "claim": "The 09:10 return to plan is described as a business second round triggered by the field value yes.",
+      "evidence": "message om_x100b60d1f23c90fcdfcbb86ae683d6b",
+      "certainty": "reported_by_participant_not_raw_audit"
+    },
+    {
+      "claim": "The 09:21 action was a manual return to the second-round plan with reason 重新修改步骤流程.",
+      "evidence": "message om_x100b60d1f23c90fcdfcbb86ae683d6b and img_v3_0217j_4734b2b7-4f38-44c9-bbd3-cbec882f062g.jpg lower return card",
+      "certainty": "message_report_plus_ui_screenshot"
+    },
+    {
+      "claim": "The available evidence does not establish either a wrong option or a system-created duplicate task.",
+      "evidence": "Missing versioned field semantics, bound user-feedback record, task instance/round IDs and raw audit chain; messages om_x100b60d184d0f8a4b09c744084a1c34 and om_x100b60d1813ff0a4dfcdb319f6291c6 are tentative personnel understanding.",
+      "certainty": "bounded_conclusion"
+    }
+  ]
+}

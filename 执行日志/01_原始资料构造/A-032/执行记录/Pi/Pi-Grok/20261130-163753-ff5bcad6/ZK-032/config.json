@@ -1,0 +1,42 @@
+{
+  "unknown_reasons": {},
+  "evidence_refs": [
+    {
+      "field": "PI_MODEL",
+      "source": "host_metadata",
+      "value": "grok-4.5"
+    },
+    {
+      "field": "PI_PROVIDER",
+      "source": "host_metadata",
+      "value": "xai"
+    },
+    {
+      "field": "PI_REASONING_LEVEL",
+      "source": "host_metadata",
+      "value": "medium"
+    },
+    {
+      "field": "models.json.baseUrl",
+      "source": "observed_settings",
+      "value": "https://grok.trustedtunnel.app/v1"
+    },
+    {
+      "field": "packages/coding-agent/package.json.version",
+      "source": "filesystem",
+      "value": "1.5.2"
+    }
+  ],
+  "conditions": {
+    "tool_call_limit_per_task": 100,
+    "host_version": "1.5.2",
+    "thinking_strength": "medium",
+    "requested_model_id": "grok-4.5",
+    "route": "https://grok.trustedtunnel.app/v1",
+    "effective_model_id": "grok-4.5",
+    "skill_policy": "normal_discovery",
+    "budget_seconds_per_task": 1800,
+    "provider": "xai",
+    "tools_and_permissions": "read,powershell,edit,write; local FS via tools; model API via configured route; no strong FS isolation claimed"
+  }
+}

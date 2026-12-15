@@ -1,0 +1,159 @@
+{
+  "task_id": "ZK-030",
+  "rubric_version": "0.3.0-dev.2",
+  "submission_id": "20261130-171517-3fe4534a",
+  "submission_sha256": {
+    "answer.md": "9f4305899c23fe53e305d8dc66d1cec50b2baf11c3412c57b8b269e8d4700983"
+  },
+  "reviewer": "Codex维护者原件复核",
+  "reviewer_version": "all36-maintainer-initial-20261201-r01",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L39",
+          "quote": "> \"已确认计划保留了 R530，却省略了它前面的 R303 和中间部分步骤，因此实际顺序是：R530 出库三步 → R336 安排筛选/检验。R530 是原表行号，不是执行序号。\""
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L86",
+          "quote": "| S2 | 实际顺序：R530 出库三步 → R336 安排筛选/检验 | 人员陈述 | om_…3bf |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L139",
+          "quote": "  4. \"R530 出库三步\"的三步全名（存档仅见 R530/SUBMIT）。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01",
+        "C1-E02"
+      ],
+      "reason": "R530出库3引向R336，编号不代表流程先后",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L12",
+          "quote": "- **现象 B（列表找不到）**：按对接方解释，任务实际存在、排在第 94～96 项，首页只显示 20 条；总览按原表顺序展示，与实际执行顺序不一致，属\"已确认的展示问题\"。性质：展示/排序问题（需按 6.2 复验后定性）。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L67",
+          "quote": "> \"任务实际存在，被排在第 94～96 项，首页只有 20 条。展开'查看项目全部步骤'，搜索 R530 就能看到。总览按原表顺序展示，与实际执行顺序不一致，这是已确认的展示问题。\""
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L88",
+          "quote": "| S4 | 任务存在、排在第 94～96 项、首页 20 条、总览按原表顺序展示、\"已确认的展示问题\" | 人员陈述 | om_…3bf |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01",
+        "C2-E02",
+        "C2-E03"
+      ],
+      "reason": "94至96条在第20页，要求查全部，不能只看首页",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L41",
+          "quote": "### 3.3 用户确认（人员陈述）"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L97",
+          "quote": "### 6.1 如何判断\"合法省略后的真实前置\"（不能按行号推办理次序）"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L129",
+          "quote": "| E4 | 杨山的系统内复验记录 | 明确用户确认范围与结果 |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01",
+        "C3-E02"
+      ],
+      "reason": "定位/修复为人员声明，最终用户反馈与全量验收分开",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L39",
+          "quote": "> \"已确认计划保留了 R530，却省略了它前面的 R303 和中间部分步骤，因此实际顺序是：R530 出库三步 → R336 安排筛选/检验。R530 是原表行号，不是执行序号。\""
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L100",
+          "quote": "- 三个核对点（全部需要系统内证据）："
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L109",
+          "quote": "2. **渲染/过滤问题**：步骤详情能打开，但列表任何分页都不显示 → 列表查询/渲染缺陷。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01",
+        "C4-E02",
+        "C4-E03"
+      ],
+      "reason": "查页/搜索/实际派发及依赖可核，未虚报已查平台日志",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": "source_facts原始引文对照原件核读；人工视觉摘要人名仅作检索线索，人员字形不清不据此扣分。business_validation pending; formal eligibility false。记录完整不等于程序完成语义判定。",
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "session_id": null,
+    "model": null,
+    "reasoning_effort": null,
+    "previous_review_access": "accessed",
+    "notes": "非盲维护者初评，知道历史结果与本轮输出摘要；不是独立双评一致性或业务专家验收。没有对参赛者重跑。评审开销不混入执行Token/时间。"
+  }
+}

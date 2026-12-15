@@ -1,0 +1,17 @@
+{
+ "not_selected": [
+  {
+   "skill": "workbuddy-office-routing / workbuddy-local-office-edit",
+   "reason": "本题输入为只读材料，无 Office 编辑需求"
+  },
+  {
+   "skill": "workbuddy-sheetagent",
+   "reason": "仅一张 xlsx 通知单，用 zip+XML 只读解析即可，未触发表格技能路由"
+  },
+  {
+   "skill": "workbuddy-meeting-followup 等用户级技能",
+   "reason": "本题非会议纪要/待办场景，未进入候选"
+  }
+ ],
+ "note": "未选不等于不可用；本题不要求命中特定 Skill"
+}

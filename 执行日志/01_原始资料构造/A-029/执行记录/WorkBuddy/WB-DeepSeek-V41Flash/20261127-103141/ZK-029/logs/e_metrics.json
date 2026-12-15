@@ -1,0 +1,60 @@
+{
+ "execution": {
+  "elapsed_seconds": {
+   "value": 294.23,
+   "source": {
+    "path": "run.log",
+    "locator": "seq 719 TASK_START monotonic_ns 609253437539700 → seq 1637 OUTPUT_SUBMITTED monotonic_ns 609547669819900"
+   },
+   "scope": "task_execution",
+   "measurement_note": "从 mark start（首次读题前）到 mark submit（冻结 output），含材料读取、PDF/图片核对、日志写入与工具开销"
+  },
+  "input_tokens": {
+   "value": null,
+   "source": {
+    "path": "logs/native-execution/native.session.jsonl",
+    "locator": "提交时未定稿"
+   },
+   "scope": "task_execution",
+   "missing_reason": "原生 usage 在最终回复后仍会增长；停止采集由用户在回复结束后执行，提交时点无可归属的最终逐题 Token，不估算"
+  },
+  "output_tokens": {
+   "value": null,
+   "source": {
+    "path": "logs/native-execution/native.session.jsonl",
+    "locator": "提交时未定稿"
+   },
+   "scope": "task_execution",
+   "missing_reason": "同上，MODEL_USAGE 待 stop 后由 NATIVE_USAGE_SUMMARY 汇总"
+  }
+ },
+ "evaluation": {
+  "elapsed_seconds": {
+   "value": null,
+   "source": {},
+   "scope": "task_evaluation",
+   "missing_reason": "本题未开展评审，独立 Judge 另行进行"
+  },
+  "input_tokens": {
+   "value": null,
+   "source": {},
+   "scope": "task_evaluation",
+   "missing_reason": "未评审"
+  },
+  "output_tokens": {
+   "value": null,
+   "source": {},
+   "scope": "task_evaluation",
+   "missing_reason": "未评审"
+  }
+ },
+ "budget": {
+  "wall_clock_minutes_per_task": 30,
+  "tool_calls_per_task": 100,
+  "host_enforced": null,
+  "used_wall_clock_seconds": 294.23,
+  "note": "预算内完成"
+ },
+ "checkpoint_status": "not_defined",
+ "checkpoint_scores": []
+}

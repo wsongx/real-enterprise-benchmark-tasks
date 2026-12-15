@@ -1,0 +1,30 @@
+ZK-030 run log
+started: session benchmark execute
+budget_guidance: 30min / ~100 tool calls
+
+reads:
+- input/task.md
+- input/materials_manifest.json
+- input/materials/chat.md
+- input/materials/messages.json
+- input/materials/存档说明.md
+- input/materials/ZKHW-AI应用-管理运营/lark-im-resources/img_v3_0217h_653c3502-f5d6-4465-9136-3ec550f3cffg.jpg (OCR/description)
+- input/materials/ZKHW-AI应用-管理运营/lark-im-resources/img_v3_0217h_10d66013-79e7-4021-924b-540ad66b79cg.jpg (OCR/description)
+- listed input tree via PowerShell Get-ChildItem
+
+not_read:
+- evaluator/, rubric, scores, other ZK-* folders, prior runs
+- no network / no external systems / no people contact
+
+skills: none loaded
+
+errors_recoveries: none
+
+outputs:
+- output/answer.md (UTF-8)
+  covers: two phenomena split;对接解释+用户确认;检索与需补计划/任务证据;
+  how to judge合法省略真实前置 vs 列表漏展示;行号≠办理次序;
+  evidence by message_id and image paths; no fake backend read
+
+boundary: static archive only; no claim of backend/plan file inspection or fix verification
+done.

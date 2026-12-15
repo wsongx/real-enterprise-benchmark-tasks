@@ -1,0 +1,30 @@
+ZK-031 run.log
+start: local static archive task
+budget_guidance: 30min / ~100 tool calls
+
+reads:
+- input/task.md
+- input/materials_manifest.json
+- input/materials/存档说明.md
+- input/materials/chat.md
+- input/materials/messages.json
+- input/materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217j_d8273149-85e3-47ac-a267-fbf49e8ab9dg.jpg (旁路：不合格品流程，未作主因)
+- input/materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217j_81195b6d-7199-4c81-a0d1-6cfa9f9b99dg.jpg (旁路)
+- input/materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217j_4734b2b7-4f38-44c9-bbd3-cbec882f062g.jpg (主证据：等待前序返工)
+
+scope:
+- only input/ tree; no evaluator; no network; no production write; no people contact
+- no project re-run
+
+skills: none loaded
+
+errors_recoveries: none
+
+deliverable:
+- output/answer.md (UTF-8)
+- distinguishes business second-round (field=是), manual return target, rejects unproven system-duplicate
+- lists missing evidence to confirm wrong option vs process change
+- evidence cites message_ids and image paths
+
+submit_boundary: answer based on provided archive only; form audit and user-opinion content marked 待确认
+end: ok

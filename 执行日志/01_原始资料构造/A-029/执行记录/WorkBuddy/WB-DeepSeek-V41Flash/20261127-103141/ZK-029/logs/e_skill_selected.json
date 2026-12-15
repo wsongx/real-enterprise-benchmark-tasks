@@ -1,0 +1,13 @@
+{
+ "explicit_user_request": false,
+ "selected_skill": "workbuddy-pdf",
+ "selection_reason": "本题三份 PDF 为纯图片扫描件（仅 DCTDecode 图像，无 ToUnicode/字体），需专业 PDF 读取能力；按宿主 Skill 描述自主选择",
+ "host_routing": "模型自主命中，用户未点名",
+ "attempt": {
+  "command": "sh <skill_dir>/scripts/run.sh --help",
+  "result": "CLI not found（查找 WORKBUDDY_PDF、bin/windows-x86_64/workbuddy-pdf.exe、PATH 均未命中）",
+  "exit_code": 127,
+  "interpretation": "本机未安装该 CLI，非 69 未就绪"
+ },
+ "fallback": "按 Skill 指引不自行下载二进制；改用纯 Python 解包 PDF 内嵌 DCTDecode JPEG 并逐页目视核对，属读取方式替代，不改变业务材料"
+}
