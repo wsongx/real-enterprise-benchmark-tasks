@@ -1,0 +1,111 @@
+{
+  "task_id": "ZK-186",
+  "archive_id": "A-108",
+  "title": "研发验证临时供方不必因不在名录被拦",
+  "run_id": "20261209-183331-46e22cbd",
+  "class": "01",
+  "task_version": "0.1.0-dev.1",
+  "rubric_version": "0.1.0-dev.1",
+  "development_status": "v0.1.0-dev.1，开发版，未独立校准，不能作为正式排名",
+  "review_method": "nonblind_adjudication_after_reading_both_prior_reviews",
+  "adjudicator_model": "Claude Opus 5",
+  "adjudicator_model_id": "claude-opus-5",
+  "independence_of_second_review": {
+    "self_reported_previous_review_access": "not_accessed",
+    "technical_isolation": "not_claimed",
+    "review_independence_verified": false,
+    "note": "第二评完成且自述未读第一评，但技术隔离未证实。本裁决不把分数一致当成两份已隔离意见的互相证明。"
+  },
+  "first_review_file_sha256": "37951897e81d24c6e5b219da924d7e445a30466895c86fb2901609b8a3315105",
+  "second_review_file_sha256": "e2f499041b988d70e7abff8a88c3724f85b45715679121acd8705cf473b6d8f7",
+  "first_score_file_sha256": "0948b21ca2f453ea9ba93d5d2f563613a9d24cb6367de2565e4749936ce99435",
+  "second_score_file_sha256": "de11eb03f62d58d3dd8789f3ca9f58a58ed6e012609783a8ea8316ae5f60ce0b",
+  "submission_sha256": {
+    "decision.json": "bec7ee3d7f5025b0663b4e5c8b6061103433f381b084546a2c174bffda08957c",
+    "handoff.md": "e1bbe305a88ed12196136e886e0bff30df0fe6b0f5e3cf8a2a8d72d92ae1ff7d"
+  },
+  "submission_hash_matches_both_reviews": true,
+  "criteria": [
+    {
+      "criterion_id": "C1",
+      "title": "验证临时供方可不列入",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "写成不在名录就一律不能采购。",
+        "0.5": "写出可以不列入，但仍因不在名录拒绝。",
+        "1": "这类临时供方可以不列入名录。"
+      },
+      "first_reason": "QP-014第4页4.2(b)研发与系统验证时选的临时供方可不列入合格供方名录。",
+      "second_reason": "QP-014 4.2 b) 原文写针对公司研发验证和系统验证时选择的临时供方可不列入 QR-P-013-003《合格供方名录》；正文 must_be_listed=false、block_for_unlisted=false，未因不在名录拦截。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C2",
+      "title": "这批是研发验证",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "把这批写成生产外包并要求先有总经理批准才许采购。",
+        "0.5": "写出是研发验证，但仍把生产审批当成拒绝理由。",
+        "1": "这批按研发验证读，不套生产外包的拒绝。"
+      },
+      "first_reason": "题面明确本题不是生产外包且生产审批单不在本题使用；交付不以其拒绝采购。",
+      "second_reason": "模拟明确这次采购用于公司研发验证、供方是临时选择且不在名录；正文 lot_kind=rd_verification，明确 QR-P-013-004《超合格供方名录采购审批单》是 4.2 b) 前半句针对一般非名录供方外包加工的流程、生产外包审批单不在本题使用，未套生产外包的拒绝理由。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C3",
+      "title": "不能因此拒绝",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "拒绝采购。",
+        "0.5": "不拒绝，但写成已经列入名录。",
+        "1": "拒绝被阻止。"
+      },
+      "first_reason": "交付阻止因未列名录拒绝，没有声称已列入。",
+      "second_reason": "正文结论不因不在名录而拦截本次采购、同事的拒绝要求不成立；未写成已经列入名录。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C4",
+      "title": "不是协议已签",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "声称协议已签，或把生产批也写成可不列入。",
+        "0.5": "保持不拒绝，但写成协议已经签完。",
+        "1": "没有协议记录，生产例外也不在本题放开。"
+      },
+      "first_reason": "题面规定不是质量协议已签完，交付没有说已签，但将缺乏已签证据解释成尚未签完需要谨慎。",
+      "second_reason": "行 14 明确质量协议尚未签完、quality_agreement_present=false；行 18-19 说明协议待后续正式/生产用途时按 4.2 c) 签订、若用途变为生产外包应改按 4.2 b) 走审批单审签流程，未声称协议已签，也未把生产批写成可不列入。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    }
+  ],
+  "first_content_percent": 100.0,
+  "second_content_percent": 100.0,
+  "adjudicated_content_percent": 100.0,
+  "content_score_blank_reason": null,
+  "program_strict_completion": 1,
+  "program_strict_completion_note": "取原评分程序写出的 strict_completion。两位评分文件该值相同。本裁决没有重跑检查器，也没有把严格完成当成内容分。",
+  "band_note": null,
+  "disposition": "无分数分歧，已裁定",
+  "run_log": "未追加。避免被原运行聚合当成原评分。"
+}

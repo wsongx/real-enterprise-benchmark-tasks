@@ -1,0 +1,16 @@
+{
+  "scope": "post_monitor_stop",
+  "activity": "监控自动停止后的核对：读取 monitor_summary.json、查询本题收尾事件、按 01 类计划范围重做 run.log 结构检查、与同轮 ZK-183/184/185 的缺口对比",
+  "calls": [
+    "TaskOutput 读取 watch 进程退出结果（exit 0，attribution accepted）",
+    "Bash 读取 ZK-188/logs/native-execution/monitor_summary.json（两次，键值核对）",
+    "Bash 查询 run.log 中本题 NATIVE_USAGE_SUMMARY/TASK_METRICS/MONITOR_AUTO_STOP/MONITOR_END",
+    "Bash 运行 benchmark_runlog.py check 生成 log_check_ZK-188_poststop.json",
+    "Bash 对比同轮其他题的 record_gaps",
+    "Bash 追加本条 POSTPROCESS_USAGE（本条本身也发生在停止之后）"
+  ],
+  "not_done": "未重新解题、未修改 output、未评分、未向飞书写表",
+  "file_scope_note": "仅读取本题 logs 与本轮 run.log；未读取其他题产物、evaluator 或参考答案",
+  "accounting_note": "上述调用发生在 monitor_summary.json 快照之后，不计入该快照的 47 次调用与 4,128,224/26,776 Token；原快照不覆盖停止后的后续调用，也不声称覆盖全部账单",
+  "pending_rows_after": "归档队列待同步 137 条（本轮未写入飞书）"
+}

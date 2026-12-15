@@ -1,0 +1,82 @@
+{
+  "task_id": "ZK-064",
+  "session_id": "zk-064-20261204-154124-76989de0",
+  "returncode": 0,
+  "timed_out": false,
+  "elapsed_seconds": 51.881,
+  "session_files": [
+    "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261204-154124-76989de0\\ZK-064\\logs\\native-execution\\sessions\\2026-12-04T07-41-25-522Z_zk-064-20261204-154124-76989de0.jsonl"
+  ],
+  "usage_dirs": [
+    "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261204-154124-76989de0\\ZK-064\\logs\\native-execution\\sessions\\2026-12-04T07-41-25-522Z_zk-064-20261204-154124-76989de0.usage"
+  ],
+  "usage": {
+    "calls": 8,
+    "raw_input_tokens": 14842,
+    "cache_read_tokens": 70784,
+    "cache_write_tokens": 0,
+    "input_tokens_including_cache": 85626,
+    "output_tokens": 2810,
+    "reasoning_tokens": 619,
+    "total_tokens": 88436,
+    "uncached_input_tokens": 14842,
+    "metrics": {
+      "session_id": "zk-064-20261204-154124-76989de0",
+      "session_file": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261204-154124-76989de0\\ZK-064\\logs\\native-execution\\sessions\\2026-12-04T07-41-25-522Z_zk-064-20261204-154124-76989de0.jsonl",
+      "scope": "all_session_entries",
+      "input_tokens_include_cache": true,
+      "input_tokens": 85626,
+      "uncached_input_tokens": 14842,
+      "output_tokens": 2810,
+      "cache_read_tokens": 70784,
+      "cache_write_tokens": 0,
+      "total_tokens": 88436,
+      "usage_records": 8,
+      "unknown_usage_records": 0,
+      "partial_usage_records": 0,
+      "usage_complete": true,
+      "question_timing": {
+        "boundary": "One submission until agent_settled; steering and queued follow-ups belong to the same question",
+        "duration_includes": [
+          "model_calls",
+          "tools",
+          "automatic_retries",
+          "compaction",
+          "blocking_ui_wait"
+        ],
+        "execution_duration_excludes": [
+          "blocking_ui_wait"
+        ],
+        "total_questions": 1,
+        "measured_questions": 1,
+        "unavailable_questions": 0,
+        "incomplete_questions": 0,
+        "running_questions": 0,
+        "measured_total_duration_ms": 50962,
+        "invalid_timing_entries": 0
+      }
+    },
+    "usage_jsonl": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261204-154124-76989de0\\ZK-064\\logs\\native-execution\\sessions\\2026-12-04T07-41-25-522Z_zk-064-20261204-154124-76989de0.usage\\usage.jsonl",
+    "metrics_path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261204-154124-76989de0\\ZK-064\\logs\\native-execution\\sessions\\2026-12-04T07-41-25-522Z_zk-064-20261204-154124-76989de0.usage\\metrics.json",
+    "dedup_key": "response_id",
+    "note": "raw_input approximated by uncached_input_tokens in token-usage extension; metrics.input_tokens may include cache"
+  },
+  "artifacts": [
+    {
+      "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261204-154124-76989de0\\ZK-064\\output\\answer.md",
+      "sha256": "364fe49c4ae9900cc8d73a30637ae817d41e8b83db8ff92cfbdbd7687cb86a69",
+      "bytes": 3158,
+      "rel": "answer.md"
+    },
+    {
+      "path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261204-154124-76989de0\\ZK-064\\output\\decision.json",
+      "sha256": "260ff8037a94d95a5ac24e52ca15a72098d67f2025d497838c0c76ecdc3928a8",
+      "bytes": 110,
+      "rel": "decision.json"
+    }
+  ],
+  "final_reply_path": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261204-154124-76989de0\\ZK-064\\logs\\native-execution\\final_reply.txt",
+  "events_jsonl": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261204-154124-76989de0\\ZK-064\\logs\\proc\\events.jsonl",
+  "stderr": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261204-154124-76989de0\\ZK-064\\logs\\proc\\stderr.txt",
+  "token_scope": "task_execution_session_usage_jsonl_dedup_response_id"
+}

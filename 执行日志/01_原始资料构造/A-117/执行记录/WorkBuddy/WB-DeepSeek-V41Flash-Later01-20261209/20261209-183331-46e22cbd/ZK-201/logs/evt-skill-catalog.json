@@ -1,0 +1,22 @@
+{
+  "catalog_source": "宿主注入的 available_skills 列表（用户级 C:\\Users\\Admin\\.workbuddypro\\skills、workbuddy-builtin、connector-plugins-official 等）",
+  "visible_count_note": "会话内可见技能条目约 80 项（用户级 8、内置 14、飞书连接器 30+、乐享 1、find-skills 1 等）；宿主未暴露目录清单文件路径，无法给出目录级哈希",
+  "catalog_hash": null,
+  "catalog_hash_missing_reason": "宿主以系统提示注入技能名称与描述，未提供目录清单文件或其哈希",
+  "relevant_entries": [
+    {
+      "name": "zkhw-enterprise-data",
+      "description_short": "从当前任务可见上下文提取用户原文、AI 交付正文与输入输出文件，复用已有飞书写表能力归档",
+      "scope": "user-level",
+      "resolution_error": null
+    },
+    {
+      "name": "workbuddy-meeting-followup",
+      "description_short": "整理会议纪要、飞书妙记链接，维护承诺账本与待办",
+      "scope": "user-level",
+      "resolution_error": null
+    }
+  ],
+  "business_skill_needed": false,
+  "note": "本题为转写材料判读与交接说明撰写，无对应业务技能；未检索或安装新技能"
+}

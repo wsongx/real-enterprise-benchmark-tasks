@@ -1,0 +1,21 @@
+{
+  "retry_of": "TOOL_ERROR: workbuddy-pdf CLI 127",
+  "alternative": "本机 Anaconda Python 3 + PyMuPDF(fitz) 只读 get_text 逐页提取，输出 logs/extract/pdf_text.txt",
+  "attempts": [
+    {
+      "step": "检查宿主内置 python 的 fitz/pdfplumber/pypdf/PyPDF2/pdfminer",
+      "result": "全部缺失"
+    },
+    {
+      "step": "检查 D://anaconda//python.exe 的同类库",
+      "result": "fitz 可用"
+    },
+    {
+      "step": "fitz 提取 24 页文本",
+      "result": "success，50332 字节"
+    }
+  ],
+  "result": "success",
+  "note": "未安装任何新包，未改动原件；仅换用本机既有只读解析能力。",
+  "observed_at": "2026-12-10T10:57:35+08:00"
+}

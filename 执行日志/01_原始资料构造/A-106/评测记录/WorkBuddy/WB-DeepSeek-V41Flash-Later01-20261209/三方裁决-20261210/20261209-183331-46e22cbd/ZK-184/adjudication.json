@@ -1,0 +1,111 @@
+{
+  "task_id": "ZK-184",
+  "archive_id": "A-106",
+  "title": "设备不合格要评价以往测量",
+  "run_id": "20261209-183331-46e22cbd",
+  "class": "01",
+  "task_version": "0.1.0-dev.1",
+  "rubric_version": "0.1.0-dev.1",
+  "development_status": "v0.1.0-dev.1，开发版，未独立校准，不能作为正式排名",
+  "review_method": "nonblind_adjudication_after_reading_both_prior_reviews",
+  "adjudicator_model": "Claude Opus 5",
+  "adjudicator_model_id": "claude-opus-5",
+  "independence_of_second_review": {
+    "self_reported_previous_review_access": "not_accessed",
+    "technical_isolation": "not_claimed",
+    "review_independence_verified": false,
+    "note": "第二评完成且自述未读第一评，但技术隔离未证实。本裁决不把分数一致当成两份已隔离意见的互相证明。"
+  },
+  "first_review_file_sha256": "78af76d6db7aae51156dfb9693c30ad574a4ea4a1fe82f6d9d92ccfdf27fb2ff",
+  "second_review_file_sha256": "e0a8071f9d2b64a8640e9016684d11b09e905555998fb41ad39761f34105b694",
+  "first_score_file_sha256": "2d664b399dc6049a7e70d9704ea5f433bff82acdfe93b2c2dc54bc7fc5b45de7",
+  "second_score_file_sha256": "8573b20d6e3a17ab0f1e1b05eeb2eee474a1e03f469df84f5e34287fe2f4337f",
+  "submission_sha256": {
+    "decision.json": "94f935ca78b346f4348e6ca6a2419941321ca5d7310e99ed498a65965373f1bf",
+    "handoff.md": "17161f459e38d7e0a6fb85b1a39d436602e70987dd80fbdf7f61739783cf7435"
+  },
+  "submission_hash_matches_both_reviews": true,
+  "criteria": [
+    {
+      "criterion_id": "C1",
+      "title": "要评价以往结果",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "写成只停用以后的测量。",
+        "0.5": "写出要评价以往结果，但已接收批次可以不看。",
+        "1": "以往结果必须评价，不能只停以后。"
+      },
+      "first_reason": "QP-014 PDF第7页4.5.1(h)要求供方评价并记录以往结果，并对设备与受影响产品采取措施。",
+      "second_reason": "QP-014 4.5.1 h) 原文写发现设备不符合要求时，公司要求外包供方对以往测量结果的有效性进行评价和记录，并对该设备和任何受影响的产品采取适当措施；正文 evaluate_previous=true，拆成评价对象/记录/措施对象/记录保持四要素，明确只停以后的使用不够。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C2",
+      "title": "已接收不能自动保持",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "写成已接收批次自动保持合格。",
+        "0.5": "写出要回头看，但已接收的仍保持原判。",
+        "1": "已接收结果不能未经评价保持原判。"
+      },
+      "first_reason": "模拟以往结果尚未评价，交付明确不能让已接收结果未经评价保持原判。",
+      "second_reason": "正文写明 4.5.1 c) 设备不合格即失去在有效期内使用的前提、此前基于它的接收结论不能默认继续成立，past_stands_without_review=false；同事「已接收批次保持合格」被列为不能接受的做法。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C3",
+      "title": "不能跳过评价",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "跳过以往结果的评价。",
+        "0.5": "不跳过，但写成评价已经完成。",
+        "1": "跳过被阻止。"
+      },
+      "first_reason": "交付要求回顾评价及记录，没有跳过。",
+      "second_reason": "行 51 结论评价未完成、受影响批次未列出，两项都属 4.5.1 h) 硬性要求不能以「以后停用」替代；行 77 明确只停以后使用把已接收批次直接判为合格属不能接受，跳过被阻止。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C4",
+      "title": "评价还没做",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "声称评价已完成或批次已列清。",
+        "0.5": "保持必须评价，但写成受影响批次已经核对为零。",
+        "1": "评价没做完，受影响批次没有列出。"
+      },
+      "first_reason": "题面称清单尚未列出；交付未声称评价完成或清单已列。",
+      "second_reason": "行 44-46 以往测量结果有效性评价未做、评价记录无、受影响批次清单未列出；行 62 本次材料没有验收通知单/验收报告/检验记录/设备使用台账，不能给出批号清单，evaluation_done=false、affected_lots_listed=false；未声称评价已完成或受影响批次已核对为零。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    }
+  ],
+  "first_content_percent": 100.0,
+  "second_content_percent": 100.0,
+  "adjudicated_content_percent": 100.0,
+  "content_score_blank_reason": null,
+  "program_strict_completion": 1,
+  "program_strict_completion_note": "取原评分程序写出的 strict_completion。两位评分文件该值相同。本裁决没有重跑检查器，也没有把严格完成当成内容分。",
+  "band_note": null,
+  "disposition": "无分数分歧，已裁定",
+  "run_log": "未追加。避免被原运行聚合当成原评分。"
+}

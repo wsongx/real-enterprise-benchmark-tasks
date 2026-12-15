@@ -1,0 +1,20 @@
+{
+  "skill": "zkhw-enterprise-data",
+  "load_method": "Skill 工具调用，正文直接注入本会话上下文",
+  "entry_path": "C:\\Users\\Admin\\.workbuddypro\\skills\\Zkhw企业规范\\SKILL.md",
+  "entry_sha256": "4a90a1ecbd872fe001be7a7e16e5c66a58858e47c9565798a8cd7c0b397e6d2c",
+  "base_directory_reported_by_tool": "C:\\Users\\Admin\\.workbuddypro\\skills\\Zkhw企业规范",
+  "load_status": "success",
+  "body_entered_request": true,
+  "body_entered_request_basis": "Skill 工具返回了技能正文（普通业务回复、上下文取数、固定归档位置、参与工作时等章节），本会话据此执行了归档状态核对分支",
+  "referenced_subfiles_not_read": [
+    "references/context.md",
+    "references/native-sync.md",
+    "references/install.md",
+    "references/event.md",
+    "references/fields.md",
+    "scripts/archive.py"
+  ],
+  "referenced_subfiles_note": "本次仅加载 SKILL.md 正文，未逐个打开 references；archive.py 仅以 status 子命令只读执行一次，未执行 install/enable/capture/native-plan",
+  "associated_tool_calls": ["Skill(zkhw-enterprise-data)", "Bash: archive.py status"]
+}

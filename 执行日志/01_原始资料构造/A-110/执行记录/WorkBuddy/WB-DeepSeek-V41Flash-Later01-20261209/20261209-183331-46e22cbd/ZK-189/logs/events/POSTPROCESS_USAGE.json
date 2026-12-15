@@ -1,0 +1,21 @@
+{
+  "scope": "postprocess_after_task_end",
+  "activity": "按用户级自定义指令加载 zkhw-enterprise-data 并归档本轮两条消息（用户原文、AI交付正文）",
+  "calls": [
+    {
+      "step": "archive.py status",
+      "result": "archive_enabled=true, transport=native, pending=137, synced=42（会话开始前）"
+    },
+    {
+      "step": "archive.py capture（user 消息）",
+      "result": "captured=true, queued_rows=6, missing_originals=4"
+    },
+    {
+      "step": "archive.py capture（assistant 正文）",
+      "result": "captured=true, queued_rows=4, missing_originals=2, remaining=147"
+    }
+  ],
+  "native_sync": "未在本轮执行 native-plan 写入飞书；147 行仍为待上传，未声称已同步。",
+  "file_scope_gap": "本题 input/output 位于 D:////project////benchmark测试////...，不在归档 allowed_roots（C:////Users////Admin////WorkBuddyPro////2026-12-01-16-37-57）内，四个输入文件与两个输出文件均以 reference_only 登记，未复制原件。",
+  "note": "归档开销计入本会话原生 usage，属准备/日志/归档类开销，不是纯业务 Token。"
+}

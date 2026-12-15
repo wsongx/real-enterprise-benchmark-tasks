@@ -1,0 +1,61 @@
+{
+ "execution": {
+  "elapsed_seconds": {
+   "value": 186.7115916,
+   "source": {
+    "path": "D:/project/benchmark测试/执行/WorkBuddy/WB-DeepSeek-V41Flash-Later01-20261209/20261209-183331-46e22cbd\\run.log",
+    "locator": "seq 10806 TASK_START boundary_at=2026-12-10T03:30:52.245578+00:00 → seq 11735 OUTPUT_SUBMITTED boundary_at=2026-12-10T03:33:58.957182+00:00"
+   },
+   "scope": "task_execution",
+   "missing_reason": null
+  },
+  "input_tokens": {
+   "value": null,
+   "source": {
+    "path": "D:/project/benchmark测试/执行/WorkBuddy/WB-DeepSeek-V41Flash-Later01-20261209/20261209-183331-46e22cbd/ZK-196\\logs\\native-execution\\monitor_summary.json",
+    "locator": "NATIVE_USAGE_SUMMARY／monitor_summary.json（监控在 submit+终态回复+usage 就绪后自动停止时写入）"
+   },
+   "scope": "task_execution",
+   "missing_reason": "原生 usage 为逐调用上报且随上下文累计，直接相加会重复计入；会话级去重汇总由监控自动停止时写入 monitor_summary.json，本记录写入时尚不可得"
+  },
+  "output_tokens": {
+   "value": null,
+   "source": {
+    "path": "D:/project/benchmark测试/执行/WorkBuddy/WB-DeepSeek-V41Flash-Later01-20261209/20261209-183331-46e22cbd/ZK-196\\logs\\native-execution\\monitor_summary.json",
+    "locator": "NATIVE_USAGE_SUMMARY／monitor_summary.json（监控在 submit+终态回复+usage 就绪后自动停止时写入）"
+   },
+   "scope": "task_execution",
+   "missing_reason": "同上：逐调用累加不等于会话去重总量，待 monitor_summary.json 汇总"
+  }
+ },
+ "evaluation": {
+  "elapsed_seconds": {
+   "value": null,
+   "source": {
+    "path": null,
+    "locator": null
+   },
+   "scope": "task_evaluation",
+   "missing_reason": "本会话不评自己、不评他题；评测尚未开始"
+  },
+  "input_tokens": {
+   "value": null,
+   "source": {
+    "path": null,
+    "locator": null
+   },
+   "scope": "task_evaluation",
+   "missing_reason": "评测尚未开始"
+  },
+  "output_tokens": {
+   "value": null,
+   "source": {
+    "path": null,
+    "locator": null
+   },
+   "scope": "task_evaluation",
+   "missing_reason": "评测尚未开始"
+  }
+ },
+ "measurement_note": "elapsed 为 TASK_START 到 OUTPUT_SUBMITTED 的外部标记间隔，含读题、材料与抽帧读取、Skill 加载、写产物与日志追加；不含最终回复与监控收尾。会话级原生 usage 汇总含监控准备、日志写入与最终回复开销，不能当作已剥离采集开销的纯业务 Token。"
+}

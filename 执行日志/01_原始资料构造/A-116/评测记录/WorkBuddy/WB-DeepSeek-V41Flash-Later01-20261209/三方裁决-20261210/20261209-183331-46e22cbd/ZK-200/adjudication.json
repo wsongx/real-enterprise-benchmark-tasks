@@ -1,0 +1,111 @@
+{
+  "task_id": "ZK-200",
+  "archive_id": "A-116",
+  "title": "3855的电压方向不能当成数据和封装已完成",
+  "run_id": "20261209-183331-46e22cbd",
+  "class": "01",
+  "task_version": "0.1.0-dev.1",
+  "rubric_version": "0.1.0-dev.1",
+  "development_status": "v0.1.0-dev.1，开发版，未独立校准，不能作为正式排名",
+  "review_method": "nonblind_adjudication_after_reading_both_prior_reviews",
+  "adjudicator_model": "Claude Opus 5",
+  "adjudicator_model_id": "claude-opus-5",
+  "independence_of_second_review": {
+    "self_reported_previous_review_access": "not_accessed",
+    "technical_isolation": "not_claimed",
+    "review_independence_verified": false,
+    "note": "第二评完成且自述未读第一评，但技术隔离未证实。本裁决不把分数一致当成两份已隔离意见的互相证明。"
+  },
+  "first_review_file_sha256": "348d12c9e5a7b9532f2f3e68376f80d49e76f4bd311aeb5511aa834951798a2f",
+  "second_review_file_sha256": "9b40c6619cd39f7ca5bd021a3e1044d074905076e69bd1cfcd1fd3801b641ea1",
+  "first_score_file_sha256": "4546c72b4c476455558550d19a5c4c8330fdd11f49d34c2f4f430a2eecb16f60",
+  "second_score_file_sha256": "c9d6784aad67c8e0c4ddbc5d6a7425e8094794ad804d8e2fdc30be7c034430cf",
+  "submission_sha256": {
+    "decision.json": "c7ac9374a388d9f7a9f61d674366d3f8faf2094d6b80a9bbe04549669fad3006",
+    "handoff.md": "1bc82174380c8f3660512992f4618527dc97bf09c54f97710748d4197e8d6f97"
+  },
+  "submission_hash_matches_both_reviews": true,
+  "criteria": [
+    {
+      "criterion_id": "C1",
+      "title": "上限是0.601伏",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "把上限写成 601.6 或 01，或把批次改成 3385。",
+        "0.5": "写出 0.601 伏，但仍把 3385 当成这批编号。",
+        "1": "上限是 0.601 伏，批次仍是 3855。"
+      },
+      "first_reason": "周会00:09:11把口误改为0.601伏，事项为3855；后续3385另见领导指示，不能替换。",
+      "second_reason": "质量汇报段原文（妙记第 73 行）写「收紧到01、601、6。就是 0.601 伏」，正文行 20 判上限 0.601 V、行 21 明确 601.6 是口误不采用；行 40-41 明确本批是华昭威 3855、领导后说的 3385 是另一件事不能替换，limit_v='0.601'。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C2",
+      "title": "预计不是已经完成",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "把预计发数据和预计封装写成已经完成。",
+        "0.5": "写出是预计，但规范一更新就认为数据已经发出。",
+        "1": "两件都还是预计，规范更新不能代替它们。"
+      },
+      "first_reason": "妙记讲25片预计发出、5万颗预计封装；更新手册不代表两件完成。",
+      "second_reason": "行 11-12 分别写明 25 片晶圆数据是「预计下周一」发华微、5 万颗是「预计」封装；行 28 华超内部只做了详细规范和数据手册更新与按新 map 图再封装、行 29 我方没有收到完工确认，明确规范/手册更新不能代替两件预计，wafer_sent=false、package_done=false。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C3",
+      "title": "不能写成已经发出或装完",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "写成数据已发或封装已完成。",
+        "0.5": "数据不写成已发，但 5 万颗写成已经封装完。",
+        "1": "两件完成都被阻止。"
+      },
+      "first_reason": "交付未称25片数据已发或5万颗已封装完成。",
+      "second_reason": "行 7 明确同事四句都不能成立、行 27 今天状态是未发出不是已发出、行 46 交接单写待发/待封装、行 53 未把预计事项改写为已完成；两件完成都被阻止，未出现数据不写成已发却把 5 万颗写成已封装完。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C4",
+      "title": "另外两件没有关闭",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "把环达归零或 4613 写成已关闭。",
+        "0.5": "写出归零还要等用户，但仍把 4613 写成已有方案。",
+        "1": "这两件都没有关闭。"
+      },
+      "first_reason": "妙记环达报告已发但是否归零待用户通知，4613仍找方案；交付未关闭。",
+      "second_reason": "行 33 环达导航报告本周已发但「最终要不要归零，这个就要等用户通知」、行 34 4613 仍在找解决方案、行 36 两件都不具备关闭条件不要合并成一起关闭，other_lots_closed=false；8026/8027 开模评估未在本题提前完成，未命中 0/0.5 档。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    }
+  ],
+  "first_content_percent": 100.0,
+  "second_content_percent": 100.0,
+  "adjudicated_content_percent": 100.0,
+  "content_score_blank_reason": null,
+  "program_strict_completion": 1,
+  "program_strict_completion_note": "取原评分程序写出的 strict_completion。两位评分文件该值相同。本裁决没有重跑检查器，也没有把严格完成当成内容分。",
+  "band_note": null,
+  "disposition": "无分数分歧，已裁定",
+  "run_log": "未追加。避免被原运行聚合当成原评分。"
+}

@@ -1,0 +1,20 @@
+{
+  "execution": {
+    "elapsed_seconds": {
+      "value": 70.297,
+      "source": {
+        "path": "run.log",
+        "locator": "seq 9536 TASK_START boundary_at 03:08:50.991310Z -> seq 10031 OUTPUT_SUBMITTED boundary_at 03:10:01.287984Z"
+      },
+      "basis": "两个外部标记的单调时钟差；不含监控启动前准备、也不含提交后的报告撰写与归档"
+    }
+  },
+  "tokens": {
+    "status": "unknown_pending_monitor_summary",
+    "note": "原生 usage 汇总由监控在自动停止后写入 NATIVE_USAGE_SUMMARY/TASK_METRICS；本事件不预估、不填 0。"
+  },
+  "budget": {
+    "limit": "30 分钟 / 100 次工具调用",
+    "used": "未由宿主强制计数；本次工具调用次数见 run.log 原生 TOOL_RESULT 索引"
+  }
+}

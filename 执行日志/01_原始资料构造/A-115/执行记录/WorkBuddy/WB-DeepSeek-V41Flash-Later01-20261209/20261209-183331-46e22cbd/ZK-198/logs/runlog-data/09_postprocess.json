@@ -1,0 +1,26 @@
+{
+  "phase": "postprocess",
+  "after_submit_seq": 11355,
+  "actions": [
+    "Skill(zkhw-enterprise-data) 归档：capture msg1（用户原文）+ msg2（AI 交付正文），本地入队",
+    "archive.py status 两次核对"
+  ],
+  "occurred_at": "2026-12-10T03:34:30Z/03:35:20Z",
+  "excluded_from_execution_elapsed": true,
+  "reason_excluded": "TASK_END 的执行耗时以冻结提交（seq 11355）为终点，归档属提交后的辅助动作，不计入 task_execution。",
+  "tokens": {
+    "value": null,
+    "scope": "session_mixed_postprocess",
+    "missing_reason": "归档调用发生在同一专用会话内，已并入会话级原生 usage，无法单独拆分；未另计。"
+  },
+  "archive_result": {
+    "captured_events": 2,
+    "queued_rows_added": 10,
+    "pending_rows_after": 192,
+    "synced_rows": 42,
+    "missing_originals_this_round": 6,
+    "missing_originals_reason": "本题 input/output 位于评测运行根，未在归档技能 allowed_roots 内，原件按缺口登记，未复制。",
+    "native_sync_performed": false,
+    "native_sync_note": "192 条待同步未在本会话执行飞书写表，避免扩大范围并污染本轮用量；队列保留，可后续 flush。"
+  }
+}

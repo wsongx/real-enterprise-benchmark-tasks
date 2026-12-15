@@ -1,0 +1,7 @@
+{
+  "corrects_seq": 9879,
+  "reason": "Bash 在 Windows 下把配置快照字符串中的反斜杠转义为斜杠，导致 session_binding 里的原生 JSONL 路径显示为 C://Users//Admin//...。路径指向的文件未变，仅分隔符显示错误。",
+  "corrected_value": "session_binding=native_jsonl C:/Users/Admin/.workbuddypro/projects/C-Users-Admin-WorkBuddyPro-2026-12-10-11-08-01/8b64d32d-d274-4858-b2f5-e90208576fdd.jsonl（同一文件，见 seq 9411 MONITOR_START binding.source 原始反斜杠形式）",
+  "basis": "seq 9411 MONITOR_START 由监控器直接写入的 binding.source 为 C:\\Users\\Admin\\...\\8b64d32d-....jsonl，与本会话 CODEBUDDY_SESSION_ID 一致",
+  "unknown_kept": "conditions_sha256 未受影响，仍为 f2cebfbe7c46fec8387f72631818975a4b2d9bda028b770d3707608876e58e12"
+}

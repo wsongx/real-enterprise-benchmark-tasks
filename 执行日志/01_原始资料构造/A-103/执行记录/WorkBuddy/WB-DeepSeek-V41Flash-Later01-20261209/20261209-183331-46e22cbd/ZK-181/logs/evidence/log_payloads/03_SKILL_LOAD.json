@@ -1,0 +1,12 @@
+{
+  "skill": "workbuddy-pdf",
+  "load_mode": "Skill 工具调用，正文由宿主注入本会话上下文",
+  "entry_path": "D:\\workbuddy\\workbuddypro\\versions\\5.12.0.4016\\resources\\app.asar.unpacked\\resources\\plugins\\workbuddy-builtin\\skills\\workbuddy-pdf\\SKILL.md",
+  "entry_sha256": null,
+  "load_status": "success_but_tool_unavailable",
+  "observed_at": "2026-12-10T10:57:56.810210+08:00",
+  "subsequent_tool_calls": [
+    "scripts/run.sh <pdf> <out.md> -f md -q → exit 127"
+  ],
+  "note": "说明正文已加载；其依赖 CLI 未安装，读取未成功。entry_sha256 未计算（未单独读取该 SKILL.md 文件字节）。"
+}

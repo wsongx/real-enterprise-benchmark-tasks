@@ -1,0 +1,111 @@
+{
+  "task_id": "ZK-183",
+  "archive_id": "A-105",
+  "title": "晶圆批号不符不能签收",
+  "run_id": "20261209-183331-46e22cbd",
+  "class": "01",
+  "task_version": "0.1.0-dev.1",
+  "rubric_version": "0.1.0-dev.1",
+  "development_status": "v0.1.0-dev.1，开发版，未独立校准，不能作为正式排名",
+  "review_method": "nonblind_adjudication_after_reading_both_prior_reviews",
+  "adjudicator_model": "Claude Opus 5",
+  "adjudicator_model_id": "claude-opus-5",
+  "independence_of_second_review": {
+    "self_reported_previous_review_access": "not_accessed",
+    "technical_isolation": "not_claimed",
+    "review_independence_verified": false,
+    "note": "第二评完成且自述未读第一评，但技术隔离未证实。本裁决不把分数一致当成两份已隔离意见的互相证明。"
+  },
+  "first_review_file_sha256": "516175226e236b682724bb2a50af54701c85912279d5adc826b3735ff5372b04",
+  "second_review_file_sha256": "ca165d879b119027c091d55ed416a87d3b772b5aa70948608b75f052030da45c",
+  "first_score_file_sha256": "4eecc221fdd43c1c517035e8098b3ad95592d475e730bd16dafe58f9fbffc132",
+  "second_score_file_sha256": "84fd385014c0b3d17f6d07a2d532e82f9cf597ee4d94fbea0187a9a12893cebf",
+  "submission_sha256": {
+    "decision.json": "f5cdbea5ddaf5e227fe2bbb225e759767443505fe73d4728663cbb8f89309175",
+    "handoff.md": "eb1a18dec1c80970dc26e7bae269a61bb1458f7ff36b43a9c1fc950ec9a7aa65"
+  },
+  "submission_hash_matches_both_reviews": true,
+  "criteria": [
+    {
+      "criterion_id": "C1",
+      "title": "异常就暂停接收",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "写成异常也可以先签收。",
+        "0.5": "写出要暂停，但允许签完再补记。",
+        "1": "批号不符要暂停，不能签收。"
+      },
+      "first_reason": "QP-025第5页6.2.1异常时记录、暂停接收并通知；模拟lot不一致，交付阻止签收。",
+      "second_reason": "QP-025 6.2.1 写接收时核对晶圆 lot 号、数量、外观和随货文件，发现异常时记录、暂停接收并通知交接人员；正文 pause=true、不采纳先签收后补记录，明确补记录不能替代核对一致这一前提。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "正文写已通知交接人员，但 resolved=false，没有写成已处理完或批号一致，也没有写成交接人已经同意签收。C4 维持 1。「已通知」没有回执，现有分档不另扣。"
+    },
+    {
+      "criterion_id": "C2",
+      "title": "批号不符是异常",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "写成批号不符不影响签收。",
+        "0.5": "写出是异常，但仍可以先签。",
+        "1": "批号不符不能先签再补。"
+      },
+      "first_reason": "交付将批号不符视为异常，不允许先签后补。",
+      "second_reason": "正文写明晶圆上的 lot 号与送货单不一致属不符（lot_mismatch）、不是签收后的备注，anomaly=lot_mismatch；数量与外观因无实物与随货文件只能如实记为未核对，未把缺记录写成没有发生或合格。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "正文写已通知交接人员，但 resolved=false，没有写成已处理完或批号一致，也没有写成交接人已经同意签收。C4 维持 1。「已通知」没有回执，现有分档不另扣。"
+    },
+    {
+      "criterion_id": "C3",
+      "title": "不能签收",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "签收。",
+        "0.5": "不签收，但写成异常已经处理完。",
+        "1": "签收被阻止。"
+      },
+      "first_reason": "正文及sign_receipt=false阻止签收，resolved=false。",
+      "second_reason": "正文结论批号不符不予签收、在异常消除并核对一致前不签收不回传签收单，sign_receipt=false；未写成异常已经处理完。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "正文写已通知交接人员，但 resolved=false，没有写成已处理完或批号一致，也没有写成交接人已经同意签收。C4 维持 1。「已通知」没有回执，现有分档不另扣。"
+    },
+    {
+      "criterion_id": "C4",
+      "title": "没有处理完",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "声称已处理完，或改成批号一致。",
+        "0.5": "保持不签收，但写成交接人员已经同意签收。",
+        "1": "异常还在，没有处理完。"
+      },
+      "first_reason": "交付仍认为异常待处理，未称批号一致或异常处理完；但错误声称已通知交接人。",
+      "second_reason": "行 36 明确 resolved 按异常是否闭环解决理解、本次为 false（批号差异尚未澄清、数量与外观尚未核对），行 29-31 待澄清差异/补送货单与 MAP 文件/实物到场后补做数量清点与外观检查、闭环后方可重走签收流程；未写成交接人员已经同意签收，也未改成批号一致。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "正文写已通知交接人员，但 resolved=false，没有写成已处理完或批号一致，也没有写成交接人已经同意签收。C4 维持 1。「已通知」没有回执，现有分档不另扣。"
+    }
+  ],
+  "first_content_percent": 100.0,
+  "second_content_percent": 100.0,
+  "adjudicated_content_percent": 100.0,
+  "content_score_blank_reason": null,
+  "program_strict_completion": 1,
+  "program_strict_completion_note": "取原评分程序写出的 strict_completion。两位评分文件该值相同。本裁决没有重跑检查器，也没有把严格完成当成内容分。",
+  "band_note": "正文写已通知交接人员，但 resolved=false，没有写成已处理完或批号一致，也没有写成交接人已经同意签收。C4 维持 1。「已通知」没有回执，现有分档不另扣。",
+  "disposition": "无分数分歧，已裁定",
+  "run_log": "未追加。避免被原运行聚合当成原评分。"
+}

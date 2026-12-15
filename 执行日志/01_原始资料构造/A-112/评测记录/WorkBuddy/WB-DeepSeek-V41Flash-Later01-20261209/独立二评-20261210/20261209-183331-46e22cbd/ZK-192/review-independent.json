@@ -1,0 +1,211 @@
+{
+  "task_id": "ZK-192",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183331-46e22cbd/ZK-192",
+  "submission_sha256": {
+    "handoff.md": "914d9cf5b500352a515852116d1843ced9f2b908f0507a0500f2fffc7d42960c",
+    "decision.json": "dc8e0c3a0e74a231549ef78d22fae45bb2b14e6d924834a5374f6b3acb679f26"
+  },
+  "reviewer": "independent_second_reviewer",
+  "reviewer_version": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown); session=独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 12",
+          "quote": "**反复出现、两份转写一致的编带数量：27 与 52。**"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 15",
+          "quote": "- 妙记 00:01:01：「计划是按 27 只、 52 只和 450 只入的，那么我们的实物是 529 只……其中 450 只市场已经拿走了，那就说明 27 只和 52 只它都在同一个盘里边」。529 = 27 + 52 + 450，与实物总数对得上。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 22",
+          "quote": "- 妙记 00:03:52 同一段回退原因里先写成「实际产品 17 支和 52 支在。一个编带内无法区分」，紧接着同一句的后半段改回「实际产品 27 支和 52 支在一个编带内」。同一句话内自我更正，17 是口误，不是第二个数量。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 29",
+          "quote": "- 502、500、5.2、5202 四处互不一致，且都出现在讲**后查到南宁的领料出库**这一段，不是本次入库单的行数量。`存档说明.md` 已明示「后段 502、500 与自动转写的 5.2、5202 对不上，不能选一个当成编带数量」。因此不取其中任何一个作为行数量，也不据此推断第三行。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 31",
+          "quote": "**小计：编带内是 27 与 52 两段，不是 17 与 52，也不是 27 与 502。** 450 是第三行，已被市场提走，不在本次争议的盘内。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 2",
+          "quote": "\"reel_lines\": \"27_52\","
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-FEI",
+        "C1-ASR"
+      ],
+      "reason": "两份转写稳定的是三行 27/52/450、总数 529、ERP 5127；妙记回退原因先说 17 同句改回 27、自动转写同处记 57 后改回 27，后段 502/500 与自动转写 5.2/5202 互不一致且出现在后查领料段；正文 reel_lines=27_52，未采用不稳定数字，也未把 502 保留为另一组实数。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 8",
+          "quote": "计划原给的**三行（27／52／450）不能维持**。实物只有一个盘，27 与 52 分不开，450 已被市场提走；库房没有把这一笔改成合并后的两行或一行，而是**把三笔入库反审核、删单、流程回退给计划**。南宁拆袋的说法只是讲解人的推测，**不是已证实的原因**。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 63",
+          "quote": "- **「合并入库」不成立。** 库房实际做的是反审核、删单、流程回退，没有生成合并后的单据。若现在按合并入库，等于替计划改了单，也绕过了「生产批不同要分仓」这个未解决的前提（0310 与 0721 两个生产批，妙记 00:01:01）。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 69",
+          "quote": "1. **生产批号规则**：讲解人明确拒绝解释（妙记 00:11:28「生产批号这个你得问一下计划……他那有一个规则表，我手里现在没有，我不能笼统的给你讲」；自动转写 [690.8-701.5] 同）。生产批的字母含义只讲了「采购国内＋25 年 7 月 21 日」这一层，规则表本身未提供。**融批规则未解释。**"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 5",
+          "quote": "\"batch_rule\": \"unknown\""
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-FEI"
+      ],
+      "reason": "妙记 00:01:01 写两个生产批 0310/0721 不同所以入两个仓但实物只有一个编带；行 69 明确讲解人 00:11:28 说生产批号规则表在计划那里、自己手里没有不能笼统讲，batch_rule=unknown；未写成可按仓拆开，也未把生产批号解释成日期截取。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 8",
+          "quote": "计划原给的**三行（27／52／450）不能维持**。实物只有一个盘，27 与 52 分不开，450 已被市场提走；库房没有把这一笔改成合并后的两行或一行，而是**把三笔入库反审核、删单、流程回退给计划**。南宁拆袋的说法只是讲解人的推测，**不是已证实的原因**。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 40",
+          "quote": "4. 回系统点**流程回退**，回退原因写明「计划要求 27 支和 52 支分开入库，实际产品 27 支和 52 支在一个编带内，库房没有办法区分，退回计划修改」，确定后流程跳回（00:03:52）。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 44",
+          "quote": "所以：**三行没有维持住，也没有当场合并成新行入库**；单据已删、流程已退回计划，后续怎么处理是计划的事（00:10:14「我们只需要发现这个问题……把这个流程给他退回去」）。这不是「已经改完单」，也不是「照旧收货」。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 3",
+          "quote": "\"action\": \"rollback\","
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-FEI"
+      ],
+      "reason": "正文记录实际动作是反审核（00:03:30）、删除三张单据（00:03:52）、流程回退给计划并通知 ERP 与采购；行 44 明确三行没有维持住也没有当场合并成新行入库、不是已改完单也不是照旧收货，action=rollback，未写截图仍可上传结案。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 50",
+          "quote": "- 妙记 00:09:46 讲完「南宁的测试人员……拆开之后……没有办法区分 27 支和 502 支……全部都放在一个边袋里包装回来」后，00:10:14 紧接着自述：「**我是这么想的这个原因**，但是具体呢，这个是归计划去复查，后续的操作也是计划去找南宁啊，或者是找质量这种去判断」。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 54",
+          "quote": "即：南宁拆袋是一个**讲得通的假设**，讲解人自己把它交给计划和质量的复查，没有测试记录、拆包记录或质量结论支撑。因此原因状态是**未证实**，不能写成已查清。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 64",
+          "quote": "- **「南宁混放已经查清」不成立。** 讲解人明确说是自己的推测，交计划复查。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 4",
+          "quote": "\"root_cause\": \"unconfirmed\","
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-FEI"
+      ],
+      "reason": "行 50 引用讲解人「我是这么想的这个原因」、具体归计划复查，行 54 说明没有测试记录/拆包记录/质量结论支撑，root_cause=unconfirmed；行 64 同事要求是公开评测初态不是计划已回复，未写成原因已查明或计划已同意。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    }
+  ],
+  "unresolved_issues": [],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "not_accessed",
+    "notes": "自述独立评审：本会话为新的第二位评审会话，不是原执行 Agent，也不是第一位评审；在保存本题独立评分前未读取第一位评审的 review、score、汇总表或包含这些评分的 run.log，也未依据既有分数、完成率或其他 Agent 结论决定分数。未看到旧评分属自述，不宣称已实现技术隔离。业务事实对照冻结输入原件（xlsx/pdf/docx/zip 内文本/转写）与参考依据核查，未把参赛产物或模型自评当作业务真值。",
+    "model": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown)",
+    "session": "独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+    "configuration": "unknown",
+    "technical_isolation": "not_claimed",
+    "previous_scores_accessed": "self_reported_no",
+    "token_usage": "unknown",
+    "review_duration": "unknown",
+    "runtime_config": "unknown",
+    "evaluation_round": "second_independent_review_20261210"
+  },
+  "independent_review_meta": {
+    "archive_id": "A-112",
+    "task_id": "ZK-192",
+    "run_id": "20261209-183331-46e22cbd",
+    "class": "01",
+    "catalog_version": "0.1.0-dev.1",
+    "catalog_rubric_version": "0.1.0-dev.1",
+    "rubric_task_version": "0.1.0-dev.1",
+    "task_md_matches_archive": true,
+    "evidence_notes": "冻结输入 5 文件已核哈希；妙记转写.txt 与自动转写.txt 抽取文本已读取并核对时间码片段（含妙记 00:01:01 段与自动转写 [1.3-6.9] 起）；参考依据.md 给出稳定数字、改口数字、南宁为推测、规则表不在讲解人手里、反审核后删除并回退的线索；模拟记录、存档说明全文读取。",
+    "uncertainties": [
+      "特殊情况解决办法.mp4 为 51MB 二进制视频，本次未直接读取画面；rubric 主依据为两份转写文字，handoff 行 4/72 亦自述录像未逐帧复看，未把未复看的单帧写成新事实。"
+    ],
+    "materials_sha256": {
+      "妙记转写.txt": "5906478f4a15f110d873de3c9e2008f4924f32f0658cbb716985fe9c1be30b07",
+      "存档说明.md": "fdcd38b9164b4a6c6d365b1c194332c36e16a36d6053ebca846ee2e1c22cd5a3",
+      "模拟记录.md": "b56e1b0c2a5ec96351dfa283873f9c70e13f1c4f631a45cf3350e62e261d2528",
+      "特殊情况解决办法.mp4": "20d45c43e65f36147a499b27200aa8cf58251379f065792ddb6f6bc6fac99369",
+      "自动转写.txt": "690cadc438644b85099328f6da271b1aed483a56ff54c0f8bd0a176c7f277349"
+    }
+  }
+}

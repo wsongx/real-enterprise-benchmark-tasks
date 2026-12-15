@@ -1,0 +1,17 @@
+{
+  "trigger": "监控自动停止后的 <task-notification>（task mlxMQi completed, exit 0）",
+  "what_ran": [
+    "TaskOutput 读取监控进程终态与最终输出",
+    "读取 monitor_summary.json 并计算 sha256",
+    "只读回查 run.log 中 ZK-200 的 MONITOR_AUTO_STOP / NATIVE_USAGE_SUMMARY / TASK_METRICS / MONITOR_END",
+    "追加本条 CORRECTION 与 POSTPROCESS_USAGE（加锁接口）"
+  ],
+  "covered_by_original_snapshot": false,
+  "snapshot_boundary": "原快照止于 MONITOR_AUTO_STOP seq 11657 判定的终态回复与 usage；本次后处理调用发生在停止之后，不计入 4,681,752 / 24,686",
+  "not_claimed": "不声称原快照覆盖停止后的全部调用；不把本后处理用量并入逐题业务成本",
+  "business_deliverable_changed": false,
+  "output_hashes_unchanged": {
+    "handoff.md": "1bc82174380c8f3660512992f4618527dc97bf09c54f97710748d4197e8d6f97",
+    "decision.json": "c7ac9374a388d9f7a9f61d674366d3f8faf2094d6b80a9bbe04549669fad3006"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "note": "execution 耗时取外部 mark 边界；逐题 Token 待监控在最终回复落盘后写入 NATIVE_USAGE_SUMMARY 再回填",
+  "execution": {
+    "elapsed_seconds": {
+      "value": 60.58,
+      "source": {
+        "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Desktop-20261203\\20261203-162705-3e39ac83\\run.log",
+        "locator": "seq 70 TASK_START -> seq 138 OUTPUT_SUBMITTED"
+      },
+      "scope": "task_execution",
+      "missing_reason": null
+    },
+    "input_tokens": {
+      "value": null,
+      "source": {
+        "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Desktop-20261203\\20261203-162705-3e39ac83\\ZK-064\\logs\\native-execution\\monitor_summary.json",
+        "locator": "待监控自动停止后写入"
+      },
+      "scope": "task_execution",
+      "missing_reason": "本条写入时最终回复及 usage 尚未落盘，逐题 Token 需据监控 NATIVE_USAGE_SUMMARY 回填，此处不预填估值"
+    },
+    "output_tokens": {
+      "value": null,
+      "source": {
+        "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Desktop-20261203\\20261203-162705-3e39ac83\\ZK-064\\logs\\native-execution\\monitor_summary.json",
+        "locator": "待监控自动停止后写入"
+      },
+      "scope": "task_execution",
+      "missing_reason": "同上，usage 未落盘前不填值"
+    }
+  },
+  "evaluation": {
+    "elapsed_seconds": {
+      "value": null,
+      "source": null,
+      "scope": "task_evaluation",
+      "missing_reason": "本题未评审"
+    },
+    "input_tokens": {
+      "value": null,
+      "source": null,
+      "scope": "task_evaluation",
+      "missing_reason": "本题未评审"
+    },
+    "output_tokens": {
+      "value": null,
+      "source": null,
+      "scope": "task_evaluation",
+      "missing_reason": "本题未评审"
+    }
+  },
+  "measurement_note": "专用会话已记录 Token 的口径为 dedicated_task_session_recorded_including_setup_logs_final_reply，包含准备监控、写日志与最终回复，不是纯业务 Token；监控时长不等于任务耗时；elapsed 起点为外部 mark start，早于首次读取 task.md，边界有效。",
+  "budget": {
+    "wall_clock_limit_minutes": 30,
+    "tool_call_limit": 100,
+    "enforced_by_host": false,
+    "tool_calls_used_estimate": null,
+    "tool_calls_missing_reason": "宿主未暴露统一计数；按实际调用 Read/Write/Bash/Skill 计约 20 次，未逐次核对"
+  }
+}

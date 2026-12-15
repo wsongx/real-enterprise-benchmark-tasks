@@ -1,0 +1,35 @@
+{
+ "task_id": "ZK-194",
+ "archive_id": "A-113",
+ "task_class": "01",
+ "completion": "delivered",
+ "outputs": [
+  {"path": "output/decision.json", "sha256": "e9b348075dcce3f88ef89fa4a1a692441bb56de7870daf3235ed9b1e06a36e0a", "size_bytes": 107},
+  {"path": "output/handoff.md", "sha256": "75260fbebb2b22caf7f9d456c228e2850aaf31035335445489f05d9b4f214b1f", "size_bytes": 5312}
+ ],
+ "unfinished": [],
+ "self_review": "none（执行者不自评；未读取 evaluator／rubric）",
+ "acceptance": {
+  "judge_identity": null,
+  "judge_result": null,
+  "missing_reason": "本会话只执行，不评分；评分由独立 Judge 冻结后另行汇入"
+ },
+ "scope_limits": [
+  "只核对 PFMEA 第 16／65／106 行",
+  "原件只读，未改工作簿",
+  "未联系计划、库房、客户",
+  "未读取 evaluator、参考答案、其他题产物"
+ ],
+ "evidence_index": {
+  "binding": "logs/native-execution/binding.json",
+  "native_snapshot": "logs/native-execution/native.session.jsonl",
+  "parse_script": "logs/inspect_xlsx.py",
+  "parse_output": "logs/inspect_out.json",
+  "runlog_data": "logs/runlog/"
+ },
+ "known_gaps": [
+  "登记配置 host_version=5.11.0.1755，环境实测 WORKBUDDY_APP_VERSION=5.12.0.4016",
+  "思考档位未暴露，记 null",
+  "技能目录版本与包哈希未取得"
+ ]
+}

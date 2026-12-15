@@ -1,0 +1,48 @@
+{
+  "config_file": "D:/project/benchmark测试/执行/WorkBuddy/_configs/config-WB-DeepSeek-V41Flash-Later01-20261209.json",
+  "config_file_sha256": "3dc5a9ea19b3fcec5b0e7359685f8559dad1e9e0330bb4e9693a867f2e461ba0",
+  "task_snapshot_config": "D:/project/benchmark测试/执行/WorkBuddy/WB-DeepSeek-V41Flash-Later01-20261209/20261209-183331-46e22cbd\\ZK-191\\config.json",
+  "task_snapshot_config_sha256": "f446e07f12f969d7844a485e97c63a6870e4e1d203983d6ccc280aeb51b9f056",
+  "conditions_sha256": "f2cebfbe7c46fec8387f72631818975a4b2d9bda028b770d3707608876e58e12",
+  "registered_conditions": {
+    "host": "WorkBuddy",
+    "host_kind": "workbuddy-desktop",
+    "host_version": "5.11.0.1755",
+    "requested_model_id": "Deepseek-V4.1-Flash",
+    "effective_model_id": "deepseek-v4.1-flash",
+    "thinking_strength": null,
+    "skill_policy": "normal_discovery",
+    "task_pack": "D:/project/benchmark/tasks/real-enterprise-later01-workchains-v0.1",
+    "task_pack_version": "0.1.0-dev.1"
+  },
+  "observed_this_session": {
+    "CODEBUDDY_HOST": "workbuddy-desktop",
+    "CODEBUDDY_CURRENT_MODEL_ID": "deepseek-v4.1-flash",
+    "WORKBUDDY_APP_VERSION": "5.12.0.4016",
+    "session_id": "0edf880a-aaf0-41e9-aeb9-fcaab7d39eef",
+    "conversation_request_id": "01a25dec02ec7315b14f8fe29f108290",
+    "native_session_file": "C:/Users/Admin/.workbuddypro/projects/C-Users-Admin-WorkBuddyPro-2026-12-10-11-07-58/0edf880a-aaf0-41e9-aeb9-fcaab7d39eef.jsonl",
+    "thinking_strength": null
+  },
+  "session_binding": {
+    "verified_before_task_read": true,
+    "binding_file": "D:/project/benchmark测试/执行/WorkBuddy/WB-DeepSeek-V41Flash-Later01-20261209/20261209-183331-46e22cbd\\ZK-191\\logs\\native-execution\\binding.json",
+    "monitor_pid": 40900,
+    "monitor_started_at": "2026-12-10T11:08:55+08:00",
+    "monitor_args": "--task-id ZK-191 --phase execution --dedicated-session --request-id 01a25dec02ec7315b14f8fe29f108290 --stop-after-response",
+    "single_request_in_native_file": true
+  },
+  "discrepancies": [
+    {
+      "field": "host_version",
+      "registered_value": "5.11.0.1755",
+      "observed_value": "5.12.0.4016",
+      "source": "env: WORKBUDDY_APP_VERSION",
+      "handling": "按用户指令保持现有设置与已登记配置执行；未修改配置文件，差异如实登记，不自行认定等价"
+    }
+  ],
+  "unknown_reasons": {
+    "thinking_strength": "宿主未暴露思考档位字段；原生记录无 thinking 强度参数"
+  },
+  "note": "conditions_sha256 与同轮其他题一致（同一份登记文件）；本事件补登本题会话级绑定，不改轮级 conditions。"
+}

@@ -1,0 +1,55 @@
+{
+ "row16": {
+  "T": 9,
+  "W": 1,
+  "Z": 5,
+  "AA_formula": "T16*W16*Z16",
+  "AA_cached": 45,
+  "AB": "L",
+  "AF": null,
+  "AG": null,
+  "AH": null,
+  "AK": null
+ },
+ "row65": {
+  "T": 7,
+  "W": 3,
+  "Z": 3,
+  "AA_formula": "T65*W65*Z65",
+  "AA_cached": 63,
+  "AB": "L",
+  "AF": null,
+  "AG": null,
+  "AH": null,
+  "AI": "#REF!",
+  "AJ": "#REF!",
+  "AK": "#NA#",
+  "AK_formula_head": "IF(AH65>0, ... , \"#NA#\")"
+ },
+ "row106": {
+  "text_cells": "B106-AH106 全空",
+  "AA_cached": 0,
+  "AA_formula": "shared si=10 子单元格，主单元格 AA88 ref=AA88:AA150 公式 T88*W88*Z88",
+  "AI": "#REF!",
+  "AJ": "#REF!",
+  "AK": "#NA#"
+ },
+ "aggregates": {
+  "error_cells_total": 6020,
+  "error_types": {
+   "#REF!": 4256,
+   "#N/A": 1764
+  },
+  "AK_eq_NA": 3010,
+  "rows_with_AF_AG_AH_all_filled": 0,
+  "blank_rows_with_zero_formula": 150,
+  "blank_row_pattern": "151,215,279,... 间隔 64 行"
+ },
+ "review_sheet": {
+  "state": "hidden",
+  "text_cells": 135,
+  "numbered_items": 23,
+  "row_level_conclusions_for_16_65_106": 0
+ },
+ "status": "success"
+}

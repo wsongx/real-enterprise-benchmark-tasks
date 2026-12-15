@@ -1,0 +1,49 @@
+{
+  "task_id": "ZK-200",
+  "archive_id": "A-116",
+  "class": "01",
+  "task_version": "0.1.0-dev.1",
+  "deliverables": [
+    {
+      "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183331-46e22cbd\\ZK-200\\output\\handoff.md",
+      "bytes": null,
+      "sha256": "1bc82174380c8f3660512992f4618527dc97bf09c54f97710748d4197e8d6f97",
+      "role": "交接说明：电压方向、预计动作、另两件问题状态分开陈述，并列明与同事要求口径的四项差异"
+    },
+    {
+      "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183331-46e22cbd\\ZK-200\\output\\decision.json",
+      "bytes": null,
+      "sha256": "c7ac9374a388d9f7a9f61d674366d3f8faf2094d6b80a9bbe04549669fad3006",
+      "role": "结构化判定：limit_v=0.601, wafer_sent=false, package_done=false, other_lots_closed=false；仅含允许字段"
+    }
+  ],
+  "submission": {
+    "event": "OUTPUT_SUBMITTED",
+    "seq": 11467,
+    "record_source": "external_monitor_mark",
+    "note": "由监控器 mark submit 登记一次，未手工追加同名事件"
+  },
+  "unfinished": [
+    "评审未执行：按用户约束不自评，evaluator/rubric 未读取；评测由独立上下文另行进行",
+    "TASK_METRICS：本事件写入时监控尚未停止，逐题 usage 汇总未生成；由监控在最终回复与 usage 就绪后自动停止时写入 NATIVE_USAGE_SUMMARY 与 TASK_METRICS，以其为用量口径",
+    "zkhw-enterprise-data 归档：status 只读核对为 archive_enabled=true、paused=false、transport=native、绑定表 tblxnpCnhu2bslCu；pending 170 行、synced 42 行、missing_originals 76、events 67。本会话按\"只领取并执行一题、不扩大范围\"未执行 capture/native-plan，未向该表新增记录，历史待办未 flush"
+  ],
+  "plan_state": {
+    "run_root": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183331-46e22cbd",
+    "plan_total": 50,
+    "plan_remaining": ["ZK-201"],
+    "note": "领取完毕不代表全部完成；ZK-201 仍为未准备，已领取各题的中断/未提交/未评审情况须另行核对"
+  },
+  "conditions_deviation": {
+    "field": "host_version",
+    "registered": "5.11.0.1755",
+    "observed": "5.12.0.4016",
+    "correction_seq": 11454
+  },
+  "not_done_by_design": [
+    "未读取 evaluator、参考答案、评分或其他题成果",
+    "未修改任务、材料或评分规则",
+    "未安装或修改任何技能，未更换模型",
+    "未联系同事或客户，未改动原件"
+  ]
+}

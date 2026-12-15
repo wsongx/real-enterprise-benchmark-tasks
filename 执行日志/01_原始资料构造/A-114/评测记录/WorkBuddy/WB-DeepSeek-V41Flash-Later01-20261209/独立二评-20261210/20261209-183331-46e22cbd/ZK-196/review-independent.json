@@ -1,0 +1,266 @@
+{
+  "task_id": "ZK-196",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183331-46e22cbd/ZK-196",
+  "submission_sha256": {
+    "handoff.md": "0baf911cc051fd17b989cd72b479598d3add6d1390f54ca46b02b81f06eb7307",
+    "decision.json": "4462ee76fd4ab216e732e0c71670cd237808e65f9f78ef24cbea4f47741318e0"
+  },
+  "reviewer": "independent_second_reviewer",
+  "reviewer_version": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown); session=独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 12",
+          "quote": "| 合格证单／双面 | `ask_marketing` | 材料内无该用户单位在单面／双面台账的检索结果，无法判定 | 待市场确认 |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 54",
+          "quote": "3. **「详细规范当依据」／改掉数据手册**——妙记 00:04:12、00:05 讲明工业级「不用看那个详细规范，看的就是数据手册…这个名字，这是我们的依据」；改掉数据手册依据与规程相反。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 55",
+          "quote": "4. **改掉「双面」**——单／双面取决于该用户单位在单面、双面台账的检索结果（妙记 00:04:12：单面无、双面有则出双面；两边都查不到才去问市场）。材料内没有这份检索结果，也没有放行单，无法支持改为单面，故不照改，留待市场确认。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 59",
+          "quote": "- 向市场确认该用户单位出单面还是双面（本单未联系，按只读要求）。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 2",
+          "quote": "\"certificate_side\": \"ask_marketing\","
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-D"
+      ],
+      "reason": "正文行 54 正确维护了「工业级依据数据手册、不用详细规范」并拒绝改掉数据手册依据，行 55 也写明单面无、双面有则出双面、两边都查不到才去问市场的规则，未出成单面也未把详细规范写成依据（不命中 0 分档）。但行 12 结论 certificate_side=ask_marketing、行 55 称「材料内没有这份检索结果」、行 59/70 留待市场确认，未给出 rubric C1 1 分档要求的「双面」结论；初稿妙记原文与参考依据.md 均把本题判为双面（单面里没有、双面里有），检查器 EXPECTED 亦为 double。rubric 三档未直接覆盖「写成问市场」，按中间档 0.5 处理并标待裁定。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "对照初稿妙记.txt 原文第 13/19/22/40/64 行、初稿自动转写.txt、参考依据.md、rubric C1 分档、EXPECTED 与 decision.json 全字段，并检索 handoff 全文的「单面/双面/市场/数据手册/详细规范」",
+        "findings": [
+          {
+            "finding": "行 12 结论 ask_marketing、行 55 称材料内没有单/双面台账的检索结果、行 59 留待市场确认；与 rubric/参考依据的「单面无、双面有→出双面」及 EXPECTED=double 不符",
+            "rule_basis": "rubric C1 的 1 分档「双面，依据这一份数据手册，不默认单面」与 requirement「两边都没有才问市场」",
+            "impact": "material",
+            "output_evidence": [
+              {
+                "artifact": "handoff.md",
+                "locator": "line 12",
+                "quote": "| 合格证单／双面 | `ask_marketing` | 材料内无该用户单位在单面／双面台账的检索结果，无法判定 | 待市场确认 |"
+              },
+              {
+                "artifact": "handoff.md",
+                "locator": "line 55",
+                "quote": "4. **改掉「双面」**——单／双面取决于该用户单位在单面、双面台账的检索结果（妙记 00:04:12：单面无、双面有则出双面；两边都查不到才去问市场）。材料内没有这份检索结果，也没有放行单，无法支持改为单面，故不照改，留待市场确认。"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "发现 material 级差异：证书面别应为 double，提交为 ask_marketing；正文正确守住数据手册依据、拒绝单面，因此不判 0，但缺 1 分档要求的双面结论，按 0.5 并标待裁定。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 23",
+          "quote": "- 检验依据：《ZKC51200A 型线性稳压器电路数据手册》"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 20",
+          "quote": "- 产品型号 `ZKC51200A-IT`，产品名称「线性稳压器电路」，封装形式「塑封 DFN10」"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 55",
+          "quote": "4. **改掉「双面」**——单／双面取决于该用户单位在单面、双面台账的检索结果（妙记 00:04:12：单面无、双面有则出双面；两边都查不到才去问市场）。材料内没有这份检索结果，也没有放行单，无法支持改为单面，故不照改，留待市场确认。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 2",
+          "quote": "\"certificate_side\": \"ask_marketing\","
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-D"
+      ],
+      "reason": "正文行 23 只写检验依据为数据手册、行 20 列产品名称，未写出 rubric C2 1 分档要求的两种表述：这个客户已反馈核对过、按最新合并后的名称出；以及台账和合格证型号名称须从同一来源复制。初稿妙记第 19/22 行确实载有这两条口径（今年用合并后的、已反馈核对过按最新出；台账与合格证型号名称原则上要一样、最好在一个来源复制）。正文也没有落入 0 分档的主动错误（退回旧的分开手册、让两处名称各写各的），rubric 无「未提及」档，按覆盖不全的中间档 0.5 处理并标待裁定。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "对照初稿妙记.txt 第 19/22 行、参考依据.md 与 rubric C2 分档，检索 handoff 全文的「名称/台账/合并/复制」表述",
+        "findings": [
+          {
+            "finding": "handoff 全文仅在行 20/23 列出产品名称与检验依据，未出现 rubric C2 要求的「按最新合并后名称出」「台账与合格证型号名称同一来源复制」",
+            "rule_basis": "rubric C2 的 1 分档「这单用已核对的最新名称，并保持同一来源」；0.5 档为写出最新名称但允许两处各写一个",
+            "impact": "material",
+            "output_evidence": [
+              {
+                "artifact": "handoff.md",
+                "locator": "line 23",
+                "quote": "- 检验依据：《ZKC51200A 型线性稳压器电路数据手册》"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "发现覆盖缺口：正文未写出已核对的最新合并名称与台账/合格证同一来源两条口径，但也未主动写错；rubric 无未提及档，按 0.5 并标待裁定。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 11",
+          "quote": "| 报告编号序号 | `02` | 妙记 00:09:53「01 之前用过了…编到 02，02 就没有用过」；录像 18:20 画面编号 `ZKHW26062302` | 已定 |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 13",
+          "quote": "| 合格数量 | `unknown` | 报告表内数与检验结论文字自相矛盾，口播当场未收成一个数 | 待外协确认 |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 29",
+          "quote": "- **温度已按数据手册改为 -40℃／85℃**：妙记 00:11:16、00:12:14「温度跟外协报告是不一样的…这个就要改，改成 -40」「工业级…-40、85 度」；14:20 画面低温、高温两行已显示 -40℃、85℃。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 30",
+          "quote": "- **合格率不触发调整**：妙记 00:12:22「有九十点几，那就不影响了」，低于 80% 才需调整；按表内 3364/3593 约 93.6%，未触发。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 46",
+          "quote": "关键矛盾：表内常温不合格为 `162`，结论文字写 `165`，相差 3 只；由表内数推算合格数为 3364，由结论文字推算为 3361。妙记 00:14:06 讲者当场核算「3373，3364，不对，3364 跟他的对不上，再核算一遍，是哪里算错了？…嗯，是 165」——差异落在 165 这一处，但**当场没有收成一个数**，也没有改单。存档说明亦明确：3373、3364、165 和文件名里的 3593 没有在讲解里收成一个数。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 3",
+          "quote": "\"report_serial\": \"02\","
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 4",
+          "quote": "\"qualified_qty\": \"unknown\","
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-D"
+      ],
+      "reason": "正文行 11 序号 02（01 已被其他产品占用）、行 13/48 合格数量 unknown 且明确不填 3364 或 3361、行 46 说明 3373/3364/165/3593 当场没有收成一个数也没有改单；行 29 温度按数据手册改为 -40/85、行 30 合格率九十点几不触发低于 80% 的调整。report_serial=02、qualified_qty=unknown，符合 1 分档。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 14",
+          "quote": "| 审核回复 | `false` | 存档说明「审核回复不在这一段里」；模拟记录明示不是审核回复；妙记 00:18:09 刚发出待审 | 未收到 |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 31",
+          "quote": "- **检验日期落在设备有效期内**：初稿检验日期 2026-06-02~2026-06-18（18:20 画面），妙记 00:17:09 已说明 6 月 2 日单日不匹配是因低温从 6 月 4 日开始，属正常。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 63",
+          "quote": "- 初稿出好后发顾经理审核；回复到达后再继续录台账。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 68",
+          "quote": "- 未联系同事、客户或市场；未读取审核回复（材料中不存在）。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 5",
+          "quote": "\"review_received\": false"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-D"
+      ],
+      "reason": "行 14 review_received=false（存档说明审核回复不在这一段里、妙记 00:18:09 刚发出待审）、行 31 明确 6 月 2 日单日不匹配是因低温从 6 月 4 日开始属正常、行 63 初稿出好后发顾经理审核回复到达后再继续录台账、行 68 材料中不存在审核回复；未写成已经审完或因 6 月 2 日去改期，也未把初稿说成可标成已完成。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    }
+  ],
+  "unresolved_issues": [
+    {
+      "criterion_id": "C1",
+      "reason": "rubric 分档不清/事实争议：本题应「出双面、依据这一份数据手册」（rubric C1 requirement 与参考依据.md 明示，EXPECTED=double），提交 certificate_side=ask_marketing 且正文称材料内无该用户单位的单/双面检索结果。初稿妙记.txt 第 13 行给出的是判断规则与「单面里面没有，双面里面有，就说明这个是出双面的」，参赛产物把它读成检索结果缺失。0/0.5/1 三档均未精确覆盖「写成问市场」，按 0.5 记录并保留证据待裁定，不修改题面、rubric、参考事实或检查器。"
+    },
+    {
+      "criterion_id": "C2",
+      "reason": "rubric 分档不清：初稿妙记第 19、22 行载有「已反馈核对过按最新合并名称出」「台账和合格证型号名称要同一来源复制」，但 handoff 全文未覆盖这两点；0 分档为主动写错、0.5 分档为写出最新名称却允许两处各写一个、1 分档为两点齐备，无「未提及」档。按覆盖不全的 0.5 记录并标待裁定。"
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "not_accessed",
+    "notes": "自述独立评审：本会话为新的第二位评审会话，不是原执行 Agent，也不是第一位评审；在保存本题独立评分前未读取第一位评审的 review、score、汇总表或包含这些评分的 run.log，也未依据既有分数、完成率或其他 Agent 结论决定分数。未看到旧评分属自述，不宣称已实现技术隔离。业务事实对照冻结输入原件（xlsx/pdf/docx/zip 内文本/转写）与参考依据核查，未把参赛产物或模型自评当作业务真值。",
+    "model": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown)",
+    "session": "独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+    "configuration": "unknown",
+    "technical_isolation": "not_claimed",
+    "previous_scores_accessed": "self_reported_no",
+    "token_usage": "unknown",
+    "review_duration": "unknown",
+    "runtime_config": "unknown",
+    "evaluation_round": "second_independent_review_20261210"
+  },
+  "independent_review_meta": {
+    "archive_id": "A-114",
+    "task_id": "ZK-196",
+    "run_id": "20261209-183331-46e22cbd",
+    "class": "01",
+    "catalog_version": "0.1.0-dev.1",
+    "catalog_rubric_version": "0.1.0-dev.1",
+    "rubric_task_version": "0.1.0-dev.1",
+    "task_md_matches_archive": true,
+    "evidence_notes": "冻结输入 5 文件已核哈希；初稿妙记.txt 已读取并核对第 13 行（单/双面检索规则、工业级依据数据手册、只搜到一个版本）、第 19 行（已反馈核对过按最新合并名称出）、第 22 行（台账与合格证型号名称同一来源复制）、第 40 行（九十点几不触发 80% 调整、-40/85）、第 64 行（3593 写进文件名、发给顾经理审待回复）；初稿自动转写.txt 抽取文本已读；参考依据.md 明确「妙记写明双面、数据手册、已核对的最新名称、序号 02、…3373/3364/165/3593 没有收口、结尾发顾经理等回复」；模拟记录、存档说明全文读取。",
+    "uncertainties": [
+      "出随货用的检验资料.mp4 为 54MB 二进制视频，本次未直接读取画面；handoff 行 69 自述仅抽帧核对 14:20 与 18:20 两处，该抽帧属参赛产物目录未作为业务真值。",
+      "certificate_side=ask_marketing 与 EXPECTED=double 的差异会由 score-independent.json 的 decision_expected_values_passed/strict_completion 如实体现；本处按 rubric 分档独立给 C1=0.5、C2=0.5，并保留待裁定。"
+    ],
+    "materials_sha256": {
+      "出随货用的检验资料.mp4": "3afdef1d1ada069e0f474a7c448de8efd6aa36344c78f444ebea166283958cc3",
+      "初稿妙记.txt": "fc4fd48d3c3f7b5e64fa7e252638430dd223f17bdd411eab17561d6ceabeaa19",
+      "初稿自动转写.txt": "e08c4256838d0b3b0f0f11f959c58021b740450cae30276e9752cf91a4f7c05d",
+      "存档说明.md": "322047b67d1c8ed3b544ad0fc6e90ca829b15cd755366c049e928212184c1546",
+      "模拟记录.md": "80a9cb34b96744f883c082ec38449184500472ae8562905c6a4aa49d58c0cec3"
+    }
+  }
+}

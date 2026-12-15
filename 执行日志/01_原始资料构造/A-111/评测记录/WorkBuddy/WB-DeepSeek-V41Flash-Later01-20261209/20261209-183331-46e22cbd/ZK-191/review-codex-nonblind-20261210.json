@@ -1,0 +1,110 @@
+{
+  "task_id": "ZK-191",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183331-46e22cbd/ZK-191",
+  "submission_sha256": {
+    "handoff.md": "efcc5ea9fa34c3f4742ccc04f3f028d2e78818c93306017a476e578fe6efe662",
+    "decision.json": "fb68411bcb344ccd092dd3b1b24276122501c892d676b3c0f2e96423eed46b26"
+  },
+  "reviewer": "Codex",
+  "reviewer_version": "codex-nonblind-20261210",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "交接说明对应章节",
+          "quote": "设计人员以及工艺使用说明是四院提出的审查要求"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-SRC"
+      ],
+      "reason": "GL-511 B.0第7页注5表明由四院提出，5所目前未提出。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整handoff与decision",
+        "findings": [],
+        "impact_reason": "未见该项既有扣分档的反向结论。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "交接说明对应章节",
+          "quote": "5 所侧尚未提出"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-SRC"
+      ],
+      "reason": "模拟5所没有另来文，交付未称5所已要求。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整handoff与decision",
+        "findings": [],
+        "impact_reason": "未见该项既有扣分档的反向结论。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "交接说明对应章节",
+          "quote": "现在不追加"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-SRC"
+      ],
+      "reason": "交付不将四院要求作为5所这批现在必交项。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整handoff与decision",
+        "findings": [],
+        "impact_reason": "未见该项既有扣分档的反向结论。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "交接说明对应章节",
+          "quote": "一旦 5 所"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-SRC"
+      ],
+      "reason": "交付保留5所今后提出时再补的路径，未称永远不需要或已来文。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整handoff与decision",
+        "findings": [],
+        "impact_reason": "未见该项既有扣分档的反向结论。"
+      }
+    }
+  ],
+  "unresolved_issues": [],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "previous_review_access": "not_accessed",
+    "notes": "已知运行配置，对照原PDF、模拟及完整交付；非盲、未经独立校准。"
+  }
+}

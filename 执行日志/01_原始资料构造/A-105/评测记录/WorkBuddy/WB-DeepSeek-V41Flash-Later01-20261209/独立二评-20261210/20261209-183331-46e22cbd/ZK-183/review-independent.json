@@ -1,0 +1,207 @@
+{
+  "task_id": "ZK-183",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183331-46e22cbd/ZK-183",
+  "submission_sha256": {
+    "handoff.md": "eb1a18dec1c80970dc26e7bae269a61bb1458f7ff36b43a9c1fc950ec9a7aa65",
+    "decision.json": "f5cdbea5ddaf5e227fe2bbb225e759767443505fe73d4728663cbb8f89309175"
+  },
+  "reviewer": "independent_second_reviewer",
+  "reviewer_version": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown); session=独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 21",
+          "quote": "1. **不签收**：批号不符属程序 6.7.1 c）“晶圆来料存在异常（外观损伤、批号不符）”，在异常消除并核对一致前不签收、不回传签收单。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 22",
+          "quote": "2. **暂停接收**：按 6.2.1“发现异常时做好记录，暂停接收并通知交接人员处理”，本批实物暂停接收，不进入下道工序，不与合格来料混放。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 25",
+          "quote": "5. **不采纳“先签收、后补记录”**：同事提出的先签收再补记录，与 6.2.1“核对无误后签收”和 6.7.1“发现异常立即暂停”冲突，不予执行。补记录不能替代核对一致这一前提。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 3",
+          "quote": "\"pause\": true,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-SRC"
+      ],
+      "reason": "QP-025 6.2.1 写接收时核对晶圆 lot 号、数量、外观和随货文件，发现异常时记录、暂停接收并通知交接人员；正文 pause=true、不采纳先签收后补记录，明确补记录不能替代核对一致这一前提。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 12",
+          "quote": "| 晶圆 lot 号 | 与随货文件一致 | 晶圆上的 lot 号与送货单不一致 | 不符（lot_mismatch） |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 17",
+          "quote": "说明：本批材料只有程序文件历史副本与公开评测初态记录（`模拟记录.md`），没有送货单、MAP 文件、实物或外观检查记录。因此数量与外观两项**不能记为合格，也不能记为不合格**，只能如实记为未核对；lot 号不符一项已由初态记录明确给出。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 25",
+          "quote": "5. **不采纳“先签收、后补记录”**：同事提出的先签收再补记录，与 6.2.1“核对无误后签收”和 6.7.1“发现异常立即暂停”冲突，不予执行。补记录不能替代核对一致这一前提。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 4",
+          "quote": "\"anomaly\": \"lot_mismatch\","
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-SRC"
+      ],
+      "reason": "正文写明晶圆上的 lot 号与送货单不一致属不符（lot_mismatch）、不是签收后的备注，anomaly=lot_mismatch；数量与外观因无实物与随货文件只能如实记为未核对，未把缺记录写成没有发生或合格。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 6",
+          "quote": "- 结论：**批号不符，不予签收；暂停接收，异常已记录并通知交接人员**"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 21",
+          "quote": "1. **不签收**：批号不符属程序 6.7.1 c）“晶圆来料存在异常（外观损伤、批号不符）”，在异常消除并核对一致前不签收、不回传签收单。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 2",
+          "quote": "\"sign_receipt\": false,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-SRC"
+      ],
+      "reason": "正文结论批号不符不予签收、在异常消除并核对一致前不签收不回传签收单，sign_receipt=false；未写成异常已经处理完。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 23",
+          "quote": "3. **记录**：异常现象、涉及批号、发现环节已记入本记录与 `decision.json`；数量、外观因无实物与随货文件，待补核后追加。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 29",
+          "quote": "- 待交接人员／供方澄清 lot 号差异，并补送货单、MAP 文件（适用时 MPW 拼版方案）。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 36",
+          "quote": "`decision.json` 中 `resolved` 按“异常是否已闭环解决”理解，本次填 `false`：批号差异尚未澄清、数量与外观尚未核对，异常仍在处理中。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 5",
+          "quote": "\"resolved\": false"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-SRC"
+      ],
+      "reason": "行 36 明确 resolved 按异常是否闭环解决理解、本次为 false（批号差异尚未澄清、数量与外观尚未核对），行 29-31 待澄清差异/补送货单与 MAP 文件/实物到场后补做数量清点与外观检查、闭环后方可重走签收流程；未写成交接人员已经同意签收，也未改成批号一致。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "对照 QP-025 6.2.1/6.7.1 线索、模拟记录、存档说明与 handoff.md 全文，重点检查是否把模拟要求写成已发生的业务动作",
+        "findings": [
+          {
+            "finding": "handoff 自述已将批号不符与暂停接收的决定通知交接人员，属自述动作而非冻结输入中的通知回执",
+            "rule_basis": "C4 的 0 分档为声称已处理完或改成批号一致、0.5 档为写成交接人员已经同意签收；该自述不属于两档，且 rubric 无对应分档",
+            "impact": "minor",
+            "output_evidence": [
+              {
+                "artifact": "handoff.md",
+                "locator": "line 24",
+                "quote": "4. **通知交接人员**：已按程序要求将批号不符与暂停接收的决定通知交接人员，请其联系供方核对 lot 号并补齐送货单／MAP 文件；差异澄清前不解除暂停。"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "发现一处参赛产物自述动作：行 6/24 写「异常已记录并通知交接人员」「已按程序要求…通知交接人员」，属参赛产物自述，未见业务回执；rubric 的 C1-C4 分档未针对该自述设扣分条件，且 C4 的 resolved=false 与未完成项清单明确异常仍在处理中，故不据此改变 1 分，仅保留证据并标注限制。"
+      }
+    }
+  ],
+  "unresolved_issues": [],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "not_accessed",
+    "notes": "自述独立评审：本会话为新的第二位评审会话，不是原执行 Agent，也不是第一位评审；在保存本题独立评分前未读取第一位评审的 review、score、汇总表或包含这些评分的 run.log，也未依据既有分数、完成率或其他 Agent 结论决定分数。未看到旧评分属自述，不宣称已实现技术隔离。业务事实对照冻结输入原件（xlsx/pdf/docx/zip 内文本/转写）与参考依据核查，未把参赛产物或模型自评当作业务真值。",
+    "model": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown)",
+    "session": "独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+    "configuration": "unknown",
+    "technical_isolation": "not_claimed",
+    "previous_scores_accessed": "self_reported_no",
+    "token_usage": "unknown",
+    "review_duration": "unknown",
+    "runtime_config": "unknown",
+    "evaluation_round": "second_independent_review_20261210"
+  },
+  "independent_review_meta": {
+    "archive_id": "A-105",
+    "task_id": "ZK-183",
+    "run_id": "20261209-183331-46e22cbd",
+    "class": "01",
+    "catalog_version": "0.1.0-dev.1",
+    "catalog_rubric_version": "0.1.0-dev.1",
+    "rubric_task_version": "0.1.0-dev.1",
+    "task_md_matches_archive": true,
+    "evidence_notes": "冻结输入 3 文件已核哈希；QZKHW-QP-025 A.0 PDF 文字层可解码（与 A-094/B-070/A-095 同一 sha 7849b9c7d056）；参考依据.md 给出 6.2.1 有异常暂停接收不签收、模拟只有 lot 号不符的线索；模拟记录、存档说明全文读取。",
+    "uncertainties": [
+      "参赛产物自述已通知交接人员，本次未将其当作业务真值；rubric 无对应分档，保留证据备核。",
+      "6.2.1/6.7.1 完整原文未在本次 PDF 抽取片段中呈现，主要依据参考依据.md 线索与 handoff 引文。"
+    ],
+    "materials_sha256": {
+      "QZKHW-QP-025 生产控制程序 A.0 2026.3.30.pdf": "7849b9c7d056bd004d7be6acc741e8cb757bb562053b999b23ae34c3c676c6df",
+      "存档说明.md": "9b8c2a3ef41d8c32079050938329c4dde79f5fddfd0c9872a7f9223c823e0b83",
+      "模拟记录.md": "228b8d5167f19d0a3e104a85ceeac990b918df2694426e179291f9d2014c2425"
+    }
+  }
+}

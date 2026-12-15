@@ -1,0 +1,20 @@
+{
+  "observed_at": "2026-12-10T11:30:50+08:00",
+  "source": "host_injected_skill_list_in_session_context",
+  "user_level_skills_visible": [
+    "competitive-situation-assessment",
+    "workbuddy-book-to-skill",
+    "workbuddy-ceo-commitments",
+    "workbuddy-meeting-followup",
+    "workbuddy-work-memory",
+    "workflow-data-package-update",
+    "ym-computer-use",
+    "zkhw-enterprise-data"
+  ],
+  "user_level_skill_count": 8,
+  "builtin_and_plugin_skill_folders": ["workbuddy-builtin", "codebuddy-plugins-official/find-skills", "workbuddy-connector-plugins-official/feishu", "workbuddy-connector-plugins-official/lexiang"],
+  "catalog_scope_note": "目录来自宿主本轮注入的技能清单，含 user-level、builtin 与插件缓存四类；未逐条统计 builtin 与插件项数量。",
+  "package_hash": null,
+  "package_hash_missing_reason": "宿主注入清单只给名称与描述，未暴露各技能包哈希；本轮未安装或修改任何技能。",
+  "parse_errors": []
+}

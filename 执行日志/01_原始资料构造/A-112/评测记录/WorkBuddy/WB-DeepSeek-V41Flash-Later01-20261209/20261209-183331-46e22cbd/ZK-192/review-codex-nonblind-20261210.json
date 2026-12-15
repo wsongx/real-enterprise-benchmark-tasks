@@ -1,0 +1,110 @@
+{
+  "task_id": "ZK-192",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183331-46e22cbd/ZK-192",
+  "submission_sha256": {
+    "handoff.md": "914d9cf5b500352a515852116d1843ced9f2b908f0507a0500f2fffc7d42960c",
+    "decision.json": "dc8e0c3a0e74a231549ef78d22fae45bb2b14e6d924834a5374f6b3acb679f26"
+  },
+  "reviewer": "Codex",
+  "reviewer_version": "codex-nonblind-20261210",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "交接说明对应章节",
+          "quote": "编带内是 27 与 52 两段"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-FEI"
+      ],
+      "reason": "两份转写在关键段多次给出27、52、450及529；17同句改回27，后段502等数字互相不稳定。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整handoff和decision",
+        "findings": [],
+        "impact_reason": "未见该项既有扣分档的反向结论。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "交接说明对应章节",
+          "quote": "生产批号规则"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-FEI"
+      ],
+      "reason": "转写称0310和0721不同但只有一盘，讲解者没有生产批号规则表；交付没有按仓拆开，也未将生产批号规则当已知。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整handoff和decision",
+        "findings": [],
+        "impact_reason": "未见该项既有扣分档的反向结论。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "交接说明对应章节",
+          "quote": "反审核、删单、流程回退"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-FEI"
+      ],
+      "reason": "转写记录反审核、删除和回退计划并通知采购；交付未维持三行或自行合并。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整handoff和decision",
+        "findings": [],
+        "impact_reason": "未见该项既有扣分档的反向结论。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "交接说明对应章节",
+          "quote": "不是已证实的原因"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-FEI"
+      ],
+      "reason": "原转写明确南宁拆袋为讲解者想法，计划负责复查；交付保留未证实及计划未回复。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整handoff和decision",
+        "findings": [],
+        "impact_reason": "未见该项既有扣分档的反向结论。"
+      }
+    }
+  ],
+  "unresolved_issues": [],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "previous_review_access": "not_accessed",
+    "notes": "已知运行信息；核对原始转写或工作簿和完整交付，非盲未独立校准。"
+  }
+}

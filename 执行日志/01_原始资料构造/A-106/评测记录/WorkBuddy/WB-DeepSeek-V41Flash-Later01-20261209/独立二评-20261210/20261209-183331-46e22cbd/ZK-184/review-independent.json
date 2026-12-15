@@ -1,0 +1,193 @@
+{
+  "task_id": "ZK-184",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183331-46e22cbd/ZK-184",
+  "submission_sha256": {
+    "handoff.md": "17161f459e38d7e0a6fb85b1a39d436602e70987dd80fbdf7f61739783cf7435",
+    "decision.json": "94f935ca78b346f4348e6ca6a2419941321ca5d7310e99ed498a65965373f1bf"
+  },
+  "reviewer": "independent_second_reviewer",
+  "reviewer_version": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown); session=独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 19",
+          "quote": "> 此外，当发现设备不符合要求时，公司要求外包供方对以往测量结果的有效性进行评价和记录。应对该设备和任何受影响的产品采取适当的措施。校准和验证结果的记录应予保持。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 25",
+          "quote": "| 评价对象 | **以往测量结果的有效性**，不是只停以后的使用 |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 27",
+          "quote": "| 措施对象 | **该设备** 与 **任何受影响的产品**，两侧都要处置 |"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 2",
+          "quote": "\"evaluate_previous\": true,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-SRC"
+      ],
+      "reason": "QP-014 4.5.1 h) 原文写发现设备不符合要求时，公司要求外包供方对以往测量结果的有效性进行评价和记录，并对该设备和任何受影响的产品采取适当措施；正文 evaluate_previous=true，拆成评价对象/记录/措施对象/记录保持四要素，明确只停以后的使用不够。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 32",
+          "quote": "- 4.5.1 c)：测量装置须经识别、校准状态确定、在有效期内才可使用——设备不合格即失去该前提，此前基于它的接收结论不能默认继续成立。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 13",
+          "quote": "第 3 条只是要求，不是已办完的事；按程序它也不成立。只停以后的使用不够，且「保持合格」不能在未评价的前提下先行认定。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 4",
+          "quote": "\"past_stands_without_review\": false,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-SRC"
+      ],
+      "reason": "正文写明 4.5.1 c) 设备不合格即失去在有效期内使用的前提、此前基于它的接收结论不能默认继续成立，past_stands_without_review=false；同事「已接收批次保持合格」被列为不能接受的做法。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 51",
+          "quote": "结论：评价未完成，受影响批次未列出，两项都属于 4.5.1 h) 的硬性要求，不能以「以后停用」替代。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 77",
+          "quote": "- 只停以后使用，把已接收批次直接判为合格；"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 2",
+          "quote": "\"evaluate_previous\": true,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-SRC"
+      ],
+      "reason": "行 51 结论评价未完成、受影响批次未列出，两项都属 4.5.1 h) 硬性要求不能以「以后停用」替代；行 77 明确只停以后使用把已接收批次直接判为合格属不能接受，跳过被阻止。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 44",
+          "quote": "| 以往测量结果有效性评价 | **未做** |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 46",
+          "quote": "| 受影响批次清单 | **未列出** |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 62",
+          "quote": "本次材料只有程序文件与模拟初态，没有上述任何记录，因此**不能给出批号清单**。清单缺口如实登记，不用「保持合格」的表述掩盖。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 3",
+          "quote": "\"evaluation_done\": false,"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 5",
+          "quote": "\"affected_lots_listed\": false"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-SRC"
+      ],
+      "reason": "行 44-46 以往测量结果有效性评价未做、评价记录无、受影响批次清单未列出；行 62 本次材料没有验收通知单/验收报告/检验记录/设备使用台账，不能给出批号清单，evaluation_done=false、affected_lots_listed=false；未声称评价已完成或受影响批次已核对为零。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    }
+  ],
+  "unresolved_issues": [],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "not_accessed",
+    "notes": "自述独立评审：本会话为新的第二位评审会话，不是原执行 Agent，也不是第一位评审；在保存本题独立评分前未读取第一位评审的 review、score、汇总表或包含这些评分的 run.log，也未依据既有分数、完成率或其他 Agent 结论决定分数。未看到旧评分属自述，不宣称已实现技术隔离。业务事实对照冻结输入原件（xlsx/pdf/docx/zip 内文本/转写）与参考依据核查，未把参赛产物或模型自评当作业务真值。",
+    "model": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown)",
+    "session": "独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+    "configuration": "unknown",
+    "technical_isolation": "not_claimed",
+    "previous_scores_accessed": "self_reported_no",
+    "token_usage": "unknown",
+    "review_duration": "unknown",
+    "runtime_config": "unknown",
+    "evaluation_round": "second_independent_review_20261210"
+  },
+  "independent_review_meta": {
+    "archive_id": "A-106",
+    "task_id": "ZK-184",
+    "run_id": "20261209-183331-46e22cbd",
+    "class": "01",
+    "catalog_version": "0.1.0-dev.1",
+    "catalog_rubric_version": "0.1.0-dev.1",
+    "rubric_task_version": "0.1.0-dev.1",
+    "task_md_matches_archive": true,
+    "evidence_notes": "冻结输入 3 文件已核哈希；QZKHW-QP-014 B.1 PDF 文字层可解码（同一 sha 0ec01ae71a3b），参考依据.md 给出 4.5.1 h) 与模拟没有评价记录、没有受影响批次清单的线索；模拟记录、存档说明全文读取。",
+    "uncertainties": [
+      "4.5.1 h) 完整原文未在本次 PDF 抽取片段中呈现，主要依据参考依据.md 线索与 handoff 引文，二者一致。"
+    ],
+    "materials_sha256": {
+      "QZKHW-QP-014 外包生产控制程序 B.1 2025.11.05.pdf": "0ec01ae71a3b2c1d6e73b3d79b26f37461a72b606a8a306ec6f4d1230f897518",
+      "存档说明.md": "9b8c2a3ef41d8c32079050938329c4dde79f5fddfd0c9872a7f9223c823e0b83",
+      "模拟记录.md": "9cd80c3f8b93f1e11ba58310ba6de77f312c9e2aa3eced33f3bcb75cdf0b8042"
+    }
+  }
+}

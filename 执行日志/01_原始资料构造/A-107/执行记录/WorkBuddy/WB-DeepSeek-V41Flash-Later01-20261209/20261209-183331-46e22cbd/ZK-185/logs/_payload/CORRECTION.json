@@ -1,0 +1,21 @@
+{
+  "corrects_seq": 10075,
+  "field": "data.unfinished[3]",
+  "reason": "TASK_END 登记时尚未核对 zkhw-enterprise-data 归档启用状态；随后只读执行 scripts/archive.py status，取得实际状态，故更正该条表述",
+  "corrected": "zkhw-enterprise-data 归档状态已核对：archive_enabled=true、paused=false、transport=native、绑定表 tblxnpCnhu2bslCu；pending 137 行、synced 42 行、missing_originals 55。本会话按“只领取并执行一题、不扩大范围”的约束，未执行 capture/native-plan 写入飞书，未向该表新增任何记录；历史待办保持原状，未 flush",
+  "observed_status": {
+    "archive_enabled": true,
+    "paused": false,
+    "activation_required": false,
+    "transport": "native",
+    "binding_table_id": "tblxnpCnhu2bslCu",
+    "binding_app_token": "TUWebok3YaJY60sHr9acUBVkncg",
+    "events": 61,
+    "rows_pending": 137,
+    "rows_synced": 42,
+    "missing_originals": 55,
+    "errors": [],
+    "coverage": "已实际提交给本技能采集程序的消息，账号全会话覆盖尚未验证"
+  },
+  "note": "更正只补状态事实，不改动 output 与业务结论；归档写入属外发动作，本会话未执行，留待用户明确授权"
+}

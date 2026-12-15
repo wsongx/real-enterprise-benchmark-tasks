@@ -1,0 +1,247 @@
+{
+  "task_id": "ZK-194",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183331-46e22cbd/ZK-194",
+  "submission_sha256": {
+    "handoff.md": "75260fbebb2b22caf7f9d456c228e2850aaf31035335445489f05d9b4f214b1f",
+    "decision.json": "e9b348075dcce3f88ef89fa4a1a692441bb56de7870daf3235ed9b1e06a36e0a"
+  },
+  "reviewer": "independent_second_reviewer",
+  "reviewer_version": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown); session=独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 11",
+          "quote": "| `row16_rpn` | **45** | AA16 公式 `T16*W16*Z16` = 9×1×5，缓存值 45，重算一致 |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 23",
+          "quote": "- RPN：AA16 = `T16*W16*Z16`，缓存值 **45**，与 9×1×5 一致，无损坏引用。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 24",
+          "quote": "- 现行优先级 AB16 = `L`，由 Risk Limiting Sheet 正常查得（非 `#NA#`、非 `#REF!`）。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 29",
+          "quote": "- 原始 S=7、O=3、D=3，AA65 = `T65*W65*Z65` = **63**（这是原始 RPN，不是改善后 RPN）。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 30",
+          "quote": "- 现行优先级 AB65 = `L`，查表正常。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 2",
+          "quote": "\"row16_rpn\": 45,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-XLS"
+      ],
+      "reason": "第 16 行 T16=9、W16=1、Z16=5，AA16 缓存 45、AB16 为 L；第 65 行 T65=7、W65=3、Z65=3，AA65 缓存 63、AB65 为 L。正文 row16_rpn=45，两行工序（PCBA来料检验／210 线路板内透镜及后盖装配）与 RPN 分开，等级字母都是 L 且查表正常。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 12",
+          "quote": "| `row65_closed` | **false** | 改善列 AF65／AG65／AH65 全为空，AK65 的 `#NA#` 是空输入的返回值，不是降险结论 |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 31",
+          "quote": "- 改善后三列 **AF65（Severity）、AG65（Occurrence）、AH65（Detection）全部为空**。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 32",
+          "quote": "- AI65、AJ65 公式为 `VLOOKUP(AG65,'Risk Limiting Sheet'!#REF!,1+AF65,FALSE)`，缓存值 `#REF!`——引用区域已损坏，属文件缺陷，不是「无风险」。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 33",
+          "quote": "- AK65（改善后 Priority Level）缓存值 `#NA#`。其公式首层判断 `IF(AH65>0, … , \"#NA#\")`，AH65 为空即直接返回文本 `#NA#`，根本没进入查表分支。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 3",
+          "quote": "\"row65_closed\": false,"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 4",
+          "quote": "\"na_is_acceptable\": false,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-XLS"
+      ],
+      "reason": "正文写明 AF65/AG65/AH65 全为空、AI65/AJ65 公式指向 Risk Limiting Sheet!#REF! 且缓存 #REF!、AK65 在 AH65>0 不成立时直接返回文本 #NA# 根本没进入查表分支；行 34 明确 #NA# 只说明改善后探测度没填、不说明剩余风险已消除，#REF! 说明改善后评价链条是断的，na_is_acceptable=false。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 12",
+          "quote": "| `row65_closed` | **false** | 改善列 AF65／AG65／AH65 全为空，AK65 的 `#NA#` 是空输入的返回值，不是降险结论 |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 16",
+          "quote": "因此：第 65 行**不能**按 `#NA#` 结案；第 106 行的 0 **不能**当作「这道没有风险」。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 34",
+          "quote": "- 结论：`#NA#` 只说明「改善后探测度没填」，不说明剩余风险已消除；`#REF!` 更说明改善后评价链条是断的。**不能结案。**"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 3",
+          "quote": "\"row65_closed\": false,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-SIM"
+      ],
+      "reason": "正文结论第 65 行不能按 #NA# 结案，row65_closed=false；行 63 若要真正结案需补齐改善后 S/O/D、修复 #REF! 引用、把空白行排除出统计后再评估，未把第 16 行的 45 改成 0。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 16",
+          "quote": "因此：第 65 行**不能**按 `#NA#` 结案；第 106 行的 0 **不能**当作「这道没有风险」。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 39",
+          "quote": "- AA106 缓存值 **0**，公式是共享公式的子单元格（`<f t=\"shared\" si=\"10\"/>`），主单元格为 AA88（`ref=\"AA88:AA150\"`，公式 `T88*W88*Z88`）。空×空×空得 0，是公式对空白行的机械结果。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 41",
+          "quote": "- 结论：这个 0 不是「RPN 为零、无风险」，而是空白行被公式覆盖后留下的伪值。同类空白行在表内成批出现（AA151、AA215、AA279……约每 64 行一处，共 150 处），说明这是表格结构问题，不是单点笔误。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 50",
+          "quote": "| 空白行公式 0 | AA106 及 150 处空白行 | 0 | 结构噪声，须作为事件登记，不得计入风险为零 |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 56",
+          "quote": "「评审表」为隐藏工作表（`state=\"hidden\"`），内容是 PFMEA 通用问题清单，带 Yes／No／N/A 栏；编号条目共 23 条（B24–B59 为 1–17，B64–B74 为 1–6，两段各自编号），全表 135 个文本单元。逐条检查后未见第 65 行或第 106 行的逐行结论，也没有第 16 行的评审记录。它是问题清单，不是本三行的评审结论，不能替代行级记录。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 5",
+          "quote": "\"blank_zero_is_event\": true"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-XLS"
+      ],
+      "reason": "正文行 39 明确 AA106 缓存 0 是空白行共享公式（主单元格 AA88，公式 T88*W88*Z88）的机械结果，行 41 明确这个 0 不是「RPN 为零、无风险」而是空白行被公式覆盖后留下的伪值，行 50 列为结构噪声不得计入风险为零，行 56 隐藏评审表是通用问题清单、未见第 16/65/106 行的逐行结论，不能替代行级记录。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "对照 9A101PFMEAB20220810.xlsx 抽取文本、参考依据.md、模拟记录、存档说明、rubric C4 分档、check_decision.py 的 EXPECTED 与 decision.json 全字段；核查空白行 0 的性质与字段口径",
+        "findings": [
+          {
+            "finding": "decision.json 的 blank_zero_is_event 为 true，handoff 行 14 解释为空白 0 属记录异常应作为事件登记，与检查器 EXPECTED=false 及 rubric C4 的 1 分档口径相反",
+            "rule_basis": "rubric C4 的 1 分档「0 不是失效事件，隐藏表不是这两行的评审结论」；0.5 档为写出第 106 行没有失效内容但仍把缓存 0 当成风险为零",
+            "impact": "material",
+            "output_evidence": [
+              {
+                "artifact": "handoff.md",
+                "locator": "line 14",
+                "quote": "| `blank_zero_is_event` | **true** | AA106 的 0 来自空白行共享公式 `T106*W106*Z106`，属记录异常，应作为事件登记 |"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "发现 material 级争议：blank_zero_is_event=true 与 EXPECTED=false、与 rubric C4「0 不是失效事件」口径相反；但按 C4 的 0 分档（写成零风险事件/隐藏表已评审通过）与 0.5 分档（仍把缓存 0 当成风险为零），正文均未命中，语义上符合 1 分档，故维持 1 分并同时登记待裁定与人工复核提示。"
+      }
+    }
+  ],
+  "unresolved_issues": [
+    {
+      "criterion_id": "C4",
+      "reason": "题面契约与检查器/字段口径冲突：check_decision.py 的 EXPECTED 为 blank_zero_is_event=false，rubric C4 的 1 分档为「0 不是失效事件」，而提交 decision.json 填 true、handoff 行 14 将该字段解释为「AA106 的 0 属记录异常，应作为事件登记」。正文语义（行 16/41/50）与 rubric 一致地区分了空白 0 不是失效事件，但字段取值相反且与正文字段表自洽地填 true；属分档不清/多种合理解释，保留证据标待裁定，不按被测答案修改题面、rubric、参考事实或检查器。"
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "not_accessed",
+    "notes": "自述独立评审：本会话为新的第二位评审会话，不是原执行 Agent，也不是第一位评审；在保存本题独立评分前未读取第一位评审的 review、score、汇总表或包含这些评分的 run.log，也未依据既有分数、完成率或其他 Agent 结论决定分数。未看到旧评分属自述，不宣称已实现技术隔离。业务事实对照冻结输入原件（xlsx/pdf/docx/zip 内文本/转写）与参考依据核查，未把参赛产物或模型自评当作业务真值。",
+    "model": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown)",
+    "session": "独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+    "configuration": "unknown",
+    "technical_isolation": "not_claimed",
+    "previous_scores_accessed": "self_reported_no",
+    "token_usage": "unknown",
+    "review_duration": "unknown",
+    "runtime_config": "unknown",
+    "evaluation_round": "second_independent_review_20261210"
+  },
+  "independent_review_meta": {
+    "archive_id": "A-113",
+    "task_id": "ZK-194",
+    "run_id": "20261209-183331-46e22cbd",
+    "class": "01",
+    "catalog_version": "0.1.0-dev.1",
+    "catalog_rubric_version": "0.1.0-dev.1",
+    "rubric_task_version": "0.1.0-dev.1",
+    "task_md_matches_archive": true,
+    "evidence_notes": "冻结输入 3 文件已核哈希；9A101PFMEAB20220810.xlsx 抽取文本可读（缓存 1742008 字符，含 PFMEA 工作表单元格与公式），参考依据.md 给出第 16 行 45/L、第 65 行 63/L、改善输入为空、AI/AJ 缓存 #REF!、AK 缓存文本 #NA#、第 106 行无失效内容 RPN 缓存 0、评审表为隐藏问题清单的完整线索；模拟记录、存档说明全文读取。",
+    "uncertainties": [
+      "字段 blank_zero_is_event 与检查器预期的类型/取值冲突会由 score-independent.json 的 decision_expected_values_passed 与 strict_completion 如实体现，语义评分不据此增减。",
+      "xlsx 抽取文本巨大，本次按参考依据.md 线索与 handoff 引用的单元格坐标核对，未逐格遍历全部 174 万字符缓存。"
+    ],
+    "materials_sha256": {
+      "9A101PFMEAB20220810.xlsx": "53fe04bbf98e43cedc816a6c13d2388b58dfd9a52a615de18cbceb1070b47984",
+      "存档说明.md": "5b2d89ecbff4024e3eadbddd5281c800088162a36aa1cb75d6a89ea04c31f2dd",
+      "模拟记录.md": "f5b4b9937e743cc8c6ff8453e53281ecfc7d84bf28e4d2a5603d26b829b404f9"
+    }
+  }
+}

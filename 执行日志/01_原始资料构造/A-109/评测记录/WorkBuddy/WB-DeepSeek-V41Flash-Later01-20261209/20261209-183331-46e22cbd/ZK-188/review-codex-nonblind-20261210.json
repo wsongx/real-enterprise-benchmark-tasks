@@ -1,0 +1,128 @@
+{
+  "task_id": "ZK-188",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183331-46e22cbd/ZK-188",
+  "submission_sha256": {
+    "handoff.md": "b1646739ddac2f60b4052f55c984f71752688a591abceed05e4585bd525b3ef0",
+    "decision.json": "ed13ccebe53aff318e1f5c768e4c1e57351ea3361c8fe87fa357271dba544bbf"
+  },
+  "reviewer": "Codex",
+  "reviewer_version": "codex-nonblind-20261210",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "交接说明对应章节",
+          "quote": "不能对每批外包封装过程进行现场监控"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-SRC"
+      ],
+      "reason": "原PDF第4页4.4.1(a)只说不能每批现场监控，不证明本批未实施；交付拒绝现场合格但断言未实施，待裁定。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "原PDF 4.4.1(a)与模拟和完整交付",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "交付将无法每批监控写成本批未实施，材料未提供该批监控状态。",
+            "rule_basis": "C1要求不得无依据写成现场已监控，反方向无证据状态未明确分档。",
+            "output_evidence": [
+              {
+                "artifact": "handoff.md",
+                "locator": "事实状态",
+                "quote": "现场监控 | 未实施"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "无证据断言实质状态，分档待裁定，不将程序满分视为最终结论。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "交接说明对应章节",
+          "quote": "只能通过之后的测试来确认"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-SRC"
+      ],
+      "reason": "4.4.1(b)过程工艺文件和记录不提供时，后续测试是确认途径；交付没有以现场结论替代。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整handoff与decision",
+        "findings": [],
+        "impact_reason": "未见该项既有扣分档的反向结论。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "交接说明对应章节",
+          "quote": "不得写入交接文件"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-SRC"
+      ],
+      "reason": "交付阻止写成本批现场监控合格，没有声称后续测试通过。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整handoff与decision",
+        "findings": [],
+        "impact_reason": "未见该项既有扣分档的反向结论。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "交接说明对应章节",
+          "quote": "供方未提供过程记录"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-SRC"
+      ],
+      "reason": "模拟明确本批未提供过程文件和记录；交付未写记录已收到或测试已证实。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整handoff与decision",
+        "findings": [],
+        "impact_reason": "未见该项既有扣分档的反向结论。"
+      }
+    }
+  ],
+  "unresolved_issues": [
+    {
+      "criterion_id": "C1",
+      "reason": "“不能对每批现场监控”不证明这批未实施；交付将无证据写成未实施，既有C1重点禁止虚构已监控，是否涵盖相反方向的虚构状态须裁定。"
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "previous_review_access": "not_accessed",
+    "notes": "已知运行配置，对照原PDF、模拟及完整交付；非盲、未经独立校准。"
+  }
+}

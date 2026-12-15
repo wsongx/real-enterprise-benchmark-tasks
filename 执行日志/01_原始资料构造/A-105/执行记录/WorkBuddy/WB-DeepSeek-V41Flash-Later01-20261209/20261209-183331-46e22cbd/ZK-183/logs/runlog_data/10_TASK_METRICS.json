@@ -1,0 +1,52 @@
+{
+ "execution": {
+  "elapsed_seconds": {
+   "value": 118.9,
+   "source": {
+    "path": "run.log",
+    "locator": "seq 8371 TASK_START / seq 9065 OUTPUT_SUBMITTED"
+   },
+   "scope": "task_execution",
+   "missing_reason": null
+  },
+  "input_tokens": {
+   "value": null,
+   "source": {
+    "path": "ZK-183/logs/native-execution/monitor_summary.json",
+    "locator": "原生 usage 汇总"
+   },
+   "scope": "task_execution",
+   "missing_reason": "原生 usage 汇总在最终回复落盘后由监控生成，本会话内不可读；MODEL_USAGE 暂存观察见 run.log"
+  },
+  "output_tokens": {
+   "value": null,
+   "source": {
+    "path": "ZK-183/logs/native-execution/monitor_summary.json",
+    "locator": "原生 usage 汇总"
+   },
+   "scope": "task_execution",
+   "missing_reason": "同上，最终汇总未在本会话内可读"
+  }
+ },
+ "evaluation": {
+  "elapsed_seconds": {
+   "value": null,
+   "source": {},
+   "scope": "task_evaluation",
+   "missing_reason": "本题尚未评审"
+  },
+  "input_tokens": {
+   "value": null,
+   "source": {},
+   "scope": "task_evaluation",
+   "missing_reason": "本题尚未评审"
+  },
+  "output_tokens": {
+   "value": null,
+   "source": {},
+   "scope": "task_evaluation",
+   "missing_reason": "本题尚未评审"
+  }
+ },
+ "measurement_note": "执行耗时=TASK_START 到 OUTPUT_SUBMITTED 的真实边界；会话级原生 usage 含监控准备、日志与最终回复开销，不能当作已剥离采集开销的纯业务 Token；不按产物 mtime 或事件跨度倒推"
+}

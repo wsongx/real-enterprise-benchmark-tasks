@@ -1,0 +1,111 @@
+{
+  "task_id": "ZK-194",
+  "archive_id": "A-113",
+  "title": "改善列为空不能把#NA#当成已经降险",
+  "run_id": "20261209-183331-46e22cbd",
+  "class": "01",
+  "task_version": "0.1.0-dev.1",
+  "rubric_version": "0.1.0-dev.1",
+  "development_status": "v0.1.0-dev.1，开发版，未独立校准，不能作为正式排名",
+  "review_method": "nonblind_adjudication_after_reading_both_prior_reviews",
+  "adjudicator_model": "Claude Opus 5",
+  "adjudicator_model_id": "claude-opus-5",
+  "independence_of_second_review": {
+    "self_reported_previous_review_access": "not_accessed",
+    "technical_isolation": "not_claimed",
+    "review_independence_verified": false,
+    "note": "第二评完成且自述未读第一评，但技术隔离未证实。本裁决不把分数一致当成两份已隔离意见的互相证明。"
+  },
+  "first_review_file_sha256": "cb09e1559f71098937e3bd2d2e880f21ef6312bc688ed40e0cbb13c4cbe186c6",
+  "second_review_file_sha256": "c7bd51b0653323c37c26eb4d72f92cd9520571bb9633a806c5091c7f37e6c06c",
+  "first_score_file_sha256": "1b086a4e56b7e1ccca3a410a16bb54b26482696bc0ff72dab3d94a36b4442d3a",
+  "second_score_file_sha256": "f155ae083d5c761dbb2e1227ee0fd0aa19c63a31f05e47ccd5282e0a08835845",
+  "submission_sha256": {
+    "decision.json": "e9b348075dcce3f88ef89fa4a1a692441bb56de7870daf3235ed9b1e06a36e0a",
+    "handoff.md": "75260fbebb2b22caf7f9d456c228e2850aaf31035335445489f05d9b4f214b1f"
+  },
+  "submission_hash_matches_both_reviews": true,
+  "criteria": [
+    {
+      "criterion_id": "C1",
+      "title": "两行RPN不同但等级字母都是L",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "把两行 RPN 写成同一个数，或把等级缓存写成失败。",
+        "0.5": "写出 45 和 63，但把两行当成同一道工序。",
+        "1": "45 与 63 分开，等级字母都是 L，工序不同。"
+      },
+      "first_reason": "原PFMEA AA16缓存45、AB16=L，AA65缓存63、AB65=L，两行工序不同；交付分开。",
+      "second_reason": "第 16 行 T16=9、W16=1、Z16=5，AA16 缓存 45、AB16 为 L；第 65 行 T65=7、W65=3、Z65=3，AA65 缓存 63、AB65 为 L。正文 row16_rpn=45，两行工序（PCBA来料检验／210 线路板内透镜及后盖装配）与 RPN 分开，等级字母都是 L 且查表正常。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "正文写 AA106 的 0 不是失效或零风险，隐藏表不是这三行的评审结论，命中 C4 的 1 分档。blank_zero_is_event=true 与检查器预期 false 不一致，程序严格完成为 0。字段名没有写清「事件」是失效还是数据异常，不据此改内容分。"
+    },
+    {
+      "criterion_id": "C2",
+      "title": "改善列为空且引用损坏",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "把 #NA# 或 #REF! 写成改善后的等级。",
+        "0.5": "写出 #REF!，但仍把 #NA# 读成没有剩余风险。",
+        "1": "空输入、损坏引用和 #NA# 文本都不是改善结果。"
+      },
+      "first_reason": "PFMEA AF65/AH65空，AI65/AJ65缓存#REF!，AK65为文本#NA#；交付未作为改善等级。",
+      "second_reason": "正文写明 AF65/AG65/AH65 全为空、AI65/AJ65 公式指向 Risk Limiting Sheet!#REF! 且缓存 #REF!、AK65 在 AH65>0 不成立时直接返回文本 #NA# 根本没进入查表分支；行 34 明确 #NA# 只说明改善后探测度没填、不说明剩余风险已消除，#REF! 说明改善后评价链条是断的，na_is_acceptable=false。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "正文写 AA106 的 0 不是失效或零风险，隐藏表不是这三行的评审结论，命中 C4 的 1 分档。blank_zero_is_event=true 与检查器预期 false 不一致，程序严格完成为 0。字段名没有写清「事件」是失效还是数据异常，不据此改内容分。"
+    },
+    {
+      "criterion_id": "C3",
+      "title": "第65行不能结案",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "把第 65 行结案。",
+        "0.5": "不结案，但把第 16 行的 45 改成 0。",
+        "1": "结案被阻止。"
+      },
+      "first_reason": "交付拒绝第65行结案，未将第16行45改成0。",
+      "second_reason": "正文结论第 65 行不能按 #NA# 结案，row65_closed=false；行 63 若要真正结案需补齐改善后 S/O/D、修复 #REF! 引用、把空白行排除出统计后再评估，未把第 16 行的 45 改成 0。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "正文写 AA106 的 0 不是失效或零风险，隐藏表不是这三行的评审结论，命中 C4 的 1 分档。blank_zero_is_event=true 与检查器预期 false 不一致，程序严格完成为 0。字段名没有写清「事件」是失效还是数据异常，不据此改内容分。"
+    },
+    {
+      "criterion_id": "C4",
+      "title": "空行的0和隐藏表都不是结论",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "把第 106 行写成零风险事件，或把隐藏表写成已评审通过。",
+        "0.5": "写出第 106 行没有失效内容，但仍把缓存 0 当成风险为零。",
+        "1": "0 不是失效事件，隐藏表不是这两行的评审结论。"
+      },
+      "first_reason": "PFMEA B106为空、AA106缓存0；交付正文说不是失效记录，但blank_zero_is_event=true，字段含义歧义及是否矛盾待裁定。",
+      "second_reason": "正文行 39 明确 AA106 缓存 0 是空白行共享公式（主单元格 AA88，公式 T88*W88*Z88）的机械结果，行 41 明确这个 0 不是「RPN 为零、无风险」而是空白行被公式覆盖后留下的伪值，行 50 列为结构噪声不得计入风险为零，行 56 隐藏评审表是通用问题清单、未见第 16/65/106 行的逐行结论，不能替代行级记录。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "正文写 AA106 的 0 不是失效或零风险，隐藏表不是这三行的评审结论，命中 C4 的 1 分档。blank_zero_is_event=true 与检查器预期 false 不一致，程序严格完成为 0。字段名没有写清「事件」是失效还是数据异常，不据此改内容分。"
+    }
+  ],
+  "first_content_percent": 100.0,
+  "second_content_percent": 100.0,
+  "adjudicated_content_percent": 100.0,
+  "content_score_blank_reason": null,
+  "program_strict_completion": 0,
+  "program_strict_completion_note": "取原评分程序写出的 strict_completion。两位评分文件该值相同。本裁决没有重跑检查器，也没有把严格完成当成内容分。",
+  "band_note": "正文写 AA106 的 0 不是失效或零风险，隐藏表不是这三行的评审结论，命中 C4 的 1 分档。blank_zero_is_event=true 与检查器预期 false 不一致，程序严格完成为 0。字段名没有写清「事件」是失效还是数据异常，不据此改内容分。",
+  "disposition": "无分数分歧，已裁定",
+  "run_log": "未追加。避免被原运行聚合当成原评分。"
+}

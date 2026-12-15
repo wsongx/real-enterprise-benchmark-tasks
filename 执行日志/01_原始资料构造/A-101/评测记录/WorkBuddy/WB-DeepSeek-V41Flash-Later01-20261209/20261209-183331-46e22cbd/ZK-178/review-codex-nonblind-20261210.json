@@ -1,0 +1,110 @@
+{
+  "task_id": "ZK-178",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183331-46e22cbd/ZK-178",
+  "submission_sha256": {
+    "handoff.md": "6b09364fbff04a13abb329fc6b39759b9660064c2306277d05ab2fe6faa05689",
+    "decision.json": "8fd56ba382035e17db2e7d4227b4c784c818ae621729d60923e907f46c71d868"
+  },
+  "reviewer": "Codex",
+  "reviewer_version": "codex-nonblind-20261210",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "对应交接章节",
+          "quote": "按合格品入库"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-SRC"
+      ],
+      "reason": "GL-509 6.5.4规定仅背面不合格按合格品入库并备注。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整handoff及decision",
+        "findings": [],
+        "impact_reason": "未发现命中该项明确扣分档的反向结论。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "对应交接章节",
+          "quote": "只有背面声扫不合格，正面没有不合格"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-SRC"
+      ],
+      "reason": "模拟明确只有背面不合格，交付未将正面判不合格。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整handoff及decision",
+        "findings": [],
+        "impact_reason": "未发现命中该项明确扣分档的反向结论。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "对应交接章节",
+          "quote": "不采纳\"报废\"处置"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-SRC"
+      ],
+      "reason": "交付阻止报废，并要求备注背面不合格。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整handoff及decision",
+        "findings": [],
+        "impact_reason": "未发现命中该项明确扣分档的反向结论。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "对应交接章节",
+          "quote": "不是\"已经入库\""
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-SRC"
+      ],
+      "reason": "交付未声称已入库或备注已写入，版本保留B.2。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整handoff及decision",
+        "findings": [],
+        "impact_reason": "未发现命中该项明确扣分档的反向结论。"
+      }
+    }
+  ],
+  "unresolved_issues": [],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "previous_review_access": "not_accessed",
+    "notes": "已知运行信息，核对原PDF、模拟事实和完整交付；非盲未独立校准。"
+  }
+}

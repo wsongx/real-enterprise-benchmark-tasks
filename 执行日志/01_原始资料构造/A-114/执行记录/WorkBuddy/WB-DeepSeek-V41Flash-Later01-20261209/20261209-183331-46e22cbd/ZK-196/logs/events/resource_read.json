@@ -1,0 +1,48 @@
+{
+ "reads": [
+  {
+   "path": "input/task.md",
+   "bytes": 879,
+   "sha256": "8ee90db808cc9e4a4d26037e6c746cb8fa52dfc429067fc69860d2aac444d67b",
+   "result": "success",
+   "role": "任务说明与交付规格（4 个字段的允许值）"
+  },
+  {
+   "path": "input/materials_manifest.json",
+   "bytes": 1321,
+   "sha256": "3ebf844a1a5c1314efc8a55b06d1a28892cdace14170ddeac90a27a998e76700",
+   "result": "success",
+   "role": "材料清单与哈希"
+  },
+  {
+   "path": "input/materials/存档说明.md",
+   "bytes": 314,
+   "sha256": "322047b67d1c8ed3b544ad0fc6e90ca829b15cd755366c049e928212184c1546",
+   "result": "success",
+   "role": "材料范围与数不能收口的说明"
+  },
+  {
+   "path": "input/materials/模拟记录.md",
+   "bytes": 222,
+   "sha256": "80a9cb34b96744f883c082ec38449184500472ae8562905c6a4aa49d58c0cec3",
+   "result": "success",
+   "role": "评测初态／同事要求，明示不是审核回复"
+  },
+  {
+   "path": "input/materials/初稿妙记.txt",
+   "bytes": 8395,
+   "sha256": "fc4fd48d3c3f7b5e64fa7e252638430dd223f17bdd411eab17561d6ceabeaa19",
+   "result": "success",
+   "role": "历史转写（含时间戳），数的主要口播来源"
+  },
+  {
+   "path": "input/materials/初稿自动转写.txt",
+   "bytes": 12812,
+   "sha256": "e08c4256838d0b3b0f0f11f959c58021b740450cae30276e9752cf91a4f7c05d",
+   "result": "success",
+   "role": "自动转写，仅作历史记录对照，未用于补合格数"
+  }
+ ],
+ "scope": "只读本题 input，未读取 evaluator、参考答案、rubric 或其他题产物",
+ "note": "逐文件哈希与 materials_manifest.json 登记值全部一致"
+}

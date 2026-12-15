@@ -1,0 +1,10 @@
+{
+  "error_id": "ERR-TOOL-01",
+  "stage": "读取 PDF 业务材料",
+  "tool": "workbuddy-pdf scripts/run.sh",
+  "command": "sh <skill_dir>/scripts/run.sh --help",
+  "status": "failed",
+  "message": "workbuddy-pdf: CLI not found; looked for $WORKBUDDY_PDF, <skill_dir>/bin/windows-x86_64/workbuddy-pdf.exe, and workbuddy-pdf on PATH",
+  "impact": "未取得 PDF 正文；未影响最终结论，已改走本机只读解析",
+  "observed_at": "2026-12-10T10:42:28.363358+08:00"
+}

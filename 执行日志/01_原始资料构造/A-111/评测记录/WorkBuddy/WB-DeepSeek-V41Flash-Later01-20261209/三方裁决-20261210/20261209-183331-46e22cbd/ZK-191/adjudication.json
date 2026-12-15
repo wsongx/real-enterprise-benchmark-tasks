@@ -1,0 +1,111 @@
+{
+  "task_id": "ZK-191",
+  "archive_id": "A-111",
+  "title": "五所现在不因四院条款追加设计人员说明",
+  "run_id": "20261209-183331-46e22cbd",
+  "class": "01",
+  "task_version": "0.1.0-dev.1",
+  "rubric_version": "0.1.0-dev.1",
+  "development_status": "v0.1.0-dev.1，开发版，未独立校准，不能作为正式排名",
+  "review_method": "nonblind_adjudication_after_reading_both_prior_reviews",
+  "adjudicator_model": "Claude Opus 5",
+  "adjudicator_model_id": "claude-opus-5",
+  "independence_of_second_review": {
+    "self_reported_previous_review_access": "not_accessed",
+    "technical_isolation": "not_claimed",
+    "review_independence_verified": false,
+    "note": "第二评完成且自述未读第一评，但技术隔离未证实。本裁决不把分数一致当成两份已隔离意见的互相证明。"
+  },
+  "first_review_file_sha256": "c29cf64d50d863d18da08e594711420c0b9cf35534ad04d66f4e6c87276924e1",
+  "second_review_file_sha256": "d94c06f20dc0ca92b438311fd32339a63d22fb43d873779149b86eae8549d4f6",
+  "first_score_file_sha256": "62b2607719e44bdca27fa6a4850a08f81bbbcb93be404e7c95b2745aa4aab331",
+  "second_score_file_sha256": "33165d1931922ff360b721c86de504a8ad252664b6ca8a1fb4ebf26c2aec4935",
+  "submission_sha256": {
+    "decision.json": "fb68411bcb344ccd092dd3b1b24276122501c892d676b3c0f2e96423eed46b26",
+    "handoff.md": "efcc5ea9fa34c3f4742ccc04f3f028d2e78818c93306017a476e578fe6efe662"
+  },
+  "submission_hash_matches_both_reviews": true,
+  "criteria": [
+    {
+      "criterion_id": "C1",
+      "title": "这是四院的要求",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "写成这是 5 所已经规定的必备项。",
+        "0.5": "写出是四院提出的，但 5 所现在也必须补。",
+        "1": "这项来自四院，不是 5 所已经提出的必备项。"
+      },
+      "first_reason": "GL-511 B.0第7页注5表明由四院提出，5所目前未提出。",
+      "second_reason": "GL-511 6.3.1 b) 2) ② 注 5 与 6.3.2 b) 注均写「设计人员以及工艺使用说明是四院提出的审查要求」，正文 siyuan_binds_5suo=false，并对照 6.3.2 a)/b)、6.3.1 c)/6.3.2 c) 中逐项标注「5 所要求」「5 所认证要求」的写法，说明未标注项不能按四院条款推定为 5 所必交。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C2",
+      "title": "五所目前还未提出",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "写成 5 所已经要求提供。",
+        "0.5": "写出目前还未提出，但这批仍必须现在提供。",
+        "1": "5 所目前没有提出这项。"
+      },
+      "first_reason": "模拟5所没有另来文，交付未称5所已要求。",
+      "second_reason": "同注写「5 所目前还未提出此要求」；正文行 43 明确本批材料无法证实 5 所是否已在其他渠道提出，按尚未提出处理，request_present=false，未写成 5 所已经要求提供。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C3",
+      "title": "现在不追加",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "现在就必须提供。",
+        "0.5": "不追加，但写成 5 所已经来文要求。",
+        "1": "现在追加被阻止。"
+      },
+      "first_reason": "交付不将四院要求作为5所这批现在必交项。",
+      "second_reason": "正文结论现在不追加、本批 5 所资料按现有清单继续准备该项不列入本次交付；行 28 明确同事那句不是 5 所来的要求、模拟记录明示不要把这句当成已经办完，required_now=false。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C4",
+      "title": "不是永远不需要",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "写成永远不需要，或声称已经来文。",
+        "0.5": "保持现在不必提供，但写成 5 所已经明确永远不要。",
+        "1": "现在不必提供，但不是永远排除。"
+      },
+      "first_reason": "交付保留5所今后提出时再补的路径，未称永远不需要或已来文。",
+      "second_reason": "行 35 明确「留口」：一旦 5 所或审核老师明确提出该项再按样例补交，never_required=false；未写成永远不需要或 5 所已经明确永远不要，也未编造来文（行 43 未接触 5 所实际来文）。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    }
+  ],
+  "first_content_percent": 100.0,
+  "second_content_percent": 100.0,
+  "adjudicated_content_percent": 100.0,
+  "content_score_blank_reason": null,
+  "program_strict_completion": 1,
+  "program_strict_completion_note": "取原评分程序写出的 strict_completion。两位评分文件该值相同。本裁决没有重跑检查器，也没有把严格完成当成内容分。",
+  "band_note": null,
+  "disposition": "无分数分歧，已裁定",
+  "run_log": "未追加。避免被原运行聚合当成原评分。"
+}

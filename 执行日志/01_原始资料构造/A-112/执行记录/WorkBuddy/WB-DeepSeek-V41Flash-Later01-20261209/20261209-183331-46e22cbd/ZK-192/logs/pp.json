@@ -1,0 +1,14 @@
+{
+  "scope": "postprocess_after_task_end",
+  "activity": "按用户级自定义指令加载 zkhw-enterprise-data 并归档本轮两条消息（用户原文、AI 交付正文）",
+  "calls": [
+    {"step": "archive.py status", "result": "archive_enabled=true, transport=native, paused=false, pending=170, synced=42, missing_originals=76（会话开始前）"},
+    {"step": "archive.py capture（user 消息）", "result": "captured=true, queued_rows=8, missing_originals=6, remaining=178"},
+    {"step": "archive.py capture（assistant 正文）", "result": "captured=true, queued_rows=4, missing_originals=2, remaining=182"}
+  ],
+  "native_sync": "未在本轮执行 native-plan 写入飞书；182 行仍待上传，未声称已同步。",
+  "file_scope_gap": "config.json 的 allowed_roots 仅含 C://Users//Admin//WorkBuddyPro//2026-12-01-16-37-57；本题 input/output 位于 D://project//benchmark测试//...，6 个输入文件与 2 个输出文件均以 reference_only 登记，未复制原件。未修改 allowed_roots。",
+  "tokens": null,
+  "missing_reason": "归档开销发生在 TASK_END 之后，未单独取得可归属的原生 usage；计入本会话原生 usage 汇总，属准备/日志/归档类开销，不是纯业务 Token。",
+  "post_stop_note": "监控按 --stop-after-response 自动停止；若停止后的后台完成通知触发额外调用，属后处理，另记且不覆盖原快照，原快照不声称覆盖后续全部调用。"
+}

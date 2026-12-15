@@ -1,0 +1,30 @@
+{
+  "execution": {
+    "elapsed_seconds": {
+      "value": 103.6,
+      "source": {"path": "run.log", "locator": "seq 11355 OUTPUT_SUBMITTED elapsed_seconds（start seq 10742）"},
+      "scope": "task_execution",
+      "missing_reason": null
+    },
+    "input_tokens": {
+      "value": null,
+      "source": {"path": "logs/native-execution/monitor_summary.json", "locator": "自动停止后才生成"},
+      "scope": "task_execution",
+      "missing_reason": "监控在最终回复与 usage 落盘后才自动停止并写汇总，TASK_END 时点尚无可归属的逐题 Token；且会话级原生用量包含监控准备、写日志与最终回复，不能当作纯业务 Token。"
+    },
+    "output_tokens": {
+      "value": null,
+      "source": {"path": "logs/native-execution/monitor_summary.json", "locator": "自动停止后才生成"},
+      "scope": "task_execution",
+      "missing_reason": "同上：逐题原生输出 Token 在 TASK_END 时点尚未产出，不填 0、不倒推。"
+    }
+  },
+  "evaluation": {
+    "elapsed_seconds": {"value": null, "source": {"path": null, "locator": null}, "scope": "task_evaluation", "missing_reason": "本题尚未评审"},
+    "input_tokens": {"value": null, "source": {"path": null, "locator": null}, "scope": "task_evaluation", "missing_reason": "本题尚未评审"},
+    "output_tokens": {"value": null, "source": {"path": null, "locator": null}, "scope": "task_evaluation", "missing_reason": "本题尚未评审"}
+  },
+  "measurement_note": "执行耗时取自外部标记 start→submit（103.6s），覆盖读题、判定、写产物与日志；不含评审。会话级原生用量汇总将在监控自动停止后落盘，属 dedicated_task_session_recorded_including_setup_logs_final_reply 口径，非纯业务 Token。",
+  "checkpoint_status": "not_defined",
+  "checkpoint_scores": []
+}

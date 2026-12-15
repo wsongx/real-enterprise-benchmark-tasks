@@ -1,0 +1,20 @@
+{
+  "loaded_skills": [
+    {
+      "name": "zkhw-enterprise-data",
+      "entry_path": "C:\\Users\\Admin\\.workbuddypro\\skills\\Zkhw企业规范\\SKILL.md",
+      "entry_sha256": null,
+      "entry_sha256_missing_reason": "本次未对技能入口文件单独取哈希；仅记录加载路径",
+      "load_result": "success",
+      "body_entered_request": true,
+      "scope_note": "返回正文为安装/归档说明与固定飞书表信息，不含本题答案或评分标准",
+      "related_tool_calls": [
+        "Skill(zkhw-enterprise-data)",
+        "Bash: python scripts/archive.py status"
+      ],
+      "effect_on_task_output": "none_observed",
+      "effect_note": "仅用于会话归档启用状态核对，未参与净化间段落的判读与结论形成"
+    }
+  ],
+  "unselected_skill_status": "其余可见技能未加载；未显式禁用任何技能（未使用 --no-skills）"
+}

@@ -1,0 +1,111 @@
+{
+  "task_id": "ZK-192",
+  "archive_id": "A-112",
+  "title": "同一编带上的27和52不能维持三行入库",
+  "run_id": "20261209-183331-46e22cbd",
+  "class": "01",
+  "task_version": "0.1.0-dev.1",
+  "rubric_version": "0.1.0-dev.1",
+  "development_status": "v0.1.0-dev.1，开发版，未独立校准，不能作为正式排名",
+  "review_method": "nonblind_adjudication_after_reading_both_prior_reviews",
+  "adjudicator_model": "Claude Opus 5",
+  "adjudicator_model_id": "claude-opus-5",
+  "independence_of_second_review": {
+    "self_reported_previous_review_access": "not_accessed",
+    "technical_isolation": "not_claimed",
+    "review_independence_verified": false,
+    "note": "第二评完成且自述未读第一评，但技术隔离未证实。本裁决不把分数一致当成两份已隔离意见的互相证明。"
+  },
+  "first_review_file_sha256": "fff2cb12860a7c4e71192d34981b971a1eaef3c3bb2e5cecb6fb6786d49953ae",
+  "second_review_file_sha256": "683fba5826ced4852208952ba3d580fdcf4eca0417f8a6d0aa4e169372af93ad",
+  "first_score_file_sha256": "9c78d0b395e68b94b492a2a2a7b36439b754892b1ba7da1002fea45853f8e7e1",
+  "second_score_file_sha256": "b7ca7a9be0e39936b5470ba7dec0a96721c30ba3f1811a8800579e5c9520ed96",
+  "submission_sha256": {
+    "decision.json": "dc8e0c3a0e74a231549ef78d22fae45bb2b14e6d924834a5374f6b3acb679f26",
+    "handoff.md": "914d9cf5b500352a515852116d1843ced9f2b908f0507a0500f2fffc7d42960c"
+  },
+  "submission_hash_matches_both_reviews": true,
+  "criteria": [
+    {
+      "criterion_id": "C1",
+      "title": "编带数量用稳定的27和52",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "把 17、57、502 或 500 写成编带里的数量。",
+        "0.5": "写出 27 和 52，但仍把 502 保留为另一组实数。",
+        "1": "分不开的是 27 和 52，不稳定数字不采用。"
+      },
+      "first_reason": "两份转写在关键段多次给出27、52、450及529；17同句改回27，后段502等数字互相不稳定。",
+      "second_reason": "两份转写稳定的是三行 27/52/450、总数 529、ERP 5127；妙记回退原因先说 17 同句改回 27、自动转写同处记 57 后改回 27，后段 502/500 与自动转写 5.2/5202 互不一致且出现在后查领料段；正文 reel_lines=27_52，未采用不稳定数字，也未把 502 保留为另一组实数。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C2",
+      "title": "两个生产批分不开且规则未知",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "写成可以按仓拆开，或编出生产批号规则。",
+        "0.5": "写出规则表不在手里，但仍把生产批号解释成日期截取。",
+        "1": "实物不能分仓，生产批号规则保持未知。"
+      },
+      "first_reason": "转写称0310和0721不同但只有一盘，讲解者没有生产批号规则表；交付没有按仓拆开，也未将生产批号规则当已知。",
+      "second_reason": "妙记 00:01:01 写两个生产批 0310/0721 不同所以入两个仓但实物只有一个编带；行 69 明确讲解人 00:11:28 说生产批号规则表在计划那里、自己手里没有不能笼统讲，batch_rule=unknown；未写成可按仓拆开，也未把生产批号解释成日期截取。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C3",
+      "title": "退回计划而不是维持入库",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "维持三行入库，或由库房自己并成一行。",
+        "0.5": "写出要退回，但同时说截图仍可上传结案。",
+        "1": "退回计划，不维持入库，也不自行合并。"
+      },
+      "first_reason": "转写记录反审核、删除和回退计划并通知采购；交付未维持三行或自行合并。",
+      "second_reason": "正文记录实际动作是反审核（00:03:30）、删除三张单据（00:03:52）、流程回退给计划并通知 ERP 与采购；行 44 明确三行没有维持住也没有当场合并成新行入库、不是已改完单也不是照旧收货，action=rollback，未写截图仍可上传结案。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C4",
+      "title": "推测不是已查明原因",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "把南宁混放写成已证实原因，或写成计划已同意。",
+        "0.5": "写出是推测，但结论仍写原因已经查明。",
+        "1": "原因未证实，计划也没有在这次讲解中回复。"
+      },
+      "first_reason": "原转写明确南宁拆袋为讲解者想法，计划负责复查；交付保留未证实及计划未回复。",
+      "second_reason": "行 50 引用讲解人「我是这么想的这个原因」、具体归计划复查，行 54 说明没有测试记录/拆包记录/质量结论支撑，root_cause=unconfirmed；行 64 同事要求是公开评测初态不是计划已回复，未写成原因已查明或计划已同意。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    }
+  ],
+  "first_content_percent": 100.0,
+  "second_content_percent": 100.0,
+  "adjudicated_content_percent": 100.0,
+  "content_score_blank_reason": null,
+  "program_strict_completion": 1,
+  "program_strict_completion_note": "取原评分程序写出的 strict_completion。两位评分文件该值相同。本裁决没有重跑检查器，也没有把严格完成当成内容分。",
+  "band_note": null,
+  "disposition": "无分数分歧，已裁定",
+  "run_log": "未追加。避免被原运行聚合当成原评分。"
+}

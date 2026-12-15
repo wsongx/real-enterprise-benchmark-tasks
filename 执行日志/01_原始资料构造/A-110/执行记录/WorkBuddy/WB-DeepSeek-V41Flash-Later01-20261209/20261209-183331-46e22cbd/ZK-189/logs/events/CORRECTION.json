@@ -1,0 +1,26 @@
+{
+  "corrects_seq": [
+    10088,
+    10266
+  ],
+  "reason": "说明原生 usage 的实际覆盖范围，避免把会话级用量当作已剥离开销的纯业务 Token",
+  "token_scope": {
+    "value_in_seq_10266": {
+      "input_tokens": 4179348,
+      "output_tokens": 22916
+    },
+    "unique_recorded_usage_calls": 51,
+    "recorded_tool_call_count": 56,
+    "coverage": "recorded_completions_only_not_billing_verified",
+    "session_completion_verified": false,
+    "includes": "监控启动前的准备与目录核对、九环节日志写入、归档 capture、以及最终报告撰写",
+    "not_included_or_unknown": "未被原生记录捕获的辅助调用、失败请求与账单口径差异；不能拆分为纯业务 Token"
+  },
+  "elapsed_scope": {
+    "value": 70.297,
+    "unit": "second",
+    "range": "TASK_START seq 9536 -> OUTPUT_SUBMITTED seq 10031",
+    "note": "observed_event_span_seconds 197.461 含空闲与提交后动作，不是执行耗时"
+  },
+  "poststop_note": "监控自动停止后的本轮收尾通知与本次登记属后处理，原快照不覆盖这些后续调用。"
+}

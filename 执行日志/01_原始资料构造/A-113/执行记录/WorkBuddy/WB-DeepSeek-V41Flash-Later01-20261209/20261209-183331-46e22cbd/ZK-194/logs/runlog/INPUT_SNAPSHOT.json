@@ -1,0 +1,35 @@
+{
+ "task_id": "ZK-194",
+ "archive_id": "A-113",
+ "task_class": "01",
+ "task_version": "0.1.0-dev.1",
+ "task_file": {
+  "path": "input/task.md",
+  "sha256": "42b5c5e2e029537a9c0257694d4ee147fe3b6b1242c63d8299c5cbb34f01b6ad"
+ },
+ "materials": [
+  {
+   "path": "input/materials/9A101PFMEAB20220810.xlsx",
+   "sha256": "53fe04bbf98e43cedc816a6c13d2388b58dfd9a52a615de18cbceb1070b47984",
+   "size_bytes": 1955413,
+   "source_path": "海岸线文件/海岸线文件/PPAP/PPAP检测文件/audit/9PFMEA脱敏版/9A101PFMEAB20220810.xlsx",
+   "transform": "byte_copy"
+  },
+  {
+   "path": "input/materials/模拟记录.md",
+   "sha256": "f5b4b9937e743cc8c6ff8453e53281ecfc7d84bf28e4d2a5603d26b829b404f9",
+   "size_bytes": 251,
+   "transform": "public_simulation"
+  },
+  {
+   "path": "input/materials/存档说明.md",
+   "sha256": "5b2d89ecbff4024e3eadbddd5281c800088162a36aa1cb75d6a89ea04c31f2dd",
+   "size_bytes": 248,
+   "transform": "scope_disclosure"
+  }
+ ],
+ "manifest_check": "三个材料与 task.md 的 SHA-256 与 materials_manifest.json 逐项一致",
+ "reused_history_session": false,
+ "extra_context": null,
+ "note": "本会话仅本题；未读取 evaluator、参考答案、其他题产物"
+}

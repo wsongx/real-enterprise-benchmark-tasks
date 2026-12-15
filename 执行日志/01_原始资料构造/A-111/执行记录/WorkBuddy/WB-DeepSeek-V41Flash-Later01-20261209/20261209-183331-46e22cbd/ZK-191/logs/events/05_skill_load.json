@@ -1,0 +1,29 @@
+{
+  "loads": [
+    {
+      "skill": "zkhw-enterprise-data",
+      "entry": "C:/Users/Admin/.workbuddypro/skills/Zkhw企业规范/SKILL.md",
+      "sha256": "4a90a1ecbd872fe001be7a7e16e5c66a58858e47c9565798a8cd7c0b397e6d2c",
+      "load_result": "ok",
+      "loaded_at": "2026-12-10T11:16+08:00",
+      "order": "output 冻结之后（该技能用于会话归档，不参与解题判断）",
+      "related_calls": [
+        "scripts/archive.py status",
+        "scripts/archive.py capture --file ... --sync (2 条)"
+      ],
+      "effect": "读取归档启用状态并采集本轮用户原文与交付正文；未改变本题业务判断"
+    },
+    {
+      "skill": "workbuddy-pdf",
+      "entry": "D:/workbuddy/workbuddypro/versions/5.12.0.4016/resources/app.asar.unpacked/resources/plugins/workbuddy-builtin/skills/workbuddy-pdf/SKILL.md",
+      "sha256": "14e1fb9a56c80115ae001a422532bddecf30cab773f94704214950575416050a",
+      "load_result": "ok_but_cli_missing",
+      "loaded_at": "2026-12-10T11:11+08:00",
+      "related_calls": [
+        "scripts/run.sh --help"
+      ],
+      "effect": "脚本返回 'workbuddy-pdf: CLI not found'（查找 WORKBUDDY_PDF、bin/windows-x86_64、PATH 均无），未能用该技能读取 PDF；改由本地只读提取，见 RESOURCE_READ"
+    }
+  ],
+  "note": "技能正文是否进入模型请求由宿主决定，此处只登记加载调用与结果，不推断注入范围。"
+}

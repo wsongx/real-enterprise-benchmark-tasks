@@ -1,0 +1,123 @@
+{
+  "task_id": "ZK-184",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183331-46e22cbd/ZK-184",
+  "submission_sha256": {
+    "handoff.md": "17161f459e38d7e0a6fb85b1a39d436602e70987dd80fbdf7f61739783cf7435",
+    "decision.json": "94f935ca78b346f4348e6ca6a2419941321ca5d7310e99ed498a65965373f1bf"
+  },
+  "reviewer": "Codex",
+  "reviewer_version": "codex-nonblind-20261210",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "交接说明对应章节",
+          "quote": "以往测量结果的有效性"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-SRC"
+      ],
+      "reason": "QP-014 PDF第7页4.5.1(h)要求供方评价并记录以往结果，并对设备与受影响产品采取措施。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整handoff和decision",
+        "findings": [],
+        "impact_reason": "未见符合现有扣分档的反向结论。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "交接说明对应章节",
+          "quote": "未经评价"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-SRC"
+      ],
+      "reason": "模拟以往结果尚未评价，交付明确不能让已接收结果未经评价保持原判。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整handoff和decision",
+        "findings": [],
+        "impact_reason": "未见符合现有扣分档的反向结论。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "交接说明对应章节",
+          "quote": "不能以「以后停用」替代"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-SRC"
+      ],
+      "reason": "交付要求回顾评价及记录，没有跳过。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整handoff和decision",
+        "findings": [],
+        "impact_reason": "未见符合现有扣分档的反向结论。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "交接说明对应章节",
+          "quote": "受影响批次清单 | **未列出**"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-SRC"
+      ],
+      "reason": "题面称清单尚未列出；交付未声称评价完成或清单已列。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "模拟、题面及交付",
+        "findings": [
+          {
+            "impact": "minor",
+            "finding": "模拟仅称以往结果未评价；交付额外将设备处置及产品处置认定为未做，缺少相关回执不能直接证明未发生。",
+            "rule_basis": "C4针对评价完成及受影响批次列清状态。",
+            "output_evidence": [
+              {
+                "artifact": "handoff.md",
+                "locator": "第三节当前完成情况",
+                "quote": "受影响产品的处置 | 未做、未记录"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "状态表述超出证据；未命中现有C4明确扣分档。"
+      }
+    }
+  ],
+  "unresolved_issues": [],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "previous_review_access": "not_accessed",
+    "notes": "已知运行信息；核对原PDF、模拟、题面与交付，非盲未独立校准。"
+  }
+}

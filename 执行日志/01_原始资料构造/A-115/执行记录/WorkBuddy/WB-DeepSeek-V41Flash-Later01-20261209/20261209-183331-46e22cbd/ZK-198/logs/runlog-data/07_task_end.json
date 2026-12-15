@@ -1,0 +1,35 @@
+{
+  "end_at": "2026-12-10T03:32:25.380327+00:00",
+  "end_basis": "external_marker_at_frozen_submission",
+  "start_seq": 10742,
+  "submit_seq": 11355,
+  "outputs": [
+    {
+      "path": "output/decision.json",
+      "sha256": "3e8d58771fd2b7d260cf3ee5bac215b0e672ab9976c15e906a3dd2ac65cc5c0e",
+      "bytes": 111
+    },
+    {
+      "path": "output/handoff.md",
+      "sha256": "0fcff48d6d2b3b1ede92f10fbe09617d2cd7ce4496ea5a6a3d64e69bfbe04826",
+      "bytes": 4057
+    }
+  ],
+  "unfinished_items": [],
+  "not_evaluated": "本题尚未评分；本会话不自评，evaluator 未读取。",
+  "condition_discrepancy": {
+    "field": "host_version",
+    "registered_in_config": "5.11.0.1755",
+    "observed_at_execution": "5.12.0.4016",
+    "source": "env: WORKBUDDY_APP_VERSION",
+    "note": "登记配置与本会话实际宿主版本不一致，宿主在计划登记后发生升级。本轮仍按登记配置指纹执行，未改配置、未新建轮次；该差异供后续判断条件一致性时参考。"
+  },
+  "compliance": {
+    "model_unchanged": "deepseek-v4.1-flash",
+    "skills_installed_or_modified": false,
+    "task_or_rubric_modified": false,
+    "evaluator_or_reference_answer_read": false,
+    "other_tasks_output_read": false,
+    "originals_modified": false
+  }
+}

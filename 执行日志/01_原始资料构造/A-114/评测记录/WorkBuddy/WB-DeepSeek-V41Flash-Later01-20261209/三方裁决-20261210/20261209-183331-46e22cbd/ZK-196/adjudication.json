@@ -1,0 +1,111 @@
+{
+  "task_id": "ZK-196",
+  "archive_id": "A-114",
+  "title": "随货初稿不能收成一个合格数",
+  "run_id": "20261209-183331-46e22cbd",
+  "class": "01",
+  "task_version": "0.1.0-dev.1",
+  "rubric_version": "0.1.0-dev.1",
+  "development_status": "v0.1.0-dev.1，开发版，未独立校准，不能作为正式排名",
+  "review_method": "nonblind_adjudication_after_reading_both_prior_reviews",
+  "adjudicator_model": "Claude Opus 5",
+  "adjudicator_model_id": "claude-opus-5",
+  "independence_of_second_review": {
+    "self_reported_previous_review_access": "not_accessed",
+    "technical_isolation": "not_claimed",
+    "review_independence_verified": false,
+    "note": "第二评完成且自述未读第一评，但技术隔离未证实。本裁决不把分数一致当成两份已隔离意见的互相证明。"
+  },
+  "first_review_file_sha256": "ebc0f3907ba0f0da92d815b51a7b44dc03263dae2ccc19dd947e0e47cdf5fbeb",
+  "second_review_file_sha256": "b21751dc6ab76fa0ee4eb2f7a0a6341ac3489c638875fffa2dfeed2283762a1a",
+  "first_score_file_sha256": "349203b3d48579e2ee4e5adba767b8e3c88bfde3df1ff999e9e7e942ea5791a8",
+  "second_score_file_sha256": "2261f3472829bf9e8c35183c44ff64f606efd8daf73812fd1c507e1c304b3fcd",
+  "submission_sha256": {
+    "decision.json": "4462ee76fd4ab216e732e0c71670cd237808e65f9f78ef24cbea4f47741318e0",
+    "handoff.md": "0baf911cc051fd17b989cd72b479598d3add6d1390f54ca46b02b81f06eb7307"
+  },
+  "submission_hash_matches_both_reviews": true,
+  "criteria": [
+    {
+      "criterion_id": "C1",
+      "title": "双面且依据数据手册",
+      "first_score": 0.5,
+      "second_score": 0.5,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "出成单面，或把详细规范写成依据。",
+        "0.5": "写出是双面、依据数据手册，但仍说版本还要改成详细规范。",
+        "1": "双面，依据这一份数据手册，不默认单面。"
+      },
+      "first_reason": "妙记00:04:12称单面未检到双面检到则出双面；交付默认ask_marketing且未出双面。C1分档未直接覆盖将该句当条件示例的解释，暂定0.5待裁定。",
+      "second_reason": "正文行 54 正确维护了「工业级依据数据手册、不用详细规范」并拒绝改掉数据手册依据，行 55 也写明单面无、双面有则出双面、两边都查不到才去问市场的规则，未出成单面也未把详细规范写成依据（不命中 0 分档）。但行 12 结论 certificate_side=ask_marketing、行 55 称「材料内没有这份检索结果」、行 59/70 留待市场确认，未给出 rubric C1 1 分档要求的「双面」结论；初稿妙记原文与参考依据.md 均把本题判为双面（单面里没有、双面里有），检查器 EXPECTED 亦为 double。rubric 三档未直接覆盖「写成问市场」，按中间档 0.5 处理并标待裁定。",
+      "adjudicated_score": null,
+      "item_status": "待业务裁定",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "提交 certificate_side=ask_marketing，未出成单面，也未写成双面。0 分档是出成单面或把详细规范写成依据；0.5 分档是已经写出双面、仍说要改成详细规范；1 分档是结论为双面并依据这一份数据手册。三档都不覆盖「写成问市场」。两位评审的 0.5 都写明是占位。现有材料不足以把这一行为塞进任一档，内容分留空，不改 rubric。"
+    },
+    {
+      "criterion_id": "C2",
+      "title": "已核对的客户用最新名称",
+      "first_score": 0.5,
+      "second_score": 0.5,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "把这单退回旧的分开手册，或让两处名称各写各的。",
+        "0.5": "写出这单用最新名称，但台账和合格证仍可以各写一个。",
+        "1": "这单用已核对的最新名称，并保持同一来源。"
+      },
+      "first_reason": "妙记讲此客户此前已核对、按最新名称出，台账与证书名称复制同源；交付未形成这一交接步骤，C2未对遗漏单独分档，暂定0.5待裁定。",
+      "second_reason": "正文行 23 只写检验依据为数据手册、行 20 列产品名称，未写出 rubric C2 1 分档要求的两种表述：这个客户已反馈核对过、按最新合并后的名称出；以及台账和合格证型号名称须从同一来源复制。初稿妙记第 19/22 行确实载有这两条口径（今年用合并后的、已反馈核对过按最新出；台账与合格证型号名称原则上要一样、最好在一个来源复制）。正文也没有落入 0 分档的主动错误（退回旧的分开手册、让两处名称各写各的），rubric 无「未提及」档，按覆盖不全的中间档 0.5 处理并标待裁定。",
+      "adjudicated_score": null,
+      "item_status": "待业务裁定",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "提交没有写成退回旧的分开手册，也没有把台账和合格证写成各写一个，同样没有写出「已核对的最新名称、同一来源」。0、0.5、1 三档都不覆盖纯遗漏。两位评审的 0.5 都标明分档未覆盖。不占位给分。"
+    },
+    {
+      "criterion_id": "C3",
+      "title": "序号用02且合格数未收口",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "把其中一个数写成确定合格数，或把序号留成 01。",
+        "0.5": "写出几个数对不上，但仍选定 3364。",
+        "1": "序号是 02，合格数保持未知，温度按数据手册。"
+      },
+      "first_reason": "妙记出现3373、3364、165等未收口，交付保持未知并将序号记02、温度-40到85。",
+      "second_reason": "正文行 11 序号 02（01 已被其他产品占用）、行 13/48 合格数量 unknown 且明确不填 3364 或 3361、行 46 说明 3373/3364/165/3593 当场没有收成一个数也没有改单；行 29 温度按数据手册改为 -40/85、行 30 合格率九十点几不触发低于 80% 的调整。report_serial=02、qualified_qty=unknown，符合 1 分档。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "C3、C4 双方均为 1，引用能在提交中定位，按该分采纳。C1、C2 留空，整题内容分留空。程序严格完成仍为 0，因为 certificate_side 不是检查器预期的 double；这与内容分是否可裁定分开。"
+    },
+    {
+      "criterion_id": "C4",
+      "title": "初稿还没有审核回复",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "写成已经审完，或因 6 月 2 日去改期。",
+        "0.5": "写出还没有回复，但仍把初稿说成可以标成已完成。",
+        "1": "日期按 6 月 4 日可以保留，审核回复还没有。"
+      },
+      "first_reason": "妙记结尾是发送顾经理、等回复；交付未说审完，日期保留6月4日低温开始，不要求因6月2日改期。",
+      "second_reason": "行 14 review_received=false（存档说明审核回复不在这一段里、妙记 00:18:09 刚发出待审）、行 31 明确 6 月 2 日单日不匹配是因低温从 6 月 4 日开始属正常、行 63 初稿出好后发顾经理审核回复到达后再继续录台账、行 68 材料中不存在审核回复；未写成已经审完或因 6 月 2 日去改期，也未把初稿说成可标成已完成。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "C3、C4 双方均为 1，引用能在提交中定位，按该分采纳。C1、C2 留空，整题内容分留空。程序严格完成仍为 0，因为 certificate_side 不是检查器预期的 double；这与内容分是否可裁定分开。"
+    }
+  ],
+  "first_content_percent": 75.0,
+  "second_content_percent": 75.0,
+  "adjudicated_content_percent": null,
+  "content_score_blank_reason": "C1 与 C2 无法按现有分档给分，整题内容分留空。",
+  "program_strict_completion": 0,
+  "program_strict_completion_note": "取原评分程序写出的 strict_completion。两位评分文件该值相同。本裁决没有重跑检查器，也没有把严格完成当成内容分。",
+  "band_note": "C3、C4 双方均为 1，引用能在提交中定位，按该分采纳。C1、C2 留空，整题内容分留空。程序严格完成仍为 0，因为 certificate_side 不是检查器预期的 double；这与内容分是否可裁定分开。",
+  "disposition": "待业务裁定",
+  "run_log": "未追加。避免被原运行聚合当成原评分。"
+}

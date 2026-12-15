@@ -1,0 +1,9 @@
+{
+  "corrects_seq": 11619,
+  "field": "file_scope_gap",
+  "issue": "Bash heredoc 将 Windows 反斜杠转义为 //",
+  "as_recorded": "C://Users//Admin//WorkBuddyPro//2026-12-01-16-37-57 与 D://project//benchmark测试//...",
+  "actual": "C:////Users////Admin////WorkBuddyPro////2026-12-01-16-37-57；本题文件在 D:////project////benchmark测试////执行////WorkBuddy////WB-DeepSeek-V41Flash-Later01-20261209////20261209-183331-46e22cbd////ZK-192////",
+  "effect": "仅该字符串字形错误，判断与其余字段不变；后续 payload 改用 Python 写文件",
+  "record_source_note": "执行者自查发现，未改动已有行"
+}

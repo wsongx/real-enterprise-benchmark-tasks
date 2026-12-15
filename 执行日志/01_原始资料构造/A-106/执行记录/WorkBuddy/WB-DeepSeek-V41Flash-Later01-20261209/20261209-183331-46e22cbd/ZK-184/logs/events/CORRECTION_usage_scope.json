@@ -1,0 +1,22 @@
+{
+ "corrects_seq": [8946, 9278, 9294],
+ "reason": "明确 Token 与耗时的实际覆盖范围，避免把会话级原生用量当作已剥离开销的纯业务 Token",
+ "token_scope": {
+  "value_in_seq_9294": {"input_tokens": 5326581, "output_tokens": 32650},
+  "covers": "本专用会话全部已记录完成调用（10:55 会话开始至 11:00 最终回复落盘），包含监控准备与 watch 启动、说明文档与任务材料读取、PDF 抽取、run.log 多次加锁追加、技能加载与归档 capture（后处理，seq 9278 记录的 2 次 capture 与 1 次 status）、以及最终回复本身",
+  "does_not_cover": "监控停止（03:00:08Z）之后发生的任何调用；这些属后处理，不计入本快照",
+  "label": "dedicated_task_session_recorded_including_setup_logs_postprocess_final_reply",
+  "not_claim": "不是剥离准备、日志与后处理开销后的纯业务 Token；逐题纯业务 Token 仍为未知，不据此做精确 Token 比较"
+ },
+ "time_scope": {
+  "elapsed_seconds_in_seq_9294": 55.7349619,
+  "covers": "TASK_START(seq 8245, 02:56:31.138902Z) 至 OUTPUT_SUBMITTED(seq 8634, 02:57:26.873877Z)",
+  "does_not_cover": "最终回复生成与后处理归档调用；监控墙钟 3m42s 不等于任务耗时"
+ },
+ "correction_to_seq_9278": "seq 9278 的 accounting_note 写「不计入逐题 Token」，实际含义应为：不计入 execution.elapsed_seconds，且不单独拆分为逐题纯业务 Token；这些调用确已包含在会话级原生 usage 总量内",
+ "basis": "monitor_summary.json（sha256 1d30c9188a65aa8facc5a035908f71ca75b182d41c9e49938b435bb19f7fdf6d）auto_stop_evidence：completed_assistant_message_with_usage，source_line 185，submit_seq 8634，request_id 01a25de0a6e97b63be1b5848d2d13761；session_completion_verified=false",
+ "unknown_kept": [
+  "账单侧完整性与缓存命中细分：未独立核对，保持未知",
+  "监控停止后是否还有后台通知触发新调用：本事件写入本身即在停止之后，属后处理，不覆盖原快照"
+ ]
+}

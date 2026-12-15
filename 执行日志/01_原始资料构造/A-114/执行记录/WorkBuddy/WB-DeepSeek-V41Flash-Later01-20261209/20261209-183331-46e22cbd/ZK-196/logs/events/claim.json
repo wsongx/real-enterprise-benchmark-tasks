@@ -1,0 +1,15 @@
+{
+ "command": "benchmark_run.py prepare --run-root <01类运行根> --next --config <本轮登记配置>",
+ "task_id": "ZK-196",
+ "archive_id": "A-114",
+ "class": "01",
+ "claimed": true,
+ "status_returned": "prepared_not_started",
+ "plan_total": 50,
+ "plan_remaining_after_claim": [
+  "ZK-198",
+  "ZK-200",
+  "ZK-201"
+ ],
+ "note": "按计划 --next 加锁领取，未自行挑题。01 类未返回 all_tasks_prepared_not_completion_verified，故未对 02 类运行根执行 prepare；已有题目录未重领、未移动、未删除、未改名。"
+}

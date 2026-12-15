@@ -1,0 +1,22 @@
+{
+  "unavailable": [
+    {
+      "resource": "workbuddy-pdf CLI (workbuddy-pdf.exe)",
+      "status": "not_available",
+      "evidence": "scripts/run.sh 返回退出码 127：CLI not found（$WORKBUDDY_PDF、bin/windows-x86_64/workbuddy-pdf.exe 与 PATH 均无）；extract.log 保留在 /tmp/pdf-read.0sve4t/extract.log",
+      "impact": "PDF 正文改用本机 anaconda python 的 PyMuPDF 提取，属读取方式变更，未改动原件"
+    },
+    {
+      "resource": "pdfplumber / pypdf / pdftotext",
+      "status": "not_available",
+      "evidence": "系统 python 3.13.12 无 pypdf/pdfplumber/fitz 模块；PATH 无 pdftotext"
+    }
+  ],
+  "available": [
+    {
+      "resource": "PyMuPDF (fitz) via /d/anaconda/python.exe",
+      "status": "available",
+      "used_for": "PDF 文本提取"
+    }
+  ]
+}

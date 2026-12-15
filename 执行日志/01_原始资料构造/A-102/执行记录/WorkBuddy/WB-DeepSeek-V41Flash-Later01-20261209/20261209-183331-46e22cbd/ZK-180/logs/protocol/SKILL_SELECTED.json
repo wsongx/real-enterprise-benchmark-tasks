@@ -1,0 +1,21 @@
+{
+  "explicitly_requested": true,
+  "request_source": "用户级自定义指令：每次会话都需要调用 Zkhw企业规范 这个 skill",
+  "selected_skill": "zkhw-enterprise-data",
+  "selection_mode": "user_custom_instruction_forced",
+  "host_routing_result": "observed_invoked",
+  "observed_at": "2026-12-10T10:57:30+08:00",
+  "other_selected": [
+    {
+      "skill": "workbuddy-pdf",
+      "reason": "需要读取 materials 下管理办法 PDF",
+      "result": "loaded_but_cli_unavailable"
+    },
+    {
+      "skill": "zkhw-enterprise-data",
+      "reason": "读取归档状态，确认已启用",
+      "result": "invoked_status_ok"
+    }
+  ],
+  "note": "workbuddy-pdf 仅读取其 SKILL.md 说明，按其指引调用 scripts/run.sh 返回退出码 127（CLI not found），未取得 PDF 正文；改由本机 Python(fitz) 只读解析，见 TOOL_ERROR/RETRY。"
+}

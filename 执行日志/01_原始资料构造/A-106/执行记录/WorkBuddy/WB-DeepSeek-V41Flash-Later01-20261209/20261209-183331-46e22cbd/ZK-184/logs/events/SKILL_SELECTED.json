@@ -1,0 +1,19 @@
+{
+ "explicit_specification": true,
+ "selection_events": [
+  {
+   "skill": "zkhw-enterprise-data",
+   "selected": true,
+   "route": "用户级自定义指令要求每轮会话加载 Zkhw企业规范；本会话首个业务动作前显式加载",
+   "evidence": "Skill 工具调用返回技能正文；config conditions.skill_policy_note 亦登记该要求"
+  },
+  {
+   "skill": "workbuddy-pdf",
+   "selected": true,
+   "route": "自主选择：需读取 input/materials 下 12 页程序 PDF",
+   "evidence": "Skill 工具调用返回 workbuddy-pdf 正文"
+  }
+ ],
+ "host_routing_result": "两次均为显式点名加载，未观察到宿主自动路由改写",
+ "note": "未选择其他技能；技能策略为 normal_discovery，未安装或修改任何技能"
+}

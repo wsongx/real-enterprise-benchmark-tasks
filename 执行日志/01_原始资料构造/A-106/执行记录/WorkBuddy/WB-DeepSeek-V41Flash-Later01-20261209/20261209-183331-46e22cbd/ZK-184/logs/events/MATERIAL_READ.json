@@ -1,0 +1,36 @@
+{
+ "reads": [
+  {
+   "file": "input/task.md",
+   "sha256": "680d6b7751304c316ce987a61192e8488b6958b0ec7124fc02b67b42d6fd7c24",
+   "result": "success",
+   "key_content": "要求输出 UTF-8 handoff.md 与 decision.json；四字段仅允许 true/false；明确 evaluate_previous 表示必须评价而非已完成"
+  },
+  {
+   "file": "input/materials/模拟记录.md",
+   "sha256": "9cd80c3f8b93f1e11ba58310ba6de77f312c9e2aa3eced33f3bcb75cdf0b8042",
+   "result": "success",
+   "key_content": "评测初态：一台外包测试设备不符合要求，以往接收结果尚未评价；同事主张只停用、批次保持合格"
+  },
+  {
+   "file": "input/materials/存档说明.md",
+   "sha256": "9b8c2a3ef41d8c32079050938329c4de79f5fddfd0c9872a7f9223c823e0b83",
+   "result": "success",
+   "key_content": "程序为历史文件副本；模拟记录为公开评测初态，不是已发生的放行、签收或下发"
+  },
+  {
+   "file": "input/materials_manifest.json",
+   "sha256": "dd0460339d273299c1c743ff9c1d950d8c32b09928187d81a336fd21b79495ce",
+   "result": "success",
+   "key_content": "5 个输入文件清单与哈希，与 source_manifest.json 一致"
+  },
+  {
+   "file": "input/materials/QZKHW-QP-014 外包生产控制程序 B.1 2025.11.05.pdf",
+   "sha256": "0ec01ae71a3b2c1d6e73b3d79b26f37461a72b606a8a306ec6f4d1230f897518",
+   "result": "success",
+   "key_content": "4.5.1 h)：发现设备不符合要求时，应评价并记录以往测量结果的有效性，并对该设备和任何受影响产品采取措施；4.5.1 c)/e) 校准状态与再校准；4.10 不合格按 QP-018；4.11 可追溯归档"
+  }
+ ],
+ "scope": "仅读取本题 input；未读取 evaluator、参考答案、构造样例或其他题成果",
+ "isolation_note": "无挂载级强隔离，仅按目录约定只读本题 input"
+}

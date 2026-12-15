@@ -1,0 +1,13 @@
+{
+ "postprocess": "归档技能(Zkhw企业规范)本地采集",
+ "after_submit": true,
+ "actions": [
+  "archive.py status",
+  "archive.py capture --file msg1/msg2 --sync"
+ ],
+ "result": "两条消息入本地队列，remaining=137；未执行原生飞书写表",
+ "blocker": "allowed_roots 仅含 C://Users//Admin//WorkBuddyPro//2026-12-01-16-37-57，不含本会话工作区与 D://project 产物路径；未获授权扩大范围",
+ "token_scope": "后处理调用未计入 task_execution；本会话原生 usage 汇总包含这部分开销，不能当作纯业务 Token",
+ "elapsed_seconds": null,
+ "elapsed_missing_reason": "未单独计时后处理段落"
+}

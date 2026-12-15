@@ -1,0 +1,22 @@
+{
+  "available": [
+    {
+      "resource": "Read 工具",
+      "status": "available",
+      "used_for": "task.md、四份材料全文读取"
+    },
+    {
+      "resource": "sha256sum (Git Bash) / python hashlib",
+      "status": "available",
+      "used_for": "材料与产物哈希核对"
+    }
+  ],
+  "unavailable_or_unused": [
+    {
+      "resource": "视频解码/抽帧工具链",
+      "status": "not_attempted",
+      "reason": "本题不需要画面证据即可完成数量口径与动作判断；未调用 ffmpeg 等工具，避免引入未复看单帧作为依据"
+    }
+  ],
+  "note": "工具可用性只说明读取方式，不证明业务理解正确。"
+}

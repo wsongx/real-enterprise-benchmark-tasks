@@ -1,0 +1,36 @@
+{
+  "trigger": "监控进程 xfVRaF 后台完成通知（status=completed, exit 0, duration 3m33s）",
+  "post_stop_calls": [
+    "TaskOutput 读取 watch 退出输出",
+    "读取 monitor_summary.json 的 auto_stop_evidence 与 usage 字段",
+    "读取 run.log 中 ZK-192 的 MONITOR_AUTO_STOP / NATIVE_USAGE_SUMMARY / TASK_METRICS / MONITOR_END"
+  ],
+  "auto_stop_evidence": {
+    "signal": "completed_assistant_message_with_usage",
+    "source_line": 165,
+    "submit_seq": 11109,
+    "request_id": "01a25dffedaa7d8b8cfe365ddf5afb85"
+  },
+  "metrics_seqs": {
+    "MONITOR_AUTO_STOP": 11685,
+    "NATIVE_USAGE_SUMMARY": 11687,
+    "TASK_METRICS": 11688,
+    "MONITOR_END": 11689
+  },
+  "usage_as_recorded": {
+    "input_tokens": 4257774,
+    "output_tokens": 29608,
+    "unique_recorded_usage_calls": 50,
+    "models": {
+      "deepseek-v4.1-flash": 50
+    },
+    "scope_note": "含准备、监控启动、日志写入与归档后处理开销，不是已剥离开销的纯业务 Token；session_completion_verified=false，账单完整性未核实"
+  },
+  "tokens": null,
+  "missing_reason": "这些调用发生在原生快照冻结（monitor_summary.json 写入）之后，未逐调用取得可归属的原生 usage；不并入原快照，也不计入原快照的业务成本",
+  "snapshot_ref": {
+    "path": "D:/project/benchmark测试/执行/WorkBuddy/WB-DeepSeek-V41Flash-Later01-20261209/20261209-183331-46e22cbd/ZK-192/logs/native-execution/monitor_summary.json",
+    "sha256": "1bd2af3bae8c68316ef49a70fc7f636b7d403583377d377c1213ee99ed246644"
+  },
+  "note": "自动停止已实际发生并由证据确认；原快照不覆盖停止后的调用，本事件不覆盖也不改写原快照。"
+}

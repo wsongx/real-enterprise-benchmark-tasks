@@ -1,0 +1,15 @@
+{
+  "trigger": "监控自动停止后收到后台任务完成通知（task ggyQJf），据此做了核对性调用",
+  "post_stop_calls": [
+    "读取后台任务输出（monitor_status=stopped, task_attribution_accepted=true）",
+    "读取 monitor_summary.json 的 auto_stop_evidence／usage／计时字段",
+    "读取 run.log 尾部与本题事件覆盖清单，确认 TASK_METRICS／NATIVE_USAGE_SUMMARY 已由监控写入"
+  ],
+  "tokens": null,
+  "missing_reason": "这些调用发生在原生快照冻结之后，未逐调用取得可归属的原生 usage；不并入原快照，也不计入原快照的业务成本",
+  "snapshot_ref": {
+    "path": "D:/project/benchmark测试/执行/WorkBuddy/WB-DeepSeek-V41Flash-Later01-20261209/20261209-183331-46e22cbd/ZK-191/logs/native-execution/monitor_summary.json",
+    "sha256": "84429ca61ccd6ce9adcab1db368bf298ec9c030d39bfa1f9bbcdf8d0e70a073c"
+  },
+  "note": "原快照不覆盖停止后的调用，本事件不覆盖也不改写原快照；如后续还有调用，按同样方式另记。"
+}

@@ -1,0 +1,16 @@
+{
+ "scope": "postprocess_after_task_end",
+ "activity": "按用户级自定义指令加载 zkhw-enterprise-data 并归档本轮两条消息",
+ "calls": [
+  {"step": "archive.py status", "result": "archive_enabled=true, transport=native, pending_before=119"},
+  {"step": "archive.py capture user.json", "result": "captured, queued_rows=2"},
+  {"step": "archive.py capture assistant.json --sync", "result": "captured, queued_rows=4, delivery.remaining=131, next_command=native-plan"}
+ ],
+ "not_done": [
+  "未执行 flush：队列含历史积压 131 行，批量外写不在本题范围",
+  "未执行 native-plan 的原生写表与读回收据：需逐行飞书写入，超出本题预算与监控窗口"
+ ],
+ "file_scope_note": "技能 allowed_roots 为 C:/Users/Admin/WorkBuddyPro/2026-12-01-16-37-57，不覆盖本工作区与 D:/project 下产物；handoff.md、decision.json 以 reference_only 登记，未上传原件",
+ "accounting_note": "上述调用发生在 TASK_END 与 output 冻结之后，属后处理开销，不计入 execution.elapsed_seconds 与逐题 Token；不覆盖 OUTPUT_SUBMITTED 快照",
+ "pending_rows_after": 131
+}

@@ -1,0 +1,58 @@
+{
+  "reads": [
+    {
+      "resource": "task.md",
+      "path": "input/task.md",
+      "result": "success",
+      "bytes": 938,
+      "sha256": "31d73ce70b9c4180f4f1ae8584d0ea9f499400b5063fe4126fdfed6a487fff8f"
+    },
+    {
+      "resource": "materials_manifest.json",
+      "path": "input/materials_manifest.json",
+      "result": "success",
+      "bytes": 1331
+    },
+    {
+      "resource": "模拟记录.md",
+      "path": "input/materials/模拟记录.md",
+      "result": "success",
+      "bytes": 228,
+      "sha256": "b56e1b0c2a5ec96351dfa283873f9c70e13f1c4f631a45cf3350e62e261d2528"
+    },
+    {
+      "resource": "存档说明.md",
+      "path": "input/materials/存档说明.md",
+      "result": "success",
+      "bytes": 391,
+      "sha256": "fdcd38b9164b4a6c6d365b1c194332c36e16a36d6053ebca846ee2e1c22cd5a3"
+    },
+    {
+      "resource": "妙记转写.txt",
+      "path": "input/materials/妙记转写.txt",
+      "result": "success",
+      "bytes": 8573,
+      "sha256": "5906478f4a15f110d873de3c9e2008f4924f32f0658cbb716985fe9c1be30b07",
+      "method": "Read 全文"
+    },
+    {
+      "resource": "自动转写.txt",
+      "path": "input/materials/自动转写.txt",
+      "result": "success",
+      "bytes": 13358,
+      "sha256": "690cadc438644b85099328f6da271b1aed483a56ff54c0f8bd0a176c7f277349",
+      "method": "Read 全文"
+    }
+  ],
+  "not_read": [
+    {
+      "resource": "特殊情况解决办法.mp4",
+      "path": "input/materials/特殊情况解决办法.mp4",
+      "bytes": 51098305,
+      "status": "not_decoded",
+      "reason": "未解码、未抽帧。两份转写覆盖同一次讲解，存档说明写明评分不靠未复看的单帧；本题判断全部落在转写文本上，录像仅作画面核对备选。",
+      "impact": "若需以画面确认盘数与标签，本交接未提供该证据"
+    }
+  ],
+  "scope": "仅本题 input 目录；未读取 evaluator、参考答案、构造样例或其他题成果；未读取任何历史答案或评分。"
+}

@@ -1,0 +1,61 @@
+{
+ "execution": {
+  "elapsed_seconds": {
+   "value": 55.735,
+   "source": {
+    "path": "run.log",
+    "locator": "seq 8245 TASK_START boundary_at 02:56:31.138902Z -> seq 8634 OUTPUT_SUBMITTED boundary_at 02:57:26.873877Z"
+   },
+   "scope": "task_execution",
+   "missing_reason": null
+  },
+  "input_tokens": {
+   "value": null,
+   "source": {
+    "path": "logs/native-execution/monitor_summary.json",
+    "locator": "尚未生成（自动停止后写入）"
+   },
+   "scope": "task_execution",
+   "missing_reason": "执行阶段未取得可归属的逐题纯业务 Token；会话级原生 usage 待监控停止后由 NATIVE_USAGE_SUMMARY 给出，且包含监控准备、日志与最终回复开销，不能当作纯业务 Token"
+  },
+  "output_tokens": {
+   "value": null,
+   "source": {
+    "path": "logs/native-execution/monitor_summary.json",
+    "locator": "尚未生成（自动停止后写入）"
+   },
+   "scope": "task_execution",
+   "missing_reason": "同上；MODEL_USAGE 为暂存观察，最终以 NATIVE_USAGE_SUMMARY/TASK_METRICS 判断汇总是否有效"
+  }
+ },
+ "evaluation": {
+  "elapsed_seconds": {
+   "value": null,
+   "source": {
+    "path": null,
+    "locator": null
+   },
+   "scope": "task_evaluation",
+   "missing_reason": "本会话不评分；评审在独立上下文进行"
+  },
+  "input_tokens": {
+   "value": null,
+   "source": {
+    "path": null,
+    "locator": null
+   },
+   "scope": "task_evaluation",
+   "missing_reason": "评审未开始"
+  },
+  "output_tokens": {
+   "value": null,
+   "source": {
+    "path": null,
+    "locator": null
+   },
+   "scope": "task_evaluation",
+   "missing_reason": "评审未开始"
+  }
+ },
+ "measurement_note": "elapsed 为外部标记的真实边界之差（读题前 start 至冻结提交），不含后续最终回复；Token 口径为专用会话已记录值，含准备与日志开销，未剥离"
+}

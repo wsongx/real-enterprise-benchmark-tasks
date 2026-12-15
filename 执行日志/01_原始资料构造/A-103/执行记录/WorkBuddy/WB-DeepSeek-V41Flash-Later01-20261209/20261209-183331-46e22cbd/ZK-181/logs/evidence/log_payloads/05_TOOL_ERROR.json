@@ -1,0 +1,8 @@
+{
+  "tool": "workbuddy-pdf CLI（scripts/run.sh → workbuddy-pdf）",
+  "command": "sh <skill_dir>/scripts/run.sh \"<materials>/QZKHW-GL-509 ... .pdf\" <tmp>/content.md -f md -q",
+  "exit_code": 127,
+  "error": "workbuddy-pdf: CLI not found; looked for $WORKBUDDY_PDF, <skill>/bin/windows-x86_64/workbuddy-pdf.exe, and workbuddy-pdf on PATH",
+  "impact": "未取得 PDF 正文；未执行 pip/brew 安装替代二进制。",
+  "observed_at": "2026-12-10T10:57:56.810210+08:00"
+}

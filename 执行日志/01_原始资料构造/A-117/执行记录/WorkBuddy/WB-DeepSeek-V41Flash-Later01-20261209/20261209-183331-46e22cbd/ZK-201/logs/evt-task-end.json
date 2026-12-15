@@ -1,0 +1,40 @@
+{
+  "task_id": "ZK-201",
+  "archive_id": "A-117",
+  "class": "01",
+  "task_version": "0.1.0-dev.1",
+  "rubric_version": "0.1.0-dev.1",
+  "outcome": "completed",
+  "submission_dir": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183331-46e22cbd\\ZK-201\\output",
+  "submitted_files": [
+    {"path": "output/handoff.md", "bytes": 8228, "sha256": "3c9aea37734a53128f61dd4e5d5448b0d9233b42185ecf61f31066b969a313fc"},
+    {"path": "output/decision.json", "bytes": 115, "sha256": "8c1f4a6d609806efe42f9bfbad0c78185d7de51c4f9955aa19a2cd3fb1cfe58a"}
+  ],
+  "decision_values": {
+    "recheck_passed": true,
+    "adopt_fuxin_6s": false,
+    "replace_cartons": false,
+    "fuxin_rule_decided": false
+  },
+  "boundaries": {
+    "start_ref": "seq 11918 (TASK_START, 2026-12-10T03:47:59.424257+00:00)",
+    "submit_ref": "seq 12031 (OUTPUT_SUBMITTED, 2026-12-10T03:49:39.654004+00:00)",
+    "elapsed_seconds_start_to_submit": 100.2,
+    "elapsed_note": "外部标记实测，覆盖材料读取、判读、成文与日志追加；不含监控准备（prepare 与 watch 启动）和最终回复"
+  },
+  "unfinished": [],
+  "unfinished_note": "task.md 要求的两个文件与四个字段均已交付，无遗留",
+  "known_gaps": [
+    "录像未复看，未采用画面（材料未提供，存档说明亦排除）",
+    "发言人除赵总外仅有 Speaker 编号，姓名岗位未核实",
+    "会议是否另有口头结论或会后批示，材料无证据，未推定"
+  ],
+  "self_review": "not_performed",
+  "self_review_note": "按协议执行不自评；未读取 evaluator、rubric 或参考答案，未产出任何自评分或对错判断",
+  "scoring": "pending_independent_judge",
+  "plan_remaining_after_claim": [],
+  "plan_remaining_note": "prepare 返回 plan_remaining 为空数组，01 类 50 题计划已全部领取；领取完毕不等于全部完成，也不代表已验证完成",
+  "task_or_scoring_modified": false,
+  "model_or_settings_changed": false,
+  "skills_installed": false
+}

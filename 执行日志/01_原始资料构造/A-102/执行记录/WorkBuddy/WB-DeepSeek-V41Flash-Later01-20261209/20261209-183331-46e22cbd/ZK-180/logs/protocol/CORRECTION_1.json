@@ -1,0 +1,8 @@
+{
+  "corrects_seq": 8796,
+  "field": "data.folders[0].folder",
+  "was": "C://Users//Admin//.workbuddypro//skills",
+  "now": "C:\\Users\\Admin\\.workbuddypro\\skills",
+  "basis": "写入该事件时使用了 Bash heredoc，shell 将 JSON 源中的反斜杠转义为斜杠，导致路径分隔符错误；实际技能目录为 C:\\Users\\Admin\\.workbuddypro\\skills（已由 SKILL_LOAD.entry_path 的 sha256 读回核实）。事件其余字段不受影响。",
+  "affects_conclusion": false
+}

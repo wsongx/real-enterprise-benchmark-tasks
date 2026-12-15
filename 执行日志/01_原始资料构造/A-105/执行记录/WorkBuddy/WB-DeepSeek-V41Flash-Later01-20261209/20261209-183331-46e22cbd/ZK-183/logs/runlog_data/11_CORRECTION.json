@@ -1,0 +1,38 @@
+{
+ "corrects_seq": 9106,
+ "field": "data.evaluation",
+ "reason": "evaluation 三项指标的 source 为空对象，缺少计量来源说明；按协议补齐来源与口径，不改变任何数值（均为 null）",
+ "corrected_evaluation": {
+  "elapsed_seconds": {
+   "value": null,
+   "source": {
+    "path": null,
+    "locator": null,
+    "note": "评审尚未开始，无计量证据文件"
+   },
+   "scope": "task_evaluation",
+   "missing_reason": "本题未进入 evaluation 阶段，评审由独立上下文另行执行"
+  },
+  "input_tokens": {
+   "value": null,
+   "source": {
+    "path": null,
+    "locator": null,
+    "note": "评审尚未开始，无计量证据文件"
+   },
+   "scope": "task_evaluation",
+   "missing_reason": "同上"
+  },
+  "output_tokens": {
+   "value": null,
+   "source": {
+    "path": null,
+    "locator": null,
+    "note": "评审尚未开始，无计量证据文件"
+   },
+   "scope": "task_evaluation",
+   "missing_reason": "同上"
+  }
+ },
+ "basis": "run.log seq 9106 TASK_METRICS；check_ZK-183_scoped.json record_gaps"
+}

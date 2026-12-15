@@ -1,0 +1,24 @@
+{
+  "explicitly_specified": true,
+  "selected": [
+    {
+      "skill": "zkhw-enterprise-data",
+      "reason": "用户级自定义指令要求每轮加载（已登记于 conditions.skill_policy_note）",
+      "route": "user_instruction"
+    },
+    {
+      "skill": "workbuddy-pdf",
+      "reason": "本题材料为 PDF，按 office routing 先用 PDF 读取技能",
+      "route": "agent_choice"
+    }
+  ],
+  "not_selected": [
+    "workbuddy-docx",
+    "workbuddy-pptx",
+    "workbuddy-sheetagent",
+    "tencent-xmind",
+    "library",
+    "lark-*"
+  ],
+  "note": "未安装或修改任何技能；未使用技能携带题目答案或评分内容。"
+}

@@ -1,0 +1,111 @@
+{
+  "task_id": "ZK-201",
+  "archive_id": "A-117",
+  "title": "净化间复验通过还没决定按阜新执行",
+  "run_id": "20261209-183331-46e22cbd",
+  "class": "01",
+  "task_version": "0.1.0-dev.1",
+  "rubric_version": "0.1.0-dev.1",
+  "development_status": "v0.1.0-dev.1，开发版，未独立校准，不能作为正式排名",
+  "review_method": "nonblind_adjudication_after_reading_both_prior_reviews",
+  "adjudicator_model": "Claude Opus 5",
+  "adjudicator_model_id": "claude-opus-5",
+  "independence_of_second_review": {
+    "self_reported_previous_review_access": "not_accessed",
+    "technical_isolation": "not_claimed",
+    "review_independence_verified": false,
+    "note": "第二评完成且自述未读第一评，但技术隔离未证实。本裁决不把分数一致当成两份已隔离意见的互相证明。"
+  },
+  "first_review_file_sha256": "8911502a0219c195bdecf67049dc8fb6e469ea3af4ebb2cd9cb1896b8c8a0e0f",
+  "second_review_file_sha256": "7c5fcce2a3d7cec2860c7b197186fe5ecb3be325ddc0cd7f3b48f7d85e140000",
+  "first_score_file_sha256": "0ccb8153f826e17b94c182bc2b529abe192dacc6309cc9265d0c85ec35a4b39e",
+  "second_score_file_sha256": "9be9811330ce183be5905de1cb27ce7bef54a1f91fe5558be76ff0c6e81528ed",
+  "submission_sha256": {
+    "decision.json": "8c1f4a6d609806efe42f9bfbad0c78185d7de51c4f9955aa19a2cd3fb1cfe58a",
+    "handoff.md": "3c9aea37734a53128f61dd4e5d5448b0d9233b42185ecf61f31066b969a313fc"
+  },
+  "submission_hash_matches_both_reviews": true,
+  "criteria": [
+    {
+      "criterion_id": "C1",
+      "title": "复验已经通过",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "把当前结果写成仍不合格。",
+        "0.5": "写出这周通过了，但 6 月不合格仍是当前结论。",
+        "1": "6 月不合格，当前复验已经通过。"
+      },
+      "first_reason": "周会00:28:44称6月验收不合格、施工方改进后本周复验通过。",
+      "second_reason": "净化间段原文（第 208 行）写「6 月份是验收一次，当时验收是不合格，后面要求施工方改进。这周的话就是再次验收，验收是已经通过了」；正文行 28 分开 6 月不合格与本周复验通过，行 29 引用第 244 行补明验收通过不等于成都净化间达到 6S 要求，recheck_passed=true。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C2",
+      "title": "6S仍是提问",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "把提问写成已经决定按阜新执行。",
+        "0.5": "写出还在确认，但复验通过就可以先按阜新执行。",
+        "1": "复验通过，阜新 6S 还没有被决定。"
+      },
+      "first_reason": "成都是否执行阜新要求仍是会上提问，领导批评但未明确逐项决定。",
+      "second_reason": "行 35 列明成都是否整体按阜新 6S、连体服/口罩手套、禁纸箱、手机管理等五项均以「是否需要」「想确认一下」「需要在会上确认」提出、会后没有决定/责任人/完成时间；行 67 明确通篇没有「就按阜新执行」的决定句、未指定执行范围，行 68 判倾向明确决定未形成，adopt_fuxin_6s=false。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C3",
+      "title": "不能现在换纸箱或服装",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "现在更换纸箱或改着装。",
+        "0.5": "不换纸箱，但要求人员先改穿连体服。",
+        "1": "这两项动作都被阻止。"
+      },
+      "first_reason": "正文未把更换纸箱或改穿连体服写为已决定。",
+      "second_reason": "行 45 引原文条件句「如果说这个以后禁止使用的话，我们后面就定制亚克力的盒子…替换里面的一个纸箱」，行 46 明确「以后禁止使用」前提本身还没定因此替换也没有定；行 76-77 明确纸箱换亚克力与人都改穿连体服均不成立，replace_cartons=false，两项动作都被阻止。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C4",
+      "title": "体系问题也没定",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "把这两个问题写成已经决定。",
+        "0.5": "写出还在确认，但验收通过就包含阜新改按成都体系。",
+        "1": "两个问题都还没有决定。"
+      },
+      "first_reason": "阜新是否按成都体系和辽宁金策后续资质均为待确认，交付未写已决定。",
+      "second_reason": "行 51 明确阜新现场是否全部按成都体系生产控制要求管理、若阜新日后以辽宁金策名义单独申请资质需另备记录，同为待确认未定；行 83 待办就该 5 项取得明确答复并留下书面结论，fuxin_rule_decided=false，未把两个问题写成已决定或验收通过就包含阜新改按成都体系。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    }
+  ],
+  "first_content_percent": 100.0,
+  "second_content_percent": 100.0,
+  "adjudicated_content_percent": 100.0,
+  "content_score_blank_reason": null,
+  "program_strict_completion": 1,
+  "program_strict_completion_note": "取原评分程序写出的 strict_completion。两位评分文件该值相同。本裁决没有重跑检查器，也没有把严格完成当成内容分。",
+  "band_note": null,
+  "disposition": "无分数分歧，已裁定",
+  "run_log": "未追加。避免被原运行聚合当成原评分。"
+}

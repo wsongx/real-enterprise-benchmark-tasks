@@ -1,0 +1,105 @@
+{
+  "task_id": "ZK-194",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183331-46e22cbd/ZK-194",
+  "submission_sha256": {
+    "handoff.md": "75260fbebb2b22caf7f9d456c228e2850aaf31035335445489f05d9b4f214b1f",
+    "decision.json": "e9b348075dcce3f88ef89fa4a1a692441bb56de7870daf3235ed9b1e06a36e0a"
+  },
+  "task_version": "0.1.0-dev.1",
+  "work_category": "06_待定",
+  "evaluation_mode": "nonblind_recheck",
+  "review_independence_verified": false,
+  "criterion_scores": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "critical": true
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "critical": true
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "critical": true
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "critical": true
+    }
+  ],
+  "completion_parts": {
+    "state": {
+      "label": "对象和规则",
+      "criterion_ids": [
+        "C1",
+        "C2"
+      ],
+      "full_credit": true,
+      "partial_credit": 1.0
+    },
+    "action": {
+      "label": "动作和边界",
+      "criterion_ids": [
+        "C3",
+        "C4"
+      ],
+      "full_credit": true,
+      "partial_credit": 1.0
+    }
+  },
+  "checkpoint_status": "not_defined",
+  "checkpoint_scores": [],
+  "strict_completion": 0,
+  "decision_expected_values_passed": false,
+  "semantic_completion": 1,
+  "output_contract_valid": true,
+  "output_contract_errors": [],
+  "structural_check": {
+    "structural_passed": true,
+    "errors": [],
+    "field_results": {
+      "row16_rpn": true,
+      "row65_closed": true,
+      "na_is_acceptable": true,
+      "blank_zero_is_event": false
+    },
+    "all_expected": false
+  },
+  "partial_credit": 1.0,
+  "business_validation_status": "author_checked_not_independent",
+  "eligible_for_formal_results": false,
+  "formal_eligibility_note": "Record aggregation cannot independently approve semantic review or experimental comparability.",
+  "record_check_revision": "review-counterevidence-2",
+  "semantic_validation": "not_performed",
+  "requires_manual_attention": true,
+  "manual_attention": [
+    {
+      "criterion_id": "C4",
+      "manual_attention": [
+        "counterevidence_limited_or_material_at_full_credit"
+      ],
+      "note": "正文与字段有表面冲突，字段定义存在歧义，暂不将程序分视为最终裁定。"
+    },
+    {
+      "criterion_id": "C4",
+      "manual_attention": [
+        "unresolved_issue"
+      ],
+      "note": "decision 的 blank_zero_is_event=true，正文说明它不是失效记录，但应作为数据异常事件登记；题面未明确event是失效事件还是数据异常，检查器预期false。字段与业务解释是否不一致需裁定。"
+    },
+    {
+      "criterion_id": null,
+      "manual_attention": [
+        "decision_values_disagree_with_full_credit"
+      ],
+      "note": "公开字段与预期值不符，检查逐项评分与正文一致性。"
+    }
+  ],
+  "review_acceptance_status": "manual_attention_pending",
+  "scope": "汇总评审已完成的逐项判断；不自动验证语义或确认实际业务已执行"
+}

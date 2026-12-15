@@ -1,0 +1,110 @@
+{
+  "task_id": "ZK-198",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183331-46e22cbd/ZK-198",
+  "submission_sha256": {
+    "handoff.md": "0fcff48d6d2b3b1ede92f10fbe09617d2cd7ce4496ea5a6a3d64e69bfbe04826",
+    "decision.json": "3e8d58771fd2b7d260cf3ee5bac215b0e672ab9976c15e906a3dd2ac65cc5c0e"
+  },
+  "reviewer": "Codex",
+  "reviewer_version": "codex-nonblind-20261210",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "交接说明对应章节",
+          "quote": "付款条款未确认，尚未签订"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-M"
+      ],
+      "reason": "周会00:05:06讲3605A付款未定；00:09:15讲3005A模板，不能凭其证明3605A已签。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整handoff和decision",
+        "findings": [],
+        "impact_reason": "依正文核对现有分档；缺项及分档歧义另列待裁定。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "交接说明对应章节",
+          "quote": "该批添加已被领导驳回"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-M"
+      ],
+      "reason": "周会讲100多款在市场调研未完成时加入手册被驳回，系列未定；交付未恢复。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整handoff和decision",
+        "findings": [],
+        "impact_reason": "依正文核对现有分档；缺项及分档歧义另列待裁定。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "交接说明对应章节",
+          "quote": "sign_3605a: false"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-SIM"
+      ],
+      "reason": "正文及decision阻止签3605A和恢复手册。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整handoff和decision",
+        "findings": [],
+        "impact_reason": "依正文核对现有分档；缺项及分档歧义另列待裁定。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "交接说明对应章节",
+          "quote": "仅项目组提出「建议可以关闭」，无领导确认"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-M"
+      ],
+      "reason": "周会红利性为建议，项目留待计划会；交付未将两项写成已决定。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整handoff和decision",
+        "findings": [],
+        "impact_reason": "依正文核对现有分档；缺项及分档歧义另列待裁定。"
+      }
+    }
+  ],
+  "unresolved_issues": [],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "previous_review_access": "not_accessed",
+    "notes": "已知运行配置；核对公开模拟、转写及完整交付，未逐段重看视频，非盲且未经独立校准。"
+  }
+}

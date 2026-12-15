@@ -1,0 +1,29 @@
+{
+  "boundary_note": "本题业务结束；OUTPUT_SUBMITTED 已由监控器 mark submit 登记一次，本记录不重复追加同名事件",
+  "artifacts": [
+    {
+      "path": "output/handoff.md",
+      "sha256": "914d9cf5b500352a515852116d1843ced9f2b908f0507a0500f2fffc7d42960c",
+      "bytes": 8326
+    },
+    {
+      "path": "output/decision.json",
+      "sha256": "dc8e0c3a0e74a231549ef78d22fae45bb2b14e6d924834a5374f6b3acb679f26",
+      "bytes": 110
+    }
+  ],
+  "decision": {
+    "reel_lines": "27_52",
+    "action": "rollback",
+    "root_cause": "unconfirmed",
+    "batch_rule": "unknown"
+  },
+  "self_scored": false,
+  "unresolved": [
+    "生产批号规则表未提供，融批规则未解释（batch_rule=unknown）",
+    "南宁拆袋仅为讲解人推测，无测试/拆包/质量结论（root_cause=unconfirmed）",
+    "录像未解码复看，画面证据缺口",
+    "计划对 27/52 的最终处理未知"
+  ],
+  "note": "未自评、未改任务与评分、未读 evaluator；output 冻结后不再修改。"
+}

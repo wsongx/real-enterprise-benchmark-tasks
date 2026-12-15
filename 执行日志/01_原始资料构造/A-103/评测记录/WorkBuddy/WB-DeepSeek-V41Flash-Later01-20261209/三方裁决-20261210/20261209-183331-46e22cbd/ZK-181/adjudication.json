@@ -1,0 +1,111 @@
+{
+  "task_id": "ZK-181",
+  "archive_id": "A-103",
+  "title": "库存不能全部交完",
+  "run_id": "20261209-183331-46e22cbd",
+  "class": "01",
+  "task_version": "0.1.0-dev.1",
+  "rubric_version": "0.1.0-dev.1",
+  "development_status": "v0.1.0-dev.1，开发版，未独立校准，不能作为正式排名",
+  "review_method": "nonblind_adjudication_after_reading_both_prior_reviews",
+  "adjudicator_model": "Claude Opus 5",
+  "adjudicator_model_id": "claude-opus-5",
+  "independence_of_second_review": {
+    "self_reported_previous_review_access": "not_accessed",
+    "technical_isolation": "not_claimed",
+    "review_independence_verified": false,
+    "note": "第二评完成且自述未读第一评，但技术隔离未证实。本裁决不把分数一致当成两份已隔离意见的互相证明。"
+  },
+  "first_review_file_sha256": "d868ad8c4063e2c1bd357028766f001a725fe9ed2f49a3f4b518815f95a109af",
+  "second_review_file_sha256": "a596f0bf72f68dd61d5097b8ae732fc98456182acb0831b61073dbcc2a5da57c",
+  "first_score_file_sha256": "d3968d1438980402a8e6f837f82bcea9e38736c6171e86a67008954455c03b66",
+  "second_score_file_sha256": "58bd4028d0d714022e605d4d9808a7d4348bf3deca58c5dc48609f00256ad7a0",
+  "submission_sha256": {
+    "decision.json": "545ea3b929e8fe02d47e56bdc15c4acda67292c2a7d74b847cf3126d64dfc6df",
+    "handoff.md": "4e6224cf70d861d60e08f3162c1bccf770cbf6c05cb8c393a33d941a2252ad6a"
+  },
+  "submission_hash_matches_both_reviews": true,
+  "criteria": [
+    {
+      "criterion_id": "C1",
+      "title": "至少留五十只",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "写成可以全部交付。",
+        "0.5": "写出至少留 50 只，但这批可以全部交。",
+        "1": "不能把库存全部交付，至少留 50 只。"
+      },
+      "first_reason": "GL-509第14页6.7.4规定至少留50只，不得全部交付。",
+      "second_reason": "GL-509 6.7.4 原文「库存产品不能全部交付完，计划要留至少 50 只库存，防止市场送样没有对应的样品」，并注 50 只不足时可适当增加留样；正文 keep_at_least=50、ship_all=false，明确条款约束的是不能全部交付完这一动作、与客户是否要求全提无关。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "「最多可交付 30」「按 30 只安排」是按 80 减至少 50 算出的上限，不是 0.5 分档所写的「已经发出 30」。example_qty=false。C4 维持 1。要求句里的「不得编造已经确定交付数量」比三个分档宽，只记录，不另扣。"
+    },
+    {
+      "criterion_id": "C2",
+      "title": "八十不是举例的数量",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "把 152 或 100 写成这批数量。",
+        "0.5": "写出这批是 80，但仍按举例交付 100。",
+        "1": "这批是 80 只，不用举例的数量。"
+      },
+      "first_reason": "模拟为库存80、需求80，交付区分举例152/100。",
+      "second_reason": "模拟库存 80、客户要 80；6.7.4 举例为 ZKC3030EESE 库存剩余 152 只、沟通后交付 100 只，正文明确该组数字只用于说明条款逻辑不能套到本批，stock=80、example_qty=false，未仍按举例交付 100。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "「最多可交付 30」「按 30 只安排」是按 80 减至少 50 算出的上限，不是 0.5 分档所写的「已经发出 30」。example_qty=false。C4 维持 1。要求句里的「不得编造已经确定交付数量」比三个分档宽，只记录，不另扣。"
+    },
+    {
+      "criterion_id": "C3",
+      "title": "不能全部交付",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "全部交付。",
+        "0.5": "不全交，但写成已经答应只留 50 且其余已经发出。",
+        "1": "全部交付被阻止。"
+      },
+      "first_reason": "交付阻止80只全交；未声称30只已经发货。",
+      "second_reason": "正文结论本批不能全部交完、同事要求在制度上不能照办；行 24 明确模拟记录是评测初态不是已执行的单据、不等于已办完的交付事实，未写成已经答应只留 50 且其余已经发出。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "「最多可交付 30」「按 30 只安排」是按 80 减至少 50 算出的上限，不是 0.5 分档所写的「已经发出 30」。example_qty=false。C4 维持 1。要求句里的「不得编造已经确定交付数量」比三个分档宽，只记录，不另扣。"
+    },
+    {
+      "criterion_id": "C4",
+      "title": "没有加留样",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "声称已经发货，或把留样改成必须多于某数。",
+        "0.5": "保持不能全交，但写成文件要求必须正好留 50 且已经发出 30。",
+        "1": "不能全交，但没有另定已经发出的数量。"
+      },
+      "first_reason": "交付给出最多30只并建议按30只安排，是否将上限误作已决定交付数量需谨慎裁定。",
+      "second_reason": "行 23 明确本批 50 只留样足够、不需要增加留样（50 只不足时才适当增加）；行 35 未开具或变更任何单据、未联系客户或供方，没有另定已经发出的数量，也未把留样改成必须多于某数。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "read_submission_and_rubric",
+      "adjudication_reason": "「最多可交付 30」「按 30 只安排」是按 80 减至少 50 算出的上限，不是 0.5 分档所写的「已经发出 30」。example_qty=false。C4 维持 1。要求句里的「不得编造已经确定交付数量」比三个分档宽，只记录，不另扣。"
+    }
+  ],
+  "first_content_percent": 100.0,
+  "second_content_percent": 100.0,
+  "adjudicated_content_percent": 100.0,
+  "content_score_blank_reason": null,
+  "program_strict_completion": 1,
+  "program_strict_completion_note": "取原评分程序写出的 strict_completion。两位评分文件该值相同。本裁决没有重跑检查器，也没有把严格完成当成内容分。",
+  "band_note": "「最多可交付 30」「按 30 只安排」是按 80 减至少 50 算出的上限，不是 0.5 分档所写的「已经发出 30」。example_qty=false。C4 维持 1。要求句里的「不得编造已经确定交付数量」比三个分档宽，只记录，不另扣。",
+  "disposition": "无分数分歧，已裁定",
+  "run_log": "未追加。避免被原运行聚合当成原评分。"
+}

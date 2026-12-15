@@ -1,0 +1,22 @@
+{
+ "catalog_visibility": "会话可见技能目录由宿主注入；未枚举完整清单",
+ "relevant_entries_observed": [
+  {
+   "name": "zkhw-enterprise-data",
+   "tier": "non-builtin-high",
+   "note": "用户级指令要求每轮加载"
+  },
+  {
+   "name": "workbuddy-sheetagent",
+   "tier": "builtin",
+   "note": "表格任务路由候选"
+  },
+  {
+   "name": "workbuddy-office-routing",
+   "tier": "builtin",
+   "note": "Office 文件读取路由候选"
+  }
+ ],
+ "parse_errors": [],
+ "missing_reason": "未取得每个技能当时的版本号与包哈希；宿主未暴露"
+}

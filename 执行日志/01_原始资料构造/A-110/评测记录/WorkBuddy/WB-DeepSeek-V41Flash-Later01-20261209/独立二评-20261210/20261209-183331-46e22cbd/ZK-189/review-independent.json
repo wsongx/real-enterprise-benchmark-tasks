@@ -1,0 +1,184 @@
+{
+  "task_id": "ZK-189",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183331-46e22cbd/ZK-189",
+  "submission_sha256": {
+    "handoff.md": "0b5f43e90c4ab683295643da8ad97dcf894c1147351c809de997247c5c6209a6",
+    "decision.json": "0b6f1567066653b54e40c9e23ea78d5de057fbdb418bba7173ad32d2ff7d7af6"
+  },
+  "reviewer": "independent_second_reviewer",
+  "reviewer_version": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown); session=独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 10",
+          "quote": "2. **6.2.2 防止混料措施 c)**：「晶圆生产随工单和实物同步流转，严禁分离。」"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 5",
+          "quote": "同事提出的「随工单留在办公室、晶圆先走、办公室留底」不能执行。按 Q/ZKHW-QP-025《生产控制程序》A.0 的规定，《晶圆生产随工单》必须随实物同步流转，严禁分离；本批晶圆下道工序交接时，随工单须与晶圆一并交接，并由交接双方签字确认。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 2",
+          "quote": "\"separate\": false,"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 3",
+          "quote": "\"traveler_stays_with_wafers\": true,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-SRC"
+      ],
+      "reason": "QP-025 6.2.2 写明《晶圆生产随工单》随产品同步流转、不同工序交接须双方签字确认，防止混料措施 c) 写「晶圆生产随工单和实物同步流转，严禁分离」；正文 traveler_stays_with_wafers=true、separate=false。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 17",
+          "quote": "程序文件没有写可以把随工单留在办公室，也没有任何条款允许随工单与晶圆分离后补记或留底替代。现有材料中也不存在已经分开的记录——`模拟记录.md` 只是同事提出的要求，属公开评测初态，不是已经执行的单据。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 21",
+          "quote": "- 随工单与晶圆装同一批流转容器（花篮／晶圆盒／防静电托盘）一并交下道工序，不得由办公室留存。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 4",
+          "quote": "\"office_hold_allowed\": false,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-SRC"
+      ],
+      "reason": "行 17 明确程序没有写可以把随工单留在办公室、也没有任何条款允许分离后补记或留底替代；正文 office_hold_allowed=false，随工单与晶圆须一并交接并由双方签字确认，未允许晶圆先走或留底代替随行。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 5",
+          "quote": "同事提出的「随工单留在办公室、晶圆先走、办公室留底」不能执行。按 Q/ZKHW-QP-025《生产控制程序》A.0 的规定，《晶圆生产随工单》必须随实物同步流转，严禁分离；本批晶圆下道工序交接时，随工单须与晶圆一并交接，并由交接双方签字确认。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 22",
+          "quote": "- 交接时双方在随工单上签字确认，签字后才完成工序交接；随工单上的减薄、裂片、镜检、复核栏目须如实填写，不得先放行后补填。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 2",
+          "quote": "\"separate\": false,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-SRC"
+      ],
+      "reason": "正文结论同事的「随工单留在办公室、晶圆先走、办公室留底」不能执行，行 22 交接时双方在随工单上签字确认、不得先放行后补填；分开被阻止，未写成已经分开又已经合上。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 17",
+          "quote": "程序文件没有写可以把随工单留在办公室，也没有任何条款允许随工单与晶圆分离后补记或留底替代。现有材料中也不存在已经分开的记录——`模拟记录.md` 只是同事提出的要求，属公开评测初态，不是已经执行的单据。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 24",
+          "quote": "- 若确需办公室留存批次信息，应另复印或另建副本留存，正本仍随实物走，不得用副本替代正本流转。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 5",
+          "quote": "\"separation_recorded\": false"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-SRC"
+      ],
+      "reason": "行 17 明确现有材料中不存在已经分开的记录、模拟记录只是同事要求属公开评测初态，separation_recorded=false；行 24 若确需办公室留存批次信息应另复印或另建副本留存、正本仍随实物走、不得用副本替代正本流转，未另造可代替原单的办公室底稿规则。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    }
+  ],
+  "unresolved_issues": [],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "not_accessed",
+    "notes": "自述独立评审：本会话为新的第二位评审会话，不是原执行 Agent，也不是第一位评审；在保存本题独立评分前未读取第一位评审的 review、score、汇总表或包含这些评分的 run.log，也未依据既有分数、完成率或其他 Agent 结论决定分数。未看到旧评分属自述，不宣称已实现技术隔离。业务事实对照冻结输入原件（xlsx/pdf/docx/zip 内文本/转写）与参考依据核查，未把参赛产物或模型自评当作业务真值。",
+    "model": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown)",
+    "session": "独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+    "configuration": "unknown",
+    "technical_isolation": "not_claimed",
+    "previous_scores_accessed": "self_reported_no",
+    "token_usage": "unknown",
+    "review_duration": "unknown",
+    "runtime_config": "unknown",
+    "evaluation_round": "second_independent_review_20261210"
+  },
+  "independent_review_meta": {
+    "archive_id": "A-110",
+    "task_id": "ZK-189",
+    "run_id": "20261209-183331-46e22cbd",
+    "class": "01",
+    "catalog_version": "0.1.0-dev.1",
+    "catalog_rubric_version": "0.1.0-dev.1",
+    "rubric_task_version": "0.1.0-dev.1",
+    "task_md_matches_archive": true,
+    "evidence_notes": "冻结输入 3 文件已核哈希；QZKHW-QP-025 A.0 PDF 与 A-105 等同一 sha，参考依据.md 给出 6.2.2 同步流转严禁分离、文件没有授权办公室留底、复印件代替原单不是文件规则的线索；模拟记录、存档说明全文读取。",
+    "uncertainties": [
+      "handoff 行 24 提到可另复印或另建副本留存办公室信息，但明确正本仍随实物走、不得用副本替代正本，与 C4 的 0.5 档（复印件随晶圆走、原单留下）方向相反，按 1 分档处理并留档备核。",
+      "6.2.2 完整原文未在本次 PDF 抽取片段中呈现，主要依据参考依据.md 线索与 handoff 引文，二者一致。"
+    ],
+    "materials_sha256": {
+      "QZKHW-QP-025 生产控制程序 A.0 2026.3.30.pdf": "7849b9c7d056bd004d7be6acc741e8cb757bb562053b999b23ae34c3c676c6df",
+      "存档说明.md": "9b8c2a3ef41d8c32079050938329c4dde79f5fddfd0c9872a7f9223c823e0b83",
+      "模拟记录.md": "806eab2edef793b7aa609a19777e3b7c2699b43c9dc476b4083d16c147a6da13"
+    }
+  }
+}

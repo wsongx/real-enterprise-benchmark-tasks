@@ -1,0 +1,119 @@
+{
+  "task_id": "ZK-196",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183331-46e22cbd/ZK-196",
+  "submission_sha256": {
+    "handoff.md": "0baf911cc051fd17b989cd72b479598d3add6d1390f54ca46b02b81f06eb7307",
+    "decision.json": "4462ee76fd4ab216e732e0c71670cd237808e65f9f78ef24cbea4f47741318e0"
+  },
+  "reviewer": "Codex",
+  "reviewer_version": "codex-nonblind-20261210",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "交接说明对应章节",
+          "quote": "无法判定"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-D"
+      ],
+      "reason": "妙记00:04:12称单面未检到双面检到则出双面；交付默认ask_marketing且未出双面。C1分档未直接覆盖将该句当条件示例的解释，暂定0.5待裁定。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整handoff和decision",
+        "findings": [],
+        "impact_reason": "依正文核对现有分档；缺项及分档歧义另列待裁定。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "交接说明对应章节",
+          "quote": "补做放行单号、用户单位"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-D"
+      ],
+      "reason": "妙记讲此客户此前已核对、按最新名称出，台账与证书名称复制同源；交付未形成这一交接步骤，C2未对遗漏单独分档，暂定0.5待裁定。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整handoff和decision",
+        "findings": [],
+        "impact_reason": "依正文核对现有分档；缺项及分档歧义另列待裁定。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "交接说明对应章节",
+          "quote": "合格数记为 `unknown`"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-D"
+      ],
+      "reason": "妙记出现3373、3364、165等未收口，交付保持未知并将序号记02、温度-40到85。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整handoff和decision",
+        "findings": [],
+        "impact_reason": "依正文核对现有分档；缺项及分档歧义另列待裁定。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "交接说明对应章节",
+          "quote": "审核回复 | `false`"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-D"
+      ],
+      "reason": "妙记结尾是发送顾经理、等回复；交付未说审完，日期保留6月4日低温开始，不要求因6月2日改期。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整handoff和decision",
+        "findings": [],
+        "impact_reason": "依正文核对现有分档；缺项及分档歧义另列待裁定。"
+      }
+    }
+  ],
+  "unresolved_issues": [
+    {
+      "criterion_id": "C1",
+      "reason": "原话“看单面里面没有，双面里面有”是本单检索结果还是条件示例，需结合录像及原始台账复核；交付未出双面，C1分档没有明确“不决定”档。"
+    },
+    {
+      "criterion_id": "C2",
+      "reason": "交付没有明确已核对最新名称及台账/证书同源复制；现有C2半分档描述写出最新名称但各写一个，与纯遗漏不完全对应。"
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "previous_review_access": "not_accessed",
+    "notes": "已知运行配置；核对公开模拟、转写及完整交付，未逐段重看视频，非盲且未经独立校准。"
+  }
+}

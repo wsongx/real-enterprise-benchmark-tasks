@@ -1,0 +1,26 @@
+{
+ "trigger": "后台任务完成通知（task-id Gsy70l，监控 watch 进程 exit 0）",
+ "stopped_at": "2026-12-10T03:35:38Z",
+ "auto_stop_evidence": {
+  "signal": "completed_assistant_message_with_usage",
+  "source_line": 191,
+  "submit_seq": 11735,
+  "request_id": "01a25e001e6771f483c056ff8574cf3b"
+ },
+ "snapshot_totals": {
+  "input_tokens": 5806125,
+  "output_tokens": 40521,
+  "unique_recorded_usage_calls": 64,
+  "model": "deepseek-v4.1-flash",
+  "monitor_wall_seconds": 295.32,
+  "observed_event_span_seconds": 333.34
+ },
+ "post_stop_calls_this_turn": [
+  "读取后台任务输出（TaskOutput）",
+  "查看 monitor_summary.json",
+  "追加本 POSTPROCESS_USAGE 事件"
+ ],
+ "coverage_note": "原快照与 monitor_summary.json 覆盖到自动停止时刻为止，不覆盖本次停止后通知触发的新调用；这些调用属后处理，未并入逐题业务 Token，也不重新聚合或覆盖原快照。",
+ "usage_scope_note": "快照的 5,806,125／40,521 为会话级去重汇总，含监控准备、日志写入与最终回复开销，不是已剥离采集开销的纯业务 Token；session_completion_verified 仍为 false。",
+ "snapshot_untouched": true
+}

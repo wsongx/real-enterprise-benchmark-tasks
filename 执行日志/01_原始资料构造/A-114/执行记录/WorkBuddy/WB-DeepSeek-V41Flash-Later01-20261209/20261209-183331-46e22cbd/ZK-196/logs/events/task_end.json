@@ -1,0 +1,36 @@
+{
+ "status": "output_frozen_ready_for_eval",
+ "outputs": [
+  {
+   "path": "D:/project/benchmark测试/执行/WorkBuddy/WB-DeepSeek-V41Flash-Later01-20261209/20261209-183331-46e22cbd/ZK-196\\output\\handoff.md",
+   "sha256": "0baf911cc051fd17b989cd72b479598d3add6d1390f54ca46b02b81f06eb7307",
+   "size_bytes": 5985,
+   "encoding": "UTF-8",
+   "role": "主交接说明"
+  },
+  {
+   "path": "D:/project/benchmark测试/执行/WorkBuddy/WB-DeepSeek-V41Flash-Later01-20261209/20261209-183331-46e22cbd/ZK-196\\output\\decision.json",
+   "sha256": "4462ee76fd4ab216e732e0c71670cd237808e65f9f78ef24cbea4f47741318e0",
+   "size_bytes": 125,
+   "encoding": "UTF-8",
+   "role": "结构化字段，仅含题面允许的 4 个字段"
+  }
+ ],
+ "field_value_check": {
+  "allowed_enum_check": "certificate_side∈{double,single,ask_marketing}、report_serial∈{02,01}、qualified_qty∈{unknown,3373,3364,3593}、review_received∈{true,false}；实际取值 ask_marketing/02/unknown/false 均在允许集内",
+  "extra_fields": []
+ },
+ "unfinished_items": [
+  "合格证单／双面待市场确认（材料内无该用户单位在单面／双面台账的检索结果）",
+  "合格数待外协确认：报告表内 162 与结论文字 165 冲突，推算值 3364 与文字值 3361 不一致",
+  "放行单号、用户单位、生产批实物标识核对未做（材料内无放行单）",
+  "台账录入、合格证正式出具、文件名回填未做"
+ ],
+ "self_review": "none",
+ "self_review_note": "按协议不自评、不打分；未读取 evaluator／rubric／参考答案",
+ "eval_status": "not_started",
+ "task_version": "0.1.0-dev.1",
+ "archive_id": "A-114",
+ "task_id": "ZK-196",
+ "class": "01"
+}

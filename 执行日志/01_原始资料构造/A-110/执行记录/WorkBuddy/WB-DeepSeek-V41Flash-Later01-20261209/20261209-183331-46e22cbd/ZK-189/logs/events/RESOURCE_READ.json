@@ -1,0 +1,31 @@
+{
+  "reads": [
+    {
+      "resource": "task.md",
+      "path": "input/task.md",
+      "result": "success",
+      "bytes": 774
+    },
+    {
+      "resource": "模拟记录.md",
+      "path": "input/materials/模拟记录.md",
+      "result": "success",
+      "bytes": 285
+    },
+    {
+      "resource": "存档说明.md",
+      "path": "input/materials/存档说明.md",
+      "result": "success",
+      "bytes": 131
+    },
+    {
+      "resource": "QZKHW-QP-025 生产控制程序 A.0 2026.3.30.pdf",
+      "path": "input/materials/QZKHW-QP-025 生产控制程序 A.0 2026.3.30.pdf",
+      "result": "success",
+      "bytes": 371029,
+      "method": "PyMuPDF(fitz) 提取纯文本，13 页，6556 字符",
+      "extract_path": "logs/pdf_extract_QP-025.txt"
+    }
+  ],
+  "scope": "仅本题 input 目录；未读取 evaluator、参考答案、构造样例或其他题成果。"
+}

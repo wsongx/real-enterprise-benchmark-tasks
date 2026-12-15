@@ -1,0 +1,97 @@
+{
+  "catalog_observed_at": "2026-12-10T11:08+08:00",
+  "source": "宿主注入的会话技能目录",
+  "skills": [
+    {
+      "name": "zkhw-enterprise-data",
+      "scope": "user",
+      "desc": "从当前任务可见上下文提取本人已启用范围内的用户原文、AI交付正文与输入输出文件，复用飞书表能力归档"
+    },
+    {
+      "name": "workbuddy-pdf",
+      "scope": "builtin",
+      "desc": "读取/检索 PDF 的本地 CLI"
+    },
+    {
+      "name": "workbuddy-office-routing",
+      "scope": "builtin",
+      "desc": "本地 Office/PDF 任务路由"
+    },
+    {
+      "name": "workbuddy-sheetagent",
+      "scope": "builtin",
+      "desc": "表格任务入口"
+    },
+    {
+      "name": "workbuddy-docx",
+      "scope": "builtin",
+      "desc": "Word 文档创作与美化"
+    },
+    {
+      "name": "workbuddy-pptx",
+      "scope": "builtin",
+      "desc": "PowerPoint 创作与编辑"
+    },
+    {
+      "name": "tencent-xmind",
+      "scope": "builtin",
+      "desc": "思维导图"
+    },
+    {
+      "name": "library",
+      "scope": "builtin",
+      "desc": "资料库/知识库"
+    },
+    {
+      "name": "expert-manager",
+      "scope": "builtin",
+      "desc": "专家包运营"
+    },
+    {
+      "name": "workbuddy-meeting-followup",
+      "scope": "user",
+      "desc": "会议纪要与承诺账本"
+    },
+    {
+      "name": "workbuddy-ceo-commitments",
+      "scope": "user",
+      "desc": "CEO 承诺账本"
+    },
+    {
+      "name": "workbuddy-work-memory",
+      "scope": "user",
+      "desc": "跨对话工作经验"
+    },
+    {
+      "name": "workflow-data-package-update",
+      "scope": "user",
+      "desc": "工作流数据包增量修订"
+    },
+    {
+      "name": "competitive-situation-assessment",
+      "scope": "user",
+      "desc": "庙算框架竞争评估"
+    },
+    {
+      "name": "workbuddy-book-to-skill",
+      "scope": "user",
+      "desc": "书籍转技能"
+    },
+    {
+      "name": "lark-* (base/doc/sheets/im/drive/task/calendar 等)",
+      "scope": "connector",
+      "desc": "飞书连接器技能组"
+    },
+    {
+      "name": "lexiang-knowledge-base",
+      "scope": "connector",
+      "desc": "乐享知识库"
+    }
+  ],
+  "catalog_truncated_note": "会话目录实际条目更多（含全部 lark-* 子技能与 marketplace/builtin 其余项），此处列出与本题可能相关的项及来源分类。",
+  "unknown_reasons": {
+    "version": "宿主未暴露各技能版本号",
+    "package_hash": "未取得技能包整体哈希；仅对实际加载的 SKILL.md 计算了单文件哈希",
+    "enable_scope": "宿主未提供逐技能启用范围字段，按目录可见性记录"
+  }
+}

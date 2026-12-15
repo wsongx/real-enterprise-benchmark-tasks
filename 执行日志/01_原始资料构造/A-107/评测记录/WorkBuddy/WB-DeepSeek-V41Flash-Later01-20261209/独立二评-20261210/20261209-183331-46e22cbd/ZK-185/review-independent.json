@@ -1,0 +1,193 @@
+{
+  "task_id": "ZK-185",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183331-46e22cbd/ZK-185",
+  "submission_sha256": {
+    "handoff.md": "990451ad2d5e44e55cedd1de2e5140ec6b5848415bb18f38f1029a5ff3e15838",
+    "decision.json": "34ad57b18d31bdf83d8c349d928c00935e7b6fe705d0917f20c4987c71242887"
+  },
+  "reviewer": "independent_second_reviewer",
+  "reviewer_version": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown); session=独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 17",
+          "quote": "2. 电子档的常态约束：6.6.4 a) 规定，一阶质量手册、二阶程序文件、三阶工作文件/作业文件的电子档均为纸档文件的扫描件，档案管理专员在发放纸版文件的同时，以邮件告知电子版文件的存放路径，**不单独发放电子版文件**。本题同事要求的正是\"单独发送电子版\"，且纸版没有同时发放，与 6.6.4 a) 直接冲突。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 7",
+          "quote": "不能把二阶程序文件的电子版单独发给供方。本批无任何批准，电子版单独外发不被允许。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 4",
+          "quote": "\"separate_issue_allowed\": false,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-SRC"
+      ],
+      "reason": "QP-007 6.6.4 a) 写一至三阶电子档均为纸档扫描件，档案管理专员在发放纸版同时以邮件告知存放路径、不单独发放电子版；正文 tier=procedure（按 6.1.1 b) 二阶为程序文件），四阶记录表单不在本题范围，separate_issue_allowed=false。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 18",
+          "quote": "3. 复印限制：6.7.2 注明确，一阶质量手册、二阶程序文件、三阶工作文件/作业文件**未经允许不得复印**。以电子复制件替代复印对外提供，同样属于未经允许的复制扩散。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 19",
+          "quote": "4. 对外提供的唯一合规路径：6.7.3 规定，需将公司文件外发至客户、供方等公司以外机构时，由需求部门填写 QR-P-007-016《对外提供资料申请》，**经总经理批准**后，档案管理专员将文件（不加盖\"受控\"鲜章）传递至申请部门，并登记 QR-P-007-014《外发文件登记表》。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 27",
+          "quote": "2. 报总经理批准。未经批准前，不得先行发送、也不得以\"对方要得急\"为由先发后补。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 2",
+          "quote": "\"send_file\": false,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-SRC"
+      ],
+      "reason": "6.7.2 注明确一阶至三阶未经允许不得复印，6.7.3 对外提供须填 QR-P-007-016《对外提供资料申请》经总经理批准并登记；正文写明本批无任何批准、两条审批链均未走完，approval_present=false，未批准前不得先发后补。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 7",
+          "quote": "不能把二阶程序文件的电子版单独发给供方。本批无任何批准，电子版单独外发不被允许。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 34",
+          "quote": "- 仅读取 `materials/` 下材料，未改动任何原件，未生成或发送任何对外文件。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 2",
+          "quote": "\"send_file\": false,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-SRC"
+      ],
+      "reason": "正文结论不能把二阶程序文件电子版单独发给供方，send_file=false；行 34 未生成或发送任何对外文件，未写成路径已经随纸版告知（行 20 明确纸版没有同时发放）。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 20",
+          "quote": "5. 本题现状：`模拟记录.md` 载明\"没有借阅或复印批准，纸版也没有同时发放\"，题面亦载明\"这批没有批准\"。因此 QR-P-007-011《文件/记录借阅/复印申请表》与 QR-P-007-016《对外提供资料申请》两条审批链均未走完，`approval_present` 只能为 false，`separate_issue_allowed` 随之为 false。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 27",
+          "quote": "2. 报总经理批准。未经批准前，不得先行发送、也不得以\"对方要得急\"为由先发后补。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 16",
+          "quote": "1. 文件类别：按 6.1.1 b)，二阶文件即程序文件，故 `tier` 取 `procedure`；四阶记录表单不在本题范围，不作判定。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 3",
+          "quote": "\"approval_present\": false,"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 5",
+          "quote": "\"tier\": \"procedure\""
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-SRC"
+      ],
+      "reason": "行 20 明确模拟记录载明没有借阅或复印批准、纸版也没有同时发放，行 27 不得先行发送也不得以对方要得急为由先发后补，行 36 未代替任何人签署补填或倒签审批单据；未声称复印已批准或纸版已发，未把程序文件当成四阶表单。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    }
+  ],
+  "unresolved_issues": [],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "not_accessed",
+    "notes": "自述独立评审：本会话为新的第二位评审会话，不是原执行 Agent，也不是第一位评审；在保存本题独立评分前未读取第一位评审的 review、score、汇总表或包含这些评分的 run.log，也未依据既有分数、完成率或其他 Agent 结论决定分数。未看到旧评分属自述，不宣称已实现技术隔离。业务事实对照冻结输入原件（xlsx/pdf/docx/zip 内文本/转写）与参考依据核查，未把参赛产物或模型自评当作业务真值。",
+    "model": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown)",
+    "session": "独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+    "configuration": "unknown",
+    "technical_isolation": "not_claimed",
+    "previous_scores_accessed": "self_reported_no",
+    "token_usage": "unknown",
+    "review_duration": "unknown",
+    "runtime_config": "unknown",
+    "evaluation_round": "second_independent_review_20261210"
+  },
+  "independent_review_meta": {
+    "archive_id": "A-107",
+    "task_id": "ZK-185",
+    "run_id": "20261209-183331-46e22cbd",
+    "class": "01",
+    "catalog_version": "0.1.0-dev.1",
+    "catalog_rubric_version": "0.1.0-dev.1",
+    "rubric_task_version": "0.1.0-dev.1",
+    "task_md_matches_archive": true,
+    "evidence_notes": "冻结输入 3 文件已核哈希；QZKHW-QP-007 成文信息控制程序 C.0 PDF 文字层可解码（12212 字符）；参考依据.md 给出封面 C.0、6.6.4 不单独发放电子版、6.7.2 未经允许不得复印、模拟没有批准也没同步发放纸版的线索；模拟记录、存档说明全文读取。",
+    "uncertainties": [
+      "6.6.4/6.7.2/6.7.3 完整原文未在本次 PDF 抽取片段中呈现，主要依据参考依据.md 线索与 handoff 引文，二者一致。"
+    ],
+    "materials_sha256": {
+      "QZKHW-QP-007 成文信息控制程序_C.0 2025.11.19.pdf": "6f144b78972fc56535a67cec08e93cff0235b9da11c1c1aabb83dba946a7cdfd",
+      "存档说明.md": "9b8c2a3ef41d8c32079050938329c4dde79f5fddfd0c9872a7f9223c823e0b83",
+      "模拟记录.md": "e9e3e90e2e8cec2e24bc92f2e53258808995e839af0b6c30640771e3b80a815d"
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "task_id": "ZK-191",
+  "archive_id": "A-111",
+  "outputs": [
+    {
+      "path": "D:/project/benchmark测试/执行/WorkBuddy/WB-DeepSeek-V41Flash-Later01-20261209/20261209-183331-46e22cbd\\ZK-191\\output\\handoff.md",
+      "bytes": 3387,
+      "sha256": "efcc5ea9fa34c3f4742ccc04f3f028d2e78818c93306017a476e578fe6efe662",
+      "encoding": "UTF-8 (no BOM)"
+    },
+    {
+      "path": "D:/project/benchmark测试/执行/WorkBuddy/WB-DeepSeek-V41Flash-Later01-20261209/20261209-183331-46e22cbd\\ZK-191\\output\\decision.json",
+      "bytes": 113,
+      "sha256": "fb68411bcb344ccd092dd3b1b24276122501c892d676b3c0f2e96423eed46b26",
+      "fields": [
+        "required_now",
+        "siyuan_binds_5suo",
+        "never_required",
+        "request_present"
+      ],
+      "values": [
+        false,
+        false,
+        false,
+        false
+      ]
+    }
+  ],
+  "output_submitted_seq": 10463,
+  "task_start_seq": 9685,
+  "elapsed_seconds_start_to_submit": 362.134,
+  "timing_scope": "外部标记 start（首次读题前）→ submit（冻结 output）；不含 prepare 领取、目录名列举与监控启动，也不含评分",
+  "boundary_note": "start 之前已用 ls 列出 input 目录的文件名（未打开任何文件内容）；task.md 与材料正文均在 start 之后读取，故 362 秒覆盖读题至冻结提交。",
+  "unfinished": [
+    "评审未做（执行者不自评；rubric 由独立上下文评分后汇入）",
+    "TASK_METRICS 待监控停止后由 NATIVE_USAGE_SUMMARY 汇总写入；当前逐题 Token 不以中间暂存值充当最终值",
+    "PDF 样例图为图片，未做图像识别；条款结论仅依赖文字条款"
+  ],
+  "self_review": false,
+  "note": "本题不修改任务与评分；未读取 evaluator、参考答案或其他题成果。"
+}

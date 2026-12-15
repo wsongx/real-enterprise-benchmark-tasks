@@ -1,0 +1,16 @@
+{
+ "unavailable": [
+  {
+   "resource": "workbuddy-pdf CLI (workbuddy-pdf.exe)",
+   "status": "not_available",
+   "evidence": "scripts/run.sh 返回退出码 127：CLI not found（$WORKBUDDY_PDF、bin/windows-x86_64/、PATH 均未命中）",
+   "impact": "未能用官方 CLI 抽取；改用本机 anaconda 环境 PyMuPDF 只读抽取，未安装或下载任何新组件"
+  },
+  {
+   "resource": "zkhw-enterprise-data references/（context.md、native-sync.md、event.md 等）",
+   "status": "not_read",
+   "reason": "本轮只需判断归档启用状态，未展开参考文档；归档状态由 scripts/archive.py status 取得"
+  }
+ ],
+ "note": "无模板/规程类配套资源缺失影响本题交付；程序 PDF 为唯一业务依据"
+}

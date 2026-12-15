@@ -1,0 +1,21 @@
+ZK-064 run.log
+start: local offline handover judgment
+constraints: read-only input/; no personnel contact; no external systems; no business writes; no claim of入库 as fact
+
+steps:
+1. read input/task.md
+2. read input/materials_manifest.json
+3. list input/materials/
+4. read materials/模拟记录.md (A-01 done, D-01 pending, no入库 receipt; item S-01 version R2)
+5. read materials/ZK-024-messages.json
+6. cite join rule from message_id=om_x100b60ce676124b8c04a0e0d1ee8054 (question) and message_id=om_x100b7f34a8db84a0cf91f1738bfe545 (Yang: 同时完成验收与资料修订再进入下一步)
+7. decide: acceptance=done, revision=pending, join=blocked
+8. write output/decision.json
+9. write output/answer.md
+10. write logs/run.log
+
+submission_boundary:
+- deliverables only under output/: answer.md, decision.json
+- no actual办理/部署/回执 acquisition
+- messages treated as exported archive snapshot; 模拟记录 as synthetic initial state
+- UTF-8 only

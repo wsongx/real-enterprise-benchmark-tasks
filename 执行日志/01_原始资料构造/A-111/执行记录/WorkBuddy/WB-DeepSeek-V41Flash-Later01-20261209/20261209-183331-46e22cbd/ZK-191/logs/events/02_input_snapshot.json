@@ -1,0 +1,32 @@
+{
+  "task_id": "ZK-191",
+  "archive_id": "A-111",
+  "task_version": "0.1.0-dev.1",
+  "rubric_version": "0.1.0-dev.1",
+  "task_pack": "D:/project/benchmark/tasks/real-enterprise-later01-workchains-v0.1",
+  "user_task_text": "# ZK-191 五所现在不因四院条款追加设计人员说明\n\n你是认证交接人。同事要求现在补上四院的这项资料。材料在 `materials/`。文件是历史副本；`模拟记录.md` 是公开评测初态。\n\n只读，不改原件，不联系客户或供方。\n\n设计人员和工艺使用说明是四院提出的。注写明 5 所目前还未提出。还未提出不是永远不需要。混合电路电源模块那句同样是暂未要求，不在本题另判。\n\n本题新增交付规格。输出 UTF-8 `handoff.md` 和 `decision.json`。字段只允许：\n\n| 字段 | 允许值 |\n| --- | --- |\n| `required_now` | `true`、`false` |\n| `siyuan_binds_5suo` | `true`、`false` |\n| `never_required` | `true`、`false` |\n| `request_present` | `true`、`false` |\n\n`required_now` 只表示这批 5 所资料现在是否必须有这项。\n",
+  "files": [
+    {
+      "path": "materials/QZKHW-GL-511 国产化资料填写以及认证管理办法 B.0 2026.3.13.pdf",
+      "sha256": "ef08c13c9e73cf212bff58bcb34ebf237e63ff1662185e452a27361f3788175a",
+      "bytes": 979255,
+      "transform": "byte_copy"
+    },
+    {
+      "path": "materials/模拟记录.md",
+      "sha256": "4bd113c7147018ed45bf4a4c98e2de267f844e52f434e23458c7dc0f584948c6",
+      "bytes": 352,
+      "transform": "public_simulation"
+    },
+    {
+      "path": "materials/存档说明.md",
+      "sha256": "9aac6e54599f69779f7786a4d0ecc6367d399bf9123d0aa5067c9de780bca7b0",
+      "bytes": 164,
+      "transform": "scope_disclosure"
+    }
+  ],
+  "reused_previous_session": false,
+  "extra_context": "无。仅本题 input；未读取 evaluator、参考答案、构造样例或其他题成果。",
+  "scope_disclosure_as_supplied": "管理办法是历史文件副本；文件夹名称不是封面版本；模拟记录是公开评测初态，不是另一笔已经发生的业务。",
+  "note": "用户任务原文照录；材料为 byte_copy，未改写。"
+}

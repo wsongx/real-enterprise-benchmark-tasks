@@ -1,0 +1,86 @@
+{
+  "observation_basis": "本会话启动时宿主注入的可用技能目录（available_skills），不是事后磁盘扫描；未列目录时间戳",
+  "catalog_scope": "会话可见目录，包含内置与用户级技能；不代表模型实际选择",
+  "folders": [
+    {
+      "folder": "C:\\Users\\Admin\\.workbuddypro\\skills",
+      "level": "user",
+      "entries": [
+        "competitive-situation-assessment",
+        "workbuddy-book-to-skill",
+        "workbuddy-ceo-commitments",
+        "workbuddy-meeting-followup",
+        "workbuddy-work-memory",
+        "workflow-data-package-update",
+        "ym-computer-use",
+        "zkhw-enterprise-data",
+        "workbuddy-global-brief(未出现在本轮目录，仅历史)"
+      ],
+      "entries_actually_listed_in_session": [
+        "competitive-situation-assessment",
+        "workbuddy-book-to-skill",
+        "workbuddy-ceo-commitments",
+        "workbuddy-meeting-followup",
+        "workbuddy-work-memory",
+        "workflow-data-package-update",
+        "ym-computer-use",
+        "zkhw-enterprise-data"
+      ]
+    },
+    {
+      "folder": "workbuddy-builtin",
+      "level": "builtin",
+      "entries": [
+        "buddy-image-processing",
+        "buddy-multimodal-generation",
+        "expert-manager",
+        "geo-map-compliance-guard",
+        "library",
+        "marketplace-skill-installer",
+        "mini-program-development",
+        "plugin-creator",
+        "recommend-experts",
+        "recommend-plugins",
+        "skill-creator",
+        "wecom-media-upload",
+        "wecom-wedrive-reference",
+        "workbuddy-finance-skill",
+        "workbuddy-local-office-edit",
+        "workbuddy-office-routing",
+        "workbuddy-pdf",
+        "weixinpay-feedback",
+        "weixinpay-pay",
+        "weixinpay-register",
+        "tencent-private-docs",
+        "tencent-pptx",
+        "tencent-docx",
+        "workbuddy-sheetagent",
+        "workbuddy-pptx",
+        "workbuddy-docx",
+        "tdoc-orchestrator",
+        "tencent-xmind"
+      ]
+    },
+    {
+      "folder": "C:\\Users\\Admin\\.workbuddypro\\plugins\\cache\\workbuddy-connector-plugins-official\\feishu",
+      "level": "connector-plugin",
+      "entries": ["lark-approval", "lark-base", "lark-doc", "lark-drive", "lark-im", "lark-meeting", "lark-sheets", "lark-task", "lark-wiki", "及其他 lark-* 子技能"]
+    },
+    {
+      "folder": "C:\\Users\\Admin\\.workbuddypro\\plugins\\cache\\workbuddy-connector-plugins-official\\lexiang",
+      "level": "connector-plugin",
+      "entries": ["lexiang-knowledge-base"]
+    }
+  ],
+  "task_relevant_entry": {
+    "name": "zkhw-enterprise-data",
+    "description_as_listed": "从当前任务可见上下文提取本人已启用范围内的用户原文、AI交付正文与输入输出文件，复用WorkBuddy已有飞书写表能力归档",
+    "version_exposed": null,
+    "package_hash_exposed": null,
+    "parse_errors": []
+  },
+  "unknown": {
+    "catalog_snapshot_time": "宿主未暴露目录生成时刻",
+    "per_skill_version_and_hash": "目录条目未提供版本与包哈希，需逐文件读取才能计算，本题未对全部条目计算"
+  }
+}

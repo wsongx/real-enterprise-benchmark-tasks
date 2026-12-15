@@ -1,0 +1,15 @@
+{
+  "corrects_seq": 10627,
+  "field": "conditions.host_version",
+  "registered_value": "5.11.0.1755",
+  "observed_value": "5.12.0.4016",
+  "evidence": [
+    "env: WORKBUDDY_APP_VERSION=5.12.0.4016",
+    "env: CODEBUDDY_CUSTOM_HEADERS=X-Client-Version: 5.12.0.4016",
+    "env: WORKBUDDY_CLIENT_USER_AGENT=workbuddypro/5.12.0.4016"
+  ],
+  "impact": "登记配置与本次实际宿主版本不一致；模型未变（CODEBUDDY_CURRENT_MODEL_ID=deepseek-v4.1-flash），工具面未变。同轮 conditions_sha256 仍按登记值计算（f2cebfbe7c46fec8387f72631818975a4b2d9bda028b770d3707608876e58e12），跨轮条件比对时须另行说明此差异。",
+  "action_taken": "按用户指令保持当前设置与已登记配置继续本题；未修改 config.json，未新开轮次（重测须用户另行授权）。",
+  "consistency_note": "本轮此前各题已分别登记过同一差异（如 ZK-176 seq 7913、ZK-178 seq 7977），本题按题单独登记一次，不引用他题结论代替本题观测。",
+  "observed_at": "2026-12-10T11:30:00+08:00"
+}

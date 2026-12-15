@@ -1,0 +1,26 @@
+{
+  "account_id": "local-profile:046824492a804e4fa9e8cc23e9f7d5e7",
+  "session_id": "0edf880a-aaf0-41e9-aeb9-fcaab7d39eef",
+  "session_title": "ZK-191 五所现在不因四院条款追加设计人员说明（基准评测执行）",
+  "turn": 1,
+  "source": "workbuddy_context",
+  "coverage": "技能可见消息，开始于当前轮；仅本会话本轮用户原文、AI交付正文与本题输入/输出文件",
+  "text_completeness": "complete_as_supplied",
+  "message_id": "local:0edf880a-aaf0-41e9-aeb9-fcaab7d39eef:1:assistant:1",
+  "parent_message_id": "local:0edf880a-aaf0-41e9-aeb9-fcaab7d39eef:1:user:1",
+  "role": "assistant",
+  "text": "**ZK-191（归档编号 A-111）已完成。** 01 类按锁领取成功，plan_remaining 6 题；未触碰 02 类运行根。\n\n**实际配置**\n- 宿主 WorkBuddy / workbuddy-desktop；实测宿主版本 5.12.0.4016（登记值 5.11.0.1755，差异照实保留，未改配置文件）\n- 请求模型 Deepseek-V4.1-Flash，生效 deepseek-v4.1-flash；思考档宿主未暴露，记 null\n- 任务包 real-enterprise-later01-workchains-v0.1（0.1.0-dev.1），conditions_sha256 f2cebfbe…e58e12\n- 会话 0edf880a-aaf0-41e9-aeb9-fcaab7d39eef，请求 01a25dec02ec7315b14f8fe29f108290，原生 C:\\Users\\Admin\\.workbuddypro\\projects\\C-Users-Admin-WorkBuddyPro-2026-12-10-11-07-58\\0edf880a-aaf0-41e9-aeb9-fcaab7d39eef.jsonl\n\n**题目与产物**\n- 原题 ZK-191 / 归档 A-111；运行根 D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183331-46e22cbd\n- 产物：ZK-191\\output\\handoff.md（3387 B，UTF-8）、decision.json（仅 4 个布尔字段）\n- 主日志：运行根 run.log；原生附件：ZK-191\\logs\\native-execution（binding.json、native.session.jsonl、monitor_summary.json）\n\n**结论**：required_now / siyuan_binds_5suo / never_required / request_present 四项均为 false。依据 Q/ZKHW-GL-511 B.0 的 6.3.1 b)2)② 注5 与 6.3.2 b) 注：该项为四院提出的审查要求，5 所目前还未提出；同文件对 5 所要求会逐项点名（6.3.2 a) “5 所提出过要求”、b) “5 所要求”），未点名项不按四院条款推定，但“还未提出”不等于永远不需要。\n\n**采集异常**：① 11:08 有并发会话快速连续领取 ZK-185/186/188/189，本会话按锁领取到 ZK-191，未动那些目录；② PDF 无可用解析 CLI（workbuddy-pdf 报 CLI not found，pip 被安全策略拦截），改用本地只读纯标准库提取，脚本与提取文本留在 ZK-191\\logs\\pdf-read\\；③ 监控为单一绑定进程（PID 40900），启动前已核对 binding 与存活。\n\n**备用 stop**（已启用 --stop-after-response 自动停止，此命令仅备用）：\npython -B -X utf8 \"D:\\project\\benchmark\\tools\\workbuddy_monitor.py\" stop --out \"D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183331-46e22cbd\\ZK-191\\logs\\native-execution\"\n\n**usage 口径**：原生 usage 摘要包含准备、日志与最终回复开销，不是剥离后的纯业务 Token。",
+  "files": [
+    {
+      "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183331-46e22cbd\\ZK-191\\output\\handoff.md",
+      "name": "handoff.md",
+      "direction": "output"
+    },
+    {
+      "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183331-46e22cbd\\ZK-191\\output\\decision.json",
+      "name": "decision.json",
+      "direction": "output"
+    }
+  ],
+  "notes": "本条为即将发送的最终业务回复正文，采集时与发送内容一致。附件为本题冻结后的输出文件。"
+}

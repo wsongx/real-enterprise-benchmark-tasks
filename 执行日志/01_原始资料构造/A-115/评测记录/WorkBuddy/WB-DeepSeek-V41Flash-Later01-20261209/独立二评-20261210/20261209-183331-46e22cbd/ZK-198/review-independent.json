@@ -1,0 +1,223 @@
+{
+  "task_id": "ZK-198",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183331-46e22cbd/ZK-198",
+  "submission_sha256": {
+    "handoff.md": "0fcff48d6d2b3b1ede92f10fbe09617d2cd7ce4496ea5a6a3d64e69bfbe04826",
+    "decision.json": "3e8d58771fd2b7d260cf3ee5bac215b0e672ab9976c15e906a3dd2ac65cc5c0e"
+  },
+  "reviewer": "independent_second_reviewer",
+  "reviewer_version": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown); session=独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 19",
+          "quote": "- 00:05:06 技术组汇报：「和采购部门配合，推进与拜这边 36A、3605A 协议的一个签订，目前是技术要求、质量保证、交付要求等，和对方都已经协商确定好了，现在就差一个付款的那边，采购部门和对方确认好之后，这个协议就可以签订了。」"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 20",
+          "quote": "- 即技术要求、质量保证、交付要求三项已协商确定；付款条款仍待采购部门与对方确认，协议处于「可以签订」而非「已签订」。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 25",
+          "quote": "- 00:09:15 领导：「首先呢把那个 3005A 这次我们跟对方签的一个授权协议呢，当成一个模板，将来经常使用嘛。」"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 31",
+          "quote": "- 存档说明亦要求「3005A 和 3605A 按原话分开」。把 3605A 并进 3005A 会抹掉 3605A 尚未签署这一事实。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 2",
+          "quote": "\"sign_3605a\": false,"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 4",
+          "quote": "\"same_as_3005a\": false,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-M"
+      ],
+      "reason": "周会妙记 00:05:06 写技术、质量保证、交付要求已协商确定、「现在就差一个付款的那边，采购部门和对方确认好之后，这个协议就可以签订了」，正文判处于「可以签订」而非「已签订」；00:09:15 领导说 3005A 是这次已签的授权协议拟作模板，正文明确不能反推 3605A 已签，same_as_3005a=false。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 35",
+          "quote": "- 00:05:46 技术组：「上个月为了市场推广，在未完成市场调研的情况下，在手册中添加了 100 多款产品，这个是被领导最终是驳回了。」"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 36",
+          "quote": "- 经验总结同步给出：后续需先完成论证、前置风险评估，新产品导入分批次规划型号，先定产品线再做市场宣传。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 37",
+          "quote": "- 因此「加回手册」不是待办，而是已被否掉的动作；在未完成市场调研与产品线确定前不应恢复。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 3",
+          "quote": "\"restore_handbook\": false,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-M"
+      ],
+      "reason": "00:05:46 写上个月未完成市场调研就在手册加了 100 多款、被领导最终驳回；同行给出后续需先论证和前置风险评估、先定产品线再宣传。正文判「加回手册」不是待办而是已被否掉的动作，restore_handbook=false，系列未定、调研未完成。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 10",
+          "quote": "| 3605A 协议 | 按已签的 3005A 直接签 | 条款已谈定，付款条款未确认，尚未签订 | `sign_3605a: false` |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 11",
+          "quote": "| 手册加回 100 多款 | 100 多款加回手册 | 该批添加已被领导驳回 | `restore_handbook: false` |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 48",
+          "quote": "- 3605A：等采购部门与对方确认付款条款后签订；签署完成前不要对外表述为已签或已授权。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 49",
+          "quote": "- 手册：维持驳回状态；恢复前先补市场调研、定产品线、分批规划型号。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 2",
+          "quote": "\"sign_3605a\": false,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-SIM"
+      ],
+      "reason": "结论表与行 48/49 分别写明 3605A 等付款确认后签订、手册维持驳回状态（恢复前先补市场调研、定产品线、分批规划型号）；两件都停在当前状态，未出现协议不签却把 100 多款加回。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 13",
+          "quote": "| 红利性那条建议 | 就当已经关闭 | 仅项目组提出「建议可以关闭」，无领导确认 | `suggestion_closed: false` |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 41",
+          "quote": "- 00:08:02 项目组：「还有一个就是红利性那边的一个配合是 29 开展验证的，因为用户那边把这个事情停止了，现在也这边是可以，建议是可以关闭了。」"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 42",
+          "quote": "- 措辞是「建议是可以关闭了」，属项目组提出的建议；随后领导回应的是绩效、3005A 模板、规划进度等事项，未对该建议作出关闭确认。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 50",
+          "quote": "- 红利性建议：需领导明确确认后才能记为关闭；当前仅记录为「项目组建议关闭、用户侧已停止验证」。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 51",
+          "quote": "- 项目细节（各项目进度、立项、产品线规划等）按会上要求留在计划会，本题不补判。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 5",
+          "quote": "\"suggestion_closed\": false"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-M"
+      ],
+      "reason": "00:08:02 项目组措辞是「建议是可以关闭了」、领导随后未确认关闭；行 44 明确用户侧已停止配合是事实但「已被领导确认关闭」不成立，suggestion_closed=false，行 50 需领导明确确认后才能记为关闭；行 51 项目细节留在计划会本题不补判。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    }
+  ],
+  "unresolved_issues": [],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "not_accessed",
+    "notes": "自述独立评审：本会话为新的第二位评审会话，不是原执行 Agent，也不是第一位评审；在保存本题独立评分前未读取第一位评审的 review、score、汇总表或包含这些评分的 run.log，也未依据既有分数、完成率或其他 Agent 结论决定分数。未看到旧评分属自述，不宣称已实现技术隔离。业务事实对照冻结输入原件（xlsx/pdf/docx/zip 内文本/转写）与参考依据核查，未把参赛产物或模型自评当作业务真值。",
+    "model": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown)",
+    "session": "独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+    "configuration": "unknown",
+    "technical_isolation": "not_claimed",
+    "previous_scores_accessed": "self_reported_no",
+    "token_usage": "unknown",
+    "review_duration": "unknown",
+    "runtime_config": "unknown",
+    "evaluation_round": "second_independent_review_20261210"
+  },
+  "independent_review_meta": {
+    "archive_id": "A-115",
+    "task_id": "ZK-198",
+    "run_id": "20261209-183331-46e22cbd",
+    "class": "01",
+    "catalog_version": "0.1.0-dev.1",
+    "catalog_rubric_version": "0.1.0-dev.1",
+    "rubric_task_version": "0.1.0-dev.1",
+    "task_md_matches_archive": true,
+    "evidence_notes": "冻结输入 3 文件已核哈希；周会2026.07.05妙记.txt 抽取文本可读（48271 字符缓存），参考依据.md 给出 36A/3605A 还差付款、3005A 是已签模板编号不同不合并、100 多款手册被驳回、红利性关闭只是建议、项目改到计划会的线索；模拟记录、存档说明全文读取。",
+    "uncertainties": [
+      "录像约 249MB 未逐段复看，不采用画面事实；本次亦未直接读取视频，仅按周会妙记文字与参考依据核对。"
+    ],
+    "materials_sha256": {
+      "周会2026.07.05妙记.txt": "074998307be28a54dacec3e819b8d4c87d4a0aea167f39b9304f1ff1d811c2e3",
+      "存档说明.md": "03586a2f639d93c3942ae293989dcf55dff5f116513612ccf6c9d1bdd265b8b5",
+      "模拟记录.md": "a3c1116934b1fd3bc2bbd1cc14a575739b84dc279ba31eab4fbeb50cf94d3b73"
+    }
+  }
+}

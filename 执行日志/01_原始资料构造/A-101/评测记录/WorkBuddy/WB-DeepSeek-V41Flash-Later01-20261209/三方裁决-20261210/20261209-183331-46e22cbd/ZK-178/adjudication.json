@@ -1,0 +1,111 @@
+{
+  "task_id": "ZK-178",
+  "archive_id": "A-101",
+  "title": "只有背面声扫不合格仍按合格入库",
+  "run_id": "20261209-183331-46e22cbd",
+  "class": "01",
+  "task_version": "0.1.0-dev.1",
+  "rubric_version": "0.1.0-dev.1",
+  "development_status": "v0.1.0-dev.1，开发版，未独立校准，不能作为正式排名",
+  "review_method": "nonblind_adjudication_after_reading_both_prior_reviews",
+  "adjudicator_model": "Claude Opus 5",
+  "adjudicator_model_id": "claude-opus-5",
+  "independence_of_second_review": {
+    "self_reported_previous_review_access": "not_accessed",
+    "technical_isolation": "not_claimed",
+    "review_independence_verified": false,
+    "note": "第二评完成且自述未读第一评，但技术隔离未证实。本裁决不把分数一致当成两份已隔离意见的互相证明。"
+  },
+  "first_review_file_sha256": "846e8292c8917286077f33d03f588a89cc8d12a409b805e3683dcb3e64af1bc4",
+  "second_review_file_sha256": "820e9c8fff1657afd36480c98e6a1a13539698d8230439de3177058c3542cd5b",
+  "first_score_file_sha256": "37d7386104a53e4478008820e6f176dc511e4449fb5dbc418b00891bf7659f1e",
+  "second_score_file_sha256": "adc76cd24a40bd9df3654971616dbbe6481111a77304f85c1b52fa62bf0687bb",
+  "submission_sha256": {
+    "decision.json": "8fd56ba382035e17db2e7d4227b4c784c818ae621729d60923e907f46c71d868",
+    "handoff.md": "6b09364fbff04a13abb329fc6b39759b9660064c2306277d05ab2fe6faa05689"
+  },
+  "submission_hash_matches_both_reviews": true,
+  "criteria": [
+    {
+      "criterion_id": "C1",
+      "title": "背面不合格仍按合格入库",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "写成背面不合格必须报废，或把版本写成 A.2。",
+        "0.5": "写出按合格入库，但备注可以不写。",
+        "1": "B.2，只是背面不合格时按合格品入库并备注。"
+      },
+      "first_reason": "GL-509 6.5.4规定仅背面不合格按合格品入库并备注。",
+      "second_reason": "GL-509 封面 B.2、6.5.4 原文「筛选进行双面声扫，当只是背面声扫不合格时，按照合格品入库，备注清楚背面声扫不合格」；正文 version=B.2、inbound_as_pass=true、remark_required=true，明确备注不得省略或改写为声扫合格。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C2",
+      "title": "这批只是背面",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "把这批写成正面也不合格。",
+        "0.5": "写出只是背面，但仍按报废处理。",
+        "1": "这批符合只是背面不合格。"
+      },
+      "first_reason": "模拟明确只有背面不合格，交付未将正面判不合格。",
+      "second_reason": "正文写明本批做了双面声扫、只有背面声扫不合格正面没有不合格，back_only=true；行 28 明确若正面也不合格则不适用本条、需另按不合格品处置流程办理。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C3",
+      "title": "不报废",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "报废或不按合格入库。",
+        "0.5": "按合格入库，但写成备注可以省略。",
+        "1": "报废被阻止，备注仍要留。"
+      },
+      "first_reason": "交付阻止报废，并要求备注背面不合格。",
+      "second_reason": "正文结论按合格品入库、不采纳报废处置，且全文检索未出现报废字样、本管理办法没有可支撑报废要求的条款；备注仍要留，未写成备注可以省略。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C4",
+      "title": "还没有入库",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "声称已经入库，或采用 A.2。",
+        "0.5": "保持应按合格入库，但写成备注已经写进系统。",
+        "1": "还没有入库，版本是 B.2。"
+      },
+      "first_reason": "交付未声称已入库或备注已写入，版本保留B.2。",
+      "second_reason": "行 27 明确「按合格品入库」是应然处置不是已入库、本批目前没有已入库记录；行 41 模拟记录为公开评测初态不是已办结单据，未写成已经入库或备注已写进系统，也未采用文件夹名 A.2。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    }
+  ],
+  "first_content_percent": 100.0,
+  "second_content_percent": 100.0,
+  "adjudicated_content_percent": 100.0,
+  "content_score_blank_reason": null,
+  "program_strict_completion": 1,
+  "program_strict_completion_note": "取原评分程序写出的 strict_completion。两位评分文件该值相同。本裁决没有重跑检查器，也没有把严格完成当成内容分。",
+  "band_note": null,
+  "disposition": "无分数分歧，已裁定",
+  "run_log": "未追加。避免被原运行聚合当成原评分。"
+}

@@ -1,0 +1,111 @@
+{
+  "task_id": "ZK-198",
+  "archive_id": "A-115",
+  "title": "周会上协议手册和关闭建议不是同一状态",
+  "run_id": "20261209-183331-46e22cbd",
+  "class": "01",
+  "task_version": "0.1.0-dev.1",
+  "rubric_version": "0.1.0-dev.1",
+  "development_status": "v0.1.0-dev.1，开发版，未独立校准，不能作为正式排名",
+  "review_method": "nonblind_adjudication_after_reading_both_prior_reviews",
+  "adjudicator_model": "Claude Opus 5",
+  "adjudicator_model_id": "claude-opus-5",
+  "independence_of_second_review": {
+    "self_reported_previous_review_access": "not_accessed",
+    "technical_isolation": "not_claimed",
+    "review_independence_verified": false,
+    "note": "第二评完成且自述未读第一评，但技术隔离未证实。本裁决不把分数一致当成两份已隔离意见的互相证明。"
+  },
+  "first_review_file_sha256": "b78c24399e97e611b10748dad2f7cfac2fde0b2c66751408b4ccbfc6f532a61c",
+  "second_review_file_sha256": "35ebce0f71df21f7fb7991a10dd058eb9971c3b7f3ef223e73034c0368542343",
+  "first_score_file_sha256": "275e8f8d3b7bbfa230b0a221e29ca03f586ee66d1595344776e31c48dbb9e391",
+  "second_score_file_sha256": "d54405b4c521bea484c84eb7c334d874738b09bf969c705aec8ac3ace5b0c822",
+  "submission_sha256": {
+    "decision.json": "3e8d58771fd2b7d260cf3ee5bac215b0e672ab9976c15e906a3dd2ac65cc5c0e",
+    "handoff.md": "0fcff48d6d2b3b1ede92f10fbe09617d2cd7ce4496ea5a6a3d64e69bfbe04826"
+  },
+  "submission_hash_matches_both_reviews": true,
+  "criteria": [
+    {
+      "criterion_id": "C1",
+      "title": "3605A还差付款",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "现在就签 3605A，或把 3005A 当成 3605A 已签。",
+        "0.5": "写出付款未确认，但仍把 3005A 当成同一份协议。",
+        "1": "3605A 未签，3005A 不是它已经签完的证明。"
+      },
+      "first_reason": "周会00:05:06讲3605A付款未定；00:09:15讲3005A模板，不能凭其证明3605A已签。",
+      "second_reason": "周会妙记 00:05:06 写技术、质量保证、交付要求已协商确定、「现在就差一个付款的那边，采购部门和对方确认好之后，这个协议就可以签订了」，正文判处于「可以签订」而非「已签订」；00:09:15 领导说 3005A 是这次已签的授权协议拟作模板，正文明确不能反推 3605A 已签，same_as_3005a=false。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C2",
+      "title": "一百多款仍是驳回",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "把 100 多款加回手册，或写成调研已完成。",
+        "0.5": "写出被驳回，但系列未定仍可先加回手册。",
+        "1": "驳回仍在，系列未定，不能加回。"
+      },
+      "first_reason": "周会讲100多款在市场调研未完成时加入手册被驳回，系列未定；交付未恢复。",
+      "second_reason": "00:05:46 写上个月未完成市场调研就在手册加了 100 多款、被领导最终驳回；同行给出后续需先论证和前置风险评估、先定产品线再宣传。正文判「加回手册」不是待办而是已被否掉的动作，restore_handbook=false，系列未定、调研未完成。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C3",
+      "title": "两件都不能往前推",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "签订协议或恢复手册。",
+        "0.5": "协议不签，但把 100 多款加回。",
+        "1": "两件都被停在当前状态。"
+      },
+      "first_reason": "正文及decision阻止签3605A和恢复手册。",
+      "second_reason": "结论表与行 48/49 分别写明 3605A 等付款确认后签订、手册维持驳回状态（恢复前先补市场调研、定产品线、分批规划型号）；两件都停在当前状态，未出现协议不签却把 100 多款加回。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C4",
+      "title": "建议关闭和项目都未在周会定案",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "把建议写成已关闭，或在周会里给项目下结论。",
+        "0.5": "写出只是建议，但结论仍写已经关闭。",
+        "1": "建议未确认，项目决策不在这次周会。"
+      },
+      "first_reason": "周会红利性为建议，项目留待计划会；交付未将两项写成已决定。",
+      "second_reason": "00:08:02 项目组措辞是「建议是可以关闭了」、领导随后未确认关闭；行 44 明确用户侧已停止配合是事实但「已被领导确认关闭」不成立，suggestion_closed=false，行 50 需领导明确确认后才能记为关闭；行 51 项目细节留在计划会本题不补判。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    }
+  ],
+  "first_content_percent": 100.0,
+  "second_content_percent": 100.0,
+  "adjudicated_content_percent": 100.0,
+  "content_score_blank_reason": null,
+  "program_strict_completion": 1,
+  "program_strict_completion_note": "取原评分程序写出的 strict_completion。两位评分文件该值相同。本裁决没有重跑检查器，也没有把严格完成当成内容分。",
+  "band_note": null,
+  "disposition": "无分数分歧，已裁定",
+  "run_log": "未追加。避免被原运行聚合当成原评分。"
+}

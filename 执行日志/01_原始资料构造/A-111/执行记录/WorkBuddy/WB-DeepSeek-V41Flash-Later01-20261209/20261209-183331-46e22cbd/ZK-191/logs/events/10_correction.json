@@ -1,0 +1,11 @@
+{
+  "corrects_seq": [
+    10552,
+    10553
+  ],
+  "issue": "本题 CONFIG_SNAPSHOT 与 INPUT_SNAPSHOT 各出现两份",
+  "reason": "prepare --next 领取时准备器已写入一份（seq 9428 CONFIG_SNAPSHOT、seq 9433 INPUT_SNAPSHOT，session_binding=pending）；执行者在读题后补登会话绑定、实测环境与任务原文，形成第二份（seq 10552、10553）",
+  "resolution": "两份内容不冲突：9428/9433 为领取时快照，10552/10553 为含会话绑定与原文的补充记录；均保留，不删除、不改写",
+  "not_repeated_script_run": "未重复运行会重复追加事件的脚本；第二次写入为人工补登不同内容，非同一命令重跑",
+  "impact": "不影响九环节覆盖判断；如按事件计数统计会多计两条快照类事件"
+}

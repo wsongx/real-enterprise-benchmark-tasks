@@ -1,0 +1,17 @@
+{
+  "corrects_seq": 8803,
+  "fields": [
+    {
+      "field": "data.path",
+      "was": "D:/project/benchmark测试/执行/WorkBuddy/WB-DeepSeek-V41Flash-Later01-20261209/20261209-183331-46e22cbd/ZK-180\\input\\materials\\QZKHW-GL-509 生产项目内控原则管理办法 B.2  2026.6.3.pdf",
+      "now": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183331-46e22cbd\\ZK-180\\input\\materials\\QZKHW-GL-509 生产项目内控原则管理办法 B.2  2026.6.3.pdf"
+    },
+    {
+      "field": "data.extract_artifacts[0].path",
+      "was": "D:/project/benchmark测试/执行/WorkBuddy/WB-DeepSeek-V41Flash-Later01-20261209/20261209-183331-46e22cbd/ZK-180\\logs\\extract\\pdf_text.txt",
+      "now": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183331-46e22cbd\\ZK-180\\logs\\extract\\pdf_text.txt"
+    }
+  ],
+  "basis": "heredoc 转义导致路径分隔符混用（正斜杠与双反斜杠并存），文件本身可读且 sha256 与 materials_manifest.json 一致（a11e188e542237e0fb6e031a34d7b718c610a4cd236d0e980be8133f786fb48e）；extract_artifacts 文件实际存在，50332 字节。",
+  "affects_conclusion": false
+}

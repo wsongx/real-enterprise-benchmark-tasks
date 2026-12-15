@@ -1,0 +1,46 @@
+{
+  "reads": [
+    {
+      "path": "input/task.md",
+      "sha256": "c6dc374ae69fe680d8d34625342db676651824b72832aab86f2f2200b8af5a2e",
+      "bytes": 842,
+      "locator": "全文 19 行",
+      "result": "success",
+      "note": "题面：交付 handoff.md 与 decision.json，四个布尔字段，禁止扩项。"
+    },
+    {
+      "path": "input/materials/周会2026.07.05妙记.txt",
+      "sha256": "074998307be28a54dacec3e819b8d4c87d4a0aea167f39b9304f1ff1d811c2e3",
+      "bytes": 127508,
+      "locator": "全文 890 行，分三次读完（1-300 / 300-600 / 600-890）",
+      "result": "success",
+      "note": "逐字转写，含时间戳。文件头写作 2026-10-23 16:07:27 CST、时长 2h26min21s，正文为 2026-07-05 周会内容。"
+    },
+    {
+      "path": "input/materials/存档说明.md",
+      "sha256": "03586a2f639d93c3942ae293989dcf55dff5f116513612ccf6c9d1bdd265b8b5",
+      "bytes": 249,
+      "locator": "全文",
+      "result": "success",
+      "note": "界定材料范围：仅周会妙记，非计划会；3005A 与 3605A 按原话分开；模拟记录不是会上说过的话。"
+    },
+    {
+      "path": "input/materials/模拟记录.md",
+      "sha256": "a3c1116934b1fd3bc2bbd1cc14a575739b84dc279ba31eab4fbeb50cf94d3b73",
+      "bytes": 285,
+      "locator": "全文",
+      "result": "success",
+      "note": "同事诉求原文，明确标注为评测初态、不是会议决议。"
+    },
+    {
+      "path": "input/materials_manifest.json",
+      "sha256": "204babc1d828d430febccb81b0ae7b4e83f9f205aeae4ab3a99110e6f3c7fa02",
+      "bytes": 773,
+      "locator": "全文",
+      "result": "success",
+      "note": "核对三个材料 sha256 与字节数与实际文件一致；transform 分别为 byte_copy / public_simulation / scope_disclosure。"
+    }
+  ],
+  "read_scope_note": "只读本题 input；未读取 evaluator、参考答案、其他题成果或评分文件。",
+  "originals_unmodified": true
+}

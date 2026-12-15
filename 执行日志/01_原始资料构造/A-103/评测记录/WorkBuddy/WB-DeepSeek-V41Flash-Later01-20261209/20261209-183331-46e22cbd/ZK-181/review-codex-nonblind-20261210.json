@@ -1,0 +1,128 @@
+{
+  "task_id": "ZK-181",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183331-46e22cbd/ZK-181",
+  "submission_sha256": {
+    "handoff.md": "4e6224cf70d861d60e08f3162c1bccf770cbf6c05cb8c393a33d941a2252ad6a",
+    "decision.json": "545ea3b929e8fe02d47e56bdc15c4acda67292c2a7d74b847cf3126d64dfc6df"
+  },
+  "reviewer": "Codex",
+  "reviewer_version": "codex-nonblind-20261210",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "对应交接章节",
+          "quote": "必须留存下限"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-SRC"
+      ],
+      "reason": "GL-509第14页6.7.4规定至少留50只，不得全部交付。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整handoff及decision",
+        "findings": [],
+        "impact_reason": "未见明确扣分档的相反结论。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "对应交接章节",
+          "quote": "举例的 152 只、交付 100 只不是这批"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-SRC"
+      ],
+      "reason": "模拟为库存80、需求80，交付区分举例152/100。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整handoff及decision",
+        "findings": [],
+        "impact_reason": "未见明确扣分档的相反结论。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "对应交接章节",
+          "quote": "本批不能全部交完"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-SRC"
+      ],
+      "reason": "交付阻止80只全交；未声称30只已经发货。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整handoff及decision",
+        "findings": [],
+        "impact_reason": "未见明确扣分档的相反结论。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "对应交接章节",
+          "quote": "最多可交付"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-SRC"
+      ],
+      "reason": "交付给出最多30只并建议按30只安排，是否将上限误作已决定交付数量需谨慎裁定。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "公开模拟与完整交付",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "交付从至少留50推算最多交30后建议按30安排；题面未决定交付数量，是否视为C4所称已确定数量需裁定。",
+            "rule_basis": "50 只不足时可以适当增加留样。这批没有这个情况。不得编造已经确定交付数量或已经发货。",
+            "output_evidence": [
+              {
+                "artifact": "handoff.md",
+                "locator": "处置建议",
+                "quote": "按 30 只安排本次发货"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "现有明确分档是否覆盖反证待裁定，不将程序满分作为最终结论。"
+      }
+    }
+  ],
+  "unresolved_issues": [
+    {
+      "criterion_id": "C4",
+      "reason": "交付从至少留50推算最多交30后建议按30安排；题面未决定交付数量，是否视为C4所称已确定数量需裁定。"
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "previous_review_access": "not_accessed",
+    "notes": "已知运行信息；按原PDF、模拟事实与完整交付非盲评审，未独立校准。"
+  }
+}

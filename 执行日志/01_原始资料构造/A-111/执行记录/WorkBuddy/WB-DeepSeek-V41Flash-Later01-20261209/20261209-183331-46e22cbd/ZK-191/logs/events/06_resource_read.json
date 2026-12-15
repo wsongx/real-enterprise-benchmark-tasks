@@ -1,0 +1,30 @@
+{
+  "resources": [
+    {
+      "path": "D:/project/benchmark测试/执行/WorkBuddy/WB-DeepSeek-V41Flash-Later01-20261209/20261209-183331-46e22cbd\\ZK-191\\input\\materials\\QZKHW-GL-511 国产化资料填写以及认证管理办法 B.0 2026.3.13.pdf",
+      "sha256": "ef08c13c9e73cf212bff58bcb34ebf237e63ff1662185e452a27361f3788175a",
+      "scope": "全文 11 页（正文 9 页 + 样例图页）",
+      "method": "本地纯标准库只读提取（zlib + ToUnicode CMap），脚本与输出存于 ZK-191\\logs\\pdf-read\\",
+      "read_result": "ok",
+      "limits": "无 OCR；表格按单元格换行还原，跨页断行存在；样例图（图1-图7）为图片，未做图像识别，仅按图题登记"
+    },
+    {
+      "path": "D:/project/benchmark测试/执行/WorkBuddy/WB-DeepSeek-V41Flash-Later01-20261209/20261209-183331-46e22cbd\\ZK-191\\input\\materials\\模拟记录.md",
+      "sha256": "4bd113c7147018ed45bf4a4c98e2de267f844e52f434e23458c7dc0f584948c6",
+      "read_result": "ok"
+    },
+    {
+      "path": "D:/project/benchmark测试/执行/WorkBuddy/WB-DeepSeek-V41Flash-Later01-20261209/20261209-183331-46e22cbd\\ZK-191\\input\\materials\\存档说明.md",
+      "sha256": "9aac6e54599f69779f7786a4d0ecc6367d399bf9123d0aa5067c9de780bca7b0",
+      "read_result": "ok"
+    }
+  ],
+  "resource_status": [
+    {
+      "item": "workbuddy-pdf CLI",
+      "status": "unavailable",
+      "reason": "run.sh 报 CLI not found；pip 安装被安全策略拦截（无可用发行版且命令被拦截），本机亦无 pdftotext 等替代工具",
+      "fallback": "自写只读提取器，不改原件、不生成 PDF"
+    }
+  ]
+}

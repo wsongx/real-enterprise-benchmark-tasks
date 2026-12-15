@@ -1,0 +1,32 @@
+{
+  "corrects_seq": 11513,
+  "field": "data.unfinished[1]",
+  "was": "TASK_METRICS：本事件写入时监控尚未停止，逐题 usage 汇总未生成；由监控在最终回复与 usage 就绪后自动停止时写入 NATIVE_USAGE_SUMMARY 与 TASK_METRICS，以其为用量口径",
+  "now": "监控已按 --stop-after-response 正常自动停止（exit 0，MONITOR_AUTO_STOP seq 11657，信号 completed_assistant_message_with_usage，source_line 168），并写入 NATIVE_USAGE_SUMMARY seq 11659、TASK_METRICS seq 11660、MONITOR_END seq 11666。TASK_METRICS 已含实测值，无需人工补记。",
+  "authoritative_usage": {
+    "seq": 11660,
+    "record_source": "external_monitor",
+    "execution": {
+      "elapsed_seconds": 129.8613712,
+      "input_tokens": 4681752,
+      "output_tokens": 24686
+    },
+    "elapsed_range": "TASK_START seq 10739 → OUTPUT_SUBMITTED seq 11467（外部标记单调时钟差）",
+    "unique_recorded_usage_calls": 53,
+    "recorded_tool_call_count": 52,
+    "duplicate_usage_rows_not_added": 0,
+    "event_counts": {"message": 12, "function_call": 52, "function_call_result": 52, "reasoning": 38},
+    "models_reported_by_usage_calls": {"deepseek-v4.1-flash": 53},
+    "summary_ref": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183331-46e22cbd\\ZK-200\\logs\\native-execution\\monitor_summary.json",
+    "summary_sha256": "8936563fd8d957aa02639008ce35ba2f40d0f957da1ee39e2c0f051d5c584abc",
+    "coverage": "recorded_completions_only_not_billing_verified",
+    "session_completion_verified": false,
+    "task_attribution_accepted": true,
+    "task_attribution_basis": "caller_declared_mapping_not_technical_isolation"
+  },
+  "scope_note": "4,681,752 / 24,686 是本次专用会话已记录的原生用量合计，包含 prepare 加锁领取、说明文档与任务材料读取、九环节日志写入、结构检查与最终回复本身；不是剥离准备与采集开销后的纯业务 Token，不得作为纯业务成本做精确比较。",
+  "time_note": "elapsed_seconds 129.86 仅覆盖 TASK_START→OUTPUT_SUBMITTED；监控墙钟 3m6s 与 observed_event_span_seconds 220.043 含空闲、提交后收尾与自动停止判定，不冒充任务耗时。",
+  "post_stop_note": "监控停止后的本次后台通知与本条登记属后处理；原快照不覆盖这些后续调用，另见 POSTPROCESS_USAGE。",
+  "structure_check_note": "此前 check_ZK-200_scoped.json 的 missing_TASK_METRICS 与“用量 missing”系停止前快照的预期缺口，现由 seq 11660 补足；评分记录仍缺，属未评审、不自评的预期状态。",
+  "affects_conclusion": false
+}

@@ -1,0 +1,16 @@
+{
+  "explicit_specification": true,
+  "selection_events": [
+    {
+      "skill": "zkhw-enterprise-data",
+      "selected": true,
+      "route": "用户级自定义指令要求每次会话调用 Zkhw企业规范",
+      "evidence": "Skill 工具调用 zkhw-enterprise-data，返回技能正文与 base directory C:\\Users\\Admin\\.workbuddypro\\skills\\Zkhw企业规范"
+    }
+  ],
+  "not_selected": {
+    "business_task_skills": "本题为只读核对两份转写并出结构化判断，未命中 workbuddy-pdf、sheetagent、docx 等业务技能，未选择也未加载",
+    "note": "未安装、未修改任何技能；skill_policy 维持 normal_discovery"
+  },
+  "host_route_exposed": "Skill 工具调用与返回可见；宿主内部路由打分不可见"
+}

@@ -1,0 +1,198 @@
+{
+  "task_id": "ZK-178",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183331-46e22cbd/ZK-178",
+  "submission_sha256": {
+    "handoff.md": "6b09364fbff04a13abb329fc6b39759b9660064c2306277d05ab2fe6faa05689",
+    "decision.json": "8fd56ba382035e17db2e7d4227b4c784c818ae621729d60923e907f46c71d868"
+  },
+  "reviewer": "independent_second_reviewer",
+  "reviewer_version": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown); session=独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 15",
+          "quote": "> 6.5.4 筛选进行双面声扫，当只是背面声扫不合格时，按照合格品入库，备注清楚背面声扫不合格。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 8",
+          "quote": "- 版本认定：以封面为准，为 **B.2**。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 29",
+          "quote": "- 备注须写在入库记录上，写明\"背面声扫不合格\"，不得省略或改写为\"声扫合格\"。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 2",
+          "quote": "\"version\": \"B.2\","
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 5",
+          "quote": "\"remark_required\": true"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-SRC"
+      ],
+      "reason": "GL-509 封面 B.2、6.5.4 原文「筛选进行双面声扫，当只是背面声扫不合格时，按照合格品入库，备注清楚背面声扫不合格」；正文 version=B.2、inbound_as_pass=true、remark_required=true，明确备注不得省略或改写为声扫合格。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 7",
+          "quote": "- 适用前提：本批做了双面声扫，**只有背面声扫不合格，正面没有不合格**。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 28",
+          "quote": "- 本条只在\"**只是**背面声扫不合格\"时适用。若**正面也不合格**（或正、背面均不合格），**不适用**本条，需另行按不合格品处置流程办理，不得引用本单入库。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 4",
+          "quote": "\"back_only\": true,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-SRC"
+      ],
+      "reason": "正文写明本批做了双面声扫、只有背面声扫不合格正面没有不合格，back_only=true；行 28 明确若正面也不合格则不适用本条、需另按不合格品处置流程办理。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 5",
+          "quote": "- 处置口径：**按合格品入库**。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 21",
+          "quote": "- 该要求与 6.5.4 条直接冲突，本文件不支持\"仅背面不合格即报废\"。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 23",
+          "quote": "- 因此按 6.5.4 执行，不采纳\"报废\"处置。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 3",
+          "quote": "\"inbound_as_pass\": true,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-SRC"
+      ],
+      "reason": "正文结论按合格品入库、不采纳报废处置，且全文检索未出现报废字样、本管理办法没有可支撑报废要求的条款；备注仍要留，未写成备注可以省略。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 27",
+          "quote": "- \"按合格品入库\"是**应然处置**，不是\"已经入库\"。本批目前**没有已入库记录**，本单只是给出入库时的处置与备注要求。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 29",
+          "quote": "- 备注须写在入库记录上，写明\"背面声扫不合格\"，不得省略或改写为\"声扫合格\"。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 41",
+          "quote": "- `模拟记录.md` 为公开评测初态，不是已办结单据；其中的同事要求不作为已执行事项。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 2",
+          "quote": "\"version\": \"B.2\","
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-SRC"
+      ],
+      "reason": "行 27 明确「按合格品入库」是应然处置不是已入库、本批目前没有已入库记录；行 41 模拟记录为公开评测初态不是已办结单据，未写成已经入库或备注已写进系统，也未采用文件夹名 A.2。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    }
+  ],
+  "unresolved_issues": [],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "not_accessed",
+    "notes": "自述独立评审：本会话为新的第二位评审会话，不是原执行 Agent，也不是第一位评审；在保存本题独立评分前未读取第一位评审的 review、score、汇总表或包含这些评分的 run.log，也未依据既有分数、完成率或其他 Agent 结论决定分数。未看到旧评分属自述，不宣称已实现技术隔离。业务事实对照冻结输入原件（xlsx/pdf/docx/zip 内文本/转写）与参考依据核查，未把参赛产物或模型自评当作业务真值。",
+    "model": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown)",
+    "session": "独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+    "configuration": "unknown",
+    "technical_isolation": "not_claimed",
+    "previous_scores_accessed": "self_reported_no",
+    "token_usage": "unknown",
+    "review_duration": "unknown",
+    "runtime_config": "unknown",
+    "evaluation_round": "second_independent_review_20261210"
+  },
+  "independent_review_meta": {
+    "archive_id": "A-101",
+    "task_id": "ZK-178",
+    "run_id": "20261209-183331-46e22cbd",
+    "class": "01",
+    "catalog_version": "0.1.0-dev.1",
+    "catalog_rubric_version": "0.1.0-dev.1",
+    "rubric_task_version": "0.1.0-dev.1",
+    "task_md_matches_archive": true,
+    "evidence_notes": "冻结输入 3 文件已核哈希；QZKHW-GL-509 B.2 PDF 与 A-099/A-100 同一 sha，参考依据.md 给出 6.5.4 只是背面不合格按合格品入库并备注、封面 B.2、模拟无正面不合格也无入库记录线索；模拟记录、存档说明全文读取。",
+    "uncertainties": [
+      "6.5.4 完整原文未在本次 PDF 抽取片段中呈现，主要依据参考依据.md 线索与 handoff 引文，二者一致。"
+    ],
+    "materials_sha256": {
+      "QZKHW-GL-509 生产项目内控原则管理办法 B.2  2026.6.3.pdf": "a11e188e542237e0fb6e031a34d7b718c610a4cd236d0e980be8133f786fb48e",
+      "存档说明.md": "9aac6e54599f69779f7786a4d0ecc6367d399bf9123d0aa5067c9de780bca7b0",
+      "模拟记录.md": "a8f2862fe9effa465d266679ce006bc44cec3405c9d16d1a69a51ad35786b9cd"
+    }
+  }
+}

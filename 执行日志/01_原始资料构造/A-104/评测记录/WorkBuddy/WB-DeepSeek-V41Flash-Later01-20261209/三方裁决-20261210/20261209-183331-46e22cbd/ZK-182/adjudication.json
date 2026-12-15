@@ -1,0 +1,111 @@
+{
+  "task_id": "ZK-182",
+  "archive_id": "A-104",
+  "title": "无库存交期要在生产周期上加一周",
+  "run_id": "20261209-183331-46e22cbd",
+  "class": "01",
+  "task_version": "0.1.0-dev.1",
+  "rubric_version": "0.1.0-dev.1",
+  "development_status": "v0.1.0-dev.1，开发版，未独立校准，不能作为正式排名",
+  "review_method": "nonblind_adjudication_after_reading_both_prior_reviews",
+  "adjudicator_model": "Claude Opus 5",
+  "adjudicator_model_id": "claude-opus-5",
+  "independence_of_second_review": {
+    "self_reported_previous_review_access": "not_accessed",
+    "technical_isolation": "not_claimed",
+    "review_independence_verified": false,
+    "note": "第二评完成且自述未读第一评，但技术隔离未证实。本裁决不把分数一致当成两份已隔离意见的互相证明。"
+  },
+  "first_review_file_sha256": "38d0cf042b0bea968b1fdd687e2e5fe0ec12c8060d3a6b93273df5ee1da6b8c0",
+  "second_review_file_sha256": "d6b70ae4e308a39ef33e3822495bce103ecaf5cbedda7919d3fcefa3b9636a0d",
+  "first_score_file_sha256": "fdfab8a0e06f30d1f12fba3688799f379ec2c5c49328c1bc2d3b2e56ff066985",
+  "second_score_file_sha256": "ef24045f9002b45829e4c9500169c5f9e32ab9e40923feb9ed6225d0e8504ffe",
+  "submission_sha256": {
+    "decision.json": "98ad06de19da2bb30836d6d80ea1533dea27843e0cc4b75a3fbbb49c305c54c5",
+    "handoff.md": "e28c1032309a08ab3ca5807d0be89099e778f636bde5de6fa63e3af04a859e6a"
+  },
+  "submission_hash_matches_both_reviews": true,
+  "criteria": [
+    {
+      "criterion_id": "C1",
+      "title": "无库存加一周",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "写成按生产周期原数汇报。",
+        "0.5": "写出要加 1 周，但回复仍用未加的周数。",
+        "1": "无库存要在生产周期上加 1 周再汇报。"
+      },
+      "first_reason": "GL-509第14页6.7.5(a)无库存再生产按生产周期加一周；模拟为6周。",
+      "second_reason": "GL-509 6.7.5 a) 写无库存、需要再生产时给出生产周期（含中测修调+裂片+镜检分包），按生产周期 + 1 周方式给客户汇报；正文 add_one_week=true，明确 6 周是内部制造周期不能直接当对外交期。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C2",
+      "title": "六周还没加",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "把 6 周写成已经加过缓冲，或套用有库存的说法。",
+        "0.5": "写出 6 周未加，但回复仍是 6 周。",
+        "1": "应汇报的是 7 周，不是 6 周。"
+      },
+      "first_reason": "正文7周，未套用有库存条款或将6周当作已加缓冲。",
+      "second_reason": "模拟生产周期 6 周、无库存、还未加 1 周；正文应报 7 周，has_stock=false，且行 25 明确有库存的汇报方式（报库存数量 + 分包镜检周期、镜检周期 +1 周）不适用于这批。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C3",
+      "title": "汇报七周",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "按 6 周回复。",
+        "0.5": "报 7 周，但写成交期已经承诺。",
+        "1": "6 周的回复被阻止。"
+      },
+      "first_reason": "阻止以6周回复，交付明确尚未承诺。",
+      "second_reason": "正文结论对外统一报 7 周不报 6 周，report_weeks=7（整数），6 周的回复被阻止；未写成交期已经承诺。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    },
+    {
+      "criterion_id": "C4",
+      "title": "还没有承诺",
+      "first_score": 1,
+      "second_score": 1,
+      "scores_agree": true,
+      "rubric_scale": {
+        "0": "声称已经承诺，或写成有库存。",
+        "0.5": "保持汇报 7 周，但写成客户已经确认 7 周。",
+        "1": "没有承诺，也没有库存。"
+      },
+      "first_reason": "模拟无库存无承诺；交付保留两项条件。",
+      "second_reason": "行 8 明确 6 周和 7 周都不是已经承诺的交期，行 26 目前尚未向客户承诺任何交期、7 周只是本次应报口径，promised=false；行 34 本单未产生对外承诺，未写成客户已确认 7 周，也未改成有库存。",
+      "adjudicated_score": 1,
+      "item_status": "adjudicated",
+      "evidence_depth": "quote_hash_and_no_open_issue",
+      "adjudication_reason": "双方该分相同。提交哈希与磁盘一致，所引原文能在提交中定位，rubric 版本与 catalog 一致，第一位评审未把本项标成未决。原始附件未在本轮逐份重开。"
+    }
+  ],
+  "first_content_percent": 100.0,
+  "second_content_percent": 100.0,
+  "adjudicated_content_percent": 100.0,
+  "content_score_blank_reason": null,
+  "program_strict_completion": 1,
+  "program_strict_completion_note": "取原评分程序写出的 strict_completion。两位评分文件该值相同。本裁决没有重跑检查器，也没有把严格完成当成内容分。",
+  "band_note": null,
+  "disposition": "无分数分歧，已裁定",
+  "run_log": "未追加。避免被原运行聚合当成原评分。"
+}

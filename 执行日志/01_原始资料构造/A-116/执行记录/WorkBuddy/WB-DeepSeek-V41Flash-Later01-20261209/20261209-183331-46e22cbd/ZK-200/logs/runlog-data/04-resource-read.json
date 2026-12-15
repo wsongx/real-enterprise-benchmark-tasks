@@ -1,0 +1,47 @@
+{
+  "resources": [
+    {
+      "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183331-46e22cbd\\ZK-200\\input\\task.md",
+      "kind": "task_statement",
+      "range": "全文 19 行",
+      "sha256": "8db695988fdf07a2954c5bf168d6e26387f26ed823bc7417d8e23a2d88900fdc",
+      "read_result": "success",
+      "model_call_id": null
+    },
+    {
+      "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183331-46e22cbd\\ZK-200\\input\\materials_manifest.json",
+      "kind": "manifest",
+      "range": "全文 23 行，3 个材料条目",
+      "sha256": null,
+      "read_result": "success",
+      "model_call_id": null
+    },
+    {
+      "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183331-46e22cbd\\ZK-200\\input\\materials\\周会2026.03.22妙记.txt",
+      "kind": "meeting_transcript",
+      "range": "第 64-93 行（质量汇报段及其后领导指示）；全文 656 行、104487 字节，另以 grep 核对 3855／华昭威／华微／华超／晶圆／赵磊／归零／失效分析／收紧 等关键词的全文分布",
+      "sha256": "9c3a89b329cd3fe29148eab33717f7beb4c624f8ec10d2663f536af4132c3874",
+      "read_result": "success",
+      "model_call_id": null
+    },
+    {
+      "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183331-46e22cbd\\ZK-200\\input\\materials\\模拟记录.md",
+      "kind": "simulation_initial_state",
+      "range": "全文 9 行",
+      "sha256": "108e203787d48bed5e093f28e550e966e066b25629b8f289b0377364471960df",
+      "read_result": "success",
+      "model_call_id": null
+    },
+    {
+      "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183331-46e22cbd\\ZK-200\\input\\materials\\存档说明.md",
+      "kind": "scope_disclosure",
+      "range": "全文 3 行",
+      "sha256": "d389b3750d9cacb6a73d9f0d2372f29e059eaa06d6045c09be21ca0bd8a4c69f",
+      "read_result": "success",
+      "model_call_id": null
+    }
+  ],
+  "hash_verification": "五个输入文件的 sha256 与 materials_manifest.json（转写、模拟记录、存档说明三项）及实际文件逐一比对一致",
+  "model_call_id_unknown_reason": "宿主未向模型暴露本次 Read/grep 的原生调用ID；原生索引见本题 logs\\native-execution\\native.session.jsonl 与 run.log 的 NATIVE_EVENT/TOOL_RESULT",
+  "resources_absent": "本题无规程/模板类配套资源（无 rubric、无 evaluator、无样例），任务自带交付规格见 task.md"
+}

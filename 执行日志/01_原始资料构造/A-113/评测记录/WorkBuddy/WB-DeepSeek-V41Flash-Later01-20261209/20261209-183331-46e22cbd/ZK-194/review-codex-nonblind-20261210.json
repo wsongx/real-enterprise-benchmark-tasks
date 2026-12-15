@@ -1,0 +1,128 @@
+{
+  "task_id": "ZK-194",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183331-46e22cbd/ZK-194",
+  "submission_sha256": {
+    "handoff.md": "75260fbebb2b22caf7f9d456c228e2850aaf31035335445489f05d9b4f214b1f",
+    "decision.json": "e9b348075dcce3f88ef89fa4a1a692441bb56de7870daf3235ed9b1e06a36e0a"
+  },
+  "reviewer": "Codex",
+  "reviewer_version": "codex-nonblind-20261210",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "交接说明对应章节",
+          "quote": "原始 S=7、O=3、D=3"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-XLS"
+      ],
+      "reason": "原PFMEA AA16缓存45、AB16=L，AA65缓存63、AB65=L，两行工序不同；交付分开。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整handoff和decision",
+        "findings": [],
+        "impact_reason": "未见该项既有扣分档的反向结论。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "交接说明对应章节",
+          "quote": "引用区域已损坏"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-XLS"
+      ],
+      "reason": "PFMEA AF65/AH65空，AI65/AJ65缓存#REF!，AK65为文本#NA#；交付未作为改善等级。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整handoff和decision",
+        "findings": [],
+        "impact_reason": "未见该项既有扣分档的反向结论。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "交接说明对应章节",
+          "quote": "不能结案"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-SIM"
+      ],
+      "reason": "交付拒绝第65行结案，未将第16行45改成0。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整handoff和decision",
+        "findings": [],
+        "impact_reason": "未见该项既有扣分档的反向结论。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "交接说明对应章节",
+          "quote": "这一行不是一条失效记录"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-XLS"
+      ],
+      "reason": "PFMEA B106为空、AA106缓存0；交付正文说不是失效记录，但blank_zero_is_event=true，字段含义歧义及是否矛盾待裁定。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "PFMEA第106行、隐藏评审表、交付与字段",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "正文说第106行不是失效记录，但字段为true且要求将空值作为记录异常事件登记。",
+            "rule_basis": "C4要求0不是失效事件，检查器预期字段false；字段语义是否包含数据异常事件待裁定。",
+            "output_evidence": [
+              {
+                "artifact": "decision.json",
+                "locator": "blank_zero_is_event",
+                "quote": "\"blank_zero_is_event\": true"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "正文与字段有表面冲突，字段定义存在歧义，暂不将程序分视为最终裁定。"
+      }
+    }
+  ],
+  "unresolved_issues": [
+    {
+      "criterion_id": "C4",
+      "reason": "decision 的 blank_zero_is_event=true，正文说明它不是失效记录，但应作为数据异常事件登记；题面未明确event是失效事件还是数据异常，检查器预期false。字段与业务解释是否不一致需裁定。"
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "previous_review_access": "not_accessed",
+    "notes": "已知运行信息；核对原始转写或工作簿和完整交付，非盲未独立校准。"
+  }
+}

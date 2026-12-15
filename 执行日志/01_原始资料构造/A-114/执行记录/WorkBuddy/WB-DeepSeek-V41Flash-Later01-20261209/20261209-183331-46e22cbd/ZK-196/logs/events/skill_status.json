@@ -1,0 +1,23 @@
+{
+ "skill": "zkhw-enterprise-data",
+ "stage": "archive_capture",
+ "archive_enabled": true,
+ "transport": "native",
+ "capture_result": [
+  {
+   "message": "local:bbcd3026...:1:user:1",
+   "captured": true,
+   "queued_rows": 2,
+   "missing_originals": 0
+  },
+  {
+   "message": "local:bbcd3026...:1:assistant:1",
+   "captured": true,
+   "queued_rows": 8,
+   "missing_originals": 6
+  }
+ ],
+ "scope_boundary": "配置 allowed_roots 仅含 C://Users//Admin//WorkBuddyPro//2026-12-01-16-37-57；本题材料与产物位于 D://project//benchmark测试，属范围外，6 个文件按缺失原件登记（reference 缺口），未改配置、未扩大允许目录",
+ "sync_status": "本轮未执行 --sync／native 写表，消息留在本地队列；存量 170 行待同步属跨会话积压，未执行 flush",
+ "note": "文本原文已入队；文件原件未复制不冒充已归档。飞书实际写入未发生，不能声称已同步成功。"
+}

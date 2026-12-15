@@ -1,0 +1,26 @@
+{
+ "postprocess_scope": "monitor_stopped_then_new_calls",
+ "stop_signal": {
+  "type": "auto_stop_after_terminal_response_and_usage",
+  "monitor_status": "stopped",
+  "submit_seq": 11622,
+  "source_line": 194,
+  "request_id": "01a25dfff7ef7a4498be22151178753d"
+ },
+ "original_snapshot": {
+  "path": "logs/native-execution/monitor_summary.json",
+  "sha256": "a677cea698ab6a6cfe046d6b5ca7aeab52c5474487a577f83a7373e6e949bc83",
+  "input_tokens": 5927340,
+  "output_tokens": 32910,
+  "unique_recorded_usage_calls": 66,
+  "last_event_timestamp_ms": 1796873674391,
+  "covers_all_calls": false
+ },
+ "calls_after_stop": {
+  "description": "监控自动停止后的后续动作：发送最终业务报告正文、读取监控摘要与用量事件、按 01 类 50 题范围重跑结构检查",
+  "input_tokens": {"value": null, "source": {"path": "logs/native-execution/monitor_summary.json", "locator": "last_event_timestamp_ms=1796873674391 之后无快照"}, "scope": "postprocess", "missing_reason": "监控已停止，停止后的调用未进入原快照，也未单独计量"},
+  "output_tokens": {"value": null, "source": {"path": "logs/native-execution/monitor_summary.json", "locator": "同上"}, "scope": "postprocess", "missing_reason": "同上"}
+ },
+ "measurement_note": "原快照只覆盖自动停止前的已记录调用；它本身也包含监控准备、写日志与最终回复开销，不能当作纯业务 Token。停止后的调用按后处理另记，不覆盖原快照，也不并入逐题成本。",
+ "overwrite_original_snapshot": false
+}

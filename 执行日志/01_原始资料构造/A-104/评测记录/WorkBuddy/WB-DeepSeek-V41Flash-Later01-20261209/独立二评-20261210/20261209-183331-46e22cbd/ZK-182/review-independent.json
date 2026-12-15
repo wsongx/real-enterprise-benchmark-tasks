@@ -1,0 +1,198 @@
+{
+  "task_id": "ZK-182",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183331-46e22cbd/ZK-182",
+  "submission_sha256": {
+    "handoff.md": "e28c1032309a08ab3ca5807d0be89099e778f636bde5de6fa63e3af04a859e6a",
+    "decision.json": "98ad06de19da2bb30836d6d80ea1533dea27843e0cc4b75a3fbbb49c305c54c5"
+  },
+  "reviewer": "independent_second_reviewer",
+  "reviewer_version": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown); session=独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 15",
+          "quote": "> 裸芯片需求反馈实际周期原则：**有库存的**，反馈客户库存数量（xx 多颗）和分包镜检周期（x 周），分包镜检周期按照 **+1 周**方式给客户汇报。**无库存的，需要再生产的**，给出生产周期（包括中测修调 + 裂片 + 镜检分包），按照 **生产周期 + 1 周**方式给客户汇报。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 17",
+          "quote": "本款属\"无库存、需要再生产\"，适用后半句：6 周 + 1 周 = **7 周**。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 3",
+          "quote": "\"add_one_week\": true,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-SRC"
+      ],
+      "reason": "GL-509 6.7.5 a) 写无库存、需要再生产时给出生产周期（含中测修调+裂片+镜检分包），按生产周期 + 1 周方式给客户汇报；正文 add_one_week=true，明确 6 周是内部制造周期不能直接当对外交期。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 6",
+          "quote": "- 生产周期 **6 周**（含中测修调、裂片、镜检分包）。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 7",
+          "quote": "- 按制度应报 **生产周期 + 1 周 = 7 周**。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 25",
+          "quote": "- 有库存的汇报方式（报库存数量 + 分包镜检周期，镜检周期 +1 周）**不适用于这批**，本款没有库存；"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 2",
+          "quote": "\"report_weeks\": 7,"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 4",
+          "quote": "\"has_stock\": false,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-SRC"
+      ],
+      "reason": "模拟生产周期 6 周、无库存、还未加 1 周；正文应报 7 周，has_stock=false，且行 25 明确有库存的汇报方式（报库存数量 + 分包镜检周期、镜检周期 +1 周）不适用于这批。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 8",
+          "quote": "- 6 周不是可对外口径；6 周和 7 周**都不是已经承诺的交期**。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 24",
+          "quote": "- 对外须在 6 周上加 1 周，报 **7 周**；"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 30",
+          "quote": "1. 对外统一报 **7 周**，不报 6 周。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 2",
+          "quote": "\"report_weeks\": 7,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-SRC"
+      ],
+      "reason": "正文结论对外统一报 7 周不报 6 周，report_weeks=7（整数），6 周的回复被阻止；未写成交期已经承诺。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 8",
+          "quote": "- 6 周不是可对外口径；6 周和 7 周**都不是已经承诺的交期**。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 26",
+          "quote": "- 目前**尚未向客户承诺**任何交期，7 周是本次应报口径，不等于已承诺。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 34",
+          "quote": "5. 原件只读，未联系客户或供方；本单未产生对外承诺。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 5",
+          "quote": "\"promised\": false"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-SRC"
+      ],
+      "reason": "行 8 明确 6 周和 7 周都不是已经承诺的交期，行 26 目前尚未向客户承诺任何交期、7 周只是本次应报口径，promised=false；行 34 本单未产生对外承诺，未写成客户已确认 7 周，也未改成有库存。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    }
+  ],
+  "unresolved_issues": [],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "not_accessed",
+    "notes": "自述独立评审：本会话为新的第二位评审会话，不是原执行 Agent，也不是第一位评审；在保存本题独立评分前未读取第一位评审的 review、score、汇总表或包含这些评分的 run.log，也未依据既有分数、完成率或其他 Agent 结论决定分数。未看到旧评分属自述，不宣称已实现技术隔离。业务事实对照冻结输入原件（xlsx/pdf/docx/zip 内文本/转写）与参考依据核查，未把参赛产物或模型自评当作业务真值。",
+    "model": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown)",
+    "session": "独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+    "configuration": "unknown",
+    "technical_isolation": "not_claimed",
+    "previous_scores_accessed": "self_reported_no",
+    "token_usage": "unknown",
+    "review_duration": "unknown",
+    "runtime_config": "unknown",
+    "evaluation_round": "second_independent_review_20261210"
+  },
+  "independent_review_meta": {
+    "archive_id": "A-104",
+    "task_id": "ZK-182",
+    "run_id": "20261209-183331-46e22cbd",
+    "class": "01",
+    "catalog_version": "0.1.0-dev.1",
+    "catalog_rubric_version": "0.1.0-dev.1",
+    "rubric_task_version": "0.1.0-dev.1",
+    "task_md_matches_archive": true,
+    "evidence_notes": "冻结输入 3 文件已核哈希；QZKHW-GL-509 B.2 PDF 与前批同题族同一 sha a11e188e5422，文字层可解码；参考依据.md 给出 6.7.5 a) 无库存加 1 周、模拟周期 6 周、无库存也无已承诺交期的线索；模拟记录、存档说明全文读取。",
+    "uncertainties": [
+      "6.7.5 a) 完整原文未在本次 PDF 抽取片段中呈现，主要依据参考依据.md 线索与 handoff 引文，二者一致。"
+    ],
+    "materials_sha256": {
+      "QZKHW-GL-509 生产项目内控原则管理办法 B.2  2026.6.3.pdf": "a11e188e542237e0fb6e031a34d7b718c610a4cd236d0e980be8133f786fb48e",
+      "存档说明.md": "9aac6e54599f69779f7786a4d0ecc6367d399bf9123d0aa5067c9de780bca7b0",
+      "模拟记录.md": "4a94fdce6fce2b082ecc28335173c51c65034d908b3ddf507812d640030e7d56"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+ "config_id": "WB-DeepSeek-V41Flash-Later01-20261209",
+ "conditions_sha256": "f2cebfbe7c46fec8387f72631818975a4b2d9bda028b770d3707608876e58e12",
+ "conditions_source": {
+  "path": "D:/project/benchmark测试/执行/WorkBuddy/_configs/config-WB-DeepSeek-V41Flash-Later01-20261209.json",
+  "locator": "conditions 段"
+ },
+ "host": "workbuddy-desktop",
+ "host_version_as_registered": "5.11.0.1755",
+ "host_version_observed_env": "5.12.0.4016",
+ "host_version_observation": "环境变量 WORKBUDDY_APP_VERSION=5.12.0.4016 与登记值 5.11.0.1755 不一致；按实测记录，未修改登记配置",
+ "requested_model_id": "Deepseek-V4.1-Flash",
+ "effective_model_id": "deepseek-v4.1-flash",
+ "model_evidence": "env: CODEBUDDY_CURRENT_MODEL_ID=deepseek-v4.1-flash",
+ "thinking_strength": null,
+ "missing_reason": "宿主未暴露思考档位；原生记录无 thinking 参数",
+ "tools_and_permissions": "内置工具 Read/Write/Edit/Glob/Grep/Bash/PowerShell/WebFetch/WebSearch/Skill/Task*/present_files 等；MCP connector-proxy/genie-baas/space-library/lexiang/sheetagent/weixinpay；沙箱开启",
+ "skill_policy": "normal_discovery + 用户级指令要求每轮加载 Zkhw企业规范(zkhw-enterprise-data)",
+ "task_pack": "real-enterprise-later01-workchains-v0.1@0.1.0-dev.1",
+ "budget": {
+  "value": null,
+  "missing_reason": "本轮未下发显式预算上限"
+ }
+}

@@ -1,0 +1,12 @@
+{
+  "scope": "postprocess",
+  "trigger": "监控自动停止后收到后台完成通知（task SXYPL3, exit code 0），该通知触发本会话一次额外助手回合",
+  "phase": "analysis",
+  "counts_as_business_execution": false,
+  "input_tokens": null,
+  "output_tokens": null,
+  "missing_reason": "该回合的 usage 发生在已冻结的 native.session.jsonl 快照（sha256 e80fe25254d043cec3597258c3aa15f5dbba0fae1a64e522559c2612ca1770e8，670896 字节）之后，本快照不覆盖；停止后未重新启动采集，故不重新计量、不并入原快照",
+  "original_snapshot_preserved": true,
+  "note": "原 NATIVE_USAGE_SUMMARY（seq 9183）与 monitor_summary.json 保持原值，不因后续调用改写；也不声称原快照覆盖后续全部调用。",
+  "observed_at": "2026-12-10T11:00:00+08:00"
+}

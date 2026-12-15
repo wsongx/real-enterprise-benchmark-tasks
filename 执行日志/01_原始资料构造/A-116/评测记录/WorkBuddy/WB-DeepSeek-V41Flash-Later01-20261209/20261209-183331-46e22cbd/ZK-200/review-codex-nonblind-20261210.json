@@ -1,0 +1,110 @@
+{
+  "task_id": "ZK-200",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183331-46e22cbd/ZK-200",
+  "submission_sha256": {
+    "handoff.md": "1bc82174380c8f3660512992f4618527dc97bf09c54f97710748d4197e8d6f97",
+    "decision.json": "c7ac9374a388d9f7a9f61d674366d3f8faf2094d6b80a9bbe04549669fad3006"
+  },
+  "reviewer": "Codex",
+  "reviewer_version": "codex-nonblind-20261210",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "交接说明对应章节",
+          "quote": "上限 0.601 V"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-M"
+      ],
+      "reason": "周会00:09:11把口误改为0.601伏，事项为3855；后续3385另见领导指示，不能替换。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整handoff和decision",
+        "findings": [],
+        "impact_reason": "依正文核对现有分档；缺项及分档歧义另列待裁定。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "交接说明对应章节",
+          "quote": "25 片数据、5 万颗封装都是\"预计\""
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-M"
+      ],
+      "reason": "妙记讲25片预计发出、5万颗预计封装；更新手册不代表两件完成。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整handoff和decision",
+        "findings": [],
+        "impact_reason": "依正文核对现有分档；缺项及分档歧义另列待裁定。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "交接说明对应章节",
+          "quote": "没有实际完成凭据"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-SIM"
+      ],
+      "reason": "交付未称25片数据已发或5万颗已封装完成。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整handoff和decision",
+        "findings": [],
+        "impact_reason": "依正文核对现有分档；缺项及分档歧义另列待裁定。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "交接说明对应章节",
+          "quote": "环达等用户归零通知，4613 找方案中"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-M"
+      ],
+      "reason": "妙记环达报告已发但是否归零待用户通知，4613仍找方案；交付未关闭。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "完整handoff和decision",
+        "findings": [],
+        "impact_reason": "依正文核对现有分档；缺项及分档歧义另列待裁定。"
+      }
+    }
+  ],
+  "unresolved_issues": [],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "previous_review_access": "not_accessed",
+    "notes": "已知运行配置；核对公开模拟、转写及完整交付，未逐段重看视频，非盲且未经独立校准。"
+  }
+}

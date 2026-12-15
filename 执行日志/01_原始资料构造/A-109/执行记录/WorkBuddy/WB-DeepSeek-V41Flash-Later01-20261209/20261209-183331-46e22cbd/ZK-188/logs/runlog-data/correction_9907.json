@@ -1,0 +1,7 @@
+{
+  "corrects_seq": 9907,
+  "reason": "同一转义问题：SKILL_LOAD 的 entry_path 显示为 C://Users//Admin//.workbuddypro//skills//Zkhw企业规范//SKILL.md。技能实际加载成功，仅路径分隔符显示错误。",
+  "corrected_value": "entry_path=C:/Users/Admin/.workbuddypro/skills/Zkhw企业规范/SKILL.md",
+  "basis": "Skill 工具返回的 base directory 为 C:\\Users\\Admin\\.workbuddypro\\skills\\Zkhw企业规范；同一路径的不同分隔符写法",
+  "unknown_kept": "entry_hash 仍为 null，未补算，不猜测"
+}

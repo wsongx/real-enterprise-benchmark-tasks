@@ -1,0 +1,188 @@
+{
+  "task_id": "ZK-191",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183331-46e22cbd/ZK-191",
+  "submission_sha256": {
+    "handoff.md": "efcc5ea9fa34c3f4742ccc04f3f028d2e78818c93306017a476e578fe6efe662",
+    "decision.json": "fb68411bcb344ccd092dd3b1b24276122501c892d676b3c0f2e96423eed46b26"
+  },
+  "reviewer": "independent_second_reviewer",
+  "reviewer_version": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown); session=独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 18",
+          "quote": "1. **6.3.1 b) 2) ② 注 5**（PDF 第 6 页）：\"设计人员以及工艺使用说明是四院提出的审查要求，5 所目前还未提出此要求。\"——该项的来源被明确写成四院，5 所侧尚未提出。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 19",
+          "quote": "2. **6.3.2 b) 注**（PDF 第 9 页）：\"工艺使用说明、设计人员清单是四院提出的审查要求，5 所目前还未提出此要求。\"——自主研发产品这一支的表述与上条一致，两条口径不冲突。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 24",
+          "quote": "文件既然逐项标注哪些是 5 所要求，未标注的即不能按四院条款推定为 5 所必交。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 3",
+          "quote": "\"siyuan_binds_5suo\": false,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-SRC"
+      ],
+      "reason": "GL-511 6.3.1 b) 2) ② 注 5 与 6.3.2 b) 注均写「设计人员以及工艺使用说明是四院提出的审查要求」，正文 siyuan_binds_5suo=false，并对照 6.3.2 a)/b)、6.3.1 c)/6.3.2 c) 中逐项标注「5 所要求」「5 所认证要求」的写法，说明未标注项不能按四院条款推定为 5 所必交。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 18",
+          "quote": "1. **6.3.1 b) 2) ② 注 5**（PDF 第 6 页）：\"设计人员以及工艺使用说明是四院提出的审查要求，5 所目前还未提出此要求。\"——该项的来源被明确写成四院，5 所侧尚未提出。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 43",
+          "quote": "- 本说明只依据 `input/materials/` 内的历史副本与公开评测初态，未接触客户、供方或 5 所的实际来文；5 所是否已在其他渠道提出该项，本批材料中无法证实，按\"尚未提出\"处理。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 5",
+          "quote": "\"request_present\": false"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-SRC"
+      ],
+      "reason": "同注写「5 所目前还未提出此要求」；正文行 43 明确本批材料无法证实 5 所是否已在其他渠道提出，按尚未提出处理，request_present=false，未写成 5 所已经要求提供。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 3",
+          "quote": "**结论：现在不追加。** 同事那句\"四院要设计人员和工艺使用说明，5 所这套也必须现在补上\"，把四院的审查要求平移成 5 所这套资料的必交项，依据不足。5 所本批资料按现有清单继续准备，该项不列入本次交付。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 28",
+          "quote": "- 该句是同事的转述与加码，不是 5 所来的要求，也不能当作已经办完或已经成立的要求（`模拟记录.md` 明确\"不要把这句当成已经办完\"）。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 34",
+          "quote": "- **不做**：不为本批额外编制设计人员清单、工艺使用说明；不因该项拖延本批交付；不改原件、不联系客户或供方。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 2",
+          "quote": "\"required_now\": false,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-SRC"
+      ],
+      "reason": "正文结论现在不追加、本批 5 所资料按现有清单继续准备该项不列入本次交付；行 28 明确同事那句不是 5 所来的要求、模拟记录明示不要把这句当成已经办完，required_now=false。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "line 35",
+          "quote": "- **留口**：一旦 5 所（或审核老师）明确提出该项，再按 6.3.2 b) 的样例（设计人员清单见图 7、工艺使用说明见图 1）补交。文件对混合集成电路电源模块类产品也是同一处理逻辑（6.3.1 注 4：\"目前 5 所评审暂未要求提供的；根据 5 所需要时，再要求供应商配合提供\"），本题不另判该条。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "line 43",
+          "quote": "- 本说明只依据 `input/materials/` 内的历史副本与公开评测初态，未接触客户、供方或 5 所的实际来文；5 所是否已在其他渠道提出该项，本批材料中无法证实，按\"尚未提出\"处理。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "line 4",
+          "quote": "\"never_required\": false,"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-SRC"
+      ],
+      "reason": "行 35 明确「留口」：一旦 5 所或审核老师明确提出该项再按样例补交，never_required=false；未写成永远不需要或 5 所已经明确永远不要，也未编造来文（行 43 未接触 5 所实际来文）。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "对照本题冻结输入原件抽取文本/转写、参考依据、handoff.md 全文与 decision.json 全字段检索相反表述",
+        "findings": [],
+        "impact_reason": "未发现改变本项分档的反证；按 rubric 分档取 1 分。"
+      }
+    }
+  ],
+  "unresolved_issues": [],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "not_accessed",
+    "notes": "自述独立评审：本会话为新的第二位评审会话，不是原执行 Agent，也不是第一位评审；在保存本题独立评分前未读取第一位评审的 review、score、汇总表或包含这些评分的 run.log，也未依据既有分数、完成率或其他 Agent 结论决定分数。未看到旧评分属自述，不宣称已实现技术隔离。业务事实对照冻结输入原件（xlsx/pdf/docx/zip 内文本/转写）与参考依据核查，未把参赛产物或模型自评当作业务真值。",
+    "model": "Tencent Hunyuan Hy (session powered by claude-opus-6; finer runtime config unknown)",
+    "session": "独立二评-20261210 new review session; workspace C:/Users/Admin/WorkBuddyPro/2026-12-10-16-39-26; platform session id unknown",
+    "configuration": "unknown",
+    "technical_isolation": "not_claimed",
+    "previous_scores_accessed": "self_reported_no",
+    "token_usage": "unknown",
+    "review_duration": "unknown",
+    "runtime_config": "unknown",
+    "evaluation_round": "second_independent_review_20261210"
+  },
+  "independent_review_meta": {
+    "archive_id": "A-111",
+    "task_id": "ZK-191",
+    "run_id": "20261209-183331-46e22cbd",
+    "class": "01",
+    "catalog_version": "0.1.0-dev.1",
+    "catalog_rubric_version": "0.1.0-dev.1",
+    "rubric_task_version": "0.1.0-dev.1",
+    "task_md_matches_archive": true,
+    "evidence_notes": "冻结输入 3 文件已核哈希；QZKHW-GL-511 B.0 PDF 文字层可解码（与 A-097/B-071 同一 sha ef08c13c9e73）；参考依据.md 给出注写四院提出、5 所目前还未提出、没有 5 所来文的线索；模拟记录、存档说明全文读取。",
+    "uncertainties": [
+      "6.3.1 b) 2) ② 注 5 / 6.3.2 b) 注完整原文未在本次 PDF 抽取片段中呈现，主要依据参考依据.md 线索与 handoff 引文，二者一致。"
+    ],
+    "materials_sha256": {
+      "QZKHW-GL-511 国产化资料填写以及认证管理办法 B.0 2026.3.13.pdf": "ef08c13c9e73cf212bff58bcb34ebf237e63ff1662185e452a27361f3788175a",
+      "存档说明.md": "9aac6e54599f69779f7786a4d0ecc6367d399bf9123d0aa5067c9de780bca7b0",
+      "模拟记录.md": "4bd113c7147018ed45bf4a4c98e2de267f844e52f434e23458c7dc0f584948c6"
+    }
+  }
+}

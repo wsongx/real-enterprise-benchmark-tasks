@@ -1,0 +1,8 @@
+{
+ "tool": "workbuddy-pdf run.sh",
+ "command": "sh run.sh \"<本题input>/materials/QZKHW-QP-025 生产控制程序 A.0 2026.3.30.pdf\" content.md -f md -q",
+ "exit_code": 127,
+ "error": "CLI not found; looked for $WORKBUDDY_PDF, bin/windows-x86_64/workbuddy-pdf.exe, and workbuddy-pdf on PATH",
+ "recovery": "改用本机 Python 3.13.12 直接解析 PDF 文本流（zlib 解压 + ToUnicode CMap 映射），只读，未安装第三方包",
+ "retry_count": 1
+}

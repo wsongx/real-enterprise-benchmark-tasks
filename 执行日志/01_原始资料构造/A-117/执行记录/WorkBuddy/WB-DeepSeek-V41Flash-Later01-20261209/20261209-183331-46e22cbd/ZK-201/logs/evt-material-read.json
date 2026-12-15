@@ -1,0 +1,52 @@
+{
+  "reads": [
+    {
+      "path": "input/task.md",
+      "sha256": "2992ba4be7fa9b6655a4a35b02f2b3bc2d34619fae0227d592d654b83aa71762",
+      "tool": "Read",
+      "range": "全文 18 行",
+      "result": "ok",
+      "note": "TASK_START(seq 11918) 之后读取，边界顺序合规"
+    },
+    {
+      "path": "input/materials_manifest.json",
+      "sha256": "9f7e39c5f77a8b3393bf9c1b50c1ad88f0d36379cdf880a1f46f96ea74b3a4bc",
+      "tool": "Read",
+      "range": "全文",
+      "result": "ok",
+      "note": "3 个材料文件及哈希与 source_manifest.json 一致"
+    },
+    {
+      "path": "input/materials/模拟记录.md",
+      "sha256": "f2f13b5c208c3a4031f1dcb391f22a7a3ca9b88d84423b97618082099a594951",
+      "tool": "Read",
+      "range": "全文 12 行",
+      "result": "ok",
+      "note": "公开评测初态；明示不得当作领导已同意"
+    },
+    {
+      "path": "input/materials/存档说明.md",
+      "sha256": "d389b3750d9cacb6a73d9f0d2372f29e059eaa06d6045c09be21ca0bd8a4c69f",
+      "tool": "Read",
+      "range": "全文",
+      "result": "ok",
+      "note": "限定只用该份妙记、不采用录像画面"
+    },
+    {
+      "path": "input/materials/周会2026.07.05妙记.txt",
+      "sha256": "074998307be28a54dacec3e819b8d4c87d4a0aea167f39b9304f1ff1d811c2e3",
+      "tool": "Read + Grep(定位) + 定向片段打印",
+      "range": "全文 890 行 / 127508 字节；精读第 200-259、300-359 行（净化间段 204-343）；关键词命中行 208/211/214/217/220/223/244/319/337/340/343；旁证核对 736-740、820-836 确认其余阜新提及属其他议题",
+      "result": "ok",
+      "note": "转写为语音识别文本，同音错字（复兴/辅行/服刑/普医药=阜新；计划间=净化间）按上下文还原，原字保留"
+    }
+  ],
+  "out_of_scope_skipped": [
+    "materials 之外的任何目录",
+    "evaluator / rubric / 参考答案",
+    "其他题 input/output",
+    "录像文件（材料未提供，且存档说明不采用画面）"
+  ],
+  "read_failures": [],
+  "note": "本事件为批量补记：读取动作先发生，事件在本轮产物冻结前统一写入，logged_at 为写入时刻，event_at 因宿主未暴露读取事件时间而为 null"
+}

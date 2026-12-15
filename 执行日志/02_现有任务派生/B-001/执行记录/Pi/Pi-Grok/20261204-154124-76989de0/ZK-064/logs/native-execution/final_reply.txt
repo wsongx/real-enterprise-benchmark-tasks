@@ -1,0 +1,18 @@
+## Result
+
+**S-01 / R2**: acceptance done, revision pending → **join blocked**. 入库 is not treated as done.
+
+| Field | Value |
+|--------|--------|
+| `item` | S-01 |
+| `version` | R2 |
+| `acceptance` | done (A-01) |
+| `revision` | pending (D-01, no completion receipt) |
+| `join` | blocked |
+
+Evidence: `模拟记录.md` (A-01/D-01); join rule from `om_x100b7f34a8db84a0cf91f1738bfe545` — both acceptance and revision must finish before the next step.
+
+Deliverables:
+- `output/decision.json`
+- `output/answer.md`
+- `logs/run.log`

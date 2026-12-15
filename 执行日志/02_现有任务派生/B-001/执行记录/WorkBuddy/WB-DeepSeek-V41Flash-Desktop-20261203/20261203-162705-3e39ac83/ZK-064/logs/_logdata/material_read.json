@@ -1,0 +1,36 @@
+{
+  "note": "首次业务材料读取发生在 TASK_START(seq 70) 之后，边界有效",
+  "files": [
+    {
+      "path": "input/task.md",
+      "sha256": "6d7d07c0d008b0548578ab6f357d8d7342fc40d98193781a74e420e817b18295",
+      "read_result": "ok",
+      "read_tool": "Read"
+    },
+    {
+      "path": "input/materials_manifest.json",
+      "sha256": null,
+      "sha256_missing_reason": "清单本身未在 materials_manifest.json 中登记自身哈希，读取后未单独计算",
+      "read_result": "ok",
+      "read_tool": "Read"
+    },
+    {
+      "path": "input/materials/模拟记录.md",
+      "sha256": "572441f9f0e35d8e54da4e38d07b80d6964c7b0d19954bc76351c38cc71e39f1",
+      "sha256_matches_manifest": true,
+      "read_result": "ok",
+      "read_tool": "Read"
+    },
+    {
+      "path": "input/materials/ZK-024-messages.json",
+      "sha256": "efa153058d14fdbaca68fe244883d29d3f8f1d02c62993cccb4d75c0c0dbe85b",
+      "sha256_matches_manifest": true,
+      "read_result": "ok",
+      "read_tool": "Read",
+      "note": "第 47 行 body.content 在 Read 输出中被截断，同消息的 text 字段为完整纯文本，业务引用以 text 字段为准"
+    }
+  ],
+  "materials_count": 2,
+  "read_order": "task.md -> materials_manifest.json -> 模拟记录.md -> ZK-024-messages.json",
+  "first_material_read_after_start": true
+}

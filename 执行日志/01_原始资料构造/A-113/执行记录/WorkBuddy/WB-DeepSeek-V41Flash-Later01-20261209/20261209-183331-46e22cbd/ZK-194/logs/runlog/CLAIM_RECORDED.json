@@ -1,0 +1,42 @@
+{
+ "claims": [
+  {
+   "field": "row16_rpn",
+   "value": 45,
+   "evidence": {
+    "artifact": "9A101PFMEAB20220810.xlsx",
+    "locator": "PFMEA!AA16 公式 T16*W16*Z16，缓存 45；T16=9,W16=1,Z16=5"
+   }
+  },
+  {
+   "field": "row65_closed",
+   "value": false,
+   "evidence": {
+    "artifact": "9A101PFMEAB20220810.xlsx",
+    "locator": "PFMEA!AF65/AG65/AH65 全空；AK65 公式首层 IF(AH65>0,...,\"#NA#\") 直接返回 #NA#；AI65/AJ65 为 #REF!"
+   }
+  },
+  {
+   "field": "na_is_acceptable",
+   "value": false,
+   "evidence": {
+    "artifact": "9A101PFMEAB20220810.xlsx",
+    "locator": "全表 9711 数据行中 AF/AG/AH 三列全填的行数为 0；AK=#NA# 共 3010 处，与改善列空值重合"
+   }
+  },
+  {
+   "field": "blank_zero_is_event",
+   "value": true,
+   "evidence": {
+    "artifact": "9A101PFMEAB20220810.xlsx",
+    "locator": "PFMEA!AA106 为共享公式 si=10 子单元格（主 AA88，ref AA88:AA150，T*W*Z），整行无文本，结果 0；同类空白行 150 处"
+   }
+  }
+ ],
+ "separation": "原始 RPN(45/63) / 改善列空值 / 损坏引用 #REF! / 空白行公式 0 四类分别取证，不合并",
+ "not_used_as_evidence": [
+  "模拟记录.md 的同事口述",
+  "隐藏评审表（问题清单）",
+  "任何历史答案或评分"
+ ]
+}

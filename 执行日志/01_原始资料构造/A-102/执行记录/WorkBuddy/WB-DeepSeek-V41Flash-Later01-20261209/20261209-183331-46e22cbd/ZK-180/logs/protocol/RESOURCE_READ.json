@@ -1,0 +1,16 @@
+{
+  "resource_type": "业务规程/管理办法 PDF",
+  "path": "D:/project/benchmark测试/执行/WorkBuddy/WB-DeepSeek-V41Flash-Later01-20261209/20261209-183331-46e22cbd/ZK-180\\input\\materials\\QZKHW-GL-509 生产项目内控原则管理办法 B.2  2026.6.3.pdf",
+  "sha256": "a11e188e542237e0fb6e031a34d7b718c610a4cd236d0e980be8133f786fb48e",
+  "pages_total": 24,
+  "read_scope": "全文文本提取（24 页）；另按“声扫/跳过”关键词逐页定位命中行",
+  "read_result": "success",
+  "extract_artifacts": [
+    {
+      "path": "D:/project/benchmark测试/执行/WorkBuddy/WB-DeepSeek-V41Flash-Later01-20261209/20261209-183331-46e22cbd/ZK-180\\logs\\extract\\pdf_text.txt",
+      "note": "PyMuPDF get_text 逐页文本，50332 字节"
+    }
+  ],
+  "observed_at": "2026-12-10T10:57:30+08:00",
+  "limitations": "第 1 页为整页图片（0 个文本字符），其余页有可提取文本层；本机 workbuddy-pdf CLI 缺失，未做 OCR，未逐页图像核对。命中条款文字完整可读，结论不依赖第 1 页封面。"
+}

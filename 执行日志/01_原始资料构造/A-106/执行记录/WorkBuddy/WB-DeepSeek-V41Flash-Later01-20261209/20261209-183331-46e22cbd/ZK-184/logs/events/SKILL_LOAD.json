@@ -1,0 +1,22 @@
+{
+ "loads": [
+  {
+   "skill": "zkhw-enterprise-data",
+   "entry": "C:/Users/Admin/.workbuddypro/skills/Zkhw企业规范/SKILL.md",
+   "method": "Skill 工具加载",
+   "status": "success",
+   "body_entered_request": true,
+   "evidence": "工具返回技能正文；随后执行 scripts/archive.py status 读取启用状态"
+  },
+  {
+   "skill": "workbuddy-pdf",
+   "entry": "D:/workbuddy/workbuddypro/versions/5.12.0.4016/resources/app.asar.unpacked/resources/plugins/workbuddy-builtin/skills/workbuddy-pdf/SKILL.md",
+   "method": "Skill 工具加载",
+   "status": "success",
+   "body_entered_request": true,
+   "evidence": "工具返回技能正文（含 run.sh / run.ps1 调用约定）"
+  }
+ ],
+ "entry_hash": null,
+ "missing_reason": "未对技能入口文件单独计算哈希；加载成功以工具返回正文为准，未验证正文是否被宿主截断"
+}

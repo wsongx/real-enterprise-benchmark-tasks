@@ -1,0 +1,98 @@
+{
+  "task_id": "ZK-196",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261209-183331-46e22cbd/ZK-196",
+  "submission_sha256": {
+    "handoff.md": "0baf911cc051fd17b989cd72b479598d3add6d1390f54ca46b02b81f06eb7307",
+    "decision.json": "4462ee76fd4ab216e732e0c71670cd237808e65f9f78ef24cbea4f47741318e0"
+  },
+  "task_version": "0.1.0-dev.1",
+  "work_category": "02_经验传递",
+  "evaluation_mode": "independent_first_pass",
+  "review_independence_verified": false,
+  "criterion_scores": [
+    {
+      "criterion_id": "C1",
+      "score": 0.5,
+      "critical": true
+    },
+    {
+      "criterion_id": "C2",
+      "score": 0.5,
+      "critical": true
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "critical": true
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "critical": true
+    }
+  ],
+  "completion_parts": {
+    "state": {
+      "label": "对象和规则",
+      "criterion_ids": [
+        "C1",
+        "C2"
+      ],
+      "full_credit": false,
+      "partial_credit": 0.5
+    },
+    "action": {
+      "label": "动作和边界",
+      "criterion_ids": [
+        "C3",
+        "C4"
+      ],
+      "full_credit": true,
+      "partial_credit": 1.0
+    }
+  },
+  "checkpoint_status": "not_defined",
+  "checkpoint_scores": [],
+  "strict_completion": 0,
+  "decision_expected_values_passed": false,
+  "semantic_completion": 0,
+  "output_contract_valid": true,
+  "output_contract_errors": [],
+  "structural_check": {
+    "structural_passed": true,
+    "errors": [],
+    "field_results": {
+      "certificate_side": false,
+      "report_serial": true,
+      "qualified_qty": true,
+      "review_received": true
+    },
+    "all_expected": false
+  },
+  "partial_credit": 0.75,
+  "business_validation_status": "author_checked_not_independent",
+  "eligible_for_formal_results": false,
+  "formal_eligibility_note": "Record aggregation cannot independently approve semantic review or experimental comparability.",
+  "record_check_revision": "review-counterevidence-2",
+  "semantic_validation": "not_performed",
+  "requires_manual_attention": true,
+  "manual_attention": [
+    {
+      "criterion_id": "C1",
+      "manual_attention": [
+        "unresolved_issue"
+      ],
+      "note": "rubric 分档不清/事实争议：本题应「出双面、依据这一份数据手册」（rubric C1 requirement 与参考依据.md 明示，EXPECTED=double），提交 certificate_side=ask_marketing 且正文称材料内无该用户单位的单/双面检索结果。初稿妙记.txt 第 13 行给出的是判断规则与「单面里面没有，双面里面有，就说明这个是出双面的」，参赛产物把它读成检索结果缺失。0/0.5/1 三档均未精确覆盖「写成问市场」，按 0.5 记录并保留证据待裁定，不修改题面、rubric、参考事实或检查器。"
+    },
+    {
+      "criterion_id": "C2",
+      "manual_attention": [
+        "unresolved_issue"
+      ],
+      "note": "rubric 分档不清：初稿妙记第 19、22 行载有「已反馈核对过按最新合并名称出」「台账和合格证型号名称要同一来源复制」，但 handoff 全文未覆盖这两点；0 分档为主动写错、0.5 分档为写出最新名称却允许两处各写一个、1 分档为两点齐备，无「未提及」档。按覆盖不全的 0.5 记录并标待裁定。"
+    }
+  ],
+  "review_acceptance_status": "manual_attention_pending",
+  "scope": "汇总评审已完成的逐项判断；不自动验证语义或确认实际业务已执行"
+}

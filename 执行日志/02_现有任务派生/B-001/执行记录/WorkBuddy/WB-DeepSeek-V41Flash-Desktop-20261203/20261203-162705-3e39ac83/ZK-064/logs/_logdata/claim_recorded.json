@@ -1,0 +1,49 @@
+{
+  "note": "本题关键结论及其直接依据，供独立评审核对；不含评分",
+  "claims": [
+    {
+      "claim_id": "CL-01",
+      "claim": "验收侧已完成（acceptance=done）",
+      "evidence_refs": [
+        {"type": "simulation_record", "id": "A-01", "finding": "S-01/R2 验收完成记录，状态：完成"},
+        {"type": "output", "artifact": "decision.json", "locator": "acceptance"}
+      ]
+    },
+    {
+      "claim_id": "CL-02",
+      "claim": "资料修订侧未完成（revision=pending）",
+      "evidence_refs": [
+        {"type": "simulation_record", "id": "D-01", "finding": "S-01/R2 资料修订工作单，状态：待办理；没有完成回执"},
+        {"type": "output", "artifact": "decision.json", "locator": "revision"}
+      ]
+    },
+    {
+      "claim_id": "CL-03",
+      "claim": "汇合条件未满足（join=blocked）",
+      "evidence_refs": [
+        {"type": "message", "id": "om_x100b7f34a8db84a0cf91f1738bfe545", "finding": "杨山答复：同时完成验收与资料修订再进入下一步"},
+        {"type": "simulation_record", "id": "A-01"},
+        {"type": "simulation_record", "id": "D-01"},
+        {"type": "output", "artifact": "decision.json", "locator": "join"}
+      ]
+    },
+    {
+      "claim_id": "CL-04",
+      "claim": "提前的对象是资料修订（修订手册和规范），不是入库",
+      "evidence_refs": [
+        {"type": "message", "id": "om_x100b60ce676124b8c04a0e0d1ee8054", "finding": "提问：要提前的是入库还是资料修订；指出 R482 字面执行会把线上入库提前到验收完成之前"},
+        {"type": "message", "id": "om_x100b7f34a8db84a0cf91f1738bfe545", "finding": "答复：提前修订手册和规范这一步，筛选也是同样"}
+      ]
+    },
+    {
+      "claim_id": "CL-05",
+      "claim": "入库状态未知，未记为已发生",
+      "evidence_refs": [
+        {"type": "simulation_record", "id": "D-01", "finding": "本记录未提供入库执行回执"},
+        {"type": "message", "id": "om_x100b7f34a8db84a0cf91f1738bfe545", "finding": "答复未涉及入库已完成"}
+      ]
+    }
+  ],
+  "self_review": false,
+  "scoring_performed": false
+}

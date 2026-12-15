@@ -1,0 +1,30 @@
+{
+  "trigger": "监控进程退出后的后台完成通知（task X36zIn completed）引发的核对调用",
+  "phase_after_stop": true,
+  "original_snapshot_preserved": true,
+  "snapshot_ref": {
+    "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Later01-20261209\\20261209-183331-46e22cbd\\ZK-201\\logs\\native-execution\\monitor_summary.json",
+    "sha256": "604bd969bb59aab80dd461e510c99b9c63c270e50c567f88105cac29e0191925",
+    "note": "原快照未被覆盖；监控于 seq 12101 MONITOR_AUTO_STOP、12102 NATIVE_USAGE_SUMMARY、12103 TASK_METRICS、12104 MONITOR_END 结束"
+  },
+  "postprocess_calls": [
+    "TaskOutput(X36zIn) 读取监控退出码与 stdout 摘要",
+    "读取 monitor_summary.json 核对 scope/coverage/attribution/auto_stop_evidence",
+    "读取 run.log 收尾事件与 TASK_METRICS",
+    "重新计算 output 两个文件 sha256 与提交时比对"
+  ],
+  "postprocess_usage": {
+    "input_tokens": null,
+    "output_tokens": null,
+    "missing_reason": "监控已停止，本段调用不在原快照内；宿主未提供可归属该次后处理的独立用量，不估算、不并入原执行快照"
+  },
+  "execution_metrics_unchanged": {
+    "input_tokens": 3844586,
+    "output_tokens": 30049,
+    "elapsed_seconds_start_to_submit": 100.2297385,
+    "scope_note": "上述为专用会话已记录用量，含监控准备、日志追加与最终回复开销，不代表剥离开销后的纯业务 Token；不等于账单核对值"
+  },
+  "output_integrity_after_stop": "两个产物 sha256 与 OUTPUT_SUBMITTED(seq 12031) 记录一致，停止后未再改动",
+  "session_completion_verified": false,
+  "note": "本条只作后处理记录，不覆盖原快照，也不声称原快照覆盖停止后的全部调用"
+}
