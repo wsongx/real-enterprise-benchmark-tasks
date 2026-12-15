@@ -1,0 +1,203 @@
+{
+  "evidence": [
+    {
+      "ref_id": "SCOPE-01",
+      "claim": "R1在报告送审等回复处停止，R2从已收到审核回复开始，两者构成连续主线。",
+      "source": "materials/R1/transcript.txt; materials/R2/transcript.txt",
+      "locator": "R1 00:18:09-00:19:29; R2 00:00:09-00:00:30",
+      "kind": "讲解"
+    },
+    {
+      "ref_id": "SCOPE-01",
+      "claim": "材料索引明示R3/R4是相关环节参考，不承诺属于同一合同、产品或业务日期。",
+      "source": "materials/index.md",
+      "locator": "全文，特别是末段“不承诺全部对应同一合同、产品或业务日期”",
+      "kind": "文档"
+    },
+    {
+      "ref_id": "SCOPE-02",
+      "claim": "归档视频桌面日期与转写页首日期不一致，不能以页首日期反推业务T0。",
+      "source": "materials/R1/出随货用的检验资料.mp4; materials/R1/transcript.txt",
+      "locator": "R1视频00:02:00画面右下角桌面时钟；转写页首日期行",
+      "kind": "画面+文档",
+      "uncertainty": "只证明两个日期口径不一致，不判定哪个是业务发生日。"
+    },
+    {
+      "ref_id": "OBJ-01",
+      "claim": "收到任务后打开前置任务文件，将放行单号复制到项目笔记，去OA定位放行单并登记台账。",
+      "source": "materials/R1/transcript.txt",
+      "locator": "00:01:30-00:02:52",
+      "kind": "讲解"
+    },
+    {
+      "ref_id": "OBJ-01",
+      "claim": "任务界面可见项目笔记中的放行编号、前置任务链接和成果物列表。",
+      "source": "materials/R1/出随货用的检验资料.mp4",
+      "locator": "00:02:00，任务执行信息区的“项目笔记/前置任务文件/成果物列表”",
+      "kind": "画面"
+    },
+    {
+      "ref_id": "REG-01",
+      "claim": "将放行单信息和数量复制到报告记录表，在整个工作簿检索历史使用；新记录则从OA下载并发给演示中外部对接人生成Word稿。",
+      "source": "materials/R1/transcript.txt",
+      "locator": "00:02:52-00:04:12",
+      "kind": "讲解"
+    },
+    {
+      "ref_id": "CERT-01",
+      "claim": "合格证单/双面通过客户历史分别检索；两边都无记录时询问市场要求。",
+      "source": "materials/R1/transcript.txt",
+      "locator": "00:04:12-00:05:03",
+      "kind": "讲解"
+    },
+    {
+      "ref_id": "BASIS-01",
+      "claim": "R1工业级样例先定位数据手册，名称从选型表核对；多版本需结合放行单判断。",
+      "source": "materials/R1/transcript.txt",
+      "locator": "00:04:12-00:06:17",
+      "kind": "讲解",
+      "uncertainty": "这是工业级演示，未支持其他等级一律选数据手册。"
+    },
+    {
+      "ref_id": "BASIS-01",
+      "claim": "历史报告名称与当前合并数据手册名称不同时，需负责人确认；当次因过往已确认才按最新名称。",
+      "source": "materials/R1/transcript.txt",
+      "locator": "00:06:17-00:07:21",
+      "kind": "讲解"
+    },
+    {
+      "ref_id": "BATCH-01",
+      "claim": "实物标识文件生产批与放行单不一致时要找计划确认；各台账和合格证中的型号名称应从同一源复制。",
+      "source": "materials/R1/transcript.txt",
+      "locator": "00:06:17-00:08:46",
+      "kind": "讲解"
+    },
+    {
+      "ref_id": "NUMBER-01",
+      "claim": "报告编号按外部报告批准日期生成基础号，必须检索唯一；已用尾号则选下一未用值并同步报告各处。",
+      "source": "materials/R1/transcript.txt",
+      "locator": "00:09:53-00:10:48",
+      "kind": "讲解",
+      "uncertainty": "01转02仅当次例子，完整编码规则未提供。"
+    },
+    {
+      "ref_id": "REPORT-01",
+      "claim": "检验周期从外部报告转录，周期过长时要向下检查稳定性烘焙、三温等实际检验项目。",
+      "source": "materials/R1/transcript.txt",
+      "locator": "00:09:13-00:11:16",
+      "kind": "讲解"
+    },
+    {
+      "ref_id": "REPORT-01",
+      "claim": "当外部报告温度与本产品数据手册不同时，演示核对数据手册并将当次样例改为-40℃至85℃。",
+      "source": "materials/R1/transcript.txt; materials/R1/出随货用的检验资料.mp4",
+      "locator": "讲解00:11:16-00:12:38；视频约00:09:50左右外部报告/本地报告对照区",
+      "kind": "讲解+画面",
+      "uncertainty": "-40℃至85℃属该演示对象，不推广为所有工业级产品。"
+    },
+    {
+      "ref_id": "DEFECT-01",
+      "claim": "存在不合格时按外部报告实际检验顺序呈现并重新核算合格/不合格数；全部合格且顺序无影响时可不调整。",
+      "source": "materials/R1/transcript.txt",
+      "locator": "00:13:23-00:15:35",
+      "kind": "讲解"
+    },
+    {
+      "ref_id": "RATE-01",
+      "claim": "讲解者称合格率低于80%时“可能要调整”，当次约90%以上所以未调整。",
+      "source": "materials/R1/transcript.txt",
+      "locator": "00:12:22-00:13:23",
+      "kind": "讲解",
+      "uncertainty": "阈值适用范围和“调整”内容未定义，只能触发授权人确认。"
+    },
+    {
+      "ref_id": "REPORT-01",
+      "claim": "报告应剔除非本次实际检验使用的设备，并将具体检验日期与设备计量有效期比对；表面超期时进一步核对该设备实际使用日期。",
+      "source": "materials/R1/transcript.txt; materials/R1/出随货用的检验资料.mp4",
+      "locator": "讲解00:15:43-00:18:09；视频约00:17:10左侧外部设备清单与右侧报告设备表",
+      "kind": "讲解+画面"
+    },
+    {
+      "ref_id": "REVIEW-01",
+      "claim": "终检后将报告编号、型号和数量写入文件名以便检索，然后发送审核；此时仅当前步骤完成，要等审核回复。",
+      "source": "materials/R1/transcript.txt",
+      "locator": "00:18:09-00:19:29",
+      "kind": "讲解"
+    },
+    {
+      "ref_id": "FINAL-01",
+      "claim": "R2从报告已审核开始；找到对应任务、重新开始计时，删除已处理批注并保存，为合格证补序号并对照审批信息。",
+      "source": "materials/R2/transcript.txt",
+      "locator": "00:00:09-00:02:01",
+      "kind": "讲解",
+      "uncertainty": "转写中任务号51200和个人称呼仅演示实例。"
+    },
+    {
+      "ref_id": "PRINT-01",
+      "claim": "合格证信息复制到指定打印软件数据表，双面情形分别选正面/背面并核对当前数据；随后线下完成合格证盖章和报告签字盖章扫描。",
+      "source": "materials/R2/transcript.txt",
+      "locator": "00:02:01-00:08:26",
+      "kind": "讲解"
+    },
+    {
+      "ref_id": "LEDGER-01",
+      "claim": "扫描件放入对应位置后完善台账的出具日期、格式和合格数量，完成行在演示表中标绿表示资料已出。",
+      "source": "materials/R2/transcript.txt; materials/R2/出随货用的检验资料后续.mp4",
+      "locator": "讲解00:08:26-00:09:38；视频约00:09:35的“交付通知单”台账行/类别列区",
+      "kind": "讲解+画面"
+    },
+    {
+      "ref_id": "UPLOAD-01",
+      "claim": "签章扫描报告被上传到同一任务的文件上传列表。",
+      "source": "materials/R2/出随货用的检验资料后续.mp4",
+      "locator": "约00:10:10，中央“文件上传列表”弹窗中可见PDF文件名和预览入口",
+      "kind": "画面"
+    },
+    {
+      "ref_id": "UPLOAD-01",
+      "claim": "报告上传后，纸质盖章合格证同步交市场，纸质报告由办理人保管。",
+      "source": "materials/R2/transcript.txt",
+      "locator": "00:09:38-00:10:37",
+      "kind": "讲解",
+      "uncertainty": "未展示市场签收回执或纸档保存制度。"
+    },
+    {
+      "ref_id": "DONE-01",
+      "claim": "讲解者在台账完善、报告上传、纸质合格证交市场、纸质报告留存后宣布工作完成。",
+      "source": "materials/R2/transcript.txt",
+      "locator": "00:08:26-00:10:37",
+      "kind": "讲解"
+    },
+    {
+      "ref_id": "MGMT-01",
+      "claim": "演示展示了PDF上传列表和口头交接完成声明，但没有展示市场签收回执、文件哈希或纸档归档位置；建议把这些补为受控完成证据。",
+      "source": "materials/R2/出随货用的检验资料后续.mp4; materials/R2/transcript.txt",
+      "locator": "视频约00:10:10文件上传列表；讲解00:09:38-00:10:37",
+      "kind": "推断",
+      "uncertainty": "这是基于可见缺口的管理建议，不是已证实现行制度。"
+    },
+    {
+      "ref_id": "R3-RULE-01",
+      "claim": "R3收到出具交付资料/打印标签任务后，以放行单填交付清单/装箱单，关联客户、数量、产品型号、合同号和测试报告。",
+      "source": "materials/R3/transcript.txt; materials/R3/打印标签+装箱单.mp4",
+      "locator": "讲解00:00:02-00:01:30；视频约00:00:40产品放行单与交付清单编辑区",
+      "kind": "讲解+画面"
+    },
+    {
+      "ref_id": "R3-RULE-01",
+      "claim": "R3根据交付清单信息刷新标签数据并打印；讲解称演示每个产品打两份标签。",
+      "source": "materials/R3/transcript.txt; materials/R3/打印标签+装箱单.mp4",
+      "locator": "讲解00:01:30-00:02:35；视频约00:01:55标签软件中的产品名称/型号/批次/数量区",
+      "kind": "讲解+画面",
+      "uncertainty": "两份标签的产品范围和例外未说明，不作通用固定数。"
+    },
+    {
+      "ref_id": "R4-RULE-01",
+      "claim": "R4讲解下游交付登记表和合同欠货台账的更新，包含合同、型号、数量、批次、标识、包装、送货日期、物流号和放行单号等。",
+      "source": "materials/R4/transcript.txt",
+      "locator": "00:00:05-00:03:44",
+      "kind": "文档",
+      "uncertainty": "R4无视频，无法对转写中的字段位置做画面复核，也不能与R1/R2拼为同一业务。"
+    }
+  ]
+}

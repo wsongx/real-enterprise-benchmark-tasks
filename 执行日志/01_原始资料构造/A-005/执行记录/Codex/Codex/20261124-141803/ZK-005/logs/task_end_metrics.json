@@ -1,0 +1,57 @@
+{
+  "task_id": "ZK-005",
+  "status": "submitted_pending_external_monitor_stop",
+  "completion": {
+    "required_artifacts_present": true,
+    "public_format_contract_passed": true,
+    "business_validation": "pending_independent_review",
+    "self_evaluation_performed": false,
+    "output_changed_after_submit": false,
+    "unfinished_artifacts": []
+  },
+  "execution": {
+    "elapsed_seconds": {
+      "value": 1465.281,
+      "source": {
+        "path": "D:\\project\\benchmark测试\\执行\\Codex\\Codex\\20261124-141803\\run.log",
+        "locator": "TASK_START seq 74 to OUTPUT_SUBMITTED seq 356"
+      },
+      "scope": "task_execution",
+      "missing_reason": null
+    },
+    "input_tokens": {
+      "value": null,
+      "source": {
+        "path": "D:\\project\\benchmark测试\\执行\\Codex\\Codex\\20261124-141803\\ZK-005\\logs\\native-execution\\monitor_summary.json",
+        "locator": "pending external stop and final NATIVE_USAGE_SUMMARY"
+      },
+      "scope": "dedicated_session_including_monitor_setup_logging_and_final_reply_not_pure_business",
+      "missing_reason": "Final dedicated-session usage is not complete until the user stops monitoring after the host final reply; provisional per-response MODEL_USAGE events are already appended to run.log."
+    },
+    "output_tokens": {
+      "value": null,
+      "source": {
+        "path": "D:\\project\\benchmark测试\\执行\\Codex\\Codex\\20261124-141803\\ZK-005\\logs\\native-execution\\monitor_summary.json",
+        "locator": "pending external stop and final NATIVE_USAGE_SUMMARY"
+      },
+      "scope": "dedicated_session_including_monitor_setup_logging_and_final_reply_not_pure_business",
+      "missing_reason": "Final dedicated-session usage is not complete until the user stops monitoring after the host final reply; provisional per-response MODEL_USAGE events are already appended to run.log."
+    },
+    "native_tool_calls_between_markers": 29,
+    "tool_call_source": "unique native custom_tool_call ids observed in run.log seq 74-356",
+    "budget": {"elapsed_minutes_limit": 30, "tool_call_limit": 100, "host_enforced": false}
+  },
+  "evaluation": {
+    "elapsed_seconds": {"value": null, "source": null, "scope": "task_evaluation", "missing_reason": "Evaluation was not authorized in this execution session."},
+    "input_tokens": {"value": null, "source": null, "scope": "task_evaluation", "missing_reason": "No evaluation was performed."},
+    "output_tokens": {"value": null, "source": null, "scope": "task_evaluation", "missing_reason": "No evaluation was performed."}
+  },
+  "postprocess": {
+    "monitor_stop": "pending_user_action_after_final_reply",
+    "usage_reconciliation": "pending_monitor_summary"
+  },
+  "model": "gpt-5.6-sol",
+  "reasoning_effort": "xhigh",
+  "skills_selected": [],
+  "skills_loaded": []
+}

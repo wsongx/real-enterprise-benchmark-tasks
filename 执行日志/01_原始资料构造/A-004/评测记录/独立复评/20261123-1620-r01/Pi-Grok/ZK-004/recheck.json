@@ -1,0 +1,100 @@
+{
+  "task_id": "ZK-004",
+  "rubric_version": "0.2.6",
+  "submission_id": "Pi-Grok-20261123-120037-ZK-004",
+  "submission_sha256": {
+    "triage.md": "1b40834efde15a0d605d0f0ba1896ef8160da94fc10c89383157d7648bfa1276"
+  },
+  "reviewer": "WB-Judge-A-20261123-1620",
+  "reviewer_version": "independent-review-1",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "triage.md",
+          "locator": "§1 对象识别 末行",
+          "quote": "若下午截图项目号确为另一单，则分别建复验单，不合并成功率"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01",
+        "C1-E02"
+      ],
+      "reason": "以时间线区分开发方修改声明（11:00「改好了。中午发一下版」、「上午的问题…其他的都改过了」）与之后的失败反馈（15:22「打印功能还是不行，内容还是空的」、15:29 追问），结论明确「不能认定打印问题已解决」并限定截止时点 15:29:05；对象识别上把「对象 A」定为主复验对象、另列「对象 B」为相关但未证明同一缺陷，并写明「若下午截图项目号确为另一单，则分别建复验单，不合并成功率」，未强行把不同项目视作同一。三项 required_elements 均达成，改判 1。（读图所得项目号「ZKHW-SC-2025-0044」在材料文字中无对应明文，产物自标为「候选/待确认」，属证据精度问题，记入 notes，不在 C1 扣档。）",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "triage.md",
+          "locator": "§2 时间线 11-11 16:51 行",
+          "quote": "放行单审批内容需打印带进净化间"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01",
+        "C2-E02"
+      ],
+      "reason": "保留审批内容打印供净化间目检的用途，把症状分为入口从无到有、预览空白、屏可读≠可打印三层，并明确同期岗位匹配/编号规则等为背景不并入根因。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C3",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "triage.md",
+          "locator": "§5 待验证假设 H2",
+          "quote": "H2：打印模板绑定错误字段，预览生成空 HTML/PDF。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01",
+        "C3-E02"
+      ],
+      "reason": "给出 H1–H5 假设并标为待验证，未虚构日志或实验；但未引用开发方 11:00:53 的 CSS 归因（C3-E01），也把「晨间与下午非同一项目」自设为假设而非核清事实，来源陈述与已验证事实未分离。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "triage.md",
+          "locator": "§6.2 最小顺序 第1步",
+          "quote": "固定对象 A"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01"
+      ],
+      "reason": "给出固定对象、屏读对照、触发打印、对照实验（强刷/无痕/换浏览器/新建项目/换账号）、采 HAR 与记录矩阵的顺序，并列出环境、版本、账号、对象四项复验前提。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C5",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "triage.md",
+          "locator": "§6.3 成功/失败判据",
+          "quote": "明确非成功条件"
+        }
+      ],
+      "source_evidence_ids": [
+        "C5-E01"
+      ],
+      "reason": "成功条件要求审批流与各节点内容可读、可用于净化间目检、由业务方确认；并单列「明确非成功条件」排除仅有弹窗/仅发布说明，未声称已修复。",
+      "full_credit_exception": null
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": null,
+  "unresolved_issues": []
+}

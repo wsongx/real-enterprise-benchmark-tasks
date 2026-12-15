@@ -1,0 +1,26 @@
+{
+  "task_id": "ZK-004",
+  "tool_results": [
+    {"step": "哈希与计数核对", "tool": "bash sha256sum / find / python json", "status": "ok", "detail": "task.md=6ae89c0a…、materials_manifest.json=684926d4…、chat.md=d9f51ecd…、messages.json=e57addaac…，后两者与清单 sha256 一致；input 文件 99 个，materials 97 个（95 图 + chat.md + messages.json），清单 97 条"},
+    {"step": "消息解析", "tool": "python json", "status": "ok", "detail": "messages.json 结构 chat_name/timezone/start/cutoff/unresolved_reply_ids/messages；273 条消息，unresolved_reply_ids 为空数组"},
+    {"step": "时间窗核对", "tool": "python json 筛选", "status": "ok", "detail": "最后一条消息 2026-11-12T15:29:04.794+08:00，早于 cutoff 15:29:05，窗口完整；15:22 与 15:29 两条之后无开发方回复"},
+    {"step": "截图核对", "tool": "图像查看", "status": "ok", "detail": "8 张不同截图逐张核对（另 1 张为同 sha256 重复图，未重复计数）；其中 714f43ae 经核对为人员分配问题，主动排除在打印证据之外"}
+  ],
+  "tool_errors": [
+    {
+      "step": "启动监控（首次）",
+      "phase": "setup",
+      "error": "workbuddy_monitor.py watch 报 [WinError 183] 当文件已存在时无法创建该文件：ZK-004\\logs\\native-execution",
+      "cause": "采集说明要求 --out 必须是不存在的新目录，而执行者预先建了空目录",
+      "impact": "监控未启动；此时尚未读取 task.md 与业务材料，未影响业务边界",
+      "fix": "确认该目录为空（0 项）后 rmdir 删除，重新执行同一条 watch 命令成功",
+      "retry": "RETRY-01，成功",
+      "recorded_because": "属真实失败与恢复，按格式要求保留，不隐藏"
+    }
+  ],
+  "retries": [
+    {"retry_id": "RETRY-01", "scope": "setup/监控启动", "attempts": 2, "result": "第 2 次成功，binding.json 与 native.session.jsonl 生成"}
+  ],
+  "business_read_errors": 0,
+  "record_source": "agent_observed"
+}

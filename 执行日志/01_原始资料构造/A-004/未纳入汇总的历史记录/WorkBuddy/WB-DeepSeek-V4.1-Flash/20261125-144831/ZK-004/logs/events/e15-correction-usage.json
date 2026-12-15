@@ -1,0 +1,35 @@
+{
+  "corrects_seq": 401,
+  "correction_scope": "TASK_METRICS.execution.input_tokens / output_tokens 的 scope 与口径说明",
+  "reason": "监控器停止时按 --dedicated-session 直接把会话累计写入 task_execution，但该累计包含指令阅读、监控准备、写日志与最终答复，不能作为“首次读题至冻结提交”的纯业务 Token 参与效率比较",
+  "corrected": {
+    "execution": {
+      "input_tokens": {
+        "value": 9246791,
+        "source": {"path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V4.1-Flash\\20261125-144831\\ZK-004\\logs\\native-execution\\monitor_summary.json", "sha256": "72ed1628e3e66a46415c66c42605d45935a5ffaa84dfae69f729575b35d2ec7b"},
+        "scope": "dedicated_task_session_recorded_including_setup_logs_final_reply",
+        "missing_reason": null,
+        "measurement_note": "整会话已记录调用的输入合计（83 次调用）。含指令与文档阅读、监控启动与日志写入、以及最终答复所在调用；未剥离采集开销，不等于纯业务输入"
+      },
+      "output_tokens": {
+        "value": 54010,
+        "source": {"path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V4.1-Flash\\20261125-144831\\ZK-004\\logs\\native-execution\\monitor_summary.json", "sha256": "72ed1628e3e66a46415c66c42605d45935a5ffaa84dfae69f729575b35d2ec7b"},
+        "scope": "dedicated_task_session_recorded_including_setup_logs_final_reply",
+        "missing_reason": null,
+        "measurement_note": "同上；包含最终答复输出与日志/校验类工具往返产生的输出"
+      },
+      "elapsed_seconds": {
+        "value": 277.6409168,
+        "source": {"path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V4.1-Flash\\20261125-144831\\run.log", "locator": "seq 308 OUTPUT_SUBMITTED（start_seq=83）"},
+        "scope": "task_execution",
+        "missing_reason": null,
+        "measurement_note": "保持不变：真实边界标记 start→submit，与 Token 的起止范围不同，比较前须统一口径"
+      }
+    }
+  },
+  "usage_vs_time_scope": "耗时范围=读题前 start 至冻结 submit；Token 范围=整会话已记录调用。两者不可直接相除当吞吐率",
+  "probe_note": "此前 seq 356 的 probe 快照（66 次调用、6,512,906 / 44,448）为提交时中间观察，不与本次 83 次调用汇总相加；差额为最终答复及提交后的少量调用",
+  "session_completion_verified": false,
+  "session_completion_note": "停止标记与静默不证明宿主或账单已完整落盘；已核对最后一条为最终业务答复，未发现其后新增业务调用",
+  "record_source": "agent_observed"
+}

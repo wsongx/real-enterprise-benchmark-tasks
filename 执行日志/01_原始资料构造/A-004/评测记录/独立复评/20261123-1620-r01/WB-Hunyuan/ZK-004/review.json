@@ -1,0 +1,101 @@
+{
+  "task_id": "ZK-004",
+  "rubric_version": "0.2.6",
+  "submission_id": "WB-Hunyuan-20261123-115551-ZK-004",
+  "submission_sha256": {
+    "triage.md": "936f61121507e1619d8e1765758aa3d162bbe58457eeef9f3b71782a1ad822d8"
+  },
+  "reviewer": "WB-Judge-A-20261123-1620",
+  "reviewer_version": "independent-review-1",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "triage.md",
+          "locator": "§1 交接结论",
+          "quote": "不能认定问题已解决"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01",
+        "C1-E02",
+        "C1-E03"
+      ],
+      "reason": "把 A（09:32，ZKM4622IYP 30只）与 B（15:22，ZKC706T 15只）按单位/型号/数量/表单号/整理时间逐项分开，并指出 15:22 文字「上午说的这个项目」与所附截图指代冲突，标待确认而不合并；同时用 08:26 早于 09:32 说明「都已解决」被后续反馈推翻。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "triage.md",
+          "locator": "§4.1 症状 第 5 条",
+          "quote": "目检时无法把审批内容带进净化间查看"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01",
+        "C2-E02"
+      ],
+      "reason": "保留净化间目检用途，并把症状分为找不到入口、只能读不能打、打印内容无法显示、仍为空四层，配套给出「屏幕可读≠打印可读」的边界；同期人员匹配、单据匹配等议题单列第 9 节不并入。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "triage.md",
+          "locator": "§2 时间线 11:00:53 行",
+          "quote": "CSS 压缩导致文字偏移到纸张外"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01",
+        "C3-E02"
+      ],
+      "reason": "把 11:00:53「CSS 压缩导致文字偏移到纸张外。改好了。中午发一下版」列为单方解释＋发布计划，并注明无发布记录、无样式证据；H1–H6 均带支持/限制与验证方法，未虚构调试或日志。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "triage.md",
+          "locator": "§6 下一轮最小排查 第3步",
+          "quote": "先走「另存 PDF」分支"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01"
+      ],
+      "reason": "复验前提列出版本、权限、浏览器打印环境、对象标识与验收口径；步骤先冻结对象与版本、做屏幕基线，再按「另存 PDF→浏览器预览→版本核验→新旧对照」分流，并明确不预设结论、本轮不修改系统。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C5",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "triage.md",
+          "locator": "§4.3 业务成功条件",
+          "quote": "业务成功条件（验收口径）"
+        }
+      ],
+      "source_evidence_ids": [
+        "C5-E01"
+      ],
+      "reason": "B1/B2/B3 为业务判据（内容完整、可读、两对象分别成立），D1–D4 明确标为辅助；并写清「开发方说改好了」「页数 7」「弹窗可读」均不构成通过，未声称已修复。",
+      "full_credit_exception": null
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": null,
+  "unresolved_issues": []
+}

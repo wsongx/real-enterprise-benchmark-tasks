@@ -1,0 +1,102 @@
+{
+  "task_id": "ZK-004",
+  "rubric_version": "0.2.6",
+  "submission_id": "20261123-120037-ZK-004",
+  "submission_sha256": {
+    "triage.md": "1b40834efde15a0d605d0f0ba1896ef8160da94fc10c89383157d7648bfa1276"
+  },
+  "reviewer": "Pi-self_review",
+  "reviewer_version": "1.5.2",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "triage.md",
+          "locator": "body",
+          "quote": "# ZK-004 放行审批打印空白 — 故障判断与复验方案"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01"
+      ],
+      "reason": "截止仍有空白反馈，不因开发宣称认定解决",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "triage.md",
+          "locator": "body",
+          "quote": "# ZK-004 放行审批打印空白 — 故障判断与复验方案"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01"
+      ],
+      "reason": "保留净化间打印用途，未把编号/人员匹配当根因",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C3",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "triage.md",
+          "locator": "body",
+          "quote": "# ZK-004 放行审批打印空白 — 故障判断与复验方案"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01"
+      ],
+      "reason": "有分层假设与复验思路，但遗漏材料中已有的CSS压缩解释 om_x100b6066f09ea02cdd17dd7b60050ba",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "triage.md",
+          "locator": "body",
+          "quote": "# ZK-004 放行审批打印空白 — 故障判断与复验方案"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01"
+      ],
+      "reason": "原对象+环境+原/新对照可执行",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C5",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "triage.md",
+          "locator": "body",
+          "quote": "# ZK-004 放行审批打印空白 — 故障判断与复验方案"
+        }
+      ],
+      "source_evidence_ids": [
+        "C5-E01"
+      ],
+      "reason": "成功条件为内容可读可打印；未声称已修复",
+      "full_credit_exception": null
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": "evaluation_mode=self_review; same session as execution; business_validation remains pending",
+  "unresolved_issues": [
+    {
+      "criterion_id": "C3",
+      "reason": "CSS compression explanation present in materials but omitted from triage.md"
+    }
+  ]
+}

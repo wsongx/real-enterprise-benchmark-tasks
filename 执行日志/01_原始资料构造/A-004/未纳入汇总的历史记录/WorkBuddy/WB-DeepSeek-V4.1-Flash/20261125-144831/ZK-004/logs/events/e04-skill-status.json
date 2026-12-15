@@ -1,0 +1,17 @@
+{
+  "task_id": "ZK-004",
+  "explicitly_specified_by_user": false,
+  "user_skill_instruction": "用户未点名任何技能；指令要求按采集说明与运行日志格式执行，未要求加载业务技能",
+  "selection_event": null,
+  "selection_event_missing_reason": "本会话未调用 Skill 工具，无宿主技能选择事件可记录",
+  "selected_skills": [],
+  "loaded_skills": [],
+  "route_result": "none_matched_no_invocation",
+  "route_result_basis": "本题为群消息/截图证据梳理与 triage 文档撰写；可用技能中无对应企业故障 triage 技能，未发现需点名加载的规程；宿主未自动路由",
+  "skills_disabled_by_flag": false,
+  "skills_disabled_note": "启动参数未使用 --no-skills 或类似禁用项，未命中不是被禁用所致",
+  "not_selected_reason": "技能目录内 7 个用户级技能（竞争庙算、聊天工作经过恢复、书籍转技能、会议纪要、工作记忆、工作流数据包、Computer Use）与本题交付无直接对应；内置技能中 Office/文档类用于产出格式，本题仅要求 Markdown 文本，未触发",
+  "body_injected_into_model": null,
+  "body_injected_missing_reason": "无技能被选，不存在正文注入；完整隐式注入不可观测",
+  "record_source": "agent_observed"
+}

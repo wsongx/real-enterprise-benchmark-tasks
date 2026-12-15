@@ -1,0 +1,41 @@
+{
+  "task_id": "ZK-004",
+  "claims": [
+    {
+      "claim_id": "CL-01",
+      "claim": "截止 2026-11-12 15:29:05，不能认定放行审批打印空白问题已解决",
+      "basis": [
+        "开发方 11-12 14:45 声明后，用户 15:22 仍反馈内容为空（om_x100b6062dacc6c88b4c4e3f0354bdc4）",
+        "开发方 14:45 明确把 S06-04/S06-DELIVERY-CHECK 排除在已改范围外（om_x100b606249b638a4dc1254b8bb9aae3）",
+        "15:29 的复验前提追问截至 cutoff 无答复（om_x100b6062e2cd7080b0f4ee4eba1c401）"
+      ],
+      "confidence": "high",
+      "not_a_root_cause": true
+    },
+    {
+      "claim_id": "CL-02",
+      "claim": "症状发生在浏览器系统打印对话框阶段：页面内打印预览有内容，打印对话框显示 7 页但正文空白",
+      "basis": [
+        "img_v3_0217c_191b147c（预览有内容）+ img_v3_0217c_1af694dc（打印对话框空白，红字“无打印内容”）",
+        "img_v3_0217c_a56d120d（预览有内容）+ img_v3_0217c_ae16dcb3（打印对话框空白，总数 7 张纸）"
+      ],
+      "confidence": "high",
+      "scope_note": "仅描述可观察现象，不推断渲染层或打印层根因"
+    },
+    {
+      "claim_id": "CL-03",
+      "claim": "开发方给出的“CSS 压缩导致文字偏移到纸张外”与用户报告的“内容为空”不是同一症状描述，不能据此认定空白问题已修",
+      "basis": ["om_x100b6066f09ea02cdd17dd7b60050ba", "om_x100b60653fbe24b0b0f32e1936d026d", "om_x100b6062dacc6c88b4c4e3f0354bdc4"],
+      "confidence": "high",
+      "alternative_explanation": "开发方可能同时处理了多个打印相关缺陷，偏移与空白为其中两项；但材料未给出对应关系"
+    },
+    {
+      "claim_id": "CL-04",
+      "claim": "09:32 与 15:22 两条失败反馈不能证明属于同一项目：截图标识分别为 ZKM4622IYP（B）-03 与 ZKHW-SC-20261022-749",
+      "basis": ["img_v3_0217c_f93e4ebc（上午项目行）", "img_v3_0217c_c5e0621f（15:22 完整项目名称弹窗）"],
+      "confidence": "medium",
+      "caveat": "用户文字称“上午说的这个项目”，与截图标识冲突，对应关系待提出人确认"
+    }
+  ],
+  "record_source": "agent_observed"
+}

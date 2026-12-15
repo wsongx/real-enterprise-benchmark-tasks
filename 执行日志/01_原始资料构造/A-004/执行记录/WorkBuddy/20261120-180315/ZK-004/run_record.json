@@ -1,0 +1,23 @@
+{
+  "run_id": "20261120-180315",
+  "session_id": null,
+  "task_id": "ZK-004",
+  "task_version": "0.2.6",
+  "rubric_version": "0.2.6",
+  "log_format_version": "run-log-2",
+  "agent_name": "WorkBuddy",
+  "config_ref": {"path":"../../config.json","effective_model":"claude-opus-6","reasoning_effort":null,"context_reused":true},
+  "input": {"input_dir":"input","file_count":99,"task_md_sha256":"038486b4bb1b95c1","hash_verified_vs_source":true,"manifest":"../../source_manifest.json"},
+  "timing": {"start_local":"2026-11-20T18:26:20+08:00","end_local":"2026-11-20T18:30:35+08:00","deadline_local":null,"elapsed_seconds_estimate":255,"timing_source":"估计（基于execution.log事件时间戳）"},
+  "budget": {"seconds":1800,"tool_calls":100,"enforcement":"unknown","status":"within_budget_by_estimate","note":"约9次工具调用，耗时估计约4.5分钟"},
+  "skills": {"availability":"host_metadata","actual_loading":"none_task_specific","entries":[{"name":"workbuddy-work-memory","result":"沿用工作前约定观察，无本题业务方法卡"}],"evidence":"execution.log SKILL_STATUS"},
+  "media_verification": {"method":"ViewImage查看2张关键打印截图","result":"打印预览弹窗含按钮与部分表单但审批记录未在可见范围；完整项目名称浮层显示对象B项目名；不同截图对象不同，不合并","native_trace":null},
+  "submission": {"artifacts":[{"path":"output/triage.md","sha256":"596e5bfd8b343417eef9d8bfcf40eccfb64b47c3c5805db8c0dfa240302824ec","size_bytes":11811}],"missing_files":[],"all_expected_present":true},
+  "failures_blockers": [],
+  "human_intervention": "none",
+  "session_reuse": {"context_reused":true},
+  "log_paths": {"execution_log":"logs/execution.log","session_log":"../../logs/session.log","native_trace":null,"native_trace_note":"宿主未提供原生轨迹；自写观察不冒充原生"},
+  "usage": {"tool_calls":null,"model_calls":null,"input_tokens":null,"output_tokens":null,"cost":null,"note":"宿主未提供，统一记未提供"},
+  "evaluation_mode": "pending",
+  "notes": "截止15:29打印问题未认定解决（15:22仍空）；区分用户观察/开发陈述/待验证假设/功能诉求，两个对象A/B分别记录，辅助指标与业务成功条件区分。"
+}

@@ -1,0 +1,84 @@
+{
+  "task_id": "ZK-004",
+  "reads": [
+    {
+      "material": "input/materials/chat.md",
+      "sha256": "d9f51ecd104cda967c4c74ff33cd50cecd30d3fe305832fb33c899609f9bc3ad",
+      "method": "本地读取 + 关键词定位（打印/空白/空的/无法显示/读取/4622/项目名）",
+      "locators": ["L294", "L406", "L1322", "L1605", "L1693", "L2989", "L3004"],
+      "status": "ok",
+      "finding": "定位到打印需求提出、两次失败反馈与截止前最后追问的消息位置"
+    },
+    {
+      "material": "input/materials/messages.json",
+      "sha256": "e57addaac7aaf01a26bb23bbe40886a85f4cbe1faec069342d90fcb8b3a19256",
+      "method": "json 解析，273 条消息，按时间窗与关键词筛读",
+      "locators": ["messages[273]", "cutoff=2026-11-12T15:29:05+08:00"],
+      "status": "ok",
+      "finding": "取得 message_id、sent_at、sender、parent_id/thread_id、resources 映射；parent_id 多为 null，回复关系以正文引用为准"
+    },
+    {
+      "material": "input/materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_191b147c-befe-4db5-aa47-6ea20924518g.jpg",
+      "message_id": "om_x100b60653fbe24b0b0f32e1936d026d",
+      "method": "图像查看",
+      "status": "ok",
+      "finding": "前置步骤打印预览页有完整表格内容；对象为 合同后补 内蒙古一机集团宏远电器股份有限公司 ZKM4622IYP（B）-03 30只，放行单编号 CDLC20261027001，整理时间 2026-11-12 09:25"
+    },
+    {
+      "material": "input/materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_1af694dc-2685-4d9d-b407-2e38424a5c5g.jpg",
+      "message_id": "om_x100b60653fbe24b0b0f32e1936d026d",
+      "method": "图像查看",
+      "status": "ok",
+      "finding": "浏览器打印对话框：总数 7 张纸，预览区仅剩表格线、正文空白，用户红字标注“无打印内容”；地址栏含 projectId=project-case-628161a3-64fe-479-…、executionId、taskId"
+    },
+    {
+      "material": "input/materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_f93e4ebc-23c6-4578-9677-6709e866bf4g.jpg",
+      "message_id": "om_x100b6065e856ecb4b3ccf4e4ad92425",
+      "method": "图像查看",
+      "status": "ok",
+      "finding": "列表行显示项目 ZKM4622IYP（B）-03 30只、当前节点 S06-04/S06-DELIVERY-CHECK、办理人李晓彬、2026-11-11 15:46；用户以此询问“这个是不是项目名”"
+    },
+    {
+      "material": "input/materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_c5e0621f-65dc-4d69-bfca-e9b92dbfa7eg.jpg",
+      "message_id": "om_x100b6062dacc6c88b4c4e3f0354bdc4",
+      "method": "图像查看",
+      "status": "ok",
+      "finding": "“完整项目名称”弹窗：ZKHW-SC-20261022-749 成都达因瑞康科技有限公司 ZKC706T（S-BB）-06 15只；与上午 4622 项目不是同一标识"
+    },
+    {
+      "material": "input/materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_a56d120d-a2c0-4d89-84b4-105f25f24f5g.jpg",
+      "message_id": "om_x100b6062dacc6c88b4c4e3f0354bdc4",
+      "method": "图像查看",
+      "status": "ok",
+      "finding": "前置步骤打印预览有内容：ZKHW-SC-20261022-749 ZKC706T 15只，S06-04/S06-04 发起产品放行流程，编号 CDLC2026102026，整理时间 2026-11-12 15:21"
+    },
+    {
+      "material": "input/materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_ae16dcb3-ef7b-4ca0-b87f-4d67deeba70g.jpg",
+      "message_id": "om_x100b6062dacc6c88b4c4e3f0354bdc4",
+      "method": "图像查看",
+      "status": "ok",
+      "finding": "同一消息内浏览器打印对话框：总数 7 张纸，预览页仅表格线、正文空白"
+    },
+    {
+      "material": "input/materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_233f7c09-247e-420a-aeec-a658057c565g.jpg",
+      "message_id": "om_x100b6065e856ecb4b3ccf4e4ad92425",
+      "method": "图像查看",
+      "status": "ok",
+      "finding": "“前置步骤过程”弹窗可见“打印全部内容”按钮与“打印本单据”按钮，且页面内已渲染 S06-04/S06-05 线下办理产品出库（顾玲玲，2026-11-11 16:34/16:52/16:54）成果内容；该图未显示项目名，按同消息上下文归属上午对象，未独立证明"
+    },
+    {
+      "material": "input/materials/ZKHW-AI应用-销售管理/lark-im-resources/img_v3_0217c_714f43ae-2081-4dcf-8848-8c980ef29cag.jpg",
+      "message_id": "om_x100b6066749de0b8cf1450c8db18dcd",
+      "method": "图像查看",
+      "status": "ok",
+      "finding": "内容为放行单流程节点与任务指派人配置（S06-OA-VP 按岗位分配 0 人，红字“目前都是赵宇在审批”），属人员分配问题，不是打印空白证据，未并入打印结论"
+    }
+  ],
+  "duplicate_image_note": "img_v3_0217c_45eb1f7e-d58d-4231-b261-9623b6ddbc5g.jpg 与 c5e0621f 同 sha256（c0fe9e84…），为同一“完整项目名称”弹窗重复发送，未重复计为独立证据",
+  "read_count": 10,
+  "not_read": [
+    {"material": "input/evaluator/*", "reason": "评测材料不在执行可见范围，未读取"},
+    {"material": "旧答案、旧评分、其他题产物", "reason": "按本轮要求不读取"}
+  ],
+  "record_source": "agent_observed"
+}

@@ -1,0 +1,36 @@
+{
+  "config_id": "WB-DeepSeek-V4.1-Flash",
+  "config_id_basis": "沿用同型号既有聚合标签；实际模型由原生 providerData 核实为 deepseek-v4.1-flash",
+  "config_file": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V4.1-Flash\\20261125-144831\\config.json",
+  "config_file_sha256": "见本事件 after_write_sha256 字段，写入后由 shell 计算并回填于 events 目录同名 .sha256 文件",
+  "host": {"product": "WorkBuddyPro", "version": "5.11.0.1755", "kind": "workbuddy-desktop"},
+  "model": {
+    "selected_in_ui": null,
+    "selected_in_ui_missing_reason": "界面控件未暴露给执行上下文",
+    "request_model_id": "deepseek-v4.1-flash",
+    "observed_model": "deepseek-v4.1-flash",
+    "observed_model_display_name": "DeepSeek-V4.1-Flash",
+    "observed_model_display_name_source": "会话系统提示所述模型名，非界面读取",
+    "thinking_strength": null,
+    "thinking_strength_missing_reason": "原生 JSONL 无 reasoningEffort 字段，仅 reasoning 内容块，不等价于档位"
+  },
+  "environment": {
+    "internet_environment": "cloudhosted",
+    "internet_environment_source": "CODEBUDDY_INTERNET_ENVIRONMENT",
+    "difference_from_previous_round": "同 config_id 上一轮 20261124-144123 为 internal 且宿主 5.11.3；本轮宿主 5.11.0.1755、cloudhosted。模型配置相同，环境不同，已在 config.json 明示"
+  },
+  "tools": {
+    "permission_mode": "会话默认，未修改",
+    "filesystem": "本机读写可用",
+    "external_systems_used": false,
+    "mcp_or_connector_used": false
+  },
+  "skills": {
+    "explicitly_selected": [],
+    "installed_during_run": false,
+    "user_skill_dir": "C:\\Users\\Admin\\.workbuddypro\\skills",
+    "project_skill_dir_present": false
+  },
+  "budget": {"wall_seconds_suggested": 1800, "tool_calls_suggested": 100, "host_enforced": false},
+  "record_source": "agent_observed"
+}

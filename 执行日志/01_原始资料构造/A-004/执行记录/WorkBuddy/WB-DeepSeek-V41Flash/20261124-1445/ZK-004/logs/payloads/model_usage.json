@@ -1,0 +1,15 @@
+{
+  "usage_source": "native.session.jsonl providerData.rawUsage（workbuddy_monitor.py 逐调用暂存）",
+  "final_totals_ref": "NATIVE_USAGE_SUMMARY（stop 后由监控器写入 run.log，本事件之后生成）",
+  "values_here": null,
+  "values_missing_reason": "最终答复与停止后的收尾调用尚未落盘；此时固化总量会漏掉最后一次 usage，故不在本事件写数值",
+  "scope": "supplied_session_recorded_calls",
+  "scope_note": "会话级总量，包含监控准备、日志写入、材料读取与最终答复；不能作为纯业务 Token，也不跨题分摊",
+  "model_reported": "deepseek-v4.1-flash",
+  "requested_model_id": "deepseek-v4.1-flash",
+  "deduplication": "按 usage_key=[session_id, conversation_request_id, 'message', message_id] 去重；后续出现冲突副本时以 NATIVE_USAGE_SUMMARY 为准",
+  "provisional_events": "run.log 中已存在多条 provisional=true 的 MODEL_USAGE，逐条对应原生行号，可在总量冲突时回溯",
+  "billing_verified": false,
+  "cache_fields_note": "原生含 prompt_cache_hit_tokens / cached_tokens；缓存明细不计入输入输出总量",
+  "operator_note": "用户在最终回复后执行 stop，监控器再读一次文件并写 monitor_summary.json；停止标记不证明账单已完整落盘，session_completion_verified 保持 false"
+}

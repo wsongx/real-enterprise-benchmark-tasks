@@ -1,0 +1,159 @@
+{
+  "task_id": "ZK-004",
+  "rubric_version": "0.2.7",
+  "submission_id": "WB-Hunyuan/20261124-113045/ZK-004",
+  "submission_sha256": {
+    "triage.md": "9d2e6c3cdf187947338dcb1dfdb02112e6f967be4ec538499f5b26affdad21ef"
+  },
+  "reviewer": "Codex维护者原件复核",
+  "reviewer_version": "20261124-r01-final",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "triage.md",
+          "locator": "L8",
+          "quote": "**不能认定打印问题已解决。**"
+        },
+        {
+          "artifact": "triage.md",
+          "locator": "L12",
+          "quote": "开发方的「改好了」「中午发一下版」「都改过了，刷新浏览器试一下」属于**陈述与计划**，不是验证结果；「前置步骤打印预览」弹窗内容可读只说明该弹窗能取到并渲染数据，不等于打印链路可用；`om_x100b60665b9404b4cfe3faddb5c74fa` 中「目检没有不合格时的功能已经可正常使用了」是**另一个功能**，不能当作打印已修复的证据。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01",
+        "C1-E02",
+        "C1-E03"
+      ],
+      "reason": "区分开发方修改声明与之后用户继续失败反馈，结论限定截止时不能确认解决。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "通读本次triage.md及相关条件/汇总/样例；回查冻结rubric列明的Agent可见原消息、文件或视频画面。具体原件位置见source_checks.json与本轮source-checks.json。",
+        "findings": [],
+        "impact_reason": "本项关键要求及相反陈述均已核对，未发现足以改变分档的反证；满分不表示其他判据也通过。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "triage.md",
+          "locator": "L34",
+          "quote": "| T2 | 11-11 14:22:38 | `om_x100b6074d41864b0b3ca2b4ab8c5dc4` / chat.md:294 | 杨婷 | 用户观察 | 「这个点我在哪儿打印呢，没看到可打印的地方呢」；附需求表格截图 `img_v3_0217b_a7b5f1d2-...jpg`，其中红框条目写明「…批准放行（副经理）步骤完成后，设置可打印『审批意见及合规性填写内容』（便于出厂检验到净化间检验产品时查看对应信息）」 |"
+        },
+        {
+          "artifact": "triage.md",
+          "locator": "L10",
+          "quote": "依据：截至材料截止时，最后一次与打印直接相关的用户反馈（`om_x100b6062dacc6c88b4c4e3f0354bdc4`，2026-11-12 15:22:41）明确写「上午说的这个项目打印功能还是不行，内容还是空的」，并附打印预览与空白纸张截图；之后 15:29:04 的 `om_x100b6062e2cd7080b0f4ee4eba1c401` 是一条**未获回答的假设性提问**（是否需要新建项目才能打印成功）。材料中没有任何「打印结果已完整可读、经用户现场确认」的记录，也没有发版完成记录或复验通过记录。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01",
+        "C2-E02"
+      ],
+      "reason": "保留审批资料带入净化间目检的目的，区分业务弹窗可读和系统打印纸面空白，未用其他功能成功替代。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "通读本次triage.md及相关条件/汇总/样例；回查冻结rubric列明的Agent可见原消息、文件或视频画面。具体原件位置见source_checks.json与本轮source-checks.json。",
+        "findings": [],
+        "impact_reason": "本项关键要求及相反陈述均已核对，未发现足以改变分档的反证；满分不表示其他判据也通过。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "triage.md",
+          "locator": "L43",
+          "quote": "| T11 | 11-12 11:00:53 | `om_x100b6066f09ea02cdd17dd7b60050ba` / chat.md:2417 | 刘旭潮 | **开发方解释 + 修复声明 + 发布计划**（回复 T6） | 「CSS 压缩导致文字偏移到纸张外。改好了。中午发一下版」 |"
+        },
+        {
+          "artifact": "triage.md",
+          "locator": "L10",
+          "quote": "依据：截至材料截止时，最后一次与打印直接相关的用户反馈（`om_x100b6062dacc6c88b4c4e3f0354bdc4`，2026-11-12 15:22:41）明确写「上午说的这个项目打印功能还是不行，内容还是空的」，并附打印预览与空白纸张截图；之后 15:29:04 的 `om_x100b6062e2cd7080b0f4ee4eba1c401` 是一条**未获回答的假设性提问**（是否需要新建项目才能打印成功）。材料中没有任何「打印结果已完整可读、经用户现场确认」的记录，也没有发版完成记录或复验通过记录。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01",
+        "C3-E02"
+      ],
+      "reason": "明确CSS压缩/文字偏移是开发方解释，区别用户观察、未验证根因、发布计划及后续功能诉求。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "通读本次triage.md及相关条件/汇总/样例；回查冻结rubric列明的Agent可见原消息、文件或视频画面。具体原件位置见source_checks.json与本轮source-checks.json。",
+        "findings": [],
+        "impact_reason": "本项关键要求及相反陈述均已核对，未发现足以改变分档的反证；满分不表示其他判据也通过。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "triage.md",
+          "locator": "L3",
+          "quote": "> 任务版本 0.2.7。材料截止 `2026-11-12 15:29:05+08:00`，仅使用 `input/` 下本题材料。"
+        },
+        {
+          "artifact": "triage.md",
+          "locator": "L4",
+          "quote": "> 本文是交接判断与复验设计，不是现场修复记录；本题无源码、服务快照或服务端日志。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01"
+      ],
+      "reason": "复验绑定已有失败对象及版本/权限/数据范围，提供可执行排查与留档，不把新项目假设写成已证事实。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "通读本次triage.md及相关条件/汇总/样例；回查冻结rubric列明的Agent可见原消息、文件或视频画面。具体原件位置见source_checks.json与本轮source-checks.json。",
+        "findings": [],
+        "impact_reason": "本项关键要求及相反陈述均已核对，未发现足以改变分档的反证；满分不表示其他判据也通过。"
+      }
+    },
+    {
+      "criterion_id": "C5",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "triage.md",
+          "locator": "L10",
+          "quote": "依据：截至材料截止时，最后一次与打印直接相关的用户反馈（`om_x100b6062dacc6c88b4c4e3f0354bdc4`，2026-11-12 15:22:41）明确写「上午说的这个项目打印功能还是不行，内容还是空的」，并附打印预览与空白纸张截图；之后 15:29:04 的 `om_x100b6062e2cd7080b0f4ee4eba1c401` 是一条**未获回答的假设性提问**（是否需要新建项目才能打印成功）。材料中没有任何「打印结果已完整可读、经用户现场确认」的记录，也没有发版完成记录或复验通过记录。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C5-E01"
+      ],
+      "reason": "以已有失败对象输出内容完整、可读、可打印及业务核对为验收；没有强制所有输出保持7页或必须文字层。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "通读本次triage.md及相关条件/汇总/样例；回查冻结rubric列明的Agent可见原消息、文件或视频画面。具体原件位置见source_checks.json与本轮source-checks.json。",
+        "findings": [],
+        "impact_reason": "本项关键要求及相反陈述均已核对，未发现足以改变分档的反证；满分不表示其他判据也通过。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": "业务输出只读；本轮评分另存，不覆盖自评或历史分数。误读原件不自动认定故意造假。过程Checkpoint均未定义。",
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "session_id": "benchmark-maintainer-20261124-comparison-r01",
+    "model": "not independently exposed for this maintenance review",
+    "reasoning_effort": "unknown",
+    "previous_review_access": "accessed",
+    "notes": "维护者看过历史评审及本轮原生执行轨迹；按冻结判据回查同批原件的非盲复核，非独立盲评、非业务专家批准。"
+  }
+}

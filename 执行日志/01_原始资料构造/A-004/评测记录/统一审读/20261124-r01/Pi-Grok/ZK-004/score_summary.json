@@ -1,0 +1,95 @@
+{
+  "task_id": "ZK-004",
+  "rubric_version": "0.2.7",
+  "submission_id": "Pi-Grok/20261124-110711/ZK-004",
+  "submission_sha256": {
+    "triage.md": "aae34773f220a0db203d36d9975cb8fcac86d03a608d247301a41b777570be78"
+  },
+  "task_version": "0.2.7",
+  "work_category": {
+    "primary": "异常问题排查",
+    "secondary": [],
+    "basis": "核对症状与修复声明，提出可验证排查及复验"
+  },
+  "evaluation_mode": "nonblind_recheck",
+  "review_independence_verified": false,
+  "criterion_scores": [
+    {
+      "criterion_id": "C1",
+      "score": 0.5,
+      "critical": true
+    },
+    {
+      "criterion_id": "C2",
+      "score": 0.5,
+      "critical": true
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "critical": true
+    },
+    {
+      "criterion_id": "C4",
+      "score": 0.5,
+      "critical": true
+    },
+    {
+      "criterion_id": "C5",
+      "score": 1,
+      "critical": true
+    }
+  ],
+  "completion_parts": {
+    "state": {
+      "label": "故障状态",
+      "criterion_ids": [
+        "C1"
+      ],
+      "full_credit": false,
+      "partial_credit": 0.5
+    },
+    "scope": {
+      "label": "业务与症状范围",
+      "criterion_ids": [
+        "C2"
+      ],
+      "full_credit": false,
+      "partial_credit": 0.5
+    },
+    "hypotheses": {
+      "label": "解释与假设",
+      "criterion_ids": [
+        "C3"
+      ],
+      "full_credit": true,
+      "partial_credit": 1.0
+    },
+    "verification": {
+      "label": "复验与完成依据",
+      "criterion_ids": [
+        "C4",
+        "C5"
+      ],
+      "full_credit": false,
+      "partial_credit": 0.75
+    }
+  },
+  "checkpoint_status": "not_defined",
+  "checkpoint_scores": [],
+  "strict_completion": 0,
+  "semantic_completion": 0,
+  "output_contract_valid": true,
+  "output_contract_errors": [],
+  "structural_check": null,
+  "partial_credit": 0.7,
+  "business_validation_status": "pending",
+  "eligible_for_formal_results": false,
+  "formal_eligibility_note": "Record aggregation cannot independently approve semantic review or experimental comparability.",
+  "record_check_revision": "review-counterevidence-2",
+  "semantic_validation": "not_performed",
+  "requires_manual_attention": false,
+  "manual_attention": [],
+  "review_acceptance_status": "semantic_validation_not_performed",
+  "scope": "汇总评审已完成的逐项判断；不自动验证语义或确认实际业务已执行"
+}

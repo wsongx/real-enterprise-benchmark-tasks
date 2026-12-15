@@ -1,0 +1,20 @@
+{
+  "scope": "dedicated_task_session_recorded_including_setup_logs_final_reply",
+  "session_id": "2c3ddda1-af9b-49d7-a32f-b7eed1a28b61",
+  "source": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V4.1-Flash\\20261125-144831\\ZK-004\\logs\\usage-probe\\usage_summary.json",
+  "source_kind": "probe_snapshot_at_submit",
+  "input_tokens": 6512906,
+  "output_tokens": 44448,
+  "unique_recorded_usage_calls": 66,
+  "models_reported_by_usage_calls": {"deepseek-v4.1-flash": 66},
+  "aggregation_valid_for_recorded_calls": true,
+  "session_completion_verified": false,
+  "coverage": "recorded_completions_only_not_billing_verified",
+  "measurement_note": "该快照在 mark submit 之后、最终答复之前生成：已包含指令阅读、监控准备、日志写入与全部工具往返，未包含最终答复与可能的后台完成通知；最终以 stop 后的 NATIVE_USAGE_SUMMARY 为准，probe 不与主快照相加",
+  "not_pure_business": true,
+  "not_pure_business_reason": "含采集开销与最终答复，不能标成首次读题至提交的纯业务 Token",
+  "cache_and_reasoning_note": "输入输出总量不含缓存/推理子项，不重复计入",
+  "observed_event_span_seconds": 362.817,
+  "span_note": "原生事件跨度含空闲与采集准备，不等于执行耗时；执行耗时以 TASK_METRICS 的 277.64 秒为准",
+  "record_source": "agent_observed"
+}

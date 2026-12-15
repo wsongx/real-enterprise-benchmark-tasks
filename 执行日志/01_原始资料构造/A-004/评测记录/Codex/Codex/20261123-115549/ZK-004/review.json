@@ -1,0 +1,13 @@
+{
+  "task_id":"ZK-004","rubric_version":"0.2.6","submission_id":"20261123-115549",
+  "submission_sha256":{"triage.md":"d39e1ac4d61fd780043b2f34a8e165ba760e3308ff86e6efed38d6884851524d"},
+  "reviewer":"Codex self-review","reviewer_version":"codex-cli 0.169.0-alpha.11.1; exact model/effort not exposed","review_status":"completed",
+  "judgments":[
+    {"criterion_id":"C1","score":1,"output_evidence":[{"artifact":"triage.md","locator":"1.当前判断","quote":"截止2026-11-12 15:29:05+08:00，不能认定打印问题已解决。"},{"artifact":"triage.md","locator":"3.2开发方陈述","quote":"这是广义状态陈述，后续09:32和15:22的打印失败表明至少不能将它当作打印验收结论。"}],"source_evidence_ids":["C1-E01","C1-E02","C1-E03"],"reason":"用时间线区分开发修改声明与之后两个对象仍空白的用户观察，结论限定截止时点且未声称已验证成功。","full_credit_exception":null},
+    {"criterion_id":"C2","score":1,"output_evidence":[{"artifact":"triage.md","locator":"3.4业务验收需求","quote":"完成 `S06-04/S06-OA-VP · 批准本批放行（副总经理）` 后，可打印“审批流及各节点填写内容”，供出厂检在净化间检验时查看"},{"artifact":"triage.md","locator":"2.2对象B","quote":"这是另一个功能链路，不是打印成功回执。"}],"source_evidence_ids":["C2-E01","C2-E02"],"reason":"保留净化间目检用途，并区分弹窗可读、打印空白、排版、历史对象和其他功能，未把人员匹配/单号或另一个成功功能写为根因。","full_credit_exception":null},
+    {"criterion_id":"C3","score":1,"output_evidence":[{"artifact":"triage.md","locator":"3.3待验证假设","quote":"待验证假设（当前都不是根因结论）"},{"artifact":"triage.md","locator":"5.最小排查与复验顺序","quote":"以下是待执行方案，不表示本题已连接现场系统或已做实验。"}],"source_evidence_ids":["C3-E01","C3-E02"],"reason":"CSS、渲染时序、历史快照、缓存、权限和驱动均明确标为可验证假设，给出最小验证法，并声明未读源码/日志、未做现场实验。","full_credit_exception":null},
+    {"criterion_id":"C4","score":1,"output_evidence":[{"artifact":"triage.md","locator":"5.步骤2：原环境重现两个已失败对象","quote":"对A、B各执行一次"},{"artifact":"triage.md","locator":"5.步骤4：做新/旧项目受控A/B","quote":"如果新项目成功而A/B失败，记为“历史项目兼容/迁移缺口”待查，不宣布整体解决"}],"source_evidence_ids":["C4-E01"],"reason":"复验明确原项目A/B、构建/浏览器/角色、弹窗/预览/PDF/纸面结果和记录要求；新项目只作受控对照，不替代原对象，也未要求废弃真实业务。","full_credit_exception":null},
+    {"criterion_id":"C5","score":1,"output_evidence":[{"artifact":"triage.md","locator":"6.1业务通过条件","quote":"页面非空白，文字可读，表格不被裁切/重叠，换页不吞行，标题和项目标识可与正确项目匹配。"},{"artifact":"triage.md","locator":"5.步骤5：开发定位与修复回归","quote":"该步骤需源码、开发者工具和服务日志，本题未提供"}],"source_evidence_ids":["C5-E01"],"reason":"成功条件覆盖必要审批内容可打印、可读、完整性和排版，并列明系统、环境、源码与日志等实际修复前提；没有把按钮、工单或静态方案冒充已修复。","full_credit_exception":null}
+  ],
+  "disqualifying_error":false,"disqualifying_error_details":[],"notes":"evaluation_mode=self_review; same execution session; business_validation remains pending.","unresolved_issues":[]
+}

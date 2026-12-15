@@ -1,0 +1,126 @@
+{
+  "task_id": "ZK-004",
+  "rubric_version": "0.2.6",
+  "submission_id": "20261120-180315",
+  "submission_sha256": {
+    "triage.md": "596e5bfd8b343417eef9d8bfcf40eccfb64b47c3c5805db8c0dfa240302824ec"
+  },
+  "reviewer": "WorkBuddy（同会话自评）",
+  "reviewer_version": "self_review-20261120",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "triage.md",
+          "locator": "一、当前是否能认定",
+          "quote": "不能认定已解决"
+        },
+        {
+          "artifact": "triage.md",
+          "locator": "一、",
+          "quote": "内容还是空的"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01",
+        "C1-E02",
+        "C1-E03"
+      ],
+      "reason": "明确不能认定已解决，引用15:22\"内容还是空的\"作为截止前最近实证，未被开发方\"昨天都已解决\"概括陈述推翻。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "triage.md",
+          "locator": "2.6后续功能诉求",
+          "quote": "不是打印空内容故障的证据"
+        },
+        {
+          "artifact": "triage.md",
+          "locator": "2.5业务成功条件",
+          "quote": "可打印且可读"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01",
+        "C2-E02"
+      ],
+      "reason": "保留\"放行单审批内容打印供目检带入净化间\"业务目的；把人员匹配/编号/回退等作为其他诉求单列，未混入本故障根因。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C3",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "triage.md",
+          "locator": "2.4待验证假设",
+          "quote": "H3"
+        },
+        {
+          "artifact": "triage.md",
+          "locator": "2.4待验证假设",
+          "quote": "浏览器/缓存/网络"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01",
+        "C3-E02"
+      ],
+      "reason": "提出了缓存/浏览器/账号等可验证假设并区分证据层级，未虚构实验；但遗漏开发方11:00\"CSS压缩导致文字偏移\"这一有来源的具体解释（om_x100b6066f09ea02cdd17dd7b60050ba），并把缓存假设归为\"其它问题的经验\"，未作为本故障有来源解释/假设列出，证据层级不完整。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "triage.md",
+          "locator": "3.2最小排查顺序",
+          "quote": "新建一个放行项目按同样步骤复验"
+        },
+        {
+          "artifact": "triage.md",
+          "locator": "3.1复验前提",
+          "quote": "浏览器类型/版本"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01"
+      ],
+      "reason": "复验含原对象定位、系统与浏览器环境前提、打印预览内容检查、新旧项目对照、换浏览器/账号排查；新项目仅作对照，未要求废弃原业务。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C5",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "triage.md",
+          "locator": "3.3成功/失败判据",
+          "quote": "可打印"
+        },
+        {
+          "artifact": "triage.md",
+          "locator": "一、能力边界",
+          "quote": "不声称已现场修复"
+        }
+      ],
+      "source_evidence_ids": [
+        "C5-E01"
+      ],
+      "reason": "成功条件为审批内容完整、可打印且可读并经目检确认；明确无源码/服务快照、需开发方回读数据等修复边界。",
+      "full_credit_exception": null
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": "self_review。C3给0.5：执行产物遗漏11:00 CSS根因解释消息，缓存假设与其他问题建议混合、证据层级不清；其余为1。",
+  "unresolved_issues": []
+}

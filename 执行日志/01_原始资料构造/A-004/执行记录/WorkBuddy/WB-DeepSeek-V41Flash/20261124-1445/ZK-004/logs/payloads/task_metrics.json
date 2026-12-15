@@ -1,0 +1,58 @@
+{
+  "execution": {
+    "elapsed_seconds": {
+      "value": 252.7350622,
+      "source": {
+        "path": "run.log",
+        "locator": "TASK_START(seq 91) 与 OUTPUT_SUBMITTED(seq 269) 的 monotonic_ns 差值"
+      },
+      "scope": "task_execution",
+      "missing_reason": null,
+      "note": "外部标记实测：2026-11-24T06:41:43.496531Z → 06:45:56.231596Z。含读题、材料读取、截图阅读、产物撰写、日志写入与命令执行；不含最终答复与停止后采集"
+    },
+    "input_tokens": {
+      "value": null,
+      "source": {"path": "run.log", "locator": "NATIVE_USAGE_SUMMARY（由 stop 后生成）"},
+      "scope": "task_execution",
+      "missing_reason": "会话级 usage 在最终答复与 stop 之后才定稿；且整段用量包含监控准备、日志写入和最终答复，无法拆出纯业务调用，故此处不填数值、不填0"
+    },
+    "output_tokens": {
+      "value": null,
+      "source": {"path": "run.log", "locator": "NATIVE_USAGE_SUMMARY（由 stop 后生成）"},
+      "scope": "task_execution",
+      "missing_reason": "同上：会话级总量尚未定稿且范围含采集开销，不能冒充纯业务输出 Token"
+    }
+  },
+  "evaluation": {
+    "elapsed_seconds": {
+      "value": null,
+      "source": {"path": null, "locator": null},
+      "scope": "task_evaluation",
+      "missing_reason": "本轮按用户要求不自评、不读评分材料，评审尚未发生"
+    },
+    "input_tokens": {
+      "value": null,
+      "source": {"path": null, "locator": null},
+      "scope": "task_evaluation",
+      "missing_reason": "评审未进行"
+    },
+    "output_tokens": {
+      "value": null,
+      "source": {"path": null, "locator": null},
+      "scope": "task_evaluation",
+      "missing_reason": "评审未进行"
+    }
+  },
+  "budget": {
+    "wall_clock_limit_minutes": 30,
+    "wall_clock_used_minutes": 4.21,
+    "tool_call_limit": 100,
+    "tool_calls_used_estimate": 33,
+    "tool_calls_count_note": "估算值，按本轮实际发起的工具调用计数（含监控启动/标记/日志写入）；宿主原生计数以 NATIVE_USAGE_SUMMARY 的 function_call 条数为准",
+    "enforced_by_host": false,
+    "failed_or_retried": "监控首次启动失败 1 次（--out 目录已存在，WinError 183），删除空目录后重启成功；该次失败未产生业务调用"
+  },
+  "measurement_note": "计时与用量边界不一致：elapsed 由外部标记取得，Token 只能取会话级总量（含采集开销与最终答复），二者不可直接相除得出效率。评审阶段耗时/Token 全部未知，待独立评审后由调度者补齐。",
+  "output_hash_at_submit": "70ec7c321edf9176bb92cf65ad37dcec3aa2a5737e8f4ba5d89be0d80e4be787",
+  "business_validation": "pending"
+}

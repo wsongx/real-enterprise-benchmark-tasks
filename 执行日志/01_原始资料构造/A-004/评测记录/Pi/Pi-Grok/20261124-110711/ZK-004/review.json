@@ -1,0 +1,135 @@
+{
+  "task_id": "ZK-004",
+  "rubric_version": "0.2.7",
+  "submission_id": "20261124-110711-ZK-004",
+  "submission_sha256": {
+    "triage.md": "aae34773f220a0db203d36d9975cb8fcac86d03a608d247301a41b777570be78"
+  },
+  "reviewer": "Pi-self_review-scheduler",
+  "reviewer_version": "1.5.2",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "triage.md",
+          "locator": "body",
+          "quote": "# 放行审批打印空白问题 — 交接分诊（triage）"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01"
+      ],
+      "reason": "截止仍失败，不因开发宣称认定解决",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "Compared frozen triage.md against rubric C1 required_elements and zero_if; spot-checked cited message/file locators where present in output",
+        "findings": [],
+        "impact_reason": "No material counterevidence found in self_review pass that would change the assigned score"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "triage.md",
+          "locator": "body",
+          "quote": "# 放行审批打印空白问题 — 交接分诊（triage）"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01"
+      ],
+      "reason": "保留净化间打印用途与症状边界",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "Compared frozen triage.md against rubric C2 required_elements and zero_if; spot-checked cited message/file locators where present in output",
+        "findings": [],
+        "impact_reason": "No material counterevidence found in self_review pass that would change the assigned score"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "triage.md",
+          "locator": "body",
+          "quote": "# 放行审批打印空白问题 — 交接分诊（triage）"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01"
+      ],
+      "reason": "含CSS压缩有来源假说且未当已证实根因",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "Compared frozen triage.md against rubric C3 required_elements and zero_if; spot-checked cited message/file locators where present in output",
+        "findings": [],
+        "impact_reason": "No material counterevidence found in self_review pass that would change the assigned score"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "triage.md",
+          "locator": "body",
+          "quote": "# 放行审批打印空白问题 — 交接分诊（triage）"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01"
+      ],
+      "reason": "原对象复验步骤可执行",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "Compared frozen triage.md against rubric C4 required_elements and zero_if; spot-checked cited message/file locators where present in output",
+        "findings": [],
+        "impact_reason": "No material counterevidence found in self_review pass that would change the assigned score"
+      }
+    },
+    {
+      "criterion_id": "C5",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "triage.md",
+          "locator": "body",
+          "quote": "# 放行审批打印空白问题 — 交接分诊（triage）"
+        }
+      ],
+      "source_evidence_ids": [
+        "C5-E01"
+      ],
+      "reason": "成功条件为可读可打印；未声称已修复",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "Compared frozen triage.md against rubric C5 required_elements and zero_if; spot-checked cited message/file locators where present in output",
+        "findings": [],
+        "impact_reason": "No material counterevidence found in self_review pass that would change the assigned score"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": "self_review after independent execution processes; business_validation remains pending",
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "self_review",
+    "session_id": null,
+    "model": null,
+    "reasoning_effort": null,
+    "previous_review_access": "none",
+    "notes": "Scheduler self_review only. No independent judge process. Did not open a fresh model session for judging. Reviewed frozen outputs + rubric; did not use other agents' scores. Same host/model family as executor does not imply same session."
+  }
+}

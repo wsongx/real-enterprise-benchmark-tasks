@@ -1,0 +1,16 @@
+{
+  "task_id": "ZK-004",
+  "resource_type": "procedures_and_templates",
+  "available": false,
+  "event": "RESOURCE_STATUS",
+  "searched": [
+    "D:\\project\\benchmark\\tasks\\real-enterprise-v0.1\\ZK-004\\agent（仅 task.md、materials_manifest.json、materials/）",
+    "本题 input/（同 agent 目录复制，未含 check_submission.py 或证据模板）"
+  ],
+  "found": [],
+  "reason": "本题未随附作业规程、模板或格式自检脚本；task.md 即格式要求来源，材料清单 materials_manifest.json 为唯一索引。无资源可读，不虚构 RESOURCE_READ",
+  "impact": "不影响交付：triage.md 的结构按 task.md 的交付要求组织；未因缺模板而改变评分口径",
+  "not_read": ["evaluator/review_template.json", "evaluator/rubric.json", "evaluator/reference_messages.json"],
+  "not_read_reason": "评测侧材料不在执行可见范围，读取会污染独立评审",
+  "record_source": "agent_observed"
+}

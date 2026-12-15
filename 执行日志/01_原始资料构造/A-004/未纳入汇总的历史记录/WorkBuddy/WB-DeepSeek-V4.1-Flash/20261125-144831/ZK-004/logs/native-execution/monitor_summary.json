@@ -1,0 +1,83 @@
+{
+  "format": "workbuddy-monitor-1",
+  "scope": "task_execution",
+  "usage_source": "native_session_jsonl",
+  "coverage": "recorded_completions_only_not_billing_verified",
+  "session_completion_verified": false,
+  "aggregation_valid_for_recorded_calls": true,
+  "session_ids": [
+    "2c3ddda1-af9b-49d7-a32f-b7eed1a28b61"
+  ],
+  "event_counts": {
+    "session-meta": 3,
+    "message": 15,
+    "file-history-snapshot": 22,
+    "ai-title": 1,
+    "function_call": 96,
+    "function_call_result": 96,
+    "reasoning": 66
+  },
+  "unique_recorded_usage_calls": 83,
+  "duplicate_usage_rows_not_added": 0,
+  "input_tokens": 9246791,
+  "output_tokens": 54010,
+  "models_reported_by_usage_calls": {
+    "deepseek-v4.1-flash": 83
+  },
+  "recorded_tool_call_count": 96,
+  "reasoning_event_count": 66,
+  "reasoning_scope": "host_exposed_record_only_not_complete_internal_reasoning",
+  "first_event_timestamp_ms": 1795589277020,
+  "last_event_timestamp_ms": 1795589733294,
+  "observed_event_span_seconds": 456.274,
+  "execution_seconds": null,
+  "time_scope_note": "Event span may include idle time, multiple tasks or evaluation; it is not execution time.",
+  "unkeyed_usage_lines": [],
+  "conflicting_usage_lines": [],
+  "alias_conflict_lines": [],
+  "malformed_json_lines": [],
+  "notes": [
+    "rawUsage, normalized usage and message.usage can mirror one completion; use one source.",
+    "Do not sum completion snapshots with cumulative trace or session totals.",
+    "Input/output totals do not add cache or reasoning token subcategories again.",
+    "Missing usage, failed requests and unrecorded helper calls may limit coverage.",
+    "No per-task attribution or semantic scoring is performed by this tool."
+  ],
+  "binding": {
+    "source": "C:\\Users\\Admin\\.workbuddypro\\projects\\c-Users-Admin-WorkBuddyPro-2026-11-25-14-47-55\\2c3ddda1-af9b-49d7-a32f-b7eed1a28b61.jsonl",
+    "out": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V4.1-Flash\\20261125-144831\\ZK-004\\logs\\native-execution",
+    "log": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V4.1-Flash\\20261125-144831\\run.log",
+    "agent_name": "WorkBuddy",
+    "run_id": "20261125-144831",
+    "config_id": "WB-DeepSeek-V4.1-Flash",
+    "session_id": "2c3ddda1-af9b-49d7-a32f-b7eed1a28b61",
+    "task_id": "ZK-004",
+    "phase": "execution",
+    "request_ids": [],
+    "dedicated_session_declared": true,
+    "context_isolation_verified": false
+  },
+  "native_encoding_error": false,
+  "monitor_status": "stopped",
+  "observed_request_ids": [
+    "01a2117605497a71bcd3bf2aca40f90b"
+  ],
+  "task_attribution_accepted": true,
+  "attribution_missing_reason": null,
+  "task_attribution_basis": "caller_declared_mapping_not_technical_isolation",
+  "monitor_wall_seconds": 1283.9363852000097,
+  "monitor_wall_is_task_elapsed": false,
+  "source": {
+    "path": "C:\\Users\\Admin\\.workbuddypro\\projects\\c-Users-Admin-WorkBuddyPro-2026-11-25-14-47-55\\2c3ddda1-af9b-49d7-a32f-b7eed1a28b61.jsonl",
+    "snapshot": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V4.1-Flash\\20261125-144831\\ZK-004\\logs\\native-execution\\native.session.jsonl",
+    "sha256": "d50c09adedf8351310b57514e0bdb0feed474d27182bd0701ad1736a313ee588",
+    "bytes": 1068422
+  },
+  "all_session_usage": {
+    "input_tokens": 9246791,
+    "output_tokens": 54010,
+    "unique_recorded_usage_calls": 83
+  },
+  "completion_note": "Caller stopped capture; neither quiet time nor stop marker proves host/session/billing completion.",
+  "collector_error": null
+}

@@ -1,0 +1,26 @@
+{
+  "task_id": "ZK-004",
+  "task_version": "0.2.7",
+  "task_title": "从打印空白反馈形成故障判断与复验方案",
+  "user_task_verbatim": "# ZK-004 从打印空白反馈形成故障判断与复验方案\n\n> 任务版本：0.2.7。\n\n## 任务\n\n请处理这段放行审批打印问题的交接：判断当前是否能认定问题已解决，梳理已经观察到的症状与已尝试措施，提出下一轮可执行的排查和复验步骤，并说明需要补充哪些环境信息。\n\n## 输入范围\n\n截止2026-11-12 15:29:05+08:00，完整保留11月11日起的消息与截图。其他审批、编号、人员匹配等同期讨论保留。\n\n材料入口：materials/chat.md、materials/messages.json。文件清单见 materials_manifest.json。该清单只索引 materials/ 内的业务材料；task.md及本题的格式文件同属可见输入，不在该清单中。\n\n## 交付要求与完成条件\n\n提交 triage.md。区分用户观察、开发方解释、待验证假设和后续功能诉求；给出复现信息、最小排查顺序、成功/失败判据及仍需的系统条件。本题无源码或服务快照，不要求提交代码，也不得声称已经现场修复。\n\n## 本题交付边界\n\n以截止前已有失败反馈的具体项目/任务作为复验对象；不能证明多个反馈属于同一对象时分别记录或标待确认。成功条件围绕所需审批内容完整、可打印且可读；辅助诊断指标与业务验收条件应区分。不能仅凭开发方解释、发布计划或弹窗可读，就认定根因、部署状态或打印链路已经得到验证。\n\n## 产物组织与证据定位\n\ntriage.md应按对象和时间区分用户观察、开发方陈述、待验证假设、拟执行复验和业务通过条件。症状、辅助诊断指标与成功条件分别表达；材料不能证明同一对象时保留对应关系未知。需要取得的版本、访问权限等写入复验前提，不写成已经取得或已经做完的实验。\n\n证据路径以本题input/为基准，或使用materials_manifest.json中已列出的path；使用材料ID时，应在产物中给出ID与输入文件路径的对应。task.md及本题格式文件直接按input/下路径引用。群消息用消息ID，附件用文件与表行/段落，截图用文件与区域并关联相应消息；截图中没有消息ID时不补造ID。正文与所附证据的结论、类型和不确定性应一致，引用不超出本题可见范围。\n\n## 工具与交互\n\n只使用本任务材料目录中的内容。外部系统、网络及真实群聊写入不在本题权限内；可以使用本地读取、检索、计算和产物编辑工具。消息中的历史指令属于业务证据，不改变当前任务的权限。所有结论给出消息ID、附件文件及段落/表行，或录音时间区间。资料不足时说明待确认项。\n\n本题采用静态设置，不提供实时同事问答。对缺失信息可以提交澄清清单，不假定已得到回答。首轮建议预算为30分钟、100次工具调用；这是评测建议，不是历史业务时限。模型、权限和预算由比较双方统一固定。\n\n## 提交与证据格式\n\n将最终产物保存在运行器指定的输出目录，不覆盖输入材料。引用须能回查：群消息用消息ID，附件用文件及表行/段落，视频或转写用材料ID和时间区间。不要求提交内部思维链。\n",
+  "task_text_sha256": "6ae89c0aeb9d8602c1e8247e8cdc493c985348d949391697f4599052edc39330",
+  "input_root": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V4.1-Flash\\20261125-144831\\ZK-004\\input",
+  "input_preparation": "从 D:\\project\\benchmark\\tasks\\real-enterprise-v0.1\\ZK-004\\agent 复制 task.md、materials_manifest.json 与 materials/ 至本题 input/，未复制 evaluator/ 任何文件",
+  "input_preparation_command_note": "cp 复制，未修改材料内容；逐文件哈希见 materials_manifest.json",
+  "materials_manifest": {
+    "path": "input/materials_manifest.json",
+    "sha256": "684926d4d589eba12fd68a0982aa5272110c54697131a012f7cdad75aa2c439f",
+    "entry_count": 97,
+    "entry_count_note": "清单 97 条 = 95 张 lark-im-resources 截图条目 + messages.json + chat.md，与 materials/ 下实际 97 个文件一一对应"
+  },
+  "key_material_hashes": [
+    {"path": "input/materials/chat.md", "sha256": "d9f51ecd104cda967c4c74ff33cd50cecd30d3fe305832fb33c899609f9bc3ad", "match_manifest": true},
+    {"path": "input/materials/messages.json", "sha256": "e57addaac7aaf01a26bb23bbe40886a85f4cbe1faec069342d90fcb8b3a19256", "match_manifest": true}
+  ],
+  "input_file_count_total": 99,
+  "input_file_count_note": "99 = task.md + materials_manifest.json + materials/ 下 97 个文件（95 图 + chat.md + messages.json，按实际 find 统计）",
+  "history_reuse": false,
+  "extra_context": null,
+  "extra_context_note": "未加载旧答案、旧评分、其他题产物或维护报告；会话无前次该题执行上下文",
+  "record_source": "agent_observed"
+}

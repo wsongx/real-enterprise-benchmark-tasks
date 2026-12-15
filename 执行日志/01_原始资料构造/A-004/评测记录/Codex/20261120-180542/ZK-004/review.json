@@ -1,0 +1,55 @@
+{
+  "task_id": "ZK-004",
+  "rubric_version": "0.2.6",
+  "submission_id": "Codex/20261120-180542/ZK-004",
+  "submission_sha256": {"triage.md":"3d6c20282f6efb72dccc85bb0c94f521a67116232aaad53529d660a92ddccd6e"},
+  "reviewer": "Codex self-review",
+  "reviewer_version": "unknown-host-not-provided",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [{"artifact":"triage.md","locator":"1. 结论","quote":"不能认定问题已解决"},{"artifact":"triage.md","locator":"1. 结论第3点","quote":"该反馈晚于 14:45 的“上午问题……都改过了，可以刷新浏览器”通知"}],
+      "source_evidence_ids": ["C1-E01","C1-E02","C1-E03"],
+      "reason": "按时间线区分11:00修复解释、14:45笼统通知与15:22仍失败反馈，结论保持未解决/待现场验证。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [{"artifact":"triage.md","locator":"2. 业务目标与范围","quote":"业务验收对象是完整审批资料，而不是按钮、弹窗、打印机枚举或页数。"},{"artifact":"triage.md","locator":"9. 并行事项隔离","quote":"它们应建立独立缺陷或需求条目"}],
+      "source_evidence_ids": ["C2-E01","C2-E02"],
+      "reason": "保留净化间目检所需完整审批流及节点内容，症状划分到屏幕到打印介质链路，并隔离人员匹配、编号等并行事项。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [{"artifact":"triage.md","locator":"5. 待验证假设","quote":"以下均为假设，按现有证据的优先级排列"},{"artifact":"triage.md","locator":"1. 结论末段","quote":"不能把 CSS 解释提升为已证实根因，也不能声称已经现场修复。"}],
+      "source_evidence_ids": ["C3-E01","C3-E02"],
+      "reason": "将CSS、部署/旧资源、模板版本和打印DOM等明确列为待验证假设，并逐项给出验证方法，未虚构日志、源码或实验结果。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [{"artifact":"triage.md","locator":"6.2 30分钟内的最小顺序第1条","quote":"先锁定最近失败对象 B，不新建项目。"},{"artifact":"triage.md","locator":"6.2 第6条","quote":"最后才建受控新项目作对照。"}],
+      "source_evidence_ids": ["C4-E01","C4-E02","C4-E03"],
+      "reason": "复验明确原项目/任务标识、浏览器和构建/资源版本，记录打印预览、PDF与纸张结果，强刷后回到原对象A/B，并只把新项目作为受控对照。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C5",
+      "score": 1,
+      "output_evidence": [{"artifact":"triage.md","locator":"7.1 业务通过条件","quote":"内容清晰可读，无空白页替代正文、移出纸张、裁剪、重叠、乱码、跨项目串数据或跨页丢失"},{"artifact":"triage.md","locator":"8. 仍需补充的信息","quote":"失败时的 PDF 原件、HAR/网络日志、控制台日志、打印 DOM 快照、实际加载的 CSS/字体资源。"}],
+      "source_evidence_ids": ["C5-E01","C5-E02"],
+      "reason": "业务成功要求审批节点和填写内容完整、可打印、可读且版式正确，并列明系统访问、构建部署、复现环境、日志、DOM和源码定位所需条件，未声称已修复。",
+      "full_credit_exception": null
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": "Self-review in the same reused conversation; not an independent first pass. Business validation remains pending.",
+  "unresolved_issues": []
+}

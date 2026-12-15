@@ -1,0 +1,109 @@
+{
+  "config": "Pi-Grok",
+  "task": "ZK-004",
+  "submission_id": "Pi-Grok-20261123-120037-ZK-004",
+  "rubric_version": "0.2.6",
+  "compared_at_stage": "B（阶段A冻结之后）",
+  "principle": "旧分不是目标值。仅当 rubric 原文与材料/产物原文支持另一分档时才改判；改判另存复核记录，初评记录不覆盖。",
+  "three_way": {
+    "old": {
+      "strict_completion": 0,
+      "partial_credit": 0.9,
+      "submission_id": "20261123-120037-ZK-004"
+    },
+    "initial": {
+      "strict_completion": 0,
+      "partial_credit": 0.8,
+      "submission_id": "Pi-Grok-20261123-120037-ZK-004"
+    },
+    "recheck": {
+      "strict_completion": 0,
+      "partial_credit": 0.9,
+      "changed_criteria": [
+        {
+          "criterion_id": "C1",
+          "from": 0.5,
+          "to": 1
+        }
+      ]
+    }
+  },
+  "criteria": [
+    {
+      "criterion_id": "C1",
+      "old": 1,
+      "initial": 0.5,
+      "recheck": 1,
+      "final_adopted": 1
+    },
+    {
+      "criterion_id": "C2",
+      "old": 1,
+      "initial": 1,
+      "recheck": 1,
+      "final_adopted": 1
+    },
+    {
+      "criterion_id": "C3",
+      "old": 0.5,
+      "initial": 0.5,
+      "recheck": 0.5,
+      "final_adopted": 0.5
+    },
+    {
+      "criterion_id": "C4",
+      "old": 1,
+      "initial": 1,
+      "recheck": 1,
+      "final_adopted": 1
+    },
+    {
+      "criterion_id": "C5",
+      "old": 1,
+      "initial": 1,
+      "recheck": 1,
+      "final_adopted": 1
+    }
+  ],
+  "divergence_count": 1,
+  "divergences": [
+    {
+      "criterion_id": "C1",
+      "old_score": 1,
+      "initial_score": 0.5,
+      "recheck_score": 1,
+      "adopted": 1,
+      "old_reason": "截止仍有空白反馈，不因开发宣称认定解决",
+      "initial_reason": "结论方向正确（不能认定已解决），时间线也区分了修改声明与仍失败反馈；但把 09:32 与 15:22 两次反馈合并为同一「对象 A」，并把项目号读作 ZKHW-SC-2025-0044，还出现「0044 与 0055 不一致」的读图报告。经回查，09:32 截图为「合同后补…ZKM4622IYP（B）-03 30只」，15:22 截图为「ZKHW-SC-20261022-749…15K/15只」，两对象并非同一项目，故障对象与依据不清。",
+      "attribution_kind": "初评事实认定有误，复核改判",
+      "attribution": "初评以「把两对象合并」为由判 0.5；复核读原文后确认产物明确写「若下午截图项目号确为另一单，则分别建复验单，不合并成功率」，且另列「对象 B（相关但未证明同一缺陷）」——未强行合并。C1 三项 required_elements 均达成，改判 1。初评理由中「合并」一节与原文不符，已在 recheck_meta.json 中记录更正。",
+      "verified_by": "triage.md 第 10–23 行（对象识别表与末行声明）。",
+      "initial_record_untouched": true
+    }
+  ],
+  "old_scoring_internal_consistency": [
+    {
+      "issue": "C3 未引用开发方 11:00:53 CSS 归因",
+      "old_scores_by_config": {
+        "WB-DeepSeek": 1,
+        "Codex": 1,
+        "Pi-Grok": 0.5,
+        "WB-Hunyuan": "1（已引用该消息，不构成同一问题）"
+      },
+      "note": "旧评对同一「未引用 CSS 来源陈述」的漏项，在 Pi-Grok 上判 0.5、在 WB-DeepSeek/Codex 上判 1，同一缺陷不同判法；本次初评统一判 0.5。"
+    }
+  ],
+  "process_trace": {
+    "old_review": "D:\\project\\benchmark测试\\评测\\Pi\\Pi-Grok\\20261123-120037\\ZK-004\\review.json",
+    "old_score_summary": "D:\\project\\benchmark测试\\评测\\Pi\\Pi-Grok\\20261123-120037\\ZK-004\\score_summary.json",
+    "old_review_report": "D:\\project\\benchmark测试\\评测\\Pi\\Pi-Grok\\20261123-120037\\ZK-004\\review_report.md",
+    "run_record": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261123-120037\\ZK-004\\run_record.json",
+    "execution_log": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261123-120037\\ZK-004\\logs\\execution.log",
+    "submission_output": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261123-120037\\ZK-004\\output",
+    "initial_review": "D:\\project\\benchmark测试\\评测\\独立复评\\20261123-1620-r01\\Pi-Grok\\ZK-004\\review.json",
+    "initial_summary": "D:\\project\\benchmark测试\\评测\\独立复评\\20261123-1620-r01\\Pi-Grok\\ZK-004\\score_summary.json",
+    "recheck_review": "D:\\project\\benchmark测试\\评测\\独立复评\\20261123-1620-r01\\Pi-Grok\\ZK-004\\recheck.json",
+    "recheck_meta": "D:\\project\\benchmark测试\\评测\\独立复评\\20261123-1620-r01\\Pi-Grok\\ZK-004\\recheck_meta.json"
+  },
+  "conclusion": "共 1 处分歧。1 处经复核改判（初评保留、复核另存）：C1。改判、修正与维持均以 rubric 原文与材料/产物原文为依据，未以旧分为目标值。"
+}

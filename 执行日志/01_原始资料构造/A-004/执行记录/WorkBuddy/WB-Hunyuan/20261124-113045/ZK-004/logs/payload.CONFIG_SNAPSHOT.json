@@ -1,0 +1,126 @@
+{
+  "task_id": "ZK-004",
+  "snapshot_kind": "per_task_config_snapshot",
+  "config": {
+    "format": "benchmark-run-config-1",
+    "snapshot_kind": "per_task_config_snapshot",
+    "run_id": "20261124-113045",
+    "config_id": "WB-Hunyuan",
+    "agent_name": "WorkBuddy",
+    "task_id": "ZK-004",
+    "task_dir": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-Hunyuan\\20261124-113045\\ZK-004",
+    "identity_note": "Continuation of the same verified round. Root config.json and source_manifest.json are ZK-001 snapshots; neither is overwritten. This task keeps its own snapshots.",
+    "config_change_vs_first_task": {
+      "observed": false,
+      "basis": "Native providerData.model/requestModelId/requestModelName=hy4 and SQLite sessions.model=hy4 match the root config effective_model=hy4; no config change observed, so config_id and run_id are reused as instructed.",
+      "config_id_reused": true,
+      "run_id_reused": true,
+      "label_note": "WB-Hunyuan is a configuration label, not a verified UI model name or thinking level."
+    },
+    "host": {
+      "product": "WorkBuddyPro",
+      "version": "5.11.0.1755",
+      "version_source": "WORKBUDDY_APP_VERSION",
+      "host_kind": "workbuddy-desktop",
+      "mode": "craft"
+    },
+    "session": {
+      "session_id": "d060ac3b-5780-41c2-bcee-e8cfcd1b9669",
+      "native_file": "C:\\Users\\Admin\\.workbuddypro\\projects\\c-Users-Admin-WorkBuddyPro-2026-11-24-12-25-58\\d060ac3b-5780-41c2-bcee-e8cfcd1b9669.jsonl",
+      "session_id_sources": [
+        "CODEBUDDY_SESSION_ID",
+        "CLAUDE_SESSION_ID",
+        "native top-level sessionId"
+      ],
+      "conversation_request_id": "01a20bcdbaf777dabe6cb3523a3e7a08",
+      "dedicated_session": true,
+      "context_reused": false,
+      "note": "One user request with startsNewUserRequest observed in the native file; caller-declared, not technical isolation proof."
+    },
+    "model": {
+      "ui_selected_model": "hy4",
+      "ui_selected_model_source": "SQLite workbuddy.db sessions.model (read-only, this session row)",
+      "requested_model_id": "hy4",
+      "requested_model_id_source": "native providerData.requestModelId",
+      "effective_model": "hy4",
+      "effective_model_source": "native providerData.model",
+      "reported_model_name": "Hy4",
+      "reported_model_name_source": "native providerData.requestModelName",
+      "ui_display_name": null,
+      "ui_display_name_missing_reason": "Desktop UI label not read; only model IDs and the host-reported name are recorded.",
+      "thinking_level": null,
+      "thinking_level_missing_reason": "SQLite sessions.thought_level is null and session_settings is null; native records expose providerData.reasoning (chain-of-thought text) but no thinking/reasoningEffort setting. Prior round settings are not evidence for this session.",
+      "model_switch_during_task": false
+    },
+    "tools_and_permissions": {
+      "permission_mode": "fullAccess",
+      "permission_mode_source": "SQLite sessions.permission_mode + addon_selection",
+      "external_systems_allowed": false,
+      "budget": {
+        "host_enforced": false,
+        "basis": "No business deadline applied by monitoring."
+      }
+    },
+    "skills": {
+      "visible_dirs_at_setup": [
+        "C:\\Users\\Admin\\.workbuddypro\\skills",
+        "C:\\Users\\Admin\\WorkBuddyPro\\2026-11-24-12-25-58\\.workbuddypro\\skills",
+        "D:\\workbuddy\\workbuddypro\\resources\\app.asar.unpacked\\resources\\plugins\\workbuddy-builtin\\skills"
+      ],
+      "dir_exists_at_setup": {
+        "user_level": true,
+        "project_level": false
+      },
+      "catalog_note": "Read-only directory listing at setup. Listing cannot prove host routing, candidate visibility to the model, or body injection.",
+      "explicitly_selected": [],
+      "loaded_for_this_task": [],
+      "load_observed": null,
+      "load_observed_missing_reason": "No Skill tool call observed in this session at setup time; file/directory existence is not proof of loading."
+    },
+    "monitoring": {
+      "tool": "D:\\project\\benchmark\\tools\\workbuddy_monitor.py",
+      "evidence_dir": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-Hunyuan\\20261124-113045\\ZK-004\\logs\\native-execution",
+      "main_log": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-Hunyuan\\20261124-113045\\run.log",
+      "phase": "execution",
+      "task_id": "ZK-004",
+      "watched_native_file": "C:\\Users\\Admin\\.workbuddypro\\projects\\c-Users-Admin-WorkBuddyPro-2026-11-24-12-25-58\\d060ac3b-5780-41c2-bcee-e8cfcd1b9669.jsonl",
+      "binding_ref": {
+        "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-Hunyuan\\20261124-113045\\ZK-004\\logs\\native-execution\\binding.json",
+        "sha256": "2f3a2575f36f14e46854230415e61e00f4791841cc23634ae6c903f734b07751"
+      },
+      "launch_method": "WorkBuddy managed background task, no visible window; watch runs in foreground of that task",
+      "background_task_id": "MvJRpJ",
+      "watch_process_pid": null,
+      "watch_process_pid_missing_reason": "Not resolved at snapshot time; binding.json and live background task were confirmed instead.",
+      "stop_belongs_to_operator": true
+    },
+    "unknown_fields": [
+      "ui_display_name",
+      "thinking_level",
+      "skill_load_into_model",
+      "host_skill_routing_visibility",
+      "billing_completeness"
+    ]
+  },
+  "config_ref": {
+    "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-Hunyuan\\20261124-113045\\ZK-004\\config_snapshot.json",
+    "sha256": "ec9b6195449804272323ced728214c56c539af1b55153aa1673280c4b20353fd"
+  },
+  "config_id_reused_from_root": true,
+  "config_change_observed": false,
+  "evidence_sources": [
+    "native providerData model fields",
+    "SQLite workbuddy.db sessions row (read-only)",
+    "WORKBUDDY_APP_VERSION",
+    "CODEBUDDY_SESSION_ID",
+    "native sessionId",
+    "read-only skill directory listing"
+  ],
+  "unknown_fields": [
+    "ui_display_name",
+    "thinking_level",
+    "skill_load_into_model",
+    "host_skill_routing_visibility",
+    "billing_completeness"
+  ]
+}

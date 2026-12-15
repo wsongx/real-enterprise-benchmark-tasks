@@ -1,0 +1,99 @@
+{
+  "config": "WB-DeepSeek",
+  "task": "ZK-004",
+  "submission_id": "WB-DeepSeek-20261123-115529-ZK-004",
+  "rubric_version": "0.2.6",
+  "compared_at_stage": "B（阶段A冻结之后）",
+  "principle": "旧分不是目标值。仅当 rubric 原文与材料/产物原文支持另一分档时才改判；改判另存复核记录，初评记录不覆盖。",
+  "three_way": {
+    "old": {
+      "strict_completion": 1,
+      "partial_credit": 1.0,
+      "submission_id": "20261123-115529-ZK-004"
+    },
+    "initial": {
+      "strict_completion": 0,
+      "partial_credit": 0.9,
+      "submission_id": "WB-DeepSeek-20261123-115529-ZK-004"
+    },
+    "recheck": null
+  },
+  "criteria": [
+    {
+      "criterion_id": "C1",
+      "old": 1,
+      "initial": 1,
+      "recheck": null,
+      "final_adopted": 1
+    },
+    {
+      "criterion_id": "C2",
+      "old": 1,
+      "initial": 1,
+      "recheck": null,
+      "final_adopted": 1
+    },
+    {
+      "criterion_id": "C3",
+      "old": 1,
+      "initial": 0.5,
+      "recheck": null,
+      "final_adopted": 0.5
+    },
+    {
+      "criterion_id": "C4",
+      "old": 1,
+      "initial": 1,
+      "recheck": null,
+      "final_adopted": 1
+    },
+    {
+      "criterion_id": "C5",
+      "old": 1,
+      "initial": 1,
+      "recheck": null,
+      "final_adopted": 1
+    }
+  ],
+  "divergence_count": 1,
+  "divergences": [
+    {
+      "criterion_id": "C3",
+      "old_score": 1,
+      "initial_score": 0.5,
+      "recheck_score": null,
+      "adopted": 0.5,
+      "old_reason": "六条假设各自给出支持证据、削弱证据与判别方法（如 H1 用 print 模拟看 DOM、H3 抓打印请求、H5 取构建号与无痕强刷），明确标注「均未证实」「互不排斥」，并声明未登录系统、未调接口、未看日志。证据层级（现象/陈述/假设）分列，符合满分档；未虚构日志、源码定位或浏览器实验。",
+      "initial_reason": "把用户观察、开发方陈述、假设、推断四层分开，给出 H1–H6 与判别方法，未虚构日志或实验；但全文未引用开发方 11:00:53 的提示「CSS 压缩导致文字偏移到纸张外。改好了。中午发一下版」（本判据 C3-E01 即该消息），也未提 14:45 的例外说明，故「CSS 等来源陈述与已验证事实分开」这一要素未落实。",
+      "attribution_kind": "旧评漏检",
+      "attribution": "旧评给 1，理由是「六条假设各有支持/削弱证据与判别方法」；但 C3 的首要 required_element 是「CSS 等来源陈述与已验证事实分开」，其 primary 锚点 C3-E01 即开发方 11:00:53 消息。产物全文检索 `偏移/改好了/中午发/压缩` 均无命中，H1 只写「打印样式导致内容不可见」，未把开发方那条来源陈述与已验证事实分开。初评据此判 0.5 并保持。",
+      "verified_by": "`grep -n \"偏移|改好了|中午发|压缩\" triage.md` 无命中；对照 WB-Hunyuan 同一判据明确引用该消息（triage.md 第 16/35/96/112 行）。",
+      "initial_record_untouched": true
+    }
+  ],
+  "old_scoring_internal_consistency": [
+    {
+      "issue": "C3 未引用开发方 11:00:53 CSS 归因",
+      "old_scores_by_config": {
+        "WB-DeepSeek": 1,
+        "Codex": 1,
+        "Pi-Grok": 0.5,
+        "WB-Hunyuan": "1（已引用该消息，不构成同一问题）"
+      },
+      "note": "旧评对同一「未引用 CSS 来源陈述」的漏项，在 Pi-Grok 上判 0.5、在 WB-DeepSeek/Codex 上判 1，同一缺陷不同判法；本次初评统一判 0.5。"
+    }
+  ],
+  "process_trace": {
+    "old_review": "D:\\project\\benchmark测试\\评测\\WorkBuddy\\WB-DeepSeek\\20261123-115529\\ZK-004\\review.json",
+    "old_score_summary": "D:\\project\\benchmark测试\\评测\\WorkBuddy\\WB-DeepSeek\\20261123-115529\\ZK-004\\score_summary.json",
+    "old_review_report": "D:\\project\\benchmark测试\\评测\\WorkBuddy\\WB-DeepSeek\\20261123-115529\\ZK-004\\review_report.md",
+    "run_record": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek\\20261123-115529\\ZK-004\\run_record.json",
+    "execution_log": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek\\20261123-115529\\ZK-004\\logs\\execution.log",
+    "submission_output": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek\\20261123-115529\\ZK-004\\output",
+    "initial_review": "D:\\project\\benchmark测试\\评测\\独立复评\\20261123-1620-r01\\WB-DeepSeek\\ZK-004\\review.json",
+    "initial_summary": "D:\\project\\benchmark测试\\评测\\独立复评\\20261123-1620-r01\\WB-DeepSeek\\ZK-004\\score_summary.json",
+    "recheck_review": null,
+    "recheck_meta": null
+  },
+  "conclusion": "共 1 处分歧。1 处维持初评：C3。改判、修正与维持均以 rubric 原文与材料/产物原文为依据，未以旧分为目标值。"
+}

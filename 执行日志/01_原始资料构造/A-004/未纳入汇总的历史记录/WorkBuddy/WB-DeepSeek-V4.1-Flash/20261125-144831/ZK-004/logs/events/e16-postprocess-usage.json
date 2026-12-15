@@ -1,0 +1,15 @@
+{
+  "task_id": "ZK-004",
+  "phase": "postprocess",
+  "recorded_calls_after_final_reply": 0,
+  "recorded_after_submit_calls": 4,
+  "recorded_after_submit_note": "提交（seq 308）之后的原生记录为：撰写最终答复所在的 1 次助手消息及其 usage，加上监控器自身的 NATIVE_USAGE_SUMMARY/TASK_METRICS/MONITOR_END 写入；后者不是模型调用",
+  "final_business_reply_captured": true,
+  "final_business_reply_evidence": {"path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V4.1-Flash\\20261125-144831\\run.log", "locator": "seq 398 NATIVE_EVENT(message/assistant) 与 seq 399 MODEL_USAGE"},
+  "last_native_event_timestamp_ms": 1795589733294,
+  "postprocess_tokens": {"value": null, "missing_reason": "无法把最终答复与其前置工具往返的 usage 从整会话累计中可靠拆出；不估算、不均摊"},
+  "stop_request_at": "2026-11-25T07:10:14.768831+00:00",
+  "monitor_end_at": "2026-11-25T07:10:21.815Z",
+  "stop_note": "停止由外部 stop 请求触发（STOP.request 已落盘），非执行会话自行停止；监控在最终答复之后仍持续约 15 分钟才被停止",
+  "record_source": "agent_observed"
+}

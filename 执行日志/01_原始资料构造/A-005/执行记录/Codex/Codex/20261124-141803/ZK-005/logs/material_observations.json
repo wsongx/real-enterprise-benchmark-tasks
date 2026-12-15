@@ -1,0 +1,28 @@
+{
+  "task_id": "ZK-005",
+  "input_root": "D:\\project\\benchmark测试\\执行\\Codex\\Codex\\20261124-141803\\ZK-005\\input",
+  "materials_read": [
+    {"id": "R1", "transcript": "materials/R1/transcript.txt", "video": "materials/R1/出随货用的检验资料.mp4", "status": "read_and_sampled_at_claim_relevant_times"},
+    {"id": "R2", "transcript": "materials/R2/transcript.txt", "video": "materials/R2/出随货用的检验资料后续.mp4", "status": "read_and_sampled_at_claim_relevant_times"},
+    {"id": "R3", "transcript": "materials/R3/transcript.txt", "video": "materials/R3/打印标签+装箱单.mp4", "status": "read_and_sampled_as_related_reference_only"},
+    {"id": "R4", "transcript": "materials/R4/transcript.txt", "video": null, "status": "read_as_related_reference_only"}
+  ],
+  "frame_evidence_directory": "D:\\project\\benchmark测试\\执行\\Codex\\Codex\\20261124-141803\\ZK-005\\logs\\frame-observations",
+  "decisive_observations": [
+    {"source": "R1", "locator": "00:01:30-00:04:12", "finding": "The handler opens the predecessor release-order task, records the release-order number, updates the delivery/report ledgers, searches prior report use, and waits for an editable external-report draft."},
+    {"source": "R1", "locator": "00:04:12-00:09:13", "finding": "Certificate side, industrial-grade basis/version/name, production-batch match, and same-semantic-field copying are conditional controls; differently named model fields must remain mapped rather than blindly equated."},
+    {"source": "R1", "locator": "00:09:53-00:18:09", "finding": "Report number is derived from external approval date and must be unique; period/data/counts/order/equipment validity are checked, anomalies escalated, and the draft is named for retrieval then sent for manager review."},
+    {"source": "R1 video", "locator": "00:12:14-00:18:09", "finding": "The demonstrated report uses datasheet temperatures 25/-40/+85 C, separate production and inspection batches, and reconciled sample/pass/fail counts; these are example values, not universal defaults."},
+    {"source": "R2", "locator": "00:00:09-00:02:01", "finding": "Only after review reply does the handler resume the task, remove comments, add certificate serial number, cross-check final report/certificate, and print using the applicable side template/current task data."},
+    {"source": "R2", "locator": "00:02:01-00:09:38", "finding": "Offline sign/stamp/scan is followed by moving the scan, completing the report ledger, uploading one report to the task, handing the stamped paper certificate to marketing, and retaining the paper report."},
+    {"source": "R2 video", "locator": "00:09:55-00:10:15", "finding": "The demonstrated task reaches 100% with an actual end date and one uploaded item; this supports a multi-part completion gate, not a screen color alone."},
+    {"source": "R3", "locator": "00:00:02-00:02:10", "finding": "A separate delivery-list/label example derives customer, approved product model/name, batch, quantity, accompanying-document and contract fields from its release-order context, then prints two labels per product in that demo."},
+    {"source": "R4", "locator": "00:00:05-00:03:44", "finding": "A separate downstream dispatch-register example updates contract/model/quantity/batch/marking/date/logistics/release-order fields and other systems; it is not evidence that R1/R2 is the same transaction."}
+  ],
+  "scope_controls": {
+    "r1_r2": "continuous workflow explanation with examples; screen dates and example values are not universal rules or historical T0",
+    "r3_r4": "related interfaces only; not merged into the R1/R2 transaction",
+    "old_answers_read": false,
+    "scoring_materials_read": false
+  }
+}

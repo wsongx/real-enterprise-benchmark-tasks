@@ -1,0 +1,30 @@
+{
+  "corrects_seq": 355,
+  "correction_scope": "TASK_METRICS.evaluation 的 source 字段",
+  "reason": "原记录 evaluation 三项 source 为 null，结构检查判为缺少计量来源；实际是评审尚未发生，应指向说明该状态的 TASK_END 事件，而不是留空",
+  "corrected": {
+    "evaluation": {
+      "elapsed_seconds": {
+        "value": null,
+        "source": {"path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V4.1-Flash\\20261125-144831\\run.log", "locator": "seq 352 TASK_END.data.evaluation.status=not_performed"},
+        "scope": "task_evaluation",
+        "missing_reason": "评审未发生：本轮为执行会话，评分由独立评审会话完成后汇入；无数值可填，不填 0"
+      },
+      "input_tokens": {
+        "value": null,
+        "source": {"path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V4.1-Flash\\20261125-144831\\run.log", "locator": "seq 352 TASK_END.data.evaluation.status=not_performed"},
+        "scope": "task_evaluation",
+        "missing_reason": "评审未发生，无评审会话 usage"
+      },
+      "output_tokens": {
+        "value": null,
+        "source": {"path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V4.1-Flash\\20261125-144831\\run.log", "locator": "seq 352 TASK_END.data.evaluation.status=not_performed"},
+        "scope": "task_evaluation",
+        "missing_reason": "评审未发生，无评审会话 usage"
+      }
+    }
+  },
+  "unchanged": ["execution.elapsed_seconds=277.6409168", "execution.input_tokens=null", "execution.output_tokens=null", "checkpoint_status=not_defined", "checkpoint_scores=[]"],
+  "score_records_note": "SCORE_RECORDED 仍缺失，属评审未发生的真实缺口，不用空分数或全 1 自评填补",
+  "record_source": "agent_observed"
+}

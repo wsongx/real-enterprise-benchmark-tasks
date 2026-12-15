@@ -1,0 +1,42 @@
+{
+  "model": {
+    "selected_model_ui": "DeepSeek-V4.1-Flash",
+    "selected_source": "host_session_banner（会话所载模型标识）；未另附界面截图，界面控件读数未单独取证",
+    "request_model_id": "deepseek-v4.1-flash",
+    "request_source": "native.session.jsonl providerData.requestModelId（首条 assistant message 行）",
+    "effective_model": "deepseek-v4.1-flash",
+    "effective_source": "native.session.jsonl providerData.model（宿主回报实际模型）；未独立核对服务端账单",
+    "thinking_setting": null,
+    "thinking_missing_reason": "原生记录未暴露思考档位字段；reasoning 事件存在但档位名不可得，不猜测",
+    "reasoning_events_present": true,
+    "cross_check": "requestModelId == effective_model == deepseek-v4.1-flash"
+  },
+  "host": {
+    "app": "WorkBuddy Desktop",
+    "version": "5.11.3",
+    "build": "ecace0f7028166695994300182295329b8b95449",
+    "version_source": "C:\\Users\\Admin\\.workbuddy\\last-launch.json",
+    "session_id": "2db986ce-5585-40b6-ae26-2817d12a6f9e",
+    "session_id_source": "env CODEBUDDY_SESSION_ID 与原生 JSONL session-meta.sessionId 一致",
+    "os": "win32"
+  },
+  "tools": {
+    "permission_mode": "default",
+    "exposed_groups": ["文件读写(Read/Write/Edit/Glob/Grep)", "命令(Bash/PowerShell)", "多模态(ViewImage/show_widget/present_files)", "网络(WebFetch/WebSearch)", "任务管理(Task*)", "子代理(Agent)", "Skill", "连接器(mcp__*)"],
+    "network_used_for_materials": false,
+    "budget": {"wall_clock_minutes": 30, "tool_calls": 100, "enforced_by_host": false}
+  },
+  "skills": {
+    "visible_scope": "C:\\Users\\Admin\\.workbuddy\\skills 与内置 workbuddy-builtin",
+    "visible_count_approx": 100,
+    "versions_known": false,
+    "versions_missing_reason": "宿主 Skill 目录未暴露逐个版本与包哈希",
+    "explicitly_requested": false,
+    "loaded_in_task": [],
+    "load_state_note": "本轮未发起 Skill 工具调用；未加载、未将技能正文注入请求。宿主是否隐式注入技能说明无法从已有记录判定"
+  },
+  "config_file_ref": {
+    "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash\\20261124-1445\\config.json",
+    "sha256": "344a3e61edc0d45a4c7985f4ff70287896b3b9862a9357a10a7fe367579b3325"
+  }
+}

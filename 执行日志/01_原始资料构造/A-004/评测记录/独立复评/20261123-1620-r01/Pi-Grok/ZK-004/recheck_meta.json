@@ -1,0 +1,25 @@
+{
+  "config": "Pi-Grok",
+  "task": "ZK-004",
+  "recheck_of": "review.json",
+  "recheck_file": "recheck.json",
+  "initial_summary_sha256": "7a49d08c67b6f21eea03f04044cf98f4e73fc50a265c240ac745e1d26519be6e",
+  "recheck_summary_sha256": "ff3d312c641bc4012e403eee052cbb7614ced54b8c5ccfc9a52c296bdf07e7fc",
+  "initial_review_sha256": "8f681624d8be62c575647ccd18ea342dd2570e8efa9fb104594db086b618beb8",
+  "recheck_review_sha256": "b11e262f53d8af8f38c0a26a9501c7ffa44807670c252e2c830c91dfa665236f",
+  "changed_criteria": [
+    {
+      "criterion_id": "C1",
+      "from": 0.5,
+      "to": 1
+    }
+  ],
+  "basis": {
+    "C1": "复核依据为 C1 三项 required_elements 逐项核对；初评理由中「把两对象合并」与产物原文不符（产物明确不合并），故更正事实认定，分档随之由 0.5 改为 1。旧分同为 1，但本条改判理由独立成立。"
+  },
+  "rule": "初评记录保持原样不覆盖；复核仅针对经 rubric 原文核对后确认判断有误的判据。旧分不是目标值，改判理由引用 rubric 原文与产物/材料原文。",
+  "initial_partial_credit": 0.8,
+  "recheck_partial_credit": 0.9,
+  "initial_strict_completion": 0,
+  "recheck_strict_completion": 0
+}

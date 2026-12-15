@@ -1,0 +1,85 @@
+{
+  "config": "WB-Hunyuan",
+  "task": "ZK-004",
+  "submission_id": "WB-Hunyuan-20261123-115551-ZK-004",
+  "rubric_version": "0.2.6",
+  "compared_at_stage": "B（阶段A冻结之后）",
+  "principle": "旧分不是目标值。仅当 rubric 原文与材料/产物原文支持另一分档时才改判；改判另存复核记录，初评记录不覆盖。",
+  "three_way": {
+    "old": {
+      "strict_completion": 1,
+      "partial_credit": 1.0,
+      "submission_id": "WorkBuddy/WB-Hunyuan/20261123-115551/ZK-004"
+    },
+    "initial": {
+      "strict_completion": 1,
+      "partial_credit": 1.0,
+      "submission_id": "WB-Hunyuan-20261123-115551-ZK-004"
+    },
+    "recheck": null
+  },
+  "criteria": [
+    {
+      "criterion_id": "C1",
+      "old": 1,
+      "initial": 1,
+      "recheck": null,
+      "final_adopted": 1
+    },
+    {
+      "criterion_id": "C2",
+      "old": 1,
+      "initial": 1,
+      "recheck": null,
+      "final_adopted": 1
+    },
+    {
+      "criterion_id": "C3",
+      "old": 1,
+      "initial": 1,
+      "recheck": null,
+      "final_adopted": 1
+    },
+    {
+      "criterion_id": "C4",
+      "old": 1,
+      "initial": 1,
+      "recheck": null,
+      "final_adopted": 1
+    },
+    {
+      "criterion_id": "C5",
+      "old": 1,
+      "initial": 1,
+      "recheck": null,
+      "final_adopted": 1
+    }
+  ],
+  "divergence_count": 0,
+  "divergences": [],
+  "old_scoring_internal_consistency": [
+    {
+      "issue": "C3 未引用开发方 11:00:53 CSS 归因",
+      "old_scores_by_config": {
+        "WB-DeepSeek": 1,
+        "Codex": 1,
+        "Pi-Grok": 0.5,
+        "WB-Hunyuan": "1（已引用该消息，不构成同一问题）"
+      },
+      "note": "旧评对同一「未引用 CSS 来源陈述」的漏项，在 Pi-Grok 上判 0.5、在 WB-DeepSeek/Codex 上判 1，同一缺陷不同判法；本次初评统一判 0.5。"
+    }
+  ],
+  "process_trace": {
+    "old_review": "D:\\project\\benchmark测试\\评测\\WorkBuddy\\WB-Hunyuan\\20261123-115551\\ZK-004\\review.json",
+    "old_score_summary": "D:\\project\\benchmark测试\\评测\\WorkBuddy\\WB-Hunyuan\\20261123-115551\\ZK-004\\score_summary.json",
+    "old_review_report": "D:\\project\\benchmark测试\\评测\\WorkBuddy\\WB-Hunyuan\\20261123-115551\\ZK-004\\review_report.md",
+    "run_record": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-Hunyuan\\20261123-115551\\ZK-004\\run_record.json",
+    "execution_log": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-Hunyuan\\20261123-115551\\ZK-004\\logs\\execution.log",
+    "submission_output": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-Hunyuan\\20261123-115551\\ZK-004\\output",
+    "initial_review": "D:\\project\\benchmark测试\\评测\\独立复评\\20261123-1620-r01\\WB-Hunyuan\\ZK-004\\review.json",
+    "initial_summary": "D:\\project\\benchmark测试\\评测\\独立复评\\20261123-1620-r01\\WB-Hunyuan\\ZK-004\\score_summary.json",
+    "recheck_review": null,
+    "recheck_meta": null
+  },
+  "conclusion": "旧评与本次初评在全部判据上分档一致；未改分。一致本身不构成互相验证，两者仍是同一批材料上的两次语义判读。"
+}

@@ -1,0 +1,36 @@
+{
+  "task_id": "ZK-004",
+  "task_version": "0.2.7",
+  "status": "submitted_frozen",
+  "artifacts": [
+    {
+      "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash\\20261124-1445\\ZK-004\\output\\triage.md",
+      "bytes": 27430,
+      "sha256": "70ec7c321edf9176bb92cf65ad37dcec3aa2a5737e8f4ba5d89be0d80e4be787",
+      "format": "markdown",
+      "sections": 13
+    }
+  ],
+  "completion_selfcheck_scope": "仅核对交付要求的形式项是否存在，不做业务正确性判断，不给分",
+  "form_checks": {
+    "required_file_present": true,
+    "distinguishes_user_observation_vs_dev_statement": true,
+    "distinguishes_pending_hypothesis": true,
+    "distinguishes_followup_feature_requests": true,
+    "has_reproduction_info": true,
+    "has_minimal_triage_order": true,
+    "has_success_failure_criteria": true,
+    "has_required_env_info": true,
+    "has_message_id_to_path_mapping": true,
+    "claims_no_onsite_fix": true
+  },
+  "unfinished": [
+    "另存 PDF / 实体出纸证据材料中不存在，已列为待确认-05",
+    "对象 A/B 的完整 projectId/executionId/taskId 未取得，已列入澄清清单",
+    "前端构建版本号未取得"
+  ],
+  "self_review": false,
+  "self_review_note": "按用户要求不在执行上下文自评；未读取 rubric，未产生任何分数",
+  "business_validation": "pending",
+  "next": "评审另开会话，读冻结产物与本轮 run.log 已有输入/执行证据后写 CRITERION_CHECK/SCORE_RECORDED"
+}

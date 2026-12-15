@@ -1,0 +1,100 @@
+{
+  "task_id": "ZK-004",
+  "rubric_version": "0.2.6",
+  "submission_id": "WB-DeepSeek-20261123-115529-ZK-004",
+  "submission_sha256": {
+    "triage.md": "fc8d5e96805fd654b91727884ce9514ac553b52ffff10cd88b07e761e64e9eba"
+  },
+  "reviewer": "WB-Judge-A-20261123-1620",
+  "reviewer_version": "independent-review-1",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "triage.md",
+          "locator": "§1 结论先行",
+          "quote": "当前不能认定问题已解决"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01",
+        "C1-E02"
+      ],
+      "reason": "结论为「当前不能认定问题已解决」，并以 15:22:41 的失败反馈晚于 08:26 的「都已解决」7 小时、此后仅剩用户猜测提问为据；F3/F5 判为同一对象 749，F4（4622）单独记录，未强行合并；结论限定截止时点。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "triage.md",
+          "locator": "§3 用户观察 O1",
+          "quote": "带进净化间做目检"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01",
+        "C2-E02"
+      ],
+      "reason": "保留「带进净化间做目检」的业务用途，并把「只读无入口→有入口但输出空→排版/7 页」分层；明确 11-11 11:44 的「消息队列」属另一问题不能移用，人员匹配/单号类需求列入第 9 节不参与判定。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C3",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "triage.md",
+          "locator": "§4 开发方陈述",
+          "quote": "开发方给出的都是过程性陈述，不是根因或验证结论"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01",
+        "C3-E02"
+      ],
+      "reason": "把用户观察、开发方陈述、假设、推断四层分开，给出 H1–H6 与判别方法，未虚构日志或实验；但全文未引用开发方 11:00:53 的提示「CSS 压缩导致文字偏移到纸张外。改好了。中午发一下版」（本判据 C3-E01 即该消息），也未提 14:45 的例外说明，故「CSS 等来源陈述与已验证事实分开」这一要素未落实。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "triage.md",
+          "locator": "§6 最小排查与复验顺序 S2",
+          "quote": "另存为 PDF"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01"
+      ],
+      "reason": "给出 P1–P6 前提与 S1–S9 步骤，固定对象 749 与 4622、记录构建号与浏览器打印机、先另存 PDF 再系统对话框再 devtools 打印模拟，最后做新旧项目对照，并说明计划实验不等于已执行。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C5",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "triage.md",
+          "locator": "§7.2 辅助诊断指标",
+          "quote": "不作为业务通过条件"
+        }
+      ],
+      "source_evidence_ids": [
+        "C5-E01"
+      ],
+      "reason": "业务通过条件 B1–B5 覆盖对象标识、两节点审批记录、无空白页、纸面可读与对象覆盖；并单列辅助诊断指标（接口 200、DOM 节点数、PDF 可检索）明确「不作为业务通过条件」，未把 7 页当验收门槛，也未声称已修复。",
+      "full_credit_exception": null
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": null,
+  "unresolved_issues": []
+}

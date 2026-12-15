@@ -1,0 +1,30 @@
+{
+  "catalog_time": "2026-11-25T14:49+08:00",
+  "catalog_scope": "本会话开始执行前可观测的技能来源；可见性不等于宿主路由候选，也不等于正文注入",
+  "user_skill_dir": {
+    "path": "C:\\Users\\Admin\\.workbuddypro\\skills",
+    "entry_count": 7,
+    "entries": [
+      {"name": "competitive-situation-assessment", "entry": "SKILL.md", "sha256": "4e5fca351a5edf5b3b1e7d120cddf0c206844b611bad53680238fc5ce533ce20", "description_excerpt": "用《孙子兵法》庙算框架评估具体竞争或经营决策", "version": null, "version_missing_reason": "SKILL.md 头部未见独立 version 字段"},
+      {"name": "deeptacit-zkhw-daily-work-skill", "entry": "SKILL.md", "sha256": "77ce27e5700f9ffcccae082291828ef0339f22b383947277b1c4374537913b48", "description_excerpt": "从聊天更正、SOP条文、原表及视频画面恢复工作经过", "version": null, "version_missing_reason": "SKILL.md 头部未见独立 version 字段", "enable_scope_note": "settings.json 中为 user-invocable-only，不进入模型自动候选"},
+      {"name": "workbuddy-book-to-skill", "entry": "SKILL.md", "sha256": "62408c598bbafff0df9304e7914ff5c2db558a6078ac955373bd005f5d4fd189", "description_excerpt": "书籍转技能全局接入与默认初始化", "version": null, "version_missing_reason": "SKILL.md 头部未见独立 version 字段"},
+      {"name": "workbuddy-meeting-followup", "entry": "SKILL.md", "sha256": "256c5c95618af3e691a1ddc3538d4211a4532b501f54e0b4f168c91e14fa6baf", "description_excerpt": "整理会议纪要、飞书妙记链接或列表、指定飞书消息", "version": null, "version_missing_reason": "SKILL.md 头部未见独立 version 字段"},
+      {"name": "workbuddy-work-memory", "entry": "SKILL.md", "sha256": "956c670b0658aba3707733789bf6d414f53791c6ec1e251ce5a7a830b2e42fb0", "description_excerpt": "管理用户跨对话积累的工作经验", "version": null, "version_missing_reason": "SKILL.md 头部未见独立 version 字段"},
+      {"name": "workflow-data-package-update", "entry": "SKILL.md", "sha256": "5fb71e3c7acbe0e174d810fdbf3be59aac943653b3baf0572be1caea2cd4c89e", "description_excerpt": "工作流数据包全局接入与增量维护", "version": null, "version_missing_reason": "SKILL.md 头部未见独立 version 字段"},
+      {"name": "ym-computer-use", "entry": "SKILL.md", "sha256": "b9ff7d9fad969b50c173d35c983ce6b757414eb4a0bff2bd54ee7925df685c5e", "description_excerpt": "Computer Use 桌面自动化", "version": null, "version_missing_reason": "SKILL.md 头部未见独立 version 字段"}
+    ]
+  },
+  "project_skill_dir": {
+    "path": "C:\\Users\\Admin\\WorkBuddyPro\\2026-11-25-14-47-55\\.workbuddypro\\skills",
+    "present": false,
+    "note": "本轮未创建该目录，视为无项目级技能"
+  },
+  "host_provided_skills": {
+    "groups": ["workbuddy-builtin（内置：图像处理、多模态、专家管理、地图合规、资料库、小程序、连接器/专家推荐、技能创建、本地 Office 编辑、Office 路由、PDF、微信支付、腾讯文档系列、思维导图等）", "连接器插件（飞书 lark-* 系列等）"],
+    "hash_note": "宿主内置与连接器插件技能未逐一计算包哈希，属宿主分发包，本轮未安装或修改",
+    "count_note": "具体条目数随宿主版本变化，此处只记录分组，不虚构精确条目数"
+  },
+  "parse_errors": [],
+  "parse_errors_note": "本轮仅枚举目录与入口文件，未发现解析错误；未验证每个 SKILL.md 正文能否被宿主完整注入",
+  "record_source": "agent_observed"
+}

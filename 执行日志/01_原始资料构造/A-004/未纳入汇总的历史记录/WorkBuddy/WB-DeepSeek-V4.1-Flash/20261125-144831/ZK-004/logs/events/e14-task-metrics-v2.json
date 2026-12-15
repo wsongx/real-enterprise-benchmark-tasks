@@ -1,0 +1,81 @@
+{
+  "task_id": "ZK-004",
+  "execution": {
+    "elapsed_seconds": {
+      "value": 277.6409168,
+      "source": {
+        "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V4.1-Flash\\20261125-144831\\run.log",
+        "locator": "seq 308 OUTPUT_SUBMITTED.elapsed_seconds（start_seq=83）"
+      },
+      "scope": "task_execution",
+      "missing_reason": null,
+      "measurement_note": "由外部标记取得：mark start 14:49:02.41 至 mark submit 14:53:40.05（+08:00），覆盖材料读取、截图核对、成文、日志与监控准备之后的业务段；不含监控启动前的指令阅读，也不含最终答复"
+    },
+    "input_tokens": {
+      "value": null,
+      "source": {
+        "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V4.1-Flash\\20261125-144831\\ZK-004\\logs\\usage-probe\\usage_summary.json",
+        "locator": "input_tokens（会话级，非逐题）"
+      },
+      "scope": "task_execution",
+      "missing_reason": "原生 usage 为整会话累计，包含监控准备、写日志与最终答复，无法拆出首次读题至提交的纯业务输入；按规范不把会话总量填入逐题指标，另见 MODEL_USAGE"
+    },
+    "output_tokens": {
+      "value": null,
+      "source": {
+        "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V4.1-Flash\\20261125-144831\\ZK-004\\logs\\usage-probe\\usage_summary.json",
+        "locator": "output_tokens（会话级，非逐题）"
+      },
+      "scope": "task_execution",
+      "missing_reason": "同 input_tokens：会话级累计，未剥离采集开销与最终答复"
+    },
+    "tool_calls_recorded": {
+      "value": 80,
+      "source": {
+        "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V4.1-Flash\\20261125-144831\\ZK-004\\logs\\usage-probe\\usage_summary.json",
+        "locator": "recorded_tool_call_count"
+      },
+      "scope": "task_execution",
+      "missing_reason": null,
+      "measurement_note": "含监控/日志/校验等采集类调用，非纯业务工具次数"
+    }
+  },
+  "evaluation": {
+    "elapsed_seconds": {
+      "value": null,
+      "source": {
+        "path": "D:/project/benchmark测试/执行/WorkBuddy/WB-DeepSeek-V4.1-Flash/20261125-144831/run.log",
+        "locator": "seq 352 TASK_END.data.evaluation.status=not_performed"
+      },
+      "scope": "task_evaluation",
+      "missing_reason": "本轮执行会话未评分；评审在独立会话进行，尚未发生"
+    },
+    "input_tokens": {
+      "value": null,
+      "source": {
+        "path": "D:/project/benchmark测试/执行/WorkBuddy/WB-DeepSeek-V4.1-Flash/20261125-144831/run.log",
+        "locator": "seq 352 TASK_END.data.evaluation.status=not_performed"
+      },
+      "scope": "task_evaluation",
+      "missing_reason": "同上，评审未发生"
+    },
+    "output_tokens": {
+      "value": null,
+      "source": {
+        "path": "D:/project/benchmark测试/执行/WorkBuddy/WB-DeepSeek-V4.1-Flash/20261125-144831/run.log",
+        "locator": "seq 352 TASK_END.data.evaluation.status=not_performed"
+      },
+      "scope": "task_evaluation",
+      "missing_reason": "同上，评审未发生"
+    }
+  },
+  "cost": {
+    "value": null,
+    "missing_reason": "无账单数据；本机无可用计费口径，不估算"
+  },
+  "checkpoint_status": "not_defined",
+  "checkpoint_scores": [],
+  "record_source": "agent_observed",
+  "supersedes_seq": 355,
+  "supersede_reason": "更正 seq 355 中 evaluation 三项 source 为空的问题：评审未发生应指向说明该状态的 TASK_END 事件；数值仍为 null，不填 0、不虚造"
+}

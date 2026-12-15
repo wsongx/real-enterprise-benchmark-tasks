@@ -1,0 +1,57 @@
+{
+  "reads": [
+    {
+      "material": "input/task.md",
+      "bytes": 3305,
+      "sha256": "6ae89c0aeb9d8602c1e8247e8cdc493c985348d949391697f4599052edc39330",
+      "method": "Read 全文",
+      "result": "ok",
+      "at": "2026-11-24T14:42+08:00",
+      "note": "首次业务读取；此前已 mark start（TASK_START 先于本读取）"
+    },
+    {
+      "material": "input/materials_manifest.json",
+      "bytes": 40858,
+      "sha256": "684926d4d589eba12fd68a0982aa5272110c54697131a012f7cdad75aa2c439f",
+      "method": "python json 解析（结构与首条样例，未逐条打印）",
+      "result": "ok：97 条图片条目，每条含 path/sha256/size/available_at/message_id/label",
+      "note": "用于建立 附件→消息ID 映射"
+    },
+    {
+      "material": "input/materials/chat.md",
+      "bytes": 92840,
+      "sha256": "d9f51ecd104cda967c4c74ff33cd50cecd30d3fe305832fb33c899609f9bc3ad",
+      "method": "Read 分段（1-700、1250-1709、1709-2208、2340-2540、2549-3009）+ Grep 全文关键词（打印|空白|PDF|预览、改好|修好|发版|上线|版本|已解决）",
+      "result": "ok；命中打印相关 6 处、开发方修复/发版声明 9 处",
+      "coverage_note": "全文 3008 行；未逐行通读的区段为 750-1250、2209-2340，已用关键词检索确认无打印相关命中，但该区段非打印主题"
+    },
+    {
+      "material": "input/materials/messages.json",
+      "bytes": 215365,
+      "sha256": "e57addaac7aaf01a26bb23bbe40886a85f4cbe1faec069342d90fcb8b3a19256",
+      "method": "python json 解析（cutoff/start/unresolved_reply_ids/首末条/关键消息 deleted 与 parent_id）",
+      "result": "ok；273 条消息；cutoff=2026-11-12T15:29:05+08:00；unresolved_reply_ids=[]",
+      "note": "用于核对消息属性与材料边界，未据未回复列表断言'已被系统标记待回复'"
+    }
+  ],
+  "screenshot_reads": [
+    "img_v3_0217b_2debbf9d-3d6f-4abe-ad87-2480dc0763fg.jpg（成果内容面板，无打印入口）",
+    "img_v3_0217c_191b147c-befe-4db5-aa47-6ea20924518g.jpg（预览有内容，对象B）",
+    "img_v3_0217c_1af694dc-2685-4d9d-b407-2e38424a5c5g.jpg（打印对话框空白+无打印内容，含URL）",
+    "img_v3_0217c_233f7c09-247e-420a-aeec-a658057c565g.jpg（打印全部内容按钮）",
+    "img_v3_0217c_f93e4ebc-23c6-4578-9677-6709e866bf4g.jpg（对象B项目名与步骤）",
+    "img_v3_0217c_a56d120d-a2c0-4d89-84b4-105f25f24f5g.jpg（预览有内容，对象A）",
+    "img_v3_0217c_ae16dcb3-ef7b-4ca0-b87f-4d67deeba70g.jpg（打印对话框空白，对象A同批次）",
+    "img_v3_0217c_c5e0621f-65dc-4d69-bfca-e9b92dbfa7eg.jpg（对象A完整项目名称）",
+    "img_v3_0217c_45eb1f7e-d58d-4231-b261-9623b6ddbc5g.jpg（与上者字节一致，15:29 追问）",
+    "img_v3_0217b_a7b5f1d2-1b6e-40a3-9d13-a0030bb46e9g.jpg（SOP需求表，打印需求红框条目）"
+  ],
+  "screenshot_method": "ViewImage 逐张阅读；对重复文件用 SHA-256 比对确认（45eb1f7e 与 c5e0621f 同为 29401B、hash 前缀 c0fe9e84e7e6bd66）",
+  "not_read": [
+    "rubric/evaluator 正文（仅核对版本号 0.2.7）",
+    "任何旧运行产物、旧答案、旧评分",
+    "其他题 input",
+    "任务根目录的复盘/维护报告"
+  ],
+  "limitation": "未读取 97 张截图中的其余 87 张；若其中含打印线程的其他证据，本报告未覆盖。撤回消息（3 条）接口未提供原文，无法核对。"
+}

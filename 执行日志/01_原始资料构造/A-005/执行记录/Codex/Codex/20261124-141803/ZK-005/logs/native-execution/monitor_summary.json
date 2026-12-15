@@ -1,0 +1,133 @@
+{
+  "format": "codex-monitor-1",
+  "scope": "task_execution",
+  "usage_source": "native_rollout_jsonl_token_usage_record",
+  "coverage": "recorded_responses_only_not_billing_verified",
+  "session_completion_verified": false,
+  "aggregation_valid_for_recorded_calls": true,
+  "session_ids": [
+    "01a20c33-6be0-7f03-bab2-7ffdb24ca59b"
+  ],
+  "turn_ids": [
+    "01a20c33-6d7c-7fc3-9e43-05687717e858"
+  ],
+  "started_turn_ids": [
+    "01a20c33-6d7c-7fc3-9e43-05687717e858"
+  ],
+  "host_completed_turn_ids": [
+    "01a20c33-6d7c-7fc3-9e43-05687717e858"
+  ],
+  "event_counts": {
+    "session_meta:session_meta": 1,
+    "event_msg:task_started": 1,
+    "response_item:additional_tools": 1,
+    "response_item:message": 16,
+    "world_state:world_state": 1,
+    "turn_context:turn_context": 1,
+    "event_msg:thread_settings_applied": 1,
+    "event_msg:item_completed": 123,
+    "response_item:reasoning": 45,
+    "response_item:custom_tool_call": 41,
+    "token_usage_record:token_usage_record": 42,
+    "response_item:custom_tool_call_output": 41,
+    "event_msg:token_count": 42,
+    "event_msg:task_complete": 1
+  },
+  "unique_recorded_usage_calls": 42,
+  "duplicate_usage_rows_not_added": 0,
+  "input_tokens": 4345170,
+  "output_tokens": 50136,
+  "cached_input_tokens": 4158080,
+  "reasoning_output_tokens": 9475,
+  "models_reported_by_usage_calls": {
+    "gpt-5.6-sol": 42
+  },
+  "model_contexts": [
+    {
+      "source_line": 10,
+      "session_id": "01a20c33-6be0-7f03-bab2-7ffdb24ca59b",
+      "turn_id": "01a20c33-6d7c-7fc3-9e43-05687717e858",
+      "model": "gpt-5.6-sol",
+      "effort": "xhigh",
+      "model_source": "turn_context.model_not_independent_upstream_verification"
+    }
+  ],
+  "native_session_metadata": [
+    {
+      "source_line": 1,
+      "session_id": "01a20c33-6be0-7f03-bab2-7ffdb24ca59b",
+      "cli_version_reported": "0.169.0-alpha.11.1",
+      "client_source_reported": "vscode",
+      "model_provider_reported": "mini_codex"
+    }
+  ],
+  "recorded_tool_call_count": 41,
+  "reasoning_event_count": 45,
+  "reasoning_scope": "visible_record_or_encrypted_blob_not_complete_internal_thinking",
+  "first_event_timestamp_ms": 1795501026692.0,
+  "last_event_timestamp_ms": 1795503112502.0,
+  "observed_event_span_seconds": 2085.81,
+  "execution_seconds": null,
+  "unkeyed_usage_lines": [],
+  "conflicting_usage_lines": [],
+  "invalid_usage_lines": [],
+  "malformed_json_lines": [],
+  "cumulative_snapshots_not_added": 42,
+  "last_cumulative_snapshot_not_added": {
+    "source_line": 356,
+    "session_id": "01a20c33-6be0-7f03-bab2-7ffdb24ca59b",
+    "turn_id": "01a20c33-6d7c-7fc3-9e43-05687717e858",
+    "reported_total": {
+      "input_tokens": 4345170,
+      "cached_input_tokens": 4158080,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 50136,
+      "reasoning_output_tokens": 9475,
+      "total_tokens": 4395306
+    }
+  },
+  "notes": [
+    "Only top-level per-response usage records are added; nested compaction copies are not.",
+    "Token_count notifications and turn/thread cumulative totals are not added to response usage.",
+    "Cached input and reasoning output are subsets, not extra tokens to add again.",
+    "Cumulative-only formats are not converted into inferred calls or task usage.",
+    "Turn/context metadata is native evidence, not independently verified upstream model identity."
+  ],
+  "binding": {
+    "source": "C:\\Users\\Admin\\.codex\\sessions\\2026\\11\\24\\rollout-2026-11-24T14-17-06-01a20c33-6be0-7f03-bab2-7ffdb24ca59b.jsonl",
+    "out": "D:\\project\\benchmark测试\\执行\\Codex\\Codex\\20261124-141803\\ZK-005\\logs\\native-execution",
+    "log": "D:\\project\\benchmark测试\\执行\\Codex\\Codex\\20261124-141803\\run.log",
+    "agent_name": "Codex",
+    "run_id": "20261124-141803",
+    "config_id": "Codex",
+    "session_id": "01a20c33-6be0-7f03-bab2-7ffdb24ca59b",
+    "task_id": "ZK-005",
+    "phase": "execution",
+    "request_ids": [],
+    "dedicated_session_declared": true,
+    "context_isolation_verified": false
+  },
+  "native_encoding_error": false,
+  "monitor_status": "stopped",
+  "observed_request_ids": [
+    "01a20c33-6d7c-7fc3-9e43-05687717e858"
+  ],
+  "task_attribution_accepted": true,
+  "attribution_missing_reason": null,
+  "task_attribution_basis": "caller_declared_mapping_not_technical_isolation",
+  "monitor_wall_seconds": 2021.0929999999935,
+  "monitor_wall_is_task_elapsed": false,
+  "source": {
+    "path": "C:\\Users\\Admin\\.codex\\sessions\\2026\\11\\24\\rollout-2026-11-24T14-17-06-01a20c33-6be0-7f03-bab2-7ffdb24ca59b.jsonl",
+    "snapshot": "D:\\project\\benchmark测试\\执行\\Codex\\Codex\\20261124-141803\\ZK-005\\logs\\native-execution\\native.session.jsonl",
+    "sha256": "8fa861c17f87cb93ce80c5b696c0ffbeb182774f5f27538a20c2ac4ec25e1c32",
+    "bytes": 26830113
+  },
+  "all_session_usage": {
+    "input_tokens": 4345170,
+    "output_tokens": 50136,
+    "unique_recorded_usage_calls": 42
+  },
+  "completion_note": "Caller stopped capture; neither quiet time nor stop marker proves host/session/billing completion.",
+  "collector_error": null
+}

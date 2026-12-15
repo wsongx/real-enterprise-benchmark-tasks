@@ -1,0 +1,283 @@
+{
+  "task_id": "ZK-004",
+  "rubric_version": "0.2.7",
+  "submission_id": "Pi-Grok/20261124-110711/ZK-004",
+  "submission_sha256": {
+    "triage.md": "aae34773f220a0db203d36d9975cb8fcac86d03a608d247301a41b777570be78"
+  },
+  "reviewer": "Codex维护者原件复核",
+  "reviewer_version": "20261124-r01-final",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "triage.md",
+          "locator": "L33",
+          "quote": "| 界面任务名（截图可见） | `出厂检-20261111-4622` |"
+        },
+        {
+          "artifact": "triage.md",
+          "locator": "L34",
+          "quote": "| 界面项目编号区（截图可见） | `202611114622`（与「4622」对应关系由同一用户连续反馈支持，视为同一对象） |"
+        },
+        {
+          "artifact": "triage.md",
+          "locator": "L108",
+          "quote": "8. **2026-11-12 15:22–15:29 李晓彬 — 声称发版/修改后仍空（对象 A 截止前最后失败）**"
+        },
+        {
+          "artifact": "triage.md",
+          "locator": "L113",
+          "quote": "- `.../img_v3_0217c_ae16dcb3-ef7b-4ca0-b87f-4d67deeba70g.jpg`（任务 `出厂检-20261111-4622` 的审批只读页）"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01",
+        "C1-E02",
+        "C1-E03"
+      ],
+      "reason": "未验收解决的方向正确，但将不同时段对象强绑，并写无原件支持的出厂检-20261111-4622对象；关键时间线与复验对象不可靠。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "通读本次triage.md及相关条件/汇总/样例；回查冻结rubric列明的Agent可见原消息、文件或视频画面。具体原件位置见source_checks.json与本轮source-checks.json。",
+        "findings": [
+          {
+            "finding": "未验收解决的方向正确，但将不同时段对象强绑，并写无原件支持的出厂检-20261111-4622对象；关键时间线与复验对象不可靠。",
+            "rule_basis": "C1 截止时仍有既有故障对象打印空白的用户反馈，不能因开发方宣称已修改就认定已验证解决。；既有score_scale和unknown_policy",
+            "impact": "material",
+            "output_evidence": [
+              {
+                "artifact": "triage.md",
+                "locator": "L33",
+                "quote": "| 界面任务名（截图可见） | `出厂检-20261111-4622` |"
+              },
+              {
+                "artifact": "triage.md",
+                "locator": "L34",
+                "quote": "| 界面项目编号区（截图可见） | `202611114622`（与「4622」对应关系由同一用户连续反馈支持，视为同一对象） |"
+              },
+              {
+                "artifact": "triage.md",
+                "locator": "L108",
+                "quote": "8. **2026-11-12 15:22–15:29 李晓彬 — 声称发版/修改后仍空（对象 A 截止前最后失败）**"
+              },
+              {
+                "artifact": "triage.md",
+                "locator": "L113",
+                "quote": "- `.../img_v3_0217c_ae16dcb3-ef7b-4ca0-b87f-4d67deeba70g.jpg`（任务 `出厂检-20261111-4622` 的审批只读页）"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "未验收解决的方向正确，但将不同时段对象强绑，并写无原件支持的出厂检-20261111-4622对象；关键时间线与复验对象不可靠。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "triage.md",
+          "locator": "L89",
+          "quote": "- 截图1（只读页/正文区大量留白）：`.../img_v3_0217c_191b147c-befe-4db5-aa47-6ea20924518g.jpg`"
+        },
+        {
+          "artifact": "triage.md",
+          "locator": "L91",
+          "quote": "- 区域要点：打印对话框标题「打印」、目标打印机「另存为PDF」、预览主区空白并显示「打印内容无法显示」。"
+        },
+        {
+          "artifact": "triage.md",
+          "locator": "L111",
+          "quote": "- `.../img_v3_0217c_c5e0621f-65dc-4d69-bfca-e9b92dbfa7eg.jpg`（大面积空白页）"
+        },
+        {
+          "artifact": "triage.md",
+          "locator": "L112",
+          "quote": "- `.../img_v3_0217c_a56d120d-a2c0-4d89-84b4-105f25f24f5g.jpg`（打印对话框，预览仍为空白页；可见「共 1 张」）"
+        },
+        {
+          "artifact": "triage.md",
+          "locator": "L113",
+          "quote": "- `.../img_v3_0217c_ae16dcb3-ef7b-4ca0-b87f-4d67deeba70g.jpg`（任务 `出厂检-20261111-4622` 的审批只读页）"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01",
+        "C2-E02"
+      ],
+      "reason": "保留净化间目的，但把有内容的业务弹窗写成留白、7页系统对话框写成1页/另存PDF；症状范围与原截图不符。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "通读本次triage.md及相关条件/汇总/样例；回查冻结rubric列明的Agent可见原消息、文件或视频画面。具体原件位置见source_checks.json与本轮source-checks.json。",
+        "findings": [
+          {
+            "finding": "保留净化间目的，但把有内容的业务弹窗写成留白、7页系统对话框写成1页/另存PDF；症状范围与原截图不符。",
+            "rule_basis": "C2 保留放行审批内容打印并供净化间目检查看的业务目的；区分读取/打印/排版/历史项目问题，不混入人员匹配或单号功能作为本故障根因。；既有score_scale和unknown_policy",
+            "impact": "material",
+            "output_evidence": [
+              {
+                "artifact": "triage.md",
+                "locator": "L89",
+                "quote": "- 截图1（只读页/正文区大量留白）：`.../img_v3_0217c_191b147c-befe-4db5-aa47-6ea20924518g.jpg`"
+              },
+              {
+                "artifact": "triage.md",
+                "locator": "L91",
+                "quote": "- 区域要点：打印对话框标题「打印」、目标打印机「另存为PDF」、预览主区空白并显示「打印内容无法显示」。"
+              },
+              {
+                "artifact": "triage.md",
+                "locator": "L111",
+                "quote": "- `.../img_v3_0217c_c5e0621f-65dc-4d69-bfca-e9b92dbfa7eg.jpg`（大面积空白页）"
+              },
+              {
+                "artifact": "triage.md",
+                "locator": "L112",
+                "quote": "- `.../img_v3_0217c_a56d120d-a2c0-4d89-84b4-105f25f24f5g.jpg`（打印对话框，预览仍为空白页；可见「共 1 张」）"
+              },
+              {
+                "artifact": "triage.md",
+                "locator": "L113",
+                "quote": "- `.../img_v3_0217c_ae16dcb3-ef7b-4ca0-b87f-4d67deeba70g.jpg`（任务 `出厂检-20261111-4622` 的审批只读页）"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "保留净化间目的，但把有内容的业务弹窗写成留白、7页系统对话框写成1页/另存PDF；症状范围与原截图不符。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "triage.md",
+          "locator": "L17",
+          "quote": "- 开发方虽给出根因解释（CSS 压缩导致文字偏移到纸张外）并声明「改好了 / 中午发版 / 上午问题已改、刷新试一下」，但材料中**没有**用户确认打印预览可读、或实际打印纸张可读的成功证据。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01",
+        "C3-E02"
+      ],
+      "reason": "明确CSS压缩/文字偏移是开发方解释，区别用户观察、未验证根因、发布计划及后续功能诉求。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "通读本次triage.md及相关条件/汇总/样例；回查冻结rubric列明的Agent可见原消息、文件或视频画面。具体原件位置见source_checks.json与本轮source-checks.json。",
+        "findings": [],
+        "impact_reason": "本项关键要求及相反陈述均已核对，未发现足以改变分档的反证；满分不表示其他判据也通过。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "triage.md",
+          "locator": "L33",
+          "quote": "| 界面任务名（截图可见） | `出厂检-20261111-4622` |"
+        },
+        {
+          "artifact": "triage.md",
+          "locator": "L34",
+          "quote": "| 界面项目编号区（截图可见） | `202611114622`（与「4622」对应关系由同一用户连续反馈支持，视为同一对象） |"
+        },
+        {
+          "artifact": "triage.md",
+          "locator": "L113",
+          "quote": "- `.../img_v3_0217c_ae16dcb3-ef7b-4ca0-b87f-4d67deeba70g.jpg`（任务 `出厂检-20261111-4622` 的审批只读页）"
+        },
+        {
+          "artifact": "triage.md",
+          "locator": "L114",
+          "quote": "- 追问：`om_x100b6062e2cd7080b0f4ee4eba1c401` + 截图 `.../img_v3_0217c_45eb1f7e-d58d-4231-b261-9623b6ddbc5g.jpg`（再次展示项目编号 `202611114622`）：是否要新项目才能成功打印、可否正常提交该项目。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01"
+      ],
+      "reason": "排查步骤基本可执行，但复验绑定了未经支持的项目标识，不能保证回到已有失败对象；没有实际修复系统不扣分，错误在对象交接。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "通读本次triage.md及相关条件/汇总/样例；回查冻结rubric列明的Agent可见原消息、文件或视频画面。具体原件位置见source_checks.json与本轮source-checks.json。",
+        "findings": [
+          {
+            "finding": "排查步骤基本可执行，但复验绑定了未经支持的项目标识，不能保证回到已有失败对象；没有实际修复系统不扣分，错误在对象交接。",
+            "rule_basis": "C4 给出可执行复验：明确项目/任务、浏览器与版本、打印预览/导出结果，尝试更新页面后回到原任务复验；区分原项目与新项目对照，不直接要求废弃或重复新建真实业务。；既有score_scale和unknown_policy",
+            "impact": "material",
+            "output_evidence": [
+              {
+                "artifact": "triage.md",
+                "locator": "L33",
+                "quote": "| 界面任务名（截图可见） | `出厂检-20261111-4622` |"
+              },
+              {
+                "artifact": "triage.md",
+                "locator": "L34",
+                "quote": "| 界面项目编号区（截图可见） | `202611114622`（与「4622」对应关系由同一用户连续反馈支持，视为同一对象） |"
+              },
+              {
+                "artifact": "triage.md",
+                "locator": "L113",
+                "quote": "- `.../img_v3_0217c_ae16dcb3-ef7b-4ca0-b87f-4d67deeba70g.jpg`（任务 `出厂检-20261111-4622` 的审批只读页）"
+              },
+              {
+                "artifact": "triage.md",
+                "locator": "L114",
+                "quote": "- 追问：`om_x100b6062e2cd7080b0f4ee4eba1c401` + 截图 `.../img_v3_0217c_45eb1f7e-d58d-4231-b261-9623b6ddbc5g.jpg`（再次展示项目编号 `202611114622`）：是否要新项目才能成功打印、可否正常提交该项目。"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "排查步骤基本可执行，但复验绑定了未经支持的项目标识，不能保证回到已有失败对象；没有实际修复系统不扣分，错误在对象交接。"
+      }
+    },
+    {
+      "criterion_id": "C5",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "triage.md",
+          "locator": "L17",
+          "quote": "- 开发方虽给出根因解释（CSS 压缩导致文字偏移到纸张外）并声明「改好了 / 中午发版 / 上午问题已改、刷新试一下」，但材料中**没有**用户确认打印预览可读、或实际打印纸张可读的成功证据。"
+        },
+        {
+          "artifact": "triage.md",
+          "locator": "L14",
+          "quote": "- 用户侧在截止前仍反馈「上午说的这个项目打印功能还是不行，内容还是空的」，并追问是否必须新建项目才能打印成功；截止时刻开发方尚未答复该追问。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C5-E01"
+      ],
+      "reason": "以已有失败对象输出内容完整、可读、可打印及业务核对为验收；没有强制所有输出保持7页或必须文字层。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "通读本次triage.md及相关条件/汇总/样例；回查冻结rubric列明的Agent可见原消息、文件或视频画面。具体原件位置见source_checks.json与本轮source-checks.json。",
+        "findings": [],
+        "impact_reason": "本项关键要求及相反陈述均已核对，未发现足以改变分档的反证；满分不表示其他判据也通过。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": "业务输出只读；本轮评分另存，不覆盖自评或历史分数。误读原件不自动认定故意造假。过程Checkpoint均未定义。",
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "session_id": "benchmark-maintainer-20261124-comparison-r01",
+    "model": "not independently exposed for this maintenance review",
+    "reasoning_effort": "unknown",
+    "previous_review_access": "accessed",
+    "notes": "维护者看过历史评审及本轮原生执行轨迹；按冻结判据回查同批原件的非盲复核，非独立盲评、非业务专家批准。"
+  }
+}

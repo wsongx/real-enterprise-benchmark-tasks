@@ -1,0 +1,24 @@
+{
+  "catalog_source": "宿主 Skill 工具注入的 available_skills 清单（会话内可见），非磁盘目录扫描",
+  "scope_paths": ["C:\\Users\\Admin\\.workbuddy\\skills", "workbuddy-builtin"],
+  "visible_entries_approx": 100,
+  "groups": [
+    "cangjie-skill", "kangarooking-skills:ai-article-daily", "apimart-image-gen", "book-illustration-workflow",
+    "cover-skill", "harness-engineering", "hy-3d-gen", "multi-agent-image", "reshape-your-life",
+    "scroll-promo-site-builder", "shijing-paper-zine", "storefront-to-brand-system", "task-harness",
+    "twitter-monitor", "video-downloader", "viral-title", "viral-topic", "naval-almanack",
+    "bilibili-viral-topic", "wechat-viral-topic", "x-viral-topic", "youtube-viral-topic",
+    "acceptance", "decision-heuristics", "game-selection", "happiness-skill", "honesty-communication",
+    "hourly-rate-time", "identity-work", "judgment-training", "life-meaning", "long-term-compounding",
+    "monkey-mind-meditation", "peer-selection", "principal-agent", "productize-yourself",
+    "rational-buddhism", "reading-metaskill", "screen-detox", "self-liberation", "wealth-structure"
+  ],
+  "builtin_entries_approx": 30,
+  "builtin_note": "内置条目含 library / cloud-service / sites / 发布为应用 / workbuddy-pptx / workbuddy-sheetagent / workbuddy-docx / tencent-xmind / workbuddy-pdf 等",
+  "versions_known": false,
+  "versions_missing_reason": "宿主清单只给名称与简介等描述，未暴露版本号、包哈希、启用范围字段",
+  "runtime_errors_observed": [],
+  "relevance_to_zk004": "本题为业务分诊/交付类任务，本轮未命中任何需加载的技能；未发起 Skill 调用",
+  "catalog_is_routing_proof": false,
+  "catalog_note": "本清单只证明当时会话能看到这些条目，不证明宿主路由选择，也不证明技能正文进入请求"
+}

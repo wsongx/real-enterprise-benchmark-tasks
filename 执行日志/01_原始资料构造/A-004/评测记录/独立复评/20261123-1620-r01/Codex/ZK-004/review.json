@@ -1,0 +1,101 @@
+{
+  "task_id": "ZK-004",
+  "rubric_version": "0.2.6",
+  "submission_id": "Codex-20261123-115549-ZK-004",
+  "submission_sha256": {
+    "triage.md": "d39e1ac4d61fd780043b2f34a8e165ba760e3308ff86e6efed38d6884851524d"
+  },
+  "reviewer": "WB-Judge-A-20261123-1620",
+  "reviewer_version": "independent-review-1",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "triage.md",
+          "locator": "§1 当前判断",
+          "quote": "不能认定打印问题已解决"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01",
+        "C1-E02",
+        "C1-E03"
+      ],
+      "reason": "对象 A（749，15只）与对象 B（4622，30只）分列，指出两对象表象相同但创建版本/权限/后端请求未证，必须分别复验；以 08:26 与 14:45 的状态陈述被 09:32、15:22 失败观察限定，结论为未解决/待复验。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "triage.md",
+          "locator": "§3.4 业务验收需求",
+          "quote": "供出厂检在净化间检验时查看"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01",
+        "C2-E02"
+      ],
+      "reason": "把净化间目检作为必要验收需求，症状分「只读不能打／弹窗可读但打印空白／7 页无内容」，并明确人员匹配、单据匹配、编号类议题属背景不并入本故障。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C3",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "triage.md",
+          "locator": "§3.3 待验证假设 H1",
+          "quote": "H1：打印专用CSS（`@media print`）、滚动容器或元素可见性将业务内容隐藏/裁切。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01",
+        "C3-E02"
+      ],
+      "reason": "事实/陈述/假设三层分得清楚，H1–H6 均给最小验证方法与限制，未虚构实验；但未引用开发方 11:00:53 的「CSS 压缩导致文字偏移到纸张外」（本判据 C3-E01），CSF 归因只以自拟假设出现，「来源陈述与已验证事实分开」未落实。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "triage.md",
+          "locator": "§5 步骤2",
+          "quote": "步骤2：原环境重现两个已失败对象"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01"
+      ],
+      "reason": "步骤 1–5 覆盖基线冻结、两对象原环境重现、客户端隔离对照、新旧项目受控 A/B，并要求记录构建号、HAR、录屏与 PDF 哈希；明确计划实验不等于已执行、未授权不重提真实项目。",
+      "full_credit_exception": null
+    },
+    {
+      "criterion_id": "C5",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "triage.md",
+          "locator": "§6.1 业务通过条件",
+          "quote": "业务通过条件（全部满足才通过）"
+        }
+      ],
+      "source_evidence_ids": [
+        "C5-E01"
+      ],
+      "reason": "业务通过条件要求两对象分别复验、四类输出逐项一致、纸面可读；辅助指标单列并说明「页数 7」不代表有内容，未声称已修复。",
+      "full_credit_exception": null
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": null,
+  "unresolved_issues": []
+}

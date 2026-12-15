@@ -1,0 +1,36 @@
+{
+  "run_id": "20261124-1445",
+  "agent_name": "WorkBuddy",
+  "config_id": "WB-DeepSeek-V41Flash",
+  "log_format_version": "run-log-3",
+  "main_log_path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash\\20261124-1445\\run.log",
+  "execution_root": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash\\20261124-1445",
+  "evaluation_root": null,
+  "evaluation_root_missing_reason": "本轮仅执行一题，用户明确不自评；评审另开会话后进行",
+  "task_ids_planned": ["ZK-004"],
+  "task_ids_this_round": ["ZK-004"],
+  "full_six_task_plan": false,
+  "scope_note": "用户指定本次仅做首题验证，题目为 ZK-004（替换文档示例中的 ZK-001）；其余五题未在本题会话执行",
+  "config_ref": {
+    "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash\\20261124-1445\\config.json",
+    "sha256": "344a3e61edc0d45a4c7985f4ff70287896b3b9862a9357a10a7fe367579b3325"
+  },
+  "source_manifest_ref": {
+    "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash\\20261124-1445\\source_manifest.json",
+    "sha256": "26ef1c2ae3f82bce14eeafae9819cc71f0ef4673f2062c64bb97ca48ceb25c1b"
+  },
+  "host_version": "5.11.3",
+  "host_build": "ecace0f7028166695994300182295329b8b95449",
+  "session_id": "2db986ce-5585-40b6-ae26-2817d12a6f9e",
+  "dedicated_session_declared": true,
+  "context_isolation_verified": false,
+  "previous_runs_preserved": true,
+  "previous_runs_note": "未沿用文档中的旧续测根；旧模型结果目录未读写改动",
+  "budget": {
+    "wall_clock_minutes": 30,
+    "tool_calls": 100,
+    "enforced_by_host": false
+  },
+  "started_logged_after_monitor_binding": true,
+  "note": "RUN_START 于监控绑定与输入导出完成后补入；TASK_START 由监控器外部标记在首次读取 task.md 之前写入（见 TASK_START seq）"
+}
