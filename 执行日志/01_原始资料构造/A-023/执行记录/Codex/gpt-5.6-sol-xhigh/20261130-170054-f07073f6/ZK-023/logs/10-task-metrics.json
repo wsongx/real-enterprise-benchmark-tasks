@@ -1,0 +1,58 @@
+{
+  "execution": {
+    "elapsed_seconds": {
+      "value": 292.063,
+      "source": {"path": "run.log", "locator": "OUTPUT_SUBMITTED seq 4636; TASK_START seq 4528"},
+      "scope": "task_execution_first_read_to_frozen_submit",
+      "missing_reason": null
+    },
+    "input_tokens": {
+      "value": null,
+      "source": {"path": "logs/09-submit-usage-snapshot.json", "locator": "dedicated turn aggregate through submit"},
+      "scope": "task_execution",
+      "missing_reason": "Native usage includes pre-task monitor/configuration setup and logging, so it cannot be isolated to the TASK_START-to-submit boundary without inventing a split."
+    },
+    "output_tokens": {
+      "value": null,
+      "source": {"path": "logs/09-submit-usage-snapshot.json", "locator": "dedicated turn aggregate through submit"},
+      "scope": "task_execution",
+      "missing_reason": "Native usage includes pre-task monitor/configuration setup and logging, so it cannot be isolated to the TASK_START-to-submit boundary without inventing a split."
+    },
+    "cached_input_tokens": {
+      "value": null,
+      "source": {"path": "logs/09-submit-usage-snapshot.json", "locator": "dedicated turn aggregate through submit"},
+      "scope": "task_execution",
+      "missing_reason": "Native usage includes pre-task monitor/configuration setup and logging, so it cannot be isolated to the TASK_START-to-submit boundary without inventing a split."
+    }
+  },
+  "dedicated_turn_recorded_through_submit": {
+    "input_tokens": 1105177,
+    "output_tokens": 18778,
+    "cached_input_tokens": 1056256,
+    "reasoning_output_tokens": 7152,
+    "unique_usage_calls": 19,
+    "scope_note": "Includes pre-task setup and logging; excludes final reply and post-submit calls. Input includes cached input; cached input is not added again."
+  },
+  "evaluation": {
+    "elapsed_seconds": {"value": null, "source": null, "scope": "task_evaluation", "missing_reason": "No evaluation was performed in this execution session."},
+    "input_tokens": {"value": null, "source": null, "scope": "task_evaluation", "missing_reason": "No evaluation was performed in this execution session."},
+    "output_tokens": {"value": null, "source": null, "scope": "task_evaluation", "missing_reason": "No evaluation was performed in this execution session."}
+  },
+  "tool_calls": {
+    "bound_turn_through_submit": 19,
+    "task_start_to_submit": 10,
+    "count_source": "unique native custom_tool_call records at or before submit boundary",
+    "retries": 0
+  },
+  "skill_stats": {
+    "visible": 12,
+    "selected": 0,
+    "loaded": 0,
+    "skill_tool_calls": 0
+  },
+  "process_duration_seconds": null,
+  "process_duration_missing_reason": "The monitor must remain active until this final response and valid usage are written.",
+  "auto_stop_enabled": true,
+  "auto_stop_completed": false,
+  "auto_stop_completed_reason": "Completion can only occur after the final response; stop-after-response is active."
+}

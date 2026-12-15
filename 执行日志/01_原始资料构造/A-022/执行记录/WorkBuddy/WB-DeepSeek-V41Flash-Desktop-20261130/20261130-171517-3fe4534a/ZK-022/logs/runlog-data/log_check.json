@@ -1,0 +1,34 @@
+{
+ "tool": "D:\\project\\benchmark\\tools\\benchmark_runlog.py check",
+ "reports": [
+  {
+   "path": "ZK-022\\logs\\log_check.json",
+   "scope": "默认范围（工具内置的旧六题 ZK-001..ZK-006）",
+   "tool_returned": {"record_structure_valid": false, "event_count": 5354,
+     "envelope_errors": ["Task IDs outside declared audit scope: ZK-013 … ZK-036（本轮登记的 21 个计划题号）"]},
+   "interpretation": "工具默认任务集仍是旧六题，与本轮 0.3.0 任务集不符导致的范围性提示；并非本轮记录本身的字段错误。不按该报告判定本轮通过或失败。"
+  },
+  {
+   "path": "ZK-022\\logs\\log_check_scope.json",
+   "scope": "本轮 RUN_PLAN 登记的 21 个计划题号",
+   "tool_returned": {"record_structure_valid": false, "envelope_errors": []},
+   "zk022_nine_section": {
+     "运行身份": "reported_not_verified (seq 19, 1)",
+     "任务输入": "reported_not_verified (seq 20, 5272)",
+     "技能发现": "reported_not_verified (seq 5179)",
+     "技能选择": "reported_not_verified (seq 5180)",
+     "技能加载": "reported_not_verified (seq 5180)",
+     "配套资源": "reported_not_verified (seq 5184, 5187)",
+     "业务执行": "reported_not_verified (seq 5188, 5189, 5190, 5191 及原生事件)",
+     "成果与验收": "reported_not_verified (seq 5287 OUTPUT_SUBMITTED)",
+     "用量": "missing（待监控器在自动停止时写入 NATIVE_USAGE_SUMMARY 与 TASK_METRICS）"
+   },
+   "residual_gaps": [
+     "missing_TASK_METRICS 与 execution.input/output_tokens：待本轮监控停止时写入",
+     "evaluation.* 与缺失评分记录：评审属独立阶段（phase=evaluation），由独立评审在另一上下文完成后由调度者汇入，本会话不自评",
+     "record_structure_valid=false 不等于业务不合格，也不等于采集失败；工具明示结构检查不批准语义分数、不验证实验控制"
+   ]
+  }
+ ],
+ "note": "两次检查使用不同报告文件名，未覆盖先前报告；结构检查结果按程序原样记录，不追造原始时间，也不据此宣称通过"
+}

@@ -1,0 +1,119 @@
+{
+  "format": "run-log-3",
+  "log_ref": {
+    "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Desktop-20261130\\20261130-171517-3fe4534a\\run.log",
+    "sha256": "54b0e852f9ed45f7247534cc3f5923070320371eb01297932f90cd70eecd4894"
+  },
+  "event_count": 3917,
+  "envelope_errors": [
+    "Task IDs outside declared audit scope: ZK-013, ZK-014, ZK-015, ZK-016, ZK-018, ZK-019, ZK-020, ZK-021, ZK-022, ZK-023, ZK-025, ZK-026, ZK-028, ZK-030, ZK-031, ZK-032, ZK-033, ZK-034, ZK-035, ZK-036"
+  ],
+  "expected_task_ids": [
+    "ZK-027"
+  ],
+  "core_record_structure_valid": false,
+  "record_structure_valid": false,
+  "tasks": [
+    {
+      "task_id": "ZK-027",
+      "criterion_scores": {},
+      "partial_credit_as_reported": null,
+      "strict_completion_as_reported": null,
+      "checkpoint_status": "unknown",
+      "elapsed_seconds": null,
+      "input_tokens": null,
+      "output_tokens": null,
+      "metrics": {},
+      "record_gaps": [
+        "missing_TASK_METRICS",
+        "execution.elapsed_seconds: missing measurement/source/scope",
+        "execution.input_tokens: missing measurement/source/scope",
+        "execution.output_tokens: missing measurement/source/scope",
+        "evaluation.elapsed_seconds: missing measurement/source/scope",
+        "evaluation.input_tokens: missing measurement/source/scope",
+        "evaluation.output_tokens: missing measurement/source/scope",
+        "missing score records or bound review/summary references"
+      ],
+      "nine_section_coverage": {
+        "运行身份": {
+          "status": "reported_not_verified",
+          "seq": [
+            27,
+            1
+          ]
+        },
+        "任务输入": {
+          "status": "reported_not_verified",
+          "seq": [
+            28
+          ]
+        },
+        "技能发现": {
+          "status": "reported_not_verified",
+          "seq": [
+            3643
+          ]
+        },
+        "技能选择": {
+          "status": "reported_not_verified",
+          "seq": [
+            3650
+          ]
+        },
+        "技能加载": {
+          "status": "reported_not_verified",
+          "seq": [
+            3650
+          ]
+        },
+        "配套资源": {
+          "status": "reported_not_verified",
+          "seq": [
+            3653
+          ]
+        },
+        "业务执行": {
+          "status": "reported_not_verified",
+          "seq": [
+            2583,
+            2584,
+            2589,
+            2590,
+            2596,
+            2597,
+            2601,
+            2609,
+            2610,
+            2613,
+            2618,
+            2621,
+            2624,
+            2625,
+            2627,
+            2630,
+            2635,
+            2636,
+            2641,
+            3654
+          ]
+        },
+        "成果与验收": {
+          "status": "reported_not_verified",
+          "seq": [
+            3844
+          ]
+        },
+        "用量": {
+          "status": "missing",
+          "seq": []
+        }
+      },
+      "quality_comparison_eligible": false,
+      "efficiency_comparison_eligible": false,
+      "comparison_note": "Record validation does not approve semantic scores or verify experimental controls."
+    }
+  ],
+  "native_trace_completeness_verified": false,
+  "semantic_validation": "not_performed",
+  "note": "Coverage is event presence only, not proof of content completeness or source truth. Missing token values with reasons are valid records."
+}

@@ -1,0 +1,36 @@
+{
+  "execution": {
+    "elapsed_seconds": {
+      "value": 132.83,
+      "source": {"path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash\\20261127-103141\\run.log", "locator": "seq 797 TASK_START → seq 1166 OUTPUT_SUBMITTED（监控器 mark 计算）"},
+      "scope": "task_execution",
+      "measurement_note": "从 mark start 到 mark submit，含材料读取、工具调用、日志写入与成文；不含 start 之前的输入导出与监控绑定。"
+    },
+    "input_tokens": {
+      "value": null,
+      "source": {"path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash\\20261127-103141\\ZK-024\\logs\\native-execution", "locator": "待 stop 后 NATIVE_USAGE_SUMMARY"},
+      "scope": "task_execution",
+      "missing_reason": "监控仍在运行，逐题 usage 需用户执行 stop 后的 monitor_summary/NATIVE_USAGE_SUMMARY 才可取得；当前不估填、不按调用次数推算。"
+    },
+    "output_tokens": {
+      "value": null,
+      "source": {"path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash\\20261127-103141\\ZK-024\\logs\\native-execution", "locator": "待 stop 后 NATIVE_USAGE_SUMMARY"},
+      "scope": "task_execution",
+      "missing_reason": "同上；停止采集后由 NATIVE_USAGE_SUMMARY 汇总，范围含准备、日志与最终回复，非纯业务 Token。"
+    },
+    "tool_calls": {
+      "value": null,
+      "source": {"path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash\\20261127-103141\\ZK-024\\logs\\native-execution\\native.session.jsonl", "locator": "原生工具调用记录"},
+      "scope": "task_execution",
+      "missing_reason": "宿主未暴露逐题工具调用计数；执行者自计约 30 次（读取、监控、日志写入、校验），非宿主计数，故不填入可比较指标。"
+    },
+    "retries": {"value": 2, "source": {"path": "run.log", "locator": "监控启动失败两次后改用宿主后台任务机制"}, "scope": "task_execution", "note": "Start-Process 因环境变量重复键失败两次，未产生业务动作；改用宿主后台任务启动同一 watch 命令，属采集恢复。"}
+  },
+  "evaluation": {
+    "elapsed_seconds": {"value": null, "source": {"path": null, "locator": null}, "scope": "task_evaluation", "missing_reason": "本轮不评审；评审由独立 Judge 在冻结产物后另开会话进行。"},
+    "input_tokens": {"value": null, "source": {"path": null, "locator": null}, "scope": "task_evaluation", "missing_reason": "本轮不评审。"},
+    "output_tokens": {"value": null, "source": {"path": null, "locator": null}, "scope": "task_evaluation", "missing_reason": "本轮不评审。"}
+  },
+  "budget": {"wall_clock_minutes_per_task": 30, "tool_calls_per_task": 100, "status": "within_budget_observed", "note": "按 mark start/submit 计 132.83 秒；工具调用自计约 30 次；宿主未强制预算。"},
+  "session_usage_scope_note": "若后续 NATIVE_USAGE_SUMMARY 给出会话级 usage，其范围为该专用会话，含监控准备、日志写入与最终回复，不得标为纯业务 Token；无法拆分部分保留未知。"
+}

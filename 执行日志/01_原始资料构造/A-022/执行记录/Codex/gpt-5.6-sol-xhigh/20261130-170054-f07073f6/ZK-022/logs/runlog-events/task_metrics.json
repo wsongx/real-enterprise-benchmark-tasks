@@ -1,0 +1,73 @@
+{
+  "execution": {
+    "elapsed_seconds": {
+      "value": 485.953,
+      "source": {
+        "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\run.log",
+        "locator": "TASK_START seq 4160 to OUTPUT_SUBMITTED seq 4325"
+      },
+      "scope": "task_execution_start_to_frozen_submit",
+      "missing_reason": null
+    },
+    "input_tokens": {
+      "value": null,
+      "source": null,
+      "scope": "dedicated_task_session_recorded_including_setup_logs_final_reply",
+      "missing_reason": "Final reply and task_complete have not yet been written; interim totals are not reported as final."
+    },
+    "output_tokens": {
+      "value": null,
+      "source": null,
+      "scope": "dedicated_task_session_recorded_including_setup_logs_final_reply",
+      "missing_reason": "Final reply and task_complete have not yet been written; interim totals are not reported as final."
+    },
+    "cached_input_tokens": {
+      "value": null,
+      "source": null,
+      "scope": "dedicated_task_session_recorded_including_setup_logs_final_reply",
+      "missing_reason": "Final reply and task_complete have not yet been written; interim totals are not reported as final."
+    },
+    "tool_calls": {
+      "value": null,
+      "source": null,
+      "scope": "dedicated_turn_final",
+      "missing_reason": "The native turn is still active; final monitor summary will provide the stable count."
+    },
+    "retries": {
+      "value": 0,
+      "source": {
+        "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\run.log",
+        "locator": "ZK-022 execution events through submission"
+      },
+      "scope": "task_execution",
+      "missing_reason": null
+    },
+    "skills": {
+      "selected_count": 0,
+      "loaded_count": 0,
+      "policy": "normal_discovery",
+      "status": "not_selected"
+    },
+    "measurement_note": "Elapsed time is the external marker boundary from first task operation to frozen output. Native session tokens cover the entire dedicated request, including setup, monitor/log work and final reply, so their scope differs from elapsed time."
+  },
+  "evaluation": {
+    "elapsed_seconds": {
+      "value": null,
+      "source": null,
+      "scope": "task_evaluation",
+      "missing_reason": "Evaluation was not authorized or performed in this execution session."
+    },
+    "input_tokens": {
+      "value": null,
+      "source": null,
+      "scope": "task_evaluation",
+      "missing_reason": "Evaluation was not performed."
+    },
+    "output_tokens": {
+      "value": null,
+      "source": null,
+      "scope": "task_evaluation",
+      "missing_reason": "Evaluation was not performed."
+    }
+  }
+}

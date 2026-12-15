@@ -1,0 +1,37 @@
+{
+  "format": "benchmark-task-config-1",
+  "task_id": "ZK-024",
+  "config_id": "WB-Hy4-20261127-r01",
+  "run_id": "20261127-182208",
+  "agent_name": "WorkBuddy",
+  "config_ref": "D:/project/benchmark测试/执行/WorkBuddy/WB-Hy4-20261127-r01/20261127-182208/config.json",
+  "config_snapshot_relation": "本题配置引用根 config.json；未复制或改写根快照",
+  "model": {
+    "request_model_id": "hy4",
+    "request_model_name": "Hy4",
+    "host_reported_model": "hy4",
+    "selected_in_ui": null,
+    "selected_in_ui_missing_reason": "宿主未暴露界面所选型号标签；不沿用旧目录名或旧配置推断"
+  },
+  "thinking": {
+    "setting_level": null,
+    "missing_reason": "环境变量、原生记录与工具输出均未暴露思考档位字段；仅有推理文本与 reasoning_tokens 现象，不能反推档位"
+  },
+  "session_id": "83231da3-765f-44b9-b7cc-055cf74a0b76",
+  "native_session_file": "C:/Users/Admin/.workbuddypro/projects/c-Users-Admin-WorkBuddyPro-2026-11-27-18-18-15/83231da3-765f-44b9-b7cc-055cf74a0b76.jsonl",
+  "monitor_phase": "execution",
+  "dedicated_session_declared": true,
+  "dedicated_session_basis": "本会话原生记录仅 1 个 conversationRequestId、1 条 startsNewUserRequest=true 的用户消息；属运行器声明，非技术隔离证明",
+  "context_isolation_verified": false,
+  "context_isolation_note": "目录分开不等于挂载级强隔离；未取得挂载级隔离证明",
+  "input_dir": "D:/project/benchmark测试/执行/WorkBuddy/WB-Hy4-20261127-r01/20261127-182208/ZK-024/input",
+  "output_dir": "D:/project/benchmark测试/执行/WorkBuddy/WB-Hy4-20261127-r01/20261127-182208/ZK-024/output",
+  "logs_dir": "D:/project/benchmark测试/执行/WorkBuddy/WB-Hy4-20261127-r01/20261127-182208/ZK-024/logs",
+  "native_evidence_dir": "D:/project/benchmark测试/执行/WorkBuddy/WB-Hy4-20261127-r01/20261127-182208/ZK-024/logs/native-execution",
+  "main_log": "D:/project/benchmark测试/执行/WorkBuddy/WB-Hy4-20261127-r01/20261127-182208/run.log",
+  "budget": {"per_task_minutes": 30, "per_task_tool_calls": 100, "host_enforced": null, "host_enforced_missing_reason": "宿主是否强制预算未暴露"},
+  "checkpoint_status": "not_defined",
+  "checkpoint_scores": [],
+  "self_review": false,
+  "rerun_on_wrong_answer": false
+}

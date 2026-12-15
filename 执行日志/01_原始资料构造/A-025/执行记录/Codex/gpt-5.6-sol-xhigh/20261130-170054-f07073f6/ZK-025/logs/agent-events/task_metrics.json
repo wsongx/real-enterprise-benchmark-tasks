@@ -1,0 +1,84 @@
+{
+  "execution": {
+    "elapsed_seconds": {
+      "value": 416.891,
+      "source": {
+        "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\run.log",
+        "locator": "TASK_START seq 4853 to OUTPUT_SUBMITTED seq 5060"
+      },
+      "scope": "task_execution_first_input_operation_to_frozen_submission",
+      "missing_reason": null
+    },
+    "input_tokens": {
+      "value": null,
+      "source": {
+        "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\ZK-025\\logs\\agent-events\\submit_usage_snapshot.json",
+        "locator": "dedicated session aggregate through rollout line 267"
+      },
+      "scope": "task_execution",
+      "missing_reason": "The reliably de-duplicated native total includes monitoring/configuration preparation before TASK_START, and the final reply is not yet written; a pure start-to-submit total is therefore not asserted."
+    },
+    "output_tokens": {
+      "value": null,
+      "source": {
+        "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\ZK-025\\logs\\agent-events\\submit_usage_snapshot.json",
+        "locator": "dedicated session aggregate through rollout line 267"
+      },
+      "scope": "task_execution",
+      "missing_reason": "Same mixed setup/logging scope as input_tokens, with the final reply still pending."
+    },
+    "cached_input_tokens": {
+      "value": null,
+      "source": {
+        "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\ZK-025\\logs\\agent-events\\submit_usage_snapshot.json",
+        "locator": "dedicated session aggregate through rollout line 267"
+      },
+      "scope": "task_execution",
+      "missing_reason": "Same mixed setup/logging scope as input_tokens, with the final reply still pending."
+    }
+  },
+  "evaluation": {
+    "elapsed_seconds": {
+      "value": null,
+      "source": null,
+      "scope": "task_evaluation",
+      "missing_reason": "No evaluation was authorized or performed in this execution session."
+    },
+    "input_tokens": {
+      "value": null,
+      "source": null,
+      "scope": "task_evaluation",
+      "missing_reason": "No evaluation was performed."
+    },
+    "output_tokens": {
+      "value": null,
+      "source": null,
+      "scope": "task_evaluation",
+      "missing_reason": "No evaluation was performed."
+    }
+  },
+  "dedicated_session_recorded_through_submit": {
+    "input_tokens": 2030717,
+    "cached_input_tokens": 1975424,
+    "output_tokens": 22209,
+    "reasoning_output_tokens": 5897,
+    "distinct_responses": 29,
+    "native_tool_calls": 29,
+    "final_total_status": "pending_final_reply_and_external_auto_stop"
+  },
+  "skill_stats": {
+    "visible": 12,
+    "selected": 0,
+    "loaded": 0,
+    "resource_reads": 0
+  },
+  "retries": 0,
+  "corrections": 1,
+  "budget_status_at_submit": {
+    "elapsed_minutes": 6.948,
+    "limit_minutes": 30,
+    "native_tool_calls": 29,
+    "limit_tool_calls": 100,
+    "within_budget": true
+  }
+}

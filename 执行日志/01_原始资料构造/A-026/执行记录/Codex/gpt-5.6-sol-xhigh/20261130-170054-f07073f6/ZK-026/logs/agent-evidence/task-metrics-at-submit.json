@@ -1,0 +1,74 @@
+{
+  "execution": {
+    "elapsed_seconds": {
+      "value": 488.703,
+      "source": {
+        "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\run.log",
+        "locator": "TASK_START seq 5286 to OUTPUT_SUBMITTED seq 5537"
+      },
+      "scope": "task_execution_start_to_frozen_submission",
+      "missing_reason": null
+    },
+    "input_tokens": {
+      "value": null,
+      "source": {
+        "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\ZK-026\\logs\\native-execution\\monitor_summary.json",
+        "locator": "expected after stop-after-response"
+      },
+      "scope": "dedicated_task_session_including_setup_logs_and_final_reply",
+      "missing_reason": "At submission time the bound turn final response and terminal usage had not yet landed; interim single-response usage is not a task total."
+    },
+    "output_tokens": {
+      "value": null,
+      "source": {
+        "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\ZK-026\\logs\\native-execution\\monitor_summary.json",
+        "locator": "expected after stop-after-response"
+      },
+      "scope": "dedicated_task_session_including_setup_logs_and_final_reply",
+      "missing_reason": "At submission time the bound turn final response and terminal usage had not yet landed; interim single-response usage is not a task total."
+    },
+    "cached_input_tokens": {
+      "value": null,
+      "source": {
+        "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\ZK-026\\logs\\native-execution\\monitor_summary.json",
+        "locator": "expected after stop-after-response"
+      },
+      "scope": "dedicated_task_session_including_setup_logs_and_final_reply",
+      "missing_reason": "At submission time the bound turn final response and terminal usage had not yet landed; interim single-response usage is not a task total."
+    }
+  },
+  "evaluation": {
+    "elapsed_seconds": {
+      "value": null,
+      "source": null,
+      "scope": "task_evaluation",
+      "missing_reason": "No evaluation was performed in this execution session."
+    },
+    "input_tokens": {
+      "value": null,
+      "source": null,
+      "scope": "task_evaluation",
+      "missing_reason": "No evaluation was performed in this execution session."
+    },
+    "output_tokens": {
+      "value": null,
+      "source": null,
+      "scope": "task_evaluation",
+      "missing_reason": "No evaluation was performed in this execution session."
+    }
+  },
+  "skill_stats": {
+    "visible_catalog_count": 12,
+    "selected_count": 1,
+    "loaded_count": 1,
+    "selected_skills": ["pdf:pdf"],
+    "skill_resource_reads": 3,
+    "skill_related_retries": 1,
+    "skill_related_failures_recovered": 1
+  },
+  "submission": {
+    "artifact_count": 1,
+    "artifact_sha256": "906dea458f75b37e3bf4472aa1c085214388fe328ce55c68cae6c9a400938cd4",
+    "output_submitted_seq": 5537
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "execution": {
+    "elapsed_seconds": {"value": 519.719, "source": {"path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\run.log", "locator": "seq 5914 OUTPUT_SUBMITTED"}, "scope": "task_execution", "missing_reason": null},
+    "input_tokens": {"value": null, "source": {"path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\ZK-027\\logs\\native-execution", "locator": "final NATIVE_USAGE_SUMMARY after auto-stop"}, "scope": "dedicated_task_session_recorded_including_setup_logs_final_reply", "missing_reason": "Final reply and final native usage have not landed; provisional MODEL_USAGE events are present but not reported as final totals."},
+    "output_tokens": {"value": null, "source": {"path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\ZK-027\\logs\\native-execution", "locator": "final NATIVE_USAGE_SUMMARY after auto-stop"}, "scope": "dedicated_task_session_recorded_including_setup_logs_final_reply", "missing_reason": "Final reply and final native usage have not landed."},
+    "cached_input_tokens": {"value": null, "source": {"path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\ZK-027\\logs\\native-execution", "locator": "final NATIVE_USAGE_SUMMARY after auto-stop"}, "scope": "dedicated_task_session_recorded_including_setup_logs_final_reply", "missing_reason": "Final reply and final native usage have not landed."},
+    "tool_calls": {"value": null, "source": {"path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\ZK-027\\logs\\native-execution", "locator": "monitor_summary.json after auto-stop"}, "scope": "dedicated_task_session", "missing_reason": "Monitor is intentionally still active until the final response."},
+    "retries": 1
+  },
+  "evaluation": {
+    "elapsed_seconds": {"value": null, "source": null, "scope": "task_evaluation", "missing_reason": "No evaluation was performed in this execution session."},
+    "input_tokens": {"value": null, "source": null, "scope": "task_evaluation", "missing_reason": "No evaluation was performed."},
+    "output_tokens": {"value": null, "source": null, "scope": "task_evaluation", "missing_reason": "No evaluation was performed."}
+  },
+  "skill_stats": {"catalog_visible": 12, "selected": 1, "loaded": 1, "support_resources_read": 3, "selected_names": ["spreadsheets:Spreadsheets"]},
+  "measurement_note": "Start-to-submit elapsed is final. Token and process totals remain null until the external monitor observes this final reply, task_complete and usage, then auto-stops."
+}

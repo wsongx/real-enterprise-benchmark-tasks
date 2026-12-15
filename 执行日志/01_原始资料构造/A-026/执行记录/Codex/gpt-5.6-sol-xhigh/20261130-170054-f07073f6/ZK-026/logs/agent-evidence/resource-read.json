@@ -1,0 +1,21 @@
+{
+  "skill": "pdf:pdf",
+  "resources": [
+    {
+      "resource": "workspace dependency manifest",
+      "result": "success",
+      "finding": "Bundle 26.1123.11515 exposes Python with pdfplumber and Poppler-compatible binaries."
+    },
+    {
+      "resource": "pdfinfo/pdftoppm",
+      "result": "success",
+      "finding": "Both source PDFs are unencrypted A4 documents with six pages; all twelve pages were rendered at 160 DPI."
+    },
+    {
+      "resource": "bundled Python pdfplumber",
+      "result": "success",
+      "finding": "Text was extracted page by page and cross-checked against rendered pages."
+    }
+  ],
+  "render_dir": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\ZK-026\\logs\\agent-evidence\\pdf-render"
+}

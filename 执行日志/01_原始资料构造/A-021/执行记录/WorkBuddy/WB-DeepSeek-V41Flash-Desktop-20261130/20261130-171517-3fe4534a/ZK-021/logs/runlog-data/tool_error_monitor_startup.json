@@ -1,0 +1,10 @@
+{
+ "stage": "monitor_startup",
+ "attempt": 1,
+ "what": "首次以隐藏窗口方式启动 workbuddy_monitor.py watch，进程在写出 binding.json 与空 native.session.jsonl 后退出，run.log 中无 MONITOR_START/AUTO_STOP_ENABLED。",
+ "observed": "logs/native-execution-attempt1-monitor-startup-failed/binding.json（827B）与 native.session.jsonl（0B）存在；该目录已保留未删除。",
+ "recovery": "保留失败目录，改用宿主后台任务机制启动同一 watch 命令（相同 session-id/request-id/task-id/out/log/--stop-after-response），新目录 logs/native-execution；第二次启动后确认 binding.json、MONITOR_START(seq 1274)、AUTO_STOP_ENABLED(seq 1275) 均已写入且进程存活，随后才执行 mark start(seq 1403)。",
+ "second_attempt_note": "另一次尝试带标准输出/错误重定向启动时，因环境变量 HTTP_PROXY 与 http_proxy 重复键导致启动器报错，未产生进程，也未生成任何产物；monitor-launch-2.err/.out 均为 0 字节。",
+ "impact": "未影响任务输入读取边界：start 标记(2026-11-30T09:30:38Z)早于首次读取 task.md；本题未重做、未覆盖任何旧记录。",
+ "attribution": "environment"
+}

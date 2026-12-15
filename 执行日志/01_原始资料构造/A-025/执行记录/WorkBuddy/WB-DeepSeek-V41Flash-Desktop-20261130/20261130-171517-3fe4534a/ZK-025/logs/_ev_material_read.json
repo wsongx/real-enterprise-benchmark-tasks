@@ -1,0 +1,32 @@
+{
+  "reads": [
+    {
+      "artifact": "img_v3_0217g_dff7dc97-f321-4a88-acff-8fac11909c3g.jpg",
+      "message_id": "om_x100b609e6f44dcb0c0572d3442e98d0",
+      "method": "image_view",
+      "result": "ok",
+      "extracted": "计划草案勾选界面：大节点 鉴定摸底 已选33/33（含2个条件步骤）、大节点 正样 已选3/4、大节点 鉴定检验 未勾选 已选0/33（含2个条件步骤）、大节点 确认 已选9/9；已勾选67个办理步骤；底部红框提示“省略步骤不能继承有条件分支：”后接两段 R 编号链"
+    },
+    {
+      "artifact": "img_v3_0217h_653c3502-f5d6-4465-9136-3ec550f3cffg.jpg",
+      "message_id": "om_x100b608a9c5b94acdf8dc147ed9ff36",
+      "method": "image_view",
+      "result": "ok",
+      "extracted": "已勾选98个办理步骤；底部红框提示“省略步骤不能继承有条件分支：R530 → R311 → R312 → … → R336”"
+    },
+    {
+      "artifact": "materials/chat.md",
+      "method": "file_read",
+      "result": "ok",
+      "extracted": "8 条消息的文本摘要与消息ID"
+    },
+    {
+      "artifact": "materials/messages.json",
+      "method": "file_read",
+      "result": "ok",
+      "extracted": "8 条消息原始字段：sender/sent_at/edited_at/parent_id/message_position/resources/reactions"
+    }
+  ],
+  "image_transcription_limit": "长编号链为目视转录，仅引用可确认的首尾与关键编号；个别中间编号可能误读，完整链条以原件截图为准",
+  "external_systems_contacted": false
+}

@@ -1,0 +1,18 @@
+{
+  "reads": [
+    {"path": "input/task.md", "range": "full file", "result": "success"},
+    {"path": "input/materials_manifest.json", "range": "full file", "result": "success"},
+    {"path": "input/materials/存档说明.md", "range": "full file", "result": "success"},
+    {"path": "input/materials/chat.md", "range": "full file", "result": "success"},
+    {"path": "input/materials/messages.json", "range": "all 20 messages; structured fields and full text", "result": "success"}
+  ],
+  "key_locators": [
+    {"message_positions": [670, 672], "finding": "production-preparation placement and five-way appraisal-meeting gate"},
+    {"message_positions": [674, 675], "finding": "outsourced design stage and IC design project lead responsibility"},
+    {"message_positions": [677, 678, 681, 685, 686, 687, 688], "finding": "initial plan-specialist transfer proposal and later role/post/person clarification"}
+  ],
+  "external_resources": [],
+  "unavailable_resources": [],
+  "model_call_id": null,
+  "model_call_id_missing_reason": "The host does not expose a stable model-call identifier for each local file read; the bound turn and native tool calls are retained by the monitor."
+}

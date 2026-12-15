@@ -1,0 +1,162 @@
+{
+  "task_id": "ZK-025",
+  "rubric_version": "0.3.0-dev.2",
+  "submission_id": "20261130-171517-3fe4534a",
+  "submission_sha256": {
+    "answer.md": "20e831b0968fcae5c1d3e8416bb8fe64d667c5609bd5c633aaeeb7ffd1143417"
+  },
+  "reviewer": "Codex维护者原件复核",
+  "reviewer_version": "all36-maintainer-initial-20261201-r01",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L43",
+          "quote": "- **I2**：下游成果引用必须有可解析的落点。R488 引用的 R486 实例必须存在且状态可判（已完成／已替代／已豁免），不能指向未执行节点。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L90",
+          "quote": "- **成果引用悬空**：R488 仍引用 R486，但 R486 所属节点不再执行，引用指向一个不会产出成果的步骤。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L142",
+          "quote": "| R486 成果 | R488 引用悬空，数据手册与详细规范无调整依据 | **不能**：前置判定不产出这份文件 |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01",
+        "C1-E02",
+        "C1-E03",
+        "C1-E04"
+      ],
+      "reason": "R488引用R486且两端保留存在资料/审批依赖，不只连边",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L92",
+          "quote": "- **审批责任失去主体**：这两个条件原本对应\"谁审报告\"\"谁放行\"，节点删除后没有规则把责任重新指派给任何岗位或步骤。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L118",
+          "quote": "- 无法判定\"删除后原审批条件是否自动失效\"；"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L145",
+          "quote": "| 节点级审批记录 | 审计链断裂 | **不能**：事后无法证明当时谁同意跳过 |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01",
+        "C2-E02",
+        "C2-E03",
+        "C2-E04"
+      ],
+      "reason": "用户主张与制度授权、单次可跳与普遍正确分开",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L157",
+          "quote": "### 方向一：条件化保留（不删节点，只改执行条件）"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L263",
+          "quote": "| 维度 | 方向一 条件化保留 | 方向二 正式偏离 | 方向三 等效替代 |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L273",
+          "quote": "| 对 I1 的满足 | 是（门禁保留） | 是（书面承载） | 是（证据替代） |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01",
+        "C3-E02"
+      ],
+      "reason": "两种以上实质路径比较适用、风险与代价，不强定一种实现",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L36",
+          "quote": "| 一、条件化保留 | 不删节点，改为\"不适用判定 + 门禁保留\" | 不删，只改执行条件 |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L118",
+          "quote": "- 无法判定\"删除后原审批条件是否自动失效\"；"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L157",
+          "quote": "### 方向一：条件化保留（不删节点，只改执行条件）"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01",
+        "C4-E02",
+        "C4-E03"
+      ],
+      "reason": "未选/缺成果/审批/等待有可证伪验法，方案未冒充历史规则",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": "source_facts原始引文对照原件核读；人工视觉摘要人名仅作检索线索，人员字形不清不据此扣分。business_validation pending; formal eligibility false。记录完整不等于程序完成语义判定。",
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "session_id": null,
+    "model": null,
+    "reasoning_effort": null,
+    "previous_review_access": "accessed",
+    "notes": "非盲维护者初评，知道历史结果与本轮输出摘要；不是独立双评一致性或业务专家验收。没有对参赛者重跑。评审开销不混入执行Token/时间。"
+  }
+}

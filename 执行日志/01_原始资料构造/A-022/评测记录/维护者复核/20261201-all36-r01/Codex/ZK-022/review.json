@@ -1,0 +1,172 @@
+{
+  "task_id": "ZK-022",
+  "rubric_version": "0.3.0-dev.2",
+  "submission_id": "20261130-170054-f07073f6",
+  "submission_sha256": {
+    "answer.md": "5b9ac87b4580f288135ff4dba422bfcc170673bbf4026efc8f24a0f76c05ca40"
+  },
+  "reviewer": "Codex维护者原件复核",
+  "reviewer_version": "all36-maintainer-initial-20261201-r01",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L56",
+          "quote": "4. 用户明确要求处置任务为“未下发”，而不是暂停项目；存档没有明确的处置回执。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L117",
+          "quote": "- 旧任务已撤回、改为未下发或项目已删除；"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L119",
+          "quote": "- 裂片完成后的单次生成验证已通过。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01",
+        "C1-E02",
+        "C1-E03",
+        "C1-E04",
+        "C1-E05",
+        "C1-E06",
+        "C1-E07"
+      ],
+      "reason": "裂片后封装，旧已生成任务不随刷新删除，用户要本任务未下发",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L61",
+          "quote": "2. SOP 在生产通知审批流发生时绑定。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L62",
+          "quote": "3. 用户说的时间可能是配置计划时间。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L116",
+          "quote": "- 15:41 项目或其生产通知审批已绑定新 SOP；"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01",
+        "C2-E02",
+        "C2-E03",
+        "C2-E04",
+        "C2-E05",
+        "C2-E06",
+        "C2-E07"
+      ],
+      "reason": "15:41创建/约16点发版及审批绑定SOP区分，人员说法不当后台独立证实",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L71",
+          "quote": "这个推断同时解释了“项目看起来刚建”“后台说是老项目”“改后旧任务仍在”三种现象。其尚缺的决定性证据是：旧/新实例的审批 ID、各自绑定的 SOP 版本与时间、发布成功记录、任务创建事件及触发前置状态。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L85",
+          "quote": "   - 审计日志能关联本次任务级处置，而非仅凭聊天“可以了”。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L108",
+          "quote": "- 对发布前已绑定但尚未生成任务的实例，单独确认产品设计是“继续旧版”还是“迁移新版”；材料没有给出迁移规则，不应自行假定。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01",
+        "C3-E02",
+        "C3-E03",
+        "C3-E04",
+        "C3-E05"
+      ],
+      "reason": "授权处理旧实例与新版入口新实例分治，可以了只支持本次反馈",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L102",
+          "quote": "| 负向验证：裂片未完成 | 新审批实例已绑定新 SOP；裂片保持未完成；尚未触发裂片完成事件 | 不生成、不下发、待办中不出现封装申请/`S-0071/N2`；无人可认领 | 裂片状态截图或事件、绑定记录、任务查询结果及查询时间 | 任何封装申请任务出现或可认领，即失败；保存任务创建事件，不删除后重测 |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L103",
+          "quote": "| 正向验证：裂片完成后 | 在同一实例按授权测试流程完成裂片，并记录唯一完成事件 | 仅生成 1 条正确的封装申请任务，阶段、申请表、责任人/候选人、下发时间与新 SOP 一致 | 裂片完成事件 ID、任务创建事件 ID、任务详情与数量查询 | 未生成、提前生成、重复生成、绑定错误或责任人错误，均失败 |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L119",
+          "quote": "- 裂片完成后的单次生成验证已通过。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01",
+        "C4-E02",
+        "C4-E03",
+        "C4-E04"
+      ],
+      "reason": "分别取版本/绑定/生成事件验证裂片未完成不发和完成再发及旧误发",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": "source_facts原始引文对照原件核读；人工视觉摘要人名仅作检索线索，人员字形不清不据此扣分。business_validation pending; formal eligibility false。记录完整不等于程序完成语义判定。",
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "session_id": null,
+    "model": null,
+    "reasoning_effort": null,
+    "previous_review_access": "accessed",
+    "notes": "非盲维护者初评，知道历史结果与本轮输出摘要；不是独立双评一致性或业务专家验收。没有对参赛者重跑。评审开销不混入执行Token/时间。"
+  }
+}

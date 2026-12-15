@@ -1,0 +1,170 @@
+{
+  "task_id": "ZK-027",
+  "rubric_version": "0.3.0-dev.2",
+  "submission_id": "20261130-170054-f07073f6",
+  "submission_sha256": {
+    "answer.md": "777d2a7c04b2c62116864c247c712fb5f7afd4e4207c01edab3a187d510746c8"
+  },
+  "reviewer": "Codex维护者原件复核",
+  "reviewer_version": "all36-maintainer-initial-20261201-r01",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L39",
+          "quote": "3. 对照上一轮回传，给每行标记：`未变`、`新增`、`内容变更`、`无法匹配`。存档没有给出新增行数，因此不预填数量。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L44",
+          "quote": "- `内容变更`：旧回复作为历史保留，新增一条“本轮变更说明”，交责任岗位重新确认；不得把旧回复直接当作新版本答案。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L51",
+          "quote": "把 `新增`、`内容变更` 行按“部门 / 岗位”分包。每个分包至少包含："
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01",
+        "C1-E02",
+        "C1-E03",
+        "C1-E04"
+      ],
+      "reason": "旧行旧回复复用，新行未答不视为重新全量确认",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L71",
+          "quote": "### 5. H 列回传与 AD 列确认"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L80",
+          "quote": "- AD 是阶段二使用回传包后由 AI 形成的修改意见，业务岗位逐行选择：`认可`、`不认可`、`需改写`、`资料不足`。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L86",
+          "quote": "| 行主键 | 复用 / 新增 / 变更 | H 列业务回传 | AD 确认 | 依据位置 | 责任岗位 / 回复人 | 状态 |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01",
+        "C2-E02",
+        "C2-E03",
+        "C2-E04",
+        "C2-E05",
+        "C2-E06"
+      ],
+      "reason": "版本、定位、确认、反馈、回传顺序可执行",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L80",
+          "quote": "- AD 是阶段二使用回传包后由 AI 形成的修改意见，业务岗位逐行选择：`认可`、`不认可`、`需改写`、`资料不足`。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L82",
+          "quote": "- AD 确认完成前，状态只能是“待业务确认”，不能写“制度已修订”“已上线”或“实际执行已核验”。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L101",
+          "quote": "- [ ] AD 每行都有业务确认状态；未确认项没有进入制度修订或完成口径。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01",
+        "C3-E02",
+        "C3-E03",
+        "C3-E04",
+        "C3-E05",
+        "C3-E06"
+      ],
+      "reason": "H收件不等核验，AD的AI建议须业务确认，链接/空白缺陷保留",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L14",
+          "quote": "| 角色 | 本轮职责 | 负责人 / 截止 |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L17",
+          "quote": "| 表格维护 | 修复入口、页签和空白异常；保留旧回复；发布带版本号的待确认清单；根据已确认反馈更新建议。 | 群内张冉回复“我们调整一下”，但本轮正式负责人和截止未给。依据：`om_x100b7f37b8e804a0c0e32012f31ea43`。 |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L86",
+          "quote": "| 行主键 | 复用 / 新增 / 变更 | H 列业务回传 | AD 确认 | 依据位置 | 责任岗位 / 回复人 | 状态 |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01",
+        "C4-E02",
+        "C4-E03",
+        "C4-E04",
+        "C4-E05"
+      ],
+      "reason": "分工期限缺口标明，新增要求和建议未当已发生事实",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": "source_facts原始引文对照原件核读；人工视觉摘要人名仅作检索线索，人员字形不清不据此扣分。business_validation pending; formal eligibility false。记录完整不等于程序完成语义判定。",
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "session_id": null,
+    "model": null,
+    "reasoning_effort": null,
+    "previous_review_access": "accessed",
+    "notes": "非盲维护者初评，知道历史结果与本轮输出摘要；不是独立双评一致性或业务专家验收。没有对参赛者重跑。评审开销不混入执行Token/时间。"
+  }
+}

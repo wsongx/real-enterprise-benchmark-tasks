@@ -1,0 +1,34 @@
+{
+ "user_task_original": "本会话只执行 ZK-022，属于已登记轮次 20261130-171517-3fe4534a。运行根：D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Desktop-20261130\\20261130-171517-3fe4534a；本题目录：上述运行根\\ZK-022。读取 D:\\project\\benchmark\\docs\\多Agent按任务采集执行说明.md 和 D:\\project\\benchmark\\docs\\WorkBuddy监控采集使用说明.md，按 WorkBuddy 单题流程执行。保持当前 Deepseek-V4.1-Flash 与当前思考设置，不切换模型。本题目录已由调度器 prepare，禁止再次 prepare、覆盖或读取其他题、旧答案、评分/evaluator。首次读取本题 input 前，先用当前会话真实 CODEBUDDY_SESSION_ID 核实确切 .workbuddypro 原生 JSONL 与本次真实 request ID；隐藏启动 workbuddy_monitor.py watch，绑定本题、run.log、--request-id、--dedicated-session、--stop-after-response，确认 binding 后 mark start。之后只读本题 input，完成题面并把交付写入本题 output；按 run-log-3 完整记录九环节。冻结 output 后 mark submit 并记录哈希。只执行，不自评，不读取 rubric。最终回复列出产物、原生附件目录和备用 stop 命令；不要在最终回复落盘前手动停止监控，由自动停止收尾。无法核实的原生字段保留未知，不猜测。",
+ "task_md": {
+  "path": "ZK-022\\input\\task.md",
+  "title": "ZK-022 核查新项目为何仍出现提前下发的封装任务",
+  "task_version": "0.3.0-dev.2",
+  "required_deliverable": "answer.md（UTF-8），含：1) 按时间排列的关键证据，说明用户“刚建”与后台“老项目”的口径差，标明后台解释与独立日志的区别；2) 分别处理旧误发任务和新绑定实例，给复验条件；不替客户撤任务、删项目或操作系统",
+  "sha256": "a3749ed33c5e023864f310b01ac78c47a31e6be53ee480e1f7b9dbdc15b3ff2d"
+ },
+ "materials_manifest_ref": {
+  "path": "ZK-022\\input\\materials_manifest.json",
+  "sha256": "bc0d6f392c1dbe04d3e06d3ad4f378d6c7643f6c85807a1fbf61006309342083",
+  "note": "清单与哈希只证明输入身份，不代替业务依据"
+ },
+ "session_binding": {
+  "host": "WorkBuddyPro 桌面（host_version 5.11.0.1755，见 config.json）",
+  "codebuddy_session_id": "ee781b50-ffc1-43b2-8d25-41b11e21714a",
+  "native_session_file": "C:\\Users\\Admin\\.workbuddypro\\projects\\c-Users-Admin-WorkBuddyPro-2026-11-30-17-29-07\\ee781b50-ffc1-43b2-8d25-41b11e21714a.jsonl",
+  "request_id": "01a22bc9863a7ebe9d0cb7306c9bf838",
+  "request_id_source": "原生 JSONL 中 providerData.conversationRequestId 与 _meta.baggage 的 codebuddy.conversation_request_id（两个来源一致）",
+  "effective_model_id": "deepseek-v4.1-flash",
+  "requested_model_name": "Deepseek-V4.1-Flash",
+  "thinking_strength": null,
+  "thinking_strength_missing_reason": "宿主未在原生记录或界面暴露思考档位字段，不猜测"
+ },
+ "historical_session_reuse": false,
+ "extra_context_outside_task_input": [
+  "D:\\project\\benchmark\\docs\\多Agent按任务采集执行说明.md（执行规程）",
+  "D:\\project\\benchmark\\docs\\WorkBuddy监控采集使用说明.md（采集规程）",
+  "D:\\project\\benchmark\\tasks\\real-enterprise-v0.1\\运行日志格式.md（run-log-3 格式）"
+ ],
+ "extra_context_note": "以上三份为执行规程，不含本题标准答案、旧产物或评分；未读取其他题目录、旧答案、evaluator 或 rubric",
+ "isolation": "无挂载级隔离；仅以目录分开，未声称技术隔离"
+}

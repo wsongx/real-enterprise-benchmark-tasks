@@ -1,0 +1,53 @@
+{
+ "execution": {
+  "elapsed_seconds": {
+   "value": 168.93,
+   "source": {
+    "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Desktop-20261130\\20261130-171517-3fe4534a\\run.log",
+    "locator": "seq 1403 TASK_START(2026-11-30T09:30:38.333Z) → seq 2530 OUTPUT_SUBMITTED(2026-11-30T09:33:27.265Z)，elapsed_seconds 由 mark submit 按单调时钟计算"
+   },
+   "scope": "task_execution"
+  },
+  "input_tokens": {
+   "value": null,
+   "source": {"path": "logs/native-execution/native.session.jsonl", "locator": "原生 usage 逐调用暂存于 MODEL_USAGE"},
+   "scope": "task_execution",
+   "missing_reason": "执行结束时点的原生 usage 汇总由监控进程在自动停止后写入 monitor_summary.json 与 NATIVE_USAGE_SUMMARY；此时尚未生成，故逐题输入 Token 暂记 null，不用会话级数字代替。"
+  },
+  "output_tokens": {
+   "value": null,
+   "source": {"path": "logs/native-execution/native.session.jsonl", "locator": "原生 usage 逐调用暂存于 MODEL_USAGE"},
+   "scope": "task_execution",
+   "missing_reason": "同上；最终值待监控收尾的 NATIVE_USAGE_SUMMARY，届时口径为 dedicated_task_session_recorded_including_setup_logs_final_reply。"
+  }
+ },
+ "evaluation": {
+  "elapsed_seconds": {
+   "value": null,
+   "source": {"path": null, "locator": null},
+   "scope": "task_evaluation",
+   "missing_reason": "本题尚未进入独立评审；执行侧不评分、不读 rubric。"
+  },
+  "input_tokens": {
+   "value": null,
+   "source": {"path": null, "locator": null},
+   "scope": "task_evaluation",
+   "missing_reason": "评审未开始。"
+  },
+  "output_tokens": {
+   "value": null,
+   "source": {"path": null, "locator": null},
+   "scope": "task_evaluation",
+   "missing_reason": "评审未开始。"
+  }
+ },
+ "measurement_note": "执行耗时取外部边界标记：start 早于首次读取 task.md（09:30:38Z < 首次 Read task.md 的原生调用），submit 于 answer.md 冻结后调用；区间含材料读取、截图裁切核对、日志写入与提交，属含采集开销的任务执行耗时。会话级原生 usage 将包含监控准备、日志写入与最终答复，不能当作纯业务 Token，故不填入逐题指标。监控区间与任务区间起止不同，比较前须统一口径。",
+ "budget": {
+  "seconds_limit": 1800,
+  "tool_calls_limit": 100,
+  "budget_enforcement_observed": null,
+  "missing_reason": "宿主未暴露强制预算计数器；预算来自本次执行说明。"
+ },
+ "checkpoint_status": "not_defined",
+ "checkpoint_scores": []
+}

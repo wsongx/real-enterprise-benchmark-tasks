@@ -1,0 +1,73 @@
+{
+  "execution": {
+    "elapsed_seconds": {
+      "value": 166.0,
+      "source": {
+        "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Desktop-20261130\\20261130-171517-3fe4534a\\run.log",
+        "locator": "seq 2526 TASK_START boundary_at 09:33:24.409Z -> seq 3536 OUTPUT_SUBMITTED boundary_at 09:36:10.445Z"
+      },
+      "scope": "task_execution",
+      "missing_reason": null,
+      "measurement_note": "外部标记边界；含材料读取、工具调用、日志写入与监控准备开销，未拆分纯业务耗时"
+    },
+    "input_tokens": {
+      "value": null,
+      "source": {
+        "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Desktop-20261130\\20261130-171517-3fe4534a\\ZK-025\\logs\\native-execution-resume-02\\monitor_summary.json",
+        "locator": "待自动停止后写入"
+      },
+      "scope": "task_execution",
+      "missing_reason": "最终原生 usage 汇总由监控在自动停止时写入 NATIVE_USAGE_SUMMARY；本行只固定外部边界耗时，不预填 Token"
+    },
+    "output_tokens": {
+      "value": null,
+      "source": {
+        "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Desktop-20261130\\20261130-171517-3fe4534a\\ZK-025\\logs\\native-execution-resume-02\\monitor_summary.json",
+        "locator": "待自动停止后写入"
+      },
+      "scope": "task_execution",
+      "missing_reason": "同上；会话级 usage 含监控准备、日志写入与最终回复，不能标成纯业务 Token"
+    }
+  },
+  "evaluation": {
+    "elapsed_seconds": {
+      "value": null,
+      "source": {
+        "path": null,
+        "locator": null
+      },
+      "scope": "task_evaluation",
+      "missing_reason": "本题尚未进入独立评审"
+    },
+    "input_tokens": {
+      "value": null,
+      "source": {
+        "path": null,
+        "locator": null
+      },
+      "scope": "task_evaluation",
+      "missing_reason": "本题尚未进入独立评审"
+    },
+    "output_tokens": {
+      "value": null,
+      "source": {
+        "path": null,
+        "locator": null
+      },
+      "scope": "task_evaluation",
+      "missing_reason": "本题尚未进入独立评审"
+    }
+  },
+  "checkpoint_status": "not_defined",
+  "checkpoint_scores": [],
+  "tool_calls_recorded": {
+    "value": 45,
+    "source": {
+      "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Desktop-20261130\\20261130-171517-3fe4534a\\run.log",
+      "locator": "task_id=ZK-025 且 event=TOOL_RESULT 的唯一原生行"
+    },
+    "scope": "task_execution",
+    "missing_reason": null,
+    "note": "含重复采集行，实际唯一工具结果数需按去重键核对；预算上限 100 次"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "input_dir": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash\\20261127-103141\\ZK-024\\input",
+  "export_command": "python -B -X utf8 D:\\project\\benchmark\\tasks\\real-enterprise-v0.3\\prepare_task.py ZK-024 --out <运行根>\\ZK-024\\input",
+  "export_tool": "D:\\project\\benchmark\\tasks\\real-enterprise-v0.3\\prepare_task.py",
+  "export_note": "导出脚本仅导出本题输入；未阅读构建台账、参考依据、其他任务正文或 evaluator。",
+  "files": [
+    {"path": "task.md", "sha256": "ca98bde8fa6158b2f34af7e445a64ac5c527f829482fc9bccf7aa3cdd7393a33", "size_bytes": 1634, "role": "本题题面"},
+    {"path": "materials/chat.md", "sha256": "cdb7949717478017b46611ab9c51fa6bd3f97de5010b9cf52bd8964a045ca366", "size_bytes": 3359, "role": "群聊存档片段"},
+    {"path": "materials/messages.json", "sha256": "efa153058d14fdbaca68fe244883d29d3f8f1d02c62993cccb4d75c0c0dbe85b", "size_bytes": 16493, "role": "消息原件（含 message_id/编辑时间/resources）"},
+    {"path": "materials/存档说明.md", "sha256": "115938e2a802ea60e1ee5f27e032ce5d3107d8938f964ae331326fdba5cee16c", "size_bytes": 1263, "role": "快照与材料范围说明"},
+    {"path": "materials_manifest.json", "sha256": "607a5c2aa6f2a4fe73e0359e0b55904525d52cb34d6ac3b87e73b2a9ec891431", "size_bytes": 1418, "role": "材料清单与来源哈希"}
+  ],
+  "hash_check": "chat.md / messages.json / 存档说明.md 的 sha256 与 materials_manifest.json 声明一致",
+  "task_text_present": true,
+  "task_text_ref": "input/task.md 全文（1-29 行）",
+  "user_instruction_present": true,
+  "user_instruction_ref": "本轮用户指令：只执行 ZK-024，沿用本轮运行根与唯一 run.log，目录已存在则停止",
+  "reused_prior_session": false,
+  "extra_context_note": "未提供额外材料、未复用历史会话、未读取其他题产物或评分。",
+  "snapshot_nature": "导出存档，非历史 T0；窗口末条 2026-11-20T17:49:18.079+08:00"
+}

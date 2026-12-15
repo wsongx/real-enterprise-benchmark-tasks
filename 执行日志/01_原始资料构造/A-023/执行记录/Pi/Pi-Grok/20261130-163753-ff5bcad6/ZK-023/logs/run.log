@@ -1,0 +1,23 @@
+ZK-023 run.log
+started: session local
+scope: input/ only; no evaluator/rubric/network/external write
+
+reads:
+- input/task.md
+- input/materials_manifest.json
+- input/materials/存档说明.md
+- input/materials/chat.md (full)
+- input/materials/messages.json (header + first messages for ID/text cross-check; body aligns with chat.md)
+
+boundary:
+- Used only IC research (集成电路科研) thread with 安玉霞/刘旭潮.
+- Power-module questions to 杨山 present in same window but unanswered in archive; excluded from process change body, noted as U8.
+- No attachments/sheets/video in materials; no claim of reading meeting recordings or system go-live.
+- Missing resources per 存档说明: [].
+
+outputs:
+- output/answer.md (UTF-8): before/after steps, role clarification timeline, appraisal AND-join dependency table, acceptance + open items with message IDs.
+
+skills: none loaded
+errors: none
+status: completed

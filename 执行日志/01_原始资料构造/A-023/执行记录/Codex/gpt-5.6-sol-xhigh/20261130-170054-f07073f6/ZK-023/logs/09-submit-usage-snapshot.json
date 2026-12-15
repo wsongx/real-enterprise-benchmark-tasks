@@ -1,0 +1,25 @@
+{
+  "boundary": "output_submit",
+  "boundary_at": "2026-11-30T19:48:41.326817+08:00",
+  "native_boundary_at_utc": "2026-11-30T11:48:41.326817Z",
+  "session_id": "01a22c42-a28c-7c81-bce2-18b3f883e153",
+  "turn_id": "01a22c42-a306-7101-b0c9-e02388980fb9",
+  "unique_recorded_usage_calls": 19,
+  "input_tokens": 1105177,
+  "output_tokens": 18778,
+  "cached_input_tokens": 1056256,
+  "reasoning_output_tokens": 7152,
+  "latest_usage": {
+    "rollout_line": 170,
+    "timestamp": "2026-11-30T11:48:40.841Z",
+    "response_id": "resp_0684459474de8129016b0d6293a83c87d08cb717bab9128359"
+  },
+  "scope": "dedicated_turn_recorded_through_output_submit_including_pre-task monitoring/configuration setup and logging",
+  "excludes": [
+    "the final assistant reply",
+    "usage produced by calls after the submit boundary",
+    "any usage not yet written by the host"
+  ],
+  "final_authoritative_totals": null,
+  "final_authoritative_totals_missing_reason": "This assistant final reply has not yet been written. The external stop-after-response monitor will capture the terminal reply and valid later usage, then write the final summary."
+}

@@ -1,0 +1,21 @@
+{
+  "discovery_policy": "normal_discovery",
+  "catalog_source": "skills catalog visible in the current Codex turn",
+  "visible_count": 12,
+  "skills": [
+    {"name": "imagegen", "scope": "host", "version": null, "version_missing_reason": "not exposed in catalog path"},
+    {"name": "openai-docs", "scope": "host", "version": null, "version_missing_reason": "not exposed in catalog path"},
+    {"name": "skill-creator", "scope": "host", "version": null, "version_missing_reason": "not exposed in catalog path"},
+    {"name": "skill-installer", "scope": "host", "version": null, "version_missing_reason": "not exposed in catalog path"},
+    {"name": "computer-use:computer-use", "scope": "plugin", "version": "26.1111.21308"},
+    {"name": "documents:documents", "scope": "plugin", "version": "26.1123.11515"},
+    {"name": "pdf:pdf", "scope": "plugin", "version": "26.1123.11515"},
+    {"name": "presentations:Presentations", "scope": "plugin", "version": "26.1123.11515"},
+    {"name": "spreadsheets:Spreadsheets", "scope": "plugin", "version": "26.1123.11515"},
+    {"name": "spreadsheets:excel-live-control", "scope": "plugin", "version": "26.1123.11515"},
+    {"name": "template-creator:template-creator", "scope": "plugin", "version": "26.1123.11515"},
+    {"name": "visualize:visualize", "scope": "plugin", "version": "1.0.97"}
+  ],
+  "package_hashes": null,
+  "package_hashes_missing_reason": "Normal discovery used the host-visible catalog; no skill package was selected or loaded, so package files were not opened or hashed."
+}

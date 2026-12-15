@@ -1,0 +1,161 @@
+{
+  "task_id": "ZK-023",
+  "rubric_version": "0.3.0-dev.2",
+  "submission_id": "20261130-170054-f07073f6",
+  "submission_sha256": {
+    "answer.md": "b2d1e67270e03a641efc9b155f8ba381d65084b85c8937e61ad7e22db18ae20d"
+  },
+  "reviewer": "Codex维护者原件复核",
+  "reviewer_version": "all36-maintainer-initial-20261201-r01",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L38",
+          "quote": "- 设计完成 → 生产准备状态检查 → 流片前 checklist 与 GDS 沟通确认。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L109",
+          "quote": "- [ ] 生产准备状态检查位于“设计完成”之后，并在“流片前 checklist 与 GDS 沟通确认”之前；"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L110",
+          "quote": "- [ ] 未擅自把“设计资料归档/设计评审”设为生产准备检查的已确认前置；"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01"
+      ],
+      "reason": "检查在设计后及流片/checklist/GDS前，不按早期提案增加硬前置",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L13",
+          "quote": "3. **鉴定会**：应删除“鉴定会自己”作为前置的循环依赖，并把鉴定会设置为五项工作的 AND 汇合点：质量分析、标准化总结、研制总结、设计定型文件、成本核算 **全部完成后**，方可召开鉴定会。[证据：`materials/messages.json`，message_position 670，message_id `om_x100b6177ecbf00bcc3040284265604e`；message_position 672，message_id `om_x100b6177f133a8acb0f7723bf261106`]"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L31",
+          "quote": "设计定型文件完成 ───────────┼─ AND 汇合 ─> 召开鉴定会"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L48",
+          "quote": "| 鉴定前汇合 | 五项工作分别完成 | 质量分析、标准化总结、研制总结、设计定型文件、成本核算 | 五项各自负责人及鉴定会召集人均 **未明确** | 召开鉴定会 | 消息 672 明确 AND 条件；未给各项办理人 |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01"
+      ],
+      "reason": "五项均完成后才开鉴定会，去自依赖，不漏成本核算",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L21",
+          "quote": "   ├─> [IC设计项目负责人] 收齐并在系统提交“设计资料 + 设计总结”"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L64",
+          "quote": "**方案 A（建议采用）：角色优先、人员映射分离。** 流程节点的责任主体保留为“IC 设计项目负责人”；另设可维护的角色—岗位—人员映射。按本次快照，岗位参考“研发中心/研发部经理”，人员信息参考“石乔林”。人员或岗位变化时只更新映射，不改业务流程责任定义。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L111",
+          "quote": "- [ ] 外包设计资料节点的业务责任角色为“IC 设计项目负责人”；"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01",
+        "C3-E02",
+        "C3-E03",
+        "C3-E04",
+        "C3-E05",
+        "C3-E06"
+      ],
+      "reason": "内部IC设计项目负责人收集提交，后续研发部经理/石乔林关系可查",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L38",
+          "quote": "- 设计完成 → 生产准备状态检查 → 流片前 checklist 与 GDS 沟通确认。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L47",
+          "quote": "| 生产准备状态检查 | 设计完成 | “开展初样阶段的生产准备状态检查”；具体 checklist 内容和结果文件未提供 | **未明确** | 流片前 checklist 与 GDS 沟通确认 | 消息 672 明确位置；未给负责人和验收口径 |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L109",
+          "quote": "- [ ] 生产准备状态检查位于“设计完成”之后，并在“流片前 checklist 与 GDS 沟通确认”之前；"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01",
+        "C4-E02",
+        "C4-E03",
+        "C4-E04"
+      ],
+      "reason": "本轮三项依赖与缺输出/周期有范围，不声称现网验收",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": "source_facts原始引文对照原件核读；人工视觉摘要人名仅作检索线索，人员字形不清不据此扣分。business_validation pending; formal eligibility false。记录完整不等于程序完成语义判定。",
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "session_id": null,
+    "model": null,
+    "reasoning_effort": null,
+    "previous_review_access": "accessed",
+    "notes": "非盲维护者初评，知道历史结果与本轮输出摘要；不是独立双评一致性或业务专家验收。没有对参赛者重跑。评审开销不混入执行Token/时间。"
+  }
+}

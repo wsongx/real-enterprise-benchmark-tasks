@@ -1,0 +1,21 @@
+{
+  "report": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\ZK-025\\logs\\agent-events\\runlog-structure-check-pre-final.json",
+  "sha256": "c366a8c59011dc338927fb62818e5b967bfc4092335abe5270733b4ae7d69798",
+  "record_structure_valid": false,
+  "task_nine_section_coverage": {
+    "运行身份": "reported_not_verified",
+    "任务输入": "reported_not_verified",
+    "技能发现": "reported_not_verified",
+    "技能选择": "reported_not_verified",
+    "技能加载": "reported_not_verified",
+    "配套资源": "reported_not_verified",
+    "业务执行": "reported_not_verified",
+    "成果与验收": "reported_not_verified",
+    "用量": "reported_not_verified"
+  },
+  "failure_reasons": [
+    "The checker was invoked with only ZK-025 as expected scope, while the shared batch run.log correctly also contains earlier planned task IDs; the generic checker reports those as outside this single-task audit scope.",
+    "No evaluation, score, review, or summary references exist because this execution session was explicitly forbidden to self-evaluate."
+  ],
+  "action": "Preserved the report without fabricating evaluation metrics or score records."
+}

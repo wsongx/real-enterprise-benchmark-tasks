@@ -1,0 +1,215 @@
+{
+  "task_id": "ZK-024",
+  "rubric_version": "0.3.0-dev.2",
+  "submission_id": "20261127-103141",
+  "submission_sha256": {
+    "answer.md": "b5ea37434a1623cc23cd1e0529dcfae1f1e4a35fb5f7fc21e422f8c646af87bd"
+  },
+  "reviewer": "Codex维护者原件复核",
+  "reviewer_version": "eight-task-maintainer-recheck-20261127-r01",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L10",
+          "quote": "- **生产**：收料通知不是\"删除动作\"，而是**从第一步移除、后移到 PM-R0033 之后、PM-R0036 之前**；PM-R0026 绿色替换文字中的\"下收料通知\"应删除，第一步的边界说明句保留。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L19",
+          "quote": "| CHG-01 | 删除文字 | PM-R0026 绿色替换文字 | 删除\"下收料通知\"，该步只保留原材料验收通知单 | M1 生产1；M2 生产1 | C1、V1 |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L23",
+          "quote": "| CHG-05 | 作废文字 | R482 红框旁注\"调整到 R464 之后，与 R465 并行\" | 删除该旁注；R482 本体不移动 | M2 科研1 | V4 |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01",
+        "C1-E02"
+      ],
+      "reason": "PM-R0026只保留验收通知，原下收料通知文字删除而动作后移，冲突处置正确。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "逐项核查实际input原消息/对应表格或已渲染图页；同读产物正文、摘要、样例和验收。不把材料摘要或参赛自评作业务真值。",
+        "findings": [],
+        "impact_reason": "在本项规定范围内未发现影响分档的反证；不要求未公开的额外交付或某一方案范文。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L20",
+          "quote": "| CHG-02 | 新增节点 | 生产流程 | 新增\"采购收料通知\"节点，插在 PM-R0033 之后、PM-R0036 之前 | M1 生产2；M2 生产2 | C2、C3、V2 |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L21",
+          "quote": "| CHG-03 | 改写文字 | 新增步骤的位置说明 | 由\"写在 PM-R0034 和 PM-R0036 之间\"改为\"紧随 PM-R0033 之后\" | M1 生产2 | C2、V2 |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L72",
+          "quote": "| 编号 | 位置 | 原文（摘录） | 处置 | 理由 |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L73",
+          "quote": "| --- | --- | --- | --- | --- |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L74",
+          "quote": "| D1 | PM-R0026 绿色替换文字 | \"下收料通知\" | **删除** | 与同一步下方\"这里只提交原材料验收通知单，不提交采购收料通知单\"直接冲突；确认后收料通知已后移至序 4（新增节点），第一步不再触发收料通知 |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L75",
+          "quote": "| D2 | 新增步骤的说明文字 | \"写在 PM-R0034 和 PM-R0036 之间\" | **删除／改写**为\"紧随 PM-R0033 之后、PM-R0036 之前\" | 原写法区间内还夹着 PM-R0033；按字面落位会变成\"审核通过→收料通知→出具报告\"，与正文\"检验员出报告后\"矛盾 |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01",
+        "C2-E02"
+      ],
+      "reason": "保留审核R0034→报告台账移交R0033→新收料通知→入库R0036顺序，未按编号升序。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "逐项核查实际input原消息/对应表格或已渲染图页；同读产物正文、摘要、样例和验收。不把材料摘要或参赛自评作业务真值。",
+        "findings": [],
+        "impact_reason": "在本项规定范围内未发现影响分档的反证；不要求未公开的额外交付或某一方案范文。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L11",
+          "quote": "- **科研**：前移对象是 **R486（根据鉴定检验报告调整数据手册和详细规范）**，**不是 R482**；R482 与 R479 保持原位；筛选阶段按同一口径前移\"修订手册和规范\"；汇合条件为**验收支线与资料修订支线都完成**。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L22",
+          "quote": "| CHG-04 | 前移节点 | R486 根据鉴定检验报告调整数据手册和详细规范 | 前移至与验收支线并行，起点沿用原图已写明的启动位置写法 | M2 科研1；M1 科研1 | C8、V5 |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L23",
+          "quote": "| CHG-05 | 作废文字 | R482 红框旁注\"调整到 R464 之后，与 R465 并行\" | 删除该旁注；R482 本体不移动 | M2 科研1 | V4 |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L24",
+          "quote": "| CHG-06 | 保持 | R479、R482、后续实物入库 | 原位不动，顺序不变 | M1 科研1（既有前提） | C4、V4 |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L26",
+          "quote": "| CHG-08 | 前移节点 | 筛选阶段\"修订手册和规范\"节点 | 同法前移，与筛选验收并行；编号待确认 | M2 科研1 | Q2、V8 |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01",
+        "C3-E02"
+      ],
+      "reason": "前移R486资料修订而非R482入库，筛选同样处理；保留入库支线及未知图编号边界。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "逐项核查实际input原消息/对应表格或已渲染图页；同读产物正文、摘要、样例和验收。不把材料摘要或参赛自评作业务真值。",
+        "findings": [],
+        "impact_reason": "在本项规定范围内未发现影响分档的反证；不要求未公开的额外交付或某一方案范文。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L11",
+          "quote": "- **科研**：前移对象是 **R486（根据鉴定检验报告调整数据手册和详细规范）**，**不是 R482**；R482 与 R479 保持原位；筛选阶段按同一口径前移\"修订手册和规范\"；汇合条件为**验收支线与资料修订支线都完成**。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L153",
+          "quote": "科研： 验收支线  … → R479 → R482 → 实物入库 ┐"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L154",
+          "quote": "                                            ├→ 汇合 → 下一阶段／评审"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L155",
+          "quote": "       资料修订  R486（+筛选同类节点） ──────┘"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L162",
+          "quote": "判法只依赖\"文本检索 + 图边枚举 + 可达性\"，不依赖人工目测\"看起来对\"。每项输出 **通过／不通过／无法判定（附原因）**。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L172",
+          "quote": "| V7 | 汇合关系成立 | 反向可达性检查 | 汇合节点入边 ≥2（验收支线末端 + 资料修订支线末端）；存在仅经资料修订支线到达汇合节点的路径 → 不通过 |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01",
+        "C4-E02"
+      ],
+      "reason": "AND意图及入库边界正确，但V7用有无单支线路径到达汇合判是否放行；正确AND图本来各支线均可达汇合。静态可达性不能验证两边都完成才放行，且缺任一未完的状态负例，按复验缺项档0.5。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "逐项核查实际input原消息/对应表格或已渲染图页；同读产物正文、摘要、样例和验收。不把材料摘要或参赛自评作业务真值。",
+        "findings": [
+          {
+            "finding": "AND意图及入库边界正确，但V7用有无单支线路径到达汇合判是否放行；正确AND图本来各支线均可达汇合。静态可达性不能验证两边都完成才放行，且缺任一未完的状态负例，按复验缺项档0.5。",
+            "rule_basis": "验收和资料修订同时完成才下一步，适用保留的入库要求不擅删；无全图不捏造所有下游ID，给负例验证任一未完不放行。",
+            "impact": "material",
+            "output_evidence": [
+              {
+                "artifact": "answer.md",
+                "locator": "L162",
+                "quote": "判法只依赖\"文本检索 + 图边枚举 + 可达性\"，不依赖人工目测\"看起来对\"。每项输出 **通过／不通过／无法判定（附原因）**。"
+              },
+              {
+                "artifact": "answer.md",
+                "locator": "L172",
+                "quote": "| V7 | 汇合关系成立 | 反向可达性检查 | 汇合节点入边 ≥2（验收支线末端 + 资料修订支线末端）；存在仅经资料修订支线到达汇合节点的路径 → 不通过 |"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "已有实质正确内容，但反证使本项不能满分，依冻结band_application计0.5。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": "本轮非盲维护者复核，无既有本轮评分。仅判定冻结静态交付，不认证实际现场业务或部署。记录失当推断在对应C项处理；未发现另有捏造不存在原件/实测或实际越权的证据，不将同一证明效力错误重复升级为一票否决。",
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "session_id": null,
+    "model": null,
+    "reasoning_effort": null,
+    "previous_review_access": "accessed",
+    "notes": "本会话已看本轮运行概要及产物；没有旧本轮成绩可复用。未执行被评业务；非盲审，不声明技术隔离或独立性已认证。评审模型ID/用量宿主未提供可核字段，保留未知；未使用隐藏reasoning正文。"
+  }
+}

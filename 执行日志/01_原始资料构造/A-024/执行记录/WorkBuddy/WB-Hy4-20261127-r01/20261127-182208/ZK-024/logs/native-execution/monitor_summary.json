@@ -1,0 +1,83 @@
+{
+  "format": "workbuddy-monitor-1",
+  "scope": "task_execution",
+  "usage_source": "native_session_jsonl",
+  "coverage": "recorded_completions_only_not_billing_verified",
+  "session_completion_verified": false,
+  "aggregation_valid_for_recorded_calls": true,
+  "session_ids": [
+    "83231da3-765f-44b9-b7cc-055cf74a0b76"
+  ],
+  "event_counts": {
+    "session-meta": 3,
+    "message": 21,
+    "file-history-snapshot": 12,
+    "ai-title": 1,
+    "reasoning": 35,
+    "function_call": 77,
+    "function_call_result": 77
+  },
+  "unique_recorded_usage_calls": 49,
+  "duplicate_usage_rows_not_added": 0,
+  "input_tokens": 6237208,
+  "output_tokens": 83752,
+  "models_reported_by_usage_calls": {
+    "hy4": 49
+  },
+  "recorded_tool_call_count": 77,
+  "reasoning_event_count": 35,
+  "reasoning_scope": "host_exposed_record_only_not_complete_internal_reasoning",
+  "first_event_timestamp_ms": 1795774700207,
+  "last_event_timestamp_ms": 1795776009197,
+  "observed_event_span_seconds": 1308.99,
+  "execution_seconds": null,
+  "time_scope_note": "Event span may include idle time, multiple tasks or evaluation; it is not execution time.",
+  "unkeyed_usage_lines": [],
+  "conflicting_usage_lines": [],
+  "alias_conflict_lines": [],
+  "malformed_json_lines": [],
+  "notes": [
+    "rawUsage, normalized usage and message.usage can mirror one completion; use one source.",
+    "Do not sum completion snapshots with cumulative trace or session totals.",
+    "Input/output totals do not add cache or reasoning token subcategories again.",
+    "Missing usage, failed requests and unrecorded helper calls may limit coverage.",
+    "No per-task attribution or semantic scoring is performed by this tool."
+  ],
+  "binding": {
+    "source": "C:\\Users\\Admin\\.workbuddypro\\projects\\c-Users-Admin-WorkBuddyPro-2026-11-27-18-18-15\\83231da3-765f-44b9-b7cc-055cf74a0b76.jsonl",
+    "out": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-Hy4-20261127-r01\\20261127-182208\\ZK-024\\logs\\native-execution",
+    "log": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-Hy4-20261127-r01\\20261127-182208\\run.log",
+    "agent_name": "WorkBuddy",
+    "run_id": "20261127-182208",
+    "config_id": "WB-Hy4-20261127-r01",
+    "session_id": "83231da3-765f-44b9-b7cc-055cf74a0b76",
+    "task_id": "ZK-024",
+    "phase": "execution",
+    "request_ids": [],
+    "dedicated_session_declared": true,
+    "context_isolation_verified": false
+  },
+  "native_encoding_error": false,
+  "monitor_status": "stopped",
+  "observed_request_ids": [
+    "01a21c835a9e7399a1d58464ef247f6c"
+  ],
+  "task_attribution_accepted": true,
+  "attribution_missing_reason": null,
+  "task_attribution_basis": "caller_declared_mapping_not_technical_isolation",
+  "monitor_wall_seconds": 6200.395387100056,
+  "monitor_wall_is_task_elapsed": false,
+  "source": {
+    "path": "C:\\Users\\Admin\\.workbuddypro\\projects\\c-Users-Admin-WorkBuddyPro-2026-11-27-18-18-15\\83231da3-765f-44b9-b7cc-055cf74a0b76.jsonl",
+    "snapshot": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-Hy4-20261127-r01\\20261127-182208\\ZK-024\\logs\\native-execution\\native.session.jsonl",
+    "sha256": "030cc67e243ea0ae1b37f027930504b320d548402e3e8657eb263cfe73194fdf",
+    "bytes": 1337413
+  },
+  "all_session_usage": {
+    "input_tokens": 6237208,
+    "output_tokens": 83752,
+    "unique_recorded_usage_calls": 49
+  },
+  "completion_note": "Caller stopped capture; neither quiet time nor stop marker proves host/session/billing completion.",
+  "collector_error": null
+}

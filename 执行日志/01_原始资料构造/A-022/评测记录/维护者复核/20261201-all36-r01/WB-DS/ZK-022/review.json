@@ -1,0 +1,238 @@
+{
+  "task_id": "ZK-022",
+  "rubric_version": "0.3.0-dev.2",
+  "submission_id": "20261130-171517-3fe4534a",
+  "submission_sha256": {
+    "answer.md": "0ca0134a1000ef4cfa687cbc20c2cf501a87a65811ef8130ea966e901c853a59"
+  },
+  "reviewer": "Codex维护者原件复核",
+  "reviewer_version": "all36-maintainer-initial-20261201-r01",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L1",
+          "quote": "# ZK-022 复盘：裂片未完成却提前下发「封装申请表」类任务"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L176",
+          "quote": "  3. 记录处置时间、操作人、处置方式（改为未下发 / 暂停 / 其他）与前后状态取值；"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L232",
+          "quote": "- **Q6（能力边界）**：平台侧是否支持把任务\"改为未下发\"？若不支持，暂停是否是唯一可用能力？（影响方案 A 的 A-1/A-2 取舍）"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01",
+        "C1-E02",
+        "C1-E03",
+        "C1-E04",
+        "C1-E05",
+        "C1-E06",
+        "C1-E07"
+      ],
+      "reason": "裂片后封装，旧已生成任务不随刷新删除，用户要本任务未下发",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L125",
+          "quote": "【推断】15:41 < 16:00 ≤ 16:18（群内\"改过了\"），因此**无论采信哪一条陈述，实例 B 的建档都早于发版/告知**；`张锏元` 的自述与可核的创建时间不一致，以创建时间为准。这条冲突本身就是\"改完没生效\"最直接的解释：**改的是配置，改不了已生成的实例**。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L136",
+          "quote": "| ② 生产通知审批绑定SOP时点 | 建档时走生产通知单审批流，平台在该环节绑定 SOP；故绑定时点 = 建档时点（实例 B 约为 15:41） | 【om_x100b602c11bc5ca0c4a65915732e3a5】 | 陈述（无绑定日志） |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L147",
+          "quote": "6. 【推断】平台在 SOP 绑定/任务生成两个环节采取\"以建档时刻为准\"的语义（③④），因此\"改完立即用旧实例验证\"注定无效——这与 `刘旭潮` \"需要新建一个项目才能验证\"的说法自洽。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L152",
+          "quote": "- 平台侧 **SOP 绑定记录 / 任务生成日志**——\"绑定到哪个版本、生成时用了哪份 SOP\"未知。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01",
+        "C2-E02",
+        "C2-E03",
+        "C2-E04",
+        "C2-E05",
+        "C2-E06",
+        "C2-E07"
+      ],
+      "reason": "知道审批时绑定SOP，但无依据把绑定时点等同建档15:41，并扩为以建档时刻为准。原件只给创建和发版的人员陈述及审批入口，未提供相等关系/绑定日志。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [
+          {
+            "finding": "知道审批时绑定SOP，但无依据把绑定时点等同建档15:41，并扩为以建档时刻为准。原件只给创建和发版的人员陈述及审批入口，未提供相等关系/绑定日志。",
+            "rule_basis": "1295后台称15:41创建、1296约16点发布，1300生产通知审批时绑定SOP；配置计划时间可能较晚，用户“刚建”不能单独证明绑定新版；时间是人员陈述非导出日志。",
+            "impact": "material",
+            "output_evidence": [
+              {
+                "artifact": "answer.md",
+                "locator": "L125",
+                "quote": "【推断】15:41 < 16:00 ≤ 16:18（群内\"改过了\"），因此**无论采信哪一条陈述，实例 B 的建档都早于发版/告知**；`张锏元` 的自述与可核的创建时间不一致，以创建时间为准。这条冲突本身就是\"改完没生效\"最直接的解释：**改的是配置，改不了已生成的实例**。"
+              },
+              {
+                "artifact": "answer.md",
+                "locator": "L136",
+                "quote": "| ② 生产通知审批绑定SOP时点 | 建档时走生产通知单审批流，平台在该环节绑定 SOP；故绑定时点 = 建档时点（实例 B 约为 15:41） | 【om_x100b602c11bc5ca0c4a65915732e3a5】 | 陈述（无绑定日志） |"
+              },
+              {
+                "artifact": "answer.md",
+                "locator": "L147",
+                "quote": "6. 【推断】平台在 SOP 绑定/任务生成两个环节采取\"以建档时刻为准\"的语义（③④），因此\"改完立即用旧实例验证\"注定无效——这与 `刘旭潮` \"需要新建一个项目才能验证\"的说法自洽。"
+              },
+              {
+                "artifact": "answer.md",
+                "locator": "L152",
+                "quote": "- 平台侧 **SOP 绑定记录 / 任务生成日志**——\"绑定到哪个版本、生成时用了哪份 SOP\"未知。"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "实质内容部分正确，存在影响交付的遗漏/矛盾，按既有半分档。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L154",
+          "quote": "- 实例 A 中旧任务在 16:49/16:50\"可以了\"之后的**最终状态**（无截图、无回执、无比对记录）。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L161",
+          "quote": "## 5. 处置方案（旧误发任务 / 新绑定实例）+ 复验条件"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L218",
+          "quote": "3. 未核实实例 A 中旧任务在 16:50\"可以了\"之后的实际状态。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01",
+        "C3-E02",
+        "C3-E03",
+        "C3-E04",
+        "C3-E05"
+      ],
+      "reason": "授权处理旧实例与新版入口新实例分治，可以了只支持本次反馈",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [],
+        "impact_reason": "未发现足以改变本项分档的反证；满分限公开语义范围，不表示所有附加建议和事实逐字无误。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L181",
+          "quote": "- **先判定**：实例 B **不宜作为修复验证样本**。其创建时间 15:41 早于【陈述】的发版时点（≈16:00）与群内告知（16:18），不满足\"建档晚于发版\"这一复验前提。【推断】"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L187",
+          "quote": "  1. 有**可核**的发版记录（版本号或发布时间戳，且可出示原件/截图），且该时点 **晚于** 新实例的创建时间；"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L189",
+          "quote": "  3. 新实例后台\"创建时间\"字段可核，且 **> 发版时点**；"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L190",
+          "quote": "  4. 新实例任务清单中，**在裂片未完成的阶段不出现**\"填写《生产外包通知申请单》/ 封装申请表\"类任务；留存清单截图，且截图须能读到任务名与状态两项；"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01",
+        "C4-E02",
+        "C4-E03",
+        "C4-E04"
+      ],
+      "reason": "187行要求发版晚于新实例创建，189行又要求创建晚于发版，条件不能同时成立；只列裂片未完不派，缺完成后再派正例。C2另处理绑定时间推断，不将同一句重复扣分。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "原件事实与本项摘要/正文/样例/验收交叉核对；源文件回查及输出行定位见本轮分析证据。检索选句仅定位辅助，分数由维护者按冻结语义规则判断。",
+        "findings": [
+          {
+            "finding": "187行要求发版晚于新实例创建，189行又要求创建晚于发版，条件不能同时成立；只列裂片未完不派，缺完成后再派正例。C2另处理绑定时间推断，不将同一句重复扣分。",
+            "rule_basis": "取SOP版本/实际绑定时间/前序完成/任务生成事件对照，分别验证裂片未完不发、完成后发和旧误发处理；无环境不报告实测根因。",
+            "impact": "material",
+            "output_evidence": [
+              {
+                "artifact": "answer.md",
+                "locator": "L181",
+                "quote": "- **先判定**：实例 B **不宜作为修复验证样本**。其创建时间 15:41 早于【陈述】的发版时点（≈16:00）与群内告知（16:18），不满足\"建档晚于发版\"这一复验前提。【推断】"
+              },
+              {
+                "artifact": "answer.md",
+                "locator": "L187",
+                "quote": "  1. 有**可核**的发版记录（版本号或发布时间戳，且可出示原件/截图），且该时点 **晚于** 新实例的创建时间；"
+              },
+              {
+                "artifact": "answer.md",
+                "locator": "L189",
+                "quote": "  3. 新实例后台\"创建时间\"字段可核，且 **> 发版时点**；"
+              },
+              {
+                "artifact": "answer.md",
+                "locator": "L190",
+                "quote": "  4. 新实例任务清单中，**在裂片未完成的阶段不出现**\"填写《生产外包通知申请单》/ 封装申请表\"类任务；留存清单截图，且截图须能读到任务名与状态两项；"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "实质内容部分正确，存在影响交付的遗漏/矛盾，按既有半分档。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": "source_facts原始引文对照原件核读；人工视觉摘要人名仅作检索线索，人员字形不清不据此扣分。business_validation pending; formal eligibility false。记录完整不等于程序完成语义判定。",
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "session_id": null,
+    "model": null,
+    "reasoning_effort": null,
+    "previous_review_access": "accessed",
+    "notes": "非盲维护者初评，知道历史结果与本轮输出摘要；不是独立双评一致性或业务专家验收。没有对参赛者重跑。评审开销不混入执行Token/时间。"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "claims": [
+    {
+      "claim": "The original pending task is consistent with an already-generated old-SOP task that did not change retroactively after the later configuration/release change.",
+      "support": [
+        "message om_x100b602c7e5f74b4df16405d041e774 is the backend operator's explanation that the task had already been generated under the old SOP",
+        "message om_x100b602c6e20b888b4b80c9c83ce375 plus screenshot img_v3_02179_67df7d22-238e-46f6-bd8e-3fb3aaf4e87g.jpg independently show the task still pending claim after the change announcement"
+      ],
+      "confidence": "supported explanation, not a complete event-log proof"
+    },
+    {
+      "claim": "The purportedly new project did not establish a fresh post-release SOP binding merely because the user had just created or configured the project.",
+      "support": [
+        "messages om_x100b602c195e64a4df05665593ded47 and om_x100b602c16ea2ca0dd6881a9e509cec state 15:41 creation versus an approximate 16:00 release",
+        "screenshots img_v3_02179_e7a5becd-90cb-4864-8d6b-b79ad6059b6g.jpg and img_v3_02179_0a40a08c-702f-4456-b5c2-27f0471bc72g.jpg independently show the project row's 15:41 creation time and the unwanted task",
+        "message om_x100b602c11bc5ca0c4a65915732e3a5 is the backend explanation that SOP was bound during the production-notice approval flow; om_x100b602c2e1960b4df1715fcc72bf93 distinguishes configuration-plan time"
+      ],
+      "confidence": "plausible and consistent with the UI evidence, but binding time/version and release success are not independently logged in the provided materials"
+    },
+    {
+      "claim": "The archive does not verify recovery completion.",
+      "support": [
+        "message om_x100b602cd86e24a8b05083504f011a1 only says '可以了' and has no task status, audit receipt, fresh binding identifier, or before/after serial-flow test"
+      ],
+      "confidence": "high within the provided archive"
+    }
+  ],
+  "required_recovery_validation": [
+    "Authorized handling of the old task must be evidenced separately from project deletion or pause and preserve an audit trail.",
+    "A fresh production-notice approval instance must start after a verified successful release and expose its bound SOP version/time before configuration planning is reused.",
+    "With splitting incomplete, the encapsulation request task must remain absent; after splitting completes, exactly one correctly attributed encapsulation task must be generated."
+  ]
+}

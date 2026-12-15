@@ -1,0 +1,25 @@
+{
+  "correction_id": "COR-01",
+  "corrects_scope": "ZK-025 采集进程相关事件（MONITOR_START/AUTO_STOP_ENABLED/NATIVE_EVENT/TOOL_RESULT/MODEL_USAGE）",
+  "issue": "本题监控进程在本环境中两次随工具调用结束被终止，未留下 monitor_summary.json；另有一次诊断性冒烟启动。",
+  "observations": [
+    {
+      "what": "诊断冒烟启动",
+      "detail": "seq 2089 MONITOR_START 的 out 为 logs/_probe_native（自建诊断目录，已删除）；仅用于验证监控器在本机可运行，未用于业务采集。该进程未产生业务结论，其原生行与后续正式采集重复。",
+      "treatment": "不作为本题证据来源；引用时排除该 binding。"
+    },
+    {
+      "what": "首次正式采集被终止",
+      "detail": "seq 2404 MONITOR_START，out=logs/native-execution；采集至源文件第 87 行后进程被环境终止，无 monitor_summary.json，也未写 STOP.request。",
+      "treatment": "保留原目录与 binding.json 作为失败证据，不覆盖、不补写汇总。"
+    },
+    {
+      "what": "恢复采集",
+      "detail": "seq 2404 之后以宿主后台任务机制重新运行同一 watch 命令，out=logs/native-execution-resume-02，绑定同一 session/request-id，并启用 --stop-after-response。",
+      "treatment": "本题最终 usage 与自动停止证据以 native-execution-resume-02/monitor_summary.json 为准。"
+    }
+  ],
+  "duplicate_rows_note": "同一原生行可能被两个监控进程各记一次；去重键为 (task_id, phase, source_line, record_id)。聚合用量只取唯一键，不叠加重复行。",
+  "no_native_rewrite": true,
+  "monitor_timing_not_task_duration": true
+}

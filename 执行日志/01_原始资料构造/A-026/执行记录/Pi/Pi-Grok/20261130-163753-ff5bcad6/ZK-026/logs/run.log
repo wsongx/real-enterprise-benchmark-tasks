@@ -1,0 +1,36 @@
+ZK-026 run.log
+start: task.md + materials_manifest.json read
+scope: input/materials only; no evaluator; no network; no external write
+
+reads:
+- materials/存档说明.md (snapshot bounds, no meeting recording, missing=[])
+- materials/chat.md (message timeline + IDs)
+- materials/messages.json (18 messages; keys verified; text cross-check with chat.md)
+- materials/内审/lark-im-resources/file_v3_0017d_b0d82751-6fd2-4a16-a114-504437d46bag.pdf (原稿 6 pages)
+- materials/内审/lark-im-resources/file_v3_0017d_606db807-0e24-4957-94f3-ec41102e0d4g.pdf (第一轮反馈 6 pages)
+- materials/内审/lark-im-resources/img_v3_0217d_bfacd42a-6ed6-40dc-bf86-1fc7bda7a15g.jpg (红字截图)
+
+extract:
+- logs/extract_pdfs.py via pymupdf/fitz
+- logs/*.pdf.extract.json (UTF-8 text + span colors for red/待确认)
+
+key evidence IDs used in answer:
+- om_x100b605a4ef63ca4b0b04d7c63c3e2c 原稿
+- om_x100b605a3bb7ccb0cf2b77d55878697 截图
+- om_x100b605b20ab8ca8ddb206afcee4ee4 成宇六条反馈
+- om_x100b6044a12c90a0b09859f2a751b18 张冉请确认1/2/3/5
+- om_x100b6045779160a4b4c611ed99012d1 反馈PDF
+- om_x100b60466f03e4accf227e17934aa1a 业务未接通
+
+boundaries / non-claims:
+- did not open feishu meeting minutes URL body
+- did not treat 意见稿 as生效制度全文
+- 「顾客不参与批准」仅见于反馈PDF待确认，未在成宇群内文字原句出现；已在 answer 标明
+
+submit:
+- output/answer.md (UTF-8) 逐条交接 + 三重点说明 + 证据引用
+- this run.log
+
+skills: none loaded
+errors: console codepage garbled Chinese on PDF extract stdout; recovered by writing UTF-8 JSON extracts and reading those files
+done

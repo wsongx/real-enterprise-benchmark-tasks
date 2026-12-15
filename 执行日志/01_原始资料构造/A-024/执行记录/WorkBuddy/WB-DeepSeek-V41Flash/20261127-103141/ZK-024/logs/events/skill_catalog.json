@@ -1,0 +1,26 @@
+{
+  "catalog_source": "本会话系统提示中的 available_skills 清单（会话开始时可见），非事后磁盘扫描",
+  "observed_at_stage": "会话开始，首次任务操作前",
+  "user_level_dir": "C:\\Users\\Admin\\.workbuddypro\\skills",
+  "user_level_visible": [
+    "competitive-situation-assessment",
+    "workbuddy-book-to-skill",
+    "workbuddy-ceo-commitments",
+    "workbuddy-meeting-followup",
+    "workbuddy-work-memory",
+    "workflow-data-package-update",
+    "ym-computer-use"
+  ],
+  "user_invocable_only_not_model_visible": ["deeptacit-zkhw-daily-work-skill"],
+  "builtin_group": {"dir": "workbuddy-builtin", "count": 30, "examples": ["buddy-image-processing", "workbuddy-docx", "workbuddy-pptx", "workbuddy-sheetagent", "tencent-xmind", "workbuddy-office-routing", "skill-creator"]},
+  "plugin_groups": [
+    {"dir": "C:\\Users\\Admin\\.workbuddypro\\plugins\\cache\\workbuddy-connector-plugins-official\\feishu", "count": 30, "examples": ["lark-im", "lark-doc", "lark-base", "lark-meeting", "lark-calendar"]},
+    {"dir": "C:\\Users\\Admin\\.workbuddypro\\plugins\\cache\\codebuddy-plugins-official\\find-skills", "count": 1, "examples": ["find-skills"]}
+  ],
+  "versions": null,
+  "versions_missing_reason": "会话清单未暴露版本号；未为填表另行扫描目录",
+  "package_hashes": null,
+  "package_hashes_missing_reason": "会话清单未暴露包哈希；目录可见不等于正文注入",
+  "parse_errors": [],
+  "enablement_note": "上述为模型可见候选目录；用户级 deeptacit-zkhw-daily-work-skill 设为 user-invocable-only，不出现在模型可调用列表。"
+}

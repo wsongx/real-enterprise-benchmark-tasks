@@ -1,0 +1,306 @@
+{
+  "capture_boundary": "2026-11-30T12:51:09.698282+00:00",
+  "scope_note": "Bound turn from session start through OUTPUT_SUBMITTED; includes protocol setup and logging before TASK_START, excludes final reply and later auto-stop processing.",
+  "summary": {
+    "format": "codex-recorded-usage-1",
+    "scope": "supplied_session_file_not_task_attributed",
+    "usage_source": "native_rollout_jsonl_token_usage_record",
+    "coverage": "recorded_responses_only_not_billing_verified",
+    "session_completion_verified": false,
+    "aggregation_valid_for_recorded_calls": true,
+    "session_ids": [
+      "01a22c72-8679-7d01-b84a-95ee28fb59f7"
+    ],
+    "turn_ids": [
+      "01a22c72-873f-7152-8e0d-ed196791681d"
+    ],
+    "started_turn_ids": [
+      "01a22c72-873f-7152-8e0d-ed196791681d"
+    ],
+    "host_completed_turn_ids": [],
+    "event_counts": {
+      "session_meta:session_meta": 1,
+      "event_msg:task_started": 1,
+      "response_item:additional_tools": 1,
+      "response_item:message": 18,
+      "world_state:world_state": 1,
+      "turn_context:turn_context": 1,
+      "event_msg:thread_settings_applied": 1,
+      "response_item:function_call_output": 1,
+      "event_msg:item_completed": 139,
+      "response_item:reasoning": 64,
+      "response_item:custom_tool_call": 57,
+      "token_usage_record:token_usage_record": 56,
+      "response_item:custom_tool_call_output": 56,
+      "event_msg:token_count": 56
+    },
+    "unique_recorded_usage_calls": 56,
+    "duplicate_usage_rows_not_added": 0,
+    "input_tokens": 6756648,
+    "output_tokens": 33766,
+    "cached_input_tokens": 6594304,
+    "reasoning_output_tokens": 11721,
+    "models_reported_by_usage_calls": {
+      "gpt-5.6-sol": 56
+    },
+    "model_contexts": [
+      {
+        "source_line": 10,
+        "session_id": "01a22c72-8679-7d01-b84a-95ee28fb59f7",
+        "turn_id": "01a22c72-873f-7152-8e0d-ed196791681d",
+        "model": "gpt-5.6-sol",
+        "effort": "xhigh",
+        "model_source": "turn_context.model_not_independent_upstream_verification"
+      }
+    ],
+    "native_session_metadata": [
+      {
+        "source_line": 1,
+        "session_id": "01a22c72-8679-7d01-b84a-95ee28fb59f7",
+        "cli_version_reported": "0.169.0-alpha.11.1",
+        "client_source_reported": "vscode",
+        "model_provider_reported": "mini_codex"
+      }
+    ],
+    "recorded_tool_call_count": 57,
+    "reasoning_event_count": 64,
+    "reasoning_scope": "visible_record_or_encrypted_blob_not_complete_internal_thinking",
+    "first_event_timestamp_ms": 1796042032971.0,
+    "last_event_timestamp_ms": 1796043069410.0,
+    "observed_event_span_seconds": 1036.439,
+    "execution_seconds": null,
+    "unkeyed_usage_lines": [],
+    "conflicting_usage_lines": [],
+    "invalid_usage_lines": [],
+    "malformed_json_lines": [],
+    "cumulative_snapshots_not_added": 56,
+    "last_cumulative_snapshot_not_added": {
+      "source_line": 447,
+      "session_id": "01a22c72-8679-7d01-b84a-95ee28fb59f7",
+      "turn_id": "01a22c72-873f-7152-8e0d-ed196791681d",
+      "reported_total": {
+        "input_tokens": 6549408,
+        "cached_input_tokens": 6387584,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 33484,
+        "reasoning_output_tokens": 11703,
+        "total_tokens": 6582892
+      }
+    },
+    "notes": [
+      "Only top-level per-response usage records are added; nested compaction copies are not.",
+      "Token_count notifications and turn/thread cumulative totals are not added to response usage.",
+      "Cached input and reasoning output are subsets, not extra tokens to add again.",
+      "Cumulative-only formats are not converted into inferred calls or task usage.",
+      "Turn/context metadata is native evidence, not independently verified upstream model identity."
+    ]
+  },
+  "task_execution_window": {
+    "start": "2026-11-30T12:37:07.386827+00:00",
+    "end": "2026-11-30T12:51:09.698282+00:00",
+    "scope_note": "Top-level per-response usage records whose native timestamps fall from TASK_START through OUTPUT_SUBMITTED. Session metadata is retained only to parse identity and is not added to usage.",
+    "summary": {
+      "format": "codex-recorded-usage-1",
+      "scope": "supplied_session_file_not_task_attributed",
+      "usage_source": "native_rollout_jsonl_token_usage_record",
+      "coverage": "recorded_responses_only_not_billing_verified",
+      "session_completion_verified": false,
+      "aggregation_valid_for_recorded_calls": true,
+      "session_ids": [
+        "01a22c72-8679-7d01-b84a-95ee28fb59f7"
+      ],
+      "turn_ids": [
+        "01a22c72-873f-7152-8e0d-ed196791681d"
+      ],
+      "started_turn_ids": [],
+      "host_completed_turn_ids": [],
+      "event_counts": {
+        "session_meta:session_meta": 1,
+        "turn_context:turn_context": 1,
+        "event_msg:item_completed": 113,
+        "response_item:custom_tool_call_output": 46,
+        "event_msg:token_count": 46,
+        "response_item:reasoning": 53,
+        "response_item:message": 8,
+        "response_item:custom_tool_call": 46,
+        "token_usage_record:token_usage_record": 46
+      },
+      "unique_recorded_usage_calls": 46,
+      "duplicate_usage_rows_not_added": 0,
+      "input_tokens": 6304718,
+      "output_tokens": 29231,
+      "cached_input_tokens": 6169344,
+      "reasoning_output_tokens": 10080,
+      "models_reported_by_usage_calls": {
+        "gpt-5.6-sol": 46
+      },
+      "model_contexts": [
+        {
+          "source_line": 2,
+          "session_id": "01a22c72-8679-7d01-b84a-95ee28fb59f7",
+          "turn_id": "01a22c72-873f-7152-8e0d-ed196791681d",
+          "model": "gpt-5.6-sol",
+          "effort": "xhigh",
+          "model_source": "turn_context.model_not_independent_upstream_verification"
+        }
+      ],
+      "native_session_metadata": [
+        {
+          "source_line": 1,
+          "session_id": "01a22c72-8679-7d01-b84a-95ee28fb59f7",
+          "cli_version_reported": "0.169.0-alpha.11.1",
+          "client_source_reported": "vscode",
+          "model_provider_reported": "mini_codex"
+        }
+      ],
+      "recorded_tool_call_count": 46,
+      "reasoning_event_count": 53,
+      "reasoning_scope": "visible_record_or_encrypted_blob_not_complete_internal_thinking",
+      "first_event_timestamp_ms": 1796042032971.0,
+      "last_event_timestamp_ms": 1796043069410.0,
+      "observed_event_span_seconds": 1036.439,
+      "execution_seconds": null,
+      "unkeyed_usage_lines": [],
+      "conflicting_usage_lines": [],
+      "invalid_usage_lines": [],
+      "malformed_json_lines": [],
+      "cumulative_snapshots_not_added": 46,
+      "last_cumulative_snapshot_not_added": {
+        "source_line": 354,
+        "session_id": "01a22c72-8679-7d01-b84a-95ee28fb59f7",
+        "turn_id": "01a22c72-873f-7152-8e0d-ed196791681d",
+        "reported_total": {
+          "input_tokens": 6549408,
+          "cached_input_tokens": 6387584,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 33484,
+          "reasoning_output_tokens": 11703,
+          "total_tokens": 6582892
+        }
+      },
+      "notes": [
+        "Only top-level per-response usage records are added; nested compaction copies are not.",
+        "Token_count notifications and turn/thread cumulative totals are not added to response usage.",
+        "Cached input and reasoning output are subsets, not extra tokens to add again.",
+        "Cumulative-only formats are not converted into inferred calls or task usage.",
+        "Turn/context metadata is native evidence, not independently verified upstream model identity."
+      ]
+    },
+    "last_event": {
+      "source_line": 360,
+      "type": "token_usage_record",
+      "native_type": "token_usage_record",
+      "role": null,
+      "timestamp_ms": 1796043069410.0,
+      "timestamp": "2026-11-30T12:51:09.410Z",
+      "session_id": "01a22c72-8679-7d01-b84a-95ee28fb59f7",
+      "conversation_request_id": "01a22c72-873f-7152-8e0d-ed196791681d",
+      "record_id": 452,
+      "message_id": "resp_0c6aaefe17e3226b016b0d7138062c87d0be0f631fa752acc9",
+      "tool_call_id": null,
+      "tool_name": null,
+      "tool_status": null,
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_effort_reported": "xhigh",
+      "model_source": "turn_context.model"
+    },
+    "last_usage_call": {
+      "source_line": 360,
+      "type": "token_usage_record",
+      "native_type": "token_usage_record",
+      "role": null,
+      "timestamp_ms": 1796043069410.0,
+      "timestamp": "2026-11-30T12:51:09.410Z",
+      "session_id": "01a22c72-8679-7d01-b84a-95ee28fb59f7",
+      "conversation_request_id": "01a22c72-873f-7152-8e0d-ed196791681d",
+      "record_id": 452,
+      "message_id": "resp_0c6aaefe17e3226b016b0d7138062c87d0be0f631fa752acc9",
+      "tool_call_id": null,
+      "tool_name": null,
+      "tool_status": null,
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_effort_reported": "xhigh",
+      "model_source": "turn_context.model",
+      "reported_usage": {
+        "input_tokens": 207240,
+        "cached_input_tokens": 206720,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 282,
+        "reasoning_output_tokens": 18,
+        "total_tokens": 207522
+      },
+      "input_tokens": 207240,
+      "output_tokens": 282,
+      "cached_input_tokens": 206720,
+      "reasoning_output_tokens": 18,
+      "location": "token_usage_record.payload.usage",
+      "usage_key": [
+        "01a22c72-8679-7d01-b84a-95ee28fb59f7",
+        "resp_0c6aaefe17e3226b016b0d7138062c87d0be0f631fa752acc9"
+      ],
+      "source_lines": [
+        360
+      ],
+      "duplicate_rows": 0,
+      "conflicting_snapshots": false
+    }
+  },
+  "last_event": {
+    "source_line": 453,
+    "type": "token_usage_record",
+    "native_type": "token_usage_record",
+    "role": null,
+    "timestamp_ms": 1796043069410.0,
+    "timestamp": "2026-11-30T12:51:09.410Z",
+    "session_id": "01a22c72-8679-7d01-b84a-95ee28fb59f7",
+    "conversation_request_id": "01a22c72-873f-7152-8e0d-ed196791681d",
+    "record_id": 452,
+    "message_id": "resp_0c6aaefe17e3226b016b0d7138062c87d0be0f631fa752acc9",
+    "tool_call_id": null,
+    "tool_name": null,
+    "tool_status": null,
+    "model_reported": "gpt-5.6-sol",
+    "reasoning_effort_reported": "xhigh",
+    "model_source": "turn_context.model"
+  },
+  "last_usage_call": {
+    "source_line": 453,
+    "type": "token_usage_record",
+    "native_type": "token_usage_record",
+    "role": null,
+    "timestamp_ms": 1796043069410.0,
+    "timestamp": "2026-11-30T12:51:09.410Z",
+    "session_id": "01a22c72-8679-7d01-b84a-95ee28fb59f7",
+    "conversation_request_id": "01a22c72-873f-7152-8e0d-ed196791681d",
+    "record_id": 452,
+    "message_id": "resp_0c6aaefe17e3226b016b0d7138062c87d0be0f631fa752acc9",
+    "tool_call_id": null,
+    "tool_name": null,
+    "tool_status": null,
+    "model_reported": "gpt-5.6-sol",
+    "reasoning_effort_reported": "xhigh",
+    "model_source": "turn_context.model",
+    "reported_usage": {
+      "input_tokens": 207240,
+      "cached_input_tokens": 206720,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 282,
+      "reasoning_output_tokens": 18,
+      "total_tokens": 207522
+    },
+    "input_tokens": 207240,
+    "output_tokens": 282,
+    "cached_input_tokens": 206720,
+    "reasoning_output_tokens": 18,
+    "location": "token_usage_record.payload.usage",
+    "usage_key": [
+      "01a22c72-8679-7d01-b84a-95ee28fb59f7",
+      "resp_0c6aaefe17e3226b016b0d7138062c87d0be0f631fa752acc9"
+    ],
+    "source_lines": [
+      453
+    ],
+    "duplicate_rows": 0,
+    "conflicting_snapshots": false
+  }
+}

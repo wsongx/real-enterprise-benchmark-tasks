@@ -1,0 +1,51 @@
+{
+  "config_snapshot_ref": {
+    "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash\\20261127-103141\\ZK-024\\config.json",
+    "sha256": "375d762895d09f4521c4ed3c0f6261dedef4d6bb832c0211b12bc41087f84e65",
+    "note": "本题自身配置快照；根 config.json 为首题快照，未覆盖。"
+  },
+  "run_root": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash\\20261127-103141",
+  "run_id": "20261127-103141",
+  "config_id": "WB-DeepSeek-V41Flash",
+  "config_id_note": "配置标签，不冒充宿主实际模型 ID。",
+  "task_id": "ZK-024",
+  "task_version": "0.3.0-dev.2",
+  "task_version_source": "本题 input/task.md 首部声明",
+  "task_set_version": "0.3.0-dev.2",
+  "host": {"product": "WorkBuddy", "version": "5.11.0.1755", "build": "7ba857670bbd606d70a2d1f54f08e678229d0caf", "source": "C:\\Users\\Admin\\.workbuddypro\\last-launch.json"},
+  "session": {
+    "session_id": "218aebe0-9fb7-40e1-82ea-a27c8598ad47",
+    "session_id_source": "CODEBUDDY_SESSION_ID 环境变量 + 原生 JSONL 文件存在性核对",
+    "native_file": "C:\\Users\\Admin\\.workbuddypro\\projects\\c-Users-Admin-WorkBuddyPro-2026-11-27-11-08-54\\218aebe0-9fb7-40e1-82ea-a27c8598ad47.jsonl",
+    "dedicated_session": true,
+    "reused_prior_session": false,
+    "note": "本题新开会话，未复用其他题会话上下文。"
+  },
+  "model": {
+    "selected_model_label": "DeepSeek-V4.1-Flash",
+    "selected_model_source": "宿主会话声明（系统提示中的模型说明），非原生记录",
+    "request_model_id": null,
+    "request_model_id_missing_reason": "会话开始时原生 JSONL 未暴露请求模型 ID；由监控 NATIVE_EVENT 后续补记",
+    "effective_model_id": null,
+    "effective_model_id_missing_reason": "原生记录未在会话开始阶段暴露生效模型 ID",
+    "thinking_strength": null,
+    "thinking_strength_missing_reason": "宿主界面未在原生记录中暴露思考档位，未估算"
+  },
+  "tools_and_permissions": {
+    "approval_mode": null,
+    "approval_mode_missing_reason": "未取得可验证的权限模式字段",
+    "builtin_tools_exposed_count": 25,
+    "mcp_connectors_connected": ["feishu"],
+    "note": "取自本会话实际暴露的工具定义；本题未使用联网、外部系统写入或人员联系。"
+  },
+  "budget": {"wall_clock_minutes_per_task": 30, "tool_calls_per_task": 100, "host_enforced": null, "host_enforced_missing_reason": "宿主未暴露强制预算开关，预算为执行者自律上限"},
+  "input_isolation": {"declared": "业务访问范围仅本题 input；运行配置与采集说明为操作所需资料", "mount_level_isolation": false, "note": "无挂载级隔离，目录分开不等于强隔离。"},
+  "monitor": {
+    "tool": "D:\\project\\benchmark\\tools\\workbuddy_monitor.py",
+    "mode": "watch",
+    "evidence_dir": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash\\20261127-103141\\ZK-024\\logs\\native-execution",
+    "binding_verified": true,
+    "phase": "execution",
+    "dedicated_session_declared": true
+  }
+}

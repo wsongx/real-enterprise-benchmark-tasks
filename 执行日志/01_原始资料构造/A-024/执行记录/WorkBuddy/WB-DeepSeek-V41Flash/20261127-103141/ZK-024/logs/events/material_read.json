@@ -1,0 +1,16 @@
+{
+  "reads": [
+    {"path": "input/task.md", "range": "全文 1-29 行", "sha256": "ca98bde8fa6158b2f34af7e445a64ac5c527f829482fc9bccf7aa3cdd7393a33", "tool": "Read", "result": "ok", "note": "题面、交付规格、权限边界；读取时已 mark start"},
+    {"path": "input/materials_manifest.json", "range": "全文 1-29 行（3 条材料条目）", "sha256": "607a5c2aa6f2a4fe73e0359e0b55904525d52cb34d6ac3b87e73b2a9ec891431", "tool": "Read", "result": "ok", "note": "材料清单与来源哈希；与实算哈希一致"},
+    {"path": "input/materials/chat.md", "range": "全文 1-65 行（6 条消息）", "sha256": "cdb7949717478017b46611ab9c51fa6bd3f97de5010b9cf52bd8964a045ca366", "tool": "Read", "result": "ok", "note": "含 2026-11-20 09:30 提问与 17:09 杨山回复原文"},
+    {"path": "input/materials/messages.json", "range": "全文（messages[0]-[5]，含 sender/message_id/edited_at/resources/reactions）", "sha256": "efa153058d14fdbaca68fe244883d29d3f8f1d02c62993cccb4d75c0c0dbe85b", "tool": "Read", "result": "ok", "note": "取得 message_id、发送/编辑时间、mentions、回复 parent_id/root_id；resources 均为空数组"},
+    {"path": "input/materials/存档说明.md", "range": "全文 1-11 行", "sha256": "115938e2a802ea60e1ee5f27e032ce5d3107d8938f964ae331326fdba5cee16c", "tool": "Read", "result": "ok", "note": "确认快照非历史 T0、缺失资源为空、无会议录像"}
+  ],
+  "directory_listing": {"path": "input/", "result": "5 个文件，与 materials_manifest.json 一致", "note": "目录列举在 mark start 之后执行"},
+  "not_read": [
+    "evaluator / rubric / 参考依据 / 构建台账",
+    "其他任务 input、output 或 run.log 中的其他题执行解释",
+    "旧答案或历史评分"
+  ],
+  "tool_status_note": "Read 与 Bash 均正常；无工具失败、无重试。"
+}

@@ -1,0 +1,44 @@
+{
+ "submitted_at": "2026-11-30T09:40:40.074284+00:00",
+ "submission_seq": 5287,
+ "start_seq": 1508,
+ "elapsed_seconds": 592.7902022,
+ "elapsed_scope": "自 TASK_START（首次读取本题 input 之前）到冻结提交的墙钟间隔，含材料读取、图片识别、裁图、日志写入与采集开销",
+ "artifacts": [
+  {
+   "path": "ZK-022\\output\\answer.md",
+   "sha256": "0ca0134a1000ef4cfa687cbc20c2cf501a87a65811ef8130ea966e901c853a59",
+   "size_bytes": 31980,
+   "encoding": "UTF-8"
+  }
+ ],
+ "auxiliary_artifacts": [
+  "ZK-022\\logs\\crops\\（9 张由原件派生的局部放大裁图，仅用于文本识别核对，未改动原件字节）",
+  "ZK-022\\logs\\runlog-data\\（本轮九环节事件的数据文件）",
+  "ZK-022\\logs\\native-execution\\（原生会话快照与 binding、monitor_summary）",
+  "ZK-022\\logs\\native-execution-launch-failed-173001\\（首次监控启动失败的证据）"
+ ],
+ "nine_phase_coverage": {
+  "运行身份": "CONFIG_SNAPSHOT(seq 19) / INPUT_SNAPSHOT(seq 20, seq 5272) / TASK_START(seq 1508) / TASK_END(本条)",
+  "任务输入": "INPUT_SNAPSHOT(seq 5272，含用户任务原文、task.md 摘要、材料清单哈希、原生会话绑定)",
+  "技能发现": "SKILL_CATALOG(seq 5179)",
+  "技能选择": "SKILL_STATUS(seq 5180，not_selected)",
+  "技能加载": "SKILL_STATUS(seq 5180，未加载；无正文注入)",
+  "配套资源": "RESOURCE_READ(seq 5184) / RESOURCE_STATUS(seq 5187)",
+  "业务执行": "MATERIAL_READ(seq 5188) / TOOL_ERROR(seq 5189) / RETRY(seq 5190) / CLAIM_RECORDED(seq 5191) 及监控器写入的 NATIVE_EVENT / TOOL_RESULT",
+  "成果与验收": "OUTPUT_SUBMITTED(seq 5287，含产物路径与 SHA-256) / TASK_END(本条)",
+  "用量": "由监控器在停止时写入 NATIVE_USAGE_SUMMARY 与 TASK_METRICS；本会话未自行推算 Token"
+ },
+ "unfinished_items": [
+  "缺平台侧发版记录、SOP 绑定记录与任务生成日志，因果链只能停留在【推断】层",
+  "S-0071/N2 与客户所述“填写封装申请表”是否为同一任务，未确认",
+  "旧实例任务在 16:49“1”/16:50“可以了”之后的最终状态，未确认",
+  "编号日期段（260731、CDLC20260724035、CDLC202611030307）的编制规则无原件",
+  "宿主思考档位、权限快照未暴露，保持未知"
+ ],
+ "not_done": [
+  "未撤任务、未删项目、未暂停、未改配置、未操作系统、未联系人员、未联网",
+  "未读取 evaluator 或 rubric，未自评"
+ ],
+ "monitor_state": "已按 --stop-after-response 绑定本次真实请求 ID，最终答复与有效 usage 落盘后由监控器自动停止并汇入 monitor_summary.json；本件未手动停止监控"
+}

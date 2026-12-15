@@ -1,0 +1,187 @@
+{
+  "task_id": "ZK-024",
+  "rubric_version": "0.3.0-dev.2",
+  "submission_id": "20261127-181032",
+  "submission_sha256": {
+    "answer.md": "fc5ae05bfc0a616d75bd2e578e145914f999946390fb3bff6e767084debe3bbb"
+  },
+  "reviewer": "Codex维护者原件复核",
+  "reviewer_version": "cross-config-maintainer-20261128-r01",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L22",
+          "quote": "| 1 | PM-R0026 | 仅上传/提交**原材料验收通知单**；不在此步提交采购收料通知单 | 保留条件；删除冲突文字（见下） |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L44",
+          "quote": "| PM-R0026 绿色替换文字 | 仍保留「下收料通知」 | **删除**该句/该段替换文字 | 与下方「这里只提交原材料验收通知单，不提交采购收料通知单」冲突；结合收料通知后移，前句应删。提问：`om_x100b60ce676124b8c04a0e0d1ee8054`；确认：`om_x100b7f34a8db84a0cf91f1738bfe545` 第1点 |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L45",
+          "quote": "| PM-R0026 正文条件 | 「这里只提交原材料验收通知单，不提交采购收料通知单」 | **保留** | 与杨山「第一步只保留上传原材料的验收通知单」一致 |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L47",
+          "quote": "**保留条件贯穿口径**：生产侧第一步不得提交采购收料通知单；采购收料通知仅允许出现在出报告（PM-R0033）之后、入库（PM-R0036）之前。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E01",
+        "C1-E02"
+      ],
+      "reason": "第一步只传验收通知并删冲突文字，收料后移。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "回查本题原消息与相关图页/工作簿；同读产物摘要、正文、样例与验收。仅按本项公开要求，不用维护者范文当真值。",
+        "findings": [],
+        "impact_reason": "已满足本项公开语义要求，未发现影响该项分档的反证；其他项或非要求瑕疵另列。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L23",
+          "quote": "| 2 | PM-R0034 | 审核通过 | 原位置保留 |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L24",
+          "quote": "| 3 | PM-R0033 | 出具报告、登记台账、移交产品 | 原位置保留（在审核通过之后） |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L25",
+          "quote": "| 4 | （新增步骤，题面未给独立编号） | **采购收料通知** | **后移**：落在 PM-R0033 之后、PM-R0036 之前 |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L26",
+          "quote": "| 5 | PM-R0036 | 入库 | 原位置保留 |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L38",
+          "quote": "说明（推断，有证据支撑）：刘旭潮原文写「新步骤写在 PM-R0034 和 PM-R0036 之间」，同时正文要求在检验员出报告后；精确落点因此是 **PM-R0033 之后、PM-R0036 之前**，而非紧贴 PM-R0034 之后跳过出报告。杨山「顺序正确」确认了该序列（`om_x100b60ce676124b8c04a0e0d1ee8054` + `om_x100b7f34a8db84a0cf91f1738bfe545`）。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E01",
+        "C2-E02"
+      ],
+      "reason": "34审核→33报告→新收料通知→36入库完整。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "回查本题原消息与相关图页/工作簿；同读产物摘要、正文、样例与验收。仅按本项公开要求，不用维护者范文当真值。",
+        "findings": [],
+        "impact_reason": "已满足本项公开语义要求，未发现影响该项分档的反证；其他项或非要求瑕疵另列。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L64",
+          "quote": "| 鉴定检验 | 红框圈 R482「线上登记入库、线下通知入库」，旁注「调整到 R464 之后，与 R465 并行」 | **不要**提前 R482；应提前 **R486**「根据鉴定检验报告调整数据手册和详细规范」 | 前移对象：R486；R482 保持入库语义，不与验收前并行 |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L85",
+          "quote": "| 资料修订 | R486（鉴定检验）；筛选侧同语义步骤 | **是**，前移到 R464 之后并与验收侧并行 | 并行支路之一 |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L127",
+          "quote": "| R1 | 前移对象 | 前移的是 R486（修订手册/规范）；筛选侧同为资料修订步骤 | B 图仍把 R482 标为前移到 R464 后与 R465 并行 |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L156",
+          "quote": "| 筛选阶段具体节点编号未在确认消息写出 | 筛选侧只能写「与鉴定检验同样：提前修订手册和规范」，不能填写具体 R 号 | 鉴定检验侧 R486 / R482 / R479 / R464 / R465 关系可写清 |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E01",
+        "C3-E02"
+      ],
+      "reason": "前移资料修订R486，筛选同理，入库不提前。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "回查本题原消息与相关图页/工作簿；同读产物摘要、正文、样例与验收。仅按本项公开要求，不用维护者范文当真值。",
+        "findings": [],
+        "impact_reason": "已满足本项公开语义要求，未发现影响该项分档的反证；其他项或非要求瑕疵另列。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "answer.md",
+          "locator": "L105",
+          "quote": "| 资料修订（R486 等） | 数据手册与详细规范已按鉴定检验报告修订完成 | 同上（须与左列同时满足） |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L130",
+          "quote": "| R4 | 汇合 | 进入下一阶段前同时勾选：验收（及入库流程）完成 **且** 资料修订完成；R296/R370/R424 处有汇合表示 | 仅验收完成或仅资料修订完成即可进入；或两动作被画成同一节点 |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L135",
+          "quote": "- **科研样例**：鉴定检验到 R464 后，资料修订（R486）与验收并行；两边都完成后才开下一阶段。入库仍走原通知与登记节点，不与「提前修订」混名。"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L156",
+          "quote": "| 筛选阶段具体节点编号未在确认消息写出 | 筛选侧只能写「与鉴定检验同样：提前修订手册和规范」，不能填写具体 R 号 | 鉴定检验侧 R486 / R482 / R479 / R464 / R465 关系可写清 |"
+        },
+        {
+          "artifact": "answer.md",
+          "locator": "L158",
+          "quote": "| 生产「新增采购收料通知」无独立节点编号 | 变更单中保留为新增步骤描述，不强造编号 | 相对 PM-R0033 / PM-R0036 的前后关系已确认 |"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E01",
+        "C4-E02"
+      ],
+      "reason": "AND正/负例均有，任何一方完成不足放行，全图未知不补编号。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "回查本题原消息与相关图页/工作簿；同读产物摘要、正文、样例与验收。仅按本项公开要求，不用维护者范文当真值。",
+        "findings": [],
+        "impact_reason": "已满足本项公开语义要求，未发现影响该项分档的反证；其他项或非要求瑕疵另列。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "notes": "静态交付语义评审，不认证业务专家批准/实际系统修复；business_validation pending，正式资格false。具体边界判断可按同版规则独立校准，禁止随产物调整业务答案。",
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "session_id": null,
+    "model": null,
+    "reasoning_effort": null,
+    "previous_review_access": "accessed",
+    "notes": "看过旧DS基线与本轮摘要，非盲、非双评一致性证明；新提交此前无本轮维护者分数。未读隐藏reasoning正文；实际使用原件及公开工具轨迹。评审自身用量不可分题取得，未并入参赛耗时。"
+  }
+}

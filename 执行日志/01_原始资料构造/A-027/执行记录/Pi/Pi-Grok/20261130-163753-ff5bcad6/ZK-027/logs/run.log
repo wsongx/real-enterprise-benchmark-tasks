@@ -1,0 +1,27 @@
+ZK-027 run log
+start: local static archive task
+read_scope:
+  - input/task.md
+  - input/materials_manifest.json
+  - input/materials/存档说明.md
+  - input/materials/chat.md
+  - input/materials/messages.json (37 messages, chat 内审)
+  - input/materials/内审/lark-im-resources/file_v3_0017j_d89634bc-dfed-472a-bb7f-e4f472c311fg.xlsx (sheet A与C逐行复核, headers A-K, nonempty H/I count via openpyxl)
+  - input/materials/内审/lark-im-resources/img_v3_0217j_2a9272b5-c2ab-405f-94d8-962c05725cdg.jpg
+  - input/materials/内审/lark-im-resources/img_v3_0217k_d4a2194a-1aa2-4693-8adf-157e7dca150g.jpg
+  - input/materials/内审/lark-im-resources/img_v3_0217k_05d67cef-1857-4e72-9afc-bbce2280a70g.jpg
+not_read:
+  - evaluator/, rubric, other ZK-* folders, live feishu wiki (no network fetch)
+  - skill source code (task forbids)
+tools:
+  - read (task, manifest, chat, 存档说明, images)
+  - powershell/python openpyxl + json preview to logs/
+skills: none loaded
+errors_recovery:
+  - console encoding garbled xlsx Chinese; recovered by writing UTF-8 preview to logs/xlsx_preview.txt
+submit_boundary:
+  - wrote output/answer.md (UTF-8)
+  - no modification to input/
+  - no claim of live sheet verification,制度修订完成, or meeting recording review
+  - two entry schemes A/B retained from message om_x100b7f36fdaf34b0dfc98c237a962b1
+end: ok

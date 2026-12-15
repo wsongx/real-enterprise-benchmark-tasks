@@ -1,0 +1,27 @@
+ZK-025 run.log
+start: local static archive task
+budget_hint: 30min / ~100 tool calls
+
+reads:
+- input/task.md
+- input/materials_manifest.json
+- input/materials/chat.md
+- input/materials/messages.json
+- input/materials/存档说明.md
+- input/materials/ZKHW-AI应用-管理运营/lark-im-resources/img_v3_0217g_dff7dc97-f321-4a88-acff-8fac11909c3g.jpg (message om_x100b609e6f44dcb0c0572d3442e98d0)
+- input/materials/ZKHW-AI应用-管理运营/lark-im-resources/img_v3_0217h_653c3502-f5d6-4465-9136-3ec550f3cffg.jpg (message om_x100b608a9c5b94acdf8dc147ed9ff36)
+
+scope_notes:
+- used only files under this task input/
+- did not read evaluator/, rubric, other ZK-* folders, or prior runs
+- no network, no production writes, no contact of people
+- no skill loaded (not required for this task)
+
+errors_recoveries: none
+
+deliverables:
+- output/answer.md (UTF-8): conflict restore R429/R486/R488/R530; party claims vs system rules; three handling directions A/B/C with premises/risks/costs/falsifiable checks; skip≠waive condition threaded through body/summary/acceptance samples
+- evidence cited by message_id and screenshot paths
+
+submit_boundary: analysis only; no system change claimed; 11-17 “can skip” treated as operational feedback not approved waiver
+done.

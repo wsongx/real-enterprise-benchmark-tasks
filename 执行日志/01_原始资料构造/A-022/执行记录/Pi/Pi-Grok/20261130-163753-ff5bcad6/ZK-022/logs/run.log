@@ -1,0 +1,17 @@
+ZK-022 run.log
+start: local static archive task
+read_scope:
+  - input/task.md
+  - input/materials_manifest.json
+  - input/materials/存档说明.md
+  - input/materials/chat.md
+  - input/materials/messages.json (full message list + sent_at/message_id/text)
+  - input/materials/ZKHW-AI应用-管理运营/lark-im-resources/*.png|jpg (7 images, OCR/visual read)
+not_read:
+  - evaluator/, rubric, scores, other ZK-* folders, network, live systems
+skills: none loaded
+errors: none; PowerShell ConvertFrom-Json first attempt empty due to shape, recovered via .messages
+outputs:
+  - output/answer.md (UTF-8): timeline evidence, 刚建 vs 老项目口径差, 后台陈述 vs 独立截图区分, O/N 复验条件, 两方案, 待确认
+boundary: no withdraw/delete/pause ops; no claim of production acceptance from oral「可以了」
+end: submitted

@@ -1,0 +1,8 @@
+{
+  "corrects_seq": 4950,
+  "field": "data.input_files_total_bytes",
+  "old_value": 324545,
+  "new_value": 311546,
+  "basis": "Sum of the seven prepared input file sizes reported by Get-Item: 2491+2690+1263+84142+203372+14956+2632.",
+  "note": "The prior arithmetic total was incorrect; file identities and per-file hashes are unchanged."
+}

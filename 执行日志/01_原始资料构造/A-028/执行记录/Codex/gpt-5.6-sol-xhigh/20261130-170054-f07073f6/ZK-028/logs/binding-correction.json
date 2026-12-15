@@ -1,0 +1,26 @@
+{
+  "corrects_seq": [5979, 5980],
+  "reason": "The business thread selected the batch dispatcher rollout instead of its own rollout before reading task input.",
+  "incorrect_binding": {
+    "session_id": "01a22bac-0c8c-72b1-b350-6690f350d353",
+    "turn_id": "01a22bac-0e8f-71e0-9464-a6c948ba7041",
+    "evidence_dir": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\ZK-028\\logs\\native-execution"
+  },
+  "correct_binding": {
+    "session_id": "01a22c72-8679-7d01-b84a-95ee28fb59f7",
+    "turn_id": "01a22c72-873f-7152-8e0d-ed196791681d",
+    "monitor_start_seq": 6362,
+    "evidence_dir": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\ZK-028\\logs\\native-execution-corrected"
+  },
+  "actions": [
+    "Stopped the incorrectly bound monitor process after verifying its exact command line.",
+    "Started a new hidden monitor bound to the actual business session and turn.",
+    "Preserved both evidence directories and did not delete or overwrite the failed binding."
+  ],
+  "task_start": {
+    "seq": 6082,
+    "status": "retained",
+    "reason": "The external marker was invoked at the real pre-input boundary; the boundary timestamp is independent of which rollout the first watcher parsed."
+  },
+  "measurement_note": "The corrected watcher started after TASK_START but reads the actual rollout from the beginning of the turn. Automatic stop may require the backup stop because the business thread will write submit to the initially selected evidence directory."
+}

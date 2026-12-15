@@ -1,0 +1,23 @@
+{
+ "errors": [
+  {
+   "error_id": "ERR-MON-01",
+   "stage": "监控启动",
+   "description": "首次以 Windows Start-Process -WindowStyle Hidden 启动 workbuddy_monitor.py watch（PID 40892），进程在写入 binding.json 与首份 native.session.jsonl 后即终止，未生成 monitor_summary.json",
+   "evidence": "logs/native-execution-launch-failed-173001/（保留失败证据）；随后进程列表中已无该 PID",
+   "recovery": "按 WorkBuddy 监控采集说明允许的宿主后台任务机制，用同一 watch 命令重新启动（后台任务 g10qj5），binding.json 复核通过后才执行 mark start",
+   "attribution": "environment",
+   "impact": "无业务影响；仅采集进程重启，边界标记在其后记录",
+   "note": "重启前的初始快照事件已按锁定追加接口写入 run.log，未回改；后续为同一会话同一请求的继续记录"
+  },
+  {
+   "error_id": "ERR-TOOL-01",
+   "stage": "图片裁剪",
+   "description": "以默认 python（WorkBuddy 内置 3.13.12）执行裁图失败：ModuleNotFoundError: No module named 'PIL'",
+   "recovery": "改用 D:\\anaconda\\python.exe（PIL 8.4.0）重新裁图成功，共 9 张局部放大图，存放于 logs/crops/",
+   "attribution": "environment",
+   "impact": "无业务影响；原始附件字节未改写"
+  }
+ ],
+ "retries": 2
+}

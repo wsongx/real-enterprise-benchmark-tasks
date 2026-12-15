@@ -1,0 +1,19 @@
+{
+ "retries": [
+  {
+   "retry_id": "RTRY-01",
+   "trigger": "ERR-MON-01：首次后台启动的监控进程在写入 binding.json 后即终止",
+   "action": "保留失败证据目录 logs/native-execution-launch-failed-173001/，改用宿主后台任务机制以完全相同的 watch 参数重启（--session-file/--session-id/--out/--log/--run-id/--config-id/--task-id/--phase/--request-id/--dedicated-session/--stop-after-response）",
+   "result": "success：binding.json 复核 session_id=ee781b50-ffc1-43b2-8d25-41b11e21714a、task_id=ZK-022、request_ids=[01a22bc9863a7ebe9d0cb7306c9bf838]、dedicated_session_declared=true；随后 mark start 成功",
+   "boundary_impact": "TASK_START 在重启并复核 binding 之后记录，早于首次读取本题 task.md 与材料"
+  },
+  {
+   "retry_id": "RTRY-02",
+   "trigger": "ERR-TOOL-01：默认 python 无 PIL 模块，裁图命令失败",
+   "action": "改用 D:\\anaconda\\python.exe（Python + PIL 8.4.0）执行同一裁图逻辑",
+   "result": "success：生成 9 张局部放大裁图，存放于 ZK-022/logs/crops/，仅用于文本识别核对，未改动原件字节"
+  }
+ ],
+ "business_rerun": false,
+ "note": "两次重试均属采集/工具环境恢复，不是业务重跑；未重新读取或改写已提交的答案"
+}

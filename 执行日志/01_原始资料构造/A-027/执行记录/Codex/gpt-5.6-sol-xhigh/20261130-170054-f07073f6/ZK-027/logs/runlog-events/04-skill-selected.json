@@ -1,0 +1,12 @@
+{
+  "explicitly_requested_by_user": false,
+  "selected_skills": ["spreadsheets:Spreadsheets"],
+  "selection_reason": "The authorized task required read-only inspection of an attached .xlsx workbook. The skill was selected through normal discovery.",
+  "nonselected_relevant_skills": [
+    {"name":"documents:documents","reason":"deliverable was Markdown, not DOCX"},
+    {"name":"computer-use:computer-use","reason":"no live app or external system interaction was authorized or needed"},
+    {"name":"imagegen","reason":"images were evidence to inspect, not assets to generate or edit"}
+  ],
+  "host_router_result": null,
+  "missing_reason": "Host did not expose an independent skill-router event; selection was agent-observed from the visible catalog and task file type."
+}

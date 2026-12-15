@@ -1,0 +1,221 @@
+{
+  "format": "run-log-3",
+  "log_ref": {
+    "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\run.log",
+    "sha256": "8e14d53a7d445975bce86b1164ea0e9202b0415fbc631e18b52179576faf3635"
+  },
+  "event_count": 5131,
+  "envelope_errors": [
+    "Task IDs outside declared audit scope: ZK-008, ZK-013, ZK-014, ZK-015, ZK-016, ZK-018, ZK-019, ZK-020, ZK-021, ZK-022, ZK-023"
+  ],
+  "expected_task_ids": [
+    "ZK-025"
+  ],
+  "core_record_structure_valid": false,
+  "record_structure_valid": false,
+  "tasks": [
+    {
+      "task_id": "ZK-025",
+      "criterion_scores": {},
+      "partial_credit_as_reported": null,
+      "strict_completion_as_reported": null,
+      "checkpoint_status": "unknown",
+      "elapsed_seconds": 416.891,
+      "input_tokens": null,
+      "output_tokens": null,
+      "metrics": {
+        "execution": {
+          "elapsed_seconds": {
+            "value": 416.891,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\run.log",
+              "locator": "TASK_START seq 4853 to OUTPUT_SUBMITTED seq 5060"
+            },
+            "scope": "task_execution_first_input_operation_to_frozen_submission",
+            "missing_reason": null
+          },
+          "input_tokens": {
+            "value": null,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\ZK-025\\logs\\agent-events\\submit_usage_snapshot.json",
+              "locator": "dedicated session aggregate through rollout line 267"
+            },
+            "scope": "task_execution",
+            "missing_reason": "The reliably de-duplicated native total includes monitoring/configuration preparation before TASK_START, and the final reply is not yet written; a pure start-to-submit total is therefore not asserted."
+          },
+          "output_tokens": {
+            "value": null,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\ZK-025\\logs\\agent-events\\submit_usage_snapshot.json",
+              "locator": "dedicated session aggregate through rollout line 267"
+            },
+            "scope": "task_execution",
+            "missing_reason": "Same mixed setup/logging scope as input_tokens, with the final reply still pending."
+          },
+          "cached_input_tokens": {
+            "value": null,
+            "source": {
+              "path": "D:\\project\\benchmark测试\\执行\\Codex\\gpt-5.6-sol-xhigh\\20261130-170054-f07073f6\\ZK-025\\logs\\agent-events\\submit_usage_snapshot.json",
+              "locator": "dedicated session aggregate through rollout line 267"
+            },
+            "scope": "task_execution",
+            "missing_reason": "Same mixed setup/logging scope as input_tokens, with the final reply still pending."
+          }
+        },
+        "evaluation": {
+          "elapsed_seconds": {
+            "value": null,
+            "source": null,
+            "scope": "task_evaluation",
+            "missing_reason": "No evaluation was authorized or performed in this execution session."
+          },
+          "input_tokens": {
+            "value": null,
+            "source": null,
+            "scope": "task_evaluation",
+            "missing_reason": "No evaluation was performed."
+          },
+          "output_tokens": {
+            "value": null,
+            "source": null,
+            "scope": "task_evaluation",
+            "missing_reason": "No evaluation was performed."
+          }
+        },
+        "dedicated_session_recorded_through_submit": {
+          "input_tokens": 2030717,
+          "cached_input_tokens": 1975424,
+          "output_tokens": 22209,
+          "reasoning_output_tokens": 5897,
+          "distinct_responses": 29,
+          "native_tool_calls": 29,
+          "final_total_status": "pending_final_reply_and_external_auto_stop"
+        },
+        "skill_stats": {
+          "visible": 12,
+          "selected": 0,
+          "loaded": 0,
+          "resource_reads": 0
+        },
+        "retries": 0,
+        "corrections": 1,
+        "budget_status_at_submit": {
+          "elapsed_minutes": 6.948,
+          "limit_minutes": 30,
+          "native_tool_calls": 29,
+          "limit_tool_calls": 100,
+          "within_budget": true
+        }
+      },
+      "record_gaps": [
+        "evaluation.elapsed_seconds: missing measurement/source/scope",
+        "evaluation.input_tokens: missing measurement/source/scope",
+        "evaluation.output_tokens: missing measurement/source/scope",
+        "missing score records or bound review/summary references"
+      ],
+      "nine_section_coverage": {
+        "运行身份": {
+          "status": "reported_not_verified",
+          "seq": [
+            4752,
+            4949,
+            1
+          ]
+        },
+        "任务输入": {
+          "status": "reported_not_verified",
+          "seq": [
+            4753,
+            4950
+          ]
+        },
+        "技能发现": {
+          "status": "reported_not_verified",
+          "seq": [
+            4951
+          ]
+        },
+        "技能选择": {
+          "status": "reported_not_verified",
+          "seq": [
+            4952
+          ]
+        },
+        "技能加载": {
+          "status": "reported_not_verified",
+          "seq": [
+            4952
+          ]
+        },
+        "配套资源": {
+          "status": "reported_not_verified",
+          "seq": [
+            4953
+          ]
+        },
+        "业务执行": {
+          "status": "reported_not_verified",
+          "seq": [
+            4768,
+            4776,
+            4787,
+            4801,
+            4814,
+            4821,
+            4830,
+            4837,
+            4855,
+            4862,
+            4872,
+            4883,
+            4894,
+            4903,
+            4911,
+            4919,
+            4927,
+            4941,
+            4959,
+            4960,
+            4963,
+            4974,
+            4983,
+            4991,
+            5001,
+            5009,
+            5017,
+            5025,
+            5033,
+            5041,
+            5050,
+            5054,
+            5064,
+            5074,
+            5084,
+            5092,
+            5100,
+            5114,
+            5128
+          ]
+        },
+        "成果与验收": {
+          "status": "reported_not_verified",
+          "seq": [
+            5060
+          ]
+        },
+        "用量": {
+          "status": "reported_not_verified",
+          "seq": [
+            5120
+          ]
+        }
+      },
+      "quality_comparison_eligible": false,
+      "efficiency_comparison_eligible": false,
+      "comparison_note": "Record validation does not approve semantic scores or verify experimental controls."
+    }
+  ],
+  "native_trace_completeness_verified": false,
+  "semantic_validation": "not_performed",
+  "note": "Coverage is event presence only, not proof of content completeness or source truth. Missing token values with reasons are valid records."
+}
