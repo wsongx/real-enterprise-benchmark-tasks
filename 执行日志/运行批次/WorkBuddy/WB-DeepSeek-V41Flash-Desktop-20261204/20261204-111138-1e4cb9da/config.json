@@ -1,0 +1,55 @@
+{
+  "format": "benchmark-run-1",
+  "created_at": "2026-12-04T03:11:38.379961+00:00",
+  "run_id": "20261204-111138-1e4cb9da",
+  "agent_name": "WorkBuddy",
+  "config_id": "WB-DeepSeek-V41Flash-Desktop-20261204",
+  "conditions": {
+    "host": "WorkBuddy",
+    "host_kind": "workbuddy-desktop",
+    "host_version": "5.11.0.1755",
+    "host_product": "WorkBuddyPro",
+    "requested_model_id": null,
+    "effective_model_id": "deepseek-v4.1-flash",
+    "thinking_strength": null,
+    "tools_and_permissions": "内置工具集: Read/Write/Edit/Glob/Grep/Bash/PowerShell/WebFetch/WebSearch/Agent/Skill/TaskCreate/TaskGet/TaskUpdate/TaskList/present_files/show_widget/automation_update 等; MCP: connector-proxy(feishu/lexiang/genie-baas/space-library)、sheetagent、weixinpay; 权限为宿主默认（命令在沙箱内执行，未启用 bypassPermissions，未改动模型或工具权限）",
+    "skill_policy": "normal_discovery",
+    "permission_mode": "default",
+    "workspace": "C:/Users/Admin/WorkBuddyPro/2026-12-04-11-10-31"
+  },
+  "conditions_sha256": "dd3d9ae2170c1e88a31013faf30cb83dd168f8debff98da7b33120064565c298",
+  "configuration_evidence": {
+    "conditions": {
+      "host": "WorkBuddy",
+      "host_kind": "workbuddy-desktop",
+      "host_version": "5.11.0.1755",
+      "host_product": "WorkBuddyPro",
+      "requested_model_id": null,
+      "effective_model_id": "deepseek-v4.1-flash",
+      "thinking_strength": null,
+      "tools_and_permissions": "内置工具集: Read/Write/Edit/Glob/Grep/Bash/PowerShell/WebFetch/WebSearch/Agent/Skill/TaskCreate/TaskGet/TaskUpdate/TaskList/present_files/show_widget/automation_update 等; MCP: connector-proxy(feishu/lexiang/genie-baas/space-library)、sheetagent、weixinpay; 权限为宿主默认（命令在沙箱内执行，未启用 bypassPermissions，未改动模型或工具权限）",
+      "skill_policy": "normal_discovery",
+      "permission_mode": "default",
+      "workspace": "C:/Users/Admin/WorkBuddyPro/2026-12-04-11-10-31"
+    },
+    "unknown_reasons": {
+      "requested_model_id": "用户未显式指定模型，仅要求保持当前设置；实际生效模型由宿主环境变量 CODEBUDDY_CURRENT_MODEL_ID 读取",
+      "thinking_strength": "宿主未暴露思考档位字段，界面设置无原生记录可核；原生 usage 中 reasoning_tokens=0 不足以推定档位"
+    },
+    "evidence_refs": [
+      "env:CODEBUDDY_CURRENT_MODEL_ID=deepseek-v4.1-flash",
+      "env:WORKBUDDY_APP_VERSION=5.11.0.1755",
+      "env:CODEBUDDY_HOST=workbuddy-desktop",
+      "env:CODEBUDDY_SESSION_ID=339f98ce-f2ae-49a5-aef2-0b20b8847c23",
+      "env:CODEBUDDY_CONVERSATION_REQUEST_ID=01a23f084025792c9a2614136478c506",
+      "native:providerData.requestModelId=deepseek-v4.1-flash;requestModelName=Deepseek-V4.1-Flash",
+      "native:session-file=C:/Users/Admin/.workbuddypro/projects/c-Users-Admin-WorkBuddyPro-2026-12-04-11-10-31/339f98ce-f2ae-49a5-aef2-0b20b8847c23.jsonl"
+    ]
+  },
+  "task_pack": "D:\\project\\benchmark\\tasks\\real-enterprise-001-041-multihop-v0.1",
+  "catalog_ref": {
+    "path": "D:\\project\\benchmark\\tasks\\real-enterprise-001-041-multihop-v0.1\\catalog.jsonl",
+    "sha256": "db7d89712f7a5eb4716cf8279e0adffc1b885d00a320dc8a20d5bca75512703e"
+  },
+  "evaluation_root": "D:\\project\\benchmark测试\\评测\\WorkBuddy\\WB-DeepSeek-V41Flash-Desktop-20261204\\20261204-111138-1e4cb9da"
+}

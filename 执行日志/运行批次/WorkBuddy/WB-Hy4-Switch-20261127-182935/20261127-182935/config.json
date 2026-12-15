@@ -1,0 +1,90 @@
+{
+  "format": "benchmark-config-snapshot/1",
+  "snapshot_role": "run_root_config",
+  "created_at": "2026-11-27T18:31:20+08:00",
+  "run_id": "20261127-182935",
+  "config_id": "WB-Hy4-Switch-20261127-182935",
+  "agent_name": "WorkBuddy",
+  "config_id_basis": "依据本会话实测的实际模型配置新建；未沿用 WB-DeepSeek-V41Flash/20261127-103141 或任何旧目录名称推断当前模型；配置标签不冒充宿主实际模型ID",
+  "round_declaration": "切换模型后的新一轮测试，仅执行 ZK-029，用户明确授权重新测试；旧运行根及全部旧产物、日志保留不删除/不移动/不覆盖",
+  "planned_task_ids": ["ZK-029"],
+  "planned_scope_note": "本轮计划任务ID按用户本次明确指定的单题范围记录；执行说明中的八题范围属于另一轮次编排，本会话不自动连跑或重跑其他题",
+  "host": {
+    "product_name": "WorkBuddyPro",
+    "app_version": "5.11.0.1755",
+    "app_version_source": "env WORKBUDDY_APP_VERSION",
+    "product_name_source": "env WORKBUDDY_APP_NAME / WORKBUDDY_PRODUCT_NAME",
+    "locale": "zh-CN",
+    "user_data_dir": "C:/Users/Admin/.workbuddypro/app",
+    "startup_time_raw": 175248
+  },
+  "model": {
+    "effective_model_id": "hy4",
+    "effective_model_id_source": "env CODEBUDDY_CURRENT_MODEL_ID=hy4；原生记录 providerData.model 与 requestModelId 均为 hy4（75 次一致）",
+    "request_model_id": "hy4",
+    "request_model_name": "Hy4",
+    "request_model_name_source": "原生记录 providerData.requestModelName",
+    "ui_selected_model_label": null,
+    "ui_selected_model_label_missing_reason": "界面所选型号的显示名称未由宿主暴露；仅取得模型ID hy4 与请求名 Hy4，不沿用旧目录名推断界面型号",
+    "thinking_setting": null,
+    "thinking_setting_missing_reason": "思考强度/档位未由宿主暴露：环境变量集合、~/.workbuddypro/settings.json（顶层仅 sandbox/autoLaunchDesired/claw/officeFileAssociationsRepairMarker/enabledPlugins/skillOverrides）、app 配置目录 *.json 及原生 session-meta 均未出现档位字段；CODEBUDDY_REASONING_ONLY_END_TURN=1 为回合行为开关，原生 type=reasoning / providerData.reasoning 仅表明存在推理输出，二者都不能反推界面思考档位；按运行协议记为未知，不猜测",
+    "config_label_note": "WB-Hy4-Switch 为本轮操作用配置标签，宿主实际模型ID以 effective_model_id=hy4 为准"
+  },
+  "session": {
+    "session_id": "49fc3e83-0d8e-4d6e-8daf-33f3f2cb9f97",
+    "session_id_source": "env CODEBUDDY_SESSION_ID 与 CLAUDE_SESSION_ID 一致；原生 session-meta 的 sessionId 复核一致",
+    "native_session_file": "C:/Users/Admin/.workbuddypro/projects/c-Users-Admin-WorkBuddyPro-2026-11-27-18-15-05/49fc3e83-0d8e-4d6e-8daf-33f3f2cb9f97.jsonl",
+    "native_session_file_verification": "按 session-id 精确选定 .workbuddypro/projects 下同名文件；文件首行 sessionId 与绑定 ID 一致；未采用“最新文件”策略，本机同时存在 .workbuddy 与 .workbuddypro 两套目录",
+    "conversation_request_id": "01a21c8212667df481b8697809a02447",
+    "conversation_request_id_source": "env CODEBUDDY_CONVERSATION_REQUEST_ID / CODEBUDDY_ROOT_REQUEST_ID"
+  },
+  "tools_and_permissions": {
+    "observed_tool_names": ["Read", "ViewImage", "Write", "Edit", "Glob", "Grep", "Bash", "PowerShell", "WebFetch", "WebSearch", "Skill", "Agent", "TaskCreate/TaskUpdate/TaskList", "AskUserQuestion", "present_files", "show_widget", "automation_update", "A2A*", "ToolSearch/DeferExecuteTool"],
+    "tool_names_source": "宿主注入的本会话可用工具清单",
+    "permission_grants": null,
+    "permission_grants_missing_reason": "宿主未暴露逐工具的授权/沙箱边界明细，未估算",
+    "connectors": {"feishu": "connected（宿主会话状态注入；本会话未调用）"},
+    "host_budget_enforced": null,
+    "host_budget_enforced_missing_reason": "宿主是否强制执行预算上限未暴露，如实登记为未知"
+  },
+  "skill_visibility": {
+    "visible_directories": [
+      "C:/Users/Admin/.workbuddypro/skills",
+      "workbuddy-builtin（宿主内置技能目录）",
+      "C:/Users/Admin/.workbuddypro/plugins/cache/codebuddy-plugins-official/find-skills",
+      "C:/Users/Admin/.workbuddypro/plugins/cache/workbuddy-connector-plugins-official/feishu"
+    ],
+    "visible_directories_source": "宿主会话注入的 <available_skills> 分组清单（当时会话可见目录），非事后磁盘扫描冒充",
+    "skill_count_visible": null,
+    "skill_count_missing_reason": "清单数量未逐项核验，不在配置阶段估算；SKILL_CATALOG 事件按宿主注入清单记录",
+    "package_hashes": null,
+    "package_hashes_missing_reason": "未读取技能包文件求哈希，宿主未暴露包哈希",
+    "enable_scope_and_parse_errors": null,
+    "enable_scope_missing_reason": "除 settings.json.skillOverrides 存在外，宿主未暴露逐技能启用范围与解析错误明细，不猜测"
+  },
+  "budget": {
+    "per_task_minutes": 30,
+    "per_task_tool_calls": 100,
+    "budget_source": "WorkBuddy新增八题执行说明.md 第54行（沿用每题30分钟/100次工具调用，含读取、Skill、工具、重试与日志）",
+    "host_enforced": null,
+    "host_enforced_missing_reason": "宿主是否强制到限未暴露，如实登记"
+  },
+  "isolation": {
+    "mount_level_isolation": null,
+    "isolation_note": "无挂载级隔离证明；本题 input/output/logs 与其他题目录分开不等于强隔离，目录分离仅为本轮操作约定",
+    "business_access_scope": "本题 input 目录；运行配置与采集说明为操作所需资料"
+  },
+  "run_log": {
+    "path": "D:/project/benchmark测试/执行/WorkBuddy/WB-Hy4-Switch-20261127-182935/20261127-182935/run.log",
+    "format": "run-log-3",
+    "single_log": true,
+    "writer": "tools/benchmark_runlog.py append 或监控器加锁写入，不使用无锁 Add-Content"
+  },
+  "evaluation": {
+    "self_review": false,
+    "checkpoint_status": "not_defined",
+    "checkpoint_scores": [],
+    "note": "执行阶段得分为待评审；本会话不自评、不读取评分资料；独立 Judge 在产物冻结后另开上下文评审，结果与错误分析后续由调度者汇入同一 run.log"
+  },
+  "root_snapshot_immutable": true
+}

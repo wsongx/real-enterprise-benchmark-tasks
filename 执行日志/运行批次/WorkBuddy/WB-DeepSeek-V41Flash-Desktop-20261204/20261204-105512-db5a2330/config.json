@@ -1,0 +1,57 @@
+{
+  "format": "benchmark-run-1",
+  "created_at": "2026-12-04T02:55:12.909549+00:00",
+  "run_id": "20261204-105512-db5a2330",
+  "agent_name": "WorkBuddy",
+  "config_id": "WB-DeepSeek-V41Flash-Desktop-20261204",
+  "conditions": {
+    "host": "WorkBuddy",
+    "host_kind": "workbuddy-desktop",
+    "host_version": "5.11.3.0",
+    "requested_model_id": "Deepseek-V4.1-Flash",
+    "effective_model_id": "deepseek-v4.1-flash",
+    "thinking_strength": null,
+    "tools_and_permissions": "内置工具集: Read/Write/Edit/Glob/Grep/Bash/PowerShell/WebFetch/WebSearch/Agent/Skill/Task*/show_widget/present_files/automation_update 等; MCP: connector-proxy(飞书/乐享/资料库/灵感社区), genie-baas, space-library, lexiang, sheetagent, weixinpay; 沙箱默认开启(CODEBUDDY_SAFE_DELETE_SANDBOX=1), 具体权限模式未由宿主暴露",
+    "skill_policy": "normal_discovery",
+    "skill_policy_note": "用户级自定义指令要求每轮加载 Zkhw企业规范(zkhw-enterprise-data)，其余按常规发现",
+    "session_id": "cc1dcc92-f099-48bd-9d84-002fc04d4b39",
+    "request_id": "01a23ef8adfd7d208ea65448ea122bb2",
+    "native_session_file": "C:\\Users\\Admin\\.workbuddypro\\projects\\c-Users-Admin-WorkBuddyPro-2026-12-04-10-53-34\\cc1dcc92-f099-48bd-9d84-002fc04d4b39.jsonl"
+  },
+  "conditions_sha256": "0a2eb1c88fceacc6804c50346f0c5495114f9613b8f23d3065a6f934cba4a9c9",
+  "configuration_evidence": {
+    "conditions": {
+      "host": "WorkBuddy",
+      "host_kind": "workbuddy-desktop",
+      "host_version": "5.11.3.0",
+      "requested_model_id": "Deepseek-V4.1-Flash",
+      "effective_model_id": "deepseek-v4.1-flash",
+      "thinking_strength": null,
+      "tools_and_permissions": "内置工具集: Read/Write/Edit/Glob/Grep/Bash/PowerShell/WebFetch/WebSearch/Agent/Skill/Task*/show_widget/present_files/automation_update 等; MCP: connector-proxy(飞书/乐享/资料库/灵感社区), genie-baas, space-library, lexiang, sheetagent, weixinpay; 沙箱默认开启(CODEBUDDY_SAFE_DELETE_SANDBOX=1), 具体权限模式未由宿主暴露",
+      "skill_policy": "normal_discovery",
+      "skill_policy_note": "用户级自定义指令要求每轮加载 Zkhw企业规范(zkhw-enterprise-data)，其余按常规发现",
+      "session_id": "cc1dcc92-f099-48bd-9d84-002fc04d4b39",
+      "request_id": "01a23ef8adfd7d208ea65448ea122bb2",
+      "native_session_file": "C:\\Users\\Admin\\.workbuddypro\\projects\\c-Users-Admin-WorkBuddyPro-2026-12-04-10-53-34\\cc1dcc92-f099-48bd-9d84-002fc04d4b39.jsonl"
+    },
+    "unknown_reasons": {
+      "thinking_strength": "宿主界面与原生 JSONL 均未暴露思考强度档位；reasoning 内容存在但档位名未记录",
+      "tools_and_permissions": "权限模式(自动批准/询问)未由宿主暴露，仅能记录实际可见工具与 MCP 清单",
+      "requested_model_id": "以原生 requestModelName=Deepseek-V4.1-Flash 为据，未见独立模型选择器快照",
+      "host_version": "取自运行中 WorkBuddy.exe 文件版本 5.11.3.0；last-launch.json 可能仍记录旧值"
+    },
+    "evidence_refs": [
+      "运行中进程 D:\\user_workbuddy\\WorkBuddy.exe VersionInfo: ProductVersion=5.11.3.0",
+      "环境变量 CODEBUDDY_SESSION_ID=cc1dcc92-f099-48bd-9d84-002fc04d4b39",
+      "原生 JSONL _meta.baggage codebuddy.conversation_request_id=01a23ef8adfd7d208ea65448ea122bb2",
+      "原生 JSONL providerData.model=deepseek-v4.1-flash, requestModelName=Deepseek-V4.1-Flash",
+      "原生会话文件 C:\\Users\\Admin\\.workbuddypro\\projects\\c-Users-Admin-WorkBuddyPro-2026-12-04-10-53-34\\cc1dcc92-f099-48bd-9d84-002fc04d4b39.jsonl"
+    ]
+  },
+  "task_pack": "D:\\project\\benchmark\\tasks\\real-enterprise-001-041-branch-combinations-v0.1",
+  "catalog_ref": {
+    "path": "D:\\project\\benchmark\\tasks\\real-enterprise-001-041-branch-combinations-v0.1\\catalog.jsonl",
+    "sha256": "3a63ba03c29a8532bc957922e96dff9e2da957a0a964c24994e233276c946593"
+  },
+  "evaluation_root": "D:\\project\\benchmark测试\\评测\\WorkBuddy\\WB-DeepSeek-V41Flash-Desktop-20261204\\20261204-105512-db5a2330"
+}

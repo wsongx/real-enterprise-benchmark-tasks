@@ -1,0 +1,51 @@
+{
+  "format": "benchmark-run-1",
+  "created_at": "2026-12-04T03:11:41.146999+00:00",
+  "run_id": "20261204-111141-6fe82589",
+  "agent_name": "WorkBuddy",
+  "config_id": "WB-DeepSeek-V41Flash-Desktop-20261204",
+  "conditions": {
+    "host": "WorkBuddy 桌面宿主",
+    "host_version": "5.11.0.1755",
+    "provider_route": "WorkBuddy 企业网关 cdzkhw.copilot.qq.com（会话原生记录未暴露路由字段，按宿主环境变量 CODEBUDDY_INTERNET_ENVIRONMENT=cloudhosted 与 MCP 上游地址记录）",
+    "requested_model_id": null,
+    "effective_model_id": "deepseek-v4.1-flash",
+    "thinking_strength": null,
+    "tools_and_permissions": "内置工具（Read/Write/Edit/Glob/Grep/Bash/PowerShell 等）＋内置 MCP（connector-proxy、genie-baas、space-library、lexiang、sheetagent、weixinpay 等），本地文件系统可读写 D:\\project 与 C:\\Users\\Admin，命令执行默认沙箱、可申请提权；具体权限模式未在宿主界面显式展示",
+    "skill_policy": "normal_discovery",
+    "budget": "每题30分钟/100次工具调用（采集与技能开销计入）",
+    "session_isolation": "本会话仅执行 ZK-092（无挂载级隔离，目录分离不构成强隔离证明）"
+  },
+  "conditions_sha256": "a4475756a5985dc8665678710a33c061546b5c036e1db630cb475fad391d090c",
+  "configuration_evidence": {
+    "conditions": {
+      "host": "WorkBuddy 桌面宿主",
+      "host_version": "5.11.0.1755",
+      "provider_route": "WorkBuddy 企业网关 cdzkhw.copilot.qq.com（会话原生记录未暴露路由字段，按宿主环境变量 CODEBUDDY_INTERNET_ENVIRONMENT=cloudhosted 与 MCP 上游地址记录）",
+      "requested_model_id": null,
+      "effective_model_id": "deepseek-v4.1-flash",
+      "thinking_strength": null,
+      "tools_and_permissions": "内置工具（Read/Write/Edit/Glob/Grep/Bash/PowerShell 等）＋内置 MCP（connector-proxy、genie-baas、space-library、lexiang、sheetagent、weixinpay 等），本地文件系统可读写 D:\\project 与 C:\\Users\\Admin，命令执行默认沙箱、可申请提权；具体权限模式未在宿主界面显式展示",
+      "skill_policy": "normal_discovery",
+      "budget": "每题30分钟/100次工具调用（采集与技能开销计入）",
+      "session_isolation": "本会话仅执行 ZK-092（无挂载级隔离，目录分离不构成强隔离证明）"
+    },
+    "unknown_reasons": {
+      "requested_model_id": "宿主界面选择项未在原生记录或环境变量中暴露，仅有生效模型ID",
+      "thinking_strength": "宿主未暴露思考档位字段，界面设置无法从原生JSONL核实"
+    },
+    "evidence_refs": [
+      "环境变量 WORKBUDDY_APP_VERSION=5.11.0.1755",
+      "环境变量 CODEBUDDY_SESSION_ID=95fbfa28-7a82-41bb-a6b2-7bb654f78d01",
+      "原生会话JSONL 95fbfa28-7a82-41bb-a6b2-7bb654f78d01.jsonl 中 providerData.model=deepseek-v4.1-flash",
+      "原生记录 providerData.conversationRequestId=01a23f0825a37cf5b15368a364dab46e（本会话唯一请求）",
+      "环境变量 CODEBUDDY_MCP_CONFIG 列出的已挂载MCP服务与内置工具白名单"
+    ]
+  },
+  "task_pack": "D:\\project\\benchmark\\tasks\\real-enterprise-001-041-multihop-v0.1",
+  "catalog_ref": {
+    "path": "D:\\project\\benchmark\\tasks\\real-enterprise-001-041-multihop-v0.1\\catalog.jsonl",
+    "sha256": "db7d89712f7a5eb4716cf8279e0adffc1b885d00a320dc8a20d5bca75512703e"
+  },
+  "evaluation_root": "D:\\project\\benchmark测试\\评测\\WorkBuddy\\WB-DeepSeek-V41Flash-Desktop-20261204\\20261204-111141-6fe82589"
+}

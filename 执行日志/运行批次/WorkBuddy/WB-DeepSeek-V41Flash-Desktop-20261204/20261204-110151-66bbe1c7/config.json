@@ -1,0 +1,47 @@
+{
+  "format": "benchmark-run-1",
+  "created_at": "2026-12-04T03:01:51.138786+00:00",
+  "run_id": "20261204-110151-66bbe1c7",
+  "agent_name": "WorkBuddy",
+  "config_id": "WB-DeepSeek-V41Flash-Desktop-20261204",
+  "conditions": {
+    "host_version": "WorkBuddy 5.11.0.1755 (WORKBUDDY_APP_VERSION; 桌面宿主，CLI agent=cli)",
+    "requested_model_id": "deepseek-v4.1-flash",
+    "effective_model_id": "deepseek-v4.1-flash",
+    "thinking_strength": null,
+    "tools_and_permissions": "WorkBuddy 桌面 CLI agent：文件读写、Bash/PowerShell、WebSearch/WebFetch、Skill 工具、MCP 连接器（feishu、lexiang、space-library、sheetagent 等）；沙箱默认开启（CODEBUDDY_SAFE_DELETE_SANDBOX=1），命令需按策略审批；本会话未授予额外提权，未关闭沙箱",
+    "skill_policy": "normal_discovery",
+    "provider_route": "WorkBuddy 内置路由 cdzkhw.copilot.qq.com",
+    "session_id": "f9cf0b87-a31f-4db8-a9b5-69e7c53f7fea",
+    "request_id": "01a23eff3e9c7b7aae235cc43d811c4c",
+    "budget": "每题30分钟/100次工具调用（沿用采集说明，宿主未强制）"
+  },
+  "conditions_sha256": "1e03d8fc6ff234a6f9a5abb1775868e047fb08149847220371d95c7c7e80f101",
+  "configuration_evidence": {
+    "conditions": {
+      "host_version": "WorkBuddy 5.11.0.1755 (WORKBUDDY_APP_VERSION; 桌面宿主，CLI agent=cli)",
+      "requested_model_id": "deepseek-v4.1-flash",
+      "effective_model_id": "deepseek-v4.1-flash",
+      "thinking_strength": null,
+      "tools_and_permissions": "WorkBuddy 桌面 CLI agent：文件读写、Bash/PowerShell、WebSearch/WebFetch、Skill 工具、MCP 连接器（feishu、lexiang、space-library、sheetagent 等）；沙箱默认开启（CODEBUDDY_SAFE_DELETE_SANDBOX=1），命令需按策略审批；本会话未授予额外提权，未关闭沙箱",
+      "skill_policy": "normal_discovery",
+      "provider_route": "WorkBuddy 内置路由 cdzkhw.copilot.qq.com",
+      "session_id": "f9cf0b87-a31f-4db8-a9b5-69e7c53f7fea",
+      "request_id": "01a23eff3e9c7b7aae235cc43d811c4c",
+      "budget": "每题30分钟/100次工具调用（沿用采集说明，宿主未强制）"
+    },
+    "unknown_reasons": {
+      "thinking_strength": "宿主界面与原生 JSONL 均未暴露思考档字段，界面未显示可选档位，无法核实"
+    },
+    "evidence_refs": [
+      "env: WORKBUDDY_APP_VERSION=5.11.0.1755, CODEBUDDY_SESSION_ID=f9cf0b87-a31f-4db8-a9b5-69e7c53f7fea",
+      "native jsonl: C:/Users/Admin/.workbuddypro/projects/c-Users-Admin-WorkBuddyPro-2026-12-04-11-00-41/f9cf0b87-a31f-4db8-a9b5-69e7c53f7fea.jsonl providerData.model=deepseek-v4.1-flash, requestModelName=Deepseek-V4.1-Flash, conversationRequestId=01a23eff3e9c7b7aae235cc43d811c4c"
+    ]
+  },
+  "task_pack": "D:\\project\\benchmark\\tasks\\real-enterprise-001-041-combination-coverage-v0.1",
+  "catalog_ref": {
+    "path": "D:\\project\\benchmark\\tasks\\real-enterprise-001-041-combination-coverage-v0.1\\catalog.jsonl",
+    "sha256": "64c01d86d9d64470dcd4b5b16c4efb9a7453fcce282b6031577e735b18e2a682"
+  },
+  "evaluation_root": "D:\\project\\benchmark测试\\评测\\WorkBuddy\\WB-DeepSeek-V41Flash-Desktop-20261204\\20261204-110151-66bbe1c7"
+}

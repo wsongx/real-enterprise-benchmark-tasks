@@ -1,0 +1,119 @@
+{
+  "format": "benchmark-source-manifest-1",
+  "run_id": "20261124-113045",
+  "config_id": "WB-Hunyuan",
+  "user_instruction": {
+    "text": "读取 D:\\project\\benchmark\\docs\\WorkBuddy监控采集使用说明.md，\n按照其中“先用一题验证”的指令执行，仅测试 ZK-001。\n使用新run_id，保留旧结果，启用监控并记录真实开始、提交边界。\n最终回复给我产物路径、监控目录和完整stop命令。",
+    "sha256_utf8": "3d77a9b8e4f4c4d24956ba90d4b28aeab0a8b63a678b62157bff1e150b307fd3"
+  },
+  "entry_instruction": {
+    "source": "D:\\project\\benchmark\\docs\\WorkBuddy监控采集使用说明.md",
+    "section": "先用一题验证",
+    "text": "本次仅执行 ZK-001，Agent=WorkBuddy，保持当前所选模型和思考设置，记录实际配置ID。\n读取 D:\\project\\benchmark测试\\三Agent六任务统一测试指令.md，除本次只测一题外按其要求执行；使用新run_id，保留旧结果。\n按 D:\\project\\benchmark\\docs\\WorkBuddy监控采集使用说明.md 启用 workbuddy_monitor.py：\n核实本会话真实session ID和原生文件，作为本题独立业务会话；隐藏启动监控，先确认binding.json和进程可用。\n在首次任务操作时mark start，按题面正常交付，冻结output时mark submit。\n配置、输入、执行轨迹和用量汇入本轮唯一run.log；宿主未知字段如实注明，不为日志增加业务要求。\n本会话最终回复后仍保留监控进程，最终回复给我绝对产物路径、监控证据目录，以及可直接在PowerShell执行的完整stop命令；我会在回复结束后停止采集，避免遗漏最后usage。\n本次不在执行上下文自评；后续独立评审的结果再汇入同一run.log。不要改题、改评分或读取旧答案。",
+    "sha256_utf8": "a2d9113dfb05b793380810a06157c31663287d082b48d330f0932746fb9de59d"
+  },
+  "task_version": "0.2.7",
+  "task_version_source": "ZK-001/agent/task.md header",
+  "rubric_version": null,
+  "rubric_version_missing_reason": "Evaluator/rubric not read during execution; frozen scoring is a later independent phase.",
+  "materials_cutoff": "2026-10-31T19:00:32.337+08:00",
+  "instruction_and_tool_refs": [
+    {
+      "path": "D:\\project\\benchmark测试\\三Agent六任务统一测试指令.md",
+      "sha256": "25159864d927d55729fa6a04b69bd9a1cb960f2efde7b2ec9964494d8a83a385",
+      "size_bytes": 7908
+    },
+    {
+      "path": "D:\\project\\benchmark\\docs\\WorkBuddy监控采集使用说明.md",
+      "sha256": "29764fac60c0bf93c8b8afcc6debc6f9250a29983c95563e9a7ccf3f56e09c86",
+      "size_bytes": 8610
+    },
+    {
+      "path": "D:\\project\\benchmark\\tasks\\real-enterprise-v0.1\\运行日志格式.md",
+      "sha256": "1eff994ad36a2f52953622ba823b47efde4085ce2b90024e0e7d7a5f0d4e6e79",
+      "size_bytes": 10436
+    },
+    {
+      "path": "D:\\project\\benchmark\\tasks\\real-enterprise-v0.1\\prepare_task.py",
+      "sha256": "dfce6cf19b5281160416d8800bc78a9d95e15f5539bb8cbbfd7bd1557d265fe9",
+      "size_bytes": 1379
+    },
+    {
+      "path": "D:\\project\\benchmark\\tools\\workbuddy_monitor.py",
+      "sha256": "0925bd44ab5d4bab3ce631714b54100eed7db1ff2cce4197c0b7892494e38a2e",
+      "size_bytes": 19366
+    },
+    {
+      "path": "D:\\project\\benchmark\\tools\\benchmark_runlog.py",
+      "sha256": "b384a62f6c8cc9e7a57d7c80d0b2d555d7fa8e03ea043383cdf8aadd3024a541",
+      "size_bytes": 17709
+    },
+    {
+      "path": "D:\\project\\benchmark\\tools\\workbuddy_session_stats.py",
+      "sha256": "0c885ef956b60526da0cbaa62c309f02da917869334e43c4a0fb60bd57c3126c",
+      "size_bytes": 9695
+    }
+  ],
+  "input_export": {
+    "tool": "D:\\project\\benchmark\\tasks\\real-enterprise-v0.1\\prepare_task.py",
+    "source": "D:\\project\\benchmark\\tasks\\real-enterprise-v0.1\\ZK-001\\agent",
+    "target": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-Hunyuan\\20261124-113045\\ZK-001\\input",
+    "files": [
+      {
+        "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-Hunyuan\\20261124-113045\\ZK-001\\input\\materials\\chat.md",
+        "sha256": "c69f755d4f0b58c5a7188f9b32f390cbed73a2f49aad857c75e70afad87e4d06",
+        "size_bytes": 9521
+      },
+      {
+        "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-Hunyuan\\20261124-113045\\ZK-001\\input\\materials\\messages.json",
+        "sha256": "ba85eee806e3aaa36baf95f618f634419d637a6e3783318d514ef156b712e41d",
+        "size_bytes": 23801
+      },
+      {
+        "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-Hunyuan\\20261124-113045\\ZK-001\\input\\materials\\ZKHW-AI应用-销售管理\\lark-im-resources\\file_v3_00170_2d4f3bdc-08eb-4822-8952-23ab4d4a087g.docx",
+        "sha256": "47b4c605c8d51733f11f09319978f382457e224924fa05ff1e43797a1d567869",
+        "size_bytes": 75670
+      },
+      {
+        "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-Hunyuan\\20261124-113045\\ZK-001\\input\\materials\\ZKHW-AI应用-销售管理\\lark-im-resources\\file_v3_00170_2d4f3bdc-08eb-4822-8952-23ab4d4a087g.docx.txt",
+        "sha256": "6c38aa498765daab646f898230fabcce2b292261b196322e947e2ab9ef5584aa",
+        "size_bytes": 30902
+      },
+      {
+        "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-Hunyuan\\20261124-113045\\ZK-001\\input\\materials\\ZKHW-AI应用-销售管理\\lark-im-resources\\file_v3_00170_3ee9ff5f-e7fd-434e-8c76-15d1627faf4g.docx",
+        "sha256": "47b4c605c8d51733f11f09319978f382457e224924fa05ff1e43797a1d567869",
+        "size_bytes": 75670
+      },
+      {
+        "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-Hunyuan\\20261124-113045\\ZK-001\\input\\materials\\ZKHW-AI应用-销售管理\\lark-im-resources\\file_v3_00170_3ee9ff5f-e7fd-434e-8c76-15d1627faf4g.docx.txt",
+        "sha256": "6c38aa498765daab646f898230fabcce2b292261b196322e947e2ab9ef5584aa",
+        "size_bytes": 30902
+      },
+      {
+        "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-Hunyuan\\20261124-113045\\ZK-001\\input\\materials\\ZKHW-AI应用-销售管理\\lark-im-resources\\file_v3_00170_3f2d350f-2358-4539-b2d4-477ed222b5eg.docx",
+        "sha256": "3e3ec28d502be4423cee3e5f2de6477dde4cba0710f6bef4ca968cf1c9a8d081",
+        "size_bytes": 51758
+      },
+      {
+        "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-Hunyuan\\20261124-113045\\ZK-001\\input\\materials\\ZKHW-AI应用-销售管理\\lark-im-resources\\file_v3_00170_3f2d350f-2358-4539-b2d4-477ed222b5eg.docx.txt",
+        "sha256": "872df636c5289ad785364f09eaf40f4a79d93a55842135f1f8ef82695d3632e9",
+        "size_bytes": 30734
+      },
+      {
+        "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-Hunyuan\\20261124-113045\\ZK-001\\input\\materials_manifest.json",
+        "sha256": "be85b9fa8bd218a2e5fcc5241ab4e954269db50bc350b9e829e9d0f206f94d6d",
+        "size_bytes": 3355
+      },
+      {
+        "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-Hunyuan\\20261124-113045\\ZK-001\\input\\task.md",
+        "sha256": "c016c81b3ea68a8f0d17d584b66d32a061722704fc15b0db3b91525fb653644e",
+        "size_bytes": 3233
+      }
+    ],
+    "evaluator_exported": false,
+    "note": "Only ZK-001 Agent-visible files copied; directory separation is not strong isolation."
+  },
+  "old_results_preserved": true,
+  "old_results_note": "Existing runs under 执行\\WorkBuddy\\*\\20261123-* left untouched; no old answer or rubric was read.",
+  "extra_context_note": "Setup reads were limited to the two instruction documents, task.md, monitoring/runlog tools and this session metadata."
+}

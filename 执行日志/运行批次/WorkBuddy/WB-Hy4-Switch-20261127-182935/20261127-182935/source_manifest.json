@@ -1,0 +1,29 @@
+{
+  "format": "benchmark-input-source-snapshot/1",
+  "snapshot_role": "input_source_snapshot",
+  "run_id": "20261127-182935",
+  "config_id": "WB-Hy4-Switch-20261127-182935",
+  "agent_name": "WorkBuddy",
+  "task_id": "ZK-029",
+  "task_collection": "D:/project/benchmark/tasks/real-enterprise-v0.3",
+  "task_collection_version": "0.3.0-dev.2",
+  "single_task_version": null,
+  "single_task_version_missing_reason": "按本题实际输入记录，不将集合版本强写成全部单题版本；单题版本需在首次读取本题 task.md 后由 INPUT_SNAPSHOT 记录（读取边界在 mark start 之后）",
+  "export_tool": "D:/project/benchmark/tasks/real-enterprise-v0.3/prepare_task.py",
+  "export_tool_sha256": "1cd6fbad94f5ab75fb9fa2c55e09f32be99e00c129f88b18fc1c285161ca4699",
+  "export_command": "python -B -X utf8 D:/project/benchmark/tasks/real-enterprise-v0.3/prepare_task.py ZK-029 --out \"D:/project/benchmark测试/执行/WorkBuddy/WB-Hy4-Switch-20261127-182935/20261127-182935/ZK-029/input\"",
+  "export_output_dir": "D:/project/benchmark测试/执行/WorkBuddy/WB-Hy4-Switch-20261127-182935/20261127-182935/ZK-029/input",
+  "exported_file_count": 12,
+  "export_note": "只运行导出；未阅读构建台账、参考依据、其他任务正文或 evaluator；仅核对导出文件名与字节数，未读取内容",
+  "source_read_for_operation_only": [
+    "D:/project/benchmark/docs/WorkBuddy新增八题执行说明.md",
+    "D:/project/benchmark/docs/WorkBuddy监控采集使用说明.md",
+    "D:/project/benchmark/tasks/real-enterprise-v0.1/运行日志格式.md",
+    "D:/project/benchmark/tools/benchmark_runlog.py",
+    "D:/project/benchmark/tools/workbuddy_monitor.py",
+    "D:/project/benchmark/tools/workbuddy_session_stats.py",
+    "D:/project/benchmark/tasks/real-enterprise-v0.3/prepare_task.py"
+  ],
+  "root_snapshot_immutable": true,
+  "note": "根快照不覆盖；本题输入清单与哈希由 ZK-029/input_manifest.json 单独保存并以 INPUT_SNAPSHOT 关联"
+}

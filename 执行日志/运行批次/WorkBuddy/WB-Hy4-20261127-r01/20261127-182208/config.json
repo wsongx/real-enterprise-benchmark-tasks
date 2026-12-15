@@ -1,0 +1,77 @@
+{
+  "format": "benchmark-config-1",
+  "config_id": "WB-Hy4-20261127-r01",
+  "config_id_basis": "依据本会话实际核实的宿主请求模型 ID hy4 新建配置标签；标签只是配置标识，不是宿主实际模型 ID",
+  "config_label_is_not_model_id": true,
+  "run_id": "20261127-182208",
+  "agent_name": "WorkBuddy",
+  "agent_product": "WorkBuddyPro",
+  "created_at": "2026-11-27T18:22:08+08:00",
+  "round_reason": "用户明确声明切换模型后的新一轮测试，仅执行 ZK-024 且明确授权重新测试；新配置、新 run_id、新运行根",
+  "new_config_and_new_run": true,
+  "prior_run_not_reused": "D:/project/benchmark测试/执行/WorkBuddy/WB-DeepSeek-V41Flash/20261127-103141",
+  "prior_run_action": "保留全部旧产物和日志，未删除、未移动、未覆盖、未读取旧产物内容",
+  "model": {
+    "selected_in_ui": {
+      "value": null,
+      "missing_reason": "宿主未向执行 Agent 暴露界面所选型号标签；未沿用旧目录名称或旧 config 推断，故记为未知"
+    },
+    "current_model_id_env": "hy4",
+    "current_model_id_env_source": "CODEBUDDY_CURRENT_MODEL_ID",
+    "host_reported_model": "hy4",
+    "request_model_id": "hy4",
+    "request_model_name": "Hy4",
+    "model_evidence": {
+      "native_session_file": "C:/Users/Admin/.workbuddypro/projects/c-Users-Admin-WorkBuddyPro-2026-11-27-18-18-15/83231da3-765f-44b9-b7cc-055cf74a0b76.jsonl",
+      "fields": ["providerData.model", "providerData.requestModelId", "providerData.requestModelName"],
+      "observation": "配置创建时原生记录 42 行中，37 行带上述字段且取值一致；sessionId 唯一、conversationRequestId 唯一",
+      "evidence_type": "host_export_of_this_session"
+    }
+  },
+  "thinking": {
+    "setting_level": {
+      "value": null,
+      "missing_reason": "环境变量、本会话原生记录与工具输出均未暴露思考档位/强度设置字段。CODEBUDDY_REASONING_ONLY_END_TURN=1、providerData.reasoning 暴露文本及 reasoning_tokens>0 只能说明产生了推理内容与 token，不能反推档位，故记为未知，不以旧轮设置或目录名填充"
+    },
+    "observed_reasoning_tokens_present": true,
+    "observed_reasoning_text_exposed": true,
+    "note": "推理现象不等于思考档位设置；本会话未改动任何模型或思考设置"
+  },
+  "host": {
+    "app_version": "5.11.0.1755",
+    "app_version_source": "WORKBUDDY_APP_VERSION / WORKBUDDY_CLIENT_USER_AGENT",
+    "host_kind": "workbuddy-desktop",
+    "host_kind_source": "CODEBUDDY_HOST",
+    "session_id": "83231da3-765f-44b9-b7cc-055cf74a0b76",
+    "session_id_source": "CODEBUDDY_SESSION_ID 与原生文件顶层 sessionId 双向核对一致",
+    "conversation_request_id": "01a21c835a9e7399a1d58464ef247f6c",
+    "native_session_file": "C:/Users/Admin/.workbuddypro/projects/c-Users-Admin-WorkBuddyPro-2026-11-27-18-18-15/83231da3-765f-44b9-b7cc-055cf74a0b76.jsonl",
+    "native_session_selection": "按 session ID 精确定位，未选择最新文件，未混用 .workbuddy 或 .workbuddypro 下其他会话",
+    "dedicated_session_observation": "原生记录仅 1 个 conversationRequestId、1 条 startsNewUserRequest=true 的用户消息"
+  },
+  "tools_and_permissions": {
+    "value": null,
+    "missing_reason": "宿主未暴露可验证的完整工具与权限清单；CODEBUDDY_MCP_CONFIG 仅列出部分内置工具白名单与连接器配置，不足以证明完整权限边界，因此不枚举为已核实清单"
+  },
+  "skill_visibility": {
+    "observed_from": "本会话系统提示注入的 available_skills 清单（当时可见，非事后磁盘清单）",
+    "user_level_dir": "C:/Users/Admin/.workbuddypro/skills",
+    "project_level_dir": "C:/Users/Admin/WorkBuddyPro/2026-11-27-18-18-15/.workbuddypro/skills",
+    "builtin_dir_env": "D:/workbuddy/workbuddypro/resources/app.asar.unpacked/resources/plugins/workbuddy-builtin/skills",
+    "note": "目录可见不等于 Skill 被选择或正文注入请求"
+  },
+  "budget": {
+    "per_task_minutes": 30,
+    "per_task_tool_calls": 100,
+    "source": "D:/project/benchmark/docs/WorkBuddy新增八题执行说明.md 第54行",
+    "host_enforced": null,
+    "host_enforced_missing_reason": "宿主是否强制预算未暴露，如实登记为未知"
+  },
+  "planned_task_ids": ["ZK-024"],
+  "plan_scope_basis": "执行说明文档原为八题计划，但用户本次明确仅执行 ZK-024 且用户本次指定的 ID 优先；本轮按单题范围登记，不由已提交任务反推计划数量",
+  "checkpoint_status": "not_defined",
+  "checkpoint_scores": [],
+  "evaluation": "执行阶段得分待独立评审；本会话不自评、不读取评分资料、不读取旧答案或其他题产物",
+  "context_isolation_verified": false,
+  "context_isolation_note": "目录分开不等于挂载级强隔离；未取得挂载级隔离证明"
+}

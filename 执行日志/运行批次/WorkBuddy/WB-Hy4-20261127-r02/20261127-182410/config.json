@@ -1,0 +1,96 @@
+{
+  "format": "benchmark-config-snapshot-1",
+  "config_id": "WB-Hy4-20261127-r02",
+  "run_id": "20261127-182410",
+  "agent_name": "WorkBuddy",
+  "task_id": "ZK-011",
+  "created_at": "2026-11-27T10:24:10.815716+00:00",
+  "round_declaration": "切换模型后经用户明确授权的新一轮重新测试；仅执行 ZK-011；不沿用、不覆盖、不追加任何旧运行根",
+  "planned_task_ids": [
+    "ZK-011"
+  ],
+  "model": {
+    "observed_model_id": {
+      "value": "hy4",
+      "evidence": [
+        "env CODEBUDDY_CURRENT_MODEL_ID=hy4",
+        "native providerData.model=hy4 (36 rows)",
+        "native providerData.requestModelId=hy4 (36 rows)"
+      ],
+      "source": "C:/Users/Admin/.workbuddypro/projects/c-Users-Admin-WorkBuddyPro-2026-11-27-18-17-49/987055c5-85b9-4b0a-b4f2-beea14ff3a79.jsonl"
+    },
+    "observed_request_model_name": {
+      "value": "Hy4",
+      "evidence": [
+        "native providerData.requestModelName=Hy4"
+      ]
+    },
+    "ui_selected_model": {
+      "value": null,
+      "missing_reason": "宿主未向本会话暴露界面选定型号/显示名；原生记录只给出 hy4，不能把配置标签冒充界面选择"
+    },
+    "thinking_setting": {
+      "value": null,
+      "missing_reason": "环境变量与原生记录均无思考档位/强度字段；产品配置只有各模型默认 effort，不能证明本会话实际选定值。原生存在 reasoning 消息与 reasoning_tokens，只说明产生推理输出，不能反推档位"
+    },
+    "session_layer_declaration": {
+      "value": "claude-opus-6",
+      "note": "系统层声明与该 ID 驱动本会话，与原生报告的 hy4 不一致；映射关系未暴露，不据此改写实际观测模型 ID，也不猜测二者关系",
+      "used_as_actual_model": false
+    },
+    "identity_instruction": {
+      "value": "Tencent Hunyuan Hy",
+      "note": "宿主注入的身份应答约定，不作为宿主报告的实测模型 ID 证据"
+    },
+    "config_label": {
+      "value": "WB-Hy4-20261127-r02",
+      "note": "配置标签，不冒充宿主实际模型 ID；其中 Hy4 取自实测 CODEBUDDY_CURRENT_MODEL_ID/原生 model，不是沿用任何旧目录名推断；r02 表示用户授权的本轮重新测试，与 WB-NewCfg-20261127-r01 无数据关联"
+    },
+    "not_inferred_from_old_directory": true,
+    "excluded_old_root": "D:/project/benchmark测试/执行/WorkBuddy/WB-DeepSeek-V41Flash/20261127-103141"
+  },
+  "host": {
+    "product_name": "WorkBuddyPro",
+    "version": "5.11.0.1755",
+    "version_evidence": [
+      "WORKBUDDY_APP_VERSION=5.11.0.1755",
+      "CODEBUDDY_CUSTOM_HEADERS X-Client-Version: 5.11.0.1755"
+    ],
+    "platform": "win32",
+    "host_env": "workbuddy-desktop",
+    "session_id": "987055c5-85b9-4b0a-b4f2-beea14ff3a79",
+    "conversation_request_id": "01a21c82fb5b75238c2214077d33dcee",
+    "native_session_file": "C:/Users/Admin/.workbuddypro/projects/c-Users-Admin-WorkBuddyPro-2026-11-27-18-17-49/987055c5-85b9-4b0a-b4f2-beea14ff3a79.jsonl",
+    "cwd": "C:/Users/Admin/WorkBuddyPro/2026-11-27-18-17-49"
+  },
+  "tools_and_permissions": {
+    "visible_tool_categories": [
+      "file read/write/edit",
+      "shell_command",
+      "Glob/Grep",
+      "WebFetch/WebSearch",
+      "Skill",
+      "Task management",
+      "present_files",
+      "widget",
+      "MCP deferred tools"
+    ],
+    "permission_mode": null,
+    "permission_mode_missing_reason": "宿主未向会话暴露当前权限模式标识",
+    "network": "available",
+    "mcp_connectors": [
+      "feishu connected"
+    ]
+  },
+  "budget": {
+    "per_task_minutes": 30,
+    "per_task_tool_calls": 100,
+    "host_enforced": null,
+    "host_enforced_missing_reason": "未观测到宿主强制预算计数器或到限中断"
+  },
+  "isolation": {
+    "mount_level_isolation_verified": false,
+    "note": "业务访问范围约定为本题 input；无挂载级隔离，目录分开不等于强隔离"
+  },
+  "snapshot_role": "root_config_snapshot; 不覆盖"
+}

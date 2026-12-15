@@ -1,0 +1,86 @@
+{
+  "format": "benchmark-source-manifest-1",
+  "run_id": "20261127-182507",
+  "config_id": "WB-Hy4-ModelSwitch-20261127-r01",
+  "snapshot_type": "root_setup_snapshot_not_overwritten",
+  "created_at": "2026-11-27T18:26:23.926063+08:00",
+  "inputs": {
+    "task_collection": "D:/project/benchmark/tasks/real-enterprise-v0.3",
+    "export_command_declared": "python -B -X utf8 D:/project/benchmark/tasks/real-enterprise-v0.3/prepare_task.py ZK-012 --out <运行根>/ZK-012/input",
+    "export_only": true,
+    "forbidden_sources_not_read": [
+      "构建台账",
+      "参考依据",
+      "其他任务正文",
+      "evaluator/rubric",
+      "旧答案",
+      "旧评分"
+    ]
+  },
+  "operational_docs_and_tools": {
+    "execution_instructions": {
+      "path": "D:\\project\\benchmark\\docs\\WorkBuddy新增八题执行说明.md",
+      "sha256": "2859a23beb44fab84f09a94f4ee10c4a29aa9285a5d2805a0d80c682b927c1a4",
+      "bytes": 8165,
+      "exists": true
+    },
+    "monitor_instructions": {
+      "path": "D:\\project\\benchmark\\docs\\WorkBuddy监控采集使用说明.md",
+      "sha256": "e2a02a2b808293092f11cda73660e00d34ff712d108be34dd54125f3b42829ac",
+      "bytes": 12355,
+      "exists": true
+    },
+    "runlog_format": {
+      "path": "D:\\project\\benchmark\\tasks\\real-enterprise-v0.1\\运行日志格式.md",
+      "sha256": "7e3fe00078630599e453671061ef0b8affcd5e231bd0895258d3ae3c3cb6596e",
+      "bytes": 13718,
+      "exists": true
+    },
+    "export_tool": {
+      "path": "D:\\project\\benchmark\\tasks\\real-enterprise-v0.3\\prepare_task.py",
+      "sha256": "1cd6fbad94f5ab75fb9fa2c55e09f32be99e00c129f88b18fc1c285161ca4699",
+      "bytes": 1386,
+      "exists": true
+    },
+    "monitor_tool": {
+      "path": "D:\\project\\benchmark\\tools\\workbuddy_monitor.py",
+      "sha256": "1a5dba6c80ad7a2771029e94637299b5291650e92ca6d29bd7fc1efde2023d26",
+      "bytes": 19371,
+      "exists": true
+    },
+    "runlog_tool": {
+      "path": "D:\\project\\benchmark\\tools\\benchmark_runlog.py",
+      "sha256": "033b9d371f9b0882e373fa2ec74a4d5c38dfc5926bb6c1a24bec41ec3a9382a7",
+      "bytes": 18974,
+      "exists": true
+    },
+    "session_stats_tool": {
+      "path": "D:\\project\\benchmark\\tools\\workbuddy_session_stats.py",
+      "sha256": "0c885ef956b60526da0cbaa62c309f02da917869334e43c4a0fb60bd57c3126c",
+      "bytes": 9695,
+      "exists": true
+    },
+    "host_settings": {
+      "path": "C:\\Users\\Admin\\.workbuddypro\\settings.json",
+      "sha256": "37f5ed11f1c0a66586776404728bb9c3c9e66d35bfc332d7d751644f61089200",
+      "bytes": 37629,
+      "exists": true
+    },
+    "skill_list_cache": {
+      "path": "C:\\Users\\Admin\\.workbuddypro\\.skill-list-cache.json",
+      "sha256": "5d0e9d35dffed2a5a8c6457f605daf679230756b683fce8915c33e2e6e854a70",
+      "bytes": 30594,
+      "exists": true
+    },
+    "native_session": {
+      "path": "C:\\Users\\Admin\\.workbuddypro\\projects\\c-Users-Admin-WorkBuddyPro-2026-11-27-18-17-59\\ac707e2e-2fe0-4665-99df-215474c8b2bb.jsonl",
+      "sha256": "2c1d4bb8e6809a231e2ebee72ee4736c30e9f85acb92c4a197017558d22eecc8",
+      "bytes": 592284,
+      "exists": true
+    }
+  },
+  "config_ref": {
+    "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-Hy4-ModelSwitch-20261127-r01\\20261127-182507\\config.json"
+  },
+  "note": "路径与哈希为运行前/运行中配置证据，不代表业务材料清单；本题材料清单另见 ZK-012/input_manifest.json"
+}
