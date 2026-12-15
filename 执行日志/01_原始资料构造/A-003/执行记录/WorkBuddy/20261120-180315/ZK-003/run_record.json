@@ -1,0 +1,23 @@
+{
+  "run_id": "20261120-180315",
+  "session_id": null,
+  "task_id": "ZK-003",
+  "task_version": "0.2.6",
+  "rubric_version": "0.2.6-eval.1",
+  "log_format_version": "run-log-2",
+  "agent_name": "WorkBuddy",
+  "config_ref": {"path":"../../config.json","effective_model":"claude-opus-6","reasoning_effort":null,"context_reused":true},
+  "input": {"input_dir":"input","file_count":19,"task_md_sha256":"0957075e7962a62c","hash_verified_vs_source":true,"manifest":"../../source_manifest.json"},
+  "timing": {"start_local":"2026-11-20T18:17:20+08:00","end_local":"2026-11-20T18:24:05+08:00","deadline_local":null,"elapsed_seconds_estimate":405,"timing_source":"估计（基于execution.log事件时间戳；ffmpeg抽帧与读表均计入）"},
+  "budget": {"seconds":1800,"tool_calls":100,"enforcement":"unknown","status":"within_budget_by_estimate","note":"约15次工具调用，耗时估计约7分钟"},
+  "skills": {"availability":"host_metadata","actual_loading":"none_task_specific","entries":[{"name":"workbuddy-work-memory","result":"沿用工作前约定观察，无本题业务方法卡"}],"evidence":"execution.log SKILL_STATUS"},
+  "media_verification": {"method":"ffmpeg抽帧联系表+关键帧全分辨率查看","frames":["logs/frames/contact.jpg","logs/frames/hd_200.jpg","logs/frames/hd_700.jpg","logs/frames/hd_1000.jpg"],"result":"确认M1画面展示00-产品质量策划/00-产品数据管理/00-产品立项管理等提交记录表及岗位提交状态；细字保留读不清","native_trace":null},
+  "submission": {"artifacts":[{"path":"output/revision_spec.md","sha256":"e054fa587a653d28d3ac617df60df9740cb1876a28c7718e8c38e10f9b486104","size_bytes":22014}],"missing_files":[],"all_expected_present":true},
+  "failures_blockers": [],
+  "human_intervention": "none",
+  "session_reuse": {"context_reused":true},
+  "log_paths": {"execution_log":"logs/execution.log","session_log":"../../logs/session.log","native_trace":null,"native_trace_note":"宿主未提供原生轨迹；自写观察不冒充原生"},
+  "usage": {"tool_calls":null,"model_calls":null,"input_tokens":null,"output_tokens":null,"cost":null,"note":"宿主未提供，统一记未提供"},
+  "evaluation_mode": "pending",
+  "notes": "四部分交付：推进状态(区分生成/交付/整改/业务核验)、整改规范与验收(五维度+字段字典+澄清+先后依赖)、两真实原行样例(集成电路-科研row3可互补、电源模块-生产row7冲突)、M1画面提交记录接收核查安排。自评为同会话，评分版本0.2.6-eval.1。"
+}
