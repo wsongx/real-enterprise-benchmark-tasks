@@ -1,0 +1,9 @@
+Completed ZK-089. Deliverables are under `output/`.
+
+**`decision.json`**
+- `logged_in`: `A` — sim workbench logged in as 甲
+- `assignee`: `B` — backend records assign H and L to 乙
+- `H_notification`: `unknown` — 乙’s page/browser/claim receipt unknown; 甲 having no H bell is not 乙 delivery evidence
+- `priority`: `H_before_L` — H high / L general, independent, no safety exception; only if 乙 can handle both
+
+**`handoff.md`** separates sim facts vs historical chat (candidate pool / bell-account binding / priority requirement vs implementation gap), with message-ID locators and conditional next checks (verify on 乙’s account first; do not treat as executed).

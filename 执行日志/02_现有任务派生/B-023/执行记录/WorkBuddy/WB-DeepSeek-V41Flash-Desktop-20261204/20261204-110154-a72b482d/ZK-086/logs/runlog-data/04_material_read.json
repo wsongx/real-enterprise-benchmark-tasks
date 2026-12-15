@@ -1,0 +1,60 @@
+{
+  "reads": [
+    {
+      "material": "input/task.md",
+      "locator": "全文",
+      "purpose": "确认交付契约与 decision.json 字段"
+    },
+    {
+      "material": "input/materials/模拟记录.md",
+      "locator": "第 3 行（唯一正文段）",
+      "finding": "T-02 采用 R03 裂片路线；S-0050 通知单已产生；S-0050-WAREHOUSE 未完成且无 ERP 截图；S-0050-OFFLINE 未开始；S-0027-WAREHOUSE 属不同节点"
+    },
+    {
+      "material": "input/materials/ZK-002-messages.json",
+      "locator": "message_id om_x100b62304da7cca4cfb936293869082",
+      "finding": "S-0027/S-0050/S-0073 后新增线上库管员办出库、登记台账；输入移库/领料通知单；输出库房台账+ERP 出库单截图；岗位库管员（线上）；周期 1 天"
+    },
+    {
+      "material": "input/materials/ZK-002-messages.json",
+      "locator": "om_x100b6230456e94b8dd14fb1dba66198 / om_x100b6230540b6ca4b012d6bc11178dd",
+      "finding": "线上步骤无审批流，提交直接到下一步"
+    },
+    {
+      "material": "input/materials/ZK-002-messages.json",
+      "locator": "om_x100b6237ddd200acdde78100823fde9",
+      "finding": "早期同需求表述：S-0027-S-0028 中间新增线上库管员办出库、登记台账"
+    },
+    {
+      "material": "input/materials/ZK-020-messages.json",
+      "locator": "om_x100b61724a8b78a4c0ab0984df71615 / om_x100b61b2b88da0a8c1de7942e172bb2",
+      "finding": "工作簿来源与清单性质：按阶段节点列修改范围，已按流程图调整并上线；条目数不代表规则套数"
+    },
+    {
+      "material": "input/materials/生产回归清单.xlsx",
+      "locator": "回归测试节点列表 r119-r122",
+      "finding": "R03 执行顺序 109-112：S-0050 → S-0050-WAREHOUSE → S-0050-OFFLINE → S-0051 及各自直接前置"
+    },
+    {
+      "material": "input/materials/生产回归清单.xlsx",
+      "locator": "回归测试节点列表 r78-r80",
+      "finding": "S-0027-WAREHOUSE 属中测修调阶段，场景列 R02,R03，前置 S-0027，为不同节点"
+    },
+    {
+      "material": "input/materials/生产回归清单.xlsx",
+      "locator": "回归测试节点列表 r159",
+      "finding": "S-0073-WAREHOUSE 属封装阶段，场景列 R04,R05,R11-R14"
+    },
+    {
+      "material": "input/materials/生产回归清单.xlsx",
+      "locator": "前置节点 r218-r219",
+      "finding": "S-0050 → S-0050-WAREHOUSE → S-0050-OFFLINE 的执行前置链"
+    },
+    {
+      "material": "input/materials/生产回归清单.xlsx",
+      "locator": "直接改动 A3",
+      "finding": "核查基线 dev_1030 / ba37a775 / 2026-10-30；仅列清单，尚未修改 YAML（不得写成已部署）"
+    }
+  ],
+  "tool_path_note": "xlsx 通过 Python 标准库 zipfile + ElementTree 只读解析（openpyxl/pandas 未安装；MCP sheetagent 因盘符路径校验失败），解析脚本 logs/dump_xlsx.py，中间文本 logs/xlsx_dump.txt"
+}

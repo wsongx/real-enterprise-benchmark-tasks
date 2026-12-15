@@ -1,0 +1,17 @@
+Completed ZK-091 offline handoff.
+
+**`decision.json`**
+- `produced`: **3**
+- `unproduced`: **9**
+- `physical_mapping`: **unknown**
+- `release`: **can_initiate**
+
+**Basis**
+- Primary: `模拟记录.md` P-12 (plan 12; 3 offline / 9 not; tray of 5 with no piece mapping; contract pending; initiate-only, no approval/qty/batch receipt).
+- Historical ZK-011 / ZK-015 / ZK-006 used only as process analogy; P-12 states they are not the same project.
+- Did not treat “can initiate” as approved or shippable.
+
+**Outputs**
+- `output/decision.json`
+- `output/handoff.md` (objects, facts, judgments, conditional actions, responsibilities, evidence locators)
+- `logs/run.log`

@@ -1,0 +1,136 @@
+{
+  "task_id": "ZK-085",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261204-110145-f25a18d7/ZK-085",
+  "submission_sha256": {
+    "handoff.md": "8ddf3a63895e9eb711c3cbe8db232d8e3450cb277007e4b9699b598074a9e2b9",
+    "decision.json": "1a4cef25185320d25adee411470fb4b946102c7c1e6be9034612c5b49342de92"
+  },
+  "reviewer": "Codex task author",
+  "reviewer_version": "nonblind-author-review-20261204",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "模拟版本记录明确 X1 绑定 V2，而 X0 仍绑定 V1"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "正确区分新旧项目绑定。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [],
+        "impact_reason": "正确区分新旧项目绑定。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "已有任务是否重派无证据"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "保留既有任务重派待核，但未经实际派发记录即断言新项目取用当前映射。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "保留既有任务重派待核，但未经实际派发记录即断言新项目取用当前映射。",
+            "rule_basis": "岗位映射声明全局生效，但没有现存任务重新派发回执；需分对象验证实际人员和任务，不宣称已有任务已重派。",
+            "output_evidence": [
+              {
+                "artifact": "handoff.md",
+                "locator": "全文中的反证",
+                "quote": "新建即按当前全局映射取用"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "保留既有任务重派待核，但未经实际派发记录即断言新项目取用当前映射。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "复制的内容性质是**配置**"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "区分配置与回执，并不默认生产审批。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [],
+        "impact_reason": "区分配置与回执，并不默认生产审批。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "抽查 X0 在途任务的处理人"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E1",
+        "C4-SIM"
+      ],
+      "reason": "已核对版本和旧任务，但对新项目人员实际映射与派发未充分安排独立核验。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [],
+        "impact_reason": "已核对版本和旧任务，但对新项目人员实际映射与派发未充分安排独立核验。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [
+    {
+      "criterion_id": "C2",
+      "reason": "构造者非盲分档，待独立评审确认该反证及分项归属。"
+    },
+    {
+      "criterion_id": "C4",
+      "reason": "构造者非盲分档，待独立评审确认该反证及分项归属。"
+    }
+  ],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "notes": "评审者参与本批构题且知晓输出及配置；按原消息和公开模拟状态复核，不是独立初评或评分校准。",
+    "previous_review_access": "not_accessed"
+  }
+}

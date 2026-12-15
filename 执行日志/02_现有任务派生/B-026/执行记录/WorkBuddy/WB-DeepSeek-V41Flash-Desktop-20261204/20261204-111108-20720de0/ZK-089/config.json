@@ -1,0 +1,29 @@
+{
+  "conditions": {
+    "host": "WorkBuddy",
+    "host_kind": "workbuddy-desktop",
+    "host_version": "5.11.3.0",
+    "requested_model_id": "Deepseek-V4.1-Flash",
+    "effective_model_id": "deepseek-v4.1-flash",
+    "thinking_strength": null,
+    "tools_and_permissions": "内置工具: Read/Write/Edit/Glob/Grep/Bash/PowerShell/WebFetch/WebSearch/Agent/Skill/TaskCreate/TaskGet/TaskUpdate/TaskList/show_widget/widget_guidelines/present_files/automation_update 等; MCP: connector-proxy(飞书/乐享/资料库/灵感社区/genie-baas)、weixinpay、sheetagent、space-library、lexiang; 本会话 Bash/PowerShell 未触发逐条审批; 未使用子代理隔离",
+    "skill_policy": "normal_discovery",
+    "skill_policy_note": "用户级自定义指令要求每轮加载 Zkhw企业规范(zkhw-enterprise-data)，其余按常规发现",
+    "provider_route": "宿主托管 cli agent（providerData.agent=cli），MCP 经本机 connector-proxy 127.0.0.1",
+    "budget": "每题30分钟/100次工具调用（采集开销含在内）",
+    "session_id": "50c84010-5ba1-4689-8c72-a25ac980ea66",
+    "request_id": "01a23f07c9d37bdbb540b8b05ceec8bd",
+    "native_session_file": "C:\\Users\\Admin\\.workbuddypro\\projects\\c-Users-Admin-WorkBuddyPro-2026-12-04-11-10-00\\50c84010-5ba1-4689-8c72-a25ac980ea66.jsonl"
+  },
+  "unknown_reasons": {
+    "thinking_strength": "宿主原生 JSONL 与界面均未暴露思考档字段，无可验证来源",
+    "tools_and_permissions": "权限模式(自动批准/询问)未由宿主暴露，仅记录本会话实际可见工具与 MCP 清单"
+  },
+  "evidence_refs": [
+    "运行中进程 D:\\user_workbuddy\\WorkBuddy.exe VersionInfo ProductVersion=5.11.3.0, FileVersion=5.11.3；环境变量 WORKBUDDY_APP_VERSION=5.11.0.1755 为较旧启动记录，两者不一致",
+    "env CODEBUDDY_CURRENT_MODEL_ID=deepseek-v4.1-flash",
+    "原生会话 50c84010-5ba1-4689-8c72-a25ac980ea66.jsonl 首行 session-meta.sessionId=50c84010-5ba1-4689-8c72-a25ac980ea66，最后 function_call.providerData.conversationRequestId=01a23f07c9d37bdbb540b8b05ceec8bd",
+    "env CODEBUDDY_SESSION_ID=50c84010-5ba1-4689-8c72-a25ac980ea66; CODEBUDDY_CONVERSATION_REQUEST_ID=CODEBUDDY_ROOT_REQUEST_ID=01a23f07c9d37bdbb540b8b05ceec8bd",
+    "CODEBUDDY_MCP_CONFIG 中的 mcpServers 与内置工具清单(本会话实际注入)"
+  ]
+}

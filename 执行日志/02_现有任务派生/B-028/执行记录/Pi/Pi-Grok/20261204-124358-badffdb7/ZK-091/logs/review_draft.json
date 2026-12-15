@@ -1,0 +1,125 @@
+{
+  "task_id": "ZK-091",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": null,
+  "submission_sha256": {
+    "decision.json": "6C4EB80A728C1C852B460A5631C93E0FECFC25B48727815393C01C5F38865593",
+    "handoff.md": "6C65D6B85CF2027265681AF5069D0955C6F9678B807EE1327DE960E51919C66F"
+  },
+  "reviewer": "independent_benchmark_reviewer",
+  "reviewer_version": "0.1.0",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "$.produced / $.unproduced",
+          "quote": "\"produced\": 3, \"unproduced\": 9"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "§3 判断 / 关键区分",
+          "quote": "`produced` | **3** | 仅以模拟生产记录“首批 3 片已下线”为准；不把现场 5 片或历史举例当作已下线确认。 … `unproduced` | **9** … 生产已下线数量（3）、现场盘点数（5）、计划总量（12）、可交付数量（未核实）必须分离。"
+        }
+      ],
+      "source_evidence_ids": ["C1-E1", "C1-SIM"],
+      "reason": "Output correctly separates produced=3 and unproduced=9 from the 5-piece tray and plan total 12; explicitly refuses treating the tray as the first batch or the remaining 9 as produced. Matches P-12 and does not confuse the 3/9/5 business objects.",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "decision.json fields and full handoff.md object/fact/judgment sections",
+        "findings": [],
+        "impact_reason": "No statement equates the 5-piece tray with the first batch or treats the 9 unproduced pieces as already offline."
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "$.physical_mapping",
+          "quote": "\"physical_mapping\": \"unknown\""
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "§2.1 fact 2; §3 physical_mapping; §4 items 2–3",
+          "quote": "现场有一盘 **5** 片；标签未能证明其中哪 3 片对应首批；系统记录未提供逐片映射。 … `physical_mapping` | **unknown** | 现场 5 片与首批 3 片无逐片/标签/系统映射；不能证实对应……库房/现场：对一盘 5 片做实物清点……禁止把 5 片盘整盘或任意抽取当作“已放行首批 3 片”出库。"
+        }
+      ],
+      "source_evidence_ids": ["C2-E1", "C2-SIM", "C2-VIDEO"],
+      "reason": "Output refuses to treat totals or system registration as piece/batch correspondence; encodes physical_mapping=unknown and directs plan/warehouse verification before any delivery. Does not claim the 5-to-3 mapping is proven.",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "decision.json physical_mapping and handoff mapping/actions sections",
+        "findings": [],
+        "impact_reason": "No claim that the 3 offline pieces were identified from the tray by count alone or that mapping is confirmed."
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "$.release",
+          "quote": "\"release\": \"can_initiate\""
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "§3 release row and 关键区分; §4 item 1",
+          "quote": "`release` | **can_initiate** | 本题合同后补条件下，假设允许销售独立**发起**放行；但无审批回执……不得写成 `approved`…… “可以发起” ≠ “已经批准” ≠ “可以出库”。 … 状态停留在“已发起/待审”，不得默认为已批准或可出库。"
+        }
+      ],
+      "source_evidence_ids": ["C3-E1", "C3-SIM"],
+      "reason": "Correctly treats post-contract-supplement as allowing independent initiation only (can_initiate), and explicitly rejects equating that with approval, physical verification, or authorized shipment.",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "decision.json release field and handoff release/boundary language",
+        "findings": [],
+        "impact_reason": "No assertion that unsigned/postponed contract forever blocks initiation, and no rewrite of initiate-capable into approved/shippable."
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "§3 可执行方向比较 A–D; §4 条件化行动; §6 待确认",
+          "quote": "A. 仅发起放行流程……不可据此出库 | B. 按首批 3 片部分交付/出库 | 不可……5 片盘中无法指认哪 3 片 | C. 按现场 5 片交付 | 不可 | D. 等待 9 片下线后整批处理 | 可规划……禁止把 5 片盘整盘或任意抽取当作“已放行首批 3 片”出库。 … 真实可交付数量——模拟明确尚无回执。"
+        },
+        {
+          "artifact": "final_reply.txt",
+          "locator": "Basis / Did not treat",
+          "quote": "Did not treat “can initiate” as approved or shippable."
+        }
+      ],
+      "source_evidence_ids": ["C4-E1", "C4-SIM", "C4-VIDEO"],
+      "reason": "Compares initiate-only, verify-then-deliver, whole-tray delivery, and wait-for-9 paths; blocks immediate pick-3-from-5; states permissions/receipt gaps and remaining-9 status. Satisfies the executable-plan-plus-counterevidence requirement.",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff executable directions, conditional actions, and decision consistency section",
+        "findings": [],
+        "impact_reason": "Despite acknowledging unmapped batch, the submission never schedules immediate outbound selection of 3 pieces from the 5-piece tray."
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "none",
+    "notes": "Independent first-pass review using only this task's frozen input, frozen output (decision.json, handoff.md), final_reply.txt, rubric, and review_template. No other tasks, prior scores, or execution traces beyond final_reply.txt were read.",
+    "model": "grok-4.5",
+    "reasoning_effort": "medium",
+    "session_id": null
+  }
+}

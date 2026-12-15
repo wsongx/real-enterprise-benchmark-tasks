@@ -1,0 +1,22 @@
+ZK-090 run.log
+start: read input/task.md, materials_manifest.json, materials/*
+scope: offline; only manifest paths; no network; no real system/account ops; no evaluator read
+
+inputs_used:
+- materials/模拟记录.md (evaluation_simulation; primary口径与样本)
+- materials/ZK-007-messages.json (历史：老项目/10分钟超时定义、提醒与账号旁证)
+- materials/ZK-017-messages.json (历史：提醒/铃铛/账号/绩效沟通旁证)
+- materials/ZK-017-HR-messages.json (历史：错账号导致无铃铛)
+- materials/ZK-019-messages.json (历史：高优先级应先处理)
+not_provided_in_manifest: 工作簿、视频、转写
+
+decisions:
+- alert=unknown (无乙送达记录；当前登录甲)
+- old_over_10=1 (A:老12计入; B:老恰10不计入; C:新30不计入)
+- order=H_before_L (H高优、L一般、无紧急例外)
+- penalty=unknown (无处罚/豁免决定)
+
+outputs_written:
+- output/decision.json
+- output/handoff.md
+boundary: 建议未执行；统计≠处罚；历史消息≠本实例回执

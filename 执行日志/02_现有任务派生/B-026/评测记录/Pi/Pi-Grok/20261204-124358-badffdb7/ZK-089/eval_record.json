@@ -1,0 +1,49 @@
+{
+  "task_id": "ZK-089",
+  "status": "scored",
+  "elapsed_seconds": 46.725,
+  "returncode": 0,
+  "timed_out": false,
+  "metrics": {
+    "session_id": "rev-zk-089-20261204-124358-badffdb7",
+    "session_file": "D:\\project\\benchmark测试\\执行\\Pi\\Pi-Grok\\20261204-124358-badffdb7\\ZK-089\\logs\\native-evaluation\\sessions\\2026-12-04T04-49-19-152Z_rev-zk-089-20261204-124358-badffdb7.jsonl",
+    "scope": "all_session_entries",
+    "input_tokens_include_cache": true,
+    "input_tokens": 55405,
+    "uncached_input_tokens": 10221,
+    "output_tokens": 3767,
+    "cache_read_tokens": 45184,
+    "cache_write_tokens": 0,
+    "total_tokens": 59172,
+    "usage_records": 5,
+    "unknown_usage_records": 0,
+    "partial_usage_records": 0,
+    "usage_complete": true,
+    "question_timing": {
+      "boundary": "One submission until agent_settled; steering and queued follow-ups belong to the same question",
+      "duration_includes": [
+        "model_calls",
+        "tools",
+        "automatic_retries",
+        "compaction",
+        "blocking_ui_wait"
+      ],
+      "execution_duration_excludes": [
+        "blocking_ui_wait"
+      ],
+      "total_questions": 1,
+      "measured_questions": 1,
+      "unavailable_questions": 0,
+      "incomplete_questions": 0,
+      "running_questions": 0,
+      "measured_total_duration_ms": 45797,
+      "invalid_timing_entries": 0
+    }
+  },
+  "review_path": "D:\\project\\benchmark测试\\评测\\Pi\\Pi-Grok\\20261204-124358-badffdb7\\ZK-089\\review.json",
+  "score_path": "D:\\project\\benchmark测试\\评测\\Pi\\Pi-Grok\\20261204-124358-badffdb7\\ZK-089\\score_summary.json",
+  "session_id": "rev-zk-089-20261204-124358-badffdb7",
+  "partial_credit": 1.0,
+  "strict_completion": 1,
+  "semantic_completion": 1
+}

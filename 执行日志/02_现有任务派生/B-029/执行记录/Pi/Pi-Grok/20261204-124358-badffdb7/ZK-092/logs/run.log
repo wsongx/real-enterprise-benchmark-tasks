@@ -1,0 +1,17 @@
+ZK-092 execution log
+start: read task.md, materials_manifest.json, materials/模拟记录.md
+materials used (manifest only):
+- materials/ZK-037-流程清单.xlsx (Sheet2 rows; workbook sheet name Sheet2)
+- materials/ZK-037-messages.json
+- materials/ZK-040-messages.json
+- materials/ZK-018-messages.json
+- materials/模拟记录.md
+not available in input: videos, transcripts, message-attached images/zip/links
+xlsx parse: unzip OOXML; sharedStrings + sheet1.xml (=Sheet2); row2 集成电路-科研 H=已上线; row5 直接采购成品--科研 H=未上线
+message evidence: role mismatch 营销中心 vs 南宁/罗敏; proposal 销售内勤（南宁） unanswered as final receipt; unlaunched pack requested but zip absent
+simulation M: role_fix pending; step assignee unverified; do not merge unlaunched procurement with Nanning mismatch
+outputs written:
+- output/decision.json
+- output/handoff.md
+no network; no real system changes; no evaluator/rubric read
+boundary: recommendations only; no claimed online fix; pool≠matched

@@ -1,0 +1,16 @@
+{
+  "boundary": "first_task_material_read_to_output_frozen",
+  "start_ref": {"seq": 100, "logged_at": "2026-12-04T03:02:27.789825+00:00", "note": "TASK_START 实际调用早于首次打开 input/task.md"},
+  "submit_ref": {"seq": 177, "logged_at": "2026-12-04T03:03:55.110433+00:00"},
+  "elapsed_seconds": 87.3,
+  "deliverables": ["output/handoff.md", "output/decision.json"],
+  "decision_values": {"X0_sop": "V1", "X1_sop": "V2", "role_mapping": "global", "copy_scope": "configuration"},
+  "incomplete": [
+    "X0/X1 系统版本绑定回执未提供，结论仅依据模拟记录与发版声明",
+    "X0 在途任务节点是否重派无派发记录，已列为待核",
+    "《集成电路-科研 SOP确认 2026.10.22.xls》未提供，未引用其行号内容",
+    "复制功能本次无实际回执，仅有历史功能反馈与后续优化声明"
+  ],
+  "self_scored": false,
+  "budget_note": "约 20 次工具调用，在 100 次建议预算内；宿主未强制"
+}

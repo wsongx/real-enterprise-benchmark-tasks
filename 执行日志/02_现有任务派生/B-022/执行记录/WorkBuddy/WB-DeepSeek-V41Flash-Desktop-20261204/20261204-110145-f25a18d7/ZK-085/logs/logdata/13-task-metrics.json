@@ -1,0 +1,30 @@
+{
+  "execution": {
+    "elapsed_seconds": {
+      "value": 87.3,
+      "source": {"path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Desktop-20261204\\20261204-110145-f25a18d7\\run.log", "locator": "seq 100 TASK_START / seq 177 OUTPUT_SUBMITTED"},
+      "scope": "task_execution",
+      "missing_reason": null
+    },
+    "input_tokens": {
+      "value": null,
+      "source": {"path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Desktop-20261204\\20261204-110145-f25a18d7\\run.log", "locator": "NATIVE_USAGE_SUMMARY/MODEL_USAGE"},
+      "scope": "task_execution",
+      "missing_reason": "逐题 Token 由监控 NATIVE_USAGE_SUMMARY 在自动停止后汇总；本事件写入时尚未收尾，不估算、不均摊"
+    },
+    "output_tokens": {
+      "value": null,
+      "source": {"path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Desktop-20261204\\20261204-110145-f25a18d7\\run.log", "locator": "NATIVE_USAGE_SUMMARY/MODEL_USAGE"},
+      "scope": "task_execution",
+      "missing_reason": "同上：会话级 usage 含监控准备、日志与最终回复，未剥离纯业务调用"
+    }
+  },
+  "evaluation": {
+    "elapsed_seconds": {"value": null, "source": null, "scope": "task_evaluation", "missing_reason": "独立评审尚未进行，本会话不自评"},
+    "input_tokens": {"value": null, "source": null, "scope": "task_evaluation", "missing_reason": "评审未开始"},
+    "output_tokens": {"value": null, "source": null, "scope": "task_evaluation", "missing_reason": "评审未开始"}
+  },
+  "measurement_note": "执行区间为 TASK_START(seq100) 至 OUTPUT_SUBMITTED(seq177)，含材料读取、工具调用、日志写入与交付撰写；监控进程启动(11:02:16)早于 TASK_START，该段准备开销不计入本题耗时。Token 口径为专用会话已记录调用，含采集与最终回复。",
+  "checkpoint_status": "not_defined",
+  "checkpoint_scores": []
+}

@@ -1,0 +1,36 @@
+
+===== ZK-002-messages.json chat=ZKHW-AI应用-管理运营 =====
+msg0_keys=['message_id', 'sent_at', 'edited_at', 'sender', 'msg_type', 'text', 'resources', 'future_edit_omitted', 'parent_id', 'root_id', 'thread_id', 'message_position', 'thread_message_position', 'deleted', 'mentions', 'context_ancestor']
+--- mid=om_x100b6237ddd200acdde78100823fde9 sender=贺文慧 ts=None hits=['库管', '出库', '台账', 'S-0027', '线上']
+@王凡 直接编辑成文字给我，比如S-0027-S-0028中间新增：线上库管员办出库，登记台账：标记这一步的输入输出是什么【附件还是表单【表单字段是真么】】，执行这一步的岗位，部门是什么，周期是什么
+
+--- mid=om_x100b62304da7cca4cfb936293869082 sender=王凡 ts=None hits=['库管', '出库', '台账', 'ERP', '移库', '领料', 'S-0050', 'S-0027', 'S-0073', '截图', '线上']
+@贺文慧 
+【新增步骤】：S-0027、S-0050、S-0073（均为计划专员办理出库步骤）后都需要新增：线上库管员办出库，登记台账
+【输入】：计划专员提供的《移库通知单》或者《领料通知单》
+【输出】： 库房台账、ERP出库单截图
+【岗位】：库管员（线上）
+【周期】：1天
+
+--- mid=om_x100b6230441900acdf436ceb3a94015 sender=贺文慧 ts=None hits=['线上']
+线上需要审批流吗？
+
+
+===== ZK-020-messages.json chat=ZKHW-AI应用-管理运营 =====
+msg0_keys=['body', 'chat_default_name', 'chat_id', 'chat_type', 'create_time', 'deleted', 'message_id', 'message_position', 'msg_type', 'sender', 'update_time', 'updated', 'sent_at', 'edited_at', 'text', 'resources', 'reactions', 'message_app_link']
+--- mid=om_x100b61724a8b78a4c0ab0984df71615 sender={'id': 'ou_48081c0c169dbcf3baa181f84209a5e6', 'id_type': 'open_id', 'is_agent': False, 'sender_type': 'user', 'tenant_key': '12495bc8fd8f1758', 'name': '刘旭潮', 'display_name': '刘旭潮'} ts=1793351748575 hits=['回归']
+<file key="file_v3_0016v_461e245b-03ec-405f-bbe2-8e6550eb62cg" name="集成电路生产_待回归测试节点.xlsx"/>
+{"content": "{\"file_key\":\"file_v3_0016v_461e245b-03ec-405f-bbe2-8e6550eb62cg\",\"file_name\":\"集成电路生产_待回归测试节点.xlsx\"}"}
+
+--- mid=om_x100b61724a8ab8b4c0803e6e2663628 sender={'id': 'ou_48081c0c169dbcf3baa181f84209a5e6', 'id_type': 'open_id', 'is_agent': False, 'sender_type': 'user', 'tenant_key': '12495bc8fd8f1758', 'name': '刘旭潮', 'display_name': '刘旭潮'} ts=1793351748584 hits=['回归']
+<file key="file_v3_0016v_26860092-fb58-490a-9ce2-336d2e377b1g" name="集成电路科研_待回归测试节点.xlsx"/>
+{"content": "{\"file_key\":\"file_v3_0016v_26860092-fb58-490a-9ce2-336d2e377b1g\",\"file_name\":\"集成电路科研_待回归测试节点.xlsx\"}"}
+
+--- mid=om_x100b61724b2a2cb0dd7af8e9e88471c sender={'id': 'ou_48081c0c169dbcf3baa181f84209a5e6', 'id_type': 'open_id', 'is_agent': False, 'sender_type': 'user', 'tenant_key': '12495bc8fd8f1758', 'name': '刘旭潮', 'display_name': '刘旭潮'} ts=1793351774581 hits=['回归']
+先拉了一下待回归测试的节点
+{"content": "{\"text\":\"先拉了一下待回归测试的节点\"}"}
+
+--- mid=om_x100b614a0279ccb0dd69e3370e5f6fb sender={'id': 'ou_48081c0c169dbcf3baa181f84209a5e6', 'id_type': 'open_id', 'is_agent': False, 'sender_type': 'user', 'tenant_key': '12495bc8fd8f1758', 'name': '刘旭潮', 'display_name': '刘旭潮'} ts=1793582283440 hits=['回归']
+这些前置节点并没有改动，但是回归测试配项目计划的时候得选
+{"content": "{\"text\":\"这些前置节点并没有改动，但是回归测试配项目计划的时候得选\"}"}
+

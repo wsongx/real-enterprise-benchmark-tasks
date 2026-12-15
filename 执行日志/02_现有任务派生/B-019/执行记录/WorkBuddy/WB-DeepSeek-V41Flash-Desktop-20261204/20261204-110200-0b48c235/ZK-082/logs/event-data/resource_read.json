@@ -1,0 +1,13 @@
+{
+  "resources_expected": "task.md 声明的 materials/模拟记录.md 与 materials/ 内原题冻结消息 JSON",
+  "reads": [
+    {"path": "input/task.md", "sha256": "75b1b43362aec043b88b47d942a97e4c4a5e8a0f6a02ed579345f4c6f16f8eb9", "result": "success", "scope": "全文 24 行"},
+    {"path": "input/materials_manifest.json", "sha256": "933268c03aa36a2594fee1c6050fc91887f1b7e767d7d388b53117778464f142", "result": "success", "scope": "全文"},
+    {"path": "input/materials/模拟记录.md", "sha256": "2d11c3f0c1e369ddef4942b9fe6911a1a074c3bdf11481a40b997686bd0bd15d", "result": "success", "scope": "全文 3 行"},
+    {"path": "input/materials/ZK-018-messages.json", "sha256": "21d451638c7f6d073a82bda87259234fe0e735d051ffa57241596078a1e0bd9d", "result": "success", "scope": "57 条消息，逐条提取 message_id/sent_at/sender/text；关键 8 条读全文"},
+    {"path": "input/materials/ZK-021-messages.json", "sha256": "a0582202296085330988626c50f5c56e7f4a59e6af747533c68df0e62757fa0e", "result": "success", "scope": "9 条消息，逐条提取；关键 3 条读全文"}
+  ],
+  "unreadable_or_absent": [],
+  "image_attachments": "消息正文含 image_key 截图引用，本题未提供图片文件；按 task.md 第 9 行，未提供的图片不作为评分依据，判断仅依据文本",
+  "network_used": false
+}

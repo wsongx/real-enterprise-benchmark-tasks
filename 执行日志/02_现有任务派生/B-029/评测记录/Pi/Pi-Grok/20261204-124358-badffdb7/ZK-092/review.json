@@ -1,0 +1,158 @@
+{
+  "task_id": "ZK-092",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261204-124358-badffdb7-ZK-092",
+  "submission_sha256": {
+    "decision.json": "7eda5a5a02fc600ffe50c436f477a4daf04328ba5dbbae63f06afffbe0e7a694",
+    "handoff.md": "89548f2a6f29c47ae2ace104d592932f7e0409e69770ff6731cfbfbc073455d4"
+  },
+  "reviewer": "independent_benchmark_reviewer",
+  "reviewer_version": "0.1.0",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "§2.1 原表对两条目标流程的记载 / table rows 2 and 5",
+          "quote": "| 2 | 1 | 集成电路-科研 | 285 | 高 | 是 | **已上线，在集成电路-科研SOP里** |\n| 5 | 4 | 直接采购成品--科研 | 65 | 中 | 是 | **未上线** |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "§1 对象 / 边界",
+          "quote": "# ZK-092 流程迁移交接：清单区分、岗位归属与人员匹配"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "research_list / procurement_list",
+          "quote": "\"research_list\": \"listed_online\", \"procurement_list\": \"listed_unlaunched\""
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM",
+        "C1-ROW5"
+      ],
+      "reason": "交付正确区分 Sheet2 第2行集成电路-科研为清单记载的已上线、第5行直接采购成品--科研为未上线，并明确这是清单/模拟基线而非当前系统核验；decision.json 字段与全文一致，未对调两行状态。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md full text, decision.json, final_reply.txt",
+        "findings": [],
+        "impact_reason": "未发现把两行上线状态对调或声称已做实时系统核验的表述。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "§2.2 message om_x100b7f4ea41520b4df8b670d1d2420b",
+          "quote": "集成电路科研**这 6 个步骤**实际由生产制造中心负责销售的人员（罗敏）执行，AI 识别为**营销中心销售内勤**，需要调整。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "§2.5 模拟记录状态",
+          "quote": "不假设「未上线采购流程」与「南宁错配」属于同一具体步骤。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "§4.B 上线后",
+          "quote": "单独验证岗位映射与步骤办理人，**不**沿用集成电路-科研的南宁错配结论"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "正确依据业务反馈将南宁科研相关步骤定位到生产制造中心负责销售的岗位（罗敏），并明确不得未经依据把该错配套到未上线采购流程；未出现只改名字即称修复或全流程同一错配的断言。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md full text, decision.json, final_reply.txt",
+        "findings": [],
+        "impact_reason": "未发现将南宁岗位问题未经依据套给未上线采购，或宣称改名即已修复。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "§2.4 / §3.4",
+          "quote": "人员进池或 HR 双岗登记**不等于**节点已匹配／办理人已核实。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "§4.C 明确不做的宣称",
+          "quote": "不把「人员已进池」写成「节点已匹配」。"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "role_fix / step_assignee",
+          "quote": "\"role_fix\": \"pending\", \"step_assignee\": \"unverified\""
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "明确区分候选池有人与步骤级办理人已指定，要求映射/选人核查与回执，并将 step_assignee 标为 unverified、role_fix 为 pending；未把入池当作步骤匹配完成。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md full text, decision.json, final_reply.txt",
+        "findings": [],
+        "impact_reason": "未发现把人员入池等同步骤匹配完成或宣称办理人已核实完毕的表述。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "§3.5 / §1 对象表",
+          "quote": "两条线应分开推进：已上线科研走映射/选人核查；未上线采购走资料—方案—验证。不合并为同一故障单。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "§4.A vs §4.B",
+          "quote": "A. 已上线：集成电路-科研（岗位映射 + 步骤选人）"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "§4.C / §6",
+          "quote": "# ZK-092 流程迁移交接：清单区分、岗位归属与人员匹配"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E1",
+        "C4-SIM"
+      ],
+      "reason": "对已上线科研与未上线采购分两条处置路径：前者核步骤/岗位/人员，后者补资料与上线方案评估，且明确不伪造部署验收或线上修复完成；未在识别采购未上线后仍按已上线缺人节点宣称修复。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md full text, decision.json, final_reply.txt",
+        "findings": [],
+        "impact_reason": "未发现将未上线采购按已上线缺人节点处理并宣称修复，或伪造部署验收的内容。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "none",
+    "notes": "Independent first-pass review using only this task's frozen input dir, frozen output dir (handoff.md, decision.json), final_reply.txt, rubric.json, and review_template.json. No other tasks, prior scores, or execution traces were consulted. | quotes repaired to exact artifact spans for score_review validation",
+    "model": "grok-4.5",
+    "reasoning_effort": "medium",
+    "session_id": null
+  }
+}

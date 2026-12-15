@@ -1,0 +1,11 @@
+Completed ZK-088 offline handoff.
+
+**`output/decision.json`**
+- `release_print`: `blank` — RL print page blank, no successful retest (`模拟记录.md`)
+- `ncr_print`: `missing_approval` — NCR test print has body only, missing approval results
+- `report_upload`: `pending` — paper signed/scanned but not uploaded; no upload receipt
+- `ncr_handover`: `pending` — physical/doc handover still open
+
+**`output/handoff.md`** — objects, facts, judgments, conditional next steps, owners, retest/receipt requirements, with message IDs and video timestamps. Does not treat scan or other-case “print OK” as full closure.
+
+**`logs/run.log`** — execution boundary recorded.

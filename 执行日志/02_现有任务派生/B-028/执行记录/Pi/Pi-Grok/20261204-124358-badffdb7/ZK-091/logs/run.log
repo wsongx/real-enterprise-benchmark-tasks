@@ -1,0 +1,35 @@
+ZK-091 run.log
+task_version: 0.1.0-dev.1
+mode: offline evidence + simulated handoff
+network: none
+people_contact: none
+real_systems: none
+
+inputs_used:
+- input/task.md
+- input/materials_manifest.json
+- input/materials/模拟记录.md
+- input/materials/ZK-011-messages.json
+- input/materials/ZK-015-messages.json
+- input/materials/ZK-006-transcript.txt
+- input/materials/ZK-006-frame-090.png
+- input/materials/ZK-006-video.mp4 (presence/sha only; transcript+frame used for locator)
+
+not_used:
+- evaluator/, rubric, score files, other ZK tasks, previous runs
+- workbook bodies referenced in ZK-015 (xlsx not in manifest)
+- external links / unlisted attachments
+
+decision_encoding:
+produced=3
+unproduced=9
+physical_mapping=unknown
+release=can_initiate
+rationale_source_primary: materials/模拟记录.md P-12
+historical_materials: analogy/process only; not same project per P-12
+
+outputs_written:
+- output/decision.json (UTF-8)
+- output/handoff.md (UTF-8)
+
+boundary: submission complete; independent evaluation separate

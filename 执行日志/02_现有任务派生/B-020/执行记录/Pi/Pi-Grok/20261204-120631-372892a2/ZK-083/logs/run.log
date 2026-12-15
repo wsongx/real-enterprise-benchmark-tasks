@@ -1,0 +1,27 @@
+ZK-083 run log
+inputs_read:
+- input/task.md
+- input/materials_manifest.json
+- input/materials/模拟记录.md
+- input/materials/科研回归清单.xlsx (sheets: 回归测试节点列表, 直接改动, 被动调整, 前置节点)
+- input/materials/ZK-020-messages.json
+- input/materials/ZK-023-messages.json
+- input/materials/ZK-033-messages.json
+boundary:
+- read-only on input; no network; no evaluator/rubric access
+- workbook treated as proposed-adjustment list, status 未测试
+- 模拟记录 T-01 treated as evaluation simulation, not historical receipt
+evidence_locators:
+- 模拟记录.md T-01 internal route; S-0020/DRAFT done; S-0029 unselected; S-0025 pending; S-0035 incomplete with other preds ready; S-0036 not started
+- workbook S-0035 preds S-0020/DRAFT|S-0029 path-applicable; S-0025 archive retained not start-pred; S-0036 waits S-0035; S-0416 late join
+- msg om_x100b6177f133a8acb0f7723bf261106 place check after design before GDS
+- msg om_x100b609f8d6e70b0de150e15dab705c immediate next is S-0036 not S-0416
+outputs_written:
+- output/handoff.md
+- output/decision.json
+decision_encoding:
+- selected_predecessor=S-0020/DRAFT
+- preparation=ready
+- GDS=wait_for_S-0035
+- immediate_step=S-0036
+- archive=separate_pending

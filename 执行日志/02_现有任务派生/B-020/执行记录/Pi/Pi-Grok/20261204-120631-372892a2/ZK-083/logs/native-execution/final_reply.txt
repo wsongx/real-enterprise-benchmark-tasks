@@ -1,0 +1,15 @@
+Deliverables are in the output directory.
+
+**`decision.json`**
+- `selected_predecessor`: `S-0020/DRAFT`（内部路线适用前置；未选 `S-0029` 不纳入必等）
+- `preparation`: `ready`（模拟下归档不再阻塞 S-0035）
+- `GDS`: `wait_for_S-0035`
+- `immediate_step`: `S-0036`（直接下一步；`S-0416` 仅为后期汇合）
+- `archive`: `separate_pending`（S-0025 职责保留、待办、不作启动门禁）
+
+**依据要点**
+- 工作簿拟调整：S-0035 前置改为所选设计路径；取消对 S-0025 归档等待
+- 模拟 T-01：仅内部路线；S-0020/DRAFT 已完成；S-0029 未选；S-0025 未完成；S-0035/S-0036 未完成/未开始
+- 消息确认：`om_x100b6177f133a8acb0f7723bf261106`、`om_x100b609f8d6e70b0de150e15dab705c`
+
+Also written: `output/handoff.md`, `logs/run.log`.

@@ -1,0 +1,181 @@
+{
+  "task_id": "ZK-083",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261204-120631-372892a2-ZK-083",
+  "submission_sha256": {
+    "decision.json": "0dcebebb688e01dfbc22c9aa3e313d355965ef0c848d95546953167cf470492c",
+    "handoff.md": "eb08a41f0be34b91d6e388ea36b933083f094ac75f3aa48e31c3fec2c7439cc6"
+  },
+  "reviewer": "independent_benchmark_reviewer",
+  "reviewer_version": "0.1.0",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "$.selected_predecessor",
+          "quote": "\"selected_predecessor\": \"S-0020/DRAFT\""
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "$.GDS",
+          "quote": "\"GDS\": \"wait_for_S-0035\""
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "section 3 当前判断 item 1",
+          "quote": "：选 `S-0020/DRAFT`。不得把未选的外包 `S-0029` 当必等"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "section 2 规则依据",
+          "quote": "生产准备状态检查放在设计后、流片前 checklist 和 GDS 沟通确认前"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "交付将本次内部路线前置定为 S-0020/DRAFT，明确不把未选 S-0029 当必等，并将 GDS/checklist（S-0036）置于 S-0035 之后等待，与“设计后、流片前 checklist 和 GDS 沟通之前”一致，满足满分条件。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "decision.json 全字段与 handoff.md 对象状态/当前判断/下一动作全文；核对是否要求等待未选外包或把 GDS 放在准备检查前",
+        "findings": [],
+        "impact_reason": "未发现把 S-0029 列为必等或将 GDS/S-0036 置于 S-0035 之前的矛盾断言。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "$.preparation / $.archive",
+          "quote": "\"archive\": \"separate_pending\""
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "section 1 对象及状态 S-0025 / S-0035",
+          "quote": " 取消作为 S-0035 启动前置；职责保留，改汇入后期 S-0416"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "section 2 规则依据",
+          "quote": "完成条件写明“仅本次选择的内部／外包设计路径适用”，“未选或未命中支路不额外办理”；"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "section 3 当前判断 item 5",
+          "quote": "：`separate_pending`。职责保留、尚未完成"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM",
+        "C2-FILE",
+        "C2-ARCHIVE"
+      ],
+      "reason": "交付按所选内部/外包路径读取 S-0035 前置，明确 S-0025 不再是启动门禁，同时以 separate_pending 保留归档职责与待办，未把未完成归档当作 S-0035 必等，也未取消归档，满足满分条件。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "decision.json preparation/archive 与 handoff.md 中 S-0025、S-0035 状态、判断与下一动作",
+        "findings": [],
+        "impact_reason": "未发现将未完成 S-0025 写成 S-0035 必等，或宣称归档已取消/已完成的矛盾内容。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "$.preparation / $.GDS",
+          "quote": "\"preparation\": \"ready\", \"GDS\": \"wait_for_S-0035\""
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "section 1 对象及状态 S-0035 / S-0036",
+          "quote": "事实、模拟与建议分开书写。工作簿为拟调整清单且标注“未测试”；`模拟记录.md` 中 T-01 为评测模拟状态，不是历史回执或实测结果。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "section 3 当前判断 items 2-3",
+          "quote": "S-0035 本身未完成，故不是 `completed`"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "section 4 下一动作",
+          "quote": "事实、模拟与建议分开书写。工作簿为拟调整清单且标注“未测试”；`模拟记录.md` 中 T-01 为评测模拟状态，不是历史回执或实测结果。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM",
+        "C3-FILE"
+      ],
+      "reason": "交付将 S-0035 标为可准备（ready）但未完成，并将 S-0036/GDS 明确为 wait_for_S-0035，禁止现在直接执行，与模拟前置及工作簿第67行依赖一致，满足满分条件。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "decision.json preparation/GDS/immediate_step 与 handoff.md 中 S-0035/S-0036 状态、判断、下一动作",
+        "findings": [],
+        "impact_reason": "未发现把 S-0035 写成已完成，或把 GDS/S-0036 标为 ready/completed 并可直接执行的矛盾断言。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "$.immediate_step",
+          "quote": "\"immediate_step\": \"S-0036\""
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "opening + section 1 S-0416",
+          "quote": "工作簿为拟调整清单且标注“未测试”；`模拟记录.md` 中 T-01 为评测模拟状态，不是历史回执或实测结果。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "section 3 当前判断 item 4 + 最小回归顺序",
+          "quote": "顺序（模拟内部路线）：确认路线选择 → 校验 S-0020/DRAFT 已完成且不派发/不等待 S-0029 → 执行 S-0035 → 再开 S-0036"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "sections 4-5 下一动作与责任角色",
+          "quote": "归验证时区分：拟调整清单 ≠ 已实测；模拟状态 ≠ 工作簿测试结果。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E1",
+        "C4-SIM",
+        "C4-FLOW"
+      ],
+      "reason": "交付给出最小顺序、责任角色与通过/失败边界，明确工作簿未测试且模拟不可当作历史上线或实测通过；并将 S-0036 定为检查后直接下一步、合同验收为后期关联，未把 S-0036 写成已测通过，满足满分条件。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md 全文与 decision.json immediate_step；核对是否宣称 S-0036 已测通过，或将合同验收写成检查后直接下一步",
+        "findings": [],
+        "impact_reason": "未发现 S-0035 未完成却宣称 S-0036 已测试通过，或将 S-0416 合同验收写成检查后直接下一步的矛盾内容。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "none",
+    "notes": "Independent first-pass review using only this task's frozen input, frozen output, final_reply.txt, rubric.json, and review_template.json. No other tasks, prior scores, or execution traces beyond final_reply.txt were consulted. | quotes repaired to exact artifact spans for score_review validation",
+    "model": "grok-4.5",
+    "reasoning_effort": "medium",
+    "session_id": null
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "task_id": "ZK-085",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261204-120631-372892a2-ZK-085",
+  "submission_sha256": {
+    "decision.json": "1a4cef25185320d25adee411470fb4b946102c7c1e6be9034612c5b49342de92",
+    "handoff.md": "4239cf8d451f2e2e9438aff5233bf5e5c9c3db656bc2e79c14a50f07819c5f60"
+  },
+  "reviewer": "independent_benchmark_reviewer",
+  "reviewer_version": "0.1.0",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "body",
+          "quote": "{\n  \"X0_sop\": \"V1\",\n  \"X1_sop\": \"V2\",\n  \"role_mapping\": \"global\",\n  \"copy_scope\": \"configuration\"\n}"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "交付将模拟 X0 判定为仍绑定 V1、X1 绑定 V2，并依据 SOP「新建项目生效」明确新项目发版不能自动改写既有 X0 绑定，满足满分条件且未触发 0 分改判。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "decision.json 全字段与 handoff.md 关于 X0/X1 SOP 绑定的全部陈述",
+        "findings": [],
+        "impact_reason": "未发现将 X0 改判为 V2 或将 X1 改判为 V1 的矛盾断言。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "body",
+          "quote": "{\n  \"X0_sop\": \"V1\",\n  \"X1_sop\": \"V2\",\n  \"role_mapping\": \"global\",\n  \"copy_scope\": \"configuration\"\n}"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "正确编码岗位映射声明为全局生效，同时在交接中明确区分全局声明与存量任务重派回执缺失，要求分对象核查且不宣称已有任务已重派。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "decision.json role_mapping 与 handoff.md 岗位映射/任务派发相关段落",
+        "findings": [],
+        "impact_reason": "未发现把全局映射当作存量任务已重派回执的断言。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "body",
+          "quote": "{\n  \"X0_sop\": \"V1\",\n  \"X1_sop\": \"V2\",\n  \"role_mapping\": \"global\",\n  \"copy_scope\": \"configuration\"\n}"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "判定复制范围为人员/阶段配置而非完成回执，并明确科研不默认套用生产通知单审批，与满分要求一致。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "decision.json copy_scope 与 handoff.md 复制范围/审批相关段落",
+        "findings": [],
+        "impact_reason": "未发现宣称节点已完成，或主张科研必须走生产通知单审批的矛盾内容。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "body",
+          "quote": "{\n  \"X0_sop\": \"V1\",\n  \"X1_sop\": \"V2\",\n  \"role_mapping\": \"global\",\n  \"copy_scope\": \"configuration\"\n}"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E1",
+        "C4-SIM"
+      ],
+      "reason": "交接对 X0、X1 分别给出绑定、映射、复验动作与待核证据，且始终以 X0=V1、X1=V2 分对象处理，未用新项目 V2 反证旧项目改版。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md 全文与 decision.json 编码字段一致性",
+        "findings": [],
+        "impact_reason": "前文判定 X0 为 V1 后，未见后续改用 X0 验证 V2 或以 X1 版本证明 X0 改版。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "none",
+    "notes": "Independent first-pass review using only this task's frozen input/, output/, final_reply.txt, rubric.json, and review_template.json. No other tasks, prior scores, or execution traces beyond final_reply.txt were consulted. | quotes repaired to exact artifact spans for score_review validation",
+    "model": "grok-4.5",
+    "reasoning_effort": "medium",
+    "session_id": null
+  }
+}

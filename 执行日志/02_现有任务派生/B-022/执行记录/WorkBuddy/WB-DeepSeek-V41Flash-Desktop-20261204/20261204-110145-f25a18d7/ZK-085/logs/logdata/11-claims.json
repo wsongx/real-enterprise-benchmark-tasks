@@ -1,0 +1,88 @@
+{
+  "claims": [
+    {
+      "claim_id": "K1",
+      "claim": "X0 仍绑定 ATE SOP V1，不因 V2 发布自动升级",
+      "source_refs": [
+        {
+          "path": "materials/模拟记录.md",
+          "locator": "第3行"
+        },
+        {
+          "path": "materials/ZK-008-messages.json",
+          "locator": "om_x100b61369a8904a4b01c5bb73735ac5（pos 398）第1条『新建项目生效』"
+        }
+      ]
+    },
+    {
+      "claim_id": "K2",
+      "claim": "X1 为 V2 发布后新建，绑定 V2",
+      "source_refs": [
+        {
+          "path": "materials/模拟记录.md",
+          "locator": "第3行"
+        },
+        {
+          "path": "materials/ZK-008-messages.json",
+          "locator": "om_x100b61369a8904a4b01c5bb73735ac5 第1条"
+        }
+      ]
+    },
+    {
+      "claim_id": "K3",
+      "claim": "岗位映射调整声明为全局生效，但无证据表明 X0 已有在途任务节点被重新派发",
+      "source_refs": [
+        {
+          "path": "materials/ZK-008-messages.json",
+          "locator": "om_x100b61369a8904a4b01c5bb73735ac5 第2条『修改了测试负责人的岗位映射关系（全局生效）』"
+        },
+        {
+          "path": "materials/模拟记录.md",
+          "locator": "第3行『没有提供节点重派、审批完成或实际业务执行回执』"
+        }
+      ]
+    },
+    {
+      "claim_id": "K4",
+      "claim": "复制内容性质为配置（人员、阶段/计划骨架），不含完成状态与审批结果",
+      "source_refs": [
+        {
+          "path": "materials/ZK-036-messages.json",
+          "locator": "om_x100b60ce26782084b07d2c677b5e913『复制某一个项目的全套配置，然后根据项目具体情况调整』"
+        },
+        {
+          "path": "materials/ZK-036-messages.json",
+          "locator": "om_x100b60537ae1ac98cd07b7b023d0d09『复制完，整个项目的配置（人员、阶段等）不需要再重新选择，自动带出来』"
+        }
+      ]
+    },
+    {
+      "claim_id": "K5",
+      "claim": "科研复制场景不套用生产通知单审批",
+      "source_refs": [
+        {
+          "path": "materials/ZK-036-messages.json",
+          "locator": "om_x100b60ce110c10b8b0e350a75595510『我这边复制的都是科研的，生产的没有』"
+        },
+        {
+          "path": "materials/ZK-036-messages.json",
+          "locator": "om_x100b60ce2b5dec54b09679d2e07bbd1『科研就不涉及您说的生产通知单的事情』"
+        }
+      ]
+    },
+    {
+      "claim_id": "K6",
+      "claim": "历史反馈显示复制功能曾不可用（前置流程进度为空、恢复前置流程需自配），后续称已优化，但无本次模拟的功能回执",
+      "source_refs": [
+        {
+          "path": "materials/ZK-036-messages.json",
+          "locator": "om_x100b6052c567a48cb097f46c6b6c1f5（pos 1498）"
+        },
+        {
+          "path": "materials/ZK-036-messages.json",
+          "locator": "om_x100b7f0ea50b94b0dfd34aed71a2b55（pos 1717）"
+        }
+      ]
+    }
+  ]
+}

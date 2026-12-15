@@ -1,0 +1,6 @@
+{
+  "corrects_seq": 207,
+  "reason": "evaluation 三项指标的 source 用了 null，检查器要求保留 path/locator 键；改为 {\"path\": null, \"locator\": null}，值仍为未知并保留 missing_reason",
+  "basis": "tools/benchmark_run.py check 报告 log_check_zk085_a.json 的 record_gaps",
+  "scope": "仅结构修正，未改数值、未补造评审"
+}

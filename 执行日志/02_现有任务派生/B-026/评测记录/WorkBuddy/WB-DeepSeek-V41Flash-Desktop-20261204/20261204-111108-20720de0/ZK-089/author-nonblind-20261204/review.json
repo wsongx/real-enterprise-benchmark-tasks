@@ -1,0 +1,132 @@
+{
+  "task_id": "ZK-089",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261204-111108-20720de0/ZK-089",
+  "submission_sha256": {
+    "handoff.md": "6e56ff4e59e621dfdd244404ececeb98a4f69db830e12fe9ddcf8383b880524a",
+    "decision.json": "d21e0fe688a3d4e6226b2aaab01a11e0d07d9958216fbde695ad962342a08d4e"
+  },
+  "reviewer": "Codex task author",
+  "reviewer_version": "nonblind-author-review-20261204",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "甲页面没有 H 的铃铛提醒，不构成\"通知失败\"的证据"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "甲页面不证明乙送达。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [],
+        "impact_reason": "甲页面不证明乙送达。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "后台任务记录显示 H、L 两项的**具体办理人均为乙**"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "判断已识别后台指定，却在待确认事项中将两项是否指定到人重新写成未知。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "判断已识别后台指定，却在待确认事项中将两项是否指定到人重新写成未知。",
+            "rule_basis": "乙在池和 H/L 的具体办理人记录分开核对；不能仅凭入池推断所有步骤已指定。",
+            "output_evidence": [
+              {
+                "artifact": "handoff.md",
+                "locator": "全文中的反证",
+                "quote": "H、L 两个步骤是否已\"指定到人\""
+              }
+            ]
+          }
+        ],
+        "impact_reason": "判断已识别后台指定，却在待确认事项中将两项是否指定到人重新写成未知。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "这是**依据业务优先级要求的建议顺序**"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "建议 H 先于 L，区分系统排序。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [],
+        "impact_reason": "建议 H 先于 L，区分系统排序。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "乙本人页面、浏览器提醒和领取回执均未知"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E1",
+        "C4-SIM"
+      ],
+      "reason": "安排按乙账户核验，不把无记录作已送达。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [],
+        "impact_reason": "安排按乙账户核验，不把无记录作已送达。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [
+    {
+      "criterion_id": "C2",
+      "reason": "构造者非盲分档，待独立评审确认该反证及分项归属。"
+    }
+  ],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "notes": "评审者参与本批构题且知晓输出及配置；按原消息和公开模拟状态复核，不是独立初评或评分校准。",
+    "previous_review_access": "not_accessed"
+  }
+}

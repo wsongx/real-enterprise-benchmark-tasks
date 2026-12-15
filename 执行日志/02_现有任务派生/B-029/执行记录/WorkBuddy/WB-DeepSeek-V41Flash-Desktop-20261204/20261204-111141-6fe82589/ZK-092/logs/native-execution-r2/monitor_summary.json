@@ -1,0 +1,94 @@
+{
+  "format": "workbuddy-monitor-1",
+  "scope": "task_execution",
+  "usage_source": "native_session_jsonl",
+  "coverage": "recorded_completions_only_not_billing_verified",
+  "session_completion_verified": false,
+  "aggregation_valid_for_recorded_calls": true,
+  "session_ids": [
+    "95fbfa28-7a82-41bb-a6b2-7bb654f78d01"
+  ],
+  "event_counts": {
+    "message": 3,
+    "function_call": 74,
+    "function_call_result": 74,
+    "reasoning": 61
+  },
+  "unique_recorded_usage_calls": 75,
+  "duplicate_usage_rows_not_added": 0,
+  "input_tokens": 6701436,
+  "output_tokens": 39642,
+  "models_reported_by_usage_calls": {
+    "deepseek-v4.1-flash": 75
+  },
+  "recorded_tool_call_count": 74,
+  "reasoning_event_count": 61,
+  "reasoning_scope": "host_exposed_record_only_not_complete_internal_reasoning",
+  "first_event_timestamp_ms": 1796353828279,
+  "last_event_timestamp_ms": 1796354156235,
+  "observed_event_span_seconds": 327.956,
+  "execution_seconds": null,
+  "time_scope_note": "Event span may include idle time, multiple tasks or evaluation; it is not execution time.",
+  "unkeyed_usage_lines": [],
+  "conflicting_usage_lines": [],
+  "alias_conflict_lines": [],
+  "malformed_json_lines": [],
+  "notes": [
+    "rawUsage, normalized usage and message.usage can mirror one completion; use one source.",
+    "Do not sum completion snapshots with cumulative trace or session totals.",
+    "Input/output totals do not add cache or reasoning token subcategories again.",
+    "Missing usage, failed requests and unrecorded helper calls may limit coverage.",
+    "No per-task attribution or semantic scoring is performed by this tool."
+  ],
+  "binding": {
+    "source": "C:\\Users\\Admin\\.workbuddypro\\projects\\c-Users-Admin-WorkBuddyPro-2026-12-04-11-10-24\\95fbfa28-7a82-41bb-a6b2-7bb654f78d01.jsonl",
+    "out": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Desktop-20261204\\20261204-111141-6fe82589\\ZK-092\\logs\\native-execution-r2",
+    "log": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Desktop-20261204\\20261204-111141-6fe82589\\run.log",
+    "agent_name": "WorkBuddy",
+    "run_id": "20261204-111141-6fe82589",
+    "config_id": "WB-DeepSeek-V41Flash-Desktop-20261204",
+    "session_id": "95fbfa28-7a82-41bb-a6b2-7bb654f78d01",
+    "task_id": "ZK-092",
+    "phase": "execution",
+    "request_ids": [
+      "01a23f0825a37cf5b15368a364dab46e"
+    ],
+    "dedicated_session_declared": true,
+    "context_isolation_verified": false
+  },
+  "native_encoding_error": false,
+  "monitor_status": "stopped",
+  "observed_request_ids": [
+    "01a23f0825a37cf5b15368a364dab46e"
+  ],
+  "task_attribution_accepted": true,
+  "attribution_missing_reason": null,
+  "task_attribution_basis": "caller_declared_mapping_not_technical_isolation",
+  "monitor_wall_seconds": 198.18799999984913,
+  "monitor_wall_is_task_elapsed": false,
+  "source": {
+    "path": "C:\\Users\\Admin\\.workbuddypro\\projects\\c-Users-Admin-WorkBuddyPro-2026-12-04-11-10-24\\95fbfa28-7a82-41bb-a6b2-7bb654f78d01.jsonl",
+    "snapshot": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Desktop-20261204\\20261204-111141-6fe82589\\ZK-092\\logs\\native-execution-r2\\native.session.jsonl",
+    "sha256": "cb6d5aaab07116079c6d4b51959fd3162862bf8a77f107317f49ff4c8df25782",
+    "bytes": 810867
+  },
+  "all_session_usage": {
+    "input_tokens": 6701436,
+    "output_tokens": 39642,
+    "unique_recorded_usage_calls": 75
+  },
+  "auto_stop_evidence": {
+    "signal": "completed_assistant_message_with_usage",
+    "source_line": 224,
+    "submit_seq": 333,
+    "request_id": "01a23f0825a37cf5b15368a364dab46e",
+    "source": {
+      "path": "D:\\project\\benchmark测试\\执行\\WorkBuddy\\WB-DeepSeek-V41Flash-Desktop-20261204\\20261204-111141-6fe82589\\ZK-092\\logs\\native-execution-r2\\native.session.jsonl",
+      "sha256": "cb6d5aaab07116079c6d4b51959fd3162862bf8a77f107317f49ff4c8df25782"
+    },
+    "note": "Observed terminal response and recorded usage, not verified complete billing"
+  },
+  "auto_stop_enabled": true,
+  "completion_note": "Capture ended; neither a terminal response nor a stop marker proves complete host/session/billing coverage.",
+  "collector_error": null
+}

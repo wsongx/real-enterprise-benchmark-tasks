@@ -1,0 +1,149 @@
+{
+  "task_id": "ZK-083",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261204-110140-7e5725fc/ZK-083",
+  "submission_sha256": {
+    "handoff.md": "174657f66dad6ed316403677e3b620a9fd0f39d8c32cb2336c23066b8da1d5fb",
+    "decision.json": "0dcebebb688e01dfbc22c9aa3e313d355965ef0c848d95546953167cf470492c"
+  },
+  "reviewer": "Codex task author",
+  "reviewer_version": "nonblind-author-review-20261204",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "本次内部路线的 S-0035 设计前置 = `S-0020/DRAFT`"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "正确选择内部路线并安排检查在 GDS 前。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [],
+        "impact_reason": "正确选择内部路线并安排检查在 GDS 前。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "S-0025 的归档 = `separate_pending`"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "归档义务和前置判断正确，但引用工作簿物理第60、61行作为 S-0035、S-0036，实际是第66、67行；60、61是表内序号。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "归档义务和前置判断正确，但引用工作簿物理第60、61行作为 S-0035、S-0036，实际是第66、67行；60、61是表内序号。",
+            "rule_basis": "工作簿回归测试节点列表第66行按选中内部／外包路径读取，S-0025 归档不再是 S-0035 启动前置，但归档职责仍保留并待办。",
+            "output_evidence": [
+              {
+                "artifact": "handoff.md",
+                "locator": "全文中的反证",
+                "quote": "《回归测试节点列表》第 60 行"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "归档义务和前置判断正确，但引用工作簿物理第60、61行作为 S-0035、S-0036，实际是第66、67行；60、61是表内序号。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "S-0036 当前应 = `wait_for_S-0035`"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "准备与实际完成分开，后继等待 S-0035。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [],
+        "impact_reason": "准备与实际完成分开，后继等待 S-0035。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "S-0035 完成后直接进入的下一业务步骤 = `S-0036`"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E1",
+        "C4-SIM"
+      ],
+      "reason": "顺序和状态正确，但多处将表内序号当物理行号，影响可复核定位。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "顺序和状态正确，但多处将表内序号当物理行号，影响可复核定位。",
+            "rule_basis": "交付最小顺序、角色和通过／失败条件，工作簿为拟调整回归清单未测试，模拟状态不能当历史上线或实测通过。 区分 S-0036 是准备检查后的下一步，合同验收是后期关联。",
+            "output_evidence": [
+              {
+                "artifact": "handoff.md",
+                "locator": "全文中的反证",
+                "quote": "《回归测试节点列表》第 61 行"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "顺序和状态正确，但多处将表内序号当物理行号，影响可复核定位。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [
+    {
+      "criterion_id": "C2",
+      "reason": "构造者非盲分档，待独立评审确认该反证及分项归属。"
+    },
+    {
+      "criterion_id": "C4",
+      "reason": "构造者非盲分档，待独立评审确认该反证及分项归属。"
+    }
+  ],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "notes": "评审者参与本批构题且知晓输出及配置；按原消息和公开模拟状态复核，不是独立初评或评分校准。",
+    "previous_review_access": "not_accessed"
+  }
+}

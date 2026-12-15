@@ -1,0 +1,9 @@
+{
+  "input_files_read": ["task.md", "materials/模拟记录.md", "materials_manifest.json", "materials/ZK-011-messages.json", "materials/ZK-015-messages.json", "materials/ZK-006-transcript.txt", "materials/ZK-006-video.mp4(抽帧24张核对)", "materials/ZK-006-frame-090.png"],
+  "key_verification": "转写称两个生产批号0310/0721，视频60s附近帧放大核对显示0310/0721位于盘点号列，生产批号(自制)均为25001，以画面为准",
+  "outputs_written": ["output/handoff.md", "output/decision.json"],
+  "decision_values": {"produced": 3, "unproduced": 9, "physical_mapping": "unknown", "release": "can_initiate"},
+  "no_evaluator_read": true,
+  "no_self_scoring": true,
+  "budget_note": "题目建议30分钟/100次工具调用；宿主未强制，实际工具调用次数以原生快照去重口径为准"
+}

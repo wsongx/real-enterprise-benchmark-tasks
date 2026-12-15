@@ -1,0 +1,12 @@
+{
+  "anomaly": "monitor_process_exited_with_launcher_shell",
+  "evidence_dir_r1": "ZK-091/logs/native-execution",
+  "captured_source_lines_at_exit": 106,
+  "r1_retained_unchanged": true,
+  "action": "restart_in_new_evidence_dir_native-execution-r2",
+  "consequence": "r2 首次快照会重复索引 source_line<=106 的原生行；主日志 NATIVE_EVENT/TOOL_RESULT/MODEL_USAGE 条数不能直接当真实调用数，usage 汇总以去重后的 NATIVE_USAGE_SUMMARY 为准",
+  "no_overwrite_or_delete": true,
+  "task_start_recorded_yet": false,
+  "launcher": "Bash background task; 子进程随包装 shell 退出被终止",
+  "restart_launcher": "PowerShell Start-Process -WindowStyle Hidden（宿主提供的后台机制）"
+}

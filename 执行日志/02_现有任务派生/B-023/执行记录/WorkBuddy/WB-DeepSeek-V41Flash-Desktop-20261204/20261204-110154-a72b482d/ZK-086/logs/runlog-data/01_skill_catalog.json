@@ -1,0 +1,19 @@
+{
+  "visible_catalog_source": "宿主会话启动时注入的 available_skills 清单（Skill 工具描述内）",
+  "visible_scope": "用户级 ~/.workbuddypro/skills + 内置 workbuddy-builtin + 插件缓存（feishu / lexiang / find-skills）",
+  "catalog_size_observed": "约 120 项，未逐项计算包哈希",
+  "relevant_candidates": [
+    "workbuddy-sheetagent",
+    "tencent-docs-sheetagent",
+    "workbuddy-docx",
+    "workbuddy-office-routing",
+    "library",
+    "zkhw-enterprise-data"
+  ],
+  "package_hash": null,
+  "resolution_errors": null,
+  "missing_reason": {
+    "package_hash": "宿主未暴露 skill 包哈希，未逐项统计",
+    "catalog_snapshot_time": "清单为会话启动时注入，未单独落盘快照"
+  }
+}

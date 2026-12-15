@@ -1,0 +1,17 @@
+{
+  "material_located": [
+    {"material": "模拟记录 I-01", "locator": "materials/模拟记录.md 第 3 行", "finding": "L1 已选甲且内容完整；L2 内容已写未选检验人；可选岗位未选；其他派工与回执均未提供"},
+    {"material": "逐行验收规则", "locator": "ZK-021-messages.json om_x100b601c822110a8de93e9ea3f8cb34", "finding": "必做主检验与资料核对必须安排人员；逐行选人；每行形成一条任务；只等待本次应做任务"},
+    {"material": "可选岗位规则", "locator": "ZK-021-messages.json om_x100b601ca8f568a0b074a3a58e77cf9", "finding": "可选岗位空着=本次不参加；选了就派发验收任务"},
+    {"material": "池与选人区别", "locator": "ZK-018-messages.json om_x100b609eac64053cc30979bbf6d6f4d / om_x100b6063ff5dd8b0c0f994954139578 / om_x100b609e9050c8a4de61a9d0519cd5a", "finding": "人员池只提供可选集合；无岗位匹配则不自动入池；未在步骤指定执行人则该行无办理人"}
+  ],
+  "claims": [
+    {"claim_id": "C-L1", "claim": "L1 具备派工信息（ready）", "basis": "模拟记录 I-01 明确已选择甲、内容完整；甲在允许范围内", "confidence": "high"},
+    {"claim_id": "C-L2", "claim": "L2 缺检验人（missing_person）", "basis": "模拟记录 I-01 明确内容已写未选人；ZK-021 om_x100b601c822110a8de93e9ea3f8cb34 第 2、3 条要求资料核对必须安排人员", "confidence": "high"},
+    {"claim_id": "C-OPT", "claim": "可选岗位未选即本次不参加（not_selected）", "basis": "ZK-021 om_x100b601ca8f568a0b074a3a58e77cf9；同文第 2 条", "confidence": "high"},
+    {"claim_id": "C-JOIN", "claim": "汇合为 pending", "basis": "无实际派工与提交回执；L2 缺人未满足第 6 条全部完成前置；整批提交事务行为题目未给定（task.md 第 5 行）", "confidence": "high"},
+    {"claim_id": "C-POOL", "claim": "入池不等于该行已派工", "basis": "ZK-018 om_x100b609eac64053cc30979bbf6d6f4d 明确不需要在人员池添加、须在具体步骤添加执行人；om_x100b6063ff5dd8b0c0f994954139578 说明缺岗位时不会自动入池", "confidence": "high"}
+  ],
+  "tool_calls_used": "Read / Bash(python 解析) / Write；未联网、未调用外部 MCP 业务工具、未使用子代理",
+  "errors_or_retries": "1 次 PowerShell 经 Bash 调用被安全策略拒绝，改用 Bash 内直接处理；不影响材料读取"
+}

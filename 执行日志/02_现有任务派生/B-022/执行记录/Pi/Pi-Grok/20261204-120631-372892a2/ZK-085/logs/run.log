@@ -1,0 +1,13 @@
+ZK-085 run log
+start: read task.md, materials_manifest.json, materials/模拟记录.md
+inputs_used:
+  - materials/模拟记录.md (synthetic binding: X0=V1, X1=V2, role_mapping global, copy personnel/stage config; no redispatch/approval/exec receipts)
+  - materials/ZK-008-messages.json (ATE SOP confirm + release note om_x100b61369a8904a4b01c5bb73735ac5: SOP new-project-only, role mapping global)
+  - materials/ZK-036-messages.json (research project copy = configuration; not production notice approval)
+not_used: evaluator/, rubric, scores, network, live systems, image/file binary contents
+boundary: facts vs simulation vs recommendation separated; no claim of deploy/operation beyond materials
+outputs:
+  - output/decision.json
+  - output/handoff.md
+decision_encode: X0_sop=V1; X1_sop=V2; role_mapping=global; copy_scope=configuration
+end: ok

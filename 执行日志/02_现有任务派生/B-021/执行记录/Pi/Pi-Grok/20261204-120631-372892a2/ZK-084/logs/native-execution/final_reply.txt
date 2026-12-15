@@ -1,0 +1,19 @@
+## Deliverables
+
+Wrote under `output/`:
+
+- `decision.json` — `combine=separate`, `P1_scope=partial`, `P2_scope=partial`, `compliance=unknown`
+- `handoff.md` — scope/gaps, rules, judgment, next actions, roles, pending evidence
+
+Also logged execution boundary in `logs/run.log`.
+
+## Encoding rationale
+
+| Field | Value | Basis |
+|--------|--------|--------|
+| `combine` | `separate` | Task + 模拟记录: different projects/stages; do not stitch into one execution record |
+| `P1_scope` | `partial` | Plan submission has only 动作/责任人/时间 |
+| `P2_scope` | `partial` | Procurement submission has only 动作/责任人/输入 |
+| `compliance` | `unknown` | No institutional clauses provided for these two items; stage evidence chains incomplete |
+
+Evidence locators cited: 模拟记录 AUD-02; ZK-003 `om_x100b6018dce19cb0cd33663fc9f694b` (五维); ZK-034 `om_x100b61aff58f9caccfe1feb5cfde251` / `om_x100b61af8389d0b8ddbdcde6e00fa7e` (片段检查与阶段性证据链).

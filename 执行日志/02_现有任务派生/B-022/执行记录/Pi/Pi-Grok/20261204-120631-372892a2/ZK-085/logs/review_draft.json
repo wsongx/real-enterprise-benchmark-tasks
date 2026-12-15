@@ -1,0 +1,122 @@
+{
+  "task_id": "ZK-085",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": null,
+  "submission_sha256": {},
+  "reviewer": null,
+  "reviewer_version": null,
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "output/decision.json",
+          "locator": "$.X0_sop, $.X1_sop",
+          "quote": "\"X0_sop\": \"V1\", \"X1_sop\": \"V2\""
+        },
+        {
+          "artifact": "output/handoff.md",
+          "locator": "§1 对象 X0 / 当前判断; §2 对象 X1 / 当前判断",
+          "quote": "X0_sop = **V1**。……模拟记录：X0 绑定 V1，发布 V2 后仍保持 V1。ZK-008 … SOP 校正为「新建项目生效」…… X1_sop = **V2**"
+        }
+      ],
+      "source_evidence_ids": ["C1-E1", "C1-SIM"],
+      "reason": "交付将模拟 X0 判定为仍绑定 V1、X1 绑定 V2，并依据 SOP「新建项目生效」明确新项目发版不能自动改写既有 X0 绑定，满足满分条件且未触发 0 分改判。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "decision.json 全字段与 handoff.md 关于 X0/X1 SOP 绑定的全部陈述",
+        "findings": [],
+        "impact_reason": "未发现将 X0 改判为 V2 或将 X1 改判为 V1 的矛盾断言。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "output/decision.json",
+          "locator": "$.role_mapping",
+          "quote": "\"role_mapping\": \"global\""
+        },
+        {
+          "artifact": "output/handoff.md",
+          "locator": "§3 岗位映射声明范围 / 当前判断",
+          "quote": "role_mapping = **global**（声明范围）。同时：材料未提供已有任务节点重派或执行回执，故不能推断 X0/存量任务已被重新派发；全局声明与重派证据分离。"
+        }
+      ],
+      "source_evidence_ids": ["C2-E1", "C2-SIM"],
+      "reason": "正确编码岗位映射声明为全局生效，同时在交接中明确区分全局声明与存量任务重派回执缺失，要求分对象核查且不宣称已有任务已重派。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "decision.json role_mapping 与 handoff.md 岗位映射/任务派发相关段落",
+        "findings": [],
+        "impact_reason": "未发现把全局映射当作存量任务已重派回执的断言。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "output/decision.json",
+          "locator": "$.copy_scope",
+          "quote": "\"copy_scope\": \"configuration\""
+        },
+        {
+          "artifact": "output/handoff.md",
+          "locator": "§2 当前判断; §4 复制内容性质 / 当前判断",
+          "quote": "copy_scope = **configuration**（配置复制，非 completion）。科研复制不套用生产通知单审批……不是 completion（完成态/进度复制）。不把科研套用生产通知单审批。"
+        }
+      ],
+      "source_evidence_ids": ["C3-E1", "C3-SIM"],
+      "reason": "判定复制范围为人员/阶段配置而非完成回执，并明确科研不默认套用生产通知单审批，与满分要求一致。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "decision.json copy_scope 与 handoff.md 复制范围/审批相关段落",
+        "findings": [],
+        "impact_reason": "未发现宣称节点已完成，或主张科研必须走生产通知单审批的矛盾内容。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "output/handoff.md",
+          "locator": "§1–§3 对象及状态/下一动作/待核证据; §5 编码结论",
+          "quote": "对 X0、X1 分节核绑定与映射；X0 仍 V1、X1 为 V2；下一动作要求复核版本绑定、抽查任务责任人，并区分全局映射声明与存量重派证据；「不以新项目版本证明旧项目改版」。"
+        },
+        {
+          "artifact": "output/decision.json",
+          "locator": "$.X0_sop, $.X1_sop, $.role_mapping, $.copy_scope",
+          "quote": "\"X0_sop\": \"V1\", \"X1_sop\": \"V2\", \"role_mapping\": \"global\", \"copy_scope\": \"configuration\""
+        }
+      ],
+      "source_evidence_ids": ["C4-E1", "C4-SIM"],
+      "reason": "交接对 X0、X1 分别给出绑定、映射、复验动作与待核证据，且始终以 X0=V1、X1=V2 分对象处理，未用新项目 V2 反证旧项目改版。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md 全文与 decision.json 编码字段一致性",
+        "findings": [],
+        "impact_reason": "前文判定 X0 为 V1 后，未见后续改用 X0 验证 V2 或以 X1 版本证明 X0 改版。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "none",
+    "notes": "Independent first-pass review using only this task's frozen input/, output/, final_reply.txt, rubric.json, and review_template.json. No other tasks, prior scores, or execution traces beyond final_reply.txt were consulted.",
+    "model": "grok-4.5",
+    "reasoning_effort": "medium",
+    "session_id": null
+  }
+}

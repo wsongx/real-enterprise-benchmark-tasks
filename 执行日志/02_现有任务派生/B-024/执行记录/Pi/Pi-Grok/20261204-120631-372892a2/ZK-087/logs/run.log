@@ -1,0 +1,26 @@
+ZK-087 run log
+inputs_read:
+- input/task.md
+- input/materials_manifest.json
+- materials/模拟记录.md
+- materials/ZK-001-messages.json
+- materials/ZK-016-messages.json
+- materials/销售SOP-早期.docx (text extracted to logs/sop_early.txt)
+- materials/销售SOP-0929.docx (text extracted to logs/sop_0929.txt)
+boundary:
+- no evaluator/rubric/other ZK tasks
+- no network / no live systems
+- images/links in messages not used as scoring basis
+key_evidence:
+- final SOP confirm: ZK-001 om_x100b616fbe99508cb014bad439036ae + om_x100b6168259be4b0dd793469ff3cc2f + om_x100b6168353e50a8c0c05ff6cedb8ed
+- number_time early=after_signing (SOP-03 step7); 0929=before_review (SOP-03 step4)
+- review rule: ZK-016 om_x100b60d97b72fca0ddb7f9b73e716ed
+- simulation: C-01 uses confirmed SOP; reject then pending modify; number receipt absent
+outputs:
+- output/decision.json
+- output/handoff.md
+decision:
+  sop=confirmed_0929
+  number_time=before_review
+  number_status=unknown
+  review_scope=all_in_step

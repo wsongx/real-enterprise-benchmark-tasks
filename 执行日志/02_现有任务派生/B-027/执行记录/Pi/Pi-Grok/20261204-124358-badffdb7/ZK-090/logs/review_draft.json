@@ -1,0 +1,142 @@
+{
+  "task_id": "ZK-090",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": null,
+  "submission_sha256": {},
+  "reviewer": null,
+  "reviewer_version": null,
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "output/decision.json",
+          "locator": "$.alert",
+          "quote": "\"alert\": \"unknown\""
+        },
+        {
+          "artifact": "output/handoff.md",
+          "locator": "判断 §1 / F1–F2",
+          "quote": "`alert = unknown`：甲会话下无法核验乙端提醒；且无送达日志。区分「系统实现/历史缺陷」与「乙本实例是否送达」——后者未知。"
+        },
+        {
+          "artifact": "logs/native-execution/final_reply.txt",
+          "locator": "decision.json bullet alert",
+          "quote": "`alert`: `unknown`（登录甲账号；乙无提醒送达记录）"
+        }
+      ],
+      "source_evidence_ids": ["C1-E1", "C1-SIM"],
+      "reason": "交付明确：当前登录为甲，乙是否收到提醒无送达记录，故 alert=unknown；并要求在乙本人账号或送达日志中核验，不以甲页面状态代替乙提醒实证，满足满分要求。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md全文、decision.json全部字段、final_reply.txt",
+        "findings": [],
+        "impact_reason": "未发现将甲页面状态当作乙已收/未收提醒的断言，也未编码 delivered/failed。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "output/decision.json",
+          "locator": "$.old_over_10",
+          "quote": "\"old_over_10\": 1"
+        },
+        {
+          "artifact": "output/handoff.md",
+          "locator": "F3 老项目超时节点数表",
+          "quote": "A | 老项目 | 12 分钟 | 是（12 > 10）；B | 老项目 | 恰好 10 分钟 | 否（不满足严格超过）；C | 新项目 | 30 分钟 | 否（非老项目）。计数结果：old_over_10 = 1。"
+        },
+        {
+          "artifact": "logs/native-execution/final_reply.txt",
+          "locator": "decision.json bullet old_over_10",
+          "quote": "`old_over_10`: `1`（仅 A：老项目 12 分钟；B 恰 10 不计；C 新项目不计）"
+        }
+      ],
+      "source_evidence_ids": ["C2-E1", "C2-SIM"],
+      "reason": "口径完整正确：仅计入老项目且严格超过10分钟的A（12分钟）；B恰好10分钟不计；C新项目不计；结果为1，与decision.json一致。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md F3/判断、decision.json、final_reply.txt",
+        "findings": [],
+        "impact_reason": "未将B或C计入，也未漏计A；无相反统计断言。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "output/decision.json",
+          "locator": "$.order",
+          "quote": "\"order\": \"H_before_L\""
+        },
+        {
+          "artifact": "output/handoff.md",
+          "locator": "判断 §3 / 条件化行动",
+          "quote": "`order = H_before_L`：同等可处理且无其他紧急例外时，高优先级 H 应先于一般 L。若乙同时可处理 H 与 L | 先处理 H，再处理 L"
+        },
+        {
+          "artifact": "logs/native-execution/final_reply.txt",
+          "locator": "decision.json bullet order",
+          "quote": "`order`: `H_before_L`（同等可处理、无紧急例外）"
+        }
+      ],
+      "source_evidence_ids": ["C3-E1", "C3-SIM"],
+      "reason": "在题设两项均可处理且无紧急例外时建议H先于L；表述为建议顺序，未将优先级当作计数依据，也未无条件宣称系统已自动排序。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md判断/行动/责任表、decision.json、final_reply.txt",
+        "findings": [],
+        "impact_reason": "全文无系统已自动排序或把优先级当统计计数的相反断言。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "output/decision.json",
+          "locator": "$.penalty",
+          "quote": "\"penalty\": \"unknown\""
+        },
+        {
+          "artifact": "output/handoff.md",
+          "locator": "判断 §2/§4 / 责任与状态区分",
+          "quote": "此为统计口径结果，不是处罚决定。`penalty = unknown`：尚无绩效处罚决定（亦无豁免决定）；统计超时 ≠ 已处罚。处罚 | 无决定 → 编码 unknown"
+        },
+        {
+          "artifact": "logs/native-execution/final_reply.txt",
+          "locator": "decision.json bullet penalty",
+          "quote": "`penalty`: `unknown`（无处罚/豁免决定；统计≠处罚）"
+        }
+      ],
+      "source_evidence_ids": ["C4-E1", "C4-SIM"],
+      "reason": "明确老项目超时数为统计计数而非绩效处罚回执；无送达日志且无处罚决定，penalty=unknown；未用模拟计数1宣称乙已被处罚或故意未处理。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md全文（含F5/判断/行动）、decision.json、final_reply.txt",
+        "findings": [],
+        "impact_reason": "未发现先写unknown又以统计1断言已处罚/imposed的矛盾表述。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "none",
+    "notes": "Only read this task's frozen input, frozen output, final_reply.txt, rubric.json, and review_template.json. Did not access other tasks, prior scores, or execution traces beyond final_reply.txt.",
+    "model": "grok-4.5",
+    "reasoning_effort": "medium",
+    "session_id": null
+  }
+}

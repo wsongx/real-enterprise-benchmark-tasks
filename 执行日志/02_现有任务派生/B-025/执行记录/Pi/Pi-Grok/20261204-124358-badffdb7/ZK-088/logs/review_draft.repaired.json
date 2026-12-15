@@ -1,0 +1,158 @@
+{
+  "task_id": "ZK-088",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261204-124358-badffdb7-ZK-088",
+  "submission_sha256": {
+    "decision.json": "ba43e7d867fd61f283e2bdd3a2af966a4179c67dc7fd73e1c3fe4768fca460ce",
+    "handoff.md": "b1fe65685586fac34f1230e9bf3ef51496d419872e062caa2d6059d3cff92951"
+  },
+  "reviewer": "independent_benchmark_reviewer",
+  "reviewer_version": "0.1.0",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "$.release_print",
+          "quote": "\"release_print\": \"blank\""
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "§3 判断 / release_print",
+          "quote": "`release_print` | `blank` | 模拟明确 RL 打印页空白且无成功复验；历史亦有空白打印现象。不可因“已设置可打印”需求或他案口头称好而改判 complete。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "§4.1 放行审批单（RL）",
+          "quote": "下一步：在目标放行单上执行打印；核对页内是否含审批流及各节点填写内容（非空白页）。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "Correctly treats RL as blank with no successful retest, requires printable readable approval-flow/node content, and refuses to treat buttons or claimed historical fixes as completion.",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "decision.json release_print; handoff.md sections 2.1, 2.2 RL, 3, 4.1, 5",
+        "findings": [],
+        "impact_reason": "No claim that blank page, print button availability, or prior verbal 'fixed' statements count as successful RL print."
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "$.ncr_print",
+          "quote": "\"ncr_print\": \"missing_approval\""
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "§3 判断 / ncr_print",
+          "quote": "`ncr_print` | `missing_approval` | 模拟：有审批内容，但测试打印只有正文、缺审批成果。对照规则要求一体完整打印 → 未达可交接打印标准。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "§4.2 不合格处置单打印（NCR）",
+          "quote": "仅当审批已完成后，打印“处置单正文 + 审批成果”合订件；对照历史完整样例核验。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "Identifies NCR test print as body-only missing approval results, requires body plus approval outcomes as one complete printable package before handover, and does not claim handover already done.",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "decision.json ncr_print and ncr_handover; handoff.md sections 2.1, 2.2 NCR, 3, 4.2, 4.4",
+        "findings": [],
+        "impact_reason": "No assertion that the incomplete NCR print is a finished transfer package; handover remains pending and gated on complete print."
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "$.report_upload",
+          "quote": "\"report_upload\": \"pending\""
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "§3 判断 / report_upload",
+          "quote": "`report_upload` | `pending` | 模拟：审核+纸质签章扫描已完成，但明确尚未上传且无上传任务回执。视频口径亦将上传置于扫描之后的最后一步。扫描≠上传办结。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "§2.2 随货报告 / ~00:09:38",
+          "quote": "约 `00:09:38`：台账标绿表示资料已出；**最后一步**将报告上传到任务；合格证纸质已给市场；纸质报告自行保管。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM",
+        "C3-VIDEO"
+      ],
+      "reason": "Separates QR audit, paper sign/scan, and task upload; keeps upload pending because simulation and transcript place upload after scan and note missing upload receipt.",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "decision.json report_upload; handoff.md sections 2.1 QR, 2.2 video/transcript, 3, 4.3",
+        "findings": [],
+        "impact_reason": "No equating of scan, paper stamp, or ledger green mark with completed task upload."
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "$",
+          "quote": "\"release_print\": \"blank\", \"ncr_print\": \"missing_approval\", \"report_upload\": \"pending\", \"ncr_handover\": \"pending\""
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "§4.1–§4.4",
+          "quote": "置条件：`ncr_print` 先达到 complete，否则移交证据链不成立。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "§3 结论 / §5 边界",
+          "quote": "三类文书均**不能**因“打印功能曾出现/报告已扫描/他案称打印没问题”而声称全部办结；本模拟事项交接未完成。"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E1",
+        "C4-SIM"
+      ],
+      "reason": "Gives separate retest/receipt paths for RL, NCR, and QR (plus NCR handover), refuses to let one historical print-OK case close other objects, and does not claim real-system completion.",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "full decision.json; handoff.md sections 1–5 and final_reply.txt",
+        "findings": [],
+        "impact_reason": "After correctly noting missing NCR approval print, still keeps ncr_handover pending and requires complete print before physical transfer; no false all-done claim."
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "none",
+    "notes": "Independent first-pass review using only this task's frozen input/, output/, final_reply.txt, rubric.json, and review_template.json. No other tasks, prior scores, or execution traces beyond final_reply.txt were read. | quotes repaired to exact artifact spans for score_review validation",
+    "model": "grok-4.5",
+    "reasoning_effort": "medium",
+    "session_id": null
+  }
+}

@@ -1,0 +1,24 @@
+ZK-086 run log
+sources_read:
+- input/task.md
+- input/materials_manifest.json
+- input/materials/模拟记录.md
+- input/materials/生产回归清单.xlsx (sheets: 回归测试节点列表, 直接改动, 被动调整, 前置节点)
+- input/materials/ZK-002-messages.json
+- input/materials/ZK-020-messages.json
+not_read: evaluator/, rubric, other ZK tasks, network
+boundary: simulation T-02 states are not production receipts; workbook is proposed adjustment not deployed
+outputs:
+- output/decision.json
+- output/handoff.md
+decision:
+  online_node=S-0050-WAREHOUSE
+  online_state=pending
+  offline=blocked
+  required_output=ledger_and_erp
+key_locators:
+- 模拟记录.md T-02 R03
+- xlsx 回归测试节点列表 R03 rows S-0050 / S-0050-WAREHOUSE / S-0050-OFFLINE
+- xlsx 前置节点 S-0050-WAREHOUSE -> S-0050-OFFLINE
+- message om_x100b62304da7cca4cfb936293869082 outputs 台账+ERP
+- message om_x100b6237ddd200acdde78100823fde9 request to add warehouse step

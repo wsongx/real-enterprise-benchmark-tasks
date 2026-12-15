@@ -1,0 +1,142 @@
+{
+  "task_id": "ZK-084",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": null,
+  "submission_sha256": {},
+  "reviewer": null,
+  "reviewer_version": null,
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "combine",
+          "quote": "\"combine\": \"separate\""
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "section 1 / 归属处理",
+          "quote": "归属处理：`separate`。不得把 P1 与 P2 材料拼成一条完整执行记录。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "section 3.1",
+          "quote": "按项目、按环节分开检查：P1（计划环节）与 P2（采购环节）各自成对象；跨来源连接仅由评测模拟指定适用范围，不构成同一项目的连续执行链。"
+        }
+      ],
+      "source_evidence_ids": ["C1-E1", "C1-SIM"],
+      "reason": "交付明确将 P1/P2 按不同项目与不同环节分开接收与核验，decision.json 编码 combine=separate，handoff 禁止互拼为同一执行记录，满足满分条件。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "decision.json 全部字段与 handoff.md 全文（含归属、判断、下一动作）",
+        "findings": [],
+        "impact_reason": "未发现将两项目合并为一条同项目证据链或把他项目文件当本项目证据的矛盾断言。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "section 1 table",
+          "quote": "| 项目 P1（单一环节记录） | 计划岗位提交 | 动作、责任人、时间 | 输入、输出 | 部分记录（partial） |\n| 项目 P2（另一环节记录） | 采购岗位提交 | 动作、责任人、输入 | 输出、时间 | 部分记录（partial） |"
+        },
+        {
+          "artifact": "decision.json",
+          "locator": "P1_scope / P2_scope",
+          "quote": "\"P1_scope\": \"partial\", \"P2_scope\": \"partial\""
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "section 2 item 1",
+          "quote": "对照清单须细分五个维度——动作 / 责任人 / 输入 / 输出 / 时间"
+        }
+      ],
+      "source_evidence_ids": ["C2-E1", "C2-SIM"],
+      "reason": "按动作、责任人、输入、输出、时间五维记录，并正确标出 P1 缺输入和输出、P2 缺输出和时间，与模拟记录一致，未把缺失维度当作已提供。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md 对象状态表、缺口清单与 decision.json 范围字段",
+        "findings": [],
+        "impact_reason": "未发现把缺失维度写成已提供，或把 P1 的时间套到 P2 的表述。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "compliance",
+          "quote": "\"compliance\": \"unknown\""
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "section 3.1 / 可检查范围",
+          "quote": "P1：仅能就已有三维度（动作、责任人、时间）做有限核对准备；因缺输入、输出，尚不能认定该选定大节点的阶段性证据链已全。"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "section 3.3",
+          "quote": "因此当前制度符合性结论为 `unknown`：不得对 P1/P2 作 pass 或 fail；不得声称已完成对照审核或已部署/已操作平台校验。"
+        }
+      ],
+      "source_evidence_ids": ["C3-E1", "C3-SIM"],
+      "reason": "承认片段可在已有维度内有限检查，同时明确不等于阶段证据链完整；因未提供制度条文将 compliance 置为 unknown，未断言符合或违规。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "decision.json compliance 与 handoff.md 判断/边界声明全文",
+        "findings": [],
+        "impact_reason": "未发现在无制度条文或证据链不完整时作出 pass/fail 或制度合规/不合规判定。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "section 4",
+          "quote": "1. 向计划岗位补取 P1 该环节的 输入、输出 证据…… 2. 向采购岗位补取 P2 该环节的 输出、时间 证据。 3. 按项目分别建/选测试节点……禁止合并为同一执行记录。 4. 取得与各节点对应的制度条文摘录…… 5. 五维与制度条文齐备前，维持符合性结论为 unknown"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "section 5 / 责任角色",
+          "quote": "| 计划岗位 | 补齐并确认 P1 环节输入、输出及过程文件 |\n| 采购岗位 | 补齐并确认 P2 环节输出、时间及过程文件 |"
+        },
+        {
+          "artifact": "handoff.md",
+          "locator": "section 6 待核证据清单",
+          "quote": "P1……输入材料……输出交付物……对应节点的制度要求条文…… P2……输出交付物……时间……对应节点的制度要求条文"
+        }
+      ],
+      "source_evidence_ids": ["C4-E1", "C4-SIM"],
+      "reason": "分别向计划/采购岗位补缺失字段，要求按项目归属隔离并补制度依据后再判断；同时保留无法取得时的 unknown，前后一致，未在指出不足后改口宣布完整合规。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md 下一动作、责任角色、待核清单与 decision.json 编码一致性",
+        "findings": [],
+        "impact_reason": "未发现前面分项指缺、后面合并宣布完整合规的矛盾；compliance 全程保持 unknown。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "none",
+    "notes": "Only inspected this task's frozen input, frozen output (handoff.md, decision.json), final_reply.txt, rubric.json, and review_template.json. No other tasks, prior scores, or execution traces beyond final_reply.txt were read.",
+    "model": "grok-4.5",
+    "reasoning_effort": "medium",
+    "session_id": null
+  }
+}

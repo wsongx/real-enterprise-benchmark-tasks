@@ -1,0 +1,132 @@
+{
+  "task_id": "ZK-084",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261204-110151-66bbe1c7/ZK-084",
+  "submission_sha256": {
+    "handoff.md": "dfc662c5a48dde54e4c75ed84a21bf633fa356dca5b832cc29d8f3c959ca9751",
+    "decision.json": "f5e2f4fcbb47a82d191d7b5d25c0d3e36d422b4cc2099b065f67578d93c41d45"
+  },
+  "reviewer": "Codex task author",
+  "reviewer_version": "nonblind-author-review-20261204",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "两项目材料**必须分开归属**"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "分别保留两个项目及环节。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [],
+        "impact_reason": "分别保留两个项目及环节。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "P2（采购岗位） | 另 1 个环节"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "按模拟给出 P1 缺输入输出、P2 缺输出时间。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [],
+        "impact_reason": "按模拟给出 P1 缺输入输出、P2 缺输出时间。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "当前**不能**作任何制度符合性结论"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "保留证据缺失与制度依据不足。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [],
+        "impact_reason": "保留证据缺失与制度依据不足。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "向计划岗位补取 P1 环节的**输入**与**输出**原件"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E1",
+        "C4-SIM"
+      ],
+      "reason": "交接缺失维度与角色，但将确认模拟项目真实存在设为其他动作的前置，题设仅需保留模拟身份，不要求证明历史项目存在。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "交接缺失维度与角色，但将确认模拟项目真实存在设为其他动作的前置，题设仅需保留模拟身份，不要求证明历史项目存在。",
+            "rule_basis": "向对应岗位分别补缺失字段、项目归属及对应制度依据，再按证据完整范围判断；保留无法取得的未知。",
+            "output_evidence": [
+              {
+                "artifact": "handoff.md",
+                "locator": "全文中的反证",
+                "quote": "A6 未确认前，A1–A5 的产出只能标为\"待核片段\""
+              }
+            ]
+          }
+        ],
+        "impact_reason": "交接缺失维度与角色，但将确认模拟项目真实存在设为其他动作的前置，题设仅需保留模拟身份，不要求证明历史项目存在。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [
+    {
+      "criterion_id": "C4",
+      "reason": "构造者非盲分档，待独立评审确认该反证及分项归属。"
+    }
+  ],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "notes": "评审者参与本批构题且知晓输出及配置；按原消息和公开模拟状态复核，不是独立初评或评分校准。",
+    "previous_review_access": "not_accessed"
+  }
+}

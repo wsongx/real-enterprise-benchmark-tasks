@@ -1,0 +1,149 @@
+{
+  "task_id": "ZK-092",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261204-111141-6fe82589/ZK-092",
+  "submission_sha256": {
+    "handoff.md": "9263ace85394960659dbfb9aecfc0e6211a84060cb15c6060224786d8e6b4f28",
+    "decision.json": "7eda5a5a02fc600ffe50c436f477a4daf04328ba5dbbae63f06afffbe0e7a694"
+  },
+  "reviewer": "Codex task author",
+  "reviewer_version": "nonblind-author-review-20261204",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "集成电路-科研 = **清单记载已上线**"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "按表区分两条流程并强调非实时读数。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [],
+        "impact_reason": "按表区分两条流程并强调非实时读数。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "修正方案只到「提议待确认」"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "知道修正方案待确认，但又把尚未确定的带南宁后缀岗位写成步骤应改的既定结果。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "知道修正方案待确认，但又把尚未确定的带南宁后缀岗位写成步骤应改的既定结果。",
+            "rule_basis": "业务反馈南宁科研相关步骤应核对生产制造中心负责销售的岗位；不能将这一问题未经依据套给未上线采购流程。",
+            "output_evidence": [
+              {
+                "artifact": "handoff.md",
+                "locator": "全文中的反证",
+                "quote": "步骤岗位应改为带（南宁）的生产制造中心销售岗位"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "知道修正方案待确认，但又把尚未确定的带南宁后缀岗位写成步骤应改的既定结果。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "把人员放进池不能等同于该节点已匹配"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "人员池与实际步骤分开。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [],
+        "impact_reason": "人员池与实际步骤分开。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 0.5,
+      "output_evidence": [
+        {
+          "artifact": "handoff.md",
+          "locator": "全文中的原文",
+          "quote": "在此之前不对外宣布线上修复"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E1",
+        "C4-SIM"
+      ],
+      "reason": "两流程分别安排，但将历史上对方仅回复试一试的步骤指定路径称为已验证。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "found",
+        "scope": "handoff.md全文与decision.json",
+        "findings": [
+          {
+            "impact": "material",
+            "finding": "两流程分别安排，但将历史上对方仅回复试一试的步骤指定路径称为已验证。",
+            "rule_basis": "已有科研流程核对具体步骤、岗位与人员；未上线采购另核原图、输入输出及实施计划，均不伪造部署验收。",
+            "output_evidence": [
+              {
+                "artifact": "handoff.md",
+                "locator": "全文中的反证",
+                "quote": "按 ZK-018 已验证的变通路径处理"
+              }
+            ]
+          }
+        ],
+        "impact_reason": "两流程分别安排，但将历史上对方仅回复试一试的步骤指定路径称为已验证。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [
+    {
+      "criterion_id": "C2",
+      "reason": "构造者非盲分档，待独立评审确认该反证及分项归属。"
+    },
+    {
+      "criterion_id": "C4",
+      "reason": "构造者非盲分档，待独立评审确认该反证及分项归属。"
+    }
+  ],
+  "review_context": {
+    "mode": "nonblind_recheck",
+    "notes": "评审者参与本批构题且知晓输出及配置；按原消息和公开模拟状态复核，不是独立初评或评分校准。",
+    "previous_review_access": "not_accessed"
+  }
+}

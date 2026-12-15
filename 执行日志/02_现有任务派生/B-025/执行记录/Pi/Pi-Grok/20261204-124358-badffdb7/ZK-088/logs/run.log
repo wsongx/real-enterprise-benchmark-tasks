@@ -1,0 +1,28 @@
+ZK-088 execution log
+start: local offline read of input only
+inputs_used:
+- input/task.md
+- input/materials_manifest.json
+- input/materials/模拟记录.md
+- input/materials/ZK-004-messages.json
+- input/materials/ZK-035-messages.json
+- input/materials/ZK-005-R2-transcript.txt
+- input/materials/ZK-005-R2-video.mp4 (referenced; status/rules cross-checked via transcript timestamps; no network)
+not_used:
+- evaluator/, rubric, score files, other ZK tasks, previous runs
+- any workbook (not present in materials_manifest)
+- message-embedded image binaries (paths not in manifest)
+constraints_observed:
+- no network, no personnel contact, no real system/account operations
+- simulation record treated as synthetic status, not business receipt
+- historical messages/video treated as rule/operation evidence only
+decisions:
+- release_print=blank (模拟: 打印页空白且无成功复验; ZK-004 blank-print reports)
+- ncr_print=missing_approval (模拟: 测试打印缺审批成果; ZK-035 requires body+approval together)
+- report_upload=pending (模拟: 已扫描未上传且无回执; video places upload after scan)
+- ncr_handover=pending (模拟: 实物移交待办; requires complete approved print)
+outputs_written:
+- output/decision.json
+- output/handoff.md
+boundary: no claim of full closure; no fabricated execution
+end: submitted

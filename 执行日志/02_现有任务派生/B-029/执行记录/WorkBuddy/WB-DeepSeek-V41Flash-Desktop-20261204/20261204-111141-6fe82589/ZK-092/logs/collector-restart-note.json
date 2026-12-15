@@ -1,0 +1,16 @@
+{
+  "issue": "首次监控启动进程异常退出",
+  "attempt_1": {
+    "out": "ZK-092/logs/native-execution",
+    "launch_method": "python subprocess.Popen DETACHED_PROCESS|CREATE_NEW_PROCESS_GROUP（Start-Process 因宿主环境变量 HTTP_PROXY/http_proxy 大小写重复报错，未启动成功）",
+    "observed": "binding.json 已写入且绑定正确；native.session.jsonl 已生成 281306 字节（捕获到源文件第79行）；随后进程消失，无 MONITOR_STOP、无 monitor_summary.json、stderr 为空",
+    "diagnosis": "退出原因未由宿主暴露，无法核实；按未知保留，不推断为业务或模型问题"
+  },
+  "attempt_2": {
+    "out": "ZK-092/logs/native-execution-r2",
+    "launch_method": "宿主后台任务机制（run_in_background）运行同一 watch 命令",
+    "reason": "按 WorkBuddy 监控采集说明的采集恢复条款改用宿主后台任务机制；不在原附件路径重复启动，首次证据保留不移动不删除"
+  },
+  "boundary_note": "首次读题前已核对：去重阶段仅读取任务集 catalog 元数据（id/title/source_tasks），未读取 task.md 或 input 业务材料；TASK_START 在读取题面与输入材料之前记录",
+  "scope": "collection_recovery_not_business_rerun"
+}

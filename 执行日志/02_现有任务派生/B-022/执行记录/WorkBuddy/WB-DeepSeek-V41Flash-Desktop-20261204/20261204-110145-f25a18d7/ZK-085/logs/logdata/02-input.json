@@ -1,0 +1,17 @@
+{
+  "user_task_text_summary": "读取 D:\\project\\benchmark\\docs\\多Agent按任务采集执行说明.md，按 WorkBuddy 采集流程执行 ZK-085；先查重，无记录才新建只含本题的计划与 run_id；核对宿主/模型/思考档/权限，核实 session ID、请求 ID、原生文件路径后启动监控并核对绑定与存活；读题前 start、冻结 output 时 submit、最终回复与 usage 落盘后自动停止；只用本题 agent 输入，不读 evaluator/参考答案/其他题答案，不自评；失败则停在读题前。",
+  "task_id": "ZK-085",
+  "task_title": "科研项目复制与发布范围的核验",
+  "task_version": "0.1.0-dev.1",
+  "rubric_version": "0.1.0-dev.1",
+  "task_pack": "D:\\project\\benchmark\\tasks\\real-enterprise-001-041-combination-coverage-v0.1",
+  "catalog_sha256": "64c01d86d9d64470dcd4b5b16c4efb9a7453fcce282b6031577e735b18e2a682",
+  "materials": [
+    {"path": "materials/ZK-008-messages.json", "sha256": "e095c1264ba4df531bcb634bc9d0bbcad62466df80812fad3f00cb5ff9cfae34", "bytes": 33007, "temporal_status": "事后冻结消息存档；编辑史不保证"},
+    {"path": "materials/ZK-036-messages.json", "sha256": "bada97ec3820dd8188a259d8d0affa93665e9186b06723835294d91c6cf14418", "bytes": 55432, "temporal_status": "事后冻结消息存档；编辑史不保证"},
+    {"path": "materials/模拟记录.md", "sha256": "f6efdc14367f571157edb32c4d130decba217d908ec743cfa75173e920044c95", "bytes": 481, "temporal_status": "synthetic（评测模拟，不是历史事实或回执）"}
+  ],
+  "history_reuse": false,
+  "extra_context": "本会话为新会话，除本题 input 与执行说明文档外未引入其他题目材料、旧答案或评分内容",
+  "input_boundary_note": "仅读取本题 input 下的 task.md、materials_manifest.json、materials/ 三个文件；未读取 evaluator、参考答案、构造样例或其他题产物"
+}

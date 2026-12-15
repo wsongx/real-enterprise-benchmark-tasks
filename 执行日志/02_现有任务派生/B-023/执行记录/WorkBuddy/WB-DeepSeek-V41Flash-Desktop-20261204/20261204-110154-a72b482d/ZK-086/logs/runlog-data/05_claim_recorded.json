@@ -1,0 +1,47 @@
+{
+  "claims": [
+    {
+      "claim": "本次裂片阶段线上库管节点为 S-0050-WAREHOUSE",
+      "sources": [
+        "xlsx 回归测试节点列表 r120",
+        "xlsx 前置节点 r218",
+        "模拟记录.md"
+      ]
+    },
+    {
+      "claim": "该节点状态 pending，线下发货 blocked",
+      "sources": [
+        "模拟记录.md",
+        "xlsx r121",
+        "xlsx 前置节点 r218"
+      ]
+    },
+    {
+      "claim": "需核验输出为库房台账+ERP 出库单截图",
+      "sources": [
+        "ZK-002 om_x100b62304da7cca4cfb936293869082"
+      ]
+    },
+    {
+      "claim": "线上步骤无审批流，直接下一步",
+      "sources": [
+        "ZK-002 om_x100b6230456e94b8dd14fb1dba66198",
+        "ZK-002 om_x100b6230540b6ca4b012d6bc11178dd"
+      ]
+    },
+    {
+      "claim": "S-0027-WAREHOUSE 完成记录属不同节点，不能替代",
+      "sources": [
+        "模拟记录.md",
+        "xlsx r78"
+      ]
+    },
+    {
+      "claim": "清单为拟调整，尚未部署",
+      "sources": [
+        "xlsx 直接改动 A3"
+      ]
+    }
+  ],
+  "separations": "handoff.md 第 7 节显式区分 事实／模拟／建议；未声称任何系统操作或历史回执"
+}

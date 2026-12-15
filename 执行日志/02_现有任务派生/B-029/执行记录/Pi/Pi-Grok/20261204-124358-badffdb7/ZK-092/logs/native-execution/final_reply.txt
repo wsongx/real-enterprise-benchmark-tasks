@@ -1,0 +1,13 @@
+Task ZK-092 complete. Deliverables are in the output directory.
+
+**`decision.json`**
+| Field | Value | Basis |
+|-------|--------|--------|
+| `research_list` | `listed_online` | Sheet2 row 2「集成电路-科研」→ 已上线 |
+| `procurement_list` | `listed_unlaunched` | Sheet2 row 5「直接采购成品--科研」→ 未上线 |
+| `role_fix` | `pending` | 模拟记录 M；无最终修正回执 |
+| `step_assignee` | `unverified` | 模拟记录 M；步骤级办理人未闭环 |
+
+**`handoff.md`** covers: online vs unlaunched split, Nanning/罗敏 vs 营销中心 mapping (message IDs), unlaunched procurement next steps, and the rule that pool membership ≠ step matched / no claimed online fix.
+
+Evidence used only from the input manifest (xlsx + three message dumps + 模拟记录). No video/zip/images were available.

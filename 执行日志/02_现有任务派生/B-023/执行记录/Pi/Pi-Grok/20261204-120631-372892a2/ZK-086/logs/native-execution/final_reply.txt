@@ -1,0 +1,12 @@
+Completed ZK-086. Deliverables are in `output/`.
+
+**`decision.json`**
+- `online_node`: `S-0050-WAREHOUSE` (R03 裂片, not 中测/封装)
+- `online_state`: `pending`
+- `offline`: `blocked`
+- `required_output`: `ledger_and_erp`
+
+**依据摘要**
+- 模拟 T-02：R03；`S-0050` 单据已有；`S-0050-WAREHOUSE` 未完成且无 ERP 截图；`S-0050-OFFLINE` 未开始。
+- 工作簿前置：线下发货依赖线上库管；清单为拟调整、未部署。
+- ZK-002 `om_x100b62304da7cca4cfb936293869082`：输出为库房台账 + ERP 出库单截图；`S-0027-WAREHOUSE` 完成记录属另一阶段，不可替代。

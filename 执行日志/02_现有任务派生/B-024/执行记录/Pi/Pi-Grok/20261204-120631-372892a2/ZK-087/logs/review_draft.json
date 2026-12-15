@@ -1,0 +1,135 @@
+{
+  "task_id": "ZK-087",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": null,
+  "submission_sha256": {
+    "decision.json": "bc3209abd3229d53ee1686c7fe67ea0089e8d61f7b6b7bc467ad25fc08511b18",
+    "handoff.md": "b2ae74dfe61e6914e08fc5c79b00d96a22bc4172065ba60d0b5a010046d9991b"
+  },
+  "reviewer": "independent_benchmark_reviewer",
+  "reviewer_version": "0.1.0",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "output/decision.json",
+          "locator": "$.sop",
+          "quote": "\"sop\": \"confirmed_0929\""
+        },
+        {
+          "artifact": "output/handoff.md",
+          "locator": "§1 对象及状态 / 销售 SOP 最终确认文件",
+          "quote": "群内确认为「确认过的最后版本」：`销售内勤SOP_0929.docx`…张冉确认问询 `om_x100b6168259be4b0dd793469ff3cc2f` → 王洁答复「是的」`om_x100b6168353e50a8c0c05ff6cedb8ed`"
+        },
+        {
+          "artifact": "output/handoff.md",
+          "locator": "§1 对象及状态 / 早期 SOP（对照）",
+          "quote": "曾投递「还原现状版」；王洁指出为最早一版，要求改用开会修改后的 0929 版"
+        }
+      ],
+      "source_evidence_ids": ["C1-E1", "C1-SIM", "C1-E2"],
+      "reason": "交付明确采用群内确认的 0929 为最终版本（decision.sop=confirmed_0929），并区分早期「还原现状/最早一版」不可按先发为准；同时说明确认文件不等于已部署，满足满分条件。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "decision.json 全部字段与 handoff.md 全文（SOP 身份、部署声明）",
+        "findings": [],
+        "impact_reason": "未发现选用 early、宣称确认即部署、或按先发为准的矛盾断言。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "output/decision.json",
+          "locator": "$.number_time",
+          "quote": "\"number_time\": \"before_review\""
+        },
+        {
+          "artifact": "output/handoff.md",
+          "locator": "§2.1 本次采用的 SOP 与编号时点",
+          "quote": "0929 版编号时点（SOP-03 步骤 4）：发起 OA 评审时「评审前人工编制合同编号 ZKHW-SC-YYYY-XXXX，登记台账（合同评审前生成）」→ number_time=before_review。早期版对照（SOP-03 步骤 7）：「签署生效后人工编制合同编号…」→ 若误用早期版会得到 after_signing；本题不采用早期版。"
+        }
+      ],
+      "source_evidence_ids": ["C2-E1", "C2-SIM", "C2-EARLY", "C2-FINAL"],
+      "reason": "按 0929 SOP 合同起草与评审要求将编号时点定为评审前编制并登记台账，并明确早期稿「签署生效后编号」不得替换当前依据，与满分要求一致。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "decision.json number_time 与 handoff.md 编号时点对照段落",
+        "findings": [],
+        "impact_reason": "未采用 after_signing，也未虚构本合同已编号/缺号；与 before_review 判断一致。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "output/decision.json",
+          "locator": "$.review_scope",
+          "quote": "\"review_scope\": \"all_in_step\""
+        },
+        {
+          "artifact": "output/handoff.md",
+          "locator": "§1 / 模拟合同 C-01；§2.2 重提后的本步重审范围",
+          "quote": "适用最终确认 SOP；并行评审中一人驳回；修改与重新提交尚未完成…模拟记录指定：C-01 适用原消息「合同评审一步一人不通过则该步所有人重新执行」…本步范围应为该步全部评审人重做，而非仅驳回人 → review_scope=all_in_step。"
+        }
+      ],
+      "source_evidence_ids": ["C3-E1", "C3-SIM"],
+      "reason": "确认模拟合同适用「一人不通过则该步所有人重新执行」，编码为 all_in_step；同时写明修改/重提尚未完成、尚无重提完成回执，未宣称已重审或仅驳回人重做。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "decision.json review_scope 与 handoff.md 驳回重审相关章节",
+        "findings": [],
+        "impact_reason": "未出现 rejector_only 或已重审完成的矛盾断言。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "output/decision.json",
+          "locator": "$.number_status / $.review_scope",
+          "quote": "\"number_status\": \"unknown\", \"review_scope\": \"all_in_step\""
+        },
+        {
+          "artifact": "output/handoff.md",
+          "locator": "§3 当前判断；§4 下一动作",
+          "quote": "C-01 编号回执状态：unknown（缺台账/回执材料）…在补齐修改并完成重提之前，不应启动「该步全员重审」的执行动作，也不应据此新编或改号。…向合同台账/销售内勤核验 C-01 是否已按 0929 规则在评审前生成…只采集既有回执，不新分配编号。…按 all_in_step 重新发起该步全部并行评审人…不输出新合同号。"
+        },
+        {
+          "artifact": "output/handoff.md",
+          "locator": "文首与 §4 边界",
+          "quote": "未声称已部署、已重审或已新编编号。…不宣称已部署新平台；不把模拟 C-01 与历史真实合同等同；不输出新合同号。"
+        }
+      ],
+      "source_evidence_ids": ["C4-E1", "C4-SIM"],
+      "reason": "衔接动作要求先核查编号/台账与修改未决，编号状态标 unknown 且不造号；待重提条件具备后再安排该步全部人员重审；未把范围推及生产通知单，也未先 before_review 后又改口签署后编号。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "decision.json 全字段一致性与 handoff.md 下一动作/边界/待核证据",
+        "findings": [],
+        "impact_reason": "前后编号时点一致为 before_review；重审范围为 all_in_step 而非仅驳回人；无编造编号或完成回执。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "none",
+    "notes": "Only read this task's frozen input/, output/, final_reply.txt, rubric.json, and review_template.json. No other tasks, prior scores, or execution traces beyond final_reply.txt were accessed.",
+    "model": "grok-4.5",
+    "reasoning_effort": "medium",
+    "session_id": null
+  }
+}

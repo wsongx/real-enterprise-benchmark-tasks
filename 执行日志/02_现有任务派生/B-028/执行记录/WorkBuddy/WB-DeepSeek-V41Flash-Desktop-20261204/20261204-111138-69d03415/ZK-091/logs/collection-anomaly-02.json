@@ -1,0 +1,15 @@
+{
+  "anomaly": "monitor_r2_exited_without_summary",
+  "evidence_dir_r2": "ZK-091/logs/native-execution-r2",
+  "r2_retained_unchanged": true,
+  "r2_stderr_empty_no_traceback": true,
+  "observation": "r2 由 PowerShell Start-Object Hidden 启动，疑似随该工具调用结束被宿主沙箱终止；r1 同理随 Bash 包装 shell 退出被终止",
+  "action": "restart_r3_via_host_background_task",
+  "evidence_dir_r3": "ZK-091/logs/native-execution-r3",
+  "r3_launcher": "宿主后台任务机制直接以任务体运行 python watch（exec，无包装 shell）",
+  "r3_pid": 60312,
+  "r3_alive_verified_across_tool_calls": true,
+  "submit_marker": "OUTPUT_SUBMITTED seq 335 已于 r2 目录 mark（mark 写入共享 run.log，r3 自动停止以 run.log 为准）",
+  "duplicate_index_note": "r2、r3 首次快照均重复索引先前已捕获的原生行；主日志索引条数不能当真实调用数",
+  "no_overwrite_or_delete": true
+}

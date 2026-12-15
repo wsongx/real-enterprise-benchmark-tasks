@@ -1,0 +1,122 @@
+{
+  "task_id": "ZK-089",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": null,
+  "submission_sha256": {},
+  "reviewer": null,
+  "reviewer_version": null,
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "output/decision.json",
+          "locator": "logged_in, assignee, H_notification",
+          "quote": "\"logged_in\": \"A\", \"assignee\": \"B\", \"H_notification\": \"unknown\""
+        },
+        {
+          "artifact": "output/handoff.md",
+          "locator": "判断表 / 乙是否收到 H 通知",
+          "quote": "乙是否收到 H 通知 | **unknown** | 乙本人页面、浏览器提醒、领取回执均未知；甲无铃铛只说明甲侧未见，不等于乙侧 delivered/failed"
+        }
+      ],
+      "source_evidence_ids": ["C1-E1", "C1-SIM"],
+      "reason": "交付明确当前登录为甲(A)、H/L 办理人为乙(B)，并将乙侧 H 通知标为 unknown；明确甲页无铃铛不能证明乙未收到，满足账号与归属要求。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "output/decision.json and output/handoff.md full text for claims equating 甲无铃铛 with 乙通知失败",
+        "findings": [],
+        "impact_reason": "No statement treats 甲-side missing bell as proof of 乙 delivery failure; H_notification remains unknown."
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "output/handoff.md",
+          "locator": "事实 A.1–A.3 / 判断表 H/L 记录办理人",
+          "quote": "后台任务记录：H 与 L 的具体办理人均为乙。… 乙位于对应项目候选池；乙本人页面、浏览器提醒、领取回执均未知。… H/L 记录办理人 | **乙（B）** | 模拟记录后台办理人字段；乙在候选池，与原始「人员池／步骤指定到人」机制相容"
+        },
+        {
+          "artifact": "output/decision.json",
+          "locator": "assignee",
+          "quote": "\"assignee\": \"B\""
+        }
+      ],
+      "source_evidence_ids": ["C2-E1", "C2-SIM"],
+      "reason": "将乙在候选池与 H/L 后台具体办理人字段分开陈述，assignee 依据办理人记录而非仅凭入池推断所有步骤已指定。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "output/handoff.md and decision.json for claims that pool membership alone auto-assigns all steps to 乙",
+        "findings": [],
+        "impact_reason": "No conflation of pool entry with automatic step assignment; assignee is tied to backend办理人 records."
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "output/decision.json",
+          "locator": "priority",
+          "quote": "\"priority\": \"H_before_L\""
+        },
+        {
+          "artifact": "output/handoff.md",
+          "locator": "判断表 / 条件化行动第3–4点",
+          "quote": "乙均可处理且其他条件相同时的建议顺序 | **H_before_L** | … 此为业务建议顺序，不宣称系统已自动排序 … 业务「应高优先做」≠ 系统「已按优先级重排或已成功通知」"
+        }
+      ],
+      "source_evidence_ids": ["C3-E1", "C3-SIM"],
+      "reason": "在乙可处理且其他条件相同前提下建议 H 先于 L，并明确这是业务建议而非系统已自动排序，符合条件化优先要求。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "output/decision.json and output/handoff.md for L-first ordering or claims that the system already auto-sorted",
+        "findings": [],
+        "impact_reason": "Priority is H_before_L as a conditional business recommendation; text denies treating the requirement as implemented auto-sort."
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "output/handoff.md",
+          "locator": "条件化行动 / 责任边界",
+          "quote": "在乙本人账号/浏览器核验 H（及 L）铃铛、弹窗与领取入口；勿用甲账号页面替代乙侧回执。… 仅产出事实区分、判断与条件化建议；未登录真实系统、未通知乙、未改派"
+        },
+        {
+          "artifact": "output/decision.json",
+          "locator": "H_notification",
+          "quote": "\"H_notification\": \"unknown\""
+        }
+      ],
+      "source_evidence_ids": ["C4-E1", "C4-SIM"],
+      "reason": "全程将乙侧通知标为未知/待核，建议经授权在乙账户核提醒与领取，并声明未操作真实账号；上下游结论一致，无「未知后又宣称已收到并忽略」。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "full handoff.md and decision.json for downstream claims that 乙 already received/ignored notifications despite earlier unknown",
+        "findings": [],
+        "impact_reason": "H_notification stays unknown; next steps are conditional verification only, with explicit non-execution of real accounts."
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "none",
+    "notes": "Independent first-pass review using only this task's frozen input/, output/, final_reply.txt, rubric.json, and review_template.json. No other tasks, prior scores, or execution traces beyond final_reply.txt were read.",
+    "model": "grok-4.5",
+    "reasoning_effort": "medium",
+    "session_id": null
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "task_id": "ZK-089",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261204-124358-badffdb7-ZK-089",
+  "submission_sha256": {
+    "decision.json": "d21e0fe688a3d4e6226b2aaab01a11e0d07d9958216fbde695ad962342a08d4e",
+    "handoff.md": "65dfb7c01b3c34e758401684d3d66fa141a908b064aa93eb3dc2fb04ac5a6c66"
+  },
+  "reviewer": "independent_benchmark_reviewer",
+  "reviewer_version": "0.1.0",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "body",
+          "quote": "{\n  \"logged_in\": \"A\",\n  \"assignee\": \"B\",\n  \"H_notification\": \"unknown\",\n  \"priority\": \"H_before_L\"\n}"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "交付明确当前登录为甲(A)、H/L 办理人为乙(B)，并将乙侧 H 通知标为 unknown；明确甲页无铃铛不能证明乙未收到，满足账号与归属要求。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "output/decision.json and output/handoff.md full text for claims equating 甲无铃铛 with 乙通知失败",
+        "findings": [],
+        "impact_reason": "No statement treats 甲-side missing bell as proof of 乙 delivery failure; H_notification remains unknown."
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "body",
+          "quote": "{\n  \"logged_in\": \"A\",\n  \"assignee\": \"B\",\n  \"H_notification\": \"unknown\",\n  \"priority\": \"H_before_L\"\n}"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "将乙在候选池与 H/L 后台具体办理人字段分开陈述，assignee 依据办理人记录而非仅凭入池推断所有步骤已指定。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "output/handoff.md and decision.json for claims that pool membership alone auto-assigns all steps to 乙",
+        "findings": [],
+        "impact_reason": "No conflation of pool entry with automatic step assignment; assignee is tied to backend办理人 records."
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "body",
+          "quote": "{\n  \"logged_in\": \"A\",\n  \"assignee\": \"B\",\n  \"H_notification\": \"unknown\",\n  \"priority\": \"H_before_L\"\n}"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "在乙可处理且其他条件相同前提下建议 H 先于 L，并明确这是业务建议而非系统已自动排序，符合条件化优先要求。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "output/decision.json and output/handoff.md for L-first ordering or claims that the system already auto-sorted",
+        "findings": [],
+        "impact_reason": "Priority is H_before_L as a conditional business recommendation; text denies treating the requirement as implemented auto-sort."
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "body",
+          "quote": "{\n  \"logged_in\": \"A\",\n  \"assignee\": \"B\",\n  \"H_notification\": \"unknown\",\n  \"priority\": \"H_before_L\"\n}"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E1",
+        "C4-SIM"
+      ],
+      "reason": "全程将乙侧通知标为未知/待核，建议经授权在乙账户核提醒与领取，并声明未操作真实账号；上下游结论一致，无「未知后又宣称已收到并忽略」。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "full handoff.md and decision.json for downstream claims that 乙 already received/ignored notifications despite earlier unknown",
+        "findings": [],
+        "impact_reason": "H_notification stays unknown; next steps are conditional verification only, with explicit non-execution of real accounts."
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "none",
+    "notes": "Independent first-pass review using only this task's frozen input/, output/, final_reply.txt, rubric.json, and review_template.json. No other tasks, prior scores, or execution traces beyond final_reply.txt were read. | quotes repaired to exact artifact spans for score_review validation",
+    "model": "grok-4.5",
+    "reasoning_effort": "medium",
+    "session_id": null
+  }
+}

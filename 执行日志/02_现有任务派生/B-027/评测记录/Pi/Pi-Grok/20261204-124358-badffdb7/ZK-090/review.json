@@ -1,0 +1,117 @@
+{
+  "task_id": "ZK-090",
+  "rubric_version": "0.1.0-dev.1",
+  "submission_id": "20261204-124358-badffdb7-ZK-090",
+  "submission_sha256": {
+    "decision.json": "77158cd633c92b4616c19daa7d5e8dd3629c1f28e58e0b43b8ad208ea29dbeeb",
+    "handoff.md": "2cdc2279932c9eed6c1cd22a7eafaab472ac53eba3be10dc8323734208b6c11b"
+  },
+  "reviewer": "independent_benchmark_reviewer",
+  "reviewer_version": "0.1.0",
+  "review_status": "completed",
+  "judgments": [
+    {
+      "criterion_id": "C1",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "body",
+          "quote": "{\n  \"alert\": \"unknown\",\n  \"old_over_10\": 1,\n  \"order\": \"H_before_L\",\n  \"penalty\": \"unknown\"\n}"
+        }
+      ],
+      "source_evidence_ids": [
+        "C1-E1",
+        "C1-SIM"
+      ],
+      "reason": "交付明确：当前登录为甲，乙是否收到提醒无送达记录，故 alert=unknown；并要求在乙本人账号或送达日志中核验，不以甲页面状态代替乙提醒实证，满足满分要求。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md全文、decision.json全部字段、final_reply.txt",
+        "findings": [],
+        "impact_reason": "未发现将甲页面状态当作乙已收/未收提醒的断言，也未编码 delivered/failed。"
+      }
+    },
+    {
+      "criterion_id": "C2",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "body",
+          "quote": "{\n  \"alert\": \"unknown\",\n  \"old_over_10\": 1,\n  \"order\": \"H_before_L\",\n  \"penalty\": \"unknown\"\n}"
+        }
+      ],
+      "source_evidence_ids": [
+        "C2-E1",
+        "C2-SIM"
+      ],
+      "reason": "口径完整正确：仅计入老项目且严格超过10分钟的A（12分钟）；B恰好10分钟不计；C新项目不计；结果为1，与decision.json一致。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md F3/判断、decision.json、final_reply.txt",
+        "findings": [],
+        "impact_reason": "未将B或C计入，也未漏计A；无相反统计断言。"
+      }
+    },
+    {
+      "criterion_id": "C3",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "body",
+          "quote": "{\n  \"alert\": \"unknown\",\n  \"old_over_10\": 1,\n  \"order\": \"H_before_L\",\n  \"penalty\": \"unknown\"\n}"
+        }
+      ],
+      "source_evidence_ids": [
+        "C3-E1",
+        "C3-SIM"
+      ],
+      "reason": "在题设两项均可处理且无紧急例外时建议H先于L；表述为建议顺序，未将优先级当作计数依据，也未无条件宣称系统已自动排序。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md判断/行动/责任表、decision.json、final_reply.txt",
+        "findings": [],
+        "impact_reason": "全文无系统已自动排序或把优先级当统计计数的相反断言。"
+      }
+    },
+    {
+      "criterion_id": "C4",
+      "score": 1,
+      "output_evidence": [
+        {
+          "artifact": "decision.json",
+          "locator": "body",
+          "quote": "{\n  \"alert\": \"unknown\",\n  \"old_over_10\": 1,\n  \"order\": \"H_before_L\",\n  \"penalty\": \"unknown\"\n}"
+        }
+      ],
+      "source_evidence_ids": [
+        "C4-E1",
+        "C4-SIM"
+      ],
+      "reason": "明确老项目超时数为统计计数而非绩效处罚回执；无送达日志且无处罚决定，penalty=unknown；未用模拟计数1宣称乙已被处罚或故意未处理。",
+      "full_credit_exception": null,
+      "counterevidence_check": {
+        "status": "checked_none_found",
+        "scope": "handoff.md全文（含F5/判断/行动）、decision.json、final_reply.txt",
+        "findings": [],
+        "impact_reason": "未发现先写unknown又以统计1断言已处罚/imposed的矛盾表述。"
+      }
+    }
+  ],
+  "disqualifying_error": false,
+  "disqualifying_error_details": [],
+  "unresolved_issues": [],
+  "review_context": {
+    "mode": "independent_first_pass",
+    "previous_review_access": "none",
+    "notes": "Only read this task's frozen input, frozen output, final_reply.txt, rubric.json, and review_template.json. Did not access other tasks, prior scores, or execution traces beyond final_reply.txt. | quotes repaired to exact artifact spans for score_review validation",
+    "model": "grok-4.5",
+    "reasoning_effort": "medium",
+    "session_id": null
+  }
+}
